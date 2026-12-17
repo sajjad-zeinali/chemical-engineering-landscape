@@ -1,0 +1,7540 @@
+{
+ "generated_from": "snapshot HEAD 858d0a9 (git ls-files)",
+ "release": "CONTENT-RELEASE-1.7",
+ "total_entries": 1498,
+ "action_counts": {
+  "include": 1463,
+  "include_scrubbed": 35
+ },
+ "total_bytes": 73436532,
+ "scrubbed_files": [
+  "Data/Releases/CONTENT-RELEASE-1.1/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+  "Data/Releases/CONTENT-RELEASE-1.1/derived/profile_metadata.json",
+  "Data/Releases/CONTENT-RELEASE-1.2/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+  "Data/Releases/CONTENT-RELEASE-1.2/derived/profile_metadata.json",
+  "Data/Releases/CONTENT-RELEASE-1.3/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+  "Data/Releases/CONTENT-RELEASE-1.3/derived/profile_metadata.json",
+  "Data/Releases/CONTENT-RELEASE-1.4/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+  "Data/Releases/CONTENT-RELEASE-1.4/derived/profile_metadata.json",
+  "Data/Releases/CONTENT-RELEASE-1.5/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+  "Data/Releases/CONTENT-RELEASE-1.5/derived/profile_metadata.json",
+  "Data/Releases/CONTENT-RELEASE-1.6/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+  "Data/Releases/CONTENT-RELEASE-1.6/derived/profile_metadata.json",
+  "Data/derived/profile_metadata.json",
+  "Reports/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+  "Reports/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.md",
+  "Reports/FINAL_EDITORIAL_POLISH/FINAL_QA_REPORT.md",
+  "Reports/FINAL_WEBSITE_QA_REPORT.md",
+  "Reports/PHASE2_COMPLETION_REPORT.md",
+  "Reports/PHASE2_EVIDENCE_AND_UNCERTAINTY.md",
+  "Reports/PLANNING_EXECUTIVE_SUMMARY.md",
+  "Reports/PRODUCT_IMPROVEMENT_ITERATION_1/VISUAL_QA_REPORT.md",
+  "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/FILE_REGISTER.md",
+  "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/REPRODUCIBILITY_ASSESSMENT.md",
+  "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/SECURITY_AND_PRIVACY_ASSESSMENT.md",
+  "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/REPORTS_PUBLICATION_ASSESSMENT.md",
+  "Reports/PRODUCT_IMPROVEMENT_ITERATION_2/VISUAL_QA_REPORT.md",
+  "Reports/PRODUCT_IMPROVEMENT_ITERATION_3/VISUAL_QA_REPORT.md",
+  "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/IMPLEMENTATION_REPORT.md",
+  "Reports/PRODUCT_IMPROVEMENT_UX_ACCESSIBILITY_CONTENT/IMPLEMENTATION_REPORT.md",
+  "Reports/PRODUCT_IMPROVEMENT_UX_ACCESSIBILITY_CONTENT/INITIAL_AUDIT.md",
+  "Reports/WEBSITE_AUDIT_RELEASE_1_2/01_WEBSITE_BASELINE.md",
+  "Reports/WEBSITE_AUDIT_RELEASE_1_2/10_VISUAL_QA_REPORT.md",
+  "Reports/WEBSITE_AUDIT_RELEASE_1_2/14_FINAL_VALIDATION_REPORT.md",
+  "Scripts/_phase1_1_bi_registry_append.py",
+  "Scripts/build_phase2_derived.py"
+ ],
+ "entries": [
+  {
+   "path": ".github/workflows/pages.yml",
+   "action": "include",
+   "bytes": 1596
+  },
+  {
+   "path": ".gitignore",
+   "action": "include",
+   "bytes": 527
+  },
+  {
+   "path": ".nvmrc",
+   "action": "include",
+   "bytes": 3
+  },
+  {
+   "path": "DATA_AND_WEBSITE_ARCHITECTURE.md",
+   "action": "include",
+   "bytes": 14718
+  },
+  {
+   "path": "DECISIONS_AND_OPEN_QUESTIONS.md",
+   "action": "include",
+   "bytes": 9054
+  },
+  {
+   "path": "Data/DATA_DICTIONARY.md",
+   "action": "include",
+   "bytes": 6562
+  },
+  {
+   "path": "Data/EVIDENCE_AUTHORITY_POLICY.md",
+   "action": "include",
+   "bytes": 6208
+  },
+  {
+   "path": "Data/PHASE3_DATA_FREEZE_MANIFEST.json",
+   "action": "include",
+   "bytes": 26611
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/AUDIT_OVERLAY.json",
+   "action": "include",
+   "bytes": 279572
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+   "action": "include_scrubbed",
+   "bytes": 19210
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/CORRECTION_HISTORY.jsonl",
+   "action": "include",
+   "bytes": 55161
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/MANIFEST_SELF_SHA256.txt",
+   "action": "include",
+   "bytes": 65
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/PHASE3_DATA_FREEZE_MANIFEST.json",
+   "action": "include",
+   "bytes": 26611
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/README.md",
+   "action": "include",
+   "bytes": 2189
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/RELEASE_MANIFEST.json",
+   "action": "include",
+   "bytes": 44039
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/STATUS_SEMANTICS.md",
+   "action": "include",
+   "bytes": 1639
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/config/vocabularies.json",
+   "action": "include",
+   "bytes": 15371
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/derived/evidence_links.json",
+   "action": "include",
+   "bytes": 956430
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/derived/evidence_sources_parent.json",
+   "action": "include",
+   "bytes": 68600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/derived/faculty_identity.json",
+   "action": "include",
+   "bytes": 111709
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/derived/profile_metadata.json",
+   "action": "include_scrubbed",
+   "bytes": 130350
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/derived/profile_source_register.json",
+   "action": "include",
+   "bytes": 122650
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/derived/publication_links.json",
+   "action": "include",
+   "bytes": 56516
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/derived/publications.json",
+   "action": "include",
+   "bytes": 193836
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/derived/research_profiles.json",
+   "action": "include",
+   "bytes": 329167
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/derived/run_manifest.json",
+   "action": "include",
+   "bytes": 1798
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/faculty/cross_institution_comparison.json",
+   "action": "include",
+   "bytes": 22223
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/faculty/faculty.json",
+   "action": "include",
+   "bytes": 370676
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/faculty/faculty_field_links.json",
+   "action": "include",
+   "bytes": 191100
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/faculty/field_coverage.json",
+   "action": "include",
+   "bytes": 4154
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/faculty/institution_coverage.json",
+   "action": "include",
+   "bytes": 3405
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/faculty/mapping_summary.json",
+   "action": "include",
+   "bytes": 897
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-BI-01.md",
+   "action": "include",
+   "bytes": 19915
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-BI-02.md",
+   "action": "include",
+   "bytes": 17354
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-BI-03.md",
+   "action": "include",
+   "bytes": 22068
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-BI-04.md",
+   "action": "include",
+   "bytes": 22102
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-BI-05.md",
+   "action": "include",
+   "bytes": 23109
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-BI-06.md",
+   "action": "include",
+   "bytes": 21034
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-BI-07.md",
+   "action": "include",
+   "bytes": 18889
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EM-01.md",
+   "action": "include",
+   "bytes": 16925
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EM-02.md",
+   "action": "include",
+   "bytes": 19377
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EM-03.md",
+   "action": "include",
+   "bytes": 14274
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EM-04.md",
+   "action": "include",
+   "bytes": 12541
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EM-05.md",
+   "action": "include",
+   "bytes": 12052
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EM-06.md",
+   "action": "include",
+   "bytes": 13381
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EN-01.md",
+   "action": "include",
+   "bytes": 14196
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EN-02.md",
+   "action": "include",
+   "bytes": 18451
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EN-03.md",
+   "action": "include",
+   "bytes": 15099
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EN-04.md",
+   "action": "include",
+   "bytes": 10405
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EN-05.md",
+   "action": "include",
+   "bytes": 11540
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EN-06.md",
+   "action": "include",
+   "bytes": 14792
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EN-07.md",
+   "action": "include",
+   "bytes": 15514
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EN-08.md",
+   "action": "include",
+   "bytes": 13273
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-EN-09.md",
+   "action": "include",
+   "bytes": 13125
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-MA-01.md",
+   "action": "include",
+   "bytes": 20931
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-MA-02.md",
+   "action": "include",
+   "bytes": 12612
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-MA-03.md",
+   "action": "include",
+   "bytes": 13411
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-MA-04.md",
+   "action": "include",
+   "bytes": 13202
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-MA-05.md",
+   "action": "include",
+   "bytes": 16563
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-MA-06.md",
+   "action": "include",
+   "bytes": 19244
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-MA-07.md",
+   "action": "include",
+   "bytes": 22111
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-MA-08.md",
+   "action": "include",
+   "bytes": 16971
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PI-01.md",
+   "action": "include",
+   "bytes": 18797
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PI-02.md",
+   "action": "include",
+   "bytes": 16584
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PI-03.md",
+   "action": "include",
+   "bytes": 21257
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PI-04.md",
+   "action": "include",
+   "bytes": 19546
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PI-05.md",
+   "action": "include",
+   "bytes": 18960
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PI-06.md",
+   "action": "include",
+   "bytes": 18754
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PI-07.md",
+   "action": "include",
+   "bytes": 20192
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PI-08.md",
+   "action": "include",
+   "bytes": 25005
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PS-01.md",
+   "action": "include",
+   "bytes": 18750
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PS-02.md",
+   "action": "include",
+   "bytes": 17543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PS-03.md",
+   "action": "include",
+   "bytes": 16695
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PS-04.md",
+   "action": "include",
+   "bytes": 15453
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PS-05.md",
+   "action": "include",
+   "bytes": 16661
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PS-06.md",
+   "action": "include",
+   "bytes": 17461
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-PS-07.md",
+   "action": "include",
+   "bytes": 18544
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-RE-01.md",
+   "action": "include",
+   "bytes": 16538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-RE-02.md",
+   "action": "include",
+   "bytes": 17008
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-RE-03.md",
+   "action": "include",
+   "bytes": 14466
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-RE-04.md",
+   "action": "include",
+   "bytes": 11597
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-RE-05.md",
+   "action": "include",
+   "bytes": 12564
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-RE-06.md",
+   "action": "include",
+   "bytes": 11173
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-RE-07.md",
+   "action": "include",
+   "bytes": 15663
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-SE-01.md",
+   "action": "include",
+   "bytes": 13038
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-SE-02.md",
+   "action": "include",
+   "bytes": 13033
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-SE-03.md",
+   "action": "include",
+   "bytes": 11094
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-SE-04.md",
+   "action": "include",
+   "bytes": 20004
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-SE-05.md",
+   "action": "include",
+   "bytes": 16736
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-SE-06.md",
+   "action": "include",
+   "bytes": 22050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-SE-07.md",
+   "action": "include",
+   "bytes": 18774
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-SE-08.md",
+   "action": "include",
+   "bytes": 20459
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-SE-09.md",
+   "action": "include",
+   "bytes": 23121
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-TF-01.md",
+   "action": "include",
+   "bytes": 17409
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-TF-02.md",
+   "action": "include",
+   "bytes": 15741
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-TF-03.md",
+   "action": "include",
+   "bytes": 17977
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-TF-04.md",
+   "action": "include",
+   "bytes": 17282
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-TF-05.md",
+   "action": "include",
+   "bytes": 19835
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/fields/FLD-TF-06.md",
+   "action": "include",
+   "bytes": 14894
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/publications/publication_links.json",
+   "action": "include",
+   "bytes": 54370
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/publications/publications.json",
+   "action": "include",
+   "bytes": 402689
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/claims.jsonl",
+   "action": "include",
+   "bytes": 490277
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/claims_BI.jsonl",
+   "action": "include",
+   "bytes": 77326
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/claims_EM.jsonl",
+   "action": "include",
+   "bytes": 33495
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/claims_EN.jsonl",
+   "action": "include",
+   "bytes": 51148
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/claims_MA.jsonl",
+   "action": "include",
+   "bytes": 59755
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/claims_PI.jsonl",
+   "action": "include",
+   "bytes": 72355
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/claims_PS.jsonl",
+   "action": "include",
+   "bytes": 48604
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/claims_RE.jsonl",
+   "action": "include",
+   "bytes": 47538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/claims_SE.jsonl",
+   "action": "include",
+   "bytes": 59840
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/claims_TF.jsonl",
+   "action": "include",
+   "bytes": 40216
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/relations.jsonl",
+   "action": "include",
+   "bytes": 107303
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/source_crosswalk.json",
+   "action": "include",
+   "bytes": 12060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/sources.json",
+   "action": "include",
+   "bytes": 349624
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/sources_BI.json",
+   "action": "include",
+   "bytes": 43238
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/sources_EM.json",
+   "action": "include",
+   "bytes": 26099
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/sources_EN.json",
+   "action": "include",
+   "bytes": 38783
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/sources_MA.json",
+   "action": "include",
+   "bytes": 36937
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/sources_PI.json",
+   "action": "include",
+   "bytes": 57164
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/sources_PS.json",
+   "action": "include",
+   "bytes": 38567
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/sources_RE.json",
+   "action": "include",
+   "bytes": 48313
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/sources_SE.json",
+   "action": "include",
+   "bytes": 38231
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/registry/sources_TF.json",
+   "action": "include",
+   "bytes": 22316
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/domains.json",
+   "action": "include",
+   "bytes": 1094
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/fields.json",
+   "action": "include",
+   "bytes": 54543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/questions.json",
+   "action": "include",
+   "bytes": 125363
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/topics.json",
+   "action": "include",
+   "bytes": 116461
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/topics_BI.json",
+   "action": "include",
+   "bytes": 34867
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/topics_EM.json",
+   "action": "include",
+   "bytes": 18600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/topics_EN.json",
+   "action": "include",
+   "bytes": 23901
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/topics_MA.json",
+   "action": "include",
+   "bytes": 34973
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/topics_PI.json",
+   "action": "include",
+   "bytes": 32040
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/topics_PS.json",
+   "action": "include",
+   "bytes": 19364
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/topics_RE.json",
+   "action": "include",
+   "bytes": 15259
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/topics_SE.json",
+   "action": "include",
+   "bytes": 26881
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/topics_TF.json",
+   "action": "include",
+   "bytes": 16525
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/taxonomy/version.json",
+   "action": "include",
+   "bytes": 510
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/trends/trend_register.json",
+   "action": "include",
+   "bytes": 517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.1/trends/trend_signals.json",
+   "action": "include",
+   "bytes": 16747
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/AUDIT_OVERLAY.json",
+   "action": "include",
+   "bytes": 308505
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/COMPATIBILITY.md",
+   "action": "include",
+   "bytes": 1682
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+   "action": "include_scrubbed",
+   "bytes": 19210
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/CORRECTION_HISTORY.jsonl",
+   "action": "include",
+   "bytes": 440197
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/MANIFEST_SELF_SHA256.txt",
+   "action": "include",
+   "bytes": 65
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/PHASE3_DATA_FREEZE_MANIFEST.json",
+   "action": "include",
+   "bytes": 26611
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/README.md",
+   "action": "include",
+   "bytes": 1441
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/RELEASE_MANIFEST.json",
+   "action": "include",
+   "bytes": 22526
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/STATUS_SEMANTICS.md",
+   "action": "include",
+   "bytes": 2586
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/VERSION.json",
+   "action": "include",
+   "bytes": 811
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/config/vocabularies.json",
+   "action": "include",
+   "bytes": 15371
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/derived/doi_status_summary.json",
+   "action": "include",
+   "bytes": 669
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/derived/evidence_links.json",
+   "action": "include",
+   "bytes": 957050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/derived/evidence_sources_parent.json",
+   "action": "include",
+   "bytes": 68600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/derived/faculty_identity.json",
+   "action": "include",
+   "bytes": 111709
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/derived/profile_metadata.json",
+   "action": "include_scrubbed",
+   "bytes": 130783
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/derived/profile_source_register.json",
+   "action": "include",
+   "bytes": 122650
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/derived/publication_authorship_summary.json",
+   "action": "include",
+   "bytes": 678
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/derived/publication_links.json",
+   "action": "include",
+   "bytes": 56946
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/derived/publications.json",
+   "action": "include",
+   "bytes": 462497
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/derived/research_profiles.json",
+   "action": "include",
+   "bytes": 329517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/derived/run_manifest.json",
+   "action": "include",
+   "bytes": 1798
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/faculty/cross_institution_comparison.json",
+   "action": "include",
+   "bytes": 22221
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/faculty/faculty.json",
+   "action": "include",
+   "bytes": 466053
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/faculty/faculty_field_links.json",
+   "action": "include",
+   "bytes": 236679
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/faculty/field_coverage.json",
+   "action": "include",
+   "bytes": 14060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/faculty/institution_coverage.json",
+   "action": "include",
+   "bytes": 351
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/faculty/mapping_summary.json",
+   "action": "include",
+   "bytes": 1055
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-BI-01.md",
+   "action": "include",
+   "bytes": 19915
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-BI-02.md",
+   "action": "include",
+   "bytes": 17354
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-BI-03.md",
+   "action": "include",
+   "bytes": 22068
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-BI-04.md",
+   "action": "include",
+   "bytes": 22102
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-BI-05.md",
+   "action": "include",
+   "bytes": 23109
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-BI-06.md",
+   "action": "include",
+   "bytes": 21034
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-BI-07.md",
+   "action": "include",
+   "bytes": 18889
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EM-01.md",
+   "action": "include",
+   "bytes": 16925
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EM-02.md",
+   "action": "include",
+   "bytes": 19377
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EM-03.md",
+   "action": "include",
+   "bytes": 14274
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EM-04.md",
+   "action": "include",
+   "bytes": 12541
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EM-05.md",
+   "action": "include",
+   "bytes": 12052
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EM-06.md",
+   "action": "include",
+   "bytes": 13381
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EN-01.md",
+   "action": "include",
+   "bytes": 14196
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EN-02.md",
+   "action": "include",
+   "bytes": 18451
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EN-03.md",
+   "action": "include",
+   "bytes": 15099
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EN-04.md",
+   "action": "include",
+   "bytes": 10405
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EN-05.md",
+   "action": "include",
+   "bytes": 11540
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EN-06.md",
+   "action": "include",
+   "bytes": 14792
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EN-07.md",
+   "action": "include",
+   "bytes": 15514
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EN-08.md",
+   "action": "include",
+   "bytes": 13273
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-EN-09.md",
+   "action": "include",
+   "bytes": 13125
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-MA-01.md",
+   "action": "include",
+   "bytes": 20931
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-MA-02.md",
+   "action": "include",
+   "bytes": 12612
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-MA-03.md",
+   "action": "include",
+   "bytes": 13411
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-MA-04.md",
+   "action": "include",
+   "bytes": 13202
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-MA-05.md",
+   "action": "include",
+   "bytes": 16563
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-MA-06.md",
+   "action": "include",
+   "bytes": 19244
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-MA-07.md",
+   "action": "include",
+   "bytes": 22111
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-MA-08.md",
+   "action": "include",
+   "bytes": 16971
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PI-01.md",
+   "action": "include",
+   "bytes": 18797
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PI-02.md",
+   "action": "include",
+   "bytes": 16584
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PI-03.md",
+   "action": "include",
+   "bytes": 21257
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PI-04.md",
+   "action": "include",
+   "bytes": 19546
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PI-05.md",
+   "action": "include",
+   "bytes": 18960
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PI-06.md",
+   "action": "include",
+   "bytes": 18754
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PI-07.md",
+   "action": "include",
+   "bytes": 20192
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PI-08.md",
+   "action": "include",
+   "bytes": 25005
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PS-01.md",
+   "action": "include",
+   "bytes": 18750
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PS-02.md",
+   "action": "include",
+   "bytes": 17543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PS-03.md",
+   "action": "include",
+   "bytes": 16695
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PS-04.md",
+   "action": "include",
+   "bytes": 15453
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PS-05.md",
+   "action": "include",
+   "bytes": 16661
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PS-06.md",
+   "action": "include",
+   "bytes": 17461
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-PS-07.md",
+   "action": "include",
+   "bytes": 18544
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-RE-01.md",
+   "action": "include",
+   "bytes": 16538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-RE-02.md",
+   "action": "include",
+   "bytes": 17008
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-RE-03.md",
+   "action": "include",
+   "bytes": 14466
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-RE-04.md",
+   "action": "include",
+   "bytes": 11597
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-RE-05.md",
+   "action": "include",
+   "bytes": 12564
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-RE-06.md",
+   "action": "include",
+   "bytes": 11173
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-RE-07.md",
+   "action": "include",
+   "bytes": 15663
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-SE-01.md",
+   "action": "include",
+   "bytes": 13038
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-SE-02.md",
+   "action": "include",
+   "bytes": 13033
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-SE-03.md",
+   "action": "include",
+   "bytes": 11094
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-SE-04.md",
+   "action": "include",
+   "bytes": 20004
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-SE-05.md",
+   "action": "include",
+   "bytes": 16736
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-SE-06.md",
+   "action": "include",
+   "bytes": 22050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-SE-07.md",
+   "action": "include",
+   "bytes": 18774
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-SE-08.md",
+   "action": "include",
+   "bytes": 20459
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-SE-09.md",
+   "action": "include",
+   "bytes": 23121
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-TF-01.md",
+   "action": "include",
+   "bytes": 17409
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-TF-02.md",
+   "action": "include",
+   "bytes": 15741
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-TF-03.md",
+   "action": "include",
+   "bytes": 17977
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-TF-04.md",
+   "action": "include",
+   "bytes": 17282
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-TF-05.md",
+   "action": "include",
+   "bytes": 19835
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/fields/FLD-TF-06.md",
+   "action": "include",
+   "bytes": 14894
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/publications/publication_links.json",
+   "action": "include",
+   "bytes": 57135
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/publications/publications.json",
+   "action": "include",
+   "bytes": 436874
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/claims.jsonl",
+   "action": "include",
+   "bytes": 490277
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/claims_BI.jsonl",
+   "action": "include",
+   "bytes": 77326
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/claims_EM.jsonl",
+   "action": "include",
+   "bytes": 33495
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/claims_EN.jsonl",
+   "action": "include",
+   "bytes": 51148
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/claims_MA.jsonl",
+   "action": "include",
+   "bytes": 59755
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/claims_PI.jsonl",
+   "action": "include",
+   "bytes": 72355
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/claims_PS.jsonl",
+   "action": "include",
+   "bytes": 48604
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/claims_RE.jsonl",
+   "action": "include",
+   "bytes": 47538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/claims_SE.jsonl",
+   "action": "include",
+   "bytes": 59840
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/claims_TF.jsonl",
+   "action": "include",
+   "bytes": 40216
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/relations.jsonl",
+   "action": "include",
+   "bytes": 107303
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/source_crosswalk.json",
+   "action": "include",
+   "bytes": 12060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/sources.json",
+   "action": "include",
+   "bytes": 410480
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/sources_BI.json",
+   "action": "include",
+   "bytes": 50935
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/sources_EM.json",
+   "action": "include",
+   "bytes": 29673
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/sources_EN.json",
+   "action": "include",
+   "bytes": 47025
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/sources_MA.json",
+   "action": "include",
+   "bytes": 43747
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/sources_PI.json",
+   "action": "include",
+   "bytes": 68001
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/sources_PS.json",
+   "action": "include",
+   "bytes": 45446
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/sources_RE.json",
+   "action": "include",
+   "bytes": 55278
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/sources_SE.json",
+   "action": "include",
+   "bytes": 44780
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/registry/sources_TF.json",
+   "action": "include",
+   "bytes": 25619
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/domains.json",
+   "action": "include",
+   "bytes": 1094
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/fields.json",
+   "action": "include",
+   "bytes": 54543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/questions.json",
+   "action": "include",
+   "bytes": 125363
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/topics.json",
+   "action": "include",
+   "bytes": 116461
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/topics_BI.json",
+   "action": "include",
+   "bytes": 34867
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/topics_EM.json",
+   "action": "include",
+   "bytes": 18600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/topics_EN.json",
+   "action": "include",
+   "bytes": 23901
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/topics_MA.json",
+   "action": "include",
+   "bytes": 34973
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/topics_PI.json",
+   "action": "include",
+   "bytes": 32040
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/topics_PS.json",
+   "action": "include",
+   "bytes": 19364
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/topics_RE.json",
+   "action": "include",
+   "bytes": 15259
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/topics_SE.json",
+   "action": "include",
+   "bytes": 26881
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/topics_TF.json",
+   "action": "include",
+   "bytes": 16525
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/taxonomy/version.json",
+   "action": "include",
+   "bytes": 510
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/trends/trend_register.json",
+   "action": "include",
+   "bytes": 517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.2/trends/trend_signals.json",
+   "action": "include",
+   "bytes": 17907
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/AUDIT_OVERLAY.json",
+   "action": "include",
+   "bytes": 308505
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/COMPATIBILITY.md",
+   "action": "include",
+   "bytes": 1682
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+   "action": "include_scrubbed",
+   "bytes": 19210
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/CORRECTION_HISTORY.jsonl",
+   "action": "include",
+   "bytes": 441307
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/MANIFEST_SELF_SHA256.txt",
+   "action": "include",
+   "bytes": 65
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/PHASE3_DATA_FREEZE_MANIFEST.json",
+   "action": "include",
+   "bytes": 26611
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/README.md",
+   "action": "include",
+   "bytes": 984
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/RELEASE_MANIFEST.json",
+   "action": "include",
+   "bytes": 22500
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/STATUS_SEMANTICS.md",
+   "action": "include",
+   "bytes": 2586
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/VERSION.json",
+   "action": "include",
+   "bytes": 801
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/config/vocabularies.json",
+   "action": "include",
+   "bytes": 15371
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/derived/doi_status_summary.json",
+   "action": "include",
+   "bytes": 669
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/derived/evidence_links.json",
+   "action": "include",
+   "bytes": 957050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/derived/evidence_sources_parent.json",
+   "action": "include",
+   "bytes": 68600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/derived/faculty_identity.json",
+   "action": "include",
+   "bytes": 111709
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/derived/profile_metadata.json",
+   "action": "include_scrubbed",
+   "bytes": 130783
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/derived/profile_source_register.json",
+   "action": "include",
+   "bytes": 122650
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/derived/publication_authorship_summary.json",
+   "action": "include",
+   "bytes": 678
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/derived/publication_links.json",
+   "action": "include",
+   "bytes": 56946
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/derived/publications.json",
+   "action": "include",
+   "bytes": 462497
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/derived/research_profiles.json",
+   "action": "include",
+   "bytes": 329517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/derived/run_manifest.json",
+   "action": "include",
+   "bytes": 1798
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/faculty/cross_institution_comparison.json",
+   "action": "include",
+   "bytes": 22221
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/faculty/faculty.json",
+   "action": "include",
+   "bytes": 466053
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/faculty/faculty_field_links.json",
+   "action": "include",
+   "bytes": 236679
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/faculty/field_coverage.json",
+   "action": "include",
+   "bytes": 14060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/faculty/institution_coverage.json",
+   "action": "include",
+   "bytes": 351
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/faculty/mapping_summary.json",
+   "action": "include",
+   "bytes": 1055
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-BI-01.md",
+   "action": "include",
+   "bytes": 19915
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-BI-02.md",
+   "action": "include",
+   "bytes": 17354
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-BI-03.md",
+   "action": "include",
+   "bytes": 22068
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-BI-04.md",
+   "action": "include",
+   "bytes": 22102
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-BI-05.md",
+   "action": "include",
+   "bytes": 23109
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-BI-06.md",
+   "action": "include",
+   "bytes": 21034
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-BI-07.md",
+   "action": "include",
+   "bytes": 18889
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EM-01.md",
+   "action": "include",
+   "bytes": 16925
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EM-02.md",
+   "action": "include",
+   "bytes": 19377
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EM-03.md",
+   "action": "include",
+   "bytes": 14274
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EM-04.md",
+   "action": "include",
+   "bytes": 12541
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EM-05.md",
+   "action": "include",
+   "bytes": 12052
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EM-06.md",
+   "action": "include",
+   "bytes": 13381
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EN-01.md",
+   "action": "include",
+   "bytes": 14196
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EN-02.md",
+   "action": "include",
+   "bytes": 18451
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EN-03.md",
+   "action": "include",
+   "bytes": 15099
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EN-04.md",
+   "action": "include",
+   "bytes": 10405
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EN-05.md",
+   "action": "include",
+   "bytes": 11540
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EN-06.md",
+   "action": "include",
+   "bytes": 14792
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EN-07.md",
+   "action": "include",
+   "bytes": 15514
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EN-08.md",
+   "action": "include",
+   "bytes": 13273
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-EN-09.md",
+   "action": "include",
+   "bytes": 13125
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-MA-01.md",
+   "action": "include",
+   "bytes": 20931
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-MA-02.md",
+   "action": "include",
+   "bytes": 12612
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-MA-03.md",
+   "action": "include",
+   "bytes": 13411
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-MA-04.md",
+   "action": "include",
+   "bytes": 13202
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-MA-05.md",
+   "action": "include",
+   "bytes": 16563
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-MA-06.md",
+   "action": "include",
+   "bytes": 19244
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-MA-07.md",
+   "action": "include",
+   "bytes": 22111
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-MA-08.md",
+   "action": "include",
+   "bytes": 16971
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PI-01.md",
+   "action": "include",
+   "bytes": 18797
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PI-02.md",
+   "action": "include",
+   "bytes": 16584
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PI-03.md",
+   "action": "include",
+   "bytes": 21257
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PI-04.md",
+   "action": "include",
+   "bytes": 19546
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PI-05.md",
+   "action": "include",
+   "bytes": 18960
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PI-06.md",
+   "action": "include",
+   "bytes": 18754
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PI-07.md",
+   "action": "include",
+   "bytes": 20192
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PI-08.md",
+   "action": "include",
+   "bytes": 25005
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PS-01.md",
+   "action": "include",
+   "bytes": 18750
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PS-02.md",
+   "action": "include",
+   "bytes": 17543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PS-03.md",
+   "action": "include",
+   "bytes": 16695
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PS-04.md",
+   "action": "include",
+   "bytes": 15453
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PS-05.md",
+   "action": "include",
+   "bytes": 16661
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PS-06.md",
+   "action": "include",
+   "bytes": 17461
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-PS-07.md",
+   "action": "include",
+   "bytes": 18544
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-RE-01.md",
+   "action": "include",
+   "bytes": 16538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-RE-02.md",
+   "action": "include",
+   "bytes": 17008
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-RE-03.md",
+   "action": "include",
+   "bytes": 14466
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-RE-04.md",
+   "action": "include",
+   "bytes": 11597
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-RE-05.md",
+   "action": "include",
+   "bytes": 12564
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-RE-06.md",
+   "action": "include",
+   "bytes": 11173
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-RE-07.md",
+   "action": "include",
+   "bytes": 15663
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-SE-01.md",
+   "action": "include",
+   "bytes": 13038
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-SE-02.md",
+   "action": "include",
+   "bytes": 13033
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-SE-03.md",
+   "action": "include",
+   "bytes": 11094
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-SE-04.md",
+   "action": "include",
+   "bytes": 20004
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-SE-05.md",
+   "action": "include",
+   "bytes": 16736
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-SE-06.md",
+   "action": "include",
+   "bytes": 22050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-SE-07.md",
+   "action": "include",
+   "bytes": 18774
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-SE-08.md",
+   "action": "include",
+   "bytes": 20459
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-SE-09.md",
+   "action": "include",
+   "bytes": 23121
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-TF-01.md",
+   "action": "include",
+   "bytes": 17409
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-TF-02.md",
+   "action": "include",
+   "bytes": 15741
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-TF-03.md",
+   "action": "include",
+   "bytes": 17977
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-TF-04.md",
+   "action": "include",
+   "bytes": 17282
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-TF-05.md",
+   "action": "include",
+   "bytes": 19835
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/fields/FLD-TF-06.md",
+   "action": "include",
+   "bytes": 14894
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/publications/publication_links.json",
+   "action": "include",
+   "bytes": 57135
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/publications/publications.json",
+   "action": "include",
+   "bytes": 436874
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/claims.jsonl",
+   "action": "include",
+   "bytes": 490277
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/claims_BI.jsonl",
+   "action": "include",
+   "bytes": 77326
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/claims_EM.jsonl",
+   "action": "include",
+   "bytes": 33495
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/claims_EN.jsonl",
+   "action": "include",
+   "bytes": 51148
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/claims_MA.jsonl",
+   "action": "include",
+   "bytes": 59755
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/claims_PI.jsonl",
+   "action": "include",
+   "bytes": 72355
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/claims_PS.jsonl",
+   "action": "include",
+   "bytes": 48604
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/claims_RE.jsonl",
+   "action": "include",
+   "bytes": 47538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/claims_SE.jsonl",
+   "action": "include",
+   "bytes": 59840
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/claims_TF.jsonl",
+   "action": "include",
+   "bytes": 40216
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/relations.jsonl",
+   "action": "include",
+   "bytes": 107303
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/source_crosswalk.json",
+   "action": "include",
+   "bytes": 12060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/sources.json",
+   "action": "include",
+   "bytes": 410480
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/sources_BI.json",
+   "action": "include",
+   "bytes": 50935
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/sources_EM.json",
+   "action": "include",
+   "bytes": 29673
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/sources_EN.json",
+   "action": "include",
+   "bytes": 47025
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/sources_MA.json",
+   "action": "include",
+   "bytes": 43747
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/sources_PI.json",
+   "action": "include",
+   "bytes": 68001
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/sources_PS.json",
+   "action": "include",
+   "bytes": 45446
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/sources_RE.json",
+   "action": "include",
+   "bytes": 55278
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/sources_SE.json",
+   "action": "include",
+   "bytes": 44780
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/registry/sources_TF.json",
+   "action": "include",
+   "bytes": 25619
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/domains.json",
+   "action": "include",
+   "bytes": 1094
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/fields.json",
+   "action": "include",
+   "bytes": 54543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/questions.json",
+   "action": "include",
+   "bytes": 121049
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/topics.json",
+   "action": "include",
+   "bytes": 112621
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/topics_BI.json",
+   "action": "include",
+   "bytes": 34867
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/topics_EM.json",
+   "action": "include",
+   "bytes": 18600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/topics_EN.json",
+   "action": "include",
+   "bytes": 23901
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/topics_MA.json",
+   "action": "include",
+   "bytes": 34973
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/topics_PI.json",
+   "action": "include",
+   "bytes": 32040
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/topics_PS.json",
+   "action": "include",
+   "bytes": 19364
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/topics_RE.json",
+   "action": "include",
+   "bytes": 15259
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/topics_SE.json",
+   "action": "include",
+   "bytes": 26881
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/topics_TF.json",
+   "action": "include",
+   "bytes": 16525
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/taxonomy/version.json",
+   "action": "include",
+   "bytes": 510
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/trends/trend_register.json",
+   "action": "include",
+   "bytes": 517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.3/trends/trend_signals.json",
+   "action": "include",
+   "bytes": 17907
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/AUDIT_OVERLAY.json",
+   "action": "include",
+   "bytes": 302684
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/COMPATIBILITY.md",
+   "action": "include",
+   "bytes": 1921
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+   "action": "include_scrubbed",
+   "bytes": 19210
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/CORRECTION_HISTORY.jsonl",
+   "action": "include",
+   "bytes": 443902
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/MANIFEST_SELF_SHA256.txt",
+   "action": "include",
+   "bytes": 65
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/PHASE3_DATA_FREEZE_MANIFEST.json",
+   "action": "include",
+   "bytes": 26611
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/README.md",
+   "action": "include",
+   "bytes": 2333
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/RELEASE_MANIFEST.json",
+   "action": "include",
+   "bytes": 22504
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/STATUS_SEMANTICS.md",
+   "action": "include",
+   "bytes": 2586
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/VERSION.json",
+   "action": "include",
+   "bytes": 1352
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/config/vocabularies.json",
+   "action": "include",
+   "bytes": 15371
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/derived/doi_status_summary.json",
+   "action": "include",
+   "bytes": 669
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/derived/evidence_links.json",
+   "action": "include",
+   "bytes": 957050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/derived/evidence_sources_parent.json",
+   "action": "include",
+   "bytes": 68600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/derived/faculty_identity.json",
+   "action": "include",
+   "bytes": 111709
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/derived/profile_metadata.json",
+   "action": "include_scrubbed",
+   "bytes": 130783
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/derived/profile_source_register.json",
+   "action": "include",
+   "bytes": 122650
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/derived/publication_authorship_summary.json",
+   "action": "include",
+   "bytes": 678
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/derived/publication_links.json",
+   "action": "include",
+   "bytes": 56946
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/derived/publications.json",
+   "action": "include",
+   "bytes": 462497
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/derived/research_profiles.json",
+   "action": "include",
+   "bytes": 329517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/derived/run_manifest.json",
+   "action": "include",
+   "bytes": 1798
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/faculty/cross_institution_comparison.json",
+   "action": "include",
+   "bytes": 22221
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/faculty/faculty.json",
+   "action": "include",
+   "bytes": 466053
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/faculty/faculty_field_links.json",
+   "action": "include",
+   "bytes": 236679
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/faculty/field_coverage.json",
+   "action": "include",
+   "bytes": 14060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/faculty/institution_coverage.json",
+   "action": "include",
+   "bytes": 351
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/faculty/mapping_summary.json",
+   "action": "include",
+   "bytes": 1055
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-BI-01.md",
+   "action": "include",
+   "bytes": 19915
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-BI-02.md",
+   "action": "include",
+   "bytes": 17354
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-BI-03.md",
+   "action": "include",
+   "bytes": 22068
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-BI-04.md",
+   "action": "include",
+   "bytes": 22212
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-BI-05.md",
+   "action": "include",
+   "bytes": 23170
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-BI-06.md",
+   "action": "include",
+   "bytes": 21141
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-BI-07.md",
+   "action": "include",
+   "bytes": 18889
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EM-01.md",
+   "action": "include",
+   "bytes": 16925
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EM-02.md",
+   "action": "include",
+   "bytes": 19377
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EM-03.md",
+   "action": "include",
+   "bytes": 14274
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EM-04.md",
+   "action": "include",
+   "bytes": 12541
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EM-05.md",
+   "action": "include",
+   "bytes": 12052
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EM-06.md",
+   "action": "include",
+   "bytes": 13381
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EN-01.md",
+   "action": "include",
+   "bytes": 14197
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EN-02.md",
+   "action": "include",
+   "bytes": 18451
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EN-03.md",
+   "action": "include",
+   "bytes": 15100
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EN-04.md",
+   "action": "include",
+   "bytes": 10370
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EN-05.md",
+   "action": "include",
+   "bytes": 11540
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EN-06.md",
+   "action": "include",
+   "bytes": 14792
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EN-07.md",
+   "action": "include",
+   "bytes": 15514
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EN-08.md",
+   "action": "include",
+   "bytes": 13273
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-EN-09.md",
+   "action": "include",
+   "bytes": 13126
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-MA-01.md",
+   "action": "include",
+   "bytes": 20931
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-MA-02.md",
+   "action": "include",
+   "bytes": 12612
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-MA-03.md",
+   "action": "include",
+   "bytes": 13411
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-MA-04.md",
+   "action": "include",
+   "bytes": 13202
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-MA-05.md",
+   "action": "include",
+   "bytes": 16563
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-MA-06.md",
+   "action": "include",
+   "bytes": 19244
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-MA-07.md",
+   "action": "include",
+   "bytes": 22145
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-MA-08.md",
+   "action": "include",
+   "bytes": 16971
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PI-01.md",
+   "action": "include",
+   "bytes": 18797
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PI-02.md",
+   "action": "include",
+   "bytes": 16584
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PI-03.md",
+   "action": "include",
+   "bytes": 21445
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PI-04.md",
+   "action": "include",
+   "bytes": 19570
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PI-05.md",
+   "action": "include",
+   "bytes": 18960
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PI-06.md",
+   "action": "include",
+   "bytes": 18754
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PI-07.md",
+   "action": "include",
+   "bytes": 20192
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PI-08.md",
+   "action": "include",
+   "bytes": 25005
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PS-01.md",
+   "action": "include",
+   "bytes": 18750
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PS-02.md",
+   "action": "include",
+   "bytes": 17543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PS-03.md",
+   "action": "include",
+   "bytes": 16695
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PS-04.md",
+   "action": "include",
+   "bytes": 15453
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PS-05.md",
+   "action": "include",
+   "bytes": 16843
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PS-06.md",
+   "action": "include",
+   "bytes": 17461
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-PS-07.md",
+   "action": "include",
+   "bytes": 18574
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-RE-01.md",
+   "action": "include",
+   "bytes": 16538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-RE-02.md",
+   "action": "include",
+   "bytes": 17008
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-RE-03.md",
+   "action": "include",
+   "bytes": 14466
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-RE-04.md",
+   "action": "include",
+   "bytes": 11597
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-RE-05.md",
+   "action": "include",
+   "bytes": 12564
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-RE-06.md",
+   "action": "include",
+   "bytes": 11173
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-RE-07.md",
+   "action": "include",
+   "bytes": 15663
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-SE-01.md",
+   "action": "include",
+   "bytes": 13038
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-SE-02.md",
+   "action": "include",
+   "bytes": 13033
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-SE-03.md",
+   "action": "include",
+   "bytes": 11095
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-SE-04.md",
+   "action": "include",
+   "bytes": 20004
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-SE-05.md",
+   "action": "include",
+   "bytes": 16736
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-SE-06.md",
+   "action": "include",
+   "bytes": 22050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-SE-07.md",
+   "action": "include",
+   "bytes": 18774
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-SE-08.md",
+   "action": "include",
+   "bytes": 20459
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-SE-09.md",
+   "action": "include",
+   "bytes": 23121
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-TF-01.md",
+   "action": "include",
+   "bytes": 17409
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-TF-02.md",
+   "action": "include",
+   "bytes": 15741
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-TF-03.md",
+   "action": "include",
+   "bytes": 17977
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-TF-04.md",
+   "action": "include",
+   "bytes": 17282
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-TF-05.md",
+   "action": "include",
+   "bytes": 19835
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/fields/FLD-TF-06.md",
+   "action": "include",
+   "bytes": 14884
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/publications/publication_links.json",
+   "action": "include",
+   "bytes": 57135
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/publications/publications.json",
+   "action": "include",
+   "bytes": 436874
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/claims.jsonl",
+   "action": "include",
+   "bytes": 490277
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/claims_BI.jsonl",
+   "action": "include",
+   "bytes": 77326
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/claims_EM.jsonl",
+   "action": "include",
+   "bytes": 33495
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/claims_EN.jsonl",
+   "action": "include",
+   "bytes": 51148
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/claims_MA.jsonl",
+   "action": "include",
+   "bytes": 59755
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/claims_PI.jsonl",
+   "action": "include",
+   "bytes": 72355
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/claims_PS.jsonl",
+   "action": "include",
+   "bytes": 48604
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/claims_RE.jsonl",
+   "action": "include",
+   "bytes": 47538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/claims_SE.jsonl",
+   "action": "include",
+   "bytes": 59840
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/claims_TF.jsonl",
+   "action": "include",
+   "bytes": 40216
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/relations.jsonl",
+   "action": "include",
+   "bytes": 107303
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/source_crosswalk.json",
+   "action": "include",
+   "bytes": 12060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/sources.json",
+   "action": "include",
+   "bytes": 410480
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/sources_BI.json",
+   "action": "include",
+   "bytes": 50935
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/sources_EM.json",
+   "action": "include",
+   "bytes": 29673
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/sources_EN.json",
+   "action": "include",
+   "bytes": 47025
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/sources_MA.json",
+   "action": "include",
+   "bytes": 43747
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/sources_PI.json",
+   "action": "include",
+   "bytes": 68001
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/sources_PS.json",
+   "action": "include",
+   "bytes": 45446
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/sources_RE.json",
+   "action": "include",
+   "bytes": 55278
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/sources_SE.json",
+   "action": "include",
+   "bytes": 44780
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/registry/sources_TF.json",
+   "action": "include",
+   "bytes": 25619
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/domains.json",
+   "action": "include",
+   "bytes": 1094
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/fields.json",
+   "action": "include",
+   "bytes": 54543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/questions.json",
+   "action": "include",
+   "bytes": 121049
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/topics.json",
+   "action": "include",
+   "bytes": 112621
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/topics_BI.json",
+   "action": "include",
+   "bytes": 34755
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/topics_EM.json",
+   "action": "include",
+   "bytes": 18600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/topics_EN.json",
+   "action": "include",
+   "bytes": 23901
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/topics_MA.json",
+   "action": "include",
+   "bytes": 37429
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/topics_PI.json",
+   "action": "include",
+   "bytes": 30985
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/topics_PS.json",
+   "action": "include",
+   "bytes": 19364
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/topics_RE.json",
+   "action": "include",
+   "bytes": 18283
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/topics_SE.json",
+   "action": "include",
+   "bytes": 26881
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/topics_TF.json",
+   "action": "include",
+   "bytes": 16525
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/taxonomy/version.json",
+   "action": "include",
+   "bytes": 510
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/trends/trend_register.json",
+   "action": "include",
+   "bytes": 517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.4/trends/trend_signals.json",
+   "action": "include",
+   "bytes": 17907
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/AUDIT_OVERLAY.json",
+   "action": "include",
+   "bytes": 302684
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/COMPATIBILITY.md",
+   "action": "include",
+   "bytes": 2182
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+   "action": "include_scrubbed",
+   "bytes": 19210
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/CORRECTION_HISTORY.jsonl",
+   "action": "include",
+   "bytes": 446446
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/MANIFEST_SELF_SHA256.txt",
+   "action": "include",
+   "bytes": 65
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/PHASE3_DATA_FREEZE_MANIFEST.json",
+   "action": "include",
+   "bytes": 26611
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/README.md",
+   "action": "include",
+   "bytes": 3276
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/RELEASE_MANIFEST.json",
+   "action": "include",
+   "bytes": 22509
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/STATUS_SEMANTICS.md",
+   "action": "include",
+   "bytes": 2586
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/VERSION.json",
+   "action": "include",
+   "bytes": 1832
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/config/vocabularies.json",
+   "action": "include",
+   "bytes": 15371
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/derived/doi_status_summary.json",
+   "action": "include",
+   "bytes": 669
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/derived/evidence_links.json",
+   "action": "include",
+   "bytes": 957050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/derived/evidence_sources_parent.json",
+   "action": "include",
+   "bytes": 68600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/derived/faculty_identity.json",
+   "action": "include",
+   "bytes": 111709
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/derived/profile_metadata.json",
+   "action": "include_scrubbed",
+   "bytes": 130783
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/derived/profile_source_register.json",
+   "action": "include",
+   "bytes": 122650
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/derived/publication_authorship_summary.json",
+   "action": "include",
+   "bytes": 678
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/derived/publication_links.json",
+   "action": "include",
+   "bytes": 56946
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/derived/publications.json",
+   "action": "include",
+   "bytes": 462497
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/derived/research_profiles.json",
+   "action": "include",
+   "bytes": 329517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/derived/run_manifest.json",
+   "action": "include",
+   "bytes": 1798
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/faculty/cross_institution_comparison.json",
+   "action": "include",
+   "bytes": 22221
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/faculty/faculty.json",
+   "action": "include",
+   "bytes": 466053
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/faculty/faculty_field_links.json",
+   "action": "include",
+   "bytes": 236679
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/faculty/field_coverage.json",
+   "action": "include",
+   "bytes": 14060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/faculty/institution_coverage.json",
+   "action": "include",
+   "bytes": 351
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/faculty/mapping_summary.json",
+   "action": "include",
+   "bytes": 1055
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-BI-01.md",
+   "action": "include",
+   "bytes": 19915
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-BI-02.md",
+   "action": "include",
+   "bytes": 17354
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-BI-03.md",
+   "action": "include",
+   "bytes": 22068
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-BI-04.md",
+   "action": "include",
+   "bytes": 22212
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-BI-05.md",
+   "action": "include",
+   "bytes": 23170
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-BI-06.md",
+   "action": "include",
+   "bytes": 21141
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-BI-07.md",
+   "action": "include",
+   "bytes": 18889
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EM-01.md",
+   "action": "include",
+   "bytes": 16925
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EM-02.md",
+   "action": "include",
+   "bytes": 19377
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EM-03.md",
+   "action": "include",
+   "bytes": 14274
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EM-04.md",
+   "action": "include",
+   "bytes": 12541
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EM-05.md",
+   "action": "include",
+   "bytes": 12052
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EM-06.md",
+   "action": "include",
+   "bytes": 13381
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EN-01.md",
+   "action": "include",
+   "bytes": 14197
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EN-02.md",
+   "action": "include",
+   "bytes": 18451
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EN-03.md",
+   "action": "include",
+   "bytes": 15100
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EN-04.md",
+   "action": "include",
+   "bytes": 10370
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EN-05.md",
+   "action": "include",
+   "bytes": 11540
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EN-06.md",
+   "action": "include",
+   "bytes": 14792
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EN-07.md",
+   "action": "include",
+   "bytes": 15514
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EN-08.md",
+   "action": "include",
+   "bytes": 13273
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-EN-09.md",
+   "action": "include",
+   "bytes": 13126
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-MA-01.md",
+   "action": "include",
+   "bytes": 20931
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-MA-02.md",
+   "action": "include",
+   "bytes": 12612
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-MA-03.md",
+   "action": "include",
+   "bytes": 13411
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-MA-04.md",
+   "action": "include",
+   "bytes": 13202
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-MA-05.md",
+   "action": "include",
+   "bytes": 16563
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-MA-06.md",
+   "action": "include",
+   "bytes": 19244
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-MA-07.md",
+   "action": "include",
+   "bytes": 22145
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-MA-08.md",
+   "action": "include",
+   "bytes": 16971
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PI-01.md",
+   "action": "include",
+   "bytes": 18797
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PI-02.md",
+   "action": "include",
+   "bytes": 16584
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PI-03.md",
+   "action": "include",
+   "bytes": 21445
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PI-04.md",
+   "action": "include",
+   "bytes": 19570
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PI-05.md",
+   "action": "include",
+   "bytes": 18960
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PI-06.md",
+   "action": "include",
+   "bytes": 18754
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PI-07.md",
+   "action": "include",
+   "bytes": 20192
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PI-08.md",
+   "action": "include",
+   "bytes": 25005
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PS-01.md",
+   "action": "include",
+   "bytes": 18750
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PS-02.md",
+   "action": "include",
+   "bytes": 17543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PS-03.md",
+   "action": "include",
+   "bytes": 16695
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PS-04.md",
+   "action": "include",
+   "bytes": 15453
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PS-05.md",
+   "action": "include",
+   "bytes": 16843
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PS-06.md",
+   "action": "include",
+   "bytes": 17461
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-PS-07.md",
+   "action": "include",
+   "bytes": 18574
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-RE-01.md",
+   "action": "include",
+   "bytes": 16538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-RE-02.md",
+   "action": "include",
+   "bytes": 17008
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-RE-03.md",
+   "action": "include",
+   "bytes": 14466
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-RE-04.md",
+   "action": "include",
+   "bytes": 11597
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-RE-05.md",
+   "action": "include",
+   "bytes": 12564
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-RE-06.md",
+   "action": "include",
+   "bytes": 11173
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-RE-07.md",
+   "action": "include",
+   "bytes": 15663
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-SE-01.md",
+   "action": "include",
+   "bytes": 13038
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-SE-02.md",
+   "action": "include",
+   "bytes": 13033
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-SE-03.md",
+   "action": "include",
+   "bytes": 11095
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-SE-04.md",
+   "action": "include",
+   "bytes": 20004
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-SE-05.md",
+   "action": "include",
+   "bytes": 16736
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-SE-06.md",
+   "action": "include",
+   "bytes": 22050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-SE-07.md",
+   "action": "include",
+   "bytes": 18774
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-SE-08.md",
+   "action": "include",
+   "bytes": 20459
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-SE-09.md",
+   "action": "include",
+   "bytes": 23121
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-TF-01.md",
+   "action": "include",
+   "bytes": 17409
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-TF-02.md",
+   "action": "include",
+   "bytes": 15741
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-TF-03.md",
+   "action": "include",
+   "bytes": 17977
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-TF-04.md",
+   "action": "include",
+   "bytes": 17282
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-TF-05.md",
+   "action": "include",
+   "bytes": 19835
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/fields/FLD-TF-06.md",
+   "action": "include",
+   "bytes": 14884
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/publications/publication_links.json",
+   "action": "include",
+   "bytes": 57135
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/publications/publications.json",
+   "action": "include",
+   "bytes": 436874
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/claims.jsonl",
+   "action": "include",
+   "bytes": 490277
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/claims_BI.jsonl",
+   "action": "include",
+   "bytes": 77326
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/claims_EM.jsonl",
+   "action": "include",
+   "bytes": 33495
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/claims_EN.jsonl",
+   "action": "include",
+   "bytes": 51148
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/claims_MA.jsonl",
+   "action": "include",
+   "bytes": 59755
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/claims_PI.jsonl",
+   "action": "include",
+   "bytes": 72355
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/claims_PS.jsonl",
+   "action": "include",
+   "bytes": 48604
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/claims_RE.jsonl",
+   "action": "include",
+   "bytes": 47538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/claims_SE.jsonl",
+   "action": "include",
+   "bytes": 59840
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/claims_TF.jsonl",
+   "action": "include",
+   "bytes": 40216
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/relations.jsonl",
+   "action": "include",
+   "bytes": 107303
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/source_crosswalk.json",
+   "action": "include",
+   "bytes": 12060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/sources.json",
+   "action": "include",
+   "bytes": 410480
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/sources_BI.json",
+   "action": "include",
+   "bytes": 50935
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/sources_EM.json",
+   "action": "include",
+   "bytes": 29673
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/sources_EN.json",
+   "action": "include",
+   "bytes": 47025
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/sources_MA.json",
+   "action": "include",
+   "bytes": 43747
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/sources_PI.json",
+   "action": "include",
+   "bytes": 68001
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/sources_PS.json",
+   "action": "include",
+   "bytes": 45446
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/sources_RE.json",
+   "action": "include",
+   "bytes": 55278
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/sources_SE.json",
+   "action": "include",
+   "bytes": 44780
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/registry/sources_TF.json",
+   "action": "include",
+   "bytes": 25619
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/domains.json",
+   "action": "include",
+   "bytes": 1094
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/fields.json",
+   "action": "include",
+   "bytes": 54543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/questions.json",
+   "action": "include",
+   "bytes": 125363
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/topics.json",
+   "action": "include",
+   "bytes": 116461
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/topics_BI.json",
+   "action": "include",
+   "bytes": 36075
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/topics_EM.json",
+   "action": "include",
+   "bytes": 18600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/topics_EN.json",
+   "action": "include",
+   "bytes": 23901
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/topics_MA.json",
+   "action": "include",
+   "bytes": 38983
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/topics_PI.json",
+   "action": "include",
+   "bytes": 32040
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/topics_PS.json",
+   "action": "include",
+   "bytes": 19364
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/topics_RE.json",
+   "action": "include",
+   "bytes": 18886
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/topics_SE.json",
+   "action": "include",
+   "bytes": 26881
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/topics_TF.json",
+   "action": "include",
+   "bytes": 16525
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/taxonomy/version.json",
+   "action": "include",
+   "bytes": 510
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/trends/trend_register.json",
+   "action": "include",
+   "bytes": 517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.5/trends/trend_signals.json",
+   "action": "include",
+   "bytes": 17907
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/AUDIT_OVERLAY.json",
+   "action": "include",
+   "bytes": 302684
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/COMPATIBILITY.md",
+   "action": "include",
+   "bytes": 2182
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+   "action": "include_scrubbed",
+   "bytes": 19210
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/CORRECTION_HISTORY.jsonl",
+   "action": "include",
+   "bytes": 448955
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/MANIFEST_SELF_SHA256.txt",
+   "action": "include",
+   "bytes": 65
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/PHASE3_DATA_FREEZE_MANIFEST.json",
+   "action": "include",
+   "bytes": 26611
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/README.md",
+   "action": "include",
+   "bytes": 2130
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/RELEASE_MANIFEST.json",
+   "action": "include",
+   "bytes": 22544
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/STATUS_SEMANTICS.md",
+   "action": "include",
+   "bytes": 2586
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/VERSION.json",
+   "action": "include",
+   "bytes": 1009
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/config/vocabularies.json",
+   "action": "include",
+   "bytes": 15371
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/derived/doi_status_summary.json",
+   "action": "include",
+   "bytes": 669
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/derived/evidence_links.json",
+   "action": "include",
+   "bytes": 957050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/derived/evidence_sources_parent.json",
+   "action": "include",
+   "bytes": 68600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/derived/faculty_identity.json",
+   "action": "include",
+   "bytes": 111709
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/derived/profile_metadata.json",
+   "action": "include_scrubbed",
+   "bytes": 130783
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/derived/profile_source_register.json",
+   "action": "include",
+   "bytes": 122650
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/derived/publication_authorship_summary.json",
+   "action": "include",
+   "bytes": 678
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/derived/publication_links.json",
+   "action": "include",
+   "bytes": 56946
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/derived/publications.json",
+   "action": "include",
+   "bytes": 462497
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/derived/research_profiles.json",
+   "action": "include",
+   "bytes": 329517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/derived/run_manifest.json",
+   "action": "include",
+   "bytes": 1798
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/faculty/cross_institution_comparison.json",
+   "action": "include",
+   "bytes": 22221
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/faculty/faculty.json",
+   "action": "include",
+   "bytes": 466053
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/faculty/faculty_field_links.json",
+   "action": "include",
+   "bytes": 236679
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/faculty/field_coverage.json",
+   "action": "include",
+   "bytes": 14060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/faculty/institution_coverage.json",
+   "action": "include",
+   "bytes": 351
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/faculty/mapping_summary.json",
+   "action": "include",
+   "bytes": 1057
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-BI-01.md",
+   "action": "include",
+   "bytes": 19915
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-BI-02.md",
+   "action": "include",
+   "bytes": 17354
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-BI-03.md",
+   "action": "include",
+   "bytes": 22068
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-BI-04.md",
+   "action": "include",
+   "bytes": 22212
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-BI-05.md",
+   "action": "include",
+   "bytes": 23170
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-BI-06.md",
+   "action": "include",
+   "bytes": 21141
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-BI-07.md",
+   "action": "include",
+   "bytes": 18889
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EM-01.md",
+   "action": "include",
+   "bytes": 16925
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EM-02.md",
+   "action": "include",
+   "bytes": 19377
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EM-03.md",
+   "action": "include",
+   "bytes": 14274
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EM-04.md",
+   "action": "include",
+   "bytes": 12541
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EM-05.md",
+   "action": "include",
+   "bytes": 12052
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EM-06.md",
+   "action": "include",
+   "bytes": 13381
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EN-01.md",
+   "action": "include",
+   "bytes": 14197
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EN-02.md",
+   "action": "include",
+   "bytes": 18451
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EN-03.md",
+   "action": "include",
+   "bytes": 15100
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EN-04.md",
+   "action": "include",
+   "bytes": 10370
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EN-05.md",
+   "action": "include",
+   "bytes": 11540
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EN-06.md",
+   "action": "include",
+   "bytes": 14792
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EN-07.md",
+   "action": "include",
+   "bytes": 15514
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EN-08.md",
+   "action": "include",
+   "bytes": 13273
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-EN-09.md",
+   "action": "include",
+   "bytes": 13126
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-MA-01.md",
+   "action": "include",
+   "bytes": 20931
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-MA-02.md",
+   "action": "include",
+   "bytes": 12612
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-MA-03.md",
+   "action": "include",
+   "bytes": 13411
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-MA-04.md",
+   "action": "include",
+   "bytes": 13202
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-MA-05.md",
+   "action": "include",
+   "bytes": 16563
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-MA-06.md",
+   "action": "include",
+   "bytes": 19244
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-MA-07.md",
+   "action": "include",
+   "bytes": 22145
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-MA-08.md",
+   "action": "include",
+   "bytes": 16971
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PI-01.md",
+   "action": "include",
+   "bytes": 18797
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PI-02.md",
+   "action": "include",
+   "bytes": 16584
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PI-03.md",
+   "action": "include",
+   "bytes": 21445
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PI-04.md",
+   "action": "include",
+   "bytes": 19570
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PI-05.md",
+   "action": "include",
+   "bytes": 18960
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PI-06.md",
+   "action": "include",
+   "bytes": 18754
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PI-07.md",
+   "action": "include",
+   "bytes": 20192
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PI-08.md",
+   "action": "include",
+   "bytes": 25005
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PS-01.md",
+   "action": "include",
+   "bytes": 18750
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PS-02.md",
+   "action": "include",
+   "bytes": 17543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PS-03.md",
+   "action": "include",
+   "bytes": 16695
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PS-04.md",
+   "action": "include",
+   "bytes": 15453
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PS-05.md",
+   "action": "include",
+   "bytes": 16843
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PS-06.md",
+   "action": "include",
+   "bytes": 17461
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-PS-07.md",
+   "action": "include",
+   "bytes": 18574
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-RE-01.md",
+   "action": "include",
+   "bytes": 16538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-RE-02.md",
+   "action": "include",
+   "bytes": 17008
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-RE-03.md",
+   "action": "include",
+   "bytes": 14466
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-RE-04.md",
+   "action": "include",
+   "bytes": 11597
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-RE-05.md",
+   "action": "include",
+   "bytes": 12564
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-RE-06.md",
+   "action": "include",
+   "bytes": 11173
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-RE-07.md",
+   "action": "include",
+   "bytes": 15663
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-SE-01.md",
+   "action": "include",
+   "bytes": 13038
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-SE-02.md",
+   "action": "include",
+   "bytes": 13033
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-SE-03.md",
+   "action": "include",
+   "bytes": 11095
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-SE-04.md",
+   "action": "include",
+   "bytes": 20004
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-SE-05.md",
+   "action": "include",
+   "bytes": 16736
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-SE-06.md",
+   "action": "include",
+   "bytes": 22050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-SE-07.md",
+   "action": "include",
+   "bytes": 18774
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-SE-08.md",
+   "action": "include",
+   "bytes": 20459
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-SE-09.md",
+   "action": "include",
+   "bytes": 23121
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-TF-01.md",
+   "action": "include",
+   "bytes": 17409
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-TF-02.md",
+   "action": "include",
+   "bytes": 15741
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-TF-03.md",
+   "action": "include",
+   "bytes": 17977
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-TF-04.md",
+   "action": "include",
+   "bytes": 17282
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-TF-05.md",
+   "action": "include",
+   "bytes": 19835
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/fields/FLD-TF-06.md",
+   "action": "include",
+   "bytes": 14884
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/publications/publication_links.json",
+   "action": "include",
+   "bytes": 57135
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/publications/publications.json",
+   "action": "include",
+   "bytes": 436874
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/claims.jsonl",
+   "action": "include",
+   "bytes": 489388
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/claims_BI.jsonl",
+   "action": "include",
+   "bytes": 77237
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/claims_EM.jsonl",
+   "action": "include",
+   "bytes": 33495
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/claims_EN.jsonl",
+   "action": "include",
+   "bytes": 51148
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/claims_MA.jsonl",
+   "action": "include",
+   "bytes": 59755
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/claims_PI.jsonl",
+   "action": "include",
+   "bytes": 72355
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/claims_PS.jsonl",
+   "action": "include",
+   "bytes": 48604
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/claims_RE.jsonl",
+   "action": "include",
+   "bytes": 47538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/claims_SE.jsonl",
+   "action": "include",
+   "bytes": 59840
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/claims_TF.jsonl",
+   "action": "include",
+   "bytes": 40216
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/relations.jsonl",
+   "action": "include",
+   "bytes": 107303
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/source_crosswalk.json",
+   "action": "include",
+   "bytes": 12060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/sources.json",
+   "action": "include",
+   "bytes": 410480
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/sources_BI.json",
+   "action": "include",
+   "bytes": 50935
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/sources_EM.json",
+   "action": "include",
+   "bytes": 29673
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/sources_EN.json",
+   "action": "include",
+   "bytes": 47025
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/sources_MA.json",
+   "action": "include",
+   "bytes": 43747
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/sources_PI.json",
+   "action": "include",
+   "bytes": 68001
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/sources_PS.json",
+   "action": "include",
+   "bytes": 45446
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/sources_RE.json",
+   "action": "include",
+   "bytes": 55278
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/sources_SE.json",
+   "action": "include",
+   "bytes": 44780
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/registry/sources_TF.json",
+   "action": "include",
+   "bytes": 25619
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/domains.json",
+   "action": "include",
+   "bytes": 1094
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/fields.json",
+   "action": "include",
+   "bytes": 54543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/questions.json",
+   "action": "include",
+   "bytes": 125363
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/topics.json",
+   "action": "include",
+   "bytes": 116461
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/topics_BI.json",
+   "action": "include",
+   "bytes": 36075
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/topics_EM.json",
+   "action": "include",
+   "bytes": 18600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/topics_EN.json",
+   "action": "include",
+   "bytes": 23901
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/topics_MA.json",
+   "action": "include",
+   "bytes": 38983
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/topics_PI.json",
+   "action": "include",
+   "bytes": 32040
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/topics_PS.json",
+   "action": "include",
+   "bytes": 19364
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/topics_RE.json",
+   "action": "include",
+   "bytes": 18886
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/topics_SE.json",
+   "action": "include",
+   "bytes": 26881
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/topics_TF.json",
+   "action": "include",
+   "bytes": 16525
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/taxonomy/version.json",
+   "action": "include",
+   "bytes": 510
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/trends/trend_register.json",
+   "action": "include",
+   "bytes": 517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.6/trends/trend_signals.json",
+   "action": "include",
+   "bytes": 17907
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/AUDIT_OVERLAY.json",
+   "action": "include",
+   "bytes": 302684
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/COMPATIBILITY.md",
+   "action": "include",
+   "bytes": 2182
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+   "action": "include",
+   "bytes": 19210
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/CORRECTION_HISTORY.jsonl",
+   "action": "include",
+   "bytes": 450325
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/MANIFEST_SELF_SHA256.txt",
+   "action": "include",
+   "bytes": 65
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/PHASE3_DATA_FREEZE_MANIFEST.json",
+   "action": "include",
+   "bytes": 26611
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/README.md",
+   "action": "include",
+   "bytes": 1361
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/RELEASE_MANIFEST.json",
+   "action": "include",
+   "bytes": 22549
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/STATUS_SEMANTICS.md",
+   "action": "include",
+   "bytes": 2586
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/VERSION.json",
+   "action": "include",
+   "bytes": 1166
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/config/vocabularies.json",
+   "action": "include",
+   "bytes": 15371
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/derived/doi_status_summary.json",
+   "action": "include",
+   "bytes": 669
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/derived/evidence_links.json",
+   "action": "include",
+   "bytes": 957050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/derived/evidence_sources_parent.json",
+   "action": "include",
+   "bytes": 68600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/derived/faculty_identity.json",
+   "action": "include",
+   "bytes": 111709
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/derived/profile_metadata.json",
+   "action": "include",
+   "bytes": 130575
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/derived/profile_source_register.json",
+   "action": "include",
+   "bytes": 122650
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/derived/publication_authorship_summary.json",
+   "action": "include",
+   "bytes": 678
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/derived/publication_links.json",
+   "action": "include",
+   "bytes": 56946
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/derived/publications.json",
+   "action": "include",
+   "bytes": 462497
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/derived/research_profiles.json",
+   "action": "include",
+   "bytes": 329517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/derived/run_manifest.json",
+   "action": "include",
+   "bytes": 1798
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/faculty/cross_institution_comparison.json",
+   "action": "include",
+   "bytes": 22221
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/faculty/faculty.json",
+   "action": "include",
+   "bytes": 466053
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/faculty/faculty_field_links.json",
+   "action": "include",
+   "bytes": 236679
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/faculty/field_coverage.json",
+   "action": "include",
+   "bytes": 14060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/faculty/institution_coverage.json",
+   "action": "include",
+   "bytes": 351
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/faculty/mapping_summary.json",
+   "action": "include",
+   "bytes": 1057
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-BI-01.md",
+   "action": "include",
+   "bytes": 19915
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-BI-02.md",
+   "action": "include",
+   "bytes": 17354
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-BI-03.md",
+   "action": "include",
+   "bytes": 22068
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-BI-04.md",
+   "action": "include",
+   "bytes": 22212
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-BI-05.md",
+   "action": "include",
+   "bytes": 23170
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-BI-06.md",
+   "action": "include",
+   "bytes": 21141
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-BI-07.md",
+   "action": "include",
+   "bytes": 18889
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EM-01.md",
+   "action": "include",
+   "bytes": 16925
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EM-02.md",
+   "action": "include",
+   "bytes": 19377
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EM-03.md",
+   "action": "include",
+   "bytes": 14274
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EM-04.md",
+   "action": "include",
+   "bytes": 12541
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EM-05.md",
+   "action": "include",
+   "bytes": 12052
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EM-06.md",
+   "action": "include",
+   "bytes": 13381
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EN-01.md",
+   "action": "include",
+   "bytes": 14197
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EN-02.md",
+   "action": "include",
+   "bytes": 18451
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EN-03.md",
+   "action": "include",
+   "bytes": 15100
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EN-04.md",
+   "action": "include",
+   "bytes": 10370
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EN-05.md",
+   "action": "include",
+   "bytes": 11540
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EN-06.md",
+   "action": "include",
+   "bytes": 14792
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EN-07.md",
+   "action": "include",
+   "bytes": 15514
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EN-08.md",
+   "action": "include",
+   "bytes": 13273
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-EN-09.md",
+   "action": "include",
+   "bytes": 13126
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-MA-01.md",
+   "action": "include",
+   "bytes": 20931
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-MA-02.md",
+   "action": "include",
+   "bytes": 12612
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-MA-03.md",
+   "action": "include",
+   "bytes": 13411
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-MA-04.md",
+   "action": "include",
+   "bytes": 13202
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-MA-05.md",
+   "action": "include",
+   "bytes": 16563
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-MA-06.md",
+   "action": "include",
+   "bytes": 19244
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-MA-07.md",
+   "action": "include",
+   "bytes": 22145
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-MA-08.md",
+   "action": "include",
+   "bytes": 16971
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PI-01.md",
+   "action": "include",
+   "bytes": 18797
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PI-02.md",
+   "action": "include",
+   "bytes": 16584
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PI-03.md",
+   "action": "include",
+   "bytes": 21445
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PI-04.md",
+   "action": "include",
+   "bytes": 19570
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PI-05.md",
+   "action": "include",
+   "bytes": 18960
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PI-06.md",
+   "action": "include",
+   "bytes": 18754
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PI-07.md",
+   "action": "include",
+   "bytes": 20192
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PI-08.md",
+   "action": "include",
+   "bytes": 25005
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PS-01.md",
+   "action": "include",
+   "bytes": 18750
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PS-02.md",
+   "action": "include",
+   "bytes": 17543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PS-03.md",
+   "action": "include",
+   "bytes": 16695
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PS-04.md",
+   "action": "include",
+   "bytes": 15453
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PS-05.md",
+   "action": "include",
+   "bytes": 16843
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PS-06.md",
+   "action": "include",
+   "bytes": 17461
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-PS-07.md",
+   "action": "include",
+   "bytes": 18574
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-RE-01.md",
+   "action": "include",
+   "bytes": 16538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-RE-02.md",
+   "action": "include",
+   "bytes": 17008
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-RE-03.md",
+   "action": "include",
+   "bytes": 14466
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-RE-04.md",
+   "action": "include",
+   "bytes": 11597
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-RE-05.md",
+   "action": "include",
+   "bytes": 12564
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-RE-06.md",
+   "action": "include",
+   "bytes": 11173
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-RE-07.md",
+   "action": "include",
+   "bytes": 15663
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-SE-01.md",
+   "action": "include",
+   "bytes": 13038
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-SE-02.md",
+   "action": "include",
+   "bytes": 13033
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-SE-03.md",
+   "action": "include",
+   "bytes": 11095
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-SE-04.md",
+   "action": "include",
+   "bytes": 20004
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-SE-05.md",
+   "action": "include",
+   "bytes": 16736
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-SE-06.md",
+   "action": "include",
+   "bytes": 22050
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-SE-07.md",
+   "action": "include",
+   "bytes": 18774
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-SE-08.md",
+   "action": "include",
+   "bytes": 20459
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-SE-09.md",
+   "action": "include",
+   "bytes": 23121
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-TF-01.md",
+   "action": "include",
+   "bytes": 17409
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-TF-02.md",
+   "action": "include",
+   "bytes": 15741
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-TF-03.md",
+   "action": "include",
+   "bytes": 17977
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-TF-04.md",
+   "action": "include",
+   "bytes": 17282
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-TF-05.md",
+   "action": "include",
+   "bytes": 19835
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/fields/FLD-TF-06.md",
+   "action": "include",
+   "bytes": 14884
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/publications/publication_links.json",
+   "action": "include",
+   "bytes": 57135
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/publications/publications.json",
+   "action": "include",
+   "bytes": 436874
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/claims.jsonl",
+   "action": "include",
+   "bytes": 489388
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/claims_BI.jsonl",
+   "action": "include",
+   "bytes": 77237
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/claims_EM.jsonl",
+   "action": "include",
+   "bytes": 33495
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/claims_EN.jsonl",
+   "action": "include",
+   "bytes": 51148
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/claims_MA.jsonl",
+   "action": "include",
+   "bytes": 59755
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/claims_PI.jsonl",
+   "action": "include",
+   "bytes": 72355
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/claims_PS.jsonl",
+   "action": "include",
+   "bytes": 48604
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/claims_RE.jsonl",
+   "action": "include",
+   "bytes": 47538
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/claims_SE.jsonl",
+   "action": "include",
+   "bytes": 59840
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/claims_TF.jsonl",
+   "action": "include",
+   "bytes": 40216
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/relations.jsonl",
+   "action": "include",
+   "bytes": 107303
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/source_crosswalk.json",
+   "action": "include",
+   "bytes": 12060
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/sources.json",
+   "action": "include",
+   "bytes": 410480
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/sources_BI.json",
+   "action": "include",
+   "bytes": 50935
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/sources_EM.json",
+   "action": "include",
+   "bytes": 29673
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/sources_EN.json",
+   "action": "include",
+   "bytes": 47025
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/sources_MA.json",
+   "action": "include",
+   "bytes": 43747
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/sources_PI.json",
+   "action": "include",
+   "bytes": 68001
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/sources_PS.json",
+   "action": "include",
+   "bytes": 45446
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/sources_RE.json",
+   "action": "include",
+   "bytes": 55278
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/sources_SE.json",
+   "action": "include",
+   "bytes": 44780
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/registry/sources_TF.json",
+   "action": "include",
+   "bytes": 25619
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/domains.json",
+   "action": "include",
+   "bytes": 1094
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/fields.json",
+   "action": "include",
+   "bytes": 54543
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/questions.json",
+   "action": "include",
+   "bytes": 125363
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/topics.json",
+   "action": "include",
+   "bytes": 116461
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/topics_BI.json",
+   "action": "include",
+   "bytes": 36075
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/topics_EM.json",
+   "action": "include",
+   "bytes": 18600
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/topics_EN.json",
+   "action": "include",
+   "bytes": 23901
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/topics_MA.json",
+   "action": "include",
+   "bytes": 38983
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/topics_PI.json",
+   "action": "include",
+   "bytes": 32040
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/topics_PS.json",
+   "action": "include",
+   "bytes": 19364
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/topics_RE.json",
+   "action": "include",
+   "bytes": 18886
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/topics_SE.json",
+   "action": "include",
+   "bytes": 26881
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/topics_TF.json",
+   "action": "include",
+   "bytes": 16525
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/taxonomy/version.json",
+   "action": "include",
+   "bytes": 510
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/trends/trend_register.json",
+   "action": "include",
+   "bytes": 517
+  },
+  {
+   "path": "Data/Releases/CONTENT-RELEASE-1.7/trends/trend_signals.json",
+   "action": "include",
+   "bytes": 17907
+  },
+  {
+   "path": "Data/config/vocabularies.json",
+   "action": "include",
+   "bytes": 15371
+  },
+  {
+   "path": "Data/derived/evidence_links.json",
+   "action": "include",
+   "bytes": 956430
+  },
+  {
+   "path": "Data/derived/evidence_sources_parent.json",
+   "action": "include",
+   "bytes": 68600
+  },
+  {
+   "path": "Data/derived/faculty_identity.json",
+   "action": "include",
+   "bytes": 111709
+  },
+  {
+   "path": "Data/derived/profile_metadata.json",
+   "action": "include_scrubbed",
+   "bytes": 130350
+  },
+  {
+   "path": "Data/derived/profile_source_register.json",
+   "action": "include",
+   "bytes": 122650
+  },
+  {
+   "path": "Data/derived/publication_links.json",
+   "action": "include",
+   "bytes": 56516
+  },
+  {
+   "path": "Data/derived/publications.json",
+   "action": "include",
+   "bytes": 193836
+  },
+  {
+   "path": "Data/derived/research_profiles.json",
+   "action": "include",
+   "bytes": 329167
+  },
+  {
+   "path": "Data/derived/run_manifest.json",
+   "action": "include",
+   "bytes": 1798
+  },
+  {
+   "path": "Data/faculty/cross_institution_comparison.json",
+   "action": "include",
+   "bytes": 22223
+  },
+  {
+   "path": "Data/faculty/faculty.json",
+   "action": "include",
+   "bytes": 424596
+  },
+  {
+   "path": "Data/faculty/faculty_field_links.json",
+   "action": "include",
+   "bytes": 196441
+  },
+  {
+   "path": "Data/faculty/field_coverage.json",
+   "action": "include",
+   "bytes": 4684
+  },
+  {
+   "path": "Data/faculty/institution_coverage.json",
+   "action": "include",
+   "bytes": 2495
+  },
+  {
+   "path": "Data/faculty/mapping_summary.json",
+   "action": "include",
+   "bytes": 1404
+  },
+  {
+   "path": "Data/publications/publication_links.json",
+   "action": "include",
+   "bytes": 56516
+  },
+  {
+   "path": "Data/publications/publications.json",
+   "action": "include",
+   "bytes": 193836
+  },
+  {
+   "path": "Data/registry/claims.jsonl",
+   "action": "include",
+   "bytes": 490277
+  },
+  {
+   "path": "Data/registry/claims_BI.jsonl",
+   "action": "include",
+   "bytes": 77326
+  },
+  {
+   "path": "Data/registry/claims_EM.jsonl",
+   "action": "include",
+   "bytes": 33495
+  },
+  {
+   "path": "Data/registry/claims_EN.jsonl",
+   "action": "include",
+   "bytes": 51148
+  },
+  {
+   "path": "Data/registry/claims_MA.jsonl",
+   "action": "include",
+   "bytes": 59755
+  },
+  {
+   "path": "Data/registry/claims_PI.jsonl",
+   "action": "include",
+   "bytes": 72355
+  },
+  {
+   "path": "Data/registry/claims_PS.jsonl",
+   "action": "include",
+   "bytes": 48604
+  },
+  {
+   "path": "Data/registry/claims_RE.jsonl",
+   "action": "include",
+   "bytes": 47538
+  },
+  {
+   "path": "Data/registry/claims_SE.jsonl",
+   "action": "include",
+   "bytes": 59840
+  },
+  {
+   "path": "Data/registry/claims_TF.jsonl",
+   "action": "include",
+   "bytes": 40216
+  },
+  {
+   "path": "Data/registry/relations.jsonl",
+   "action": "include",
+   "bytes": 107303
+  },
+  {
+   "path": "Data/registry/source_crosswalk.json",
+   "action": "include",
+   "bytes": 12060
+  },
+  {
+   "path": "Data/registry/sources.json",
+   "action": "include",
+   "bytes": 363370
+  },
+  {
+   "path": "Data/registry/sources_BI.json",
+   "action": "include",
+   "bytes": 45188
+  },
+  {
+   "path": "Data/registry/sources_EM.json",
+   "action": "include",
+   "bytes": 27162
+  },
+  {
+   "path": "Data/registry/sources_EN.json",
+   "action": "include",
+   "bytes": 40245
+  },
+  {
+   "path": "Data/registry/sources_MA.json",
+   "action": "include",
+   "bytes": 38408
+  },
+  {
+   "path": "Data/registry/sources_PI.json",
+   "action": "include",
+   "bytes": 59986
+  },
+  {
+   "path": "Data/registry/sources_PS.json",
+   "action": "include",
+   "bytes": 39320
+  },
+  {
+   "path": "Data/registry/sources_RE.json",
+   "action": "include",
+   "bytes": 50355
+  },
+  {
+   "path": "Data/registry/sources_SE.json",
+   "action": "include",
+   "bytes": 39548
+  },
+  {
+   "path": "Data/registry/sources_TF.json",
+   "action": "include",
+   "bytes": 22876
+  },
+  {
+   "path": "Data/taxonomy/domains.json",
+   "action": "include",
+   "bytes": 1094
+  },
+  {
+   "path": "Data/taxonomy/fields.json",
+   "action": "include",
+   "bytes": 54543
+  },
+  {
+   "path": "Data/taxonomy/questions.json",
+   "action": "include",
+   "bytes": 125363
+  },
+  {
+   "path": "Data/taxonomy/topics.json",
+   "action": "include",
+   "bytes": 116461
+  },
+  {
+   "path": "Data/taxonomy/topics_BI.json",
+   "action": "include",
+   "bytes": 34867
+  },
+  {
+   "path": "Data/taxonomy/topics_EM.json",
+   "action": "include",
+   "bytes": 18600
+  },
+  {
+   "path": "Data/taxonomy/topics_EN.json",
+   "action": "include",
+   "bytes": 23901
+  },
+  {
+   "path": "Data/taxonomy/topics_MA.json",
+   "action": "include",
+   "bytes": 34973
+  },
+  {
+   "path": "Data/taxonomy/topics_PI.json",
+   "action": "include",
+   "bytes": 32040
+  },
+  {
+   "path": "Data/taxonomy/topics_PS.json",
+   "action": "include",
+   "bytes": 19364
+  },
+  {
+   "path": "Data/taxonomy/topics_RE.json",
+   "action": "include",
+   "bytes": 15259
+  },
+  {
+   "path": "Data/taxonomy/topics_SE.json",
+   "action": "include",
+   "bytes": 26881
+  },
+  {
+   "path": "Data/taxonomy/topics_TF.json",
+   "action": "include",
+   "bytes": 16525
+  },
+  {
+   "path": "Data/taxonomy/version.json",
+   "action": "include",
+   "bytes": 510
+  },
+  {
+   "path": "Data/trends/trend_register.json",
+   "action": "include",
+   "bytes": 517
+  },
+  {
+   "path": "Data/trends/trend_signals.json",
+   "action": "include",
+   "bytes": 16980
+  },
+  {
+   "path": "FACULTY_DATA_INTEGRATION_PLAN.md",
+   "action": "include",
+   "bytes": 19205
+  },
+  {
+   "path": "Faculty_Research_Mapping/FACULTY_MAPPING_RATIONALE.md",
+   "action": "include",
+   "bytes": 6335
+  },
+  {
+   "path": "Faculty_Research_Mapping/INSTITUTION_AND_FIELD_COVERAGE.md",
+   "action": "include",
+   "bytes": 4133
+  },
+  {
+   "path": "GLOBAL_CHE_TAXONOMY_DESIGN.md",
+   "action": "include",
+   "bytes": 25822
+  },
+  {
+   "path": "Global_Research_Taxonomy/COVERAGE_BASELINE.md",
+   "action": "include",
+   "bytes": 6145
+  },
+  {
+   "path": "Global_Research_Taxonomy/FIELD_TEMPLATE.md",
+   "action": "include",
+   "bytes": 5134
+  },
+  {
+   "path": "Global_Research_Taxonomy/GLOBAL_CHE_TAXONOMY.md",
+   "action": "include",
+   "bytes": 17425
+  },
+  {
+   "path": "Global_Research_Taxonomy/PHASE1_PROGRESS.md",
+   "action": "include",
+   "bytes": 11964
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-BI-01.md",
+   "action": "include",
+   "bytes": 19762
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-BI-02.md",
+   "action": "include",
+   "bytes": 17201
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-BI-03.md",
+   "action": "include",
+   "bytes": 21914
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-BI-04.md",
+   "action": "include",
+   "bytes": 21949
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-BI-05.md",
+   "action": "include",
+   "bytes": 22930
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-BI-06.md",
+   "action": "include",
+   "bytes": 20880
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-BI-07.md",
+   "action": "include",
+   "bytes": 18735
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EM-01.md",
+   "action": "include",
+   "bytes": 16925
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EM-02.md",
+   "action": "include",
+   "bytes": 19376
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EM-03.md",
+   "action": "include",
+   "bytes": 14274
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EM-04.md",
+   "action": "include",
+   "bytes": 12541
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EM-05.md",
+   "action": "include",
+   "bytes": 12052
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EM-06.md",
+   "action": "include",
+   "bytes": 13381
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EN-01.md",
+   "action": "include",
+   "bytes": 14196
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EN-02.md",
+   "action": "include",
+   "bytes": 18289
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EN-03.md",
+   "action": "include",
+   "bytes": 14945
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EN-04.md",
+   "action": "include",
+   "bytes": 10405
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EN-05.md",
+   "action": "include",
+   "bytes": 11539
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EN-06.md",
+   "action": "include",
+   "bytes": 14492
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EN-07.md",
+   "action": "include",
+   "bytes": 15227
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EN-08.md",
+   "action": "include",
+   "bytes": 13000
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-EN-09.md",
+   "action": "include",
+   "bytes": 12852
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-MA-01.md",
+   "action": "include",
+   "bytes": 20930
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-MA-02.md",
+   "action": "include",
+   "bytes": 12624
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-MA-03.md",
+   "action": "include",
+   "bytes": 13411
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-MA-04.md",
+   "action": "include",
+   "bytes": 13202
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-MA-05.md",
+   "action": "include",
+   "bytes": 16562
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-MA-06.md",
+   "action": "include",
+   "bytes": 19244
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-MA-07.md",
+   "action": "include",
+   "bytes": 22110
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-MA-08.md",
+   "action": "include",
+   "bytes": 16971
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PI-01.md",
+   "action": "include",
+   "bytes": 18632
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PI-02.md",
+   "action": "include",
+   "bytes": 16435
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PI-03.md",
+   "action": "include",
+   "bytes": 21258
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PI-04.md",
+   "action": "include",
+   "bytes": 19376
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PI-05.md",
+   "action": "include",
+   "bytes": 18801
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PI-06.md",
+   "action": "include",
+   "bytes": 18599
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PI-07.md",
+   "action": "include",
+   "bytes": 20034
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PI-08.md",
+   "action": "include",
+   "bytes": 25006
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PS-01.md",
+   "action": "include",
+   "bytes": 18751
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PS-02.md",
+   "action": "include",
+   "bytes": 17544
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PS-03.md",
+   "action": "include",
+   "bytes": 16696
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PS-04.md",
+   "action": "include",
+   "bytes": 15454
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PS-05.md",
+   "action": "include",
+   "bytes": 16661
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PS-06.md",
+   "action": "include",
+   "bytes": 17461
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-PS-07.md",
+   "action": "include",
+   "bytes": 18544
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-RE-01.md",
+   "action": "include",
+   "bytes": 16415
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-RE-02.md",
+   "action": "include",
+   "bytes": 16811
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-RE-03.md",
+   "action": "include",
+   "bytes": 14218
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-RE-04.md",
+   "action": "include",
+   "bytes": 11597
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-RE-05.md",
+   "action": "include",
+   "bytes": 12451
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-RE-06.md",
+   "action": "include",
+   "bytes": 11173
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-RE-07.md",
+   "action": "include",
+   "bytes": 15533
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-SE-01.md",
+   "action": "include",
+   "bytes": 12896
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-SE-02.md",
+   "action": "include",
+   "bytes": 13033
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-SE-03.md",
+   "action": "include",
+   "bytes": 10966
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-SE-04.md",
+   "action": "include",
+   "bytes": 20004
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-SE-05.md",
+   "action": "include",
+   "bytes": 16583
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-SE-06.md",
+   "action": "include",
+   "bytes": 22050
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-SE-07.md",
+   "action": "include",
+   "bytes": 18618
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-SE-08.md",
+   "action": "include",
+   "bytes": 20459
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-SE-09.md",
+   "action": "include",
+   "bytes": 23121
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-TF-01.md",
+   "action": "include",
+   "bytes": 17067
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-TF-02.md",
+   "action": "include",
+   "bytes": 15409
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-TF-03.md",
+   "action": "include",
+   "bytes": 17619
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-TF-04.md",
+   "action": "include",
+   "bytes": 16931
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-TF-05.md",
+   "action": "include",
+   "bytes": 19491
+  },
+  {
+   "path": "Global_Research_Taxonomy/fields/FLD-TF-06.md",
+   "action": "include",
+   "bytes": 14554
+  },
+  {
+   "path": "LICENSE",
+   "action": "include",
+   "bytes": 1445
+  },
+  {
+   "path": "LICENSE-CONTENT",
+   "action": "include",
+   "bytes": 1109
+  },
+  {
+   "path": "LICENSE-DATA",
+   "action": "include",
+   "bytes": 1215
+  },
+  {
+   "path": "NOTICE",
+   "action": "include",
+   "bytes": 2573
+  },
+  {
+   "path": "PROJECT_MASTER_PLAN.md",
+   "action": "include",
+   "bytes": 19375
+  },
+  {
+   "path": "README.md",
+   "action": "include",
+   "bytes": 10130
+  },
+  {
+   "path": "RESEARCH_METHODOLOGY.md",
+   "action": "include",
+   "bytes": 15657
+  },
+  {
+   "path": "RISKS_AND_QUALITY_CONTROL.md",
+   "action": "include",
+   "bytes": 10785
+  },
+  {
+   "path": "Reports/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+   "action": "include_scrubbed",
+   "bytes": 19210
+  },
+  {
+   "path": "Reports/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.md",
+   "action": "include_scrubbed",
+   "bytes": 21840
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION/04_BIBLIOGRAPHIC_CORRECTION_REPORT.md",
+   "action": "include",
+   "bytes": 5637
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION/05_CLAIM_SOURCE_RECONCILIATION.md",
+   "action": "include",
+   "bytes": 3147
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION/06_DEPENDENCY_IMPACT_REPORT.md",
+   "action": "include",
+   "bytes": 6338
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION/08_UNRESOLVED_AND_DEFERRED_ISSUES.md",
+   "action": "include",
+   "bytes": 6306
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION/10_CORRECTION_INTEGRATION_FINAL_REPORT.md",
+   "action": "include",
+   "bytes": 9228
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/01_BASELINE_VERIFICATION.md",
+   "action": "include",
+   "bytes": 4160
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/02_PC0009_RESOLUTION.md",
+   "action": "include",
+   "bytes": 4606
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/04_FACULTY_RECONCILIATION_REPORT.md",
+   "action": "include",
+   "bytes": 4063
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/05_AUTHORSHIP_STATUS_PRESERVATION.md",
+   "action": "include",
+   "bytes": 2839
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/07_PRIMARY_MAPPING_REVIEW_REPORT.md",
+   "action": "include",
+   "bytes": 4388
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/08_DOI_STATUS_NORMALIZATION.md",
+   "action": "include",
+   "bytes": 2975
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/10_CATEGORY_B_RESOLUTION_REPORT.md",
+   "action": "include",
+   "bytes": 4674
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/11_MANIFEST_INTEGRITY_REPORT.md",
+   "action": "include",
+   "bytes": 2750
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/13_VALIDATION_RESULTS.md",
+   "action": "include",
+   "bytes": 5345
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/16_STAGE_5_3_FINAL_REPORT.md",
+   "action": "include",
+   "bytes": 9124
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/PHASE2_VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 428
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/PHASE3_VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 917
+  },
+  {
+   "path": "Reports/CORRECTION_INTEGRATION_1_2/WEBSITE_VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 927
+  },
+  {
+   "path": "Reports/FACULTY_QC_REPORT.md",
+   "action": "include",
+   "bytes": 4458
+  },
+  {
+   "path": "Reports/FINAL_EDITORIAL_POLISH/CITATION_PRESENTATION_CHANGES.md",
+   "action": "include",
+   "bytes": 3878
+  },
+  {
+   "path": "Reports/FINAL_EDITORIAL_POLISH/EDITORIAL_REVIEW_REPORT.md",
+   "action": "include",
+   "bytes": 4988
+  },
+  {
+   "path": "Reports/FINAL_EDITORIAL_POLISH/EDITORIAL_STYLE_GUIDE.md",
+   "action": "include",
+   "bytes": 4818
+  },
+  {
+   "path": "Reports/FINAL_EDITORIAL_POLISH/FINAL_QA_REPORT.md",
+   "action": "include_scrubbed",
+   "bytes": 4591
+  },
+  {
+   "path": "Reports/FINAL_WEBSITE_QA_REPORT.md",
+   "action": "include_scrubbed",
+   "bytes": 6811
+  },
+  {
+   "path": "Reports/INDEPENDENT_CONTENT_AUDIT/01_AUDIT_INVENTORY.md",
+   "action": "include",
+   "bytes": 11447
+  },
+  {
+   "path": "Reports/INDEPENDENT_CONTENT_AUDIT/02_SCIENTIFIC_CONTENT_AUDIT.md",
+   "action": "include",
+   "bytes": 28973
+  },
+  {
+   "path": "Reports/INDEPENDENT_CONTENT_AUDIT/05_FACULTY_AND_PUBLICATION_AUDIT.md",
+   "action": "include",
+   "bytes": 10205
+  },
+  {
+   "path": "Reports/INDEPENDENT_CONTENT_AUDIT/06_TREND_SIGNAL_AUDIT.md",
+   "action": "include",
+   "bytes": 10189
+  },
+  {
+   "path": "Reports/INDEPENDENT_CONTENT_AUDIT/07_CROSS_DATASET_CONSISTENCY_AUDIT.md",
+   "action": "include",
+   "bytes": 8610
+  },
+  {
+   "path": "Reports/INDEPENDENT_CONTENT_AUDIT/09_UNRESOLVED_ISSUES_REGISTER.md",
+   "action": "include",
+   "bytes": 8380
+  },
+  {
+   "path": "Reports/INDEPENDENT_CONTENT_AUDIT/10_INDEPENDENT_AUDIT_FINAL_REPORT.md",
+   "action": "include",
+   "bytes": 15365
+  },
+  {
+   "path": "Reports/INTEGRATED_COVERAGE_ANALYSIS.md",
+   "action": "include",
+   "bytes": 5705
+  },
+  {
+   "path": "Reports/INTEGRATED_RESEARCH_LANDSCAPE.md",
+   "action": "include",
+   "bytes": 8439
+  },
+  {
+   "path": "Reports/PHASE1_COMPLETION_REPORT.md",
+   "action": "include",
+   "bytes": 23213
+  },
+  {
+   "path": "Reports/PHASE1_REGISTRY_MANIFEST.json",
+   "action": "include",
+   "bytes": 456
+  },
+  {
+   "path": "Reports/PHASE1_VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 407
+  },
+  {
+   "path": "Reports/PHASE2_COMPLETION_REPORT.md",
+   "action": "include_scrubbed",
+   "bytes": 10312
+  },
+  {
+   "path": "Reports/PHASE2_EVIDENCE_AND_UNCERTAINTY.md",
+   "action": "include_scrubbed",
+   "bytes": 4789
+  },
+  {
+   "path": "Reports/PHASE2_VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 428
+  },
+  {
+   "path": "Reports/PHASE3_COMPLETION_REPORT.md",
+   "action": "include",
+   "bytes": 8894
+  },
+  {
+   "path": "Reports/PHASE3_VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 903
+  },
+  {
+   "path": "Reports/PHASE4_COMPLETION_REPORT.md",
+   "action": "include",
+   "bytes": 7509
+  },
+  {
+   "path": "Reports/PLANNING_EXECUTIVE_SUMMARY.md",
+   "action": "include_scrubbed",
+   "bytes": 8230
+  },
+  {
+   "path": "Reports/POST_CORRECTION_AUDIT_5_2/01_AUDIT_BASELINE_AND_INVENTORY.md",
+   "action": "include",
+   "bytes": 14484
+  },
+  {
+   "path": "Reports/POST_CORRECTION_AUDIT_5_2/03_SCIENTIFIC_CLAIM_FINDINGS.md",
+   "action": "include",
+   "bytes": 6276
+  },
+  {
+   "path": "Reports/POST_CORRECTION_AUDIT_5_2/05_BIBLIOGRAPHIC_AND_EVIDENCE_ISSUES.md",
+   "action": "include",
+   "bytes": 5223
+  },
+  {
+   "path": "Reports/POST_CORRECTION_AUDIT_5_2/08_FACULTY_AND_MAPPING_FINDINGS.md",
+   "action": "include",
+   "bytes": 5698
+  },
+  {
+   "path": "Reports/POST_CORRECTION_AUDIT_5_2/10_GLOBAL_TREND_FINDINGS.md",
+   "action": "include",
+   "bytes": 3991
+  },
+  {
+   "path": "Reports/POST_CORRECTION_AUDIT_5_2/11_CROSS_DATASET_INTEGRITY_AUDIT.md",
+   "action": "include",
+   "bytes": 6056
+  },
+  {
+   "path": "Reports/POST_CORRECTION_AUDIT_5_2/17_STAGE_5_2_FINAL_REPORT.md",
+   "action": "include",
+   "bytes": 13453
+  },
+  {
+   "path": "Reports/POST_CORRECTION_AUDIT_5_2/PHASE2_VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 428
+  },
+  {
+   "path": "Reports/POST_CORRECTION_AUDIT_5_2/PHASE3_VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 907
+  },
+  {
+   "path": "Reports/POST_CORRECTION_AUDIT_5_2/WEBSITE_VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 927
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_1/GITHUB_PAGES_READINESS_NOTES.md",
+   "action": "include",
+   "bytes": 3181
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_1/IMPLEMENTATION_REPORT.md",
+   "action": "include",
+   "bytes": 6529
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_1/INITIAL_UX_AUDIT.md",
+   "action": "include",
+   "bytes": 4499
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_1/VISUAL_QA_REPORT.md",
+   "action": "include_scrubbed",
+   "bytes": 3971
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_10/ACCESSIBILITY_BASELINE.md",
+   "action": "include",
+   "bytes": 4009
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_10/AUTOMATED_SCAN_RESULTS.md",
+   "action": "include",
+   "bytes": 2272
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_10/EXECUTIVE_SUMMARY.md",
+   "action": "include",
+   "bytes": 5427
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_10/FINAL_VERDICT.md",
+   "action": "include",
+   "bytes": 4246
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_10/IMPLEMENTED_CHANGES.md",
+   "action": "include",
+   "bytes": 2985
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_10/KEYBOARD_RESULTS.md",
+   "action": "include",
+   "bytes": 4589
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_10/PRIORITIZED_FINDINGS.md",
+   "action": "include",
+   "bytes": 3215
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_10/REMAINING_BARRIERS.md",
+   "action": "include",
+   "bytes": 3507
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_10/SCREEN_READER_RESULTS.md",
+   "action": "include",
+   "bytes": 5311
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_10/STATUS_BADGE_SOLUTION.md",
+   "action": "include",
+   "bytes": 3280
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_10/VALIDATION_RESULTS.md",
+   "action": "include",
+   "bytes": 3365
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_10/WCAG_MATRIX.md",
+   "action": "include",
+   "bytes": 7343
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/EXECUTIVE_SUMMARY.md",
+   "action": "include",
+   "bytes": 5097
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/FILE_REGISTER.md",
+   "action": "include_scrubbed",
+   "bytes": 2368
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/FINAL_VERDICT.md",
+   "action": "include",
+   "bytes": 3748
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/GITHUB_PAGES_AND_DEPLOYMENT_ASSESSMENT.md",
+   "action": "include",
+   "bytes": 3291
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/GITHUB_READINESS_ASSESSMENT.md",
+   "action": "include",
+   "bytes": 4698
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/LICENSING_AND_RIGHTS_ASSESSMENT.md",
+   "action": "include",
+   "bytes": 3958
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/README_AND_DOCUMENTATION.md",
+   "action": "include",
+   "bytes": 4007
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/RECOMMENDED_PUBLIC_REPOSITORY_STRUCTURE.md",
+   "action": "include",
+   "bytes": 3490
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/REPRODUCIBILITY_ASSESSMENT.md",
+   "action": "include_scrubbed",
+   "bytes": 3466
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/SECURITY_AND_PRIVACY_ASSESSMENT.md",
+   "action": "include_scrubbed",
+   "bytes": 3093
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11/VALIDATION_RESULTS.md",
+   "action": "include",
+   "bytes": 2696
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/DOCUMENTATION_CONSISTENCY_REVIEW.md",
+   "action": "include",
+   "bytes": 2633
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/EXECUTIVE_SUMMARY.md",
+   "action": "include",
+   "bytes": 2685
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/FACULTY_AND_PRIVACY_REVIEW.md",
+   "action": "include",
+   "bytes": 2982
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/FILE_CHANGE_REGISTER.md",
+   "action": "include",
+   "bytes": 1969
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/FINAL_VERDICT.md",
+   "action": "include",
+   "bytes": 1906
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/GITHUB_PAGES_CONFIGURATION_GUIDE.md",
+   "action": "include",
+   "bytes": 2405
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/LICENSING_DECISION_PACKAGE.md",
+   "action": "include",
+   "bytes": 4217
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/OWNER_DECISION_SHEET.md",
+   "action": "include",
+   "bytes": 2231
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/PUBLIC_REPOSITORY_BOUNDARY.md",
+   "action": "include",
+   "bytes": 3904
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/RECOMMENDED_PUBLIC_REPOSITORY_STRUCTURE.md",
+   "action": "include",
+   "bytes": 2412
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/REPORTS_PUBLICATION_ASSESSMENT.md",
+   "action": "include_scrubbed",
+   "bytes": 3261
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_11_1/VALIDATION_RESULTS.md",
+   "action": "include",
+   "bytes": 1761
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/CLAIMS_AND_SOURCES_AUDIT.md",
+   "action": "include",
+   "bytes": 3182
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/CORRECTION_REGISTER.md",
+   "action": "include",
+   "bytes": 3009
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/EQUATIONS_MATHEMATICAL_AUDIT.md",
+   "action": "include",
+   "bytes": 2220
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/EXECUTIVE_SUMMARY.md",
+   "action": "include",
+   "bytes": 3855
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/FACULTY_AND_PUBLICATION_AUDIT.md",
+   "action": "include",
+   "bytes": 2568
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/FINAL_READINESS_ASSESSMENT.md",
+   "action": "include",
+   "bytes": 2147
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/NUMERICAL_INTEGRITY_REPORT.md",
+   "action": "include",
+   "bytes": 2092
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/RELEASE_1_6_DOCUMENTATION.md",
+   "action": "include",
+   "bytes": 1425
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/SCIENTIFIC_CORRECTNESS_AUDIT.md",
+   "action": "include",
+   "bytes": 2273
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/TAXONOMY_LANDSCAPE_AUDIT.md",
+   "action": "include",
+   "bytes": 1985
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/UNRESOLVED_ISSUES_AND_LIMITATIONS.md",
+   "action": "include",
+   "bytes": 2708
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/VALIDATION_RESULTS.md",
+   "action": "include",
+   "bytes": 1578
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12/WEBSITE_CONTENT_CONSISTENCY_REPORT.md",
+   "action": "include",
+   "bytes": 2224
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12_1/FINAL_VERDICT.md",
+   "action": "include",
+   "bytes": 1437
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_12_1/VERIFICATION_REPORT.md",
+   "action": "include",
+   "bytes": 5945
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_13/ITERATION_13_REPORT.md",
+   "action": "include",
+   "bytes": 4161
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_13_1/ITERATION_13_1_REPORT.md",
+   "action": "include",
+   "bytes": 9730
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_13_2/ITERATION_13_2_REPORT.md",
+   "action": "include",
+   "bytes": 3292
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_13_3/ITERATION_13_3_REPORT.md",
+   "action": "include",
+   "bytes": 6778
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_13_4/ITERATION_13_4_REPORT.md",
+   "action": "include",
+   "bytes": 6275
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_13_4/public-manifest.json",
+   "action": "include",
+   "bytes": 199370
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_2/DISCOVERY_RELATIONSHIP_AUDIT.md",
+   "action": "include",
+   "bytes": 4257
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_2/IMPLEMENTATION_REPORT.md",
+   "action": "include",
+   "bytes": 6559
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_2/INITIAL_ARCHITECTURE_REVIEW.md",
+   "action": "include",
+   "bytes": 5782
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_2/PERFORMANCE_NOTES.md",
+   "action": "include",
+   "bytes": 2579
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_2/SEARCH_INDEX_SPECIFICATION.md",
+   "action": "include",
+   "bytes": 4612
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_2/VISUAL_QA_REPORT.md",
+   "action": "include_scrubbed",
+   "bytes": 2567
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_3/CLAIM_PAGE_SPECIFICATION.md",
+   "action": "include",
+   "bytes": 2494
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_3/DISCOVERY_ARCHITECTURE.md",
+   "action": "include",
+   "bytes": 4213
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_3/IMPLEMENTATION_REPORT.md",
+   "action": "include",
+   "bytes": 4662
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_3/INITIAL_IMPLEMENTATION_PLAN.md",
+   "action": "include",
+   "bytes": 5297
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_3/RELATIONSHIP_VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 2966
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_3/SUBFIELD_PAGE_SPECIFICATION.md",
+   "action": "include",
+   "bytes": 2257
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_3/VISUAL_QA_REPORT.md",
+   "action": "include_scrubbed",
+   "bytes": 2693
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_5/BEFORE_AFTER_EXAMPLES.md",
+   "action": "include",
+   "bytes": 4147
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_5/CONTENT_CHANGE_MANIFEST.md",
+   "action": "include",
+   "bytes": 3550
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_5/CONTENT_QUALITY_AUDIT.md",
+   "action": "include",
+   "bytes": 3758
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_5/FACULTY_AND_PUBLICATION_REVIEW.md",
+   "action": "include",
+   "bytes": 2093
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_5/FIELD_AND_DOMAIN_REVIEW.md",
+   "action": "include",
+   "bytes": 2530
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_5/IMPLEMENTATION_REPORT.md",
+   "action": "include",
+   "bytes": 3849
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_5/REMAINING_CONTENT_GAPS.md",
+   "action": "include",
+   "bytes": 2572
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_5/RESEARCH_QUESTIONS_REVIEW.md",
+   "action": "include",
+   "bytes": 2127
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_5/SCIENTIFIC_DEPTH_REVIEW.md",
+   "action": "include",
+   "bytes": 3274
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_5/TRENDS_AND_TECHNOLOGIES_REVIEW.md",
+   "action": "include",
+   "bytes": 2515
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_5/VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 3745
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6/CONTENT_QUALITY_AUDIT.md",
+   "action": "include",
+   "bytes": 8603
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6/EVIDENCE_AND_PROVENANCE_AUDIT.md",
+   "action": "include",
+   "bytes": 7678
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6/FACULTY_PUBLICATION_AUDIT.md",
+   "action": "include",
+   "bytes": 4591
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6/IMPLEMENTATION_REPORT.md",
+   "action": "include",
+   "bytes": 3839
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6/INDEPENDENT_AUDIT_SUMMARY.md",
+   "action": "include",
+   "bytes": 8034
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6/ISSUE_REGISTER.md",
+   "action": "include",
+   "bytes": 7463
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6/PUBLIC_RELEASE_READINESS.md",
+   "action": "include",
+   "bytes": 5788
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6/REMAINING_LIMITATIONS.md",
+   "action": "include",
+   "bytes": 5544
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6/SCIENTIFIC_TAXONOMY_AUDIT.md",
+   "action": "include",
+   "bytes": 8762
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6/TECHNICAL_QUALITY_AUDIT.md",
+   "action": "include",
+   "bytes": 4568
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6/UX_AND_ACCESSIBILITY_AUDIT.md",
+   "action": "include",
+   "bytes": 8680
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6/VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 3637
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_6_1/MATH_RENDERING_VERIFICATION.md",
+   "action": "include",
+   "bytes": 9521
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/CONTENT_CORRECTIONS.md",
+   "action": "include",
+   "bytes": 8607
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/EDUCATIONAL_QUALITY_REVIEW.md",
+   "action": "include",
+   "bytes": 7292
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/EVIDENCE_AND_SOURCE_REVIEW.md",
+   "action": "include",
+   "bytes": 5911
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/EXECUTIVE_SUMMARY.md",
+   "action": "include",
+   "bytes": 5238
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/IMPLEMENTATION_REPORT.md",
+   "action": "include",
+   "bytes": 6360
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/ISSUE_REGISTER.md",
+   "action": "include",
+   "bytes": 7371
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/ITERATION_7_MATH_CORRECTION_ADDENDUM.md",
+   "action": "include",
+   "bytes": 8415
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/RELATIONSHIP_INTEGRITY_REVIEW.md",
+   "action": "include",
+   "bytes": 4036
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/RELEASE_CHANGELOG.md",
+   "action": "include",
+   "bytes": 3879
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/REMAINING_LIMITATIONS.md",
+   "action": "include",
+   "bytes": 4991
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/SCIENTIFIC_CONTENT_AUDIT.md",
+   "action": "include",
+   "bytes": 11126
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/UX_AND_USER_JOURNEY_REVIEW.md",
+   "action": "include",
+   "bytes": 7250
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7/VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 6684
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_1/EXECUTIVE_SUMMARY.md",
+   "action": "include",
+   "bytes": 5095
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_1/FINAL_VERDICT.md",
+   "action": "include",
+   "bytes": 5718
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_1/ISSUE_REGISTER.md",
+   "action": "include",
+   "bytes": 5389
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_1/ITERATION_7_REPORT_ACCURACY.md",
+   "action": "include",
+   "bytes": 7264
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_1/MATHEMATICS_RENDERING_VERIFICATION.md",
+   "action": "include",
+   "bytes": 8705
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_1/RELEASE_1_3_INDEPENDENT_VERIFICATION.md",
+   "action": "include",
+   "bytes": 6815
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_1/SCIENTIFIC_CONTENT_VERIFICATION.md",
+   "action": "include",
+   "bytes": 8823
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_1/WEBSITE_REGRESSION_VERIFICATION.md",
+   "action": "include",
+   "bytes": 4825
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_2/EXECUTIVE_SUMMARY.md",
+   "action": "include",
+   "bytes": 3985
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_2/FINAL_VERDICT.md",
+   "action": "include",
+   "bytes": 5368
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_2/IMPLEMENTATION_REPORT.md",
+   "action": "include",
+   "bytes": 4064
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_2/MATHEMATICS_RENDERING_VERIFICATION.md",
+   "action": "include",
+   "bytes": 5424
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_2/REGRESSION_VALIDATION.md",
+   "action": "include",
+   "bytes": 3157
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_7_2/ROOT_CAUSE_ANALYSIS.md",
+   "action": "include",
+   "bytes": 5575
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/CONTENT_IMPROVEMENTS.md",
+   "action": "include",
+   "bytes": 4743
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/EQUATIONS_AND_MECHANISMS_REVIEW.md",
+   "action": "include",
+   "bytes": 6555
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/EVIDENCE_AND_SOURCE_QUALITY_REVIEW.md",
+   "action": "include",
+   "bytes": 5009
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/EXECUTIVE_SUMMARY.md",
+   "action": "include",
+   "bytes": 6024
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/FIELD_BY_FIELD_SCIENTIFIC_AUDIT.md",
+   "action": "include",
+   "bytes": 20626
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/FINAL_VERDICT.md",
+   "action": "include",
+   "bytes": 5784
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/IMPLEMENTATION_REPORT.md",
+   "action": "include_scrubbed",
+   "bytes": 4296
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/ISSUE_REGISTER.md",
+   "action": "include",
+   "bytes": 6019
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/METHODS_TECHNOLOGIES_AND_APPLICATIONS_REVIEW.md",
+   "action": "include",
+   "bytes": 4599
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/REMAINING_LIMITATIONS.md",
+   "action": "include",
+   "bytes": 4694
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/SCIENTIFIC_REVIEW_COVERAGE.md",
+   "action": "include",
+   "bytes": 4856
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/TAXONOMY_AND_RELATIONSHIP_FINDINGS.md",
+   "action": "include",
+   "bytes": 4676
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8/VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 4018
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_1/CLAIM_VERIFICATION_DEPTH_AUDIT.md",
+   "action": "include",
+   "bytes": 7585
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_1/CORRECTION_HISTORY_VERIFICATION.md",
+   "action": "include",
+   "bytes": 8681
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_1/EXECUTIVE_SUMMARY.md",
+   "action": "include",
+   "bytes": 6203
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_1/FIELD_REVIEW_COVERAGE_MATRIX.md",
+   "action": "include",
+   "bytes": 27683
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_1/FINAL_VERDICT.md",
+   "action": "include",
+   "bytes": 7526
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_1/ISSUE_REGISTER.md",
+   "action": "include",
+   "bytes": 4318
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_1/ITERATION_8_REPORT_ACCURACY.md",
+   "action": "include",
+   "bytes": 10679
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_1/RELEASE_1_4_INTEGRITY_AUDIT.md",
+   "action": "include",
+   "bytes": 9933
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_1/REMAINING_LIMITATIONS.md",
+   "action": "include",
+   "bytes": 4763
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_1/SCIENTIFIC_CORRECTIONS_VERIFICATION.md",
+   "action": "include",
+   "bytes": 10934
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_1/TECHNICAL_REGRESSION_AUDIT.md",
+   "action": "include",
+   "bytes": 6020
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_1/WEBSITE_RELEASE_INTEGRATION_AUDIT.md",
+   "action": "include",
+   "bytes": 7249
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_2/ALIAS_ARCHITECTURE_AND_MAPPING.md",
+   "action": "include",
+   "bytes": 5299
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_2/EXECUTIVE_SUMMARY.md",
+   "action": "include",
+   "bytes": 4041
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_2/FINAL_VERDICT.md",
+   "action": "include",
+   "bytes": 3381
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_2/IMPLEMENTATION_AND_RELEASE.md",
+   "action": "include",
+   "bytes": 4860
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_2/LIMITATIONS_AND_NEXT_STEPS.md",
+   "action": "include",
+   "bytes": 3830
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_2/ROOT_CAUSE_AND_ARCHITECTURE.md",
+   "action": "include",
+   "bytes": 4649
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_2/TWENTY_ONE_RELATIONSHIPS.md",
+   "action": "include",
+   "bytes": 11080
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_8_2/VALIDATION_RESULTS.md",
+   "action": "include",
+   "bytes": 4185
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_9/BEFORE_AFTER.md",
+   "action": "include",
+   "bytes": 3592
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_9/EXECUTIVE_SUMMARY.md",
+   "action": "include",
+   "bytes": 5426
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_9/FINAL_VERDICT.md",
+   "action": "include",
+   "bytes": 3917
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_9/IMPLEMENTED_IMPROVEMENTS.md",
+   "action": "include",
+   "bytes": 4618
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_9/INFORMATION_ARCHITECTURE_DECISIONS.md",
+   "action": "include",
+   "bytes": 3200
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_9/PRIORITIZED_FINDINGS.md",
+   "action": "include",
+   "bytes": 3136
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_9/REMAINING_LIMITATIONS.md",
+   "action": "include",
+   "bytes": 3271
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_9/RESPONSIVE_AND_ACCESSIBILITY.md",
+   "action": "include",
+   "bytes": 3055
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_9/USABILITY_BASELINE.md",
+   "action": "include",
+   "bytes": 4536
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_9/USER_JOURNEY_EVALUATION.md",
+   "action": "include",
+   "bytes": 5763
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_ITERATION_9/VALIDATION_RESULTS.md",
+   "action": "include",
+   "bytes": 4004
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_UX_ACCESSIBILITY_CONTENT/ACCESSIBILITY_AUDIT.md",
+   "action": "include",
+   "bytes": 2923
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_UX_ACCESSIBILITY_CONTENT/ACCESSIBILITY_TEST_REPORT.md",
+   "action": "include",
+   "bytes": 2633
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_UX_ACCESSIBILITY_CONTENT/CONTENT_CHANGE_MANIFEST.md",
+   "action": "include",
+   "bytes": 3391
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_UX_ACCESSIBILITY_CONTENT/CONTENT_QUALITY_AUDIT.md",
+   "action": "include",
+   "bytes": 3734
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_UX_ACCESSIBILITY_CONTENT/IMPLEMENTATION_REPORT.md",
+   "action": "include_scrubbed",
+   "bytes": 6559
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_UX_ACCESSIBILITY_CONTENT/INITIAL_AUDIT.md",
+   "action": "include_scrubbed",
+   "bytes": 4083
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_UX_ACCESSIBILITY_CONTENT/REMAINING_ISSUES_AND_NEXT_STEPS.md",
+   "action": "include",
+   "bytes": 3240
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_UX_ACCESSIBILITY_CONTENT/USER_JOURNEY_TEST_REPORT.md",
+   "action": "include",
+   "bytes": 2884
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_UX_ACCESSIBILITY_CONTENT/UX_AND_INFORMATION_ARCHITECTURE.md",
+   "action": "include",
+   "bytes": 4070
+  },
+  {
+   "path": "Reports/PRODUCT_IMPROVEMENT_UX_ACCESSIBILITY_CONTENT/VISUAL_QA_REPORT.md",
+   "action": "include",
+   "bytes": 2272
+  },
+  {
+   "path": "Reports/WEBSITE_AUDIT_RELEASE_1_2/01_WEBSITE_BASELINE.md",
+   "action": "include_scrubbed",
+   "bytes": 9071
+  },
+  {
+   "path": "Reports/WEBSITE_AUDIT_RELEASE_1_2/02_DATA_MIGRATION_REPORT.md",
+   "action": "include",
+   "bytes": 5776
+  },
+  {
+   "path": "Reports/WEBSITE_AUDIT_RELEASE_1_2/04_DATA_RECONCILIATION_REPORT.md",
+   "action": "include",
+   "bytes": 4742
+  },
+  {
+   "path": "Reports/WEBSITE_AUDIT_RELEASE_1_2/05_CRITICAL_DISPLAY_RULES.md",
+   "action": "include",
+   "bytes": 4728
+  },
+  {
+   "path": "Reports/WEBSITE_AUDIT_RELEASE_1_2/07_ROUTE_AUDIT_REPORT.md",
+   "action": "include",
+   "bytes": 4371
+  },
+  {
+   "path": "Reports/WEBSITE_AUDIT_RELEASE_1_2/09_SEARCH_AND_FILTER_REPORT.md",
+   "action": "include",
+   "bytes": 4581
+  },
+  {
+   "path": "Reports/WEBSITE_AUDIT_RELEASE_1_2/10_VISUAL_QA_REPORT.md",
+   "action": "include_scrubbed",
+   "bytes": 4470
+  },
+  {
+   "path": "Reports/WEBSITE_AUDIT_RELEASE_1_2/11_ACCESSIBILITY_REPORT.md",
+   "action": "include",
+   "bytes": 3766
+  },
+  {
+   "path": "Reports/WEBSITE_AUDIT_RELEASE_1_2/13_DEFECT_RESOLUTION_REPORT.md",
+   "action": "include",
+   "bytes": 3881
+  },
+  {
+   "path": "Reports/WEBSITE_AUDIT_RELEASE_1_2/14_FINAL_VALIDATION_REPORT.md",
+   "action": "include_scrubbed",
+   "bytes": 4189
+  },
+  {
+   "path": "Reports/WEBSITE_AUDIT_RELEASE_1_2/17_STAGE_6_FINAL_REPORT.md",
+   "action": "include",
+   "bytes": 8654
+  },
+  {
+   "path": "Reports/WEBSITE_VALIDATION_REPORT.md",
+   "action": "include",
+   "bytes": 959
+  },
+  {
+   "path": "Research_Trends/TREND_SYNTHESIS.md",
+   "action": "include",
+   "bytes": 6147
+  },
+  {
+   "path": "Scripts/_phase1_1_bi_registry_append.py",
+   "action": "include_scrubbed",
+   "bytes": 37214
+  },
+  {
+   "path": "Scripts/audit_phase1_1_integrity.py",
+   "action": "include",
+   "bytes": 7750
+  },
+  {
+   "path": "Scripts/build_gap_matrix.py",
+   "action": "include",
+   "bytes": 6343
+  },
+  {
+   "path": "Scripts/build_phase1_progress.py",
+   "action": "include",
+   "bytes": 3287
+  },
+  {
+   "path": "Scripts/build_phase2_derived.py",
+   "action": "include_scrubbed",
+   "bytes": 10344
+  },
+  {
+   "path": "Scripts/build_phase2_mapping.py",
+   "action": "include",
+   "bytes": 20237
+  },
+  {
+   "path": "Scripts/build_phase2_trends.py",
+   "action": "include",
+   "bytes": 11965
+  },
+  {
+   "path": "Scripts/build_phase3_freeze_manifest.py",
+   "action": "include",
+   "bytes": 4448
+  },
+  {
+   "path": "Scripts/build_phase3_registers.py",
+   "action": "include",
+   "bytes": 14764
+  },
+  {
+   "path": "Scripts/build_taxonomy_baseline.py",
+   "action": "include",
+   "bytes": 5258
+  },
+  {
+   "path": "Scripts/build_website_data.py",
+   "action": "include",
+   "bytes": 36066
+  },
+  {
+   "path": "Scripts/finalize_phase1_1_status.py",
+   "action": "include",
+   "bytes": 2912
+  },
+  {
+   "path": "Scripts/fix_generated_report_encoding.py",
+   "action": "include",
+   "bytes": 996
+  },
+  {
+   "path": "Scripts/merge_phase1_registries.py",
+   "action": "include",
+   "bytes": 4689
+  },
+  {
+   "path": "Scripts/normalize_claim_markers.py",
+   "action": "include",
+   "bytes": 1825
+  },
+  {
+   "path": "Scripts/reconcile_phase3_coverage.py",
+   "action": "include",
+   "bytes": 5552
+  },
+  {
+   "path": "Scripts/register_proposed_methods.py",
+   "action": "include",
+   "bytes": 6185
+  },
+  {
+   "path": "Scripts/regression_1_2.py",
+   "action": "include",
+   "bytes": 7384
+  },
+  {
+   "path": "Scripts/validate_discovery_relationships.py",
+   "action": "include",
+   "bytes": 5603
+  },
+  {
+   "path": "Scripts/validate_phase1.py",
+   "action": "include",
+   "bytes": 7863
+  },
+  {
+   "path": "Scripts/validate_phase2.py",
+   "action": "include",
+   "bytes": 6731
+  },
+  {
+   "path": "Scripts/validate_phase3.py",
+   "action": "include",
+   "bytes": 11000
+  },
+  {
+   "path": "Scripts/validate_website.py",
+   "action": "include",
+   "bytes": 6441
+  },
+  {
+   "path": "Scripts/verify_freeze_checksums.py",
+   "action": "include",
+   "bytes": 1591
+  },
+  {
+   "path": "Site/README.md",
+   "action": "include",
+   "bytes": 5296
+  },
+  {
+   "path": "Site/astro.config.mjs",
+   "action": "include",
+   "bytes": 1280
+  },
+  {
+   "path": "Site/package-lock.json",
+   "action": "include",
+   "bytes": 201178
+  },
+  {
+   "path": "Site/package.json",
+   "action": "include",
+   "bytes": 362
+  },
+  {
+   "path": "Site/public/discovery-index.json",
+   "action": "include",
+   "bytes": 3469787
+  },
+  {
+   "path": "Site/public/favicon.svg",
+   "action": "include",
+   "bytes": 499
+  },
+  {
+   "path": "Site/public/search-index.json",
+   "action": "include",
+   "bytes": 2356422
+  },
+  {
+   "path": "Site/src/components/Badge.astro",
+   "action": "include",
+   "bytes": 386
+  },
+  {
+   "path": "Site/src/components/CoverageBars.astro",
+   "action": "include",
+   "bytes": 641
+  },
+  {
+   "path": "Site/src/components/FacultyCard.astro",
+   "action": "include",
+   "bytes": 1089
+  },
+  {
+   "path": "Site/src/components/FieldCard.astro",
+   "action": "include",
+   "bytes": 635
+  },
+  {
+   "path": "Site/src/components/Limitations.astro",
+   "action": "include",
+   "bytes": 258
+  },
+  {
+   "path": "Site/src/components/Related.astro",
+   "action": "include",
+   "bytes": 487
+  },
+  {
+   "path": "Site/src/components/Stat.astro",
+   "action": "include",
+   "bytes": 260
+  },
+  {
+   "path": "Site/src/components/StatusBadge.astro",
+   "action": "include",
+   "bytes": 6399
+  },
+  {
+   "path": "Site/src/components/TrendCard.astro",
+   "action": "include",
+   "bytes": 555
+  },
+  {
+   "path": "Site/src/content.config.ts",
+   "action": "include",
+   "bytes": 424
+  },
+  {
+   "path": "Site/src/content/fields/FLD-BI-01.md",
+   "action": "include",
+   "bytes": 19915
+  },
+  {
+   "path": "Site/src/content/fields/FLD-BI-02.md",
+   "action": "include",
+   "bytes": 17354
+  },
+  {
+   "path": "Site/src/content/fields/FLD-BI-03.md",
+   "action": "include",
+   "bytes": 22068
+  },
+  {
+   "path": "Site/src/content/fields/FLD-BI-04.md",
+   "action": "include",
+   "bytes": 22212
+  },
+  {
+   "path": "Site/src/content/fields/FLD-BI-05.md",
+   "action": "include",
+   "bytes": 23170
+  },
+  {
+   "path": "Site/src/content/fields/FLD-BI-06.md",
+   "action": "include",
+   "bytes": 21141
+  },
+  {
+   "path": "Site/src/content/fields/FLD-BI-07.md",
+   "action": "include",
+   "bytes": 18889
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EM-01.md",
+   "action": "include",
+   "bytes": 16925
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EM-02.md",
+   "action": "include",
+   "bytes": 19377
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EM-03.md",
+   "action": "include",
+   "bytes": 14274
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EM-04.md",
+   "action": "include",
+   "bytes": 12541
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EM-05.md",
+   "action": "include",
+   "bytes": 12052
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EM-06.md",
+   "action": "include",
+   "bytes": 13381
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EN-01.md",
+   "action": "include",
+   "bytes": 14328
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EN-02.md",
+   "action": "include",
+   "bytes": 18451
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EN-03.md",
+   "action": "include",
+   "bytes": 15100
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EN-04.md",
+   "action": "include",
+   "bytes": 10370
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EN-05.md",
+   "action": "include",
+   "bytes": 11540
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EN-06.md",
+   "action": "include",
+   "bytes": 14792
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EN-07.md",
+   "action": "include",
+   "bytes": 15514
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EN-08.md",
+   "action": "include",
+   "bytes": 13273
+  },
+  {
+   "path": "Site/src/content/fields/FLD-EN-09.md",
+   "action": "include",
+   "bytes": 13126
+  },
+  {
+   "path": "Site/src/content/fields/FLD-MA-01.md",
+   "action": "include",
+   "bytes": 20931
+  },
+  {
+   "path": "Site/src/content/fields/FLD-MA-02.md",
+   "action": "include",
+   "bytes": 12612
+  },
+  {
+   "path": "Site/src/content/fields/FLD-MA-03.md",
+   "action": "include",
+   "bytes": 13411
+  },
+  {
+   "path": "Site/src/content/fields/FLD-MA-04.md",
+   "action": "include",
+   "bytes": 13202
+  },
+  {
+   "path": "Site/src/content/fields/FLD-MA-05.md",
+   "action": "include",
+   "bytes": 16563
+  },
+  {
+   "path": "Site/src/content/fields/FLD-MA-06.md",
+   "action": "include",
+   "bytes": 19244
+  },
+  {
+   "path": "Site/src/content/fields/FLD-MA-07.md",
+   "action": "include",
+   "bytes": 22145
+  },
+  {
+   "path": "Site/src/content/fields/FLD-MA-08.md",
+   "action": "include",
+   "bytes": 16971
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PI-01.md",
+   "action": "include",
+   "bytes": 18797
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PI-02.md",
+   "action": "include",
+   "bytes": 16584
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PI-03.md",
+   "action": "include",
+   "bytes": 21445
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PI-04.md",
+   "action": "include",
+   "bytes": 19570
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PI-05.md",
+   "action": "include",
+   "bytes": 18960
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PI-06.md",
+   "action": "include",
+   "bytes": 18754
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PI-07.md",
+   "action": "include",
+   "bytes": 20192
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PI-08.md",
+   "action": "include",
+   "bytes": 25005
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PS-01.md",
+   "action": "include",
+   "bytes": 18750
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PS-02.md",
+   "action": "include",
+   "bytes": 17543
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PS-03.md",
+   "action": "include",
+   "bytes": 16695
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PS-04.md",
+   "action": "include",
+   "bytes": 15453
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PS-05.md",
+   "action": "include",
+   "bytes": 16843
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PS-06.md",
+   "action": "include",
+   "bytes": 17461
+  },
+  {
+   "path": "Site/src/content/fields/FLD-PS-07.md",
+   "action": "include",
+   "bytes": 18574
+  },
+  {
+   "path": "Site/src/content/fields/FLD-RE-01.md",
+   "action": "include",
+   "bytes": 16538
+  },
+  {
+   "path": "Site/src/content/fields/FLD-RE-02.md",
+   "action": "include",
+   "bytes": 17008
+  },
+  {
+   "path": "Site/src/content/fields/FLD-RE-03.md",
+   "action": "include",
+   "bytes": 14466
+  },
+  {
+   "path": "Site/src/content/fields/FLD-RE-04.md",
+   "action": "include",
+   "bytes": 11597
+  },
+  {
+   "path": "Site/src/content/fields/FLD-RE-05.md",
+   "action": "include",
+   "bytes": 12564
+  },
+  {
+   "path": "Site/src/content/fields/FLD-RE-06.md",
+   "action": "include",
+   "bytes": 11286
+  },
+  {
+   "path": "Site/src/content/fields/FLD-RE-07.md",
+   "action": "include",
+   "bytes": 15663
+  },
+  {
+   "path": "Site/src/content/fields/FLD-SE-01.md",
+   "action": "include",
+   "bytes": 13038
+  },
+  {
+   "path": "Site/src/content/fields/FLD-SE-02.md",
+   "action": "include",
+   "bytes": 13033
+  },
+  {
+   "path": "Site/src/content/fields/FLD-SE-03.md",
+   "action": "include",
+   "bytes": 11095
+  },
+  {
+   "path": "Site/src/content/fields/FLD-SE-04.md",
+   "action": "include",
+   "bytes": 20004
+  },
+  {
+   "path": "Site/src/content/fields/FLD-SE-05.md",
+   "action": "include",
+   "bytes": 16736
+  },
+  {
+   "path": "Site/src/content/fields/FLD-SE-06.md",
+   "action": "include",
+   "bytes": 22050
+  },
+  {
+   "path": "Site/src/content/fields/FLD-SE-07.md",
+   "action": "include",
+   "bytes": 18774
+  },
+  {
+   "path": "Site/src/content/fields/FLD-SE-08.md",
+   "action": "include",
+   "bytes": 20459
+  },
+  {
+   "path": "Site/src/content/fields/FLD-SE-09.md",
+   "action": "include",
+   "bytes": 23121
+  },
+  {
+   "path": "Site/src/content/fields/FLD-TF-01.md",
+   "action": "include",
+   "bytes": 17409
+  },
+  {
+   "path": "Site/src/content/fields/FLD-TF-02.md",
+   "action": "include",
+   "bytes": 15741
+  },
+  {
+   "path": "Site/src/content/fields/FLD-TF-03.md",
+   "action": "include",
+   "bytes": 17977
+  },
+  {
+   "path": "Site/src/content/fields/FLD-TF-04.md",
+   "action": "include",
+   "bytes": 17282
+  },
+  {
+   "path": "Site/src/content/fields/FLD-TF-05.md",
+   "action": "include",
+   "bytes": 19835
+  },
+  {
+   "path": "Site/src/content/fields/FLD-TF-06.md",
+   "action": "include",
+   "bytes": 14884
+  },
+  {
+   "path": "Site/src/data/audit_semantics.json",
+   "action": "include",
+   "bytes": 357858
+  },
+  {
+   "path": "Site/src/data/authorship_status.json",
+   "action": "include",
+   "bytes": 680
+  },
+  {
+   "path": "Site/src/data/claims.json",
+   "action": "include",
+   "bytes": 554402
+  },
+  {
+   "path": "Site/src/data/crossinst.json",
+   "action": "include",
+   "bytes": 22223
+  },
+  {
+   "path": "Site/src/data/crosswalk.json",
+   "action": "include",
+   "bytes": 12060
+  },
+  {
+   "path": "Site/src/data/doi_status.json",
+   "action": "include",
+   "bytes": 671
+  },
+  {
+   "path": "Site/src/data/domains.json",
+   "action": "include",
+   "bytes": 1094
+  },
+  {
+   "path": "Site/src/data/faculty.json",
+   "action": "include",
+   "bytes": 466055
+  },
+  {
+   "path": "Site/src/data/field_citations.json",
+   "action": "include",
+   "bytes": 28125
+  },
+  {
+   "path": "Site/src/data/field_guides.json",
+   "action": "include",
+   "bytes": 178761
+  },
+  {
+   "path": "Site/src/data/field_status.json",
+   "action": "include",
+   "bytes": 1877
+  },
+  {
+   "path": "Site/src/data/fieldcov.json",
+   "action": "include",
+   "bytes": 14062
+  },
+  {
+   "path": "Site/src/data/fields.json",
+   "action": "include",
+   "bytes": 54543
+  },
+  {
+   "path": "Site/src/data/institution.json",
+   "action": "include",
+   "bytes": 4406
+  },
+  {
+   "path": "Site/src/data/issues.json",
+   "action": "include",
+   "bytes": 19643
+  },
+  {
+   "path": "Site/src/data/links.json",
+   "action": "include",
+   "bytes": 236681
+  },
+  {
+   "path": "Site/src/data/meta.json",
+   "action": "include",
+   "bytes": 1098
+  },
+  {
+   "path": "Site/src/data/publinks.json",
+   "action": "include",
+   "bytes": 57137
+  },
+  {
+   "path": "Site/src/data/pubs.json",
+   "action": "include",
+   "bytes": 436876
+  },
+  {
+   "path": "Site/src/data/questions.json",
+   "action": "include",
+   "bytes": 125363
+  },
+  {
+   "path": "Site/src/data/relations.json",
+   "action": "include",
+   "bytes": 129538
+  },
+  {
+   "path": "Site/src/data/sources.json",
+   "action": "include",
+   "bytes": 410482
+  },
+  {
+   "path": "Site/src/data/summary.json",
+   "action": "include",
+   "bytes": 1171
+  },
+  {
+   "path": "Site/src/data/topics.json",
+   "action": "include",
+   "bytes": 116461
+  },
+  {
+   "path": "Site/src/data/trends.json",
+   "action": "include",
+   "bytes": 17909
+  },
+  {
+   "path": "Site/src/data/vocab.json",
+   "action": "include",
+   "bytes": 15371
+  },
+  {
+   "path": "Site/src/data/website-data-manifest.json",
+   "action": "include",
+   "bytes": 16869
+  },
+  {
+   "path": "Site/src/layouts/BaseLayout.astro",
+   "action": "include",
+   "bytes": 3474
+  },
+  {
+   "path": "Site/src/pages/404.astro",
+   "action": "include",
+   "bytes": 632
+  },
+  {
+   "path": "Site/src/pages/about/index.astro",
+   "action": "include",
+   "bytes": 6106
+  },
+  {
+   "path": "Site/src/pages/claims/[id].astro",
+   "action": "include",
+   "bytes": 7352
+  },
+  {
+   "path": "Site/src/pages/evidence/index.astro",
+   "action": "include",
+   "bytes": 16682
+  },
+  {
+   "path": "Site/src/pages/explore/index.astro",
+   "action": "include",
+   "bytes": 14648
+  },
+  {
+   "path": "Site/src/pages/faculty/[id].astro",
+   "action": "include",
+   "bytes": 9609
+  },
+  {
+   "path": "Site/src/pages/faculty/index.astro",
+   "action": "include",
+   "bytes": 5887
+  },
+  {
+   "path": "Site/src/pages/fields/[id].astro",
+   "action": "include",
+   "bytes": 14418
+  },
+  {
+   "path": "Site/src/pages/index.astro",
+   "action": "include",
+   "bytes": 5632
+  },
+  {
+   "path": "Site/src/pages/institutions/index.astro",
+   "action": "include",
+   "bytes": 4961
+  },
+  {
+   "path": "Site/src/pages/methods/[id].astro",
+   "action": "include",
+   "bytes": 4403
+  },
+  {
+   "path": "Site/src/pages/publications/[id].astro",
+   "action": "include",
+   "bytes": 6366
+  },
+  {
+   "path": "Site/src/pages/questions/[id].astro",
+   "action": "include",
+   "bytes": 3974
+  },
+  {
+   "path": "Site/src/pages/search/index.astro",
+   "action": "include",
+   "bytes": 22111
+  },
+  {
+   "path": "Site/src/pages/sources/[id].astro",
+   "action": "include",
+   "bytes": 4819
+  },
+  {
+   "path": "Site/src/pages/subfields/[id].astro",
+   "action": "include",
+   "bytes": 9987
+  },
+  {
+   "path": "Site/src/pages/taxonomy/index.astro",
+   "action": "include",
+   "bytes": 5909
+  },
+  {
+   "path": "Site/src/pages/technologies/[id].astro",
+   "action": "include",
+   "bytes": 3503
+  },
+  {
+   "path": "Site/src/pages/topics/[id].astro",
+   "action": "include",
+   "bytes": 4112
+  },
+  {
+   "path": "Site/src/pages/trends/[id].astro",
+   "action": "include",
+   "bytes": 4182
+  },
+  {
+   "path": "Site/src/pages/trends/index.astro",
+   "action": "include",
+   "bytes": 5303
+  },
+  {
+   "path": "Site/src/plugins/fix-multiline-math.mjs",
+   "action": "include",
+   "bytes": 4439
+  },
+  {
+   "path": "Site/src/plugins/heading-ids.mjs",
+   "action": "include",
+   "bytes": 2170
+  },
+  {
+   "path": "Site/src/plugins/normalize-math.mjs",
+   "action": "include",
+   "bytes": 8959
+  },
+  {
+   "path": "Site/src/plugins/strip-inline-citations.mjs",
+   "action": "include",
+   "bytes": 1339
+  },
+  {
+   "path": "Site/src/scripts/filter-ui.ts",
+   "action": "include",
+   "bytes": 3518
+  },
+  {
+   "path": "Site/src/styles/global.css",
+   "action": "include",
+   "bytes": 19235
+  },
+  {
+   "path": "Site/tsconfig.json",
+   "action": "include",
+   "bytes": 94
+  }
+ ],
+ "notes": "Historical release copies (1.1-1.6) in snapshot are privacy-normalized public copies with regenerated snapshot-local manifests; internal originals byte-unchanged. Release 1.7 copied verbatim (already normalized)."
+}
