@@ -1,0 +1,56 @@
+---
+// Iteration 15: verification-depth legend. Counts come from the release
+// audit overlay (copied into audit_semantics.json by the builder and
+// recomputed there). Explanations restate what each recorded depth code
+// denotes; codes without a specific explanation are shown with a neutral
+// note rather than interpreted. Nothing is upgraded: a claim whose depth
+// is REGISTRY_METADATA_ONLY stays exactly that, here and everywhere.
+import audit from '../data/audit_semantics.json';
+interface Props { heading?: string; }
+const { heading = 'How thoroughly was each claim checked?' } = Astro.props as Props;
+const depthCounts: Record<string, number> = (audit as any).verification_depth_counts || {};
+const totalClaims = Object.values(depthCounts).reduce((a: number, b: number) => a + (b as number), 0);
+const metaOnly = depthCounts['REGISTRY_METADATA_ONLY'] || 0;
+const sv = (audit as any).source_verification_summary || { total: 0, full_text_mentioned: 0, abstract_mentioned: 0 };
+const explain: Record<string, string> = {
+  REGISTRY_METADATA_ONLY: 'Bibliographic registry metadata checked (title, authors, venue, DOI status). The source full text was not independently re-read for this claim.',
+  METADATA_ONLY: 'Metadata-level check only; no full-text reading is recorded.',
+  BIBLIOGRAPHIC_ONLY: 'Bibliographic record checked; no full-text reading is recorded.',
+  PARTIAL_METADATA: 'Only part of the metadata could be checked.',
+  PARTIAL_BIBLIOGRAPHIC: 'Partial bibliographic check; details are incomplete.',
+  REGISTRY_FULL_TEXT_STATUS: 'The registry records a full-text status for the source. See the claim note for what was consulted.',
+  FULL_TEXT_CONFIRMED: 'The audit record states the full text was confirmed for this claim.',
+  PUBLISHER_PDF: 'A publisher PDF is recorded as the verification basis.',
+  PUBLISHER_PAGE_CONFIRMED: 'The publisher page was confirmed; this is page-level, not necessarily full-text, verification.',
+  REGISTRY_PLUS_PUBLISHER_SUMMARY: 'Registry data plus a publisher summary were used; not a full-text check.',
+  REGISTRY_PLUS_SOURCE_CONTEXT: 'Registry data plus surrounding source context were used.',
+  REGISTRY_PLUS_CROSS_FIELD_CHECK: 'Registry data plus a cross-field consistency check were used.',
+  REGISTRY_PLUS_DOMAIN_KNOWLEDGE: 'Registry data plus general domain knowledge were used; treat as weaker than source checks.',
+  METADATA_AND_ABSTRACT: 'Metadata and abstract were checked; the full text was not recorded as read.',
+  GAP_RECORD: 'No source is attached: this record documents missing evidence.',
+  ASSUMPTION_ONLY: 'The statement is recorded as an assumption, not as a verified finding.',
+  ASSUMPTION_OR_INTERPRETATION_ONLY: 'The statement is recorded as an assumption or interpretation, not as a verified finding.',
+  INTERPRETATION_ONLY: 'The statement is recorded as an interpretation, not a directly verified finding.',
+  INTERNALLY_INCONSISTENT_RECORD: 'The underlying record is internally inconsistent; see the claim note.',
+  OFFICIAL_SOURCE: 'An official source is recorded as the basis; see the claim note for its scope.',
+  SOURCE_TYPE_OFFICIAL: 'The source is an official-type record; see the claim note for its scope.',
+};
+const rows = Object.entries(depthCounts).sort((a, b) => b[1] - a[1]);
+const pct = totalClaims ? Math.round((metaOnly / totalClaims) * 100) : 0;
+---
+<section class="panel" id="verification-depth" aria-labelledby="verification-depth-heading">
+  <h2 id="verification-depth-heading">{heading}</h2>
+  <p>“Verified” on this site has measurable depths, and they are not equally strong.
+  Of the {totalClaims} claims with an audit record, <strong>{metaOnly} ({pct}%) rest on registry metadata only</strong> —
+  the bibliographic record was checked, but the source full text was not independently re-read for those claims.
+  On the source side, {sv.full_text_mentioned} of {sv.total} sources carry a verification string mentioning a full-text check,
+  and {sv.abstract_mentioned} mention an abstract check; the rest are metadata-level checks (publisher page, Crossref, index records).
+  A claim whose status reads <span class="mono">VERIFIED_WITH_QUALIFICATIONS</span> therefore still needs its depth read before it is relied on.</p>
+  <details>
+    <summary>Verification-depth codes in this release ({rows.length} codes, verbatim)</summary>
+    <ul class="tight small">
+      {rows.map(([code, n]) => <li><span class="mono">{code}</span> — {n} claim{n === 1 ? '' : 's'}{explain[code] ? `: ${explain[code]}` : ': recorded verbatim; see the claim note for what was consulted.'}</li>)}
+    </ul>
+    <p class="small muted">Counts are recomputed from the release audit overlay by the site builder. No claim has been upgraded to a deeper verification level by this page.</p>
+  </details>
+</section>

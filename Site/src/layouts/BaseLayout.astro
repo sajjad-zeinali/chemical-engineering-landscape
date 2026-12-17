@@ -9,7 +9,7 @@ interface Props {
   noindex?: boolean;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
-const { title, description = 'Evidence-based map of global Chemical Engineering research', crumbs = [], noindex = false, jsonLd } = Astro.props;
+const { title, description = 'Curated, evidence-based map of chemical engineering research fields, researchers, questions and sources', crumbs = [], noindex = false, jsonLd } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const nav = [
   { href: '', label: 'Overview', matches: [] },

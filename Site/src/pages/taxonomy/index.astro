@@ -17,12 +17,19 @@ function domainSummary(id: string) {
   const meths = new Set((relations as any[]).filter(r => set.has(r.from_id) && r.to_id.startsWith('MTH-')).map(r => r.to_id)).size;
   const people = new Set((links as any[]).filter(l => set.has(l.field_id)).map(l => l.faculty_id)).size;
   const trs = (trends as any[]).filter(t => t.domain_id === id).length;
-  return `${ids.length} fields · ${subs} subfields · ${tops} topics · ${meths} methods · ${people} mapped researchers · ${trs} trend signals`;
+  return `${ids.length} fields · ${subs} indicative subfields · ${tops} topics · ${meths} registered methods · ${people} mapped researchers · ${trs} trend signals`;
 }
 ---
 <BaseLayout title="Fields" crumbs={[{label:'Fields'}]} description="Browse nine domains, 67 chemical engineering fields and their indicative subfields.">
   <h1>Research fields</h1>
   <p class="lede">Nine domains, 67 fields and 301 indicative subfields. Field identifiers are stable at version 1.0. COMPLETE and PARTIAL describe how well a field is documented here, not its scientific importance.</p>
+
+  <section class="panel info" aria-labelledby="taxonomy-principle-heading">
+    <h2 id="taxonomy-principle-heading">How this hierarchy works — and what it does not claim</h2>
+    <p>The nine domains deliberately mix kinds of thing, because chemical engineering does: scientific foundations (for example thermodynamics), unit operations (for example distillation), application sectors (for example petroleum and minerals), and emerging frontiers (for example AI-driven methods). Each field has exactly one parent domain so identifiers stay stable; its other facets are carried by cross-references on the field page rather than by duplicate placements.</p>
+    <p class="small">The 301 <strong>indicative subfields</strong> are taxonomy names under the 67 documented fields — they indicate areas within a field and do not each have a fully developed field document. Only the 67 fields have full documents; subfield pages state plainly where a name has no narrative of its own. Domain method counts above are <strong>registered</strong> relation counts; several domains (notably the foundation, biotechnology, process-systems and emerging domains) register few or no method relations although their field documents name methods in prose — field pages separate the two.</p>
+    <p class="small">Scope: the disciplinary taxonomy draws on international literature, but the mapped researcher/publication dataset covers <strong>three Iranian universities (UT, SUT, AUT)</strong> only. This is a curated research taxonomy with a geographically limited faculty dataset, not a global faculty census.</p>
+  </section>
 
   <nav class="panel domain-index" aria-label="Research domains">
     <h2>Jump to a domain</h2>

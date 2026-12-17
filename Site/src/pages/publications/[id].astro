@@ -59,6 +59,13 @@ const bibtex = bibLines.join('\n');
   <h1>{item.title}</h1>
   <p class="lede">{item.journal || 'Journal not recorded'}{item.type ? ` · ${item.type}` : ''}</p>
 
+  {(item.publication_status || (Number(item.year) > new Date().getFullYear())) && (
+    <section class="panel info" aria-labelledby="pub-date-heading">
+      <h2 id="pub-date-heading">About this record's year ({item.year || 'not recorded'})</h2>
+      <p>{item.publication_status ? <>Publication status as recorded: <strong>{item.publication_status}</strong>.</> : null}{Number(item.year) > new Date().getFullYear() ? ' The recorded year is ahead of the current date, so it should be read as the issue year in a publisher record, not as a confirmed publication year. Check the publisher record (DOI where recorded) before citing the year.' : ''}</p>
+    </section>
+  )}
+
   <div class="panel info">
     <h2>Attribution and uncertainty</h2>
     <p class="status-line"><strong>Authorship status:</strong> <StatusBadge group="authorship" code={authorshipCode} /></p>
@@ -69,7 +76,8 @@ const bibtex = bibLines.join('\n');
   </div>
 
   <div class="panel"><table><tbody>
-    <tr><th scope="row">Year</th><td>{item.year || 'not recorded'}</td></tr>
+    <tr><th scope="row">Year (issue year as recorded)</th><td>{item.year || 'not recorded'}</td></tr>
+    <tr><th scope="row">Publication status (as recorded)</th><td class="small">{item.publication_status || 'Not recorded in this release — no status has been assumed.'}</td></tr>
     <tr><th scope="row">DOI</th><td>
       {hasRealDoi
         ? <><a href={'https://doi.org/' + item.doi_value} rel="noopener">{item.doi_value}</a> <StatusBadge group="doi" code="REAL_DOI" /></>

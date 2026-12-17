@@ -44,11 +44,23 @@ const mappingHeadings: Record<string,string> = {
   occasional_fields: 'Occasional fields',
   unverified_claims: 'Unverified claims',
 };
+// Collection-wide PRIMARY signal profile (Iteration 15), recomputed from the
+// recorded mapping signals so this page can state plainly how thin some
+// PRIMARY bases are: most rest on a single publication-title match,
+// corroborated (in most cases) by a declared or core research area.
+let primarySingleHit = 0;
+let primaryTotal = 0;
+for (const f of faculty as any[]) {
+  for (const a of f.primary_fields || []) {
+    primaryTotal++;
+    if ((a.signals?.publication_title_hits ?? 0) === 1) primarySingleHit++;
+  }
+}
 const limitations = [
   person.coverage_status === 'NO_PUBLICATION_RECORD'
     ? 'No publication is linked to this researcher in the available evidence. The fields below come from declared research areas and claim-level sources. This is a coverage fact, not evidence of inactivity.'
     : `This collection records ${activeCount} publication link${activeCount === 1 ? '' : 's'} for this researcher. It is not a complete publication record.`,
-  'PRIMARY means publication-backed and coherent work; SECONDARY is a distinct supporting line; OCCASIONAL rests on a declaration or limited evidence. These describe evidence strength, not research quality.',
+  `PRIMARY is the strongest mapping tier in this collection and rests on a recorded publication-title match, usually with declared-area or core-area corroboration — but the base can be thin: across the collection, ${primarySingleHit} of ${primaryTotal} PRIMARY links rest on exactly one publication-title hit in their recorded signals. The per-field signals below show the basis for each mapping here. Tiers describe recorded evidence strength only; they do not imply supervision availability, endorsement or institutional approval.`,
   'High confidence denotes the strongest evidence used here. Medium confidence and Low confidence denote weaker evidence; they are not equivalent to High confidence. Qualified and unverified attributions are never presented as confirmed.',
   'Co-authored papers show collaboration, not sole ownership of the research.',
 ];
@@ -101,7 +113,12 @@ const limitations = [
             <td>{a.attribution_status ? <StatusBadge group="attribution" code={a.attribution_status} /> : <span class="small muted">No separate qualification</span>}</td>
             <td class="small">{a.evidence_strength}</td>
             <td class="small mono">{(a.evidence || []).slice(0,4).join(', ') || '—'}</td>
-            <td class="small muted">{a.rationale}{(a.unresolved || []).length ? ' · ' + a.unresolved.join('; ') : ''}{a.audit_note ? ' · ' + a.audit_note : ''}{a.evidence_basis ? ' · basis: ' + a.evidence_basis : ''}{a.primary_evidence_review ? ' · ' + a.primary_evidence_review : ''}</td>
+            <td class="small muted">{a.signals ? <>Signals: {[
+              a.signals.publication_title_hits != null ? `${a.signals.publication_title_hits} publication-title match${a.signals.publication_title_hits === 1 ? '' : 'es'} in the recorded publication list` : null,
+              a.signals.core_area_hit === true ? 'core research area recorded' : a.signals.core_area_hit === false ? 'no core-area hit recorded' : null,
+              a.signals.declared_area_hit === true ? 'declared research area also records this field' : a.signals.declared_area_hit === false ? 'declared area does not record this field' : null,
+              a.signals.evidence_rows != null ? `${a.signals.evidence_rows} evidence row${a.signals.evidence_rows === 1 ? '' : 's'}` : null,
+            ].filter(Boolean).join('; ')}. </> : null}{a.rationale}{(a.unresolved || []).length ? ' · ' + a.unresolved.join('; ') : ''}{a.audit_note ? ' · ' + a.audit_note : ''}{a.evidence_basis ? ' · basis: ' + a.evidence_basis : ''}{a.primary_evidence_review ? ' · ' + a.primary_evidence_review : ''}</td>
           </tr>)}
         </tbody>
       </table>

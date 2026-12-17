@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Limitations from '../../components/Limitations.astro';
+import VerificationLegend from '../../components/VerificationLegend.astro';
 import sources from '../../data/sources.json';
 import claims from '../../data/claims.json';
 import topics from '../../data/topics.json';
@@ -57,6 +58,8 @@ const FIRST_PAGE: Record<string, number> = { sources: 30, claims: 30, topics: 40
     </ul>
     <p class="small muted">Open any claim identifier to see its statement and assessment on a dedicated page.</p>
   </details>
+
+  <VerificationLegend />
 
   <Limitations items={[
     `The ${meta.counts.sources} sources here form a curated collection, not a representative sample of the global literature.`,
@@ -115,14 +118,14 @@ const FIRST_PAGE: Record<string, number> = { sources: 30, claims: 30, topics: 40
 
   <section id="methods" class="grid cols-2">
     <div class="panel" data-section="methods"><h2>Methods ({(vocab.methods as any[]).length})</h2>
-      <ul class="clean">{(vocab.methods as any[]).map(m => <li class="frow" data-entity="methods" data-text={(m.id+' '+m.name).toLowerCase()}><a href={base + 'methods/' + m.id + '/'}>{m.id}</a> — {m.name} <span class="small muted">{m.kind}</span></li>)}</ul></div>
+      <ul class="clean">{(vocab.methods as any[]).map(m => <li class="frow" data-entity="methods" data-text={(m.id+' '+m.name).toLowerCase()}><a href={base + 'methods/' + m.id + '/'}>{m.id}</a> — {m.name} <span class="small muted">{m.kind}{m.definition ? '' : ' · no definition recorded'}</span></li>)}</ul><p class="small muted">{(vocab.methods as any[]).filter((m: any) => String(m.definition || '').trim()).length} of {(vocab.methods as any[]).length} methods carry a recorded definition in this release.</p></div>
     <div class="panel" data-section="technologies"><h2>Technologies ({(vocab.technologies as any[]).length})</h2>
-      <ul class="clean">{(vocab.technologies as any[]).map(m => <li class="frow" data-entity="technologies" data-text={(m.id+' '+m.name).toLowerCase()}><a href={base + 'technologies/' + m.id + '/'}>{m.id}</a> — {m.name}</li>)}</ul></div>
+      <ul class="clean">{(vocab.technologies as any[]).map(m => <li class="frow" data-entity="technologies" data-text={(m.id+' '+m.name).toLowerCase()}><a href={base + 'technologies/' + m.id + '/'}>{m.id}</a> — {m.name}</li>)}</ul><p class="small muted">No technology entry carries a recorded description in this release (name and ID only).</p></div>
   </section>
 
   <section id="relations" class="panel" data-section="relations">
     <h2>Typed relations <span class="mono small muted">{(relations as any[]).length} edges</span></h2>
-    <p class="small muted">Field-to-method, technology, process, application and field edges support the related-record panels on field pages. List-based navigation is always available; no graph is required.</p>
+    <p class="small muted">Field-to-method, technology, process, application and field edges support the related-record panels on field pages. List-based navigation is always available; no graph is required. Note the register is incomplete by field: some fields name methods only in their document prose (shown separately on field and method pages as document-derived mentions) — edges here are the registered relations only.</p>
     <table><thead><tr><th scope="col">From</th><th scope="col">Relation</th><th scope="col">To</th></tr></thead><tbody id="relations-body">
       {(relations as any[]).slice(0, FIRST_PAGE.relations).map((r: any) => <tr class="frow" data-entity="relations" data-text={(r.from_id+' '+r.relation+' '+r.to_id).toLowerCase()}><td class="mono">{r.from_id}</td><td>{r.relation}</td><td class="mono">{r.to_id}</td></tr>)}
     </tbody></table>

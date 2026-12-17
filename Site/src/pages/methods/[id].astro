@@ -9,6 +9,7 @@ import domains from '../../data/domains.json';
 import topics from '../../data/topics.json';
 import sources from '../../data/sources.json';
 import meta from '../../data/meta.json';
+import fieldGuides from '../../data/field_guides.json';
 export function getStaticPaths() {
   return (vocab.methods as any[]).map((m) => ({ params: { id: m.id }, props: { item: m } }));
 }
@@ -25,6 +26,19 @@ const fieldRows = fieldIds.map((id: string) => {
 const topicRows = fieldIds.slice(0, 4).flatMap((id: string) => (topics as any[]).filter(t => t.field_id === id).slice(0, 2).map(t => ({ topic: t, fieldId: id })));
 const sourceRows = (item.source_ids || []).map((sid: string) => (sources as any[]).find(s => s.id === sid)).filter(Boolean);
 const related = fieldRows.slice(0, 3).map((r: any) => ({ label: `${r.field.id} — ${r.field.name}`, href: `fields/${r.field.id}/`, note: r.domain?.name || '' }));
+// Iteration 15: fields whose Section D explicitly names this method but which
+// have no registered uses_method relation. Derived mechanically from the
+// release documents by the builder; kept visibly distinct from registration.
+const registeredFieldIdSet = new Set(fieldIds as string[]);
+const docOnlyFieldRows = Object.entries(fieldGuides as any)
+  .filter(([, g]: [string, any]) => (g.doc_methods || []).some((m: any) => m.id === item.id))
+  .filter(([fid]: [string, any]) => !registeredFieldIdSet.has(fid))
+  .map(([fid, g]: [string, any]) => {
+    const f = (fields as any[]).find((x: any) => x.id === fid);
+    const d = (domains as any[]).find((x: any) => x.id === f?.domain_id);
+    return f ? { field: f, domain: d } : null;
+  }).filter(Boolean);
+const methodsWithDefinition = (vocab.methods as any[]).filter((m: any) => String(m.definition || '').trim()).length;
 ---
 <BaseLayout title={`${item.name} — Method`} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Methods',href:'evidence/#methods'},{label:item.id}]}>
   <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span><Badge kind={item.kind} text={item.kind || 'method'} /></div>
@@ -37,6 +51,8 @@ const related = fieldRows.slice(0, 3).map((r: any) => ({ label: `${r.field.id} �
     <table><tbody>
       <tr><th scope="row">Type</th><td>{item.kind || 'not recorded'}</td></tr>
       <tr><th scope="row">Also known as</th><td class="mono small">{(item.aliases || []).join(', ') || '—'}</td></tr>
+      <tr><th scope="row">Definition in {meta.release_id}</th><td>{definition ? 'Recorded in the vocabulary entry above.' : `Not recorded. Across the vocabulary, ${methodsWithDefinition} of ${(vocab.methods as any[]).length} methods carry a definition; the rest — including this one — are name, kind and (where present) aliases only. No definition has been invented for this page.`}</td></tr>
+      <tr><th scope="row">Sources in vocabulary</th><td>{(item.source_ids || []).length ? `${(item.source_ids || []).length} recorded (listed below)` : 'None attached to this vocabulary entry'}</td></tr>
     </tbody></table>
   </section>
 
@@ -46,6 +62,12 @@ const related = fieldRows.slice(0, 3).map((r: any) => ({ label: `${r.field.id} �
     <div class="small muted">{r.domain?.name ?? ''} · {r.field.scope_design}</div>
     {r.relation?.note ? <div class="small status-note">Relation note: {r.relation.note}</div> : null}
   </li>)}</ul> : <p class="muted">No field currently registers this method in the relation table.</p>}
+
+  {docOnlyFieldRows.length > 0 && <>
+    <h2>Also named in field documents (not registered)</h2>
+    <p class="small muted">These fields' Section D (Research methods) explicitly names this method by ID, but no <span class="mono">uses_method</span> relation is registered for them in {meta.release_id}. Document-derived mentions are shown separately so the register stays honest and the document stays readable.</p>
+    <ul class="clean">{docOnlyFieldRows.map((r: any) => <li><a href={base + 'fields/' + r.field.id + '/'}>{r.field.name}</a> <span class="mono small muted">{r.field.id}</span><div class="small muted">{r.domain?.name ?? ''}</div></li>)}</ul>
+  </>}
 
   {topicRows.length > 0 && <>
     <h2>Research topics in those fields</h2>

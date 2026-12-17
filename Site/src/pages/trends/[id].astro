@@ -32,6 +32,9 @@ const topicRows = (item.field_ids || []).slice(0, 4).flatMap((id: string) =>
   <p class="lede">{item.assessment}</p>
   <p class="small muted">What this signal represents: a qualitative observation of type “{item.dimension}” with the maturity label “{item.maturity_label}”. These are descriptive labels from the collection, not growth rates, popularity rankings or forecasts.</p>
 
+  {classification === 'UNSUPPORTED' && <section class="panel warn" aria-labelledby="unsupported-heading"><h2 id="unsupported-heading">Unsupported signal — not an established trend</h2><p>The release audit overlay classifies this signal as <span class="mono">UNSUPPORTED</span>: no supporting qualitative evidence was found in the collected sources. The record is preserved with its provenance so the gap stays visible; do not cite it as an established research trend.</p></section>}
+  {classification === 'WEAKLY_SUPPORTED' && <p class="status-note small">Support level: <strong>weakly supported</strong> — limited qualitative support in the collected sources; no statistical strength is implied. Treat accordingly.</p>}
+
   <Limitations title="Evidence limitation" items={[item.evidence_note, 'No global publication-growth rate, popularity ranking, market size or forecast is inferred from these sources.']} />
 
   <h2>Domain and related fields</h2>

@@ -12,15 +12,22 @@ const dims = Array.from(new Set((trends as any[]).map(t => t.dimension))).sort()
 const mats = Array.from(new Set((trends as any[]).map(t => t.maturity_label))).sort();
 const classes = Array.from(new Set(Object.values((audit as any).trend_classification || {}))).sort() as string[];
 const classOf = (id: string) => (audit as any).trend_classification?.[id] || '';
+// Iteration 15: UNSUPPORTED signals are preserved in the release but separated
+// here and hidden by default, so they cannot be mistaken for established
+// trends. WEAKLY_SUPPORTED signals stay visible with their badge.
+const supportedTrends = (trends as any[]).filter(t => classOf(t.id) !== 'UNSUPPORTED');
+const unsupportedTrends = (trends as any[]).filter(t => classOf(t.id) === 'UNSUPPORTED');
 ---
-<BaseLayout title="Global Research Trends" crumbs={[{label:'Trends'}]} description="22 evidence-anchored qualitative signals about international Chemical Engineering research directions.">
-  <h1>Global Research Trends</h1>
+<BaseLayout title="Research Trends — Qualitative Signals" crumbs={[{label:'Trends'}]} description="22 qualitative trend signals from a curated source registry. Signals are not bibliometric measurements, and the faculty dataset covers three Iranian universities.">
+  <h1>Research trends — qualitative signals</h1>
   <p class="lede">Twenty-two qualitative signals across all nine domains. Each signal names its dimension, maturity label, supporting sources and evidence limitations. No global growth rates, popularity rankings or market estimates are stored.</p>
 
   <Limitations items={[
-    'These signals are qualitative syntheses from a curated source registry, not a representative bibliometric sample.',
+    'These signals are qualitative syntheses from a curated source registry, not a representative bibliometric sample and not publication-growth measurements.',
+    'The taxonomy takes an international disciplinary perspective, but the mapped faculty and publication records cover three Iranian universities (UT, SUT, AUT) only. A "global" research direction must not be read as a globally representative faculty census.',
     'Publication counts, funding announcements or industrial interest are not treated as proof of scientific maturity.',
     'Every signal has quantitative_claim = false in the underlying data.',
+    unsupportedTrends.length ? `${unsupportedTrends.length} signal(s) are classified UNSUPPORTED in the release audit overlay (no supporting qualitative evidence was found in the collected sources). They are preserved below, hidden by default, and must not be cited as established trends.` : 'All signals are qualitative; none is a quantitative growth measurement.',
   ]} />
 
   <div data-filterbar>
@@ -37,11 +44,25 @@ const classOf = (id: string) => (audit as any).trend_classification?.[id] || '';
   </div>
 
   <div class="grid cols-2" id="trends">
-    {(trends as any[]).map(t => <div class="trend-item" data-text={(t.title + ' ' + t.assessment + ' ' + t.domain_id).toLowerCase()} data-domain={t.domain_id} data-dim={t.dimension} data-mat={t.maturity_label} data-cls={classOf(t.id)}>
+    {supportedTrends.map(t => <div class="trend-item" data-text={(t.title + ' ' + t.assessment + ' ' + t.domain_id).toLowerCase()} data-domain={t.domain_id} data-dim={t.dimension} data-mat={t.maturity_label} data-cls={classOf(t.id)}>
       <TrendCard trend={t} />
       {classOf(t.id) && <p class="small"><StatusBadge group="trend" code={classOf(t.id)} /> <span class="status-note">Qualitative support level — not a statistical measure.</span></p>}
     </div>)}
   </div>
+
+  {unsupportedTrends.length > 0 && (
+    <section class="panel warn" aria-labelledby="unsupported-trends-heading">
+      <h2 id="unsupported-trends-heading">Unsupported signals ({unsupportedTrends.length}) — preserved, not established</h2>
+      <p class="small">The release audit overlay classifies the signal(s) below as <span class="mono">UNSUPPORTED</span>: no supporting qualitative evidence was found in the collected sources. They are retained for provenance, hidden by default, and must not be cited as research trends.</p>
+      <label class="small"><input type="checkbox" id="show-unsupported" /> Show unsupported signals</label>
+      <div class="grid cols-2" id="unsupported-trends" hidden style="margin-top:12px">
+        {unsupportedTrends.map(t => <div class="trend-item" data-text={(t.title + ' ' + t.assessment + ' ' + t.domain_id).toLowerCase()} data-domain={t.domain_id} data-dim={t.dimension} data-mat={t.maturity_label} data-cls={classOf(t.id)}>
+          <TrendCard trend={t} />
+          <p class="small"><StatusBadge group="trend" code={classOf(t.id)} /> <span class="status-note">Unsupported — retained for provenance only.</span></p>
+        </div>)}
+      </div>
+    </section>
+  )}
 
   <script>
     const q = document.getElementById('q') as HTMLInputElement;
@@ -49,12 +70,17 @@ const classOf = (id: string) => (audit as any).trend_classification?.[id] || '';
     const dim = document.getElementById('dim') as HTMLSelectElement;
     const mat = document.getElementById('mat') as HTMLSelectElement;
     const cls = document.getElementById('cls') as HTMLSelectElement;
+    const showUnsupported = document.getElementById('show-unsupported') as HTMLInputElement | null;
+    const unsupportedList = document.getElementById('unsupported-trends');
     const count = document.getElementById('count')!;
     const cards = Array.from(document.querySelectorAll<HTMLElement>('.trend-item'));
     function apply() {
       const term = q.value.trim().toLowerCase(); let n = 0;
+      const revealUnsupported = !!showUnsupported?.checked || cls.value === 'UNSUPPORTED';
+      if (unsupportedList) unsupportedList.hidden = !revealUnsupported;
       for (const c of cards) {
-        const ok = (!term || (c.dataset.text || '').includes(term)) && (!dom.value || c.dataset.domain === dom.value) && (!dim.value || c.dataset.dim === dim.value) && (!mat.value || c.dataset.mat === mat.value) && (!cls.value || c.dataset.cls === cls.value);
+        const isUnsupported = c.dataset.cls === 'UNSUPPORTED';
+        const ok = (!term || (c.dataset.text || '').includes(term)) && (!dom.value || c.dataset.domain === dom.value) && (!dim.value || c.dataset.dim === dim.value) && (!mat.value || c.dataset.mat === mat.value) && (!cls.value || c.dataset.cls === cls.value) && (!isUnsupported || revealUnsupported);
         c.style.display = ok ? '' : 'none'; if (ok) n++;
       }
       count.textContent = `${n} signal${n === 1 ? '' : 's'} shown`;
@@ -71,6 +97,7 @@ const classOf = (id: string) => (audit as any).trend_classification?.[id] || '';
       q.value = p.get('q') || ''; dom.value = p.get('dom') || ''; dim.value = p.get('dim') || ''; mat.value = p.get('mat') || ''; cls.value = p.get('cls') || ''; apply();
     }
     [q,dom,dim,mat,cls].forEach(el => el.addEventListener(el === q ? 'input' : 'change', () => { apply(); syncUrl(); }));
+    showUnsupported?.addEventListener('change', () => apply());
     window.addEventListener('popstate', restore);
     restore();
   </script>

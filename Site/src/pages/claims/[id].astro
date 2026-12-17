@@ -5,6 +5,7 @@ import StatusBadge from '../../components/StatusBadge.astro';
 import Limitations from '../../components/Limitations.astro';
 import Related from '../../components/Related.astro';
 import CorrectionLink from '../../components/CorrectionLink.astro';
+import VerificationLegend from '../../components/VerificationLegend.astro';
 import claims from '../../data/claims.json';
 import sources from '../../data/sources.json';
 import fields from '../../data/fields.json';
@@ -77,6 +78,8 @@ const limitations = [
   </section>
 
   <Limitations items={limitations} />
+
+  <VerificationLegend heading="Verification depth — what was actually checked" />
 
   {claim.notes && <section class="panel"><h2>Recorded note</h2><p class="small">{claim.notes}</p></section>}
 

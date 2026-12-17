@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Limitations from '../../components/Limitations.astro';
+import VerificationLegend from '../../components/VerificationLegend.astro';
 import meta from '../../data/meta.json';
+import audit from '../../data/audit_semantics.json';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 ---
 <BaseLayout title="About & Limitations" crumbs={[{label:'About'}]} description="Scope, evidence authority policy and limitations of the Chemical Engineering Research Landscape.">
@@ -28,6 +30,9 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   <h2>Evidence authority</h2>
   <p>The records inside <span class="mono">{meta.release_id}</span> are the authority for this site. Source records define bibliographic details, and the contradiction register records unresolved disagreements. Everything displayed here is derived from those records; the earlier baseline is kept as provenance and is not used as current data.</p>
   <p class="small muted">When evidence is weighed, primary research is preferred, followed by authoritative reviews, textbooks, official sources, databases, industry reports and preprints. Preferences do not remove weaker claims: contradictions remain visible in the <a href={base + 'evidence/#issues'}>Evidence Explorer</a>.</p>
+
+  <h2>Verification depth — metadata checks are not full-text checks</h2>
+  <p>Most verification in this collection is bibliographic: {(audit as any).verification_depth_counts?.REGISTRY_METADATA_ONLY ?? 0} of {Object.values((audit as any).verification_depth_counts || {}).reduce((a: number, b: any) => a + (b as number), 0)} claims rest on registry metadata only, meaning the source record (title, authors, venue, DOI status) was checked but the full text was not independently re-read for the claim. Only {(audit as any).source_verification_summary?.full_text_mentioned ?? 0} of {(audit as any).source_verification_summary?.total ?? 0} sources carry a verification string recording a full-text check. Claim pages show the recorded depth code for that claim; the <a href={base + 'evidence/#verification-depth'}>Evidence Explorer legend</a> explains each code. No claim has been upgraded to a deeper verification level for display.</p>
 
   <h2>What the counts mean</h2>
   <p>Every count refers to this collection and has a defined scope. The {meta.counts.sources} sources are not a representative sample of the world's chemical engineering literature. The {meta.counts.publications} publications come from three universities and are not a global publication census. Trend signals are qualitative summaries; no growth rates or popularity scores are calculated.</p>

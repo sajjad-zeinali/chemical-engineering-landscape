@@ -15,6 +15,7 @@ import links from '../../data/links.json';
 import faculty from '../../data/faculty.json';
 import vocab from '../../data/vocab.json';
 import meta from '../../data/meta.json';
+import fieldGuides from '../../data/field_guides.json';
 export function getStaticPaths() {
   return (questions as any[]).map((q) => ({ params: { id: q.id }, props: { item: q } }));
 }
@@ -29,6 +30,8 @@ const methodName: Record<string,string> = Object.fromEntries(((vocab as any).met
 const techName: Record<string,string> = Object.fromEntries(((vocab as any).technologies || []).map((m: any) => [m.id, m.name]));
 const fieldMethods = field ? Array.from(new Set((relations as any[]).filter(r => r.from_id === field.id && r.to_id.startsWith('MTH-')).map(r => r.to_id))) : [];
 const fieldTechs = field ? Array.from(new Set((relations as any[]).filter(r => r.from_id === field.id && r.to_id.startsWith('TEC-')).map(r => r.to_id))) : [];
+const guideForField = field ? (fieldGuides as any)[field.id] : null;
+const docMethodsUnreg = guideForField?.doc_methods_unregistered || [];
 const fieldPeople = field ? (links as any[]).filter(l => l.field_id === field.id)
   .map(l => ({ l, p: (faculty as any[]).find(f => f.id === l.faculty_id) })).filter((x: any) => x.p) : [];
 const topicClaims = (claims as any[]).filter(c => c.target_id === item.topic_id);
@@ -60,12 +63,13 @@ if (field) related.push({ label: 'More registered questions in this field', href
     </tr>)}</tbody>
   </table> : <p class="muted">No source is attached to this question in the current release.</p>}
 
-  {(fieldMethods.length > 0 || fieldTechs.length > 0) && (
+  {(fieldMethods.length > 0 || fieldTechs.length > 0 || docMethodsUnreg.length > 0) && (
     <section class="panel">
       <h2>Methods and technologies of the parent field</h2>
       <p class="small muted">Field-level relationships from the release register for <a href={field ? base + 'fields/' + field.id + '/' : '#'}>{field?.name}</a> — they describe the field, not this individual question.</p>
-      {fieldMethods.length > 0 && <p class="small"><strong>Methods:</strong> {fieldMethods.map((id: string) => <span><a href={base + 'methods/' + id + '/'}>{methodName[id] || id}</a> <span class="mono muted small">{id}</span>{' · '}</span>)}</p>}
-      {fieldTechs.length > 0 && <p class="small"><strong>Technologies:</strong> {fieldTechs.map((id: string) => <span><a href={base + 'technologies/' + id + '/'}>{techName[id] || id}</a> <span class="mono muted small">{id}</span>{' · '}</span>)}</p>}
+      {fieldMethods.length > 0 && <p class="small"><strong>Methods (registered):</strong> {fieldMethods.map((id: string) => <span><a href={base + 'methods/' + id + '/'}>{methodName[id] || id}</a> <span class="mono muted small">{id}</span>{' · '}</span>)}</p>}
+      {fieldTechs.length > 0 && <p class="small"><strong>Technologies (registered):</strong> {fieldTechs.map((id: string) => <span><a href={base + 'technologies/' + id + '/'}>{techName[id] || id}</a> <span class="mono muted small">{id}</span>{' · '}</span>)}</p>}
+      {docMethodsUnreg.length > 0 && <p class="small muted">Also named in Section D of the parent field's document (document-derived, not registered{fieldMethods.length ? '' : ' — no method relation is registered for this field'}{fieldTechs.length ? '' : fieldMethods.length ? '' : ''}): {docMethodsUnreg.map((id: string) => <span><a href={base + 'methods/' + id + '/'}>{methodName[id] || id}</a> <span class="mono muted small">{id}</span>{' · '}</span>)}</p>}
     </section>
   )}
 

@@ -51,9 +51,9 @@ const limitations = [
 ];
 ---
 <BaseLayout title={subfield.name} description={`Subfield of ${field.name}`} crumbs={[{label:'Fields',href:'taxonomy/'},{label:domain?.name ?? field.domain_id,href:'taxonomy/#'+field.domain_id},{label:field.name,href:'fields/'+field.id+'/'},{label:subfield.name}]}>
-  <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="mono muted">{subfield.id}</span><Badge kind="primary" text="Subfield" /><span class="mono small muted">{field.domain_id}</span></div>
+  <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="mono muted">{subfield.id}</span><Badge kind="primary" text="Indicative subfield" /><span class="mono small muted">{field.domain_id}</span></div>
   <h1>{subfield.name}</h1>
-  <p class="lede">A subfield of <a href={base + 'fields/' + field.id + '/'}>{field.name}</a> in {domain?.name ?? field.domain_id}.</p>
+  <p class="lede">An indicative subfield (a taxonomy name) of <a href={base + 'fields/' + field.id + '/'}>{field.name}</a> in {domain?.name ?? field.domain_id}. This collection has 301 such indicative entries but only 67 fully documented fields; this page is not a field document.</p>
 
   <div class="grid cols-3 stat-strip" style="margin:18px 0">
     <div class="stat"><div class="num">{fieldClaims.length}</div><div class="label">Registered claims</div></div>

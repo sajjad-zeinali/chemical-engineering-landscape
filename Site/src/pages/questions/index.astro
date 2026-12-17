@@ -53,7 +53,7 @@ const fieldIndex = Object.fromEntries((fields as any[]).map((f) => [f.id, { doma
     <ul class="tight small">
       <li><strong>Registered question</strong> means the collection records this wording against a research topic. It is <strong>not</strong> proof that the question is novel, unexplored or a validated research gap.</li>
       <li><strong>Status</strong> describes how far this collection documents an answer: <span class="mono">OPEN</span> ({statusCounts['OPEN'] || 0} questions) or <span class="mono">PARTLY_ADDRESSED</span> ({statusCounts['PARTLY_ADDRESSED'] || 0}). Always check the linked sources before treating a question as an open problem.</li>
-      <li><strong>Methods and technologies</strong> shown on a card belong to the parent <em>field</em> (release relation register), not to the individual question.</li>
+      <li><strong>Methods and technologies</strong> shown on a card belong to the parent <em>field</em> (release relation register), not to the individual question. The filters here use <strong>registered relations only</strong>; 27 fields have no registered method relations although their documents name methods in prose — those document-named methods are listed separately on the field page and are deliberately excluded from this filter.</li>
       <li><strong>Researchers</strong> are those mapped to the parent field at any evidence tier. A mapping is not a supervision recommendation; see each researcher page for tier, confidence and attribution.</li>
     </ul>
   </details>
