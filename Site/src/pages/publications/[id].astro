@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
+import CitationCopy from '../../components/CitationCopy.astro';
+import CorrectionLink from '../../components/CorrectionLink.astro';
 import pubs from '../../data/pubs.json';
 import publinks from '../../data/publinks.json';
 import faculty from '../../data/faculty.json';
@@ -33,6 +35,20 @@ const authorshipCode = String(item.authorship_status || 'UNVERIFIABLE');
 const fieldNames: Record<string,string> = Object.fromEntries((fields as any[]).map(f => [f.id, f.name]));
 const activeFacultyIds = Array.from(new Set((publinks as any[]).filter(l => l.publication_id === item.id && !l.exclude_from_active_statistics && l.association_type !== 'UNVERIFIED_ATTRIBUTION').map(l => l.faculty_id)));
 const contextFields = Array.from(new Map((facultyLinks as any[]).filter(l => activeFacultyIds.includes(l.faculty_id)).map(l => [l.field_id, l])).values()).slice(0, 8);
+// BibTeX generated strictly from the recorded metadata above: authors split
+// on the recorded ';' separator, DOI only where REAL_DOI, and the recorded
+// authorship status preserved in the note. Nothing is inferred.
+const bibEscape = (t: any) => String(t ?? '').replace(/[{}\\]/g, '');
+const bibLines: string[] = [`@${item.journal ? 'article' : 'misc'}{${String(item.id).toLowerCase()},`];
+const bibAuthors = String(item.authors || '').split(';').map((a: string) => a.trim()).filter(Boolean).join(' and ');
+if (bibAuthors) bibLines.push(`  author = {${bibEscape(bibAuthors)}},`);
+if (item.title) bibLines.push(`  title = {${bibEscape(item.title)}},`);
+if (item.journal) bibLines.push(`  journal = {${bibEscape(item.journal)}},`);
+if (item.year) bibLines.push(`  year = {${item.year}},`);
+if (hasRealDoi) bibLines.push(`  doi = {${bibEscape(item.doi_value)}},`);
+bibLines.push(`  note = {Landscape record ${item.id}; authorship status as recorded: ${bibEscape(authorshipCode)}}`);
+bibLines.push('}');
+const bibtex = bibLines.join('\n');
 ---
 <BaseLayout title={`${String(item.title || item.id).slice(0, 90)} — Publication`} description="Publication details, authorship status and DOI verification." crumbs={[{label:'Evidence',href:'evidence/'},{label:'Publications',href:'evidence/#publications'},{label:item.id}]}>
   <div style="display:flex;gap:8px;flex-wrap:wrap">
@@ -65,6 +81,8 @@ const contextFields = Array.from(new Map((facultyLinks as any[]).filter(l => act
     <tr><th scope="row">Research topic (as recorded)</th><td class="small muted">{item.research_topic_source || '—'}</td></tr>
   </tbody></table></div>
 
+  {item.title && <CitationCopy id="bibtex-text" heading="Cite this publication (BibTeX)" text={bibtex} note="Generated from the metadata recorded on this page. Verify the entry against the publisher record before citing — especially where the authorship status above is qualified." />}
+
   <section class="panel info">
     <h2>Research context</h2>
     <p>This publication has {activeFacultyIds.length} active researcher link{activeFacultyIds.length === 1 ? '' : 's'}. The fields below are the validated research mappings of those researchers; they describe the researchers, <strong>not</strong> a classification of this publication. The "research topic" text in the metadata table is retained exactly as recorded in the source.</p>
@@ -87,5 +105,6 @@ const contextFields = Array.from(new Map((facultyLinks as any[]).filter(l => act
     </li>)}</ul>
   ) : <p class="muted">No researcher is linked to this publication.</p>}
 
+  <CorrectionLink recordId={item.id} />
   <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>.</p>
 </BaseLayout>

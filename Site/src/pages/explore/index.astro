@@ -20,23 +20,33 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <h2 id="start-heading">Choose a starting point</h2>
     <p class="small muted">Every option below is an existing record in release <span class="mono">{meta.release_id}</span>. This is a possible path, not a required hierarchy.</p>
     <div class="controls">
-      <label class="small" for="entry-filter">Filter starting points</label>
+      <label class="small" for="entry-type">1. Record type</label>
+      <select id="entry-type" aria-label="Choose a starting record type">
+        <option value="domain">Research domains ({domains.length})</option>
+        <option value="field" selected>Fields ({fields.length})</option>
+        <option value="topic">Research topics ({topics.length})</option>
+        <option value="faculty">Researchers ({faculty.length})</option>
+        <option value="trend">Research trends ({trends.length})</option>
+        <option value="question">Research questions ({questions.length})</option>
+      </select>
+      <label class="small" for="entry-filter">2. Filter</label>
       <input type="search" id="entry-filter" placeholder="Type to filter — e.g. polymer, enzyme, a researcher’s name…" aria-label="Filter starting points" />
       <span class="small muted" id="entry-count"></span>
     </div>
     <div class="controls">
-      <label class="small" for="entry">Start from</label>
+      <label class="small" for="entry">3. Starting point</label>
       <select id="entry" aria-label="Choose a starting record">
-        <optgroup label="Research domains">{domains.map((d: any) => <option value={d.id}>{d.name}</option>)}</optgroup>
-        <optgroup label="Fields">{fields.map((f: any) => <option value={f.id}>{f.name}</option>)}</optgroup>
-        <optgroup label="Research topics">{topics.map((t: any) => <option value={t.id}>{t.name || t.id}</option>)}</optgroup>
-        <optgroup label="Researchers">{faculty.map((f: any) => <option value={f.id}>{f.name}</option>)}</optgroup>
-        <optgroup label="Research trends">{trends.map((t: any) => <option value={t.id}>{t.title}</option>)}</optgroup>
-        <optgroup label="Research questions">{questions.map((q: any) => <option value={q.id}>{q.statement.slice(0,110)}</option>)}</optgroup>
+        <optgroup label="Research domains" data-type="domain">{domains.map((d: any) => <option value={d.id}>{d.name}</option>)}</optgroup>
+        <optgroup label="Fields" data-type="field">{fields.map((f: any) => <option value={f.id}>{f.name} ({f.id})</option>)}</optgroup>
+        <optgroup label="Research topics" data-type="topic">{topics.map((t: any) => <option value={t.id}>{t.name || t.id}</option>)}</optgroup>
+        <optgroup label="Researchers" data-type="faculty">{faculty.map((f: any) => <option value={f.id}>{f.name}</option>)}</optgroup>
+        <optgroup label="Research trends" data-type="trend">{trends.map((t: any) => <option value={t.id}>{t.title}</option>)}</optgroup>
+        <optgroup label="Research questions" data-type="question">{questions.map((q: any) => <option value={q.id}>{q.statement.slice(0,110)}</option>)}</optgroup>
       </select>
       <button type="button" id="start" class="button button-primary">Start exploring →</button>
       <button type="button" id="restart" class="button">Restart</button>
     </div>
+    <p class="small muted">Pick a type, optionally type to filter (native select type-ahead also works), then start. Each step below follows only relationships recorded in the release: domain → field → topic → question → researcher → publication → claim → source.</p>
     <p class="small muted">Or jump straight into a domain:
       {domains.map((d: any, i: number) => <span>{i > 0 ? ' · ' : ''}<a href={base + 'explore/?path=' + d.id}>{d.id}</a></span>)}
     </p>
@@ -75,7 +85,19 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       entryCount.textContent = term ? `${shown} of ${total} shown` : `${total} starting points`;
     }
     entryFilter?.addEventListener('input', applyEntryFilter);
-    applyEntryFilter();
+    // Staged picker (Iteration 14): only the chosen type's group lives in the
+    // record select, replacing the previous single select with ~1,000 options
+    // from six record types. Both selects remain native, keyboard-operable
+    // controls; the record select also keeps its text filter.
+    const entryType = document.getElementById('entry-type') as HTMLSelectElement;
+    const entryGroups = Array.from(entry.querySelectorAll('optgroup'));
+    function showEntryGroup(type: string) {
+      const group = entryGroups.find(g => g.dataset.type === type);
+      entry.replaceChildren(...(group ? [group] : []));
+      applyEntryFilter();
+    }
+    entryType?.addEventListener('change', () => showEntryGroup(entryType.value));
+    showEntryGroup(entryType?.value || 'field');
 
     const TYPE_LABELS: Record<string,string> = {
       domain: 'Research domain', field: 'Field', subfield: 'Subfield', topic: 'Research topic',
@@ -219,20 +241,52 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       }));
     }
 
-    document.getElementById('start')?.addEventListener('click', () => {
+    // Iteration 14: the discovery index (~2.4 MB compact) is fetched lazily —
+    // only when a trail is actually started or a ?path= deep link is opened —
+    // instead of on every Explore page load.
+    let discoveryPromise: Promise<boolean> | null = null;
+    function ensureDiscovery(): Promise<boolean> {
+      if (!discoveryPromise) {
+        discoveryPromise = fetch(basePath + 'discovery-index.json').then(r => r.json()).then((d: any) => {
+          nodes = d.nodes; edges = d.edges; return true;
+        }).catch(() => false);
+      }
+      return discoveryPromise;
+    }
+    document.getElementById('start')?.addEventListener('click', async () => {
       const id = entry.value;
+      const startBtn = document.getElementById('start') as HTMLButtonElement;
+      startBtn.disabled = true;
+      const ok = await ensureDiscovery();
+      startBtn.disabled = false;
+      if (!ok) {
+        stepsEl.innerHTML = '<div class="empty"><strong>Relationship index unavailable</strong><span>The local discovery index could not be loaded. Field browsing and Search remain available.</span></div>';
+        return;
+      }
       if (!nodes[id]) return;
       path = [id]; notice.textContent = ''; writeUrl(true); render();
     });
     document.getElementById('restart')?.addEventListener('click', () => {
       path = []; notice.textContent = ''; writeUrl(true); render();
     });
-    window.addEventListener('popstate', () => { readUrl(); render(); });
-
-    fetch(basePath + 'discovery-index.json').then(r => r.json()).then((d: any) => {
-      nodes = d.nodes; edges = d.edges; readUrl(); writeUrl(false); render();
-    }).catch(() => {
-      stepsEl.innerHTML = '<div class="empty"><strong>Relationship index unavailable</strong><span>The local discovery index could not be loaded. Field browsing and Search remain available.</span></div>';
+    window.addEventListener('popstate', async () => {
+      if (new URLSearchParams(location.search).get('path')) {
+        const ok = await ensureDiscovery();
+        if (!ok) return;
+      }
+      readUrl(); render();
     });
+
+    if (new URLSearchParams(location.search).get('path')) {
+      ensureDiscovery().then(ok => {
+        if (!ok) {
+          stepsEl.innerHTML = '<div class="empty"><strong>Relationship index unavailable</strong><span>The local discovery index could not be loaded. Field browsing and Search remain available.</span></div>';
+          return;
+        }
+        readUrl(); writeUrl(false); render();
+      });
+    } else {
+      render();
+    }
   </script>
 </BaseLayout>

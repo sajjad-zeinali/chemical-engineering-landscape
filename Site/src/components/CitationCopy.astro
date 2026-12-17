@@ -1,0 +1,32 @@
+---
+interface Props { heading: string; text: string; note?: string; id: string; }
+const { heading, text, note = '', id } = Astro.props;
+---
+<section class="panel info">
+  <h2>{heading}</h2>
+  <label class="small" for={id}>Copy-ready text (generated from the recorded metadata on this page)</label>
+  <textarea id={id} class="copytext" readonly rows="6">{text}</textarea>
+  <p>
+    <button type="button" class="button" data-copy-target={id}>Copy to clipboard</button>
+    <span class="small muted" data-copy-status={id} aria-live="polite"></span>
+  </p>
+  {note && <p class="small muted">{note}</p>}
+</section>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-copy-target]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const targetId = btn.dataset.copyTarget || '';
+      const area = document.getElementById(targetId) as HTMLTextAreaElement | null;
+      const status = document.querySelector<HTMLElement>(`[data-copy-status="${targetId}"]`);
+      if (!area) return;
+      try {
+        await navigator.clipboard.writeText(area.value);
+        if (status) status.textContent = 'Copied.';
+      } catch {
+        area.focus(); area.select();
+        try { document.execCommand('copy'); if (status) status.textContent = 'Copied.'; }
+        catch { if (status) status.textContent = 'Copy failed — select the text and copy manually.'; }
+      }
+    });
+  });
+</script>

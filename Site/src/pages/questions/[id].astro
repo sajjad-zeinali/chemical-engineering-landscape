@@ -3,11 +3,17 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Related from '../../components/Related.astro';
+import CorrectionLink from '../../components/CorrectionLink.astro';
 import questions from '../../data/questions.json';
 import topics from '../../data/topics.json';
 import fields from '../../data/fields.json';
 import domains from '../../data/domains.json';
 import sources from '../../data/sources.json';
+import claims from '../../data/claims.json';
+import relations from '../../data/relations.json';
+import links from '../../data/links.json';
+import faculty from '../../data/faculty.json';
+import vocab from '../../data/vocab.json';
 import meta from '../../data/meta.json';
 export function getStaticPaths() {
   return (questions as any[]).map((q) => ({ params: { id: q.id }, props: { item: q } }));
@@ -19,9 +25,17 @@ const field = (fields as any[]).find(f => f.id === topic?.field_id);
 const domain = (domains as any[]).find(d => d.id === field?.domain_id);
 const siblings = (questions as any[]).filter(q => q.topic_id === item.topic_id && q.id !== item.id);
 const sourceRows = (item.source_ids || []).map((sid: string) => (sources as any[]).find(s => s.id === sid)).filter(Boolean);
+const methodName: Record<string,string> = Object.fromEntries(((vocab as any).methods || []).map((m: any) => [m.id, m.name]));
+const techName: Record<string,string> = Object.fromEntries(((vocab as any).technologies || []).map((m: any) => [m.id, m.name]));
+const fieldMethods = field ? Array.from(new Set((relations as any[]).filter(r => r.from_id === field.id && r.to_id.startsWith('MTH-')).map(r => r.to_id))) : [];
+const fieldTechs = field ? Array.from(new Set((relations as any[]).filter(r => r.from_id === field.id && r.to_id.startsWith('TEC-')).map(r => r.to_id))) : [];
+const fieldPeople = field ? (links as any[]).filter(l => l.field_id === field.id)
+  .map(l => ({ l, p: (faculty as any[]).find(f => f.id === l.faculty_id) })).filter((x: any) => x.p) : [];
+const topicClaims = (claims as any[]).filter(c => c.target_id === item.topic_id);
 const related: any[] = [];
 if (topic) related.push({ label: `Research topic: ${topic.name}`, href: `topics/${topic.id}/`, note: topic.description });
 if (field) related.push({ label: `Parent field: ${field.name}`, href: `fields/${field.id}/`, note: field.scope_design });
+if (field) related.push({ label: 'More registered questions in this field', href: `questions/?field=${field.id}`, note: 'opens the Research Question Explorer filtered to this field' });
 ---
 <BaseLayout title={`${String(item.statement).slice(0, 80)} — Research question`} crumbs={[{label:'Fields',href:'taxonomy/'},...(domain ? [{label:domain.name,href:'taxonomy/#'+domain.id}] : []),...(field ? [{label:field.name,href:'fields/'+field.id+'/'}] : []),...(topic ? [{label:topic.name || topic.id,href:'topics/'+topic.id+'/'}] : []),{label:'Research question'}]}>
   <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span><Badge kind={item.status === 'OPEN' ? 'partial' : ''} text={item.status || 'OPEN'} />{domain && <Badge text={domain.id} />}</div>
@@ -46,11 +60,34 @@ if (field) related.push({ label: `Parent field: ${field.name}`, href: `fields/${
     </tr>)}</tbody>
   </table> : <p class="muted">No source is attached to this question in the current release.</p>}
 
+  {(fieldMethods.length > 0 || fieldTechs.length > 0) && (
+    <section class="panel">
+      <h2>Methods and technologies of the parent field</h2>
+      <p class="small muted">Field-level relationships from the release register for <a href={field ? base + 'fields/' + field.id + '/' : '#'}>{field?.name}</a> — they describe the field, not this individual question.</p>
+      {fieldMethods.length > 0 && <p class="small"><strong>Methods:</strong> {fieldMethods.map((id: string) => <span><a href={base + 'methods/' + id + '/'}>{methodName[id] || id}</a> <span class="mono muted small">{id}</span>{' · '}</span>)}</p>}
+      {fieldTechs.length > 0 && <p class="small"><strong>Technologies:</strong> {fieldTechs.map((id: string) => <span><a href={base + 'technologies/' + id + '/'}>{techName[id] || id}</a> <span class="mono muted small">{id}</span>{' · '}</span>)}</p>}
+    </section>
+  )}
+
+  {topicClaims.length > 0 && <>
+    <h2>Claims registered for this topic</h2>
+    <ul class="clean">{topicClaims.map((c: any) => <li><a class="mono small" href={base + 'claims/' + c.id + '/'}>{c.id}</a> <span class="small">{c.statement}</span></li>)}</ul>
+  </>}
+
+  <h2>Researchers mapped to the parent field</h2>
+  {fieldPeople.length ? <>
+    <ul class="clean">
+      {fieldPeople.map(({l, p}: any) => <li><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span> <span class="small muted">— {l.tier} · {p.university}</span></li>)}
+    </ul>
+    <p class="small muted">These researchers are mapped to the parent field at the stated evidence tiers. That is a coverage fact about this collection — not a recommendation of a supervisor or thesis topic. <a href={base + 'faculty/?field=' + field?.id}>Browse all researchers for this field →</a></p>
+  </> : <p class="muted">No researcher is mapped to the parent field in the current evidence.</p>}
+
   {siblings.length > 0 && <>
     <h2>Other questions in this topic</h2>
     <ul class="clean">{siblings.map((q: any) => <li><a href={base + 'questions/' + q.id + '/'}>{q.statement}</a> <span class="mono small muted">{q.id}</span> <Badge kind={q.status === 'OPEN' ? 'partial' : ''} text={q.status} /></li>)}</ul>
   </>}
 
   <Related items={related} title="Continue exploring" />
+  <CorrectionLink recordId={item.id} />
   <p class="small muted">An open question is not the same as a documented engineering limitation. Data release <span class="mono">{meta.release_id}</span>.</p>
 </BaseLayout>

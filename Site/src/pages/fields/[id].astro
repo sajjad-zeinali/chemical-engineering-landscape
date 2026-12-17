@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Related from '../../components/Related.astro';
+import CorrectionLink from '../../components/CorrectionLink.astro';
 import Limitations from '../../components/Limitations.astro';
 import fields from '../../data/fields.json';
 import domains from '../../data/domains.json';
@@ -102,10 +103,6 @@ const limitations = [
     </nav>
   )}
 
-  <section class="field-doc">
-    {Content ? <Content /> : <p class="empty">This document could not be displayed.</p>}
-  </section>
-
   <div class="grid cols-4 stat-strip" style="margin:18px 0">
     <div class="stat"><div class="num">{(field.indicative_subfields || []).length}</div><div class="label">Indicative subfields</div></div>
     <div class="stat"><div class="num">{claimIds.size}</div><div class="label">Linked claims</div></div>
@@ -115,7 +112,8 @@ const limitations = [
 
   <section class="panel field-guide" aria-labelledby="quick-orientation">
     <h2 id="quick-orientation">Quick orientation</h2>
-    <p>These lists summarize records already registered for this field and sit alongside the full document above, not in place of it. Open any linked topic, method or trend to follow it further.</p>
+    <p><button type="button" class="button no-print" onclick="window.print()">Print / save field summary</button></p>
+    <p>A concise orientation to this field, drawn only from records registered for it — read this first, then continue into the full document below. Open any linked topic, method, question or researcher to follow it further.</p>
     <div class="guide-grid">
       <div><h3>Subfields covered</h3><p class="small">{guide.subfields?.length ? guide.subfields.join(' · ') : 'No subfields are listed in the release.'}</p></div>
       <div><h3>Research topics</h3>{guide.topics?.length
@@ -133,8 +131,22 @@ const limitations = [
       <div><h3>Trend signals</h3>{guide.trends?.length
         ? <ul class="tight small">{guide.trends.map((t: any) => <li><a href={base + 'trends/' + t.id + '/'}>{t.title}</a>{t.assessment ? ` — ${t.assessment}` : ''}</li>)}</ul>
         : <p class="small">No trend signal names this field.</p>}</div>
+      <div><h3>Researchers mapped to this field</h3>{people.length
+        ? <ul class="tight small">{people.slice(0, 5).map(({l, p}: any) => <li><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span> — {l.tier} · {p.university}</li>)}</ul>
+        : <p class="small">No researcher is mapped to this field in the current evidence — a coverage fact, not a judgement.</p>}<p class="small"><a href={base + 'faculty/?field=' + field.id}>All researchers for this field →</a></p></div>
+      <div><h3>Suggested exploration path</h3><ol class="tight small">
+        <li><a href={base + 'taxonomy/#' + field.domain_id}>{domain?.name ?? field.domain_id}</a> — neighbouring fields in this domain</li>
+        <li>Topics and subfields in the summaries above</li>
+        <li><a href={base + 'questions/?field=' + field.id}>Registered research questions</a> in this field (registered ≠ validated gap)</li>
+        <li><a href={base + 'faculty/?field=' + field.id}>Researchers mapped to this field</a>, with evidence tiers</li>
+        <li><a href={base + 'search/?type=claim&domain=' + field.domain_id + '&q=' + encodeURIComponent(field.name)}>Claims linked to this field</a>, with verification statuses</li>
+      </ol></div>
     </div>
     <p class="small muted">People and publications: {guide.faculty_count || 0} researcher–field links; {guide.publication_count || 0} publication links derived through those researchers (not a direct field–publication relationship). Claims below: {guide.claim_count || 0}, citing {guide.source_count || 0} distinct sources.</p>
+  </section>
+
+  <section class="field-doc">
+    {Content ? <Content /> : <p class="empty">This document could not be displayed.</p>}
   </section>
 
   <section class="panel" aria-labelledby="evidence-status-heading">
@@ -197,5 +209,6 @@ const limitations = [
     { label: 'Claims linked to this field', href: 'search/?type=claim&domain=' + field.domain_id + '&q=' + encodeURIComponent(field.name), note: 'shows linked claims with their evidence statuses' },
     { label: 'Trend signals in this domain', href: 'search/?type=trend&domain=' + field.domain_id, note: 'qualitative signals, not growth measurements' },
   ]} />
+  <CorrectionLink recordId={field.id} />
   <p class="small muted">Authoritative source: <span class="mono">{meta.release_id}</span> · field document: <span class="mono">Data/Releases/{meta.release_id}/fields/{field.id}.md</span> · immutable baseline {meta.freeze_id}. {status === 'PARTIAL' ? 'PARTIAL label and itemised evidence gaps are preserved.' : ''}</p>
 </BaseLayout>

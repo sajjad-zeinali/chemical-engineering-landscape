@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Related from '../../components/Related.astro';
+import CorrectionLink from '../../components/CorrectionLink.astro';
 import topics from '../../data/topics.json';
 import questions from '../../data/questions.json';
 import fields from '../../data/fields.json';
@@ -61,5 +62,6 @@ if (field) related.push({ label: `Parent field: ${field.name}`, href: `fields/${
   </table> : <p class="muted">No source is registered for this topic in the current release.</p>}
 
   <Related items={related} title="Continue exploring" />
+  <CorrectionLink recordId={item.id} />
   <p class="small muted">Data release <span class="mono">{meta.release_id}</span>. Descriptions, question statements, claim statuses and source metadata are unchanged from the release.</p>
 </BaseLayout>

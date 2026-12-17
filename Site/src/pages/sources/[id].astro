@@ -3,6 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Related from '../../components/Related.astro';
+import CitationCopy from '../../components/CitationCopy.astro';
+import CorrectionLink from '../../components/CorrectionLink.astro';
 import sources from '../../data/sources.json';
 import fields from '../../data/fields.json';
 import claims from '../../data/claims.json';
@@ -19,6 +21,13 @@ const hasRealDoi = source.doi_status === 'REAL_DOI' && !!source.doi_value;
 const url = hasRealDoi ? 'https://doi.org/' + source.doi_value : (source.url || '');
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const sourceDomain = (fields as any[]).find(f => (source.fields || []).includes(f.id))?.domain_id || '';
+// Plain-text citation assembled only from fields recorded on this page.
+const citationText = [
+  source.authors_or_org ? `${source.authors_or_org}${source.year ? ` (${source.year})` : ''}.` : (source.year ? `(${source.year}).` : ''),
+  source.title ? `${source.title}.` : '',
+  source.publisher || '',
+  hasRealDoi ? `https://doi.org/${source.doi_value}` : (source.url || ''),
+].filter(Boolean).join(' ');
 ---
 <BaseLayout title={`${String(source.title).slice(0, 90)} — Source`} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Sources',href:'evidence/#sources'},{label:source.id}]} description={source.title}>
   <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{source.id}</span><Badge kind={source.tier} text={`Tier ${source.tier}`} /><Badge text={String(source.year ?? 'n.d.')} /><StatusBadge group="doi" code={source.doi_status || 'DOI_NOT_AVAILABLE'} /></div>
@@ -40,6 +49,8 @@ const sourceDomain = (fields as any[]).find(f => (source.fields || []).includes(
     {source.notes && <p class="small muted">{source.notes}</p>}
     {url ? <p><a class="button" href={url} rel="noopener">Open source ↗</a></p> : <p class="small muted">No verified source URL is available. You can still find this record through its identifier in search.</p>}
   </div>
+  {citationText && <CitationCopy id="source-citation" heading="Cite this source" text={citationText} note="Assembled from the bibliographic metadata recorded above. The DOI is included only where the record has a verified (REAL_DOI) DOI; otherwise the recorded URL is used if present." />}
+
   <h2>Claims supported by this source</h2>
   {relatedClaims.length ? (
     <>
@@ -53,5 +64,6 @@ const sourceDomain = (fields as any[]).find(f => (source.fields || []).includes(
     { label: 'Find this source in Search', href: 'search/?type=source&q=' + encodeURIComponent(source.title || source.id), note: 'with DOI status and linked fields' },
     ...(sourceDomain ? [{ label: 'Claims in this domain', href: 'search/?type=claim&domain=' + encodeURIComponent(sourceDomain), note: 'with evidence status and supporting sources' }] : []),
   ]} />
+  <CorrectionLink recordId={source.id} />
   <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>.</p>
 </BaseLayout>

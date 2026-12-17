@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 ---
-<BaseLayout title="Page not found" crumbs={[{label:'Not found'}]}>
+<BaseLayout title="Page not found" noindex crumbs={[{label:'Not found'}]} description="That page does not exist in the Chemical Engineering Research Landscape collection. Search or browse the research fields instead.">
   <div class="empty" style="padding:60px 20px">
     <h1>Page not found</h1>
     <p>We could not find that page. The address may be out of date, or it may point to something outside this collection.</p>

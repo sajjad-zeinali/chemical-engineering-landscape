@@ -6,26 +6,53 @@ interface Props {
   title: string;
   description?: string;
   crumbs?: { label: string; href?: string }[];
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
-const { title, description = 'Evidence-based map of global Chemical Engineering research', crumbs = [] } = Astro.props;
+const { title, description = 'Evidence-based map of global Chemical Engineering research', crumbs = [], noindex = false, jsonLd } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const nav = [
   { href: '', label: 'Overview', matches: [] },
   { href: 'explore/', label: 'Explore', matches: [] },
-  { href: 'taxonomy/', label: 'Fields', matches: ['taxonomy/', 'fields/', 'subfields/'] },
+  { href: 'taxonomy/', label: 'Fields', matches: ['taxonomy/', 'fields/', 'subfields/', 'topics/', 'methods/', 'technologies/'] },
   { href: 'faculty/', label: 'Researchers', matches: ['faculty/', 'publications/'] },
-  { href: 'evidence/', label: 'Evidence', matches: ['evidence/', 'claims/', 'sources/', 'topics/', 'questions/', 'methods/', 'technologies/'] },
+  { href: 'questions/', label: 'Research questions', matches: ['questions/'] },
+  { href: 'trends/', label: 'Trends', matches: ['trends/'] },
+  { href: 'institutions/', label: 'Institutions', matches: ['institutions/'] },
+  { href: 'evidence/', label: 'Evidence', matches: ['evidence/', 'claims/', 'sources/'] },
   { href: 'search/', label: 'Search', matches: [] },
-  { href: 'about/', label: 'About', matches: [] },
+  { href: 'about/', label: 'About', matches: ['about/', 'datasets/'] },
 ];
 const footerNav = [
   { href: '', label: 'Overview' }, { href: 'explore/', label: 'Explore' },
   { href: 'taxonomy/', label: 'Fields' }, { href: 'faculty/', label: 'Researchers' },
+  { href: 'questions/', label: 'Research questions' },
   { href: 'institutions/', label: 'Institutions' }, { href: 'trends/', label: 'Research trends' },
-  { href: 'evidence/', label: 'Evidence' }, { href: 'search/', label: 'Search' },
-  { href: 'about/', label: 'About' },
+  { href: 'evidence/', label: 'Evidence' }, { href: 'datasets/', label: 'Datasets & exports' },
+  { href: 'search/', label: 'Search' }, { href: 'about/', label: 'About' },
 ];
 const path = Astro.url.pathname;
+// Iteration 14: canonical + social metadata derived from the configured
+// `site` (https://sajjad-zeinali.github.io/chemical-engineering-landscape)
+// and the current pathname, which already includes the Pages base path.
+const canonicalUrl = new URL(path, Astro.site);
+if (canonicalUrl.pathname === base.replace(/\/$/, '')) canonicalUrl.pathname = base;
+const canonical = canonicalUrl.href;
+const docTitle = `${title} — Chemical Engineering Research Landscape`;
+const breadcrumbLd = crumbs.length > 0 ? {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: new URL(base, Astro.site).href },
+    ...crumbs.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 2,
+      name: c.label,
+      ...(c.href ? { item: new URL(base + c.href, Astro.site).href } : {}),
+    })),
+  ],
+} : null;
+const jsonLdBlocks = [breadcrumbLd, ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [])].filter(Boolean);
 ---
 
 <!doctype html>
@@ -34,8 +61,21 @@ const path = Astro.url.pathname;
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content={description} />
-  <title>{title} — Chemical Engineering Research Landscape</title>
+  <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow'} />
+  <meta name="theme-color" content="#0b0f14" />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Chemical Engineering Research Landscape" />
+  <meta property="og:title" content={docTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content={docTitle} />
+  <meta name="twitter:description" content={description} />
+  <title>{docTitle}</title>
   <link rel="icon" href={base + 'favicon.svg'} type="image/svg+xml" />
+  {jsonLdBlocks.map((block) => <script type="application/ld+json" set:html={JSON.stringify(block)} />)}
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -69,6 +109,7 @@ const path = Astro.url.pathname;
         </ul>
       </nav>
       <p>A curated map of chemical engineering research · {meta.taxonomy_version && `Taxonomy v${meta.taxonomy_version}`} · vocabulary v{meta.vocabulary_version} · data release <span class="mono">{meta.release_id}</span>. The counts here describe this collection; they do not measure scientific importance or research quality.</p>
+      <p class="small"><a href="https://github.com/sajjad-zeinali/chemical-engineering-landscape" rel="noopener">GitHub repository ↗</a> · <a href="https://github.com/sajjad-zeinali/chemical-engineering-landscape/blob/main/CONTRIBUTING.md" rel="noopener">How corrections are reviewed ↗</a> · <a href="https://github.com/sajjad-zeinali/chemical-engineering-landscape/blob/main/CHANGELOG.md" rel="noopener">Changelog ↗</a></p>
     </div>
   </footer>
   <script>

@@ -3,10 +3,27 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import faculty from '../../data/faculty.json';
 import fields from '../../data/fields.json';
+import links from '../../data/links.json';
 import meta from '../../data/meta.json';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const fieldMap: Record<string,string> = Object.fromEntries((fields as any[]).map(f => [f.id, f.name]));
 const universities = Array.from(new Set((faculty as any[]).map(f => f.university))).sort();
+// Per-researcher confidence / attribution sets from the canonical link table,
+// so the index can be filtered by evidence quality, not only by tier.
+const confByFaculty: Record<string, Set<string>> = {};
+const attrByFaculty: Record<string, Set<string>> = {};
+for (const l of links as any[]) {
+  (confByFaculty[l.faculty_id] ||= new Set()).add(String(l.confidence));
+  (attrByFaculty[l.faculty_id] ||= new Set()).add(String(l.attribution_status || 'NO_SEPARATE_QUALIFICATION'));
+}
+const attrLabels: Record<string,string> = {
+  VERIFIED_ATTRIBUTION: 'Verified attribution',
+  ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS: 'Qualified attribution',
+  UNVERIFIED_ATTRIBUTION: 'Unverified attribution',
+  INSUFFICIENT_EVIDENCE_TO_ASSESS: 'Insufficient evidence to assess',
+  NO_SEPARATE_QUALIFICATION: 'No separate qualification',
+};
+const attributionValues = Array.from(new Set((links as any[]).map(l => String(l.attribution_status || 'NO_SEPARATE_QUALIFICATION')))).sort();
 ---
 <BaseLayout title="Researchers" crumbs={[{label:'Researchers'}]} description="Find researchers at UT, SUT and AUT and see how their work relates to chemical engineering fields.">
   <h1>Researchers</h1>
@@ -19,6 +36,9 @@ const universities = Array.from(new Set((faculty as any[]).map(f => f.university
       <select id="uni" aria-label="Filter by university"><option value="">All universities</option>{universities.map(u => <option value={u}>{u}</option>)}</select>
       <select id="tier" aria-label="Filter by mapping tier"><option value="">Any mapping</option><option value="PRIMARY">PRIMARY</option><option value="SECONDARY">SECONDARY</option><option value="OCCASIONAL">OCCASIONAL</option></select>
       <select id="field" aria-label="Filter by field"><option value="">All fields</option>{(fields as any[]).map(f => <option value={f.id}>{f.id} — {f.name}</option>)}</select>
+      <select id="conf" aria-label="Filter by mapping confidence"><option value="">Any confidence</option><option value="High">High confidence</option><option value="Medium">Medium confidence</option><option value="Low">Low confidence</option></select>
+      <select id="attr" aria-label="Filter by attribution status"><option value="">Any attribution</option>{attributionValues.map(v => <option value={v}>{attrLabels[v] || v}</option>)}</select>
+      <select id="cov" aria-label="Filter by publication coverage"><option value="">Any coverage</option><option value="PUBLICATION_BACKED">With publication record</option><option value="NO_PUBLICATION_RECORD">No publication record</option></select>
       <button type="button" data-filter-reset>Reset filters</button>
       <span class="small muted" id="count"></span>
     </div>
@@ -31,9 +51,13 @@ const universities = Array.from(new Set((faculty as any[]).map(f => f.university
       const fieldNames = fieldIds.map((id: string) => fieldMap[id] || id);
       const anyPrimary = p.primary_fields.length > 0;
       const anySecondary = p.secondary_fields.length > 0;
+      const anyOccasional = p.occasional_fields.length > 0;
       return <a class="card person" href={base + 'faculty/' + p.id + '/'} style="text-decoration:none;color:inherit"
         data-text={(p.name + ' ' + p.department + ' ' + p.id + ' ' + fieldIds.join(' ') + ' ' + fieldNames.join(' ')).toLowerCase()}
-        data-uni={p.university} data-primary={anyPrimary} data-secondary={anySecondary}
+        data-uni={p.university} data-primary={anyPrimary} data-secondary={anySecondary} data-occasional={anyOccasional}
+        data-conf={Array.from(confByFaculty[p.id] || []).join(',')}
+        data-attr={Array.from(attrByFaculty[p.id] || []).join(',')}
+        data-cov={p.coverage_status || ''}
         data-fields={fieldIds.join(',')}>
         <div><span class="mono small muted">{p.id}</span> <Badge kind={p.university} text={p.university} /></div>
         <h2>{p.name}</h2>
@@ -41,6 +65,8 @@ const universities = Array.from(new Set((faculty as any[]).map(f => f.university
         <div class="small muted">{p.primary_fields.length} primary · {p.secondary_fields.length} secondary · {p.occasional_fields.length} occasional</div>
         <div class="small muted">{fieldNames.slice(0, 3).join(' · ')}{fieldNames.length > 3 ? ` · +${fieldNames.length - 3} more` : ''}</div>
         {p.coverage_status === 'NO_PUBLICATION_RECORD' && <Badge kind="partial" text="NO_PUBLICATION_RECORD" />}
+        {p.profile_url && <div class="small muted">University profile recorded ↗</div>}
+        {p.orcid && <div class="small muted">ORCID recorded</div>}
       </a>;
     })}
   </div>
@@ -50,16 +76,23 @@ const universities = Array.from(new Set((faculty as any[]).map(f => f.university
     const uni = document.getElementById('uni') as HTMLSelectElement;
     const tier = document.getElementById('tier') as HTMLSelectElement;
     const field = document.getElementById('field') as HTMLSelectElement;
+    const conf = document.getElementById('conf') as HTMLSelectElement;
+    const attr = document.getElementById('attr') as HTMLSelectElement;
+    const cov = document.getElementById('cov') as HTMLSelectElement;
     const count = document.getElementById('count')!;
     const cards = Array.from(document.querySelectorAll<HTMLElement>('.person'));
     function apply() {
       const term = q.value.trim().toLowerCase();
       let shown = 0;
       for (const c of cards) {
+        const tierOk = !tier.value || (tier.value === 'PRIMARY' ? c.dataset.primary === 'true' : tier.value === 'SECONDARY' ? c.dataset.secondary === 'true' : c.dataset.occasional === 'true');
         const ok = (!term || (c.dataset.text || '').includes(term)) &&
           (!uni.value || c.dataset.uni === uni.value) &&
           (!field.value || (c.dataset.fields || '').split(',').includes(field.value)) &&
-          (!tier.value || (tier.value === 'PRIMARY' ? c.dataset.primary === 'true' : tier.value === 'SECONDARY' ? c.dataset.secondary === 'true' : (c.dataset.primary !== 'true' && c.dataset.secondary !== 'true')));
+          tierOk &&
+          (!conf.value || (c.dataset.conf || '').split(',').includes(conf.value)) &&
+          (!attr.value || (c.dataset.attr || '').split(',').includes(attr.value)) &&
+          (!cov.value || c.dataset.cov === cov.value);
         c.style.display = ok ? '' : 'none';
         if (ok) shown++;
       }
@@ -67,16 +100,17 @@ const universities = Array.from(new Set((faculty as any[]).map(f => f.university
     }
     function syncUrl() {
       const url = new URL(location.href);
-      for (const [k,v] of [['q',q.value.trim()],['uni',uni.value],['tier',tier.value],['field',field.value]]) {
+      for (const [k,v] of [['q',q.value.trim()],['uni',uni.value],['tier',tier.value],['field',field.value],['conf',conf.value],['attr',attr.value],['cov',cov.value]]) {
         if (v) url.searchParams.set(k,v); else url.searchParams.delete(k);
       }
       history.replaceState(null, '', url);
     }
     function restore() {
       const p = new URLSearchParams(location.search);
-      q.value = p.get('q') || ''; uni.value = p.get('uni') || ''; tier.value = p.get('tier') || ''; field.value = p.get('field') || ''; apply();
+      q.value = p.get('q') || ''; uni.value = p.get('uni') || ''; tier.value = p.get('tier') || ''; field.value = p.get('field') || '';
+      conf.value = p.get('conf') || ''; attr.value = p.get('attr') || ''; cov.value = p.get('cov') || ''; apply();
     }
-    [q,uni,tier,field].forEach(el => el.addEventListener(el === q ? 'input' : 'change', () => { apply(); syncUrl(); }));
+    [q,uni,tier,field,conf,attr,cov].forEach(el => el.addEventListener(el === q ? 'input' : 'change', () => { apply(); syncUrl(); }));
     window.addEventListener('popstate', restore);
     restore();
   </script>

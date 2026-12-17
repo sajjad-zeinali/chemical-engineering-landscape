@@ -52,6 +52,13 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <li><strong>Confidence:</strong> High · Medium · Low. Medium-confidence primary connections carry a visible indicator and are not shown as equivalent to high-confidence evidence.</li>
   </ul>
 
+  <h2>Corrections, maintenance and releases</h2>
+  <p>Every record page carries a <strong>“Report a correction”</strong> link prefilled with its record ID, page URL and the current data release. Reports are checked against the cited sources before anything changes; accepted scientific corrections are published in a <strong>new, dated, checksummed content release</strong> with a correction history — published releases and the frozen baseline are never edited, and the website is regenerated from the release by a checksum-gated builder. The full process is documented in the repository’s <a href="https://github.com/sajjad-zeinali/chemical-engineering-landscape/blob/main/CONTRIBUTING.md" rel="noopener" target="_blank">contribution guide ↗</a>, and website changes are summarised in the <a href="https://github.com/sajjad-zeinali/chemical-engineering-landscape/blob/main/CHANGELOG.md" rel="noopener" target="_blank">changelog ↗</a>. No fixed update cadence is promised: releases appear when reviewed corrections accumulate into a validated set. Please do not send private contact details through these channels.</p>
+  <p class="small">Machine-readable records behind this site are downloadable from the <a href={base + 'datasets/'}>Datasets &amp; exports</a> page (CSV, JSON, BibTeX) under the licences stated there.</p>
+
+  <h2>Language</h2>
+  <p>The interface is currently in English. Persian researcher names and any Persian annotations are retained exactly as recorded in the sources and are not mechanically translated; scientific terminology likewise follows the release vocabulary. A future bilingual (English/Persian) interface would need locale-specific routing and terminology review rather than word-for-word translation, and is documented as future work in the Iteration 14 report rather than shipped half-translated.</p>
+
   <h2>Navigation and accessibility</h2>
   <p>The site is static HTML with client-side search and filters. It uses a dark theme, semantic landmarks, a skip link, keyboard-operable controls and responsive layouts. A list-based alternative is provided for all relationships; no graph is required to understand the content.</p>
 

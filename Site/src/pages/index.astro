@@ -11,28 +11,77 @@ const domainAccents: Record<string, string> = {
   'DOM-PS': '#e3b341', 'DOM-MA': '#b98cff', 'DOM-BI': '#f07178',
   'DOM-EN': '#5fd0a8', 'DOM-PI': '#d99a6c', 'DOM-EM': '#7cc7ff',
 };
+const homeUrl = new URL(base, Astro.site).href;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Chemical Engineering Research Landscape',
+    url: homeUrl,
+    description: 'Evidence-based map of chemical engineering research: fields, researchers, publications, open research questions and sources with verification statuses.',
+    inLanguage: 'en',
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: { '@type': 'EntryPoint', urlTemplate: `${homeUrl}search/?q={search_term_string}` },
+      'query-input': 'required name=search_term_string',
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: `Chemical Engineering Research Landscape (${meta.release_id})`,
+    description: 'Versioned, checksummed taxonomy of chemical engineering research (9 domains, 67 fields) with faculty mappings, publications, claims, sources and open research questions. Counts describe this collection only.',
+    url: homeUrl,
+    isAccessibleForFree: true,
+    license: 'https://creativecommons.org/publicdomain/zero/1.0/',
+    dateModified: meta.generated,
+    creator: { '@type': 'Organization', name: 'Chemical Engineering Research Landscape project' },
+  },
+];
 ---
-<BaseLayout title="Overview" description="A guided map of chemical engineering research: fields, researchers, publications, evidence and open questions.">
+<BaseLayout title="Overview" jsonLd={jsonLd} description="A guided map of chemical engineering research: fields, researchers, publications, evidence and open questions.">
   <section class="hero">
     <p class="eyebrow">Evidence-based knowledge resource</p>
     <h1>Chemical Engineering Research Landscape</h1>
     <p class="lede">A carefully documented map of chemical engineering research, written for students and early-career researchers who are still learning how the discipline fits together. Learn what each field covers, find researchers working in it, and follow claims back to their supporting sources — no prior knowledge of this site is assumed.</p>
     <div class="hero-actions">
       <a class="button button-primary" href={base + 'taxonomy/'}>Browse research fields →</a>
+      <a class="button" href={base + 'questions/'}>Find a thesis research question</a>
       <a class="button" href={base + 'search/'}>Search the collection</a>
     </div>
     <p class="hero-note">This is a curated collection, not a complete survey of the discipline. Every count describes this collection only.</p>
   </section>
 
-  <section class="panel" aria-labelledby="choose-heading">
-    <h2 id="choose-heading">Choose how to explore</h2>
-    <p class="small muted">Four clear ways in. Pick the one that matches what you already know.</p>
-    <ul class="clean route-list">
-      <li><strong>Browse fields</strong> — see how the discipline is organized, domain by domain. <a href={base + 'taxonomy/'}>Browse the fields →</a></li>
-      <li><strong>Search</strong> — you know a name, topic or term. <a href={base + 'search/'}>Find matching records →</a></li>
-      <li><strong>Explore connections</strong> — you have a starting interest and want to follow validated links. <a href={base + 'explore/'}>Start a guided path →</a></li>
-      <li><strong>Evidence</strong> — inspect claims, sources, uncertainty and documented gaps. <a href={base + 'evidence/'}>Open the Evidence Explorer →</a></li>
-    </ul>
+  <section aria-labelledby="choose-heading">
+    <h2 id="choose-heading">What do you want to do?</h2>
+    <p class="small muted">Start from the task you already have in mind. Every path uses only relationships recorded in the current data release.</p>
+    <div class="grid cols-2 task-grid">
+      <a class="card task-card" href={base + 'taxonomy/'}>
+        <span class="task-step">01 · Discover</span>
+        <h3>Discover a research field</h3>
+        <p>Browse nine domains and 67 fields. Each field page explains what it studies, its methods and technologies, its open questions and its mapped researchers.</p>
+        <span class="task-link">Browse the fields →</span>
+      </a>
+      <a class="card task-card" href={base + 'faculty/'}>
+        <span class="task-step">02 · Researchers</span>
+        <h3>Find researchers in a field</h3>
+        <p>Search 101 mapped researchers (UT, SUT, AUT) by university, field and evidence tier, with their publications and public profiles where recorded.</p>
+        <span class="task-link">Find researchers →</span>
+      </a>
+      <a class="card task-card" href={base + 'questions/'}>
+        <span class="task-step">03 · Thesis questions</span>
+        <h3>Identify research questions</h3>
+        <p>Browse 406 registered research questions by domain, field, method or technology, and follow each to its sources and related researchers.</p>
+        <span class="task-link">Explore research questions →</span>
+      </a>
+      <a class="card task-card" href={base + 'evidence/'}>
+        <span class="task-step">04 · Evidence</span>
+        <h3>Inspect, verify and export evidence</h3>
+        <p>Trace claims to their sources and verification statuses, check documented contradictions, then cite or download the underlying datasets.</p>
+        <span class="task-link">Open the Evidence Explorer →</span>
+      </a>
+    </div>
+    <p class="small muted">Prefer a guided path? <a href={base + 'explore/'}>Explore connections step by step →</a> · Know a name or term? <a href={base + 'search/'}>Search everything →</a> · Need the data itself? <a href={base + 'datasets/'}>Datasets &amp; exports</a></p>
   </section>
 
   <h2>The collection at a glance</h2>

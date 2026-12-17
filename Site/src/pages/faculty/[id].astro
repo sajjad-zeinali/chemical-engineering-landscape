@@ -4,6 +4,7 @@ import Badge from '../../components/Badge.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Limitations from '../../components/Limitations.astro';
 import Related from '../../components/Related.astro';
+import CorrectionLink from '../../components/CorrectionLink.astro';
 import faculty from '../../data/faculty.json';
 import fields from '../../data/fields.json';
 import pubs from '../../data/pubs.json';
@@ -68,6 +69,21 @@ const limitations = [
     <div class="stat"><div class="num">{person.occasional_fields.length}</div><div class="label">Occasional fields</div></div>
     <div class="stat"><div class="num">{activeCount}</div><div class="label">Publication links</div></div>
   </div>
+
+  {(person.profile_url || person.scholar_url || person.orcid || person.scopus_id) && (
+    <section class="panel info" aria-labelledby="profiles-heading">
+      <h2 id="profiles-heading">Public profiles (as recorded)</h2>
+      <div class="profile-links">
+        {person.profile_url && <a class="button" href={person.profile_url} rel="noopener">University profile ↗</a>}
+        {person.scholar_url && <a class="button" href={person.scholar_url} rel="noopener">Google Scholar profile ↗</a>}
+        {person.orcid && (/^\d{4}-\d{4}-\d{4}-\d{3}[\dXx]$/.test(String(person.orcid).trim())
+          ? <a class="button" href={'https://orcid.org/' + String(person.orcid).trim()} rel="noopener">ORCID ↗</a>
+          : <span class="small muted">ORCID recorded: <span class="mono">{person.orcid}</span></span>)}
+        {person.scopus_id && <span class="small muted">Scopus ID recorded: <span class="mono">{person.scopus_id}</span></span>}
+      </div>
+      <p class="small muted">Links are reproduced exactly as recorded in the release; confirm identity at the destination. No e-mail or contact details are published here.</p>
+    </section>
+  )}
 
   <Limitations items={limitations} />
 
@@ -135,5 +151,6 @@ const limitations = [
     { label: 'Find this researcher across all record types', href: 'search/?q=' + encodeURIComponent(person.name), note: 'opens Search with the name as the query' },
     { label: 'Publications from ' + person.university, href: 'search/?type=publication&uni=' + encodeURIComponent(person.university), note: 'publication records with their authorship qualifications' },
   ]} />
+  <CorrectionLink recordId={person.id} />
   <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>. Names, departments and publication identifiers are retained from the source records.</p>
 </BaseLayout>

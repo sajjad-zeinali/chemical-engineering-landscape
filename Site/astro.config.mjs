@@ -8,10 +8,9 @@ import fixMultilineMath from './src/plugins/fix-multiline-math.mjs';
 
 export default defineConfig({
   output: 'static',
-  // GitHub Pages project site for repository `chemical-engineering-landscape`.
-  // TODO(owner): replace `github-owner` below with your GitHub username/org login.
-  // (Placeholder host is syntactically valid so local builds pass; it must be
-  // replaced before the first Pages deployment — canonical URLs depend on it.)
+  // GitHub Pages project site for repository `chemical-engineering-landscape`
+  // (Iteration 14: verified against the deployed site; canonical, sitemap and
+  // robots URLs are derived from this value plus the base path below).
   site: 'https://sajjad-zeinali.github.io/chemical-engineering-landscape',
   base: '/chemical-engineering-landscape',
   markdown: {

@@ -4,6 +4,7 @@ import Badge from '../../components/Badge.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Limitations from '../../components/Limitations.astro';
 import Related from '../../components/Related.astro';
+import CorrectionLink from '../../components/CorrectionLink.astro';
 import claims from '../../data/claims.json';
 import sources from '../../data/sources.json';
 import fields from '../../data/fields.json';
@@ -97,5 +98,6 @@ const limitations = [
     ...(targetHref ? [{ label: 'Open ' + target, href: targetHref, note: 'canonical context record' }] : []),
     { label: 'Inspect this claim in the Evidence Explorer', href: 'evidence/?q=' + encodeURIComponent(claim.id) + '&entity=claims', note: 'with the surrounding evidence table' },
   ]} />
+  <CorrectionLink recordId={claim.id} />
   <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>. Statement, status and source identifiers are unchanged from the authoritative release.</p>
 </BaseLayout>

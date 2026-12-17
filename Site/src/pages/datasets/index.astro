@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import sources from '../../data/sources.json';
+import claims from '../../data/claims.json';
+import questions from '../../data/questions.json';
+import pubs from '../../data/pubs.json';
+import links from '../../data/links.json';
+import trends from '../../data/trends.json';
+import meta from '../../data/meta.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const c = meta.counts;
+const realDoiPubs = (pubs as any[]).filter((p: any) => p.doi_status_normalized === 'REAL_DOI' && p.doi_value).length;
+const titledPubs = (pubs as any[]).filter((p: any) => p.title).length;
+const rows = [
+  { file: 'taxonomy.json', desc: 'Domains, fields (with indicative subfields), and research topics', records: `${c.domains} domains · ${c.fields} fields · ${c.topics} topics`, format: 'JSON' },
+  { file: 'sources.csv', desc: 'Source registry: bibliographic metadata, tier, DOI status as recorded', records: `${(sources as any[]).length} sources`, format: 'CSV' },
+  { file: 'sources.json', desc: 'Source registry (same records as the CSV)', records: `${(sources as any[]).length} sources`, format: 'JSON' },
+  { file: 'claims.csv', desc: 'Claims with target, statement, source links and audit-overlay evidence status in its own column', records: `${(claims as any[]).length} claims`, format: 'CSV' },
+  { file: 'claims.json', desc: 'Claims (same records as the CSV)', records: `${(claims as any[]).length} claims`, format: 'JSON' },
+  { file: 'questions.csv', desc: 'Registered research questions with topic and status (registered ≠ validated gap)', records: `${(questions as any[]).length} questions`, format: 'CSV' },
+  { file: 'questions.json', desc: 'Registered research questions (same records as the CSV)', records: `${(questions as any[]).length} questions`, format: 'JSON' },
+  { file: 'publications.csv', desc: 'Publication metadata as recorded, including authorship and DOI status fields', records: `${(pubs as any[]).length} publications`, format: 'CSV' },
+  { file: 'publications.json', desc: 'Publication metadata (same records as the CSV)', records: `${(pubs as any[]).length} publications`, format: 'JSON' },
+  { file: 'publications.bib', desc: `BibTeX generated from the recorded metadata; DOI included only where REAL_DOI (${realDoiPubs} records); authorship status kept in each entry's note; records without a recorded title are omitted`, records: `${titledPubs} entries`, format: 'BibTeX' },
+  { file: 'faculty-field-links.csv', desc: 'Researcher–field mappings with tier, confidence, attribution and evidence fields', records: `${(links as any[]).length} links`, format: 'CSV' },
+  { file: 'faculty-field-links.json', desc: 'Researcher–field mappings (same records as the CSV)', records: `${(links as any[]).length} links`, format: 'JSON' },
+  { file: 'trends.csv', desc: 'Qualitative trend signals with dimension, maturity label and sources (no growth rates)', records: `${(trends as any[]).length} signals`, format: 'CSV' },
+  { file: 'trends.json', desc: 'Qualitative trend signals (same records as the CSV)', records: `${(trends as any[]).length} signals`, format: 'JSON' },
+];
+---
+<BaseLayout title="Datasets & Exports" crumbs={[{label:'Datasets & exports'}]} description="Download the public structured datasets behind the Chemical Engineering Research Landscape in CSV, JSON and BibTeX, with release and licensing information.">
+  <h1>Datasets &amp; exports</h1>
+  <p class="lede">The structured records behind this site, generated at build time from data release <span class="mono">{meta.release_id}</span>. Use them to verify a page, reuse the taxonomy, or carry citations into your own reference manager.</p>
+
+  <section class="panel info" aria-labelledby="licence-heading">
+    <h2 id="licence-heading">Licence and attribution</h2>
+    <p class="small">Project-authored structured data and taxonomy records are dedicated under <strong>CC0 1.0</strong> (see <span class="mono">LICENSE-DATA</span> in the repository); original prose is <strong>CC BY 4.0</strong> (<span class="mono">LICENSE-CONTENT</span>); website code is MIT (<span class="mono">LICENSE</span>). Bibliographic facts and DOI metadata remain those of their original publications and publishers — inclusion here does not relicense any underlying publication, and no abstracts or full texts are included.</p>
+    <p class="small muted">Please attribute the collection as: “Chemical Engineering Research Landscape, data release {meta.release_id} ({meta.data_source}), {meta.frozen_at} baseline {meta.freeze_id}.” Verification statuses and limitations in these files are part of the record — keep the <span class="mono">evidence_status_audit_overlay</span> / status columns when you reuse claims or publications.</p>
+  </section>
+
+  <div class="panel">
+    <table>
+      <thead><tr><th scope="col">File</th><th scope="col">Contents</th><th scope="col">Records</th><th scope="col">Format</th></tr></thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr class="download-row">
+            <td><a href={base + 'downloads/' + r.file} download>{r.file}</a></td>
+            <td class="small">{r.desc}</td>
+            <td class="small muted">{r.records}</td>
+            <td class="small">{r.format}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="small muted">CSV list fields are joined with “; ”. JSON files preserve the release record structure. The BibTeX file is generated from recorded metadata only — check each publication page for authorship/DOI qualifications before citing.</p>
+  </div>
+
+  <h2>Prefer browsing?</h2>
+  <p class="small">The same records are available in-page through <a href={base + 'search/'}>Search</a>, the <a href={base + 'evidence/'}>Evidence Explorer</a>, the <a href={base + 'questions/'}>Research Question Explorer</a>, and the <a href={base + 'taxonomy/'}>field taxonomy</a>. Individual publication and source pages offer copy-ready citations.</p>
+  <p class="small muted">Authoritative source: <span class="mono">{meta.release_id}</span> · manifest SHA-256 <span class="mono">{String(meta.release_manifest_sha256).slice(0, 16)}…</span> · taxonomy v{meta.taxonomy_version} · vocabulary v{meta.vocabulary_version}.</p>
+</BaseLayout>

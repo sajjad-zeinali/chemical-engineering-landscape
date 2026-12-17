@@ -1,0 +1,24 @@
+---
+import meta from '../data/meta.json';
+interface Props { recordId: string; }
+const { recordId } = Astro.props;
+const pageUrl = Astro.url.href;
+const title = encodeURIComponent(`Correction: ${recordId}`);
+const body = encodeURIComponent([
+  `Record: ${recordId}`,
+  `Page: ${pageUrl}`,
+  `Data release: ${meta.release_id}`,
+  '',
+  'What should be corrected (and on what evidence?):',
+  '',
+  'Source(s) supporting the correction:',
+  '',
+  'Maintainer notes (leave blank):',
+].join('\n'));
+const href = `https://github.com/sajjad-zeinali/chemical-engineering-landscape/issues/new?title=${title}&body=${body}`;
+---
+<p class="correction-link no-print">
+  <span>Spotted an error in record <span class="mono">{recordId}</span>?</span>
+  <a href={href} rel="noopener" target="_blank">Report a correction ↗</a>
+  <span>Corrections are checked against sources and, if accepted, published in a new content release — published releases are never edited. See the <a href="https://github.com/sajjad-zeinali/chemical-engineering-landscape/blob/main/CONTRIBUTING.md" rel="noopener" target="_blank">contribution guide ↗</a>.</span>
+</p>

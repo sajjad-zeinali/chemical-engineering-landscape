@@ -1,0 +1,201 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/Badge.astro';
+import questions from '../../data/questions.json';
+import topics from '../../data/topics.json';
+import fields from '../../data/fields.json';
+import domains from '../../data/domains.json';
+import relations from '../../data/relations.json';
+import links from '../../data/links.json';
+import claims from '../../data/claims.json';
+import vocab from '../../data/vocab.json';
+import meta from '../../data/meta.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+
+const topicById: Record<string, any> = Object.fromEntries((topics as any[]).map((t) => [t.id, t]));
+const fieldById: Record<string, any> = Object.fromEntries((fields as any[]).map((f) => [f.id, f]));
+const domainById: Record<string, any> = Object.fromEntries((domains as any[]).map((d) => [d.id, d]));
+const methodName: Record<string, string> = Object.fromEntries(((vocab as any).methods || []).map((m: any) => [m.id, m.name]));
+const techName: Record<string, string> = Object.fromEntries(((vocab as any).technologies || []).map((m: any) => [m.id, m.name]));
+
+// Field-level method/technology relations (from the release relation
+// register). These describe the parent field, not the individual question;
+// cards label them as such.
+const methodsByField: Record<string, string[]> = {};
+const techsByField: Record<string, string[]> = {};
+for (const r of relations as any[]) {
+  if (!fieldById[r.from_id]) continue;
+  if (r.to_id.startsWith('MTH-')) (methodsByField[r.from_id] ||= []).push(r.to_id);
+  if (r.to_id.startsWith('TEC-')) (techsByField[r.from_id] ||= []).push(r.to_id);
+}
+const facultyCountByField: Record<string, number> = {};
+for (const l of links as any[]) facultyCountByField[l.field_id] = (facultyCountByField[l.field_id] || 0) + 1;
+const claimCountByTopic: Record<string, number> = {};
+for (const c of claims as any[]) {
+  if (String(c.target_id).startsWith('TOP-')) claimCountByTopic[c.target_id] = (claimCountByTopic[c.target_id] || 0) + 1;
+}
+
+const statusCounts: Record<string, number> = {};
+for (const q of questions as any[]) statusCounts[q.status] = (statusCounts[q.status] || 0) + 1;
+const usedMethods = Array.from(new Set(Object.values(methodsByField).flat())).sort();
+const usedTechs = Array.from(new Set(Object.values(techsByField).flat())).sort();
+const fieldIndex = Object.fromEntries((fields as any[]).map((f) => [f.id, { domain: f.domain_id, name: f.name }]));
+---
+<BaseLayout title="Research Question Explorer" crumbs={[{label:'Research questions'}]} description="Browse and filter 406 registered chemical engineering research questions by domain, field, method and technology, with their topics, sources and mapped researchers.">
+  <section class="explorer-head">
+    <p class="eyebrow">Thesis &amp; project discovery</p>
+    <h1>Research Question Explorer</h1>
+    <p class="lede">Browse every research question registered in this collection, then follow it to its topic, field, sources and the researchers mapped to that field.</p>
+  </section>
+
+  <details class="panel evidence-legend" open>
+    <summary>How to read these questions — registered questions are not validated gaps</summary>
+    <ul class="tight small">
+      <li><strong>Registered question</strong> means the collection records this wording against a research topic. It is <strong>not</strong> proof that the question is novel, unexplored or a validated research gap.</li>
+      <li><strong>Status</strong> describes how far this collection documents an answer: <span class="mono">OPEN</span> ({statusCounts['OPEN'] || 0} questions) or <span class="mono">PARTLY_ADDRESSED</span> ({statusCounts['PARTLY_ADDRESSED'] || 0}). Always check the linked sources before treating a question as an open problem.</li>
+      <li><strong>Methods and technologies</strong> shown on a card belong to the parent <em>field</em> (release relation register), not to the individual question.</li>
+      <li><strong>Researchers</strong> are those mapped to the parent field at any evidence tier. A mapping is not a supervision recommendation; see each researcher page for tier, confidence and attribution.</li>
+    </ul>
+  </details>
+
+  <div data-filterbar>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search question wording, topic or field…" aria-label="Search research questions" />
+      <select id="domain" aria-label="Filter by domain">
+        <option value="">All domains</option>
+        {(domains as any[]).map((d: any) => <option value={d.id}>{d.id} — {d.name}</option>)}
+      </select>
+      <select id="field" aria-label="Filter by field"><option value="">All fields</option></select>
+      <select id="status" aria-label="Filter by question status">
+        <option value="">Any status</option>
+        <option value="OPEN">OPEN ({statusCounts['OPEN'] || 0})</option>
+        <option value="PARTLY_ADDRESSED">PARTLY_ADDRESSED ({statusCounts['PARTLY_ADDRESSED'] || 0})</option>
+      </select>
+      <select id="method" aria-label="Filter by field method">
+        <option value="">Any field method</option>
+        {usedMethods.map((id) => <option value={id}>{methodName[id] || id}</option>)}
+      </select>
+      <select id="tech" aria-label="Filter by field technology">
+        <option value="">Any field technology</option>
+        {usedTechs.map((id) => <option value={id}>{techName[id] || id}</option>)}
+      </select>
+      <button type="button" data-filter-reset>Reset filters</button>
+      <span class="small muted" id="count" aria-live="polite"></span>
+    </div>
+    <div class="filter-status" data-filter-status aria-live="polite"></div>
+  </div>
+
+  <div class="grid cols-2" id="question-list">
+    {(questions as any[]).map((item: any) => {
+      const topic = topicById[item.topic_id];
+      const field = topic ? fieldById[topic.field_id] : null;
+      const domain = field ? domainById[field.domain_id] : null;
+      const fieldMethods = field ? (methodsByField[field.id] || []) : [];
+      const fieldTechs = field ? (techsByField[field.id] || []) : [];
+      const topicClaims = claimCountByTopic[item.topic_id] || 0;
+      return (
+        <article
+          class="card question-item"
+          data-domain={domain?.id || ''}
+          data-field={field?.id || ''}
+          data-status={item.status || ''}
+          data-method={fieldMethods.join(',')}
+          data-tech={fieldTechs.join(',')}
+          data-search={item.id}
+        >
+          <div>
+            <span class="mono small muted">{item.id}</span>{' '}
+            <Badge kind={item.status === 'OPEN' ? 'partial' : ''} text={item.status || 'OPEN'} />
+          </div>
+          <h3><a href={base + 'questions/' + item.id + '/'}>{item.statement}</a></h3>
+          <p class="small muted">
+            {topic ? <span>Topic: <a href={base + 'topics/' + topic.id + '/'}>{topic.name || topic.id}</a></span> : <span>No topic recorded</span>}
+            {field && <span> · Field: <a href={base + 'fields/' + field.id + '/'}>{field.name}</a></span>}
+            {domain && <span> · {domain.name}</span>}
+          </p>
+          {(fieldMethods.length > 0 || fieldTechs.length > 0) && (
+            <p class="small muted">
+              {fieldMethods.length > 0 && <span>Field methods: {fieldMethods.slice(0, 4).map((id) => methodName[id] || id).join(' · ')}{fieldMethods.length > 4 ? ` · +${fieldMethods.length - 4} more` : ''}</span>}
+              {fieldTechs.length > 0 && <span>{fieldMethods.length > 0 ? ' · ' : ''}Field technologies: {fieldTechs.slice(0, 3).map((id) => techName[id] || id).join(' · ')}</span>}
+            </p>
+          )}
+          <div class="question-meta small muted">
+            <span>{(item.source_ids || []).length} registered source{(item.source_ids || []).length === 1 ? '' : 's'}</span>
+            {topicClaims > 0 && topic && <span>· <a href={base + 'topics/' + topic.id + '/'}>{topicClaims} claim{topicClaims === 1 ? '' : 's'} for this topic</a></span>}
+            {field && <span>· <a href={base + 'faculty/?field=' + field.id}>{facultyCountByField[field.id] || 0} researchers mapped to this field</a></span>}
+          </div>
+        </article>
+      );
+    })}
+  </div>
+  <div class="empty" id="empty-state" hidden>
+    <strong>No matching questions</strong>
+    <span>Try a shorter term, or clear a filter — especially the field/method combination. Absence here means no question is registered under those filters, not that the topic is unimportant.</span>
+  </div>
+
+  <script define:vars={{ fieldIndex }}>
+    const q = document.getElementById('q') as HTMLInputElement;
+    const domainSel = document.getElementById('domain') as HTMLSelectElement;
+    const fieldSel = document.getElementById('field') as HTMLSelectElement;
+    const statusSel = document.getElementById('status') as HTMLSelectElement;
+    const methodSel = document.getElementById('method') as HTMLSelectElement;
+    const techSel = document.getElementById('tech') as HTMLSelectElement;
+    const count = document.getElementById('count')!;
+    const emptyState = document.getElementById('empty-state')!;
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('.question-item'));
+
+    function rebuildFields() {
+      const current = fieldSel.value;
+      fieldSel.replaceChildren();
+      const all = document.createElement('option');
+      all.value = ''; all.textContent = 'All fields';
+      fieldSel.appendChild(all);
+      for (const [id, info] of Object.entries(fieldIndex as Record<string, { domain: string; name: string }>)) {
+        if (domainSel.value && info.domain !== domainSel.value) continue;
+        const o = document.createElement('option');
+        o.value = id; o.textContent = `${id} — ${info.name}`;
+        fieldSel.appendChild(o);
+      }
+      if (current && Array.from(fieldSel.options).some((o) => o.value === current)) fieldSel.value = current;
+    }
+    function apply() {
+      const term = q.value.trim().toLowerCase();
+      let shown = 0;
+      for (const c of cards) {
+        const text = (c.dataset.search + ' ' + (c.textContent || '')).toLowerCase();
+        const ok = (!term || text.includes(term)) &&
+          (!domainSel.value || c.dataset.domain === domainSel.value) &&
+          (!fieldSel.value || c.dataset.field === fieldSel.value) &&
+          (!statusSel.value || c.dataset.status === statusSel.value) &&
+          (!methodSel.value || (c.dataset.method || '').split(',').includes(methodSel.value)) &&
+          (!techSel.value || (c.dataset.tech || '').split(',').includes(techSel.value));
+        c.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      }
+      emptyState.hidden = shown > 0;
+      count.textContent = `${shown} of ${cards.length} questions shown`;
+    }
+    function syncUrl() {
+      const url = new URL(location.href);
+      for (const [k, v] of [['q', q.value.trim()], ['domain', domainSel.value], ['field', fieldSel.value], ['status', statusSel.value], ['method', methodSel.value], ['tech', techSel.value]]) {
+        if (v) url.searchParams.set(k, v); else url.searchParams.delete(k);
+      }
+      history.replaceState(null, '', url);
+    }
+    function restore() {
+      const p = new URLSearchParams(location.search);
+      q.value = p.get('q') || ''; domainSel.value = p.get('domain') || ''; statusSel.value = p.get('status') || '';
+      methodSel.value = p.get('method') || ''; techSel.value = p.get('tech') || '';
+      rebuildFields();
+      const wantedField = p.get('field') || '';
+      if (wantedField && Array.from(fieldSel.options).some((o) => o.value === wantedField)) fieldSel.value = wantedField;
+      apply();
+    }
+    domainSel.addEventListener('change', () => { rebuildFields(); apply(); syncUrl(); });
+    q.addEventListener('input', () => { apply(); syncUrl(); });
+    [fieldSel, statusSel, methodSel, techSel].forEach((el) => el.addEventListener('change', () => { apply(); syncUrl(); }));
+    window.addEventListener('popstate', restore);
+    restore();
+  </script>
+  <p class="small muted mt">Data release <span class="mono">{meta.release_id}</span> · {(questions as any[]).length} registered questions. A registered question is not a validated research gap, and researcher/method associations above are field-level relationships from the release register.</p>
+</BaseLayout>
