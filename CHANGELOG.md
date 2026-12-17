@@ -4,6 +4,68 @@ All notable changes to the public website and snapshot are recorded here.
 Scientific-data changes are released as immutable, checksummed content
 releases (see `Data/Releases/`); published releases are never edited.
 
+## Iteration 15 — scientific content integrity and reader experience (2026-12-17)
+
+Presentation-layer fixes on top of the unchanged authoritative dataset
+(`CONTENT-RELEASE-1.7`, 133/133 checksums verified). No release record,
+claim status, researcher attribution or relationship was changed; items
+that need authoritative data are listed in the Iteration 15 report for the
+next internal release.
+
+### Methods, technologies and counts
+
+- Field pages now separate **registered** method/technology relations from
+  methods/technologies **named in Section D/E of the field document**
+  (derived mechanically from explicit IDs). 27 fields have no registered
+  `uses_method` relations although their documents name methods; the pages
+  previously said only "No method relation is registered."
+- Method pages state definition completeness (22 of 56 methods carry a
+  definition in Release 1.7); technology pages state that no technology
+  entry carries a description (0 of 14). Nothing was invented to fill gaps.
+- Claim/source counts now use one labelled definition everywhere: linked =
+  direct + subfield claims (e.g. FLD-EM-01: 9 + 3 = 12 claims, 4 + 2 = 6
+  sources, previously 9/4 in one panel and 12/6 in another). Truncated
+  lists say "Showing X of Y".
+
+### Reading experience
+
+- Every field page opens with a **Beginner summary** condensed from the
+  document's own Section A (111–240 words, nothing added), before counts
+  and the full document. The researcher evidence table is collapsible.
+- Learning-pathway sentences no longer break where citations were stripped
+  ("in /" remnants repaired), and validated record IDs in field documents
+  (`FLD-…`, `TOP-…`, `QST-…`, `MTH-…`, cross-references) are now links.
+- Duplicate related-field entries (symmetric pairs recorded both ways) are
+  deduplicated.
+
+### Evidence and scope honesty
+
+- **Verification-depth legend** (Evidence Explorer, claim pages, About):
+  921 of 1,000 claims rest on registry metadata only; 17 of 516 sources
+  record a full-text check. Metadata checks are no longer presentable as
+  full-text verification.
+- The one **UNSUPPORTED** trend signal (TRD-0009) is separated and hidden
+  by default on the Trends page; weakly supported signals are labelled.
+  Trends are renamed "qualitative signals" (no "global" claim), and scope
+  wording distinguishes the international-discipline taxonomy from the
+  three-Iranian-university faculty dataset (UT, SUT, AUT).
+- Future-dated publications (six 2027 records, incl. PUB-0003) now display
+  their recorded publication status ("Online-first / issue year not a
+  confirmed publication year") instead of a bare future year.
+- Researcher pages show the recorded signal basis behind each tier
+  (publication-title hits, core-area and declared-area corroboration);
+  108 of 150 PRIMARY links rest on a single publication-title hit.
+- Taxonomy and subfield pages state the classification principle and that
+  the 301 subfields are indicative names, not documented fields.
+
+### Validation
+
+- Production build: 2,962 pages. `validate_website.py`: 123,322 internal
+  links checked, 0 broken; new Iteration 15 checks pass. The one remaining
+  error is the pre-existing frozen-file checksum mismatch (unchanged).
+- `Scripts/regression_iteration_15.py` recomputes every count definition
+  above from Release 1.7 independently — all checks pass.
+
 ## Iteration 14 — research-platform website improvements (2026-12-17)
 
 Presentation-layer improvements on top of the unchanged authoritative

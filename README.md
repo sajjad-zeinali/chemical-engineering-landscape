@@ -81,7 +81,12 @@ Each researcher–field link carries an evidence tier:
 
 There are 488 faculty–field links in total (150 Primary, 214 Secondary,
 124 Occasional). Tiers describe the *strength of recorded evidence for the
-link*, not a judgement of importance. Fields with no mapped researchers are
+link*, not a judgement of importance. PRIMARY rests on a recorded
+publication-title match, usually with declared-area or core-area
+corroboration — and the base can be thin: 108 of the 150 PRIMARY links rest
+on a single publication-title hit in their recorded signals. Each researcher
+page shows the signal counts behind every mapping so readers can judge the
+basis themselves. Fields with no mapped researchers are
 shown as such — gaps are displayed, never hidden. Research mappings are
 based on the cited sources and available public information. They do not
 imply endorsement, collaboration, supervision, or approval by the listed
@@ -94,7 +99,12 @@ The site distinguishes four things that are often blurred together:
 - a **claim** — a specific statement the project makes
 - a **source** — the publication or record behind it (516 sources, each with
   bibliographic metadata and a DOI where one exists)
-- a **verification status** — how thoroughly the source was checked
+- a **verification status** — how thoroughly the source was checked.
+  Depth matters and is shown per claim: 921 of 1,000 claims rest on
+  registry (bibliographic) metadata only — checked metadata, not a full-text
+  re-read — and only 17 of 516 sources carry a verification string recording
+  a full-text check. Metadata verification must not be read as full-text
+  verification.
 - **limitations and contradictions** — known weaknesses, disagreements
   between sources, and evidence gaps, shown alongside the claims they affect
 
