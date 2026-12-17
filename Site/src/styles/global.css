@@ -242,6 +242,8 @@ tr:hover td { background: rgba(255,255,255,.02); }
 .breadcrumbs { color: var(--muted); font-size: .82rem; margin-bottom: 14px; }
 .breadcrumbs a { color: var(--muted); display: inline-flex; align-items: center; min-height: 24px; }
 code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; background: var(--bg-elev-2); padding: 1px 5px; border-radius: 5px; }
+a.xref-id { text-decoration: none; }
+a.xref-id:hover, a.xref-id:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
 
 /* Long field documents */
 .claim-statement { font-size: clamp(1.25rem, 2.5vw, 1.6rem); line-height: 1.5; max-width: var(--measure); margin: 6px 0 12px; }

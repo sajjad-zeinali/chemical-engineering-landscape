@@ -6820,5 +6820,46 @@
       "findings": "Registry records full-text access and a specific locator; this audit did not independently reopen the source for this row."
     }
   },
-  "note": "Copied from CONTENT-RELEASE-1.7/AUDIT_OVERLAY.json. claim_audit_status is normalised to the canonical audit_status code; the full records remain in claim_audit_status_raw. No status is upgraded, merged or hidden."
+  "note": "Copied from CONTENT-RELEASE-1.7/AUDIT_OVERLAY.json. claim_audit_status is normalised to the canonical audit_status code; the full records remain in claim_audit_status_raw. No status is upgraded, merged or hidden.",
+  "verification_depth_counts": {
+    "REGISTRY_METADATA_ONLY": 921,
+    "METADATA_ONLY": 12,
+    "GAP_RECORD": 9,
+    "ASSUMPTION_ONLY": 2,
+    "METADATA_AND_ABSTRACT": 1,
+    "REGISTRY_PLUS_SOURCE_CONTEXT": 1,
+    "INTERNALLY_INCONSISTENT_RECORD": 1,
+    "PARTIAL_METADATA": 1,
+    "REGISTRY_FULL_TEXT_STATUS": 37,
+    "INTERPRETATION_ONLY": 1,
+    "SOURCE_TYPE_OFFICIAL": 1,
+    "OFFICIAL_SOURCE": 1,
+    "REGISTRY_PLUS_DOMAIN_KNOWLEDGE": 1,
+    "ASSUMPTION_OR_INTERPRETATION_ONLY": 4,
+    "PARTIAL_BIBLIOGRAPHIC": 1,
+    "PUBLISHER_PDF": 1,
+    "BIBLIOGRAPHIC_ONLY": 1,
+    "PUBLISHER_PAGE_CONFIRMED": 1,
+    "REGISTRY_PLUS_PUBLISHER_SUMMARY": 1,
+    "FULL_TEXT_CONFIRMED": 1,
+    "REGISTRY_PLUS_CROSS_FIELD_CHECK": 1
+  },
+  "claim_status_counts": {
+    "PARTIALLY_SUPPORTED": 291,
+    "VERIFIED_WITH_QUALIFICATIONS": 693,
+    "UNVERIFIABLE": 9,
+    "UNSUPPORTED": 7
+  },
+  "source_verification_summary": {
+    "total": 516,
+    "full_text_mentioned": 17,
+    "abstract_mentioned": 16,
+    "note": "Counted literally from each source's recorded verification_status string in CONTENT-RELEASE-1.7. Most source checks are metadata-level (publisher page, Crossref, index); only a small minority record full-text or abstract checks."
+  },
+  "trend_classification_counts": {
+    "WEAKLY_SUPPORTED": 4,
+    "SUPPORTED": 5,
+    "SUPPORTED_WITH_QUALIFICATIONS": 12,
+    "UNSUPPORTED": 1
+  }
 }

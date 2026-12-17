@@ -166,6 +166,28 @@ semantics["claim_audit_status"] = {
 semantics["note"] = ("Copied from CONTENT-RELEASE-1.7/AUDIT_OVERLAY.json. claim_audit_status is "
                      "normalised to the canonical audit_status code; the full records remain in "
                      "claim_audit_status_raw. No status is upgraded, merged or hidden.")
+# Iteration 15: verification-depth counts, recomputed (not asserted). These let
+# pages state how deep each claim's verification actually went — most claims
+# are REGISTRY_METADATA_ONLY (bibliographic metadata checked), which is weaker
+# than a full-text check. Source-side strings are counted literally: a source
+# counts towards "full text" only when its recorded verification_status says so.
+_raw_status = semantics.get("claim_audit_status_raw") or {}
+semantics["verification_depth_counts"] = dict(collections.Counter(
+    str(v.get("verification_depth") or "NOT_RECORDED") if isinstance(v, dict) else "NOT_RECORDED"
+    for v in _raw_status.values()))
+semantics["claim_status_counts"] = dict(collections.Counter(
+    semantics.get("claim_audit_status", {}).values()))
+_src_vs = [str(s.get("verification_status") or "") for s in files["sources"]]
+semantics["source_verification_summary"] = {
+    "total": len(_src_vs),
+    "full_text_mentioned": sum(1 for v in _src_vs if "FULL" in v),
+    "abstract_mentioned": sum(1 for v in _src_vs if "ABSTRACT" in v),
+    "note": ("Counted literally from each source's recorded verification_status string in "
+             "CONTENT-RELEASE-1.7. Most source checks are metadata-level (publisher page, "
+             "Crossref, index); only a small minority record full-text or abstract checks."),
+}
+semantics["trend_classification_counts"] = dict(collections.Counter(
+    (semantics.get("trend_classification") or {}).values()))
 dump("Site/src/data/audit_semantics.json", semantics)
 
 # Freeze provenance comes from the release copy (byte-identical to the Phase 3 freeze).
@@ -706,6 +728,79 @@ dump_compact("Site/public/discovery-index.json", discovery)
 # --- Field orientation guides: structured, release-derived context only ---
 # These summaries rearrange existing records for quick reading; they do not
 # rewrite scientific text or assert a relationship not present in the release.
+#
+# Iteration 15 additions (all derived mechanically from the release, each
+# labelled at the point of use):
+# * beginner_summary — the field document's own Section A (Overview) prose,
+#   markup-stripped and truncated at a sentence boundary. No new prose.
+# * doc_methods / doc_technologies — MTH-/TEC- IDs explicitly named in the
+#   document's Section D / Section E (including the "MTH-006/007" shorthand).
+#   These are document mentions, NOT registered uses_method /
+#   employs_technology relations; the registered relation register is
+#   unchanged and remains the only source for filter semantics.
+# * claim/source breakdowns separating direct claims (target = the field)
+#   from linked claims (direct + claims targeting its subfields), so page
+#   headers, orientation panels and evidence sections can use one definition
+#   and say which one they mean.
+
+def _md_section(text, letter):
+    m = re.search(r"^## " + letter + r"\..*?$", text, re.M)
+    if not m:
+        return ""
+    rest = text[m.end():]
+    nxt = re.search(r"^## ", rest, re.M)
+    return rest[:nxt.start()] if nxt else rest
+
+
+def _expand_shorthand_ids(section_text, prefix, valid_ids):
+    found = set()
+    for m in re.finditer(prefix + r"-(\d{3}(?:/\d{3})*)", section_text):
+        for num in m.group(1).split("/"):
+            cand = "%s-%s" % (prefix, num)
+            if cand in valid_ids:
+                found.add(cand)
+    return found
+
+
+def _prose_from_markdown(md_text):
+    lines = []
+    for line in md_text.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("|") or re.match(r"^#{1,6}\s", stripped):
+            continue
+        lines.append(line)
+    text = " ".join(" ".join(lines).split())
+    text = re.sub(r"\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]", " ", text)
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r"[#*`>]", " ", text)
+    text = re.sub(r"\s+([,.;:])", r"\1", text)
+    text = re.sub(r"\b(in|from|via|using|see|of)\s+(?=[,.;]|$)", "", text)
+    text = re.sub(r"\s+/\s*(?=[,.;])", "", text)
+    text = re.sub(r"\(\s*\)", "", text)
+    return " ".join(text.split())
+
+
+def _beginner_summary(section_a_text, max_words=240):
+    prose = _prose_from_markdown(section_a_text)
+    words = prose.split()
+    truncated = False
+    if len(words) > max_words:
+        cut = " ".join(words[:max_words])
+        # end at the last sentence boundary within the budget
+        bounds = [m.end() for m in re.finditer(r"[.!?](?=\s|$)", cut)]
+        if bounds:
+            cut = cut[:bounds[-1]].strip()
+        prose = cut
+        truncated = True
+    return {"text": prose, "word_count": len(prose.split()), "truncated": truncated,
+            "source": "Section A (Overview and scope) of this field's release document, verbatim prose with markup removed"}
+
+
+_vocab_method_ids = {m["id"] for m in files["vocab"].get("methods", [])}
+_vocab_tech_ids = {m["id"] for m in files["vocab"].get("technologies", [])}
+_method_lookup_all = {m["id"]: m for m in files["vocab"].get("methods", [])}
+_tech_lookup_all = {m["id"]: m for m in files["vocab"].get("technologies", [])}
+
 field_guides = {}
 for f in files["fields"]:
     fid = f["id"]
@@ -728,24 +823,59 @@ for f in files["fields"]:
     tech_rows = [{"id": x, "name": tech_lookup.get(x, {}).get("name", x),
                   "detail": short(tech_lookup.get(x, {}).get("description", ""), 160)}
                  for x in capids(tech_ids, 6)]
+    doc_text = ""
+    _doc_path = os.path.join(fields_md_dir, fid + ".md")
+    if os.path.exists(_doc_path):
+        doc_text = open(_doc_path, encoding="utf-8").read()
+    doc_method_ids = sorted(_expand_shorthand_ids(_md_section(doc_text, "D"), "MTH", _vocab_method_ids))
+    doc_tech_ids = sorted(_expand_shorthand_ids(_md_section(doc_text, "E"), "TEC", _vocab_tech_ids))
+    registered_method_ids = sorted(set(method_ids) & _vocab_method_ids)
+    registered_tech_ids = sorted(set(tech_ids) & _vocab_tech_ids)
+    sub_claims = [c for s in f.get("indicative_subfields", [])
+                  for c in claims_by_target.get(s.get("id", ""), [])]
+    linked_claim_ids = {c["id"] for c in fclaims} | {c["id"] for c in sub_claims}
     field_guides[fid] = {
         "domain": f.get("domain_id", ""),
         "scope": f.get("scope_design", ""),
+        "beginner_summary": _beginner_summary(_md_section(doc_text, "A")),
         "subfields": [s.get("name", "") for s in f.get("indicative_subfields", [])],
         "topics": [{"id": t.get("id", ""), "name": t.get("name", ""),
                     "description": short(t.get("description", ""), 220)}
                    for t in topics_by_field[fid][:5]],
+        "topic_count": len(topics_by_field[fid]),
         "questions": q_rows[:3],
+        "question_count": len(q_rows),
         "methods": method_rows,
         "technologies": tech_rows,
+        "doc_methods": [{"id": x, "name": _method_lookup_all.get(x, {}).get("name", x),
+                         "detail": short(_method_lookup_all.get(x, {}).get("definition", ""), 160),
+                         "registered": x in registered_method_ids}
+                        for x in doc_method_ids],
+        "doc_technologies": [{"id": x, "name": _tech_lookup_all.get(x, {}).get("name", x),
+                              "detail": short(_tech_lookup_all.get(x, {}).get("description", ""), 160),
+                              "registered": x in registered_tech_ids}
+                             for x in doc_tech_ids],
+        "doc_methods_unregistered": [x for x in doc_method_ids if x not in registered_method_ids],
+        "doc_technologies_unregistered": [x for x in doc_tech_ids if x not in registered_tech_ids],
+        "registered_method_count": len(registered_method_ids),
+        "registered_technology_count": len(registered_tech_ids),
         "trends": [{"id": t.get("id", ""), "title": t.get("title", ""),
                     "assessment": short(t.get("assessment", ""), 180)}
                    for t in trends_by_field[fid][:3]],
+        "trend_count": len(trends_by_field[fid]),
+        "trend_classifications": {t.get("id", ""): trend_status.get(t.get("id", ""), "")
+                                  for t in trends_by_field[fid]},
         "faculty_count": len(links_by_field[fid]),
         "publication_count": len(dict.fromkeys(
             pid for l in links_by_field[fid] for pid in pubs_by_faculty[l["faculty_id"]])),
         "claim_count": len(fclaims),
         "source_count": len({sid for c in fclaims for sid in c.get("source_ids") or []}),
+        "direct_claim_count": len(fclaims),
+        "subfield_claim_count": len(linked_claim_ids) - len(fclaims),
+        "linked_claim_count": len(linked_claim_ids),
+        "direct_source_count": len({sid for c in fclaims for sid in c.get("source_ids") or []}),
+        "linked_source_count": len({sid for c in fclaims for sid in c.get("source_ids") or []}
+                                   | {sid for c in sub_claims for sid in c.get("source_ids") or []}),
     }
 dump("Site/src/data/field_guides.json", field_guides)
 

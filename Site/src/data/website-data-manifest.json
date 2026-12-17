@@ -5,7 +5,7 @@
   "files": [
     {
       "path": "Site/src/data/audit_semantics.json",
-      "sha256": "276d223240ce12dfdd2007f3fd414feacf6ff0cbe50c92904cf5acf7b94d1dd7",
+      "sha256": "186826f8c9d7fd49c7153e0e1ff385ab302d1bccede683f0e0e98ad05b28c6f0",
       "records": null
     },
     {
@@ -60,7 +60,7 @@
     },
     {
       "path": "Site/src/data/field_guides.json",
-      "sha256": "6171160fc02a27b18a990eb244c390b2c0e10441656b771ba175cf67cd2de325",
+      "sha256": "18141a5ea1264bbf1b5bf405661e5b4b562aa4ab92c3e53f86f29f20178989b6",
       "records": null
     },
     {
