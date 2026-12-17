@@ -59,7 +59,13 @@ for label, (pattern, n) in expected.items():
     if found != n: errors.append("%s: %d built, %d expected" % (label, found, n))
 for p in ["index.html","taxonomy/index.html","faculty/index.html","institutions/index.html",
           "trends/index.html","evidence/index.html","search/index.html","about/index.html","404.html",
-          "search-index.json","favicon.svg"]:
+          "search-index.json","favicon.svg",
+          "evidence-data/sources.json","evidence-data/claims.json","evidence-data/topics.json",
+          "evidence-data/questions.json","evidence-data/relations.json",
+          "downloads/sources.csv","downloads/claims.csv","downloads/questions.csv",
+          "downloads/publications.csv","downloads/publications.bib",
+          "downloads/faculty-field-links.csv","downloads/trends.csv","downloads/taxonomy.json",
+          "questions/index.html","datasets/index.html","sitemap.xml","robots.txt"]:
     if not os.path.exists(os.path.join(DIST,p)): errors.append("Missing build artifact: " + p)
 
 # 4. internal link integrity (HTML only; skip external and anchors)
@@ -84,14 +90,57 @@ if broken:
     errors.append("Broken internal links: %d (first: %s)" % (len(broken), broken[:5]))
 checks.append(("Internal links checked", str(checked)))
 
-# 5. search index
+# 5. search index (Iteration 14: manifest + per-type shards)
 idx = load("Site/public/search-index.json")
-checks.append(("Search index entries", str(len(idx))))
-if len(idx) < 1000: warnings.append("Search index unexpectedly small: %d" % len(idx))
-types = collections.Counter(x.get("type") for x in idx)
-checks.append(("Search record types", str(dict(types))))
+if not isinstance(idx, dict) or "types" not in idx:
+    errors.append("search-index.json is not the Iteration-14 manifest (types/total/facets)")
+    idx = {"total": 0, "types": {}}
+checks.append(("Search index entries (manifest total)", str(idx.get("total"))))
+if idx.get("total", 0) < 1000: warnings.append("Search index unexpectedly small: %s" % idx.get("total"))
+types = {t: v.get("count", 0) for t, v in idx.get("types", {}).items()}
+checks.append(("Search record types", str(types)))
 for required in ("field","faculty","trend","source","topic","method"):
     if not types.get(required): errors.append("Search index missing type " + required)
+shard_total = 0
+for t, meta in idx.get("types", {}).items():
+    shard = os.path.join(DIST, meta.get("file", ""))
+    if not os.path.exists(shard):
+        errors.append("Missing search shard: " + meta.get("file", t))
+    else:
+        rows = load(os.path.join("Site/public", meta["file"]))
+        shard_total += len(rows)
+        if len(rows) != meta.get("count"): errors.append("Search shard count mismatch: " + t)
+checks.append(("Search shard records verified", str(shard_total)))
+if shard_total != idx.get("total"): errors.append("Search shards do not sum to manifest total")
+
+# 5b. performance budgets (Iteration 14; measured 2026-12-17, see iteration report)
+evidence_html = os.path.join(DIST, "evidence/index.html")
+if os.path.exists(evidence_html):
+    size = os.path.getsize(evidence_html)
+    checks.append(("Evidence Explorer HTML bytes", str(size)))
+    if size > 400_000: errors.append("Evidence HTML exceeds 400 KB budget: %d" % size)
+manifest_bytes = os.path.getsize(os.path.join(DIST, "search-index.json")) if os.path.exists(os.path.join(DIST, "search-index.json")) else 0
+checks.append(("Search manifest bytes", str(manifest_bytes)))
+if manifest_bytes > 50_000: errors.append("Search manifest exceeds 50 KB budget: %d" % manifest_bytes)
+
+# 5c. SEO surface (Iteration 14): sitemap domain, robots pointer, canonical
+SITE_PREFIX = "https://sajjad-zeinali.github.io/chemical-engineering-landscape"
+if os.path.exists(os.path.join(DIST, "sitemap.xml")):
+    sm = open(os.path.join(DIST, "sitemap.xml"), encoding="utf-8").read()
+    locs = re.findall(r"<loc>([^<]+)</loc>", sm)
+    checks.append(("Sitemap URLs", str(len(locs))))
+    if len(locs) < 2000: errors.append("Sitemap unexpectedly small: %d URLs" % len(locs))
+    offdomain = [u for u in locs if not u.startswith(SITE_PREFIX)]
+    if offdomain: errors.append("Sitemap URLs off the deployed domain: %s" % offdomain[:3])
+    if len(set(locs)) != len(locs): errors.append("Sitemap contains duplicate URLs")
+if os.path.exists(os.path.join(DIST, "robots.txt")):
+    rb = open(os.path.join(DIST, "robots.txt"), encoding="utf-8").read()
+    if (SITE_PREFIX + "/sitemap.xml") not in rb: errors.append("robots.txt does not point at the deployed sitemap")
+home_html = os.path.join(DIST, "index.html")
+if os.path.exists(home_html):
+    ht = open(home_html, encoding="utf-8").read()
+    if 'rel="canonical" href="%s/"' % SITE_PREFIX not in ht: errors.append("Homepage canonical URL is not the deployed root URL")
+    if 'property="og:title"' not in ht: errors.append("Homepage missing Open Graph title")
 
 # 6. no runtime external API dependency in client scripts
 client = ""

@@ -15,7 +15,7 @@ mixed-release data can enter the website.
 
 Run: python Scripts/build_website_data.py
 """
-import json, os, re, glob, datetime, hashlib, collections
+import json, os, re, glob, datetime, hashlib, collections, csv, io
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "Site")
@@ -65,6 +65,21 @@ def dump(path, obj):
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
+def dump_compact(path, obj):
+    """Compact JSON for browser-fetched public payloads (Iteration 14).
+
+    The pretty-printer above is kept for human-readable derived data files.
+    Public indexes are machine-read only, so whitespace is pure overhead:
+    compact separators cut the search payload by roughly a third before any
+    other optimisation, with identical parsed content.
+    """
+    p = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
         f.write("\n")
 
 
@@ -466,7 +481,60 @@ for s in files["sources"]:
                   "rels": rels(fields=fids,
                                claims=[c["id"] for c in claims_by_source[sid]])})
 
-dump("Site/public/search-index.json", index)
+# --- Iteration 14: split, compact search payloads ---
+# The search page no longer downloads one ~2.4 MB array on load. Instead the
+# builder writes one compact shard per record type plus a small manifest
+# (Site/public/search-index.json) carrying facet value lists, so the page can
+# populate its filters from a few KB and fetch only the shards a query needs.
+# Empty fields are omitted and `href` is dropped (the client derives it from
+# type + id; discovery nodes below recompute it with href_for). Parsed content
+# is otherwise identical to the previous single-file index: same records,
+# same fields, same values.
+for entry in index:
+    for key in [k for k, v in entry.items() if v in ("", [], {}, None)]:
+        del entry[key]
+    entry.pop("href", None)
+
+SEARCH_TYPE_ORDER = ["domain", "field", "subfield", "topic", "question", "faculty",
+                     "publication", "trend", "claim", "source", "method", "technology"]
+shards = {}
+for t in SEARCH_TYPE_ORDER:
+    rows = [x for x in index if x["type"] == t]
+    if rows:
+        shards[t] = rows
+FACET_KEYS = ["uni", "evidence", "confidence", "authorship", "doi", "doc_status"]
+# Index entries store institutions under `unis`; the facet is exposed as `uni`.
+FACET_SOURCE_KEY = {"uni": "unis"}
+global_facets = {}
+facets_by_type = {}
+for key in FACET_KEYS:
+    source_key = FACET_SOURCE_KEY.get(key, key)
+    values_set = set()
+    per_type = {}
+    for t, rows in shards.items():
+        def _facet_values(x):
+            v = x.get(source_key)
+            if v in (None, ""):
+                return []
+            return v if isinstance(v, list) else [v]
+        tv = sorted({str(v) for x in rows for v in _facet_values(x) if v})
+        if tv:
+            per_type[t] = tv
+            values_set.update(tv)
+    global_facets[key] = sorted(values_set)
+    facets_by_type[key] = per_type
+for t, rows in shards.items():
+    dump_compact("Site/public/search-index/%s.json" % t, rows)
+search_manifest = {
+    "release": RELEASE_ID,
+    "total": len(index),
+    "types": {t: {"count": len(rows), "file": "search-index/%s.json" % t}
+              for t, rows in shards.items()},
+    "facets": global_facets,
+    "facets_by_type": facets_by_type,
+    "domain_names": domain_name,
+}
+dump_compact("Site/public/search-index.json", search_manifest)
 
 # --- Guided discovery graph: canonical nodes and labelled, validated edges ---
 # Nodes reuse the canonical search records. Edges are built only from explicit
@@ -476,7 +544,7 @@ discovery_nodes = {}
 for x in index:
     discovery_nodes[x["id"]] = {
         "id": x["id"], "type": x["type"], "title": x.get("title", ""),
-        "sub": x.get("sub", ""), "href": x.get("href", ""),
+        "sub": x.get("sub", ""), "href": href_for(x["type"], x["id"]),
         "domains": x.get("domains", []),
         "status": x.get("evidence") or x.get("doc_status") or "",
         "authorship": x.get("authorship", ""), "doi": x.get("doi", ""),
@@ -633,7 +701,7 @@ discovery = {
     "nodes": discovery_nodes,
     "edges": discovery_edges,
 }
-dump("Site/public/discovery-index.json", discovery)
+dump_compact("Site/public/discovery-index.json", discovery)
 
 # --- Field orientation guides: structured, release-derived context only ---
 # These summaries rearrange existing records for quick reading; they do not
@@ -681,6 +749,118 @@ for f in files["fields"]:
     }
 dump("Site/src/data/field_guides.json", field_guides)
 
+# --- Iteration 14: Evidence Explorer shards + public downloads ---
+# The Evidence page previously embedded every row (visible and hidden) in one
+# 2.39 MB HTML file. It now server-renders only the first page of each section
+# and fetches these compact per-section shards on demand ("Show more" or when
+# a filter needs rows beyond the first page). Fields are exactly those needed
+# to render a row and to filter it; no record is removed from the collection.
+evidence_shards = {
+    "sources": [{"id": s.get("id", ""), "title": s.get("title", ""),
+                 "tier": s.get("tier", ""), "year": s.get("year"),
+                 "doi_status": s.get("doi_status", ""),
+                 "verification_status": s.get("verification_status", ""),
+                 "notes": s.get("notes", "")} for s in files["sources"]],
+    "claims": [{"id": c.get("id", ""), "claim_type": c.get("claim_type", ""),
+                "target_id": c.get("target_id", ""), "statement": c.get("statement", ""),
+                "source_ids": c.get("source_ids") or [],
+                "evidence": claim_status.get(c.get("id", ""), "")} for c in files["claims"]],
+    "topics": [{"id": t.get("id", ""), "name": t.get("name", ""),
+                "field_id": t.get("field_id", "")} for t in files["topics"]],
+    "questions": [{"id": q.get("id", ""), "statement": q.get("statement", ""),
+                   "status": q.get("status", ""), "topic_id": q.get("topic_id", "")}
+                  for q in files["questions"]],
+    "relations": [{"from_id": r.get("from_id", ""), "relation": r.get("relation", ""),
+                   "to_id": r.get("to_id", "")} for r in files["relations"]],
+}
+for name, rows in evidence_shards.items():
+    dump_compact("Site/public/evidence-data/%s.json" % name, rows)
+
+
+def _csv_cell(v):
+    if v is None:
+        return ""
+    if isinstance(v, list):
+        return "; ".join(_csv_cell(x) for x in v)
+    if isinstance(v, dict):
+        return json.dumps(v, ensure_ascii=False, separators=(",", ":"))
+    return v
+
+
+def write_csv(path, rows, extra_fields=None):
+    fields = []
+    for r in rows:
+        for k in r.keys():
+            if k not in fields:
+                fields.append(k)
+    for k in (extra_fields or []):
+        if k not in fields:
+            fields.append(k)
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=fields, extrasaction="ignore")
+    w.writeheader()
+    for r in rows:
+        w.writerow({k: _csv_cell(r.get(k, "")) for k in fields})
+    p = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8", newline="") as f:
+        f.write(buf.getvalue())
+
+
+def bib_escape(text):
+    return str(text or "").replace("{", "").replace("}", "").replace("\\", "")
+
+
+bib_lines = [
+    "%% Chemical Engineering Research Landscape — publication metadata export",
+    "%% Generated from %s (recorded metadata only; verify authorship and DOI" % RELEASE_ID,
+    "%% status on the publication page before citing).",
+    "",
+]
+for p in files["pubs"]:
+    if not p.get("title"):
+        continue
+    entry_type = "article" if p.get("journal") else "misc"
+    bib_lines.append("@%s{%s," % (entry_type, p["id"].lower()))
+    authors = " and ".join(a.strip() for a in str(p.get("authors", "")).split(";") if a.strip())
+    if authors:
+        bib_lines.append("  author = {%s}," % bib_escape(authors))
+    bib_lines.append("  title = {%s}," % bib_escape(p.get("title", "")))
+    if p.get("journal"):
+        bib_lines.append("  journal = {%s}," % bib_escape(p.get("journal")))
+    if p.get("year"):
+        bib_lines.append("  year = {%s}," % p.get("year"))
+    if p.get("doi_status_normalized") == "REAL_DOI" and p.get("doi_value"):
+        bib_lines.append("  doi = {%s}," % bib_escape(p.get("doi_value")))
+    bib_lines.append("  note = {Landscape record %s; authorship status as recorded: %s},"
+                     % (p["id"], bib_escape(p.get("authorship_status", ""))))
+    bib_lines.append("}")
+    bib_lines.append("")
+os.makedirs(os.path.join(PUB, "downloads"), exist_ok=True)
+with open(os.path.join(PUB, "downloads", "publications.bib"), "w", encoding="utf-8") as f:
+    f.write("\n".join(bib_lines))
+
+claims_export = [dict(c, evidence_status_audit_overlay=claim_status.get(c.get("id", ""), ""))
+                 for c in files["claims"]]
+write_csv("Site/public/downloads/sources.csv", files["sources"])
+write_csv("Site/public/downloads/claims.csv", claims_export)
+write_csv("Site/public/downloads/questions.csv", files["questions"])
+write_csv("Site/public/downloads/publications.csv", files["pubs"])
+write_csv("Site/public/downloads/faculty-field-links.csv", files["links"])
+write_csv("Site/public/downloads/trends.csv", files["trends"])
+dump_compact("Site/public/downloads/sources.json", files["sources"])
+dump_compact("Site/public/downloads/claims.json", claims_export)
+dump_compact("Site/public/downloads/questions.json", files["questions"])
+dump_compact("Site/public/downloads/publications.json", files["pubs"])
+dump_compact("Site/public/downloads/faculty-field-links.json", files["links"])
+dump_compact("Site/public/downloads/trends.json", files["trends"])
+dump_compact("Site/public/downloads/taxonomy.json", {
+    "release": RELEASE_ID,
+    "domains": files["domains"],
+    "fields": files["fields"],
+    "topics": files["topics"],
+})
+
 # --- Derived Markdown copies: quote front-matter scalars containing ': ' ---
 # The corrected release source is never modified.
 content_out = os.path.join(SITE, "src", "content", "fields")
@@ -724,7 +904,10 @@ derived = ([x for x in glob.glob(os.path.join(SITE, "src", "data", "*.json"))
             if not x.endswith("website-data-manifest.json")]
            + glob.glob(os.path.join(content_out, "*.md"))
            + [os.path.join(PUB, "search-index.json"),
-              os.path.join(PUB, "discovery-index.json")])
+              os.path.join(PUB, "discovery-index.json")]
+           + glob.glob(os.path.join(PUB, "search-index", "*.json"))
+           + glob.glob(os.path.join(PUB, "evidence-data", "*.json"))
+           + glob.glob(os.path.join(PUB, "downloads", "*")))
 for p in derived:
     manifest["files"].append({
         "path": os.path.relpath(p, ROOT).replace("\\", "/"),

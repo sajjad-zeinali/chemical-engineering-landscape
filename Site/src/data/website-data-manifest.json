@@ -470,13 +470,168 @@
     },
     {
       "path": "Site/public/search-index.json",
-      "sha256": "7c112a4a7fb11045a1efb28f2368eb6d38c6c89d30ea287d3b833af228073543",
+      "sha256": "a30debe5b53153b814ecdc832c3e0465160370a9a84ee5c4388469667fe252e5",
       "records": 2959
     },
     {
       "path": "Site/public/discovery-index.json",
-      "sha256": "6737213f0a2402fc9c7130f736be4545c11f5b20e1ad9a34f23f42a7eda57f4b",
+      "sha256": "e8bef1f893a9d4e6abd0ccc84709eba16d22091c8f41999060d4ef6e8105f392",
       "records": 2959
+    },
+    {
+      "path": "Site/public/search-index/claim.json",
+      "sha256": "09fb80ff6b0371d72f8c0fa78a18539d39e5b5232f16a93875fb70bb2847376b",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index/domain.json",
+      "sha256": "d91168fb98a6f1fa3f8a28876b750ecdc1fdedce9b0f3dc868572e57e6356427",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index/faculty.json",
+      "sha256": "73c6ffd60f1d882384554987fdd2d75db66873029beb7719ba0acd046b5c71b4",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index/field.json",
+      "sha256": "3bc897528b772589f5b5511563901fb99cc55a9427191af1b31dd5571406b232",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index/method.json",
+      "sha256": "592f245d1327ec10b3a22a413a32f6ed82fe4a7c58542eb6260a7c29bd2a1ccf",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index/publication.json",
+      "sha256": "7fceb47f19255d27f9b494817ffa08d56df6c303fafd026e6e607bcb88acb1c6",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index/question.json",
+      "sha256": "9894ecb9ed6b70297b4099278cd1d9e34376abf12e762e4d3bef634d261d98c6",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index/source.json",
+      "sha256": "6d0fb474ee36d5cdcaa6858c39337b2d82922b220f5809185eda4f62faad4771",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index/subfield.json",
+      "sha256": "41bb03c85cb23e43769514f7309dd91274d5bf1893ce38a8498b9054d7e413a7",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index/technology.json",
+      "sha256": "f5b9fe023bc97940ad3944ee7ea3019ae775e005a447ce322155fe652b0eb5ce",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index/topic.json",
+      "sha256": "ab5847d1ab537ebea611a5902ca14f0f2accd172eec9aa150a52262ea38f4e30",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index/trend.json",
+      "sha256": "00d373b950c1a84026c2be9708dcf8fd4dcebed6e87bec75880a96139d682f89",
+      "records": null
+    },
+    {
+      "path": "Site/public/evidence-data/claims.json",
+      "sha256": "35c7086e5f98e051cf3acf4674badfff7f6d19eb9475d7de2dfec428d3ed7eee",
+      "records": null
+    },
+    {
+      "path": "Site/public/evidence-data/questions.json",
+      "sha256": "300b103b849ccda13b4025cc3974b6c117b04cd1d2821a314c4f3f084a6aae58",
+      "records": null
+    },
+    {
+      "path": "Site/public/evidence-data/relations.json",
+      "sha256": "9da05e44c4b9b1430f563f33a37a771d57ea728897e17b5e03a3b42d9d588c30",
+      "records": null
+    },
+    {
+      "path": "Site/public/evidence-data/sources.json",
+      "sha256": "14e245ac43c75f1936d4eeafd56c6936a0cd73326f54355947623dc03ad4ee20",
+      "records": null
+    },
+    {
+      "path": "Site/public/evidence-data/topics.json",
+      "sha256": "6760ac9eccd49cf56b5b6fa79b6cc559508a79e0c738ea9b1061571023d902db",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/claims.csv",
+      "sha256": "681d26f66627867ab874a9ee54e7d8d4927019d828c7e5c2cabd4042c9574ba1",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/claims.json",
+      "sha256": "ecdf575dbfc42396d8092c8d8f2a9489e426f1d4dcbc665a1c8e02e8d41705fd",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/faculty-field-links.csv",
+      "sha256": "be963192d729e2109c66c6aabda54f3bed66cc7d36b69e10b655defeb747e565",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/faculty-field-links.json",
+      "sha256": "d5b17929af728013ac373222c1d47f8747417607eac038046d7836452f42e50d",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/publications.bib",
+      "sha256": "e0de845a5e87fd9b6185ac6ad4a0a72c19c7f2b249702c307d3af97b56519850",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/publications.csv",
+      "sha256": "178d22cecd232934ef96d80a7a43323e4247f3aa6b3b05fa45e4c983832a7ebc",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/publications.json",
+      "sha256": "95952d6b8d2d57513b19797d672f56b32443c7a9e7d943a6476541141b3217a8",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/questions.csv",
+      "sha256": "ec4e3c8b642aa21ab817b7d82ac0aef57b8a7c5607776a63ccef50bddc2b96ae",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/questions.json",
+      "sha256": "3d8a7ff65e32f835e9a4565b7afa0ff5953ec1d6c051a1c32a4ab6788b20ea42",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/sources.csv",
+      "sha256": "de195bc96d59974467120813692e791587abc3cd285bf7e52c3f787cee0669f8",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/sources.json",
+      "sha256": "b5d1681c68d84fda78d6cabf6c432a7cb2ee191c5831a6978280aea99397c849",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/taxonomy.json",
+      "sha256": "d07d109ae82f2b15bcd5b36ec87d2cc789566490574948d1f9aeb6fb82a5d28f",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/trends.csv",
+      "sha256": "1b5d4343c9c079c7167922d146bcb882a8d2543c505786ffcc6f9bd89b24f3c4",
+      "records": null
+    },
+    {
+      "path": "Site/public/downloads/trends.json",
+      "sha256": "19166fefeed13f774b7a1c82af1728faaca895c88cae65e06e8ff91e487969a6",
+      "records": null
     }
   ]
 }

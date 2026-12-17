@@ -101,6 +101,52 @@ import meta from '../../data/meta.json';
     let domainNames: Record<string,string> = {};
     let restoring = false;
     let urlTimer: number | undefined;
+    // Iteration 14: lazy per-type shards. The page first fetches only the
+    // small manifest (search-index.json with facet lists); record shards are
+    // downloaded on first use — one shard when a type is selected, all shards
+    // (in parallel, cached afterwards) for an unfiltered-type search.
+    let manifest: any = null;
+    let manifestReady: Promise<void> | null = null;
+    let interacted = false;
+    let runSeq = 0;
+    const loadedTypes = new Set<string>();
+    const shardPromises: Record<string, Promise<void>> = {};
+
+    function hrefForRecord(x: any) {
+      const t = x.type, ident = x.id;
+      if (t === 'domain') return basePath + 'taxonomy/#' + ident;
+      if (t === 'field') return basePath + 'fields/' + ident + '/';
+      if (t === 'faculty') return basePath + 'faculty/' + ident + '/';
+      return basePath + t + 's/' + ident + '/';
+    }
+    function relHref(key: string, rid: string) {
+      const t = ({ sources: 'sources', fields: 'fields', faculty: 'faculty', publications: 'publications', topics: 'topics', claims: 'claims', trends: 'trends', subfields: 'subfields', questions: 'questions' } as Record<string,string>)[key] || 'fields';
+      return basePath + t + '/' + rid + '/';
+    }
+    async function loadShard(type: string) {
+      if (loadedTypes.has(type)) return;
+      if (!shardPromises[type]) {
+        shardPromises[type] = fetch(basePath + 'search-index/' + type + '.json')
+          .then(r => { if (!r.ok) throw new Error('shard ' + type + ' HTTP ' + r.status); return r.json(); })
+          .then((rows: any[]) => {
+            loadedTypes.add(type);
+            for (const row of rows) { index.push(row); byId[row.id] = row; }
+          });
+      }
+      await shardPromises[type];
+    }
+    async function ensureForRun() {
+      if (!manifest && manifestReady) await manifestReady;
+      if (!manifest) throw new Error('manifest unavailable');
+      const wanted = controls.type.value ? [controls.type.value]
+        : TYPE_ORDER.filter(t => manifest.types && manifest.types[t]);
+      const missing = wanted.filter(t => !loadedTypes.has(t));
+      if (missing.length) {
+        resultsEl.innerHTML = '<div class="empty"><strong>Loading search records…</strong><span>Downloading the record set this search needs; later searches reuse it.</span></div>';
+        count.textContent = 'Loading…';
+        await Promise.all(missing.map(loadShard));
+      }
+    }
 
     function esc(s: any) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c] || c)); }
     function norm(v: any) {
@@ -135,22 +181,19 @@ import meta from '../../data/meta.json';
       if (pairs.some(p => p.value === current)) el.value = current;
     }
 
-    function uniqueValues(key: string) {
-      const set = new Set<string>();
-      for (const x of index) for (const v of values(x, key)) if (v) set.add(v);
-      return Array.from(set).sort();
-    }
-
     function hideIrrelevantAdvanced() {
-      const pool = controls.type.value ? index.filter(x => x.type === controls.type.value) : index;
+      // Facet availability comes from the manifest (per record type), so this
+      // works before any shard is downloaded.
       for (const key of ADV_KEYS) {
         const wrapper = (controls[key] as HTMLElement).closest('.adv-control') as HTMLElement | null;
-        const available = new Set<string>();
-        for (const x of pool) for (const v of values(x, key)) if (v) available.add(v);
-        if (!available.size) {
+        if (!wrapper || !manifest) continue;
+        const vals = controls.type.value
+          ? ((manifest.facets_by_type && manifest.facets_by_type[key] && manifest.facets_by_type[key][controls.type.value]) || [])
+          : ((manifest.facets && manifest.facets[key]) || []);
+        if (!vals.length) {
           if (controls[key].value) { controls[key].value = ''; controls[key].dispatchEvent(new Event('change', { bubbles: true })); return; }
-          if (wrapper) wrapper.hidden = true;
-        } else if (wrapper) wrapper.hidden = false;
+          wrapper.hidden = true;
+        } else wrapper.hidden = false;
       }
     }
 
@@ -175,7 +218,10 @@ import meta from '../../data/meta.json';
       if (controls.type.value && x.type !== controls.type.value) return false;
       for (const key of ['domain','uni','evidence','confidence','authorship','doi'] as Key[]) {
         const v = controls[key].value;
-        const dataKey = key === 'domain' ? 'domains' : key;
+        // Index entries store institutions under `unis` and domains under
+        // `domains` (the unit facet was previously read from a non-existent
+        // `uni` key, so the institution filter could never match).
+        const dataKey = key === 'domain' ? 'domains' : key === 'uni' ? 'unis' : key;
         if (v && !values(x, dataKey).includes(v)) return false;
       }
       return true;
@@ -212,7 +258,7 @@ import meta from '../../data/meta.json';
         if (!idsForRel.length) continue;
         const items = idsForRel.map((rid: string) => {
           const target = byId[rid];
-          const href = target ? basePath + target.href : basePath + (key === 'sources' ? 'sources/' : 'fields/') + rid + '/';
+          const href = target ? hrefForRecord(target) : relHref(key, rid);
           return `<a href="${esc(href)}">${esc(target?.title || rid)}</a>`;
         });
         links.push(`<span><span class="small muted">${REL_LABELS[key] || key}:</span> ${items.join(', ')}</span>`);
@@ -261,7 +307,7 @@ import meta from '../../data/meta.json';
         return `<section class="result-group"><h2>${esc(TYPE_LABELS[type] || type)} <span class="mono small muted">${items.length}</span></h2><div class="result-grid">` +
           items.map(x => `<article class="result-card">
             <div class="result-meta"><span class="badge primary">${esc(TYPE_LABELS[x.type] || x.type)}</span> <span class="mono small muted">${esc(x.id)}</span></div>
-            <h3><a href="${esc(basePath + x.href)}">${esc(x.title)}</a></h3>
+            <h3><a href="${esc(hrefForRecord(x))}">${esc(x.title)}</a></h3>
             ${x.sub ? `<p class="result-sub">${esc(x.sub)}</p>` : ''}
             ${contextLine(x)}${statusLine(x)}${pathwayLine(x)}
           </article>`).join('') + '</div></section>';
@@ -274,22 +320,39 @@ import meta from '../../data/meta.json';
       }
     }
 
-    function run() {
+    async function run() {
+      const seq = ++runSeq;
       hideIrrelevantAdvanced();
+      if (seq !== runSeq) return;
       const raw = controls.q.value.trim();
       const terms = norm(raw).split(' ').filter(Boolean);
       const hasFilter = ids.some(k => controls[k].value);
       const hasOtherFilter = ids.some(k => k !== 'q' && controls[k].value);
       const tooShort = terms.length === 1 && terms[0].length < 2 && !/^[a-z]+-/.test(norm(raw));
+      // Landing / too-short states need no records at all: don't download
+      // shards just to show guidance text.
+      if ((!terms.length && !hasFilter) || (tooShort && !hasOtherFilter)) {
+        count.textContent = (!terms.length && !hasFilter)
+          ? 'Type to search — or choose a record type or domain above to browse'
+          : 'Keep typing — at least two characters';
+        render([], [], terms);
+        return;
+      }
+      try {
+        await ensureForRun();
+      } catch {
+        if (seq === runSeq) {
+          resultsEl.innerHTML = '<div class="empty"><strong>Index unavailable</strong><span>The local search index could not be loaded. The rest of the site remains available.</span></div>';
+          count.textContent = '';
+        }
+        return;
+      }
+      if (seq !== runSeq) return;
       let matched: any[] = [];
-      if (!terms.length && !hasFilter) {
-        // Landing state: show the "Ready to explore" guidance instead of
-        // dumping the first 200 records of the whole collection.
-        matched = [];
-      } else if (terms.length === 0 || tooShort) {
-        // A lone 1-character query shows the "Keep typing" state; an empty
-        // query with a type/domain filter is ordinary browsing.
-        matched = (tooShort && !hasOtherFilter) ? [] : index.filter(matchFilters);
+      if (terms.length === 0 || tooShort) {
+        // Empty query with a type/domain filter is ordinary browsing; a
+        // lone 1-character query reaching here also has another filter.
+        matched = index.filter(matchFilters);
       } else {
         matched = index.map((x, i) => ({ x, i, s: scoreRecord(x, terms, raw) }))
           .filter(r => r.s > 0 && matchFilters(r.x))
@@ -322,24 +385,28 @@ import meta from '../../data/meta.json';
       if (!p.get('evidence') && p.get('status')) controls.evidence.value = p.get('status') || '';
     }
 
-    fetch(basePath + 'search-index.json').then(r => r.json()).then((d: any[]) => {
-      index = d;
-      byId = Object.fromEntries(index.map(x => [x.id, x]));
-      domainNames = Object.fromEntries(index.filter(x => x.type === 'domain').map(x => [x.id, x.title]));
-      indexCount.textContent = String(index.length);
-      const types = TYPE_ORDER.filter(t => index.some(x => x.type === t));
+    // Fetch only the manifest (a few KB: counts + facet lists). Record shards
+    // load lazily inside run() via ensureForRun().
+    manifestReady = fetch(basePath + 'search-index.json').then(r => r.json()).then((m: any) => {
+      manifest = m;
+      domainNames = m.domain_names || {};
+      indexCount.textContent = String(m.total);
+      const types = TYPE_ORDER.filter(t => m.types && m.types[t]);
       populateSelect(controls.type as HTMLSelectElement, types.map(t => ({ value: t, label: TYPE_LABELS[t] || t })), 'All record types');
-      populateSelect(controls.domain as HTMLSelectElement, Array.from(new Set(index.flatMap(x => values(x, 'domains')))).sort().map(v => ({ value: v, label: domainNames[v] || v })), 'All domains');
+      populateSelect(controls.domain as HTMLSelectElement, Object.entries(domainNames).map(([v, label]) => ({ value: v, label: String(label) })), 'All domains');
       for (const [key, allLabel] of [['uni','All institutions'],['evidence','Any evidence status'],['confidence','Any confidence level'],['authorship','Any authorship status'],['doi','Any DOI status']] as [Key,string][]) {
-        populateSelect(controls[key] as HTMLSelectElement, uniqueValues(key).map(v => ({ value: v, label: STATUS_LABELS[v] || v })), allLabel);
+        const vals = (m.facets && m.facets[key]) || [];
+        populateSelect(controls[key] as HTMLSelectElement, vals.map((v: string) => ({ value: v, label: STATUS_LABELS[v] || v })), allLabel);
       }
-      readUrl();
-      if (ADV_KEYS.some(k => controls[k].value)) advanced.open = true;
-      restoring = true;
-      for (const k of ids) controls[k].dispatchEvent(new Event(k === 'q' ? 'input' : 'change', { bubbles: true }));
-      restoring = false;
+      if (!interacted) {
+        readUrl();
+        if (ADV_KEYS.some(k => controls[k].value)) advanced.open = true;
+        restoring = true;
+        for (const k of ids) controls[k].dispatchEvent(new Event(k === 'q' ? 'input' : 'change', { bubbles: true }));
+        restoring = false;
+        writeUrl(false);
+      }
       run();
-      writeUrl(false);
     }).catch(() => {
       resultsEl.innerHTML = '<div class="empty"><strong>Index unavailable</strong><span>The local search index could not be loaded. The rest of the site remains available.</span></div>';
     });
@@ -347,6 +414,7 @@ import meta from '../../data/meta.json';
     for (const k of ids) {
       controls[k].addEventListener(k === 'q' ? 'input' : 'change', () => {
         if (restoring) return;
+        interacted = true;
         run();
         if (k === 'q') scheduleUrl(); else writeUrl(true);
       });
