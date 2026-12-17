@@ -1,0 +1,36 @@
+# Dependencies (reinstall with: cd Site && npm ci)
+node_modules/
+Site/node_modules/
+
+# Build output (regenerate with: cd Site && npm run build)
+Site/dist/
+dist/
+
+# Astro / Vite caches
+Site/.astro/
+.astro/
+
+# Environment & secrets — never commit
+.env
+.env.*
+*.local
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Scratch / working areas (see Iteration 11 report for rationale)
+**/_scratch*/
+**/_working*/
+**/_working_*/
+Reports/**/_external_cache.json

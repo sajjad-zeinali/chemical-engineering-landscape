@@ -1,0 +1,199 @@
+{
+  "taxonomy_version": "1.0",
+  "domain_id": "DOM-EM",
+  "note": "A research topic is an object of study, not a method or a technology. Topics below are new proposals for Phase 1 within the six assigned FLD-EM fields; they do not modify the 67-field baseline.",
+  "topics": [
+    {
+      "id": "TOP-EM-01",
+      "field_id": "FLD-EM-01",
+      "name": "Physics-constrained learning for chemical systems",
+      "description": "Development of learning architectures and training procedures whose loss or architecture enforces conservation laws, constitutive relations or thermodynamic consistency for chemical systems. The object of study is the learning method itself, not its use in a reactor or separation. Covers SUB-EM-01-01 (PINNs).",
+      "question_ids": ["QST-EM-01", "QST-EM-02"],
+      "source_ids": ["SRC-EM0002", "SRC-EM0003", "SRC-EM0004"]
+    },
+    {
+      "id": "TOP-EM-02",
+      "field_id": "FLD-EM-01",
+      "name": "Hybrid and interpretable surrogate modelling",
+      "description": "Combining parametric process knowledge with nonparametric data-driven components, and making the resulting model's behaviour auditable. Covers SUB-EM-01-02 (surrogates) and SUB-EM-01-04 (interpretable ML).",
+      "question_ids": ["QST-EM-03", "QST-EM-04"],
+      "source_ids": ["SRC-EM0001", "SRC-EM0004"]
+    },
+    {
+      "id": "TOP-EM-03",
+      "field_id": "FLD-EM-01",
+      "name": "Generative and inverse molecular models",
+      "description": "Methods that generate candidate molecular or material structures conditional on target properties, including the training objectives and validity constraints that make generated structures chemically meaningful. Covers SUB-EM-01-03 (generative models) and SUB-EM-01-05 (ML screening).",
+      "question_ids": ["QST-EM-05", "QST-EM-06"],
+      "source_ids": ["SRC-EM0005", "SRC-EM0001"]
+    },
+    {
+      "id": "TOP-EM-04",
+      "field_id": "FLD-EM-02",
+      "name": "Ensemble sampling, free energy and rare events",
+      "description": "Development and validation of Monte Carlo, molecular dynamics, GCMC and enhanced-sampling algorithms for equilibrium properties, free energies and rare transitions, including coarse-grained representations. Covers SUB-EM-02-01 and SUB-EM-02-05.",
+      "question_ids": ["QST-EM-07", "QST-EM-08"],
+      "source_ids": ["SRC-EM0006", "SRC-EM0007"]
+    },
+    {
+      "id": "TOP-EM-05",
+      "field_id": "FLD-EM-02",
+      "name": "Electronic-structure methods and approximate functionals",
+      "description": "The development of quantum-chemical and density-functional methods, including the construction and limits of exchange-correlation approximations, as an object of study for chemical systems. Covers SUB-EM-02-02 and SUB-EM-02-04.",
+      "question_ids": ["QST-EM-09", "QST-EM-10"],
+      "source_ids": ["SRC-EM0008"]
+    },
+    {
+      "id": "TOP-EM-06",
+      "field_id": "FLD-EM-02",
+      "name": "Predictive molecular thermodynamics from molecular structure",
+      "description": "Development of structure-based thermodynamic models such as COSMO-RS and SAFT that predict phase equilibria and mixture properties from molecular information. Covers SUB-EM-02-03.",
+      "question_ids": ["QST-EM-11", "QST-EM-12"],
+      "source_ids": ["SRC-EM0009", "SRC-EM0010"]
+    },
+    {
+      "id": "TOP-EM-07",
+      "field_id": "FLD-EM-03",
+      "name": "Low-Reynolds-number transport and mixing in microchannels",
+      "description": "Study of how laminar flow, diffusion-dominated mixing and surface-dominated forces determine transport and reaction in micrometre-scale conduits, and how channel geometry controls these effects. Covers SUB-EM-03-01 and SUB-EM-03-02.",
+      "question_ids": ["QST-EM-13", "QST-EM-14"],
+      "source_ids": ["SRC-EM0011", "SRC-EM0012"]
+    },
+    {
+      "id": "TOP-EM-08",
+      "field_id": "FLD-EM-03",
+      "name": "Integrated lab-on-chip analysis and sensing",
+      "description": "Study of how sample preparation, transport, reaction, separation and detection can be combined on a single chip, and how integration changes accuracy, throughput and contamination risk. Covers SUB-EM-03-04.",
+      "question_ids": ["QST-EM-15", "QST-EM-16"],
+      "source_ids": ["SRC-EM0011", "SRC-EM0013"]
+    },
+    {
+      "id": "TOP-EM-09",
+      "field_id": "FLD-EM-03",
+      "name": "Organ-on-chip as an engineered microphysiological system",
+      "description": "Study of whether microfluidic cell-culture devices can reproduce organ-level functions and how fluidic, mechanical and biochemical cues must be controlled to do so. Covers SUB-EM-03-03.",
+      "question_ids": ["QST-EM-17", "QST-EM-18"],
+      "source_ids": ["SRC-EM0013"]
+    },
+    {
+      "id": "TOP-EM-10",
+      "field_id": "FLD-EM-04",
+      "name": "Skin-conformal epidermal sensing",
+      "description": "Study of the mechanics and electronics of sensors whose effective stiffness and thickness are matched to skin, including signal fidelity under deformation. Covers SUB-EM-04-01 and SUB-EM-04-04.",
+      "question_ids": ["QST-EM-19", "QST-EM-20"],
+      "source_ids": ["SRC-EM0014", "SRC-EM0017"]
+    },
+    {
+      "id": "TOP-EM-11",
+      "field_id": "FLD-EM-04",
+      "name": "Triboelectric self-powered sensing and harvesting",
+      "description": "Study of contact-electrification-based transducers as both energy harvesters and active sensors, including mode selection and charge-transfer limits. Covers SUB-EM-04-02.",
+      "question_ids": ["QST-EM-21", "QST-EM-22"],
+      "source_ids": ["SRC-EM0015", "SRC-EM0016"]
+    },
+    {
+      "id": "TOP-EM-12",
+      "field_id": "FLD-EM-04",
+      "name": "Printed and flexible electronics fabrication",
+      "description": "Study of ink formulation, substrate interaction and printing-process control for producing conformable electronic and sensing circuits. Covers SUB-EM-04-03.",
+      "question_ids": ["QST-EM-23", "QST-EM-24"],
+      "source_ids": ["SRC-EM0018"]
+    },
+    {
+      "id": "TOP-EM-13",
+      "field_id": "FLD-EM-05",
+      "name": "Descriptors and representations for materials",
+      "description": "Study of which structural, compositional and process descriptors make material-property relationships learnable and transferable across chemistry spaces. Covers SUB-EM-05-02.",
+      "question_ids": ["QST-EM-25", "QST-EM-26"],
+      "source_ids": ["SRC-EM0021", "SRC-EM0019"]
+    },
+    {
+      "id": "TOP-EM-14",
+      "field_id": "FLD-EM-05",
+      "name": "High-throughput computation and open materials databases",
+      "description": "Study of how systematic calculation, FAIR data and persistent identifiers change the throughput and reproducibility of materials screening. Covers SUB-EM-05-01.",
+      "question_ids": ["QST-EM-27", "QST-EM-28"],
+      "source_ids": ["SRC-EM0020"]
+    },
+    {
+      "id": "TOP-EM-15",
+      "field_id": "FLD-EM-05",
+      "name": "Uncertainty-guided search and generative inverse design",
+      "description": "Study of how uncertainty estimates and generative models can direct search toward target properties with fewer candidate evaluations. Covers SUB-EM-05-03 and SUB-EM-05-04.",
+      "question_ids": ["QST-EM-29", "QST-EM-30"],
+      "source_ids": ["SRC-EM0019", "SRC-EM0005"]
+    },
+    {
+      "id": "TOP-EM-16",
+      "field_id": "FLD-EM-06",
+      "name": "Closed-loop self-driving laboratory architectures",
+      "description": "Study of how hardware control, measurement and decision software are arranged into a loop that plans and executes its own next experiment. Covers SUB-EM-06-01 and SUB-EM-06-04.",
+      "question_ids": ["QST-EM-31", "QST-EM-32"],
+      "source_ids": ["SRC-EM0023", "SRC-EM0024"]
+    },
+    {
+      "id": "TOP-EM-17",
+      "field_id": "FLD-EM-06",
+      "name": "Bayesian optimisation and experimental planning",
+      "description": "Study of acquisition functions, batch strategies and constraints that determine which experiment is worth running next under uncertainty. Covers SUB-EM-06-02.",
+      "question_ids": ["QST-EM-33", "QST-EM-34"],
+      "source_ids": ["SRC-EM0023", "SRC-EM0019"]
+    },
+    {
+      "id": "TOP-EM-18",
+      "field_id": "FLD-EM-06",
+      "name": "Digital twins and online model updating",
+      "description": "Study of how a dynamic virtual counterpart stays synchronized with a physical plant through data assimilation, model updating and uncertainty tracking. Covers SUB-EM-06-03.",
+      "question_ids": ["QST-EM-35", "QST-EM-36"],
+      "source_ids": ["SRC-EM0025", "SRC-EM0004"]
+    },
+    {
+      "id": "TOP-EM-19",
+      "field_id": "FLD-EM-02",
+      "name": "Machine-learned interatomic potentials and transferability",
+      "description": "Development of learned potential-energy surfaces that approach electronic-structure accuracy at molecular-dynamics scale, including data generation, descriptors, algorithm choice, transferability, generalization and accuracy-complexity trade-offs. The object of study is the potential model and its validation, not a specific materials application.",
+      "question_ids": ["QST-EM-37", "QST-EM-38"],
+      "source_ids": ["SRC-EM0026", "SRC-EM0027"]
+    }
+  ],
+  "questions": [
+    {"id":"QST-EM-01","topic_id":"TOP-EM-01","statement":"How can conservation and thermodynamic-consistency constraints be imposed on a learned surrogate without destroying differentiability or making training intractable for stiff chemical systems?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EM0002","SRC-EM0003"]},
+    {"id":"QST-EM-02","topic_id":"TOP-EM-01","statement":"Under what data density and noise conditions does adding a PDE residual to the training loss actually improve extrapolation, rather than merely fitting the collocation points?","status":"OPEN","source_ids":["SRC-EM0003","SRC-EM0004"]},
+    {"id":"QST-EM-03","topic_id":"TOP-EM-02","statement":"Which parts of a chemical process model should remain parametric and which should be learned, so that the hybrid model extrapolates correctly outside the training operating range?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EM0004","SRC-EM0001"]},
+    {"id":"QST-EM-04","topic_id":"TOP-EM-02","statement":"What audit or explanation tests are sufficient for a learned process model to be trusted in a safety-relevant decision?","status":"OPEN","source_ids":["SRC-EM0001"]},
+    {"id":"QST-EM-05","topic_id":"TOP-EM-03","statement":"How can a generative model be constrained to produce chemically valid, synthesizable structures while still covering underexplored regions of chemical space?","status":"OPEN","source_ids":["SRC-EM0005"]},
+    {"id":"QST-EM-06","topic_id":"TOP-EM-03","statement":"Which screening pipelines give an unbiased estimate of generative-model novelty once validity and duplicate filtering are applied?","status":"OPEN","source_ids":["SRC-EM0005","SRC-EM0001"]},
+    {"id":"QST-EM-07","topic_id":"TOP-EM-04","statement":"How are free-energy differences and rare transition rates estimated with controlled statistical error when direct sampling is impossible?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EM0006","SRC-EM0007"]},
+    {"id":"QST-EM-08","topic_id":"TOP-EM-04","statement":"What information is lost when atomistic degrees of freedom are grouped into coarse-grained sites, and how can that loss be quantified transferably?","status":"OPEN","source_ids":["SRC-EM0006"]},
+    {"id":"QST-EM-09","topic_id":"TOP-EM-05","statement":"How should an exchange-correlation approximation be chosen or constructed for a given chemical regime, and how transferable is that choice?","status":"OPEN","source_ids":["SRC-EM0008"]},
+    {"id":"QST-EM-10","topic_id":"TOP-EM-05","statement":"What is the practical error floor of approximate density-functional methods for reaction and adsorption energies relevant to chemical engineering?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EM0008"]},
+    {"id":"QST-EM-11","topic_id":"TOP-EM-06","statement":"How reliably can COSMO-RS predict mixture phase equilibria without mixture-specific fitted parameters, and where does it fail?","status":"OPEN","source_ids":["SRC-EM0010"]},
+    {"id":"QST-EM-12","topic_id":"TOP-EM-06","statement":"Which association and dispersion terms in a SAFT-type equation of state dominate prediction error for complex or polar fluids?","status":"OPEN","source_ids":["SRC-EM0009"]},
+    {"id":"QST-EM-13","topic_id":"TOP-EM-07","statement":"How does the diffusion-limited mixing time change with channel geometry when reaction is fast relative to transport?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EM0011","SRC-EM0012"]},
+    {"id":"QST-EM-14","topic_id":"TOP-EM-07","statement":"How can surface-dominated effects be decoupled from purely geometric scaling when comparing chips of different materials?","status":"OPEN","source_ids":["SRC-EM0012"]},
+    {"id":"QST-EM-15","topic_id":"TOP-EM-08","statement":"Which integration order of sample preparation, separation and detection minimizes loss and contamination for a given assay?","status":"OPEN","source_ids":["SRC-EM0011"]},
+    {"id":"QST-EM-16","topic_id":"TOP-EM-08","statement":"What are the limits of optical and electrochemical detection when the detection volume is reduced to nanolitres or less?","status":"OPEN","source_ids":["SRC-EM0011","SRC-EM0013"]},
+    {"id":"QST-EM-17","topic_id":"TOP-EM-09","statement":"Which combinations of fluid shear, cyclic strain and biochemical gradient are required for a chip to reproduce a specific organ-level function?","status":"OPEN","source_ids":["SRC-EM0013"]},
+    {"id":"QST-EM-18","topic_id":"TOP-EM-09","statement":"How should organ-on-chip results be qualified against in vivo evidence before they are used in place of animal or cell-culture tests?","status":"OPEN","source_ids":["SRC-EM0013"]},
+    {"id":"QST-EM-19","topic_id":"TOP-EM-10","statement":"How small must effective modulus and bending stiffness be, relative to skin, before motion artefact dominates the measurement?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EM0014"]},
+    {"id":"QST-EM-20","topic_id":"TOP-EM-10","statement":"How can multi-modal epidermal signals be separated when temperature, strain and electrophysiological channels share one substrate?","status":"OPEN","source_ids":["SRC-EM0014","SRC-EM0017"]},
+    {"id":"QST-EM-21","topic_id":"TOP-EM-11","statement":"What determines long-term charge-transfer stability and output repeatability of a triboelectric sensor under cyclic contact?","status":"OPEN","source_ids":["SRC-EM0015","SRC-EM0016"]},
+    {"id":"QST-EM-22","topic_id":"TOP-EM-11","statement":"Which of the three operating modes is appropriate for a given chemical-sensing geometry, and how does mode choice affect signal linearity?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EM0016"]},
+    {"id":"QST-EM-23","topic_id":"TOP-EM-12","statement":"How do ink rheology and substrate surface energy jointly constrain printed feature resolution and layer adhesion?","status":"OPEN","source_ids":["SRC-EM0018"]},
+    {"id":"QST-EM-24","topic_id":"TOP-EM-12","statement":"What process window allows roll-to-roll printing to retain electrical performance while using low-temperature substrates?","status":"OPEN","source_ids":["SRC-EM0018"]},
+    {"id":"QST-EM-25","topic_id":"TOP-EM-13","statement":"Which descriptors remain predictive when a model is applied to a chemistry different from its training set?","status":"OPEN","source_ids":["SRC-EM0021","SRC-EM0019"]},
+    {"id":"QST-EM-26","topic_id":"TOP-EM-13","statement":"How much of a reported model gain comes from descriptor choice rather than from the learning algorithm?","status":"OPEN","source_ids":["SRC-EM0021"]},
+    {"id":"QST-EM-27","topic_id":"TOP-EM-14","statement":"How consistent are calculated properties across high-throughput databases built with different computational protocols?","status":"OPEN","source_ids":["SRC-EM0020"]},
+    {"id":"QST-EM-28","topic_id":"TOP-EM-14","statement":"Which metadata and persistent-identifier practices are needed for a screened candidate to be reproducible years later?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EM0020"]},
+    {"id":"QST-EM-29","topic_id":"TOP-EM-15","statement":"How should an acquisition function balance exploration of uncertain chemistry against exploitation of a known high-performing region?","status":"OPEN","source_ids":["SRC-EM0019"]},
+    {"id":"QST-EM-30","topic_id":"TOP-EM-15","statement":"How many oracle evaluations are needed before an active-learning search outperforms random high-throughput screening for a given property?","status":"OPEN","source_ids":["SRC-EM0019","SRC-EM0005"]},
+    {"id":"QST-EM-31","topic_id":"TOP-EM-16","statement":"What hardware and software interfaces are required for a laboratory to re-plan an experiment autonomously after an unexpected measurement?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EM0023","SRC-EM0024"]},
+    {"id":"QST-EM-32","topic_id":"TOP-EM-16","statement":"How are failed experiments and instrument faults distinguished from genuine negative results inside a closed loop?","status":"OPEN","source_ids":["SRC-EM0023"]},
+    {"id":"QST-EM-33","topic_id":"TOP-EM-17","statement":"Which batch-acquisition strategy is most sample-efficient when experiments can be run in parallel but interact with one another?","status":"OPEN","source_ids":["SRC-EM0023"]},
+    {"id":"QST-EM-34","topic_id":"TOP-EM-17","statement":"How should hard experimental constraints and safety limits be encoded so that the optimiser never proposes an infeasible experiment?","status":"OPEN","source_ids":["SRC-EM0023","SRC-EM0019"]},
+    {"id":"QST-EM-35","topic_id":"TOP-EM-18","statement":"Which state-estimation or updating scheme keeps a plant twin synchronized under changing feed and fouling conditions?","status":"OPEN","source_ids":["SRC-EM0025","SRC-EM0004"]},
+    {"id":"QST-EM-36","topic_id":"TOP-EM-18","statement":"How should uncertainty in the twin be communicated to operators so that a model suggestion is not mistaken for a measurement?","status":"OPEN","source_ids":["SRC-EM0025"]},
+    {"id":"QST-EM-37","topic_id":"TOP-EM-19","statement":"Under what chemical or structural changes does a machine-learned interatomic potential cease to be transferable, and how can that failure be detected before it is used in production-scale simulation?","status":"OPEN","source_ids":["SRC-EM0026"]},
+    {"id":"QST-EM-38","topic_id":"TOP-EM-19","statement":"What validation against experiment is sufficient for an atomic-to-continuum multiscale prediction to be trusted in an industrial materials or catalysis decision?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EM0027","SRC-EM0026"]}
+  ]
+}

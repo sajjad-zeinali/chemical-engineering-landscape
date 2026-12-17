@@ -1,0 +1,11 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<BaseLayout title="Page not found" crumbs={[{label:'Not found'}]}>
+  <div class="empty" style="padding:60px 20px">
+    <h1>Page not found</h1>
+    <p>We could not find that page. The address may be out of date, or it may point to something outside this collection.</p>
+    <p><a class="button" href={base + 'search/'}>Search the knowledge base</a> <a class="button" href={base + 'taxonomy/'}>Browse research fields</a> <a class="button" href={base}>Return to overview</a></p>
+  </div>
+</BaseLayout>

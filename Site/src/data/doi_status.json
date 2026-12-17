@@ -1,0 +1,19 @@
+{
+  "generated": "2026-12-12",
+  "policy": {
+    "doi": "legacy field retained verbatim",
+    "doi_value": "null for unavailable DOI, otherwise the DOI string",
+    "doi_status": "structured state",
+    "doi_status_normalized": "publication-level harmonized state"
+  },
+  "source_doi_status_counts": {
+    "REAL_DOI": 375,
+    "DOI_NOT_AVAILABLE": 136,
+    "DOI_NOT_VERIFIED": 5
+  },
+  "publication_doi_status_counts": {
+    "REAL_DOI": 96,
+    "DOI_NOT_AVAILABLE": 123
+  },
+  "note": "REAL_DOI = DOI string present; DOI_NOT_VERIFIED = Crossref 404 but doi.org resolves; DOI_NOT_AVAILABLE = no DOI (legacy placeholder preserved). No DOI fabricated."
+}

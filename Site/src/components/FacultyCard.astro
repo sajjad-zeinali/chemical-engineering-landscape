@@ -1,0 +1,18 @@
+---
+import Badge from './Badge.astro';
+import fields from '../data/fields.json';
+interface Props { person: any; }
+const { person } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const names: Record<string,string> = Object.fromEntries((fields as any[]).map(f => [f.id, f.name]));
+const top = person.primary_fields.slice(0, 3).map((f: any) => names[f.field_id] || f.field_id);
+---
+<a class="card" href={base + 'faculty/' + person.id + '/'} style="text-decoration:none;color:inherit">
+  <div><span class="mono small muted">{person.id}</span> <Badge kind={person.university} text={person.university} /></div>
+  <h3>{person.name}</h3>
+  <p>{person.rank} · {person.department}</p>
+  <div class="small muted">
+    Primary fields: {top.length ? top.join(', ') : 'none recorded'} · {person.primary_fields.length} primary / {person.secondary_fields.length} secondary / {person.occasional_fields.length} occasional
+  </div>
+  {person.coverage_status === 'NO_PUBLICATION_RECORD' && <div><Badge kind="partial" text="NO_PUBLICATION_RECORD" /></div>}
+</a>

@@ -1,0 +1,20 @@
+{
+  "source": "canonical publications.json -> derived/publications.json",
+  "generated": "2026-12-12",
+  "authorship_status_counts": {
+    "AUTHORSHIP_VERIFIED": 144,
+    "AUTHORSHIP_AMBIGUOUS": 7,
+    "PUBLICATION_IDENTITY_UNVERIFIED": 3,
+    "PLACEHOLDER_DOI_CONFIRMED": 20,
+    "AUTHORSHIP_PARTIALLY_VERIFIED": 40,
+    "AUTHORSHIP_UNVERIFIABLE": 5
+  },
+  "doi_status_counts": {
+    "REAL_DOI": 96,
+    "PLACEHOLDER_DOI_CONFIRMED": 123
+  },
+  "records": 219,
+  "with_authors": 184,
+  "without_authors": 35,
+  "note": "Counts are not forced; they were recomputed from the canonical records. Verified means CrossRef name-token overlap, not full-text proof."
+}

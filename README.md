@@ -1,0 +1,231 @@
+# Chemical Engineering Research Landscape
+
+An evidence-based, browsable map of chemical engineering research: a taxonomy of
+research fields, the questions and methods within them, the researchers who work
+in them, and the sources that support every claim.
+
+This repository contains the research data, the validation tooling, and the
+static website that presents them. Everything you see on the website can be
+traced back to a versioned, checksummed data release.
+
+## Who this is for
+
+- Prospective MSc and PhD students exploring research directions in chemical
+  engineering
+- Researchers looking for adjacent fields, methods, or collaborators
+- Anyone who wants to see *why* the site says what it says: every statement is
+  linked to a source record with a verification status
+
+## What you can explore
+
+The website is a fully static site (no accounts, no tracking, no server-side
+code) with around 2,960 pages generated from the current data release:
+
+- **Fields** — 67 field documents across 9 domains, each covering scope,
+  key questions, methods, technologies, mapped researchers, and related
+  records. Equations are typeset with KaTeX.
+- **Taxonomy browser** — the full domain → field → subfield structure with
+  search and filters.
+- **Researchers** — 101 faculty profiles with tiered field mappings
+  (Primary / Secondary / Occasional), their publications, and source links.
+- **Institutions** — coverage across three universities, with definitions
+  stated explicitly.
+- **Trends** — 22 qualitative trend signals, each with sources and stated
+  limitations. No charts imply global growth rates that the data do not support.
+- **Evidence explorer** — sources, claims, topics, open questions, methods,
+  technologies, relationships, and known contradictions/gaps, all browsable
+  and cross-linked.
+- **Search** — client-side search over ~2,960 records with type and status
+  filters.
+
+## How the taxonomy is organised
+
+Chemical engineering research is organised hierarchically:
+
+```
+Domain (9)
+└── Field (67)
+    ├── Indicative subfields (301)
+    ├── Research topics (248)
+    ├── Open questions (406)
+    ├── Methods (56) and technologies (14)
+    └── Mapped researchers and publications
+```
+
+Every entity — field, topic, question, researcher, publication, source,
+claim — has a stable identifier and typed relationships to other entities, so
+you can move from a field to its questions, to the researchers working on
+them, to the publications behind them, to the claims those publications
+support.
+
+## How faculty research mapping works
+
+Each researcher–field link carries an evidence tier:
+
+- **PRIMARY** — the researcher's work is centred in this field
+- **SECONDARY** — a substantial, established part of their work
+- **OCCASIONAL** — occasional or emerging involvement
+
+There are 488 faculty–field links in total (150 Primary, 214 Secondary,
+124 Occasional). Tiers describe the *strength of recorded evidence for the
+link*, not a judgement of importance. Fields with no mapped researchers are
+shown as such — gaps are displayed, never hidden. Research mappings are
+based on the cited sources and available public information. They do not
+imply endorsement, collaboration, supervision, or approval by the listed
+researchers or their institutions.
+
+## Claims, sources, and verification
+
+The site distinguishes four things that are often blurred together:
+
+- a **claim** — a specific statement the project makes
+- a **source** — the publication or record behind it (516 sources, each with
+  bibliographic metadata and a DOI where one exists)
+- a **verification status** — how thoroughly the source was checked
+- **limitations and contradictions** — known weaknesses, disagreements
+  between sources, and evidence gaps, shown alongside the claims they affect
+
+Claim–source links (1,302 in the current release) make the chain auditable:
+from any statement, you can reach the source it rests on and see exactly how
+much verification stands behind it. Bibliographic metadata only is stored —
+no abstracts or full texts are reproduced.
+
+## Authoritative data vs. website presentation
+
+This distinction is the core design rule of the project:
+
+- **Authoritative records** live in `Data/Releases/CONTENT-RELEASE-1.6/`.
+  Releases are immutable and checksummed (SHA-256 manifest). Corrections are
+  never edited into a published release; they appear in a new release with a
+  documented correction history.
+- **The website** (`Site/`) is a *presentation layer*. Its data files are
+  generated from the current release by `Scripts/build_website_data.py`,
+  which verifies every release checksum before reading anything and aborts
+  on any mismatch. Derived files are never edited by hand as a source of truth.
+- The frozen Phase 3 baseline (`PHASE3-FREEZE-2026-12-12`) is retained purely
+  as provenance and is not read by the website generator.
+
+If the website and the release ever disagree, the release is right and the
+website must be regenerated.
+
+## Scope and limitations
+
+- Faculty mapping covers three institutions; absence of a mapping means
+  "no evidence recorded", not "does not do this research".
+- Trend signals are qualitative syntheses of source material, not
+  bibliometric measurements.
+- Verification status varies by source and is shown per record; treat
+  lightly-verified claims accordingly.
+- The taxonomy is a structured interpretation of the field, versioned and
+  open to correction through the release process — not a claim of universal
+  consensus on how chemical engineering should be classified.
+
+## Accessibility
+
+The site has been verified for keyboard navigation (complete tab walks,
+visible focus indicators, working skip link) and inspected through the
+browser accessibility tree (landmarks, headings, control names, and status
+badges that expose explanations to assistive technology as button
+disclosures usable by keyboard and touch). Contrast ratios and 320 px
+reflow were checked, and automated scans report no violations on sampled
+pages.
+
+A manual screen-reader session (e.g. NVDA) has **not yet been completed**,
+so no WCAG conformance claim is made. Details and remaining limitations are
+documented in `Reports/PRODUCT_IMPROVEMENT_ITERATION_10/`.
+
+## Building the website locally
+
+### Prerequisites
+
+- **Node.js 24+** and npm (a lockfile is committed; `npm ci` reproduces the
+  exact dependency tree)
+- **Python 3.11+** for the data-generation and validation scripts
+
+No environment variables, secrets, accounts, or network services are needed
+to build. All data is local.
+
+### Steps
+
+From the repository root:
+
+```bash
+# 1. Verify the frozen baseline inputs (optional but recommended)
+python Scripts/verify_freeze_checksums.py
+
+# 2. Generate website data from the current release (Release 1.6)
+python Scripts/build_website_data.py
+
+# 3. Install dependencies and build
+cd Site
+npm ci
+npm run build
+
+# 4. Validate the built site (pages, links, derived-data checksums)
+cd ..
+python Scripts/validate_website.py
+```
+
+> **Windows note:** if PowerShell blocks the `npm.ps1` shim, run npm via
+> `cmd /c npm.cmd <command>` instead (e.g. `cmd /c npm.cmd run dev`).
+
+### Run locally
+
+```bash
+cd Site
+npm run dev        # development server (Astro)
+npm run preview    # preview the production build
+```
+
+The site is built under the base path configured in `Site/astro.config.mjs`
+(`base: '/che-research-landscape'`). If you deploy to a domain root, set
+`base: '/'`; for a GitHub Pages *project* site, set `base` to
+`'/<repository-name>'` so links resolve correctly under the subpath.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `Data/Releases/` | Immutable, checksummed content releases (1.1–1.6). **1.6 is current.** |
+| `Data/registry/`, `Data/taxonomy/`, `Data/faculty/`, `Data/publications/`, `Data/trends/` | Canonical Phase 3 records (provenance baseline) |
+| `Site/` | Astro static website source (`src/`, config, lockfile) |
+| `Site/src/data/`, `Site/src/content/` | Generated website inputs — regenerated by the builder, never hand-edited |
+| `Scripts/` | Data builder and validators (`build_website_data.py`, `validate_website.py`, `verify_freeze_checksums.py`) |
+| `Reports/` | Audit and iteration reports, including accessibility and validation evidence |
+| Root `*.md` | Project methodology, taxonomy design, architecture, and decisions documents |
+
+## Documentation
+
+- `DATA_AND_WEBSITE_ARCHITECTURE.md` — data flow and system architecture
+- `RESEARCH_METHODOLOGY.md` — how research records were produced and checked
+- `GLOBAL_CHE_TAXONOMY_DESIGN.md` — taxonomy design rationale
+- `Data/DATA_DICTIONARY.md`, `Data/EVIDENCE_AUTHORITY_POLICY.md` — record
+  definitions and evidence/authority rules
+- `Reports/PRODUCT_IMPROVEMENT_ITERATION_11/` — GitHub-readiness,
+  reproducibility, security, and licensing assessments for public release
+
+## Contributing changes
+
+Website presentation changes and scientific-data changes follow different
+rules — see the architecture documentation. In short: presentation fixes can
+be made in `Site/` directly; scientific corrections must go through a new
+dated content release with a correction-history entry, never by editing a
+published release or the generated website data.
+
+## Licence
+
+Licensing is split by material type (see `LICENSE`, `LICENSE-CONTENT`,
+`LICENSE-DATA`, and `NOTICE`):
+
+- **Code** (website source, build/validation scripts): MIT License.
+- **Original prose and documentation**: CC BY 4.0.
+- **Project-authored structured taxonomy and factual datasets**: CC0 1.0,
+  to the extent the project owner holds rights to dedicate them.
+
+Bibliographic facts, DOI metadata, and publication titles recorded here do
+not transfer ownership of the underlying publications, which remain under
+their rights holders' terms; no full text or abstract is relicensed by
+inclusion of its metadata. Research mappings are based on the cited sources
+and available public information; they do not imply endorsement,
+collaboration, supervision, or approval by the listed researchers or their
+institutions. See `NOTICE` for the full statement.

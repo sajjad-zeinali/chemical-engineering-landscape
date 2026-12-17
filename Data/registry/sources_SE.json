@@ -1,0 +1,898 @@
+[
+  {
+    "id": "SRC-SE0001",
+    "tier": "S3",
+    "title": "Separation Process Principles — Chemical and Biochemical Operations, 3rd edition",
+    "authors_or_org": "J. D. Seader; Ernest J. Henley; D. Keith Roper",
+    "year": 2011,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://books.google.com/books/about/Separation_Process_Principles_3rd_Editio.html?id=xPfknQEACAAJ",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons",
+    "locator": "Chapters 2–3 (thermodynamics, diffusion and mass transfer); separation-operation chapters; ISBN 978-0-470-64611-3",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-01",
+      "FLD-SE-02",
+      "FLD-SE-03",
+      "FLD-SE-04",
+      "FLD-SE-05",
+      "FLD-SE-06",
+      "FLD-SE-07",
+      "FLD-SE-08",
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0002",
+    "tier": "S3",
+    "title": "Distillation Design",
+    "authors_or_org": "Henry Z. Kister",
+    "year": 1992,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.mheducation.com/highered/mhp/product/distillation-design.html",
+    "access_date": "2026-12-12",
+    "publisher": "McGraw-Hill",
+    "locator": "Ch. 1 VLE; Ch. 2 Key Fractionation Concepts (McCabe–Thiele, minimum reflux, pinching); Ch. 3 Column Process Design; Ch. 5 Batch Distillation; ISBN 9780070349094",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-01",
+      "FLD-SE-02",
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0003",
+    "tier": "S3",
+    "title": "Mass-Transfer Operations, 3rd edition",
+    "authors_or_org": "Robert E. Treybal",
+    "year": 1980,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://books.google.com/books/about/Mass_transfer_Operations.html?id=lbVTAAAAMAAJ",
+    "access_date": "2026-12-12",
+    "publisher": "McGraw-Hill",
+    "locator": "Ch. 5 Interphase Mass Transfer; Ch. 6 Equipment for Gas–Liquid Operations; Ch. 8 Gas Absorption; Ch. 9 Distillation; Ch. 10 Liquid Extraction; Ch. 11 Adsorption and Ion Exchange; Ch. 12 Drying; ISBN 0070651760",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-01",
+      "FLD-SE-02",
+      "FLD-SE-03",
+      "FLD-SE-04",
+      "FLD-SE-07"
+    ]
+  },
+  {
+    "id": "SRC-SE0004",
+    "tier": "S3",
+    "title": "Principles of Adsorption and Adsorption Processes",
+    "authors_or_org": "Douglas M. Ruthven",
+    "year": 1984,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.barnesandnoble.com/w/principles-of-adsorption-and-adsorption-processes-douglas-m-ruthven/1101195978",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons",
+    "locator": "Contents: correlation/analysis of adsorption equilibria; diffusion in porous media; flow through packed beds; dynamics of adsorption columns; cyclic batch processes; ISBN 0471866067",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-04",
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0005",
+    "tier": "S3",
+    "title": "Pressure Swing Adsorption",
+    "authors_or_org": "Douglas M. Ruthven; Shamsuzzaman Farooq; Kent S. Knaebel",
+    "year": 1993,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.wiley.com/en-be/Pressure+Swing+Adsorption-p-9780471188186",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons",
+    "locator": "Ch. Fundamentals of Adsorption; Basic Principles; Equilibrium Theory of PSA; Dynamic Modeling of a PSA System; PSA Processes; ISBN 978-0-471-18818-6",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-04",
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0006",
+    "tier": "S3",
+    "title": "Membrane Technology and Applications, 4th edition",
+    "authors_or_org": "Richard W. Baker",
+    "year": 2023,
+    "doi": "10.1002/9781119686026",
+    "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119686026",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons",
+    "locator": "Ch. 2 Membrane Transport Theory – Solution-Diffusion (DOI 10.1002/9781119686026.ch2, first published 10 Nov 2023); ch. 6 Reverse Osmosis; gas separation and membrane contactor chapters",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-05"
+    ]
+  },
+  {
+    "id": "SRC-SE0007",
+    "tier": "S3",
+    "title": "Membrane Technology and Applications, 3rd edition",
+    "authors_or_org": "Richard W. Baker",
+    "year": 2012,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.eng.uc.edu/~beaucag/Classes/Properties/Books/Richard%20W.%20Baker(auth.)%20-%20Membrane%20Technology%20and%20Applications,%20Third%20Edition%20(2012).pdf",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons",
+    "locator": "Ch. 2 (Fig. 2.18, solution-diffusion pressure profiles); module descriptions including spiral-wound and hollow-fibre; historical note on Monsanto Prism membrane (1980)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-05"
+    ]
+  },
+  {
+    "id": "SRC-SE0008",
+    "tier": "S3",
+    "title": "Basic Principles of Membrane Technology, 2nd edition",
+    "authors_or_org": "Marcel Mulder",
+    "year": 1996,
+    "doi": "10.1007/978-94-009-1766-8",
+    "url": "https://link.springer.com/book/10.1007/978-94-009-1766-8",
+    "access_date": "2026-12-12",
+    "publisher": "Kluwer Academic Publishers / Springer",
+    "locator": "Ch. V Transport in Membranes; Ch. VI Membrane Processes; Ch. VII Polarisation Phenomena and Membrane Fouling; Ch. VIII Module and Process Design",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-05"
+    ]
+  },
+  {
+    "id": "SRC-SE0009",
+    "tier": "S3",
+    "title": "Crystallization, 4th edition",
+    "authors_or_org": "J. W. Mullin",
+    "year": 2001,
+    "doi": "10.1016/B978-0-7506-4833-2.X5000-1",
+    "url": "https://www.sciencedirect.com/book/monograph/9780750648332/crystallization",
+    "access_date": "2026-12-12",
+    "publisher": "Butterworth-Heinemann (Elsevier)",
+    "locator": "Ch. 3 Solutions and solubility, eqs. 3.67/3.69 (Δc = c − c*; σ = S − 1); Ch. 5 Nucleation, eq. 5.29 (J = k_n Δc_max^n); Ch. 6 Crystal growth; Ch. 8 Industrial techniques; Ch. 9 Crystallizer design and operation",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-06"
+    ]
+  },
+  {
+    "id": "SRC-SE0010",
+    "tier": "S3",
+    "title": "Mixing in the Process Industries, 2nd edition",
+    "authors_or_org": "N. Harnby; M. F. Edwards; A. W. Nienow (editors)",
+    "year": 1997,
+    "doi": "10.1016/B978-0-7506-3760-2.X5020-3",
+    "url": "https://www.sciencedirect.com/book/9780750637602/mixing-in-the-process-industries",
+    "access_date": "2026-12-12",
+    "publisher": "Butterworth-Heinemann (Elsevier)",
+    "locator": "Ch. 1 Introduction to mixing problems; Ch. 7 Review of liquid mixing equipment; Ch. 8 Mixing of liquids in stirred tanks; Ch. 12 Static mixers; Ch. 14 Gas–liquid dispersion; Ch. 15 Suspension of solid particles; ISBN 978-0-7506-3760-2",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-08"
+    ]
+  },
+  {
+    "id": "SRC-SE0011",
+    "tier": "S3",
+    "title": "Cryogenic Systems, 2nd edition",
+    "authors_or_org": "Randall F. Barron",
+    "year": 1985,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://librarycatalog.ecu.edu/catalog/216345",
+    "access_date": "2026-12-12",
+    "publisher": "Oxford University Press",
+    "locator": "Monographs on Cryogenics vol. 3; sections on Linde–Hampson and Claude liquefaction, rectification system design, LNG technology, cryogenic refrigerators; ISBN 0195035674",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-09",
+      "FLD-SE-07"
+    ]
+  },
+  {
+    "id": "SRC-SE0012",
+    "tier": "S3",
+    "title": "Coulson and Richardson's Chemical Engineering Volume 2: Particle Technology and Separation Processes, 5th edition",
+    "authors_or_org": "J. F. Richardson; J. H. Harker; J. R. Backhurst",
+    "year": 2002,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://dokumen.pub/coulson-and-richardsons-chemical-engineering-particle-technology-and-separation-processes-2-5nbsped-9780750644457.html",
+    "access_date": "2026-12-12",
+    "publisher": "Butterworth-Heinemann",
+    "locator": "Ch. 1 Particulate Solids; Ch. 3 Motion of Particles in a Fluid; Ch. 5 Sedimentation; Ch. 6 Fluidisation; Ch. 7 Liquid Filtration (incl. compressible cakes, cross-flow); Ch. 8 Membrane Separation; Ch. 9 Centrifugal Separations; Ch. 10 Leaching; Ch. 16 Drying; ISBN 9780750644457",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-01",
+      "FLD-SE-02",
+      "FLD-SE-03",
+      "FLD-SE-04",
+      "FLD-SE-05",
+      "FLD-SE-07"
+    ]
+  },
+  {
+    "id": "SRC-SE0013",
+    "tier": "S3",
+    "title": "Handbook of Industrial Drying, 4th edition",
+    "authors_or_org": "Arun S. Mujumdar (editor)",
+    "year": 2014,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.routledge.com/Handbook-of-Industrial-Drying/Mujumdar/p/book/9781466596658",
+    "access_date": "2026-12-12",
+    "publisher": "CRC Press / Taylor & Francis",
+    "locator": "Part I Fundamental Aspects; chapters on principles/classification/selection of dryers, transport properties, CFD simulation, heat-pump drying, sludge drying; ISBN 9781466596658",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-07"
+    ]
+  },
+  {
+    "id": "SRC-SE0014",
+    "tier": "S2",
+    "title": "Reactive dividing wall columns: A comprehensive review",
+    "authors_or_org": "Jeffrey A. Weinfeld; Scott A. Owens; R. Bruce Eldridge",
+    "year": 2018,
+    "doi": "10.1016/j.cep.2017.10.019",
+    "url": "https://doi.org/10.1016/j.cep.2017.10.019",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Highlights and Introduction",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-01"
+    ]
+  },
+  {
+    "id": "SRC-SE0015",
+    "tier": "S2",
+    "title": "Towards a low-energy seawater reverse osmosis desalination plant: A review and theoretical analysis for future directions",
+    "authors_or_org": "Kiho Park; Jungbin Kim; Dae Ryook Yang; Seungkwan Hong",
+    "year": 2020,
+    "doi": "10.1016/j.memsci.2019.117607",
+    "url": "https://doi.org/10.1016/j.memsci.2019.117607",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Highlights; Abstract; section on three improvement axes; J. Membr. Sci. 595, 117607",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-05"
+    ]
+  },
+  {
+    "id": "SRC-SE0016",
+    "tier": "S2",
+    "title": "A review of air separation technologies and their integration with energy conversion processes",
+    "authors_or_org": "A. R. Smith; J. Klosek",
+    "year": 2001,
+    "doi": "10.1016/S0378-3820(01)00131-X",
+    "url": "https://doi.org/10.1016/S0378-3820(01)00131-X",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Fuel Processing Technology 70(2), 115–134; abstract and cycle-comparison sections",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0017",
+    "tier": "S2",
+    "title": "Fouling and scaling in reverse osmosis desalination plants: A critical review of membrane autopsies, feedwater quality guidelines and assessment methods",
+    "authors_or_org": "Marc Philibert; Loreen O. Villacorte; Yuli Ekowati; Almotasembellah Abushaban; Sergio G. Salinas-Rodriguez",
+    "year": 2024,
+    "doi": "10.1016/j.desal.2024.118188",
+    "url": "https://doi.org/10.1016/j.desal.2024.118188",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Highlights; Abstract",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-05"
+    ]
+  },
+  {
+    "id": "SRC-SE0018",
+    "tier": "S2",
+    "title": "Recent advances in metal–organic frameworks for gas adsorption/separation",
+    "authors_or_org": "Chuanhai Jiang; Xiaokang Wang; Yuguo Ouyang; Kebin Lu; Weifeng Jiang; Huakai Xu; Xiaofei Wei; Zhifei Wang; Fangna Dai; Daofeng Sun",
+    "year": 2022,
+    "doi": "10.1039/D2NA00061J",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9418345/",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry",
+    "locator": "Nanoscale Advances 4(9), 2077–2089; Introduction evaluation-metrics paragraph; §3 gas separation; §4 Conclusion and outlook; Table 2",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-04",
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0019",
+    "tier": "S2",
+    "title": "Progress and potential of metal-organic frameworks (MOFs) for gas storage and separation: A review",
+    "authors_or_org": "Tao Jia; Yifan Gu; Fengting Li (et al.)",
+    "year": 2022,
+    "doi": "10.1016/j.jece.2022.108300",
+    "url": "https://doi.org/10.1016/j.jece.2022.108300",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Highlights; Abstract",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-04",
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0020",
+    "tier": "S2",
+    "title": "A states-of-the-art review on research progresses and prospects of liquid-liquid extraction columns",
+    "authors_or_org": "Jiyizhe Zhang; Yundong Wang; Weiyang Fei",
+    "year": 2021,
+    "doi": "10.11949/0438-1157.20210922",
+    "url": "https://doi.org/10.11949/0438-1157.20210922",
+    "access_date": "2026-12-12",
+    "publisher": "CIESC Journal / Chemical Industry Press",
+    "locator": "CIESC Journal 72(12), 6016–6029; Abstract and future-work section",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-03"
+    ]
+  },
+  {
+    "id": "SRC-SE0021",
+    "tier": "S1",
+    "title": "Model-Based Simultaneous Solvent Screening and Column Design Based on a Holistic Consideration of Extraction and Solvent Recovery",
+    "authors_or_org": "Jan Kampwerth; Daniel Roth; Lukas Polte; Andreas Jupke",
+    "year": 2022,
+    "doi": "10.1021/acs.iecr.1c03312",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8919511/",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society",
+    "locator": "Ind. Eng. Chem. Res. 61(9), 3374–3382; §1 Introduction; §3.1 Influence on Dimensioning; §3.2 Influence on Total Costs and Solvent Selection; Table 1; Table 3; Fig. 5 caption",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-03",
+      "FLD-SE-01"
+    ]
+  },
+  {
+    "id": "SRC-SE0022",
+    "tier": "S2",
+    "title": "Solvent extraction: the coordination chemistry behind extractive metallurgy",
+    "authors_or_org": "A. Matthew Wilson; Phillip J. Bailey; Peter A. Tasker; Jennifer R. Turkington; Richard A. Grant; Jason B. Love",
+    "year": 2014,
+    "doi": "10.1039/C3CS60275C",
+    "url": "https://doi.org/10.1039/C3CS60275C",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry",
+    "locator": "Chem. Soc. Rev. 43, 123–134; Abstract; Key learning points; Conclusions",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-03"
+    ],
+    "aliases": [
+      "SRC-PI0067"
+    ]
+  },
+  {
+    "id": "SRC-SE0023",
+    "tier": "S2",
+    "title": "Insights into the selection and design of fluid separation processes",
+    "authors_or_org": "Marek Blahušiak; Anton A. Kiss; Katarina Babic; Sascha R. A. Kersten; Gerrald Bargeman; Boelo Schuur",
+    "year": 2018,
+    "doi": "10.1016/j.seppur.2017.10.026",
+    "url": "https://doi.org/10.1016/j.seppur.2017.10.026",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Abstract; Highlights; section comparing minimum heat duties and column counts for LLX and ED",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-01",
+      "FLD-SE-02",
+      "FLD-SE-03",
+      "FLD-SE-04",
+      "FLD-SE-05"
+    ]
+  },
+  {
+    "id": "SRC-SE0024",
+    "tier": "S2",
+    "title": "A review on sources, types, mechanisms, characteristics, impacts and control strategies of fouling in RO membrane systems",
+    "authors_or_org": "Luay I. Qrenawi; A. A. Abuhabib",
+    "year": 2020,
+    "doi": "10.5004/dwt.2020.26448",
+    "url": "https://www.deswater.com/DWT_articles/vol_208_papers/208_2020_43.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "Desalination Publications",
+    "locator": "Desalination and Water Treatment 208, 43–69; Abstract; Introduction (1.8 kWh/m3 figure); Fig. 1 discussion",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-05"
+    ]
+  },
+  {
+    "id": "SRC-SE0025",
+    "tier": "S2",
+    "title": "Engineering antifouling reverse osmosis membranes: A review",
+    "authors_or_org": "Shuaifei Zhao; Zhipeng Liao; Anthony Fane; Jiansheng Li; Chuyang Tang; Chunmiao Zheng; Jiuyang Lin; Lingxue Kong",
+    "year": 2021,
+    "doi": "10.1016/j.desal.2020.114857",
+    "url": "https://doi.org/10.1016/j.desal.2020.114857",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Desalination 499, 114857; Abstract; Concluding remarks and prospects; introduction discussion of fouling types and energy penalty",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-05"
+    ]
+  },
+  {
+    "id": "SRC-SE0026",
+    "tier": "S1",
+    "title": "The Impact of Direct Nucleation Control on Crystal Size Distribution in Pharmaceutical Crystallization Processes",
+    "authors_or_org": "Mohd R. Abu Bakar; Zoltan K. Nagy; Ali N. Saleemi; Chris D. Rielly",
+    "year": 2009,
+    "doi": "10.1021/cg800595v",
+    "url": "https://doi.org/10.1021/cg800595v",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society",
+    "locator": "Crystal Growth & Design 9(3), 1378–1384; Abstract",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-06"
+    ]
+  },
+  {
+    "id": "SRC-SE0027",
+    "tier": "S1",
+    "title": "Scale-Up of Mixing Equipment for Suspensions",
+    "authors_or_org": "Tomáš Jirout; František Rieger; Dorin Ceres",
+    "year": 2020,
+    "doi": "10.3390/pr8080909",
+    "url": "https://doi.org/10.3390/pr8080909",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI",
+    "locator": "Processes 8(8), 909; Abstract; Introduction (scale-up exponent review)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-08"
+    ]
+  },
+  {
+    "id": "SRC-SE0028",
+    "tier": "S1",
+    "title": "Multiphase Stirred Tank Bioreactors — New Geometrical Concepts and Scale-up Approaches",
+    "authors_or_org": "Böhm (et al.; full author list not captured in retrieved record)",
+    "year": 2019,
+    "doi": "10.1002/cite.201900165",
+    "url": "https://doi.org/10.1002/cite.201900165",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley / Chemie Ingenieur Technik",
+    "locator": "Abstract and Introduction (Rushton turbine d/D = 0.33, Np ≈ 5, P/V ≈ 500 W m−3 rules of thumb)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-08"
+    ]
+  },
+  {
+    "id": "SRC-SE0029",
+    "tier": "S1",
+    "title": "Effect of Impeller Design on Power Characteristics and Newtonian Fluids Mixing Efficiency in a Mechanically Agitated Vessel at Low Reynolds Numbers",
+    "authors_or_org": "Marek Jaszczur; Anna Młynarczykowska; Luana Demurtas",
+    "year": 2020,
+    "doi": "10.3390/en13030640",
+    "url": "https://doi.org/10.3390/en13030640",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI",
+    "locator": "Energies 13(3), 640; §2 equations (1)–(3); §4.1 and §4.2 (power number, pumping capacity, mixing efficiency)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-08"
+    ]
+  },
+  {
+    "id": "SRC-SE0030",
+    "tier": "S1",
+    "title": "Single-column cryogenic air separation: enabling efficient oxygen production with rapid startup and low capital costs — application to low-carbon fossil-fuel plants",
+    "authors_or_org": "Mao Cheng; Piyush Verma; Zhiwei Yang; Richard L. Axelbaum",
+    "year": 2021,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.osti.gov/servlets/purl/1977085",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier / U.S. Department of Energy (OSTI manuscript copy)",
+    "locator": "Abstract; §1 Introduction; §4.1 Specific energy consumption; §4.2 Cost analysis; §5 Conclusion; Table 1; Figs. 6–10; version-of-record PII S0196890421009493 (Applied Energy) as printed on manuscript",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0031",
+    "tier": "S2",
+    "title": "Advancements in amine-based biphasic absorbents for efficient and low-energy CO2 capture: a review",
+    "authors_or_org": "Junjie Yuan; Jubao Gao; Jianhua Yan; Lei Wang (et al.)",
+    "year": 2026,
+    "doi": "10.1007/s43979-026-00186-7",
+    "url": "https://link.springer.com/article/10.1007/s43979-026-00186-7",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature",
+    "locator": "Carbon Neutrality 5, article 33; Abstract; §1 Introduction; §2.2 equations (1)–(13); §3.1 and §3.2",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-02"
+    ]
+  },
+  {
+    "id": "SRC-SE0032",
+    "tier": "S1",
+    "title": "The solution-diffusion model: \"Rumors of my death have been exaggerated\"",
+    "authors_or_org": "Viatcheslav Freger; Guy Z. Ramon",
+    "year": 2024,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://wetlab.net.technion.ac.il/files/2025/01/FregerRamon-Memlett_2024.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "Journal of Membrane Science Letters (Elsevier)",
+    "locator": "Abstract and opening paragraph (Kedem–Katchalsky and solution-diffusion lineage; response to critiques)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-05"
+    ]
+  },
+  {
+    "id": "SRC-SE0033",
+    "tier": "S4",
+    "title": "Design of Crystallization Processes from Laboratory Research and Development to the Manufacturing Scale",
+    "authors_or_org": "Braatz Group, Massachusetts Institute of Technology",
+    "year": 2019,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://web.mit.edu/braatzgroup/Design_of_crystallization_processes_from_laboratory_research_and_development_to_the_manufacturing_scale.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "Massachusetts Institute of Technology (institutional manuscript)",
+    "locator": "Equation 1 (population balance with growth, convection, turbulence, nucleation, breakage, aggregation); CFD-CSD scale-up discussion; microfluidic kinetic identification section",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-06"
+    ]
+  },
+  {
+    "id": "SRC-SE0034",
+    "tier": "S8",
+    "title": "Distillation Improvement Opportunities Part 2: Improvements Through the Use of Dividing Wall Columns",
+    "authors_or_org": "The Chemical Engineer (institutional news/technical feature)",
+    "year": 2021,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.thechemicalengineer.com/features/distillation-improvement-opportunities-part-2-improvements-through-the-use-of-dividing-wall-columns",
+    "access_date": "2026-12-12",
+    "publisher": "Institution of Chemical Engineers",
+    "locator": "Feature text on DWC history (Luster patent 1930; BASF commercial deployment 1985) and Kaibel configuration",
+    "verification_status": "VERIFIED_LEAD_ONLY",
+    "fields": [
+      "FLD-SE-01"
+    ]
+  },
+  {
+    "id": "SRC-SE0035",
+    "tier": "S2",
+    "title": "Compressed Air Energy Storage (CAES) and Liquid Air Energy Storage (LAES) Technologies — A Comparison Review of Technology Possibilities",
+    "authors_or_org": "Ondřej Burian; Petra Dančová",
+    "year": 2023,
+    "doi": "10.3390/pr11113061",
+    "url": "https://doi.org/10.3390/pr11113061",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI",
+    "locator": "Processes 11(11), 3061; Abstract",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0036",
+    "tier": "S1",
+    "title": "Optimal design and integration of a cryogenic Air Separation Unit (ASU) with Liquefied Natural Gas (LNG) as heat sink, thermodynamic and economic analyses",
+    "authors_or_org": "Masoud Ziabasharhagh (et al.; full author list not captured in retrieved record)",
+    "year": 2017,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0360544217303286",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier (Energy)",
+    "locator": "Abstract (8.04% power reduction, 17.05% capital reduction); Introduction (double-column ASU >3000 t O2/day per line)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0037",
+    "tier": "S5",
+    "title": "Further Assessment of Emerging CO2 Capture Technologies for the Power Sector and their Potential to Reduce Costs (IEAGHG Technical Report 2019-09)",
+    "authors_or_org": "Ashleigh Cousins; Paul Feron; Jenny Hayward; Kaiqi Jiang; Rongrong Zhai (CSIRO, commissioned by IEAGHG)",
+    "year": 2019,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://publications.ieaghg.org/technicalreports/2019-09%20Further%20Assessment%20of%20Emerging%20CO2%20Capture%20Technologies.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "IEAGHG / IEA Greenhouse Gas R&D Programme",
+    "locator": "Publisher record and Key Messages; Table 7 and Table 44 (comparative overview of amine-based post-combustion CO2-capture technologies by supplier: reboiler duty, liquid flow, electricity, amine consumption); PZ/AMP benchmark section",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-02"
+    ]
+  },
+  {
+    "id": "SRC-SE0038",
+    "tier": "S4",
+    "title": "Collection 02: Operational Experience & Results (Technology Centre Mongstad test campaigns)",
+    "authors_or_org": "Technology Centre Mongstad (TCM); Gassnova",
+    "year": 2022,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://gassnova.no/app/uploads/sites/5/2022/04/02-Operational-Experience-Results.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "Gassnova / Technology Centre Mongstad",
+    "locator": "§3.2 Lean amine loading for minimum Specific reboiler Duty (Fig. 9, Table 4: 30 wt% MEA, 86–89% capture, SRD 3.67 GJ/tonne CO2, 18 m packing); abstract (MEA emissions ~2 ppm, SRD 3.5 GJ/tonne CO2 at ~90% capture)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-02"
+    ]
+  },
+  {
+    "id": "SRC-SE0039",
+    "tier": "S2",
+    "title": "Recent progress in metal–organic frameworks for the separation of gaseous hydrocarbons",
+    "authors_or_org": "Jing-Hong Li; Jun-Xian Chen; Rui-Biao Lin; Xiao-Ming Chen",
+    "year": 2023,
+    "doi": "10.1039/D3QM00430A",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2023/qm/d3qm00430a",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry",
+    "locator": "Mater. Chem. Front. 7, 5693–5730; Abstract; scope paragraph (roughly last five years); sections on C2H2/C2H4, C2H4/C2H6, C3H4/C3H6, C3H6/C3H8 and butadiene separations",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-04"
+    ]
+  },
+  {
+    "id": "SRC-SE0040",
+    "tier": "S1",
+    "title": "Research progress of pressure swing adsorption CO2 capture technology and case analysis of its application in petrochemical industry",
+    "authors_or_org": "Qiang Liu; Jin Xiao; Hang Yu; Haizhong Luo; Qingyang He; Haizhou Lin; Rong Xue",
+    "year": 2024,
+    "doi": "10.16516/j.ceec.2024.5.04",
+    "url": "https://www.energychina.press/en/article/doi/10.16516/j.ceec.2024.5.04",
+    "access_date": "2026-12-12",
+    "publisher": "Southern Energy Construction (China Energy Engineering Group)",
+    "locator": "Southern Energy Construction 11(5), 37–49; English and Chinese abstract; Results paragraph (73.9% CO2 feed, 96% recovery, 98% purity, ~56 kWh/t CO2, ~800,000 t source)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-04"
+    ]
+  },
+  {
+    "id": "SRC-SE0041",
+    "tier": "S5",
+    "title": "Engineering Study of Svante's Solid Sorbent CO2 Capture Technology at Linde's SMR H2 Plant (DOE NETL Carbon Management Project Review presentation)",
+    "authors_or_org": "U.S. Department of Energy National Energy Technology Laboratory / Linde (project review presentation)",
+    "year": 2023,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://netl.doe.gov/sites/default/files/netl-file/23CM_PSCC1_Shah.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. DOE National Energy Technology Laboratory",
+    "locator": "§Meet the Svante Carbon Capture Ecosystem (MOF solid sorbent filters, Rotary Adsorption Machine); §Design Basis (1.435 Mt CO2/yr); §Technoeconomic Analysis Results ($146/t CO2 base case, ~$124/t CO2 energy-optimised case)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-04"
+    ]
+  },
+  {
+    "id": "SRC-SE0042",
+    "tier": "S2",
+    "title": "Continuous crystallization and its potential use in drug substance Manufacture: A review",
+    "authors_or_org": "Ayse Eren; Francesco Civati; Wenchuan Ma; Janaka C. Gamekkanda; Allan S. Myerson",
+    "year": 2023,
+    "doi": "10.1016/j.jcrysgro.2022.126958",
+    "url": "https://doi.org/10.1016/j.jcrysgro.2022.126958",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Journal of Crystal Growth; Highlights; §Number of stages and RT; §Role of process analytical technology (PAT); §Crystallization in plug flow; Conclusions",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-06"
+    ]
+  },
+  {
+    "id": "SRC-SE0043",
+    "tier": "S2",
+    "title": "Reactive crystallization: a review",
+    "authors_or_org": "Matthew A. McDonald; Hossein Salami; Patrick R. Harris; Colton E. Lagerman; Xiaochuan Yang; Andreas S. Bommarius; Martha A. Grover; Ronald W. Rousseau",
+    "year": 2021,
+    "doi": "10.1039/D0RE00272K",
+    "url": "https://pubs.rsc.org/en/content/articlelanding/2021/re/d0re00272k",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry",
+    "locator": "React. Chem. Eng. 6(3), 364–400; Abstract; sections separating ionic (near-instantaneous) and covalent (measurable-rate) systems; chiral resolution; batch/continuous integration; modelling, monitoring and control; perspective",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-06"
+    ]
+  },
+  {
+    "id": "SRC-SE0044",
+    "tier": "S1",
+    "title": "Exploring the Role of Anti-solvent Effects during Washing on Active Pharmaceutical Ingredient Purity",
+    "authors_or_org": "Muhid Shahid; Georgia Sanxaridou; Sara Ottoboni; Leo Lue; Chris Price",
+    "year": 2021,
+    "doi": "10.1021/acs.oprd.1c00005",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8057229",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society",
+    "locator": "Org. Process Res. Dev. 25(4), 969–981; §1 Introduction (six ideal wash-solvent properties, three cake-washing mechanisms); Abstract and §3.2 (up to 90% dissolved PCM and >10% dissolved impurities precipitated; multi-stage washing strategy)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-06"
+    ]
+  },
+  {
+    "id": "SRC-SE0045",
+    "tier": "S2",
+    "title": "The behavior of suspensions and macromolecular solutions in crossflow microfiltration: An update",
+    "authors_or_org": "Jia Wei Chew; James Kilduff; Georges Belfort",
+    "year": 2020,
+    "doi": "10.1016/j.memsci.2020.117865",
+    "url": "https://doi.org/10.1016/j.memsci.2020.117865",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Journal of Membrane Science 601, 117865; Highlights and Abstract; §fouling models (combined pore-blocking + cake filtration); threshold-flux discussion citing River Seine cross-flow vs dead-end comparison; unsteady-shear mitigation section",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-07"
+    ]
+  },
+  {
+    "id": "SRC-SE0046",
+    "tier": "S1",
+    "title": "Identification of fouling mechanisms in cross-flow microfiltration of olive-mills wastewater",
+    "authors_or_org": "Teresa Poerio; Thomas Denisi; Rosalinda Mazzei; Fabio Bazzarelli; Emma Piacentini; Lidietta Giorno; Efrem Curcio",
+    "year": 2022,
+    "doi": "10.1016/j.jwpe.2022.103058",
+    "url": "https://doi.org/10.1016/j.jwpe.2022.103058",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Journal of Water Process Engineering 49, 103058; Abstract and Results (semi-pilot plant; alpha-alumina 35.4 ± 1.6 L m−2 h−1 at 1.2 bar; zirconia cleaning efficiency 74%; PVDF 5.3 L m−2 h−1 and CE 8%; Hermia single/multistage model results)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-07"
+    ]
+  },
+  {
+    "id": "SRC-SE0047",
+    "tier": "S2",
+    "title": "Current advances in liquid–liquid mixing in static mixers: A review",
+    "authors_or_org": "Juan P. Valdés; Lyes Kahouadji; Omar K. Matar",
+    "year": 2022,
+    "doi": "10.1016/j.cherd.2021.11.016",
+    "url": "https://doi.org/10.1016/j.cherd.2021.11.016",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Chemical Engineering Research and Design 177, 694–731; Highlights; Abstract; §Pressure drop; sections compiling mean-droplet-size and pressure-drop correlations",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-08"
+    ]
+  },
+  {
+    "id": "SRC-SE0048",
+    "tier": "S2",
+    "title": "A review of existing mixing indices in solid-based continuous blending operations",
+    "authors_or_org": "Pooja Bhalode; Marianthi Ierapetritou",
+    "year": 2020,
+    "doi": "10.1016/j.powtec.2020.06.043",
+    "url": "https://doi.org/10.1016/j.powtec.2020.06.043",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Powder Technology 373, 195–209; Abstract; §Introduction and §Summary and conclusion (blend uniformity as critical quality attribute; classification/comparison of indices; DEM evaluation; blade-speed effects)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-08"
+    ]
+  },
+  {
+    "id": "SRC-SE0049",
+    "tier": "S1",
+    "title": "Effect of Aspect Ratio on the Mixing Performance in the Kenics Static Mixer",
+    "authors_or_org": "Xingren Jiang; Ning Yang; Rijie Wang",
+    "year": 2021,
+    "doi": "10.3390/pr9030464",
+    "url": "https://www.mdpi.com/2227-9717/9/3/464",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI",
+    "locator": "Processes 9(3), 464; Abstract; §3.4 (mixing time vs aspect ratio at Re = 100; AR = 2 about twenty times AR = 0.2); §3.5 (pressure drop trade-off)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-08"
+    ]
+  },
+  {
+    "id": "SRC-SE0050",
+    "tier": "S2",
+    "title": "State-of-the-art assessment of natural gas liquids recovery processes: Techno-economic evaluation, policy implications, open issues, and the way forward",
+    "authors_or_org": "Muhammad Abdul Qyyum; Ahmad Naquash; Junaid Haider; Saad A. Al-Sobhi; Moonyong Lee",
+    "year": 2022,
+    "doi": "10.1016/j.energy.2021.121684",
+    "url": "https://doi.org/10.1016/j.energy.2021.121684",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Energy 238, 121684; Highlights; Abstract; Conclusions (cryogenic dominance; conceptual vs commercial process comparison; lean versus rich feed SEC; offshore compactness; hybrid-separation and intensification directions)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0051",
+    "tier": "S1",
+    "title": "Sustainable design and analysis for helium extraction from sale gas in liquefied natural gas production",
+    "authors_or_org": "Saad A. Al-Sobhi; Ahmed AlNouss; Wisam Alsaba; Ali Elkamel",
+    "year": 2022,
+    "doi": "10.1016/j.jngse.2022.104599",
+    "url": "https://doi.org/10.1016/j.jngse.2022.104599",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Journal of Natural Gas Science and Engineering; Highlights and Abstract (up to 8 mol% He in natural gas; 1400 MMSCFD Aspen HYSYS models; cold box net profit ~$260/kg He; single/double column 86% energy and emission reduction); §Results and discussion (Table 4)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0052",
+    "tier": "S1",
+    "title": "An innovative integrated process for helium and NGL recovery and nitrogen removal",
+    "authors_or_org": "Homa Hamedi",
+    "year": 2021,
+    "doi": "10.1016/j.cryogenics.2020.103224",
+    "url": "https://doi.org/10.1016/j.cryogenics.2020.103224",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Cryogenics; Highlights and Abstract; §Integrated NGLRU, NRU and HeXU (external propane refrigeration and open refrigeration cycles eliminated); Conclusions (single-column NRU pre-cooling benefit for He extraction unit)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0053",
+    "tier": "S6",
+    "title": "History of Air Separation Unit Technologies Developed by TNSC",
+    "authors_or_org": "TAMURA Masahiro (Taiyo Nippon Sanso Corporation)",
+    "year": 2022,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://nsc.jp.nipponsanso.com/Portals/0/resources/en/rd/giho/pdf/41/tnscgiho41_E00.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "Taiyo Nippon Sanso Corporation (technical report No. 41)",
+    "locator": "§1 Introduction (up to 65,000 Nm3/h oxygen per unit; specific power 0.364 kWh/Nm3 for a large unit; ~20% lower specific power than the 1970s; ~30% lower nitrogen specific power than the 1990s); Fig. 2 product flows/purities",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-09"
+    ]
+  },
+  {
+    "id": "SRC-SE0054",
+    "tier": "S2",
+    "title": "Hydrogen liquefaction: a review of the fundamental physics, engineering practice and future opportunities",
+    "authors_or_org": "S. ZS. Al Ghafri; S. Munro; U. Cardella; T. Funke; W. Notardonato; J. P. M. Trusler; J. Leachman; R. Span; S. Kamiya; G. Pearce; A. Swanger; E. D. Rodriguez; P. Bajada; F. Jiao; K. Peng; A. Siahvashi; M. L. Johns; E. F. May",
+    "year": 2022,
+    "doi": "10.1039/D2EE00099G",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2022/ee/d2ee00099g",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry",
+    "locator": "Energy & Environmental Science 15, 2690–2731; Abstract (current ~32 t/day liquefiers, projected >100 t/day); §continuous catalytic ortho–para conversion; §heat-exchanger pressure drop and conversion-kinetics modelling limitations; §future large-tank boil-off modelling needs",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-SE-09"
+    ]
+  }
+]

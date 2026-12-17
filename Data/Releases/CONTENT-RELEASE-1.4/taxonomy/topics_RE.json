@@ -1,0 +1,557 @@
+{
+  "taxonomy_version": "1.0",
+  "generated": "2026-12-12",
+  "note": "Research topics (TOP) and research questions (QST) for DOM-RE. Topics are objects of study, not methods or technologies. Question status OPEN means no citable consensus was found in the consulted sources; PARTLY_ADDRESSED means evidence exists but is incomplete or disputed.",
+  "topics": [
+    {
+      "id": "TOP-RE-01",
+      "field_id": "FLD-RE-01",
+      "name": "Nonideal flow and RTD-based reactor diagnostics",
+      "description": "Use of tracer residence-time distributions to characterise mixing, dead zones and bypassing, and to bound conversion in real reactors via segregation, maximum-mixedness, tanks-in-series and dispersion models.",
+      "question_ids": [
+        "QST-RE-01",
+        "QST-RE-02"
+      ],
+      "source_ids": [
+        "SRC-RE0003",
+        "SRC-RE0004",
+        "SRC-RE0040",
+        "SRC-RE0051",
+        "SRC-RE0052",
+        "SRC-RE0053"
+      ]
+    },
+    {
+      "id": "TOP-RE-02",
+      "field_id": "FLD-RE-01",
+      "name": "Reactor configuration selection and reactor networks",
+      "description": "Choice among batch, CSTR, plug-flow and packed-bed configurations and their networks under kinetic, thermal, mixing and safety constraints.",
+      "question_ids": [
+        "QST-RE-03"
+      ],
+      "source_ids": [
+        "SRC-RE0001",
+        "SRC-RE0003",
+        "SRC-RE0054"
+      ]
+    },
+    {
+      "id": "TOP-RE-03",
+      "field_id": "FLD-RE-02",
+      "name": "Diffusion-reaction coupling in porous catalyst pellets",
+      "description": "Internal and external transport limitations, Thiele modulus and effectiveness factor, and their effect on measured kinetics and pellet design.",
+      "question_ids": [
+        "QST-RE-04",
+        "QST-RE-05"
+      ],
+      "source_ids": [
+        "SRC-RE0002",
+        "SRC-RE0044"
+      ]
+    },
+    {
+      "id": "TOP-RE-04",
+      "field_id": "FLD-RE-02",
+      "name": "Catalytic fixed- and fluidized-bed reactor behaviour",
+      "description": "Coupling of heterogeneous kinetics with heat/mass transfer and hydrodynamics in packed and fluidized catalytic reactors, including catalyst testing practice.",
+      "question_ids": [
+        "QST-RE-06",
+        "QST-RE-29"
+      ],
+      "source_ids": [
+        "SRC-RE0001",
+        "SRC-RE0002",
+        "SRC-RE0039",
+        "SRC-RE0054",
+        "SRC-RE0055",
+        "SRC-RE0058"
+      ]
+    },
+    {
+      "id": "TOP-RE-05",
+      "field_id": "FLD-RE-03",
+      "name": "Particulate semiconductor photocatalytic water splitting",
+      "description": "Band-structure requirements, charge separation, co-catalysts and scalable photoreactor configurations for solar hydrogen production.",
+      "question_ids": [
+        "QST-RE-07",
+        "QST-RE-08"
+      ],
+      "source_ids": [
+        "SRC-RE0007",
+        "SRC-RE0008",
+        "SRC-RE0009",
+        "SRC-RE0045"
+      ]
+    },
+    {
+      "id": "TOP-RE-06",
+      "field_id": "FLD-RE-03",
+      "name": "Copper-catalysed electrochemical CO2 reduction to multicarbon products",
+      "description": "Active-site structure, C-C coupling pathways, electrolyte and mass-transport effects, and cell configurations for ethylene and ethanol formation.",
+      "question_ids": [
+        "QST-RE-09",
+        "QST-RE-10",
+        "QST-RE-11"
+      ],
+      "source_ids": [
+        "SRC-RE0012",
+        "SRC-RE0013",
+        "SRC-RE0014",
+        "SRC-RE0015",
+        "SRC-RE0046",
+        "SRC-RE0047"
+      ]
+    },
+    {
+      "id": "TOP-RE-07",
+      "field_id": "FLD-RE-03",
+      "name": "Nonthermal plasma-driven catalysis of stable molecules",
+      "description": "Plasma activation of N2, CO2 and CH4, plasma-surface interactions, and the evidential basis for claimed synergy over thermal catalysis.",
+      "question_ids": [
+        "QST-RE-12",
+        "QST-RE-13"
+      ],
+      "source_ids": [
+        "SRC-RE0010",
+        "SRC-RE0011",
+        "SRC-RE0041",
+        "SRC-RE0042",
+        "SRC-RE0043"
+      ]
+    },
+    {
+      "id": "TOP-RE-08",
+      "field_id": "FLD-RE-04",
+      "name": "Enzyme kinetics and immobilization engineering",
+      "description": "Michaelis-Menten and progress-curve kinetics, immobilization methods, activity/stability trade-offs and reactor configurations for reusable biocatalysts.",
+      "question_ids": [
+        "QST-RE-14",
+        "QST-RE-15"
+      ],
+      "source_ids": [
+        "SRC-RE0016",
+        "SRC-RE0017",
+        "SRC-RE0019",
+        "SRC-RE0048"
+      ]
+    },
+    {
+      "id": "TOP-RE-09",
+      "field_id": "FLD-RE-04",
+      "name": "Cofactor-dependent continuous-flow biocatalysis",
+      "description": "Regeneration and immobilization of nicotinamide and other cofactors, enzyme cascades and membrane or flow-reactor retention strategies.",
+      "question_ids": [
+        "QST-RE-16"
+      ],
+      "source_ids": [
+        "SRC-RE0021",
+        "SRC-RE0022",
+        "SRC-RE0023"
+      ]
+    },
+    {
+      "id": "TOP-RE-10",
+      "field_id": "FLD-RE-05",
+      "name": "Transport intensification in microstructured reactors",
+      "description": "Heat and mass transfer, pressure drop, residence-time control and external-field coupling in channels and structured contactors.",
+      "question_ids": [
+        "QST-RE-17"
+      ],
+      "source_ids": [
+        "SRC-RE0031",
+        "SRC-RE0032",
+        "SRC-RE0033",
+        "SRC-RE0056",
+        "SRC-RE0057"
+      ]
+    },
+    {
+      "id": "TOP-RE-11",
+      "field_id": "FLD-RE-05",
+      "name": "Scale-out and modular deployment of intensified reactors",
+      "description": "Numbering-up strategies, manufacturing cost, long-term stability and modular-plant integration for microreactor technology.",
+      "question_ids": [
+        "QST-RE-18",
+        "QST-RE-19"
+      ],
+      "source_ids": [
+        "SRC-RE0031",
+        "SRC-RE0032",
+        "SRC-RE0056"
+      ]
+    },
+    {
+      "id": "TOP-RE-12",
+      "field_id": "FLD-RE-06",
+      "name": "Molecular-weight and particle-size distribution control",
+      "description": "Prediction and control of MWD, copolymer composition and particle-size distribution using population balances, moment methods and compartmental models.",
+      "question_ids": [
+        "QST-RE-20",
+        "QST-RE-21"
+      ],
+      "source_ids": [
+        "SRC-RE0025",
+        "SRC-RE0028",
+        "SRC-RE0029",
+        "SRC-RE0050"
+      ]
+    },
+    {
+      "id": "TOP-RE-13",
+      "field_id": "FLD-RE-06",
+      "name": "Industrial polymerization reactor modelling and control",
+      "description": "First-principles models coupling kinetics, thermodynamics, transport and particle dynamics, with model-based optimization and control.",
+      "question_ids": [
+        "QST-RE-22",
+        "QST-RE-23"
+      ],
+      "source_ids": [
+        "SRC-RE0026",
+        "SRC-RE0027",
+        "SRC-RE0030",
+        "SRC-RE0049"
+      ]
+    },
+    {
+      "id": "TOP-RE-14",
+      "field_id": "FLD-RE-07",
+      "name": "Fundamental deactivation mechanisms of heterogeneous catalysts",
+      "description": "Poisoning, fouling/coking, thermal degradation and sintering, vapor formation, solid-state reactions and attrition, including rate expressions such as r_d = r_f - r_g.",
+      "question_ids": [
+        "QST-RE-24",
+        "QST-RE-25"
+      ],
+      "source_ids": [
+        "SRC-RE0005",
+        "SRC-RE0006",
+        "SRC-RE0058"
+      ]
+    },
+    {
+      "id": "TOP-RE-15",
+      "field_id": "FLD-RE-07",
+      "name": "Catalyst regeneration and life-cycle management",
+      "description": "Regeneration/rejuvenation versus replacement decisions, mechanism-specific treatments and documented commercial regeneration cases.",
+      "question_ids": [
+        "QST-RE-26",
+        "QST-RE-30"
+      ],
+      "source_ids": [
+        "SRC-RE0006",
+        "SRC-RE0058",
+        "SRC-RE0059",
+        "SRC-RE0060"
+      ]
+    },
+    {
+      "id": "TOP-RE-16",
+      "field_id": "FLD-RE-07",
+      "name": "Catalyst synthesis, design and in-situ characterization",
+      "description": "Preparation routes, discovery workflows and operando/in-situ characterization used to connect synthesis, structure and performance.",
+      "question_ids": [
+        "QST-RE-27",
+        "QST-RE-28"
+      ],
+      "source_ids": [
+        "SRC-RE0005",
+        "SRC-RE0039",
+        "SRC-RE0058"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "QST-RE-01",
+      "topic_id": "TOP-RE-01",
+      "statement": "For a measured RTD, under what mixing conditions do the segregation and maximum-mixedness bounds actually bracket conversion for nonlinear kinetics?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0003"
+      ]
+    },
+    {
+      "id": "QST-RE-02",
+      "topic_id": "TOP-RE-01",
+      "statement": "Can RTD-based diagnostics distinguish dead zones from bypassing uniquely without additional internal tracer or imaging information?",
+      "status": "OPEN",
+      "source_ids": [
+        "SRC-RE0003"
+      ]
+    },
+    {
+      "id": "QST-RE-03",
+      "topic_id": "TOP-RE-02",
+      "statement": "How should reactor networks be selected when kinetic selectivity, heat removal and thermal-runaway safety constraints conflict?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0001",
+        "SRC-RE0003"
+      ]
+    },
+    {
+      "id": "QST-RE-04",
+      "topic_id": "TOP-RE-03",
+      "statement": "How can intrinsic kinetics be recovered reliably from pellet-scale data when the apparent order and activation energy are transport-distorted?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0002",
+        "SRC-RE0044"
+      ]
+    },
+    {
+      "id": "QST-RE-05",
+      "topic_id": "TOP-RE-03",
+      "statement": "How does non-isothermal internal diffusion shift the effectiveness factor and multiplicity behaviour relative to the isothermal Thiele relation?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0002",
+        "SRC-RE0044"
+      ]
+    },
+    {
+      "id": "QST-RE-06",
+      "topic_id": "TOP-RE-04",
+      "statement": "What experimental criteria are sufficient to demonstrate kinetic control in a catalytic fixed-bed or fluidized-bed reactor at industrial conditions?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0002",
+        "SRC-RE0039"
+      ]
+    },
+    {
+      "id": "QST-RE-07",
+      "topic_id": "TOP-RE-05",
+      "statement": "Can a single photocatalyst combine a sufficiently narrow band gap with band edges that straddle both water redox potentials at practical quantum efficiency?",
+      "status": "OPEN",
+      "source_ids": [
+        "SRC-RE0045",
+        "SRC-RE0009"
+      ]
+    },
+    {
+      "id": "QST-RE-08",
+      "topic_id": "TOP-RE-05",
+      "statement": "Which reactor geometries allow particulate photocatalyst panels to be scaled to large areas while retaining uniform illumination and gas separation?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0008"
+      ]
+    },
+    {
+      "id": "QST-RE-09",
+      "topic_id": "TOP-RE-06",
+      "statement": "Are C2+ products formed on one type of Cu site, on distinct product-specific sites, or through potential-dependent reconstruction during operation?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0014",
+        "SRC-RE0015",
+        "SRC-RE0013"
+      ]
+    },
+    {
+      "id": "QST-RE-10",
+      "topic_id": "TOP-RE-06",
+      "statement": "Under which temperature and pressure regimes does CO dimerization give way to chain-growth C-C coupling on Cu?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0046",
+        "SRC-RE0013"
+      ]
+    },
+    {
+      "id": "QST-RE-11",
+      "topic_id": "TOP-RE-06",
+      "statement": "What electrolyte and water-activity conditions maximise C2+ selectivity without excessive salt or ohmic penalties at industrial current density?",
+      "status": "OPEN",
+      "source_ids": [
+        "SRC-RE0047",
+        "SRC-RE0012",
+        "SRC-RE0013"
+      ]
+    },
+    {
+      "id": "QST-RE-12",
+      "topic_id": "TOP-RE-07",
+      "statement": "Which observed plasma-catalyst improvements are genuinely due to plasma-surface synergy rather than bulk overheating or changed gas-phase chemistry?",
+      "status": "OPEN",
+      "source_ids": [
+        "SRC-RE0043",
+        "SRC-RE0011"
+      ]
+    },
+    {
+      "id": "QST-RE-13",
+      "topic_id": "TOP-RE-07",
+      "statement": "When plasma activates the reactant, which subsequent surface step (hydrogenation, desorption, adsorption) becomes rate limiting and at what temperature?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0043",
+        "SRC-RE0010"
+      ]
+    },
+    {
+      "id": "QST-RE-14",
+      "topic_id": "TOP-RE-08",
+      "statement": "How can immobilization be designed so that recovered activity, rather than apparent stability, improves over the native enzyme?",
+      "status": "OPEN",
+      "source_ids": [
+        "SRC-RE0048",
+        "SRC-RE0019"
+      ]
+    },
+    {
+      "id": "QST-RE-15",
+      "topic_id": "TOP-RE-08",
+      "statement": "Which support and method combinations suppress fouling and leaching while preserving enantioselectivity at process scale?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0019"
+      ]
+    },
+    {
+      "id": "QST-RE-16",
+      "topic_id": "TOP-RE-09",
+      "statement": "What cofactor-retention strategy gives acceptable total turnover number and cost in continuous flow for dehydrogenases and P450 systems?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0021",
+        "SRC-RE0022",
+        "SRC-RE0023"
+      ]
+    },
+    {
+      "id": "QST-RE-17",
+      "topic_id": "TOP-RE-10",
+      "statement": "How should channel geometry and flow regime be chosen to balance heat removal, pressure drop and residence-time control for a given exothermic reaction?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0031",
+        "SRC-RE0032"
+      ]
+    },
+    {
+      "id": "QST-RE-18",
+      "topic_id": "TOP-RE-11",
+      "statement": "What numbering-up architecture preserves uniform flow distribution and heat transfer across thousands of parallel channels?",
+      "status": "OPEN",
+      "source_ids": [
+        "SRC-RE0032"
+      ]
+    },
+    {
+      "id": "QST-RE-19",
+      "topic_id": "TOP-RE-11",
+      "statement": "Which long-term fouling and aggregation mechanisms dominate microreactor degradation for nanoparticle and high-viscosity processes?",
+      "status": "OPEN",
+      "source_ids": [
+        "SRC-RE0032"
+      ]
+    },
+    {
+      "id": "QST-RE-20",
+      "topic_id": "TOP-RE-12",
+      "statement": "How can full MWD and PSD be predicted simultaneously without prohibitive computational cost in industrial emulsion reactors?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0028",
+        "SRC-RE0029",
+        "SRC-RE0050"
+      ]
+    },
+    {
+      "id": "QST-RE-21",
+      "topic_id": "TOP-RE-12",
+      "statement": "How sensitive are predicted distributions to the assumed radical distribution and coagulation kernel in compartmental models?",
+      "status": "OPEN",
+      "source_ids": [
+        "SRC-RE0050"
+      ]
+    },
+    {
+      "id": "QST-RE-22",
+      "topic_id": "TOP-RE-13",
+      "statement": "How can first-principles polymer reactor models be validated credibly when key kinetic parameters are diffusion-controlled and plant data are scarce?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0026",
+        "SRC-RE0027"
+      ]
+    },
+    {
+      "id": "QST-RE-23",
+      "topic_id": "TOP-RE-13",
+      "statement": "Which surrogate or reduced-order formulations retain MWD fidelity while permitting real-time optimization and control?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0030"
+      ]
+    },
+    {
+      "id": "QST-RE-24",
+      "topic_id": "TOP-RE-14",
+      "statement": "What governs the transition between coke-insensitive and coke-sensitive behaviour for a given metal, support and feed?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0005"
+      ]
+    },
+    {
+      "id": "QST-RE-25",
+      "topic_id": "TOP-RE-14",
+      "statement": "Which atomic-versus-crystallite migration mechanism dominates sintering under realistic industrial temperature and atmosphere cycles?",
+      "status": "OPEN",
+      "source_ids": [
+        "SRC-RE0005"
+      ]
+    },
+    {
+      "id": "QST-RE-26",
+      "topic_id": "TOP-RE-15",
+      "statement": "For which combinations of poison, foulant and thermal history can regeneration restore original performance, and when is replacement preferable?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0006"
+      ]
+    },
+    {
+      "id": "QST-RE-27",
+      "topic_id": "TOP-RE-16",
+      "statement": "Which preparation variables most strongly control the active-site distribution that determines selectivity in supported catalysts?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": [
+        "SRC-RE0039"
+      ]
+    },
+    {
+      "id": "QST-RE-28",
+      "topic_id": "TOP-RE-16",
+      "statement": "Can operando characterization distinguish reversible site restructuring from permanent deactivation during accelerated lifetime tests?",
+      "status": "OPEN",
+      "source_ids": [
+        "SRC-RE0039",
+        "SRC-RE0005"
+      ]
+    },
+    {
+      "id": "QST-RE-29",
+      "topic_id": "TOP-RE-04",
+      "statement": "Which pressure-drop correlation and particle-shape correction should be used for non-spherical catalyst extrudates at high particle Reynolds number, given reported Ergun deviations of 10-30%?",
+      "status": "OPEN",
+      "source_ids": [
+        "SRC-RE0055",
+        "SRC-RE0054"
+      ]
+    },
+    {
+      "id": "QST-RE-30",
+      "topic_id": "TOP-RE-15",
+      "statement": "Can operando regeneration data separate reversible coke removal from permanent structural change well enough to define a mechanism-specific regeneration protocol?",
+      "status": "OPEN",
+      "source_ids": [
+        "SRC-RE0059",
+        "SRC-RE0058",
+        "SRC-RE0060"
+      ]
+    }
+  ]
+}

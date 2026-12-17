@@ -1,0 +1,1323 @@
+{
+  "release_id": "CONTENT-RELEASE-1.1",
+  "baseline": "PHASE3-FREEZE-2026-12-12",
+  "source_audit_id": "INDEPENDENT_CONTENT_AUDIT_STAGE5_2026-12-12",
+  "generated_utc": "2026-12-12T18:16:53.783207+00:00",
+  "accepted_correction_ids": [
+    "CORR-0001",
+    "CORR-0002",
+    "CORR-0003",
+    "CORR-0004",
+    "CORR-0005",
+    "CORR-0006",
+    "CORR-0007",
+    "CORR-0008",
+    "CORR-0009",
+    "CORR-0010",
+    "CORR-0011",
+    "CORR-0013",
+    "CORR-0014",
+    "CORR-0015",
+    "CORR-0016",
+    "CORR-0017",
+    "CORR-0018",
+    "CORR-0019",
+    "CORR-0020",
+    "CORR-0021",
+    "CORR-0022",
+    "CORR-0023",
+    "CORR-0024",
+    "CORR-0025",
+    "CORR-0026",
+    "CORR-0027",
+    "CORR-0028",
+    "CORR-0029",
+    "CORR-0030",
+    "CORR-0031",
+    "CORR-0032",
+    "CORR-0033"
+  ],
+  "rejected_correction_ids": [
+    "CORR-0012"
+  ],
+  "deferred_correction_ids": [
+    "CORR-0022"
+  ],
+  "all_decisions": {
+    "CORR-0001": {
+      "decision": "ACCEPTED",
+      "justification": "Dimensional analysis confirms μ[Pa·s]·u[m/s]·R[m^-1]=Pa; the extra /A yields Pa/m^2. FLD-SE-07's own cake-filtration equation rearranges to ΔP=μu(Rm+Rc).",
+      "evidence": [
+        "FLD-SE-07 equation",
+        "dimensional analysis"
+      ],
+      "action": "Replace equation and variable units; preserve original in history."
+    },
+    "CORR-0002": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "Corruption is unambiguous; proposed repair inserted new words. Minimal repair removes only the artefact.",
+      "evidence": [
+        "FLD-MA-02.md line 41"
+      ],
+      "action": "Replace 'wall slip often neglected, and a melts In this field' with 'wall slip often neglected. In this field'."
+    },
+    "CORR-0003": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "Line 49 has mismatched \\bigl\\|...\\right\\|. No line break inside the display equation exists in the canonical file.",
+      "evidence": [
+        "FLD-PS-03.md line 49"
+      ],
+      "action": "Replace \\right\\| with \\bigr\\| only."
+    },
+    "CORR-0004": {
+      "decision": "ACCEPTED",
+      "justification": "CrossRef, doi.org and publisher page all confirm DOI 10.1039/C9RE00301K, four authors in order, 2019 RSC journal. Exact claim sentence appears verbatim in publisher full text.",
+      "evidence": [
+        {
+          "url": "https://pubs.rsc.org/en/content/articlehtml/2019/re/c9re00301k"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1039/C9RE00301K"
+        }
+      ],
+      "action": "Restore DOI, authors, publisher, status and locator."
+    },
+    "CORR-0005": {
+      "decision": "ACCEPTED",
+      "justification": "1,093 is hard-coded in the freeze-manifest builder; both claim file sets yield 1,301 unique pairs, zero duplicates, zero invalid refs.",
+      "evidence": [
+        "05_CLAIM_SOURCE_RECONCILIATION.md"
+      ],
+      "action": "Set authoritative count to 1301 in new release manifest only."
+    },
+    "CORR-0006": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "System-specific review results; counter-source on plasma synergy is already registered. Qualify field prose, do not alter claim record.",
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1088/1361-6463/abe9e1"
+        },
+        "CLM-RE00027"
+      ],
+      "action": "Add review-reported/contested qualifiers."
+    },
+    "CORR-0007": {
+      "decision": "ACCEPTED",
+      "justification": "Both figures sourced but refer to different system boundaries; no basis for replacing either value.",
+      "evidence": [
+        "CLM-SE00040",
+        "CLM-EN00090"
+      ],
+      "action": "Add explicit boundary qualification in FLD-SE-05; keep both numbers."
+    },
+    "CORR-0008": {
+      "decision": "ACCEPTED",
+      "justification": "Underlying claim says 'at the time of publication'; field prose dropped the qualifier.",
+      "evidence": [
+        {
+          "url": "https://doi.org/10.1039/D0NH00605J"
+        },
+        "CLM-BI00183"
+      ],
+      "action": "Restore time qualifier."
+    },
+    "CORR-0009": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "IRENA figures are agency scenarios; scenario label must sit next to the number.",
+      "evidence": [
+        "CLM-EN00011"
+      ],
+      "action": "Add 'IRENA scenario' wording; retain figures."
+    },
+    "CORR-0010": {
+      "decision": "ACCEPTED",
+      "justification": "Live H2Tools page states no publication year; 2026 was an access-year surrogate. Verified by bibliographic adjudication.",
+      "evidence": [
+        {
+          "url": "https://h2tools.org/hyarc/hydrogen-combustion"
+        }
+      ],
+      "action": "Set year null, add access_date and locator note."
+    },
+    "CORR-0011": {
+      "decision": "ACCEPTED",
+      "justification": "SRC-RE0036 is a commissioned market study; label as estimate, not independent scientific measurement.",
+      "evidence": [
+        "SRC-RE0036"
+      ],
+      "action": "Relabel figures in FLD-RE-02."
+    },
+    "CORR-0012": {
+      "decision": "REJECTED",
+      "justification": "The Stage 5 flag was mistaken: k_app=k_infinity(1+b/p) is the standard Klinkenberg gas-slippage correction (Klinkenberg 1941), documented by SPE OnePetro, Wu et al. 1998, Geofluids 2017, JGR 2019, COMSOL 6.3. FLD-PI-07 defines b [Pa] and p [Pa] and states assumptions.",
+      "evidence": [
+        {
+          "url": "https://onepetro.org/spe/general-information/1399/Corrections-to-core-measurements-of-permeability"
+        },
+        {
+          "url": "https://blasingame.engr.tamu.edu/z_zCourse_Archive/P620_06C/Wu_Gas_Flow_in_Porous_Media_With_Klinkenberg_Effects.pdf"
+        },
+        {
+          "url": "https://doc.comsol.com/6.3/doc/com.comsol.help.porous/porous_ug_modeling.05.04.html"
+        }
+      ],
+      "action": "No modification; record rejected correction."
+    },
+    "CORR-0013": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "Cited sources are off-topic; assessment describes CCPS relief-sizing guidance and its scope paper, matching SRC-PS0055/0056. Adding the other suggested sources would create a new inconsistency.",
+      "evidence": [
+        "TRD-0009",
+        "SRC-PS0055",
+        "SRC-PS0056"
+      ],
+      "action": "Replace source_ids with [SRC-PS0055, SRC-PS0056] only."
+    },
+    "CORR-0014": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "SRC-EN0045 is an unrelated green-hydrogen press release; UNEP SRC-EN0034 is on topic. Unsourced disagreement sub-claim must be removed.",
+      "evidence": [
+        "SRC-EN0034",
+        "TRD-0016"
+      ],
+      "action": "Replace source and remove unsourced sub-claim."
+    },
+    "CORR-0015": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "SRC-BI0049 is an ASTM liposome AF4 standard unrelated to continuous crystallisation; SRC-SE0042 is on topic.",
+      "evidence": [
+        "SRC-SE0042",
+        "TRD-0007"
+      ],
+      "action": "Set source_ids to [SRC-SE0042]; keep maturity and evidence note."
+    },
+    "CORR-0016": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "Cited sources cover hydrogen safety, lab storage and CCS outlook; neither 'electrochemical' nor commercial/pilot deployment is supported.",
+      "evidence": [
+        "TRD-0015",
+        "SRC-EN0052",
+        "SRC-EN0049",
+        "SRC-EN0019"
+      ],
+      "action": "Retitle to hydrogen storage and safety research; maturity research/laboratory."
+    },
+    "CORR-0017": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "Downgrading evidence labels is justified, but editing frozen claim records would destroy provenance. An audit overlay is reversible and sufficient.",
+      "evidence": [
+        "03_CLAIM_LEVEL_AUDIT.csv"
+      ],
+      "action": "Add AUDIT_OVERLAY statuses for 255 claims; leave claim records byte-identical."
+    },
+    "CORR-0018": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "Individual reassessment of 74 links: 6 lack declared/core corroboration or evidence rows and are downgraded to SECONDARY; 68 retain PRIMARY on declared/core-area corroboration with Medium confidence and an audit note. Blanket downgrade would damage valid mappings.",
+      "evidence": [
+        "_evidence/faculty_pub_check.json"
+      ],
+      "action": "6 downgrades, 68 retained-with-note."
+    },
+    "CORR-0019": {
+      "decision": "ACCEPTED",
+      "justification": "CrossRef confirms PUB-0113's verified author list contains neither 'Hassan' nor 'Mahani'; SUT-019 attribution is wrong. Declared/core-area corroboration remains, so PRIMARY is withdrawn to SECONDARY rather than deleting the mapping.",
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1007/s11242-025-02193-1"
+        }
+      ],
+      "action": "Mark publication link UNVERIFIED_ATTRIBUTION; downgrade SUT-019/FLD-PI-01 to SECONDARY."
+    },
+    "CORR-0020": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "Author absence confirmed; restore only from authoritative bibliographic evidence, never by guessing from faculty profiles.",
+      "evidence": [
+        "authorship evidence files"
+      ],
+      "action": "Restore verified author lists; add statuses and source URLs; leave unresolved fields empty."
+    },
+    "CORR-0021": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "Declared cited-ID counting is reproducible for all 67 field docs, unlike the undocumented original counts.",
+      "evidence": [
+        "_evidence/_crosscheck.json"
+      ],
+      "action": "Recompute all 67 frontmatter blocks with declared definition."
+    },
+    "CORR-0022": {
+      "decision": "PARTIALLY_ACCEPTED",
+      "justification": "Qualification notes are justified; wholesale maturity relabelling without deployment evidence is not.",
+      "evidence": [
+        "06_TREND_SIGNAL_AUDIT.md"
+      ],
+      "action": "Append qualification notes; retain labels."
+    },
+    "CORR-0023": {
+      "decision": "ACCEPTED",
+      "justification": "Status semantics are ambiguous; defining them changes no data.",
+      "evidence": [
+        "AUDIT_OVERLAY.json"
+      ],
+      "action": "Publish STATUS_SEMANTICS.md."
+    },
+    "CORR-0024": {
+      "decision": "ACCEPTED",
+      "justification": "Gap and assumption records are honestly labelled; replacing them would be fabrication.",
+      "evidence": [
+        "09_UNRESOLVED_ISSUES_REGISTER.md"
+      ],
+      "action": "Retain unchanged."
+    },
+    "CORR-0025": {
+      "decision": "ACCEPTED",
+      "justification": "1967 print vs 2000 Cambridge e-book reissue is an edition manifestation difference; document both, do not silently replace.",
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1017/CBO9780511800955"
+        }
+      ],
+      "action": "Append manifestation note to SRC-TF0002."
+    },
+    "CORR-0026": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "2001 CCPS print vs 2010 Wiley e-book; organization authorship yields no surname overlap. Not a wrong-author error.",
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1002/9780470935590"
+        }
+      ],
+      "action": "Append manifestation note; no data overwrite."
+    },
+    "CORR-0027": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "SRC-SE0010 1992 original/1997 paperback and SRC-PS0025 1995 first publication/1999 print are manifestation differences.",
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.1016/B978-0-7506-3760-2.X5020-3"
+        },
+        {
+          "url": "https://api.crossref.org/works/10.1002/9780470938119"
+        }
+      ],
+      "action": "Append manifestation notes; no data overwrite."
+    },
+    "CORR-0028": {
+      "decision": "ACCEPTED",
+      "justification": "All five CrossRef-404 DOIs resolve via doi.org (4x HTTP 200, 1x bot-blocked 403 with valid redirect). They are not dead and not disproven.",
+      "evidence": [
+        {
+          "url": "https://doi.org/10.30509/pccc.2024.167361.1316"
+        }
+      ],
+      "action": "Mark 'publisher-resolved, CrossRef-unverified'."
+    },
+    "CORR-0029": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "26 title differences are cosmetic qualifiers/translations; SRC-EN0057's English title is the publisher's own while CrossRef deposited Spanish. Record both rather than replacing.",
+      "evidence": [
+        {
+          "url": "https://api.crossref.org/works/10.33448/rsd-v14i5.48700"
+        }
+      ],
+      "action": "Append both-title note."
+    },
+    "CORR-0030": {
+      "decision": "ACCEPTED_WITH_MODIFICATION",
+      "justification": "Re-queried no-overlap sources are mostly journal articles whose authors_or_org is a capture placeholder (NOT_STATED_IN_RETRIEVED_PAGE, journal name, 'Authors of Chemical Reviews review'), not wrong attribution; SRC-PI0050 is a normalizer false positive. Restore author lists rather than 'recheck attribution'.",
+      "evidence": [
+        "_evidence/biblio_adjudication.json"
+      ],
+      "action": "Append metadata-capture-gap note; restore author lists where verified."
+    },
+    "CORR-0031": {
+      "decision": "ACCEPTED",
+      "justification": "Weak verification statuses confirmed; a registered source is not proof of its claim.",
+      "evidence": [
+        "_evidence/biblio_adjudication.json"
+      ],
+      "action": "Append weak-status warning note."
+    },
+    "CORR-0032": {
+      "decision": "ACCEPTED",
+      "justification": "SRC-BI0026/0027 distinct DOIs and author sets; SRC-BI0005/0006 distinct editions. Merging would destroy provenance.",
+      "evidence": [
+        "_evidence/biblio_adjudication.json"
+      ],
+      "action": "Retain distinct records."
+    },
+    "CORR-0033": {
+      "decision": "ACCEPTED",
+      "justification": "137 literal placeholder DOIs confirmed; zero real duplicate DOIs. Placeholders are missing values, not duplicates.",
+      "evidence": [
+        "_evidence/biblio_adjudication.json"
+      ],
+      "action": "Normalize representation as missing DOI in release notes."
+    }
+  },
+  "modified_files": [
+    "FLD-BI-01 frontmatter",
+    "FLD-BI-02 frontmatter",
+    "FLD-BI-03 frontmatter",
+    "FLD-BI-04 frontmatter",
+    "FLD-BI-05",
+    "FLD-BI-05 frontmatter",
+    "FLD-BI-06 frontmatter",
+    "FLD-BI-07 frontmatter",
+    "FLD-EM-02 frontmatter",
+    "FLD-EM-03 frontmatter",
+    "FLD-EN-02",
+    "FLD-EN-02 frontmatter",
+    "FLD-EN-03 frontmatter",
+    "FLD-EN-04 frontmatter",
+    "FLD-EN-05 frontmatter",
+    "FLD-EN-06",
+    "FLD-EN-06 frontmatter",
+    "FLD-EN-07 frontmatter",
+    "FLD-EN-08 frontmatter",
+    "FLD-EN-09 frontmatter",
+    "FLD-MA-01 frontmatter",
+    "FLD-MA-02",
+    "FLD-MA-02 frontmatter",
+    "FLD-MA-03 frontmatter",
+    "FLD-MA-04 frontmatter",
+    "FLD-MA-05 frontmatter",
+    "FLD-MA-06 frontmatter",
+    "FLD-MA-07 frontmatter",
+    "FLD-PI-01 frontmatter",
+    "FLD-PI-02 frontmatter",
+    "FLD-PI-03 frontmatter",
+    "FLD-PI-04 frontmatter",
+    "FLD-PI-05 frontmatter",
+    "FLD-PI-06 frontmatter",
+    "FLD-PI-07 frontmatter",
+    "FLD-PI-08 frontmatter",
+    "FLD-PS-01 frontmatter",
+    "FLD-PS-02 frontmatter",
+    "FLD-PS-03",
+    "FLD-PS-03 frontmatter",
+    "FLD-PS-04 frontmatter",
+    "FLD-PS-05 frontmatter",
+    "FLD-PS-06 frontmatter",
+    "FLD-PS-07 frontmatter",
+    "FLD-RE-01 frontmatter",
+    "FLD-RE-02",
+    "FLD-RE-02 frontmatter",
+    "FLD-RE-03",
+    "FLD-RE-03 frontmatter",
+    "FLD-RE-05 frontmatter",
+    "FLD-RE-07 frontmatter",
+    "FLD-SE-01 frontmatter",
+    "FLD-SE-02 frontmatter",
+    "FLD-SE-03 frontmatter",
+    "FLD-SE-05 frontmatter",
+    "FLD-SE-07 frontmatter",
+    "FLD-SE-08 frontmatter",
+    "FLD-SE-09 frontmatter",
+    "FLD-TF-01 frontmatter",
+    "FLD-TF-02 frontmatter",
+    "FLD-TF-03 frontmatter",
+    "FLD-TF-04 frontmatter",
+    "FLD-TF-05 frontmatter",
+    "FLD-TF-06 frontmatter",
+    "PUB-0113/SUT-019 link",
+    "SRC-BI0026",
+    "SRC-EN0052",
+    "SRC-EN0057",
+    "SRC-MA0064",
+    "SRC-PS0011",
+    "SRC-PS0039",
+    "SRC-RE0023",
+    "SRC-SE0010",
+    "SRC-TF0002",
+    "SUT-019/FLD-PI-01",
+    "TRD-0007",
+    "TRD-0009",
+    "TRD-0010",
+    "TRD-0011",
+    "TRD-0015",
+    "TRD-0016",
+    "TRD-0018",
+    "faculty_field_links.json",
+    "publications.json (219 records)"
+  ],
+  "files": [
+    {
+      "path": "AUDIT_OVERLAY.json",
+      "bytes": 279572,
+      "sha256": "bc0d41e34ccd422d29033a4aa2d442865c98ed500f30576b6bd0f9bdfb205f17"
+    },
+    {
+      "path": "CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+      "bytes": 19644,
+      "sha256": "8db90342a284847d9d762e0ff3841acc0eb5c09eb93772f2c19cdcd235a743b3"
+    },
+    {
+      "path": "CORRECTION_HISTORY.jsonl",
+      "bytes": 55161,
+      "sha256": "18dc4b813d0f651dc72247b0aa5b31495221b3356dbdc8eb2cea2fdb072d8e7a"
+    },
+    {
+      "path": "PHASE3_DATA_FREEZE_MANIFEST.json",
+      "bytes": 26611,
+      "sha256": "a7ac879cd833c64327836b65786caaf14ac0718df57c404e5c911c8ce3e065ba"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2189,
+      "sha256": "f82f10c3c9514dea2ec05d77e3aa2b3b425213660c77fd89fd1c8be0872973e4"
+    },
+    {
+      "path": "RELEASE_MANIFEST.json",
+      "bytes": 43729,
+      "sha256": "0c648b8e376bdf5aa761bd9e9530221dd93e522d1a58c8603fc122260ab9fd54"
+    },
+    {
+      "path": "STATUS_SEMANTICS.md",
+      "bytes": 1639,
+      "sha256": "18c4bacbae1dc59428e5a7b301d8214e3d5a0d681878af7557d0297ac4f4d20b"
+    },
+    {
+      "path": "config/vocabularies.json",
+      "bytes": 15371,
+      "sha256": "3d847d3f6986850d2dca9c21b5613b5fccf95fd4e438c9a84ceb407e3090923f"
+    },
+    {
+      "path": "derived/evidence_links.json",
+      "bytes": 956430,
+      "sha256": "419043c52191555d978ad2e8f7415775f0a73dffa9d4437b6303739d3725aca2"
+    },
+    {
+      "path": "derived/evidence_sources_parent.json",
+      "bytes": 68600,
+      "sha256": "c4799b3b6ed926e82b5b9554de6c65b3e2e610d2f2806b4aebab58bae5d07205"
+    },
+    {
+      "path": "derived/faculty_identity.json",
+      "bytes": 111709,
+      "sha256": "6acc88c8253e4f8674c4b39929c9d84ef8ed1229efeb02a6660ac8be77b6d059"
+    },
+    {
+      "path": "derived/profile_metadata.json",
+      "bytes": 142750,
+      "sha256": "43cfb667aa1a59e01fc2ae763e93f35da628d015f496406136e908d85460b46d"
+    },
+    {
+      "path": "derived/profile_source_register.json",
+      "bytes": 122650,
+      "sha256": "b9eeb92aa3d5966d402e9d7a4fdc72c9e999c0ef104bb95a040db15c74c8a996"
+    },
+    {
+      "path": "derived/publication_links.json",
+      "bytes": 56516,
+      "sha256": "2c45d65dc9ca78fe05d650c1ccc9f0fac6b6cab74455104f6d83361eed51c439"
+    },
+    {
+      "path": "derived/publications.json",
+      "bytes": 193836,
+      "sha256": "13d5cdc2382afa65e57bffd154fcbf3e4223d36c1566a6898c5e46a8ce4287da"
+    },
+    {
+      "path": "derived/research_profiles.json",
+      "bytes": 329167,
+      "sha256": "cae87327b4970db8a0275d22b9293bb51fab9e80a5fc33c65e2bb640f8b77cd3"
+    },
+    {
+      "path": "derived/run_manifest.json",
+      "bytes": 1798,
+      "sha256": "7ccf56b433f692c68c4b4c3aaea9cb02ca8d0ee0c12012bff15757d84959d675"
+    },
+    {
+      "path": "faculty/cross_institution_comparison.json",
+      "bytes": 22223,
+      "sha256": "770fcdac44c5a089d89a5f4fd0875ad52784b63c7bc37c9f355f7727aabd2b51"
+    },
+    {
+      "path": "faculty/faculty.json",
+      "bytes": 370676,
+      "sha256": "8cd4956d0941f11c8c7551d9f052a51453b5720614ee3f183176021e8fb93ffe"
+    },
+    {
+      "path": "faculty/faculty_field_links.json",
+      "bytes": 191100,
+      "sha256": "6cf8179c75cf07d31803b5241990bb36b0cb7ce75e2c9eb99b1a71e7e2ad3bb7"
+    },
+    {
+      "path": "faculty/field_coverage.json",
+      "bytes": 4154,
+      "sha256": "f007d0b9f85e2eda017a448a63cd0c1ad9bdddd4ba2244324de390709830ae31"
+    },
+    {
+      "path": "faculty/institution_coverage.json",
+      "bytes": 3405,
+      "sha256": "fd4fdf7ff4bcd99d675ad17b17e38e74df9f322bea254c33138cc242889fb7a8"
+    },
+    {
+      "path": "faculty/mapping_summary.json",
+      "bytes": 897,
+      "sha256": "a497ec8939d0ff19feb320756c326682e6ef27fcecaf25b86a9e7275903a8484"
+    },
+    {
+      "path": "fields/FLD-BI-01.md",
+      "bytes": 19915,
+      "sha256": "17b3cfeebfc3261abc5eabe82f21f0f32249373a518d1d4ee047ad9a8190caba"
+    },
+    {
+      "path": "fields/FLD-BI-02.md",
+      "bytes": 17354,
+      "sha256": "99b5d21142b301837aa7bba68183fd65fe3722cee201247a6983144aeadbdd0d"
+    },
+    {
+      "path": "fields/FLD-BI-03.md",
+      "bytes": 22068,
+      "sha256": "f212691bbcdfaeb521da9e941b7df2c8b241c248db8777796c24c511d229c6c9"
+    },
+    {
+      "path": "fields/FLD-BI-04.md",
+      "bytes": 22102,
+      "sha256": "fea47a087a06be28e7893aa809561c6b2d20e71ce6f82af4daef45598343f476"
+    },
+    {
+      "path": "fields/FLD-BI-05.md",
+      "bytes": 23109,
+      "sha256": "e369e2378cfb16bf70fd382f0357cd43b24779e7dfa413fd68c1a12b6e6129b7"
+    },
+    {
+      "path": "fields/FLD-BI-06.md",
+      "bytes": 21034,
+      "sha256": "dd6df12fd4065cc89bab192518ffaeca58e5f462af82c1a8b55885f895be8674"
+    },
+    {
+      "path": "fields/FLD-BI-07.md",
+      "bytes": 18889,
+      "sha256": "f30bb9dd903744024b17c14476e74133355c6e0fe228a4fd6f86a59894213c44"
+    },
+    {
+      "path": "fields/FLD-EM-01.md",
+      "bytes": 16925,
+      "sha256": "4bf9714cc9fd6f0607b001f7539a0b0b655be40d445d93e726987f3cf0b0cb65"
+    },
+    {
+      "path": "fields/FLD-EM-02.md",
+      "bytes": 19377,
+      "sha256": "1c6f41bd9f6a42197824167b67586ef92ee2a42873d66705e786f37d4c24db63"
+    },
+    {
+      "path": "fields/FLD-EM-03.md",
+      "bytes": 14274,
+      "sha256": "b7a08e63909a8939a8d3dfeb45a07a94efebdb51b3a71442d3e150fbb71a0194"
+    },
+    {
+      "path": "fields/FLD-EM-04.md",
+      "bytes": 12541,
+      "sha256": "2256289625d3e44025a4b5689459695fe5e99c268a00ae1d8ae17298c3ea6122"
+    },
+    {
+      "path": "fields/FLD-EM-05.md",
+      "bytes": 12052,
+      "sha256": "dc591ad2a69adf16a6e66d68d88542c3abba65dd1717cf9bb0c4465717543585"
+    },
+    {
+      "path": "fields/FLD-EM-06.md",
+      "bytes": 13381,
+      "sha256": "5f57e62d414f2c0a46898fa25a783d79cacd837b53009b63beaed9786e553fd0"
+    },
+    {
+      "path": "fields/FLD-EN-01.md",
+      "bytes": 14196,
+      "sha256": "cdb68a67a1a9d2c553ebd86fc7bf27e56d3d8d79aed6d778fe5563b48eafc134"
+    },
+    {
+      "path": "fields/FLD-EN-02.md",
+      "bytes": 18451,
+      "sha256": "7e0577d9579391dc922b3aa365ae7f4382953e6bd76e963b5e55b9a0922ff021"
+    },
+    {
+      "path": "fields/FLD-EN-03.md",
+      "bytes": 15099,
+      "sha256": "e43c48d6fc5397f7633b557c7465d6fc96f6ef56beebebb01101451c334291d9"
+    },
+    {
+      "path": "fields/FLD-EN-04.md",
+      "bytes": 10405,
+      "sha256": "7b164ca9d4cc6c7d3019685bcb81e5f77864ee7f63aa243ab2146703c75c6713"
+    },
+    {
+      "path": "fields/FLD-EN-05.md",
+      "bytes": 11540,
+      "sha256": "281c5d661861eb71452a32a65abb9deb6a2f13d06b8d4739f3b71d1e50e7da6d"
+    },
+    {
+      "path": "fields/FLD-EN-06.md",
+      "bytes": 14792,
+      "sha256": "9f84931d92a21f7b7c525f76758c3bc8c05c38ed70301d5c0e9653a051d82523"
+    },
+    {
+      "path": "fields/FLD-EN-07.md",
+      "bytes": 15514,
+      "sha256": "55b6c98e9311a9167f76022a8df62e01a4ac1b8fc37748f25d4a004314158d6c"
+    },
+    {
+      "path": "fields/FLD-EN-08.md",
+      "bytes": 13273,
+      "sha256": "f63f50412e6e9ca27ac89ae016a896ac6b241567a75549fcbf22ca128b06b47c"
+    },
+    {
+      "path": "fields/FLD-EN-09.md",
+      "bytes": 13125,
+      "sha256": "5a88e3708a56f51b7b69398c3d98cc63536c514a05b8425b7808674758a9a12c"
+    },
+    {
+      "path": "fields/FLD-MA-01.md",
+      "bytes": 20931,
+      "sha256": "1c81d82e0de25686485fcc39c589019c3533aa68c5e473ab0a6023be65a4071c"
+    },
+    {
+      "path": "fields/FLD-MA-02.md",
+      "bytes": 12612,
+      "sha256": "a780a87110f75ad7477fae4e9eebed36db90b800b8db8694f66c22ae16892903"
+    },
+    {
+      "path": "fields/FLD-MA-03.md",
+      "bytes": 13411,
+      "sha256": "fc849fdf084b28afd13dc2f84f0c2589e35f3b63c54fee2882c79ae495f5a34b"
+    },
+    {
+      "path": "fields/FLD-MA-04.md",
+      "bytes": 13202,
+      "sha256": "7775c368b0e8bbb76090e0fc37602f3abcb0e08bd43f22e1cc8d66503f73fcf4"
+    },
+    {
+      "path": "fields/FLD-MA-05.md",
+      "bytes": 16563,
+      "sha256": "60f4b270f9ec61014db9b06ac56ac3f7b5f2abc51f2515fc24a490505982cf80"
+    },
+    {
+      "path": "fields/FLD-MA-06.md",
+      "bytes": 19244,
+      "sha256": "f052afd22620ab19d482e3c90355695bb17b48b314a469c8a09131c9a31cfddd"
+    },
+    {
+      "path": "fields/FLD-MA-07.md",
+      "bytes": 22111,
+      "sha256": "5128e22ddc47e6069391eef0e54a73e15da2ab0e8e1886664338fb20c8835970"
+    },
+    {
+      "path": "fields/FLD-MA-08.md",
+      "bytes": 16971,
+      "sha256": "c6a3636075cbc41889ce8efbd915e3808252ef068fae98ea82d3691cfeaa7153"
+    },
+    {
+      "path": "fields/FLD-PI-01.md",
+      "bytes": 18797,
+      "sha256": "c297c51af79ddd43c36d2e1a5c06f72e6086abad7a2a2e66dc407e780099c615"
+    },
+    {
+      "path": "fields/FLD-PI-02.md",
+      "bytes": 16584,
+      "sha256": "564f369b4267c26d15a178e27e1a8489c25c01d9a9bc08a699e0f5e32b1f9afe"
+    },
+    {
+      "path": "fields/FLD-PI-03.md",
+      "bytes": 21257,
+      "sha256": "b6a1b47df579f815dbb34216a85147e934a20761efc90d20428b18a4a6c5cce8"
+    },
+    {
+      "path": "fields/FLD-PI-04.md",
+      "bytes": 19546,
+      "sha256": "f2042f60ab9eba9464918960efb8701469237379e600960a6f82cfbd8e165891"
+    },
+    {
+      "path": "fields/FLD-PI-05.md",
+      "bytes": 18960,
+      "sha256": "086533b7cc4d288226b9479eed400a56021dc54438eb8e7cbe210c02894b76f3"
+    },
+    {
+      "path": "fields/FLD-PI-06.md",
+      "bytes": 18754,
+      "sha256": "d9abb6a9cbc41995e7dcb94114eeb82d7f056abfe137610d392706d5f014c628"
+    },
+    {
+      "path": "fields/FLD-PI-07.md",
+      "bytes": 20192,
+      "sha256": "2951a939017dd68080500629c163e93ad1d808ebc591a8a154a5119b3a7e081a"
+    },
+    {
+      "path": "fields/FLD-PI-08.md",
+      "bytes": 25005,
+      "sha256": "015fbecd21c2044bc8dce714b09d811f75038f906b8dd0c2edc3b1c203761633"
+    },
+    {
+      "path": "fields/FLD-PS-01.md",
+      "bytes": 18750,
+      "sha256": "4b4b150f883f1de650fe6c27bee7702e206e03f3440f8c49ce8f23adbbddf598"
+    },
+    {
+      "path": "fields/FLD-PS-02.md",
+      "bytes": 17543,
+      "sha256": "7de3fa2309a36257ccc2a2c9f82299a32dd8be769cb0ea98aee2a0fcd897d9ac"
+    },
+    {
+      "path": "fields/FLD-PS-03.md",
+      "bytes": 16695,
+      "sha256": "8f2c071be2a48c581c2183dcc8ba2ad6e960010b8fbfdab29363bfec06ce6d15"
+    },
+    {
+      "path": "fields/FLD-PS-04.md",
+      "bytes": 15453,
+      "sha256": "f787d25ea5062f3936a5c41265787c93f8f1ce42ad10dc6d035e8f76ae3a5885"
+    },
+    {
+      "path": "fields/FLD-PS-05.md",
+      "bytes": 16661,
+      "sha256": "dafc40a91f54dc3a154a373e61290e02c31caada1ef3512eb9a062f1040cf6ec"
+    },
+    {
+      "path": "fields/FLD-PS-06.md",
+      "bytes": 17461,
+      "sha256": "5c83c7133b0a4db6fdf9ae2a572521ebc2971f4e1899589716d0c5536cf4a422"
+    },
+    {
+      "path": "fields/FLD-PS-07.md",
+      "bytes": 18544,
+      "sha256": "699e9d3a1176ac7e9779264419758c9efdbd89cf518b375096f0fa5de0ef9703"
+    },
+    {
+      "path": "fields/FLD-RE-01.md",
+      "bytes": 16538,
+      "sha256": "31cf6a552dec18d34fc92855c39365825613d5c7f0d746755673464677b4d361"
+    },
+    {
+      "path": "fields/FLD-RE-02.md",
+      "bytes": 17008,
+      "sha256": "fe4a46e1e99521a112029fd23b7dcbd33dcbf3c138e6078e7e000410041a05eb"
+    },
+    {
+      "path": "fields/FLD-RE-03.md",
+      "bytes": 14466,
+      "sha256": "ba87fc9f275162e81637b418e7b292946523d27995743024bdcee00e67977d6b"
+    },
+    {
+      "path": "fields/FLD-RE-04.md",
+      "bytes": 11597,
+      "sha256": "2d3c7d51ee86adac6c676442b9cc88f0d3513d5cf8910ad48f1b6681e24ab5df"
+    },
+    {
+      "path": "fields/FLD-RE-05.md",
+      "bytes": 12564,
+      "sha256": "dac07cff1aacb0de5a90165c7f9ddcdc8577ba1fbd213f2bf2b59fc5e19e0b37"
+    },
+    {
+      "path": "fields/FLD-RE-06.md",
+      "bytes": 11173,
+      "sha256": "8f7be48f36156faf70ead50777f6b830f7dec70e0c59a654e674b30fe14d2559"
+    },
+    {
+      "path": "fields/FLD-RE-07.md",
+      "bytes": 15663,
+      "sha256": "ddf6ba570143e33d66005ecea422b5a6e70710af6516fbded69478f0ac855b7f"
+    },
+    {
+      "path": "fields/FLD-SE-01.md",
+      "bytes": 13038,
+      "sha256": "6d7055805bdde995bf0b4fd560bef3bc97addebfe16f9cf3fc788da9ea3de2f9"
+    },
+    {
+      "path": "fields/FLD-SE-02.md",
+      "bytes": 13033,
+      "sha256": "b92b4b3b9117e6b15f31294f492c1d716ac2f355fd6ac0db761ecf6798ec0e4c"
+    },
+    {
+      "path": "fields/FLD-SE-03.md",
+      "bytes": 11094,
+      "sha256": "6c4ab046f0db059440405ce24e0c0e27a3b5ad758d9d79f7166f9bbad8fba91e"
+    },
+    {
+      "path": "fields/FLD-SE-04.md",
+      "bytes": 20004,
+      "sha256": "390c8a5e471fc1aae16e53daac2e921854c963c2682d74cb84b6425b2728d66d"
+    },
+    {
+      "path": "fields/FLD-SE-05.md",
+      "bytes": 16736,
+      "sha256": "c7708cff0ebf2881a8009bd5af46bc8176f48400525dfc249ba876024e665440"
+    },
+    {
+      "path": "fields/FLD-SE-06.md",
+      "bytes": 22050,
+      "sha256": "ac154927c33265d3df8a63ef8f984e6a24336bf1c3f55da76765e699322a0080"
+    },
+    {
+      "path": "fields/FLD-SE-07.md",
+      "bytes": 18774,
+      "sha256": "47002cf72d16c2c7fb0b88292b2bceb76a0ebe76274265ad9d5534aaedf21bf8"
+    },
+    {
+      "path": "fields/FLD-SE-08.md",
+      "bytes": 20459,
+      "sha256": "08d8fa6e7a845de695461f1626dd2e835ca447e197a373f1a2d3c94e20d07282"
+    },
+    {
+      "path": "fields/FLD-SE-09.md",
+      "bytes": 23121,
+      "sha256": "09fab94a37837031cb0b3f255973958a15ad9efa7e13a1b91734392be51c591d"
+    },
+    {
+      "path": "fields/FLD-TF-01.md",
+      "bytes": 17409,
+      "sha256": "6019cec7403650bb8a81d5238e3d62888ccc683614b9f53a1e5e571fdbe51f6f"
+    },
+    {
+      "path": "fields/FLD-TF-02.md",
+      "bytes": 15741,
+      "sha256": "cc12d643bde2076de0f488fb57bdc8ff6c44823b97af0a34a587e8fb612c96a5"
+    },
+    {
+      "path": "fields/FLD-TF-03.md",
+      "bytes": 17977,
+      "sha256": "fd74ed8e5ab6399c5d5850e89aec034c2f444cb06f99b879082d569964b9fad1"
+    },
+    {
+      "path": "fields/FLD-TF-04.md",
+      "bytes": 17282,
+      "sha256": "52fbc8072655d329f4a5558a107389927101dcefb9f582aba77de6f067d6781e"
+    },
+    {
+      "path": "fields/FLD-TF-05.md",
+      "bytes": 19835,
+      "sha256": "88cc8228fd19110c3439688bf5774dd44909088e1bb94fd69c823b55fdc8d120"
+    },
+    {
+      "path": "fields/FLD-TF-06.md",
+      "bytes": 14894,
+      "sha256": "ed53b53306363ce3fd0b4a615a1cf779378b4a40a9808f000d65da3a0e29a19a"
+    },
+    {
+      "path": "publications/publication_links.json",
+      "bytes": 54370,
+      "sha256": "b888b65237b42f2b511f0f477b6cea3ec1d31bdbe9d92c12a05daba496a6b06e"
+    },
+    {
+      "path": "publications/publications.json",
+      "bytes": 402689,
+      "sha256": "588ec57652242fb3d81e876e37ddfb1b14b3c7451e048ffca73c0f3170f69629"
+    },
+    {
+      "path": "registry/claims.jsonl",
+      "bytes": 490277,
+      "sha256": "5766b73ce7c9f15609cda9ac174476f49761ab21444a20ed6515860d23197988"
+    },
+    {
+      "path": "registry/claims_BI.jsonl",
+      "bytes": 77326,
+      "sha256": "30d7c65a30e12f8857789a4dd14ea547edd16d851e385b1f8a95a2cd983cac86"
+    },
+    {
+      "path": "registry/claims_EM.jsonl",
+      "bytes": 33495,
+      "sha256": "f9f902d1dc1323ad82e5519d076958b2ade680ffe9cd3e00a087f147ee7e3f8b"
+    },
+    {
+      "path": "registry/claims_EN.jsonl",
+      "bytes": 51148,
+      "sha256": "02b5387a7b335ef622f0c11c5cd312d6fe6f77a1bb5a64913b226a1f55945193"
+    },
+    {
+      "path": "registry/claims_MA.jsonl",
+      "bytes": 59755,
+      "sha256": "a64c487704a714ed1a726b7caae3138df3b7a287dc69a2fe45ae2f0bde6e54c9"
+    },
+    {
+      "path": "registry/claims_PI.jsonl",
+      "bytes": 72355,
+      "sha256": "4103797efb900e361952081498a0c8ebb37a5e32ebea3cb8c3c507f04b05f9d5"
+    },
+    {
+      "path": "registry/claims_PS.jsonl",
+      "bytes": 48604,
+      "sha256": "d546c3633444edc0b8d16bc5689af5f210c10860b22d852fc53e44131c2d83fa"
+    },
+    {
+      "path": "registry/claims_RE.jsonl",
+      "bytes": 47538,
+      "sha256": "2a97bf977f8fd844e719a7b05fb6cc99f283bf23c957fb28e31b6158245cd2d2"
+    },
+    {
+      "path": "registry/claims_SE.jsonl",
+      "bytes": 59840,
+      "sha256": "c2fc27da6285a9abc6de0d65de0147166faaa5fab15c22c9e8efb40c6ae5d814"
+    },
+    {
+      "path": "registry/claims_TF.jsonl",
+      "bytes": 40216,
+      "sha256": "55fa948fb138fef8781973cb8b478e269f51bc8ecb2949130f5df86aa5555d77"
+    },
+    {
+      "path": "registry/relations.jsonl",
+      "bytes": 107303,
+      "sha256": "8cf684bf892eac923127882003440e6f13378da30df633834e589f248dfac4e0"
+    },
+    {
+      "path": "registry/source_crosswalk.json",
+      "bytes": 12060,
+      "sha256": "4144da5c595fb3a3d2a7dc760fd8df3b1a881d7b893ec6ffca05ab11e050a59a"
+    },
+    {
+      "path": "registry/sources.json",
+      "bytes": 349624,
+      "sha256": "6192c94d5862b176889ef6d44b6dd507a643f24154a691660781aaa139d540c8"
+    },
+    {
+      "path": "registry/sources_BI.json",
+      "bytes": 43238,
+      "sha256": "794d35114d0c53d7a1393eee65515e62d1d8bbdb7fc91a237ab6d195fb279cf0"
+    },
+    {
+      "path": "registry/sources_EM.json",
+      "bytes": 26099,
+      "sha256": "9fd06c3a3035becbd7bd8bad940a7e1dea4629f406912f5d7cf500792417ef65"
+    },
+    {
+      "path": "registry/sources_EN.json",
+      "bytes": 38783,
+      "sha256": "db1ccbad91e448386456cb5ca3a1442abed32ded569f4f9ddf25d2b89d6e5d77"
+    },
+    {
+      "path": "registry/sources_MA.json",
+      "bytes": 36937,
+      "sha256": "96e8f2c6f5839901fa33ed6080885e306dca833de591c4fda8316fc6fce498a5"
+    },
+    {
+      "path": "registry/sources_PI.json",
+      "bytes": 57164,
+      "sha256": "9314b3c5db53d86d443f32b8113ee4cc6a56d08c408079f926018e4c95aed2ff"
+    },
+    {
+      "path": "registry/sources_PS.json",
+      "bytes": 38567,
+      "sha256": "9c4bf4d377171c8b88170e8e4b9629416efed1e7f5aaa7e292bdb30b51f9860e"
+    },
+    {
+      "path": "registry/sources_RE.json",
+      "bytes": 48313,
+      "sha256": "b77129a5a88698407918abd6b113f85afaa4a8187f0b2e0fee04558cdfc5a6ab"
+    },
+    {
+      "path": "registry/sources_SE.json",
+      "bytes": 38231,
+      "sha256": "d2b644de05bd9f82854db5f2391e83d24fd6cc996ef87aa42535c3f7ffbe78b8"
+    },
+    {
+      "path": "registry/sources_TF.json",
+      "bytes": 22316,
+      "sha256": "5cfc058ca2acd8d3868aac388c9b8a5e76e008eca88f76eb6a51dfafb3a83483"
+    },
+    {
+      "path": "taxonomy/domains.json",
+      "bytes": 1094,
+      "sha256": "463eda75bdb3516a8c50282d61fa39c35285792d1252ec920db0b1c193a48d2b"
+    },
+    {
+      "path": "taxonomy/fields.json",
+      "bytes": 54543,
+      "sha256": "919a7c3306a654acbf2d910e52ed09ca13a1dac471f18cedfc4e3bbb7669c475"
+    },
+    {
+      "path": "taxonomy/questions.json",
+      "bytes": 125363,
+      "sha256": "382ff8a2b458c766100d96909a37f0bfb5b786263601a1cfc73e0f353df40264"
+    },
+    {
+      "path": "taxonomy/topics.json",
+      "bytes": 116461,
+      "sha256": "1f5991cfddfb1a4856e42eda0f16730278fdbf0be2226ee372882f098cda5aaa"
+    },
+    {
+      "path": "taxonomy/topics_BI.json",
+      "bytes": 34867,
+      "sha256": "2baf5eef7a41f3021777949a9c9ce44a65ca15325e4325c37e4f322b5a038202"
+    },
+    {
+      "path": "taxonomy/topics_EM.json",
+      "bytes": 18600,
+      "sha256": "dce458ca156ecd222b8a73e8d5a1a263645576dfb7f6ee45b9714a95ed29ab9e"
+    },
+    {
+      "path": "taxonomy/topics_EN.json",
+      "bytes": 23901,
+      "sha256": "c984430eed04ce6d61167e8152fd89a7464ad5720ae131d6dab6494351a6ea08"
+    },
+    {
+      "path": "taxonomy/topics_MA.json",
+      "bytes": 34973,
+      "sha256": "f5895613b83dca909069bd959e5540ea0f3dc0703ada6674715f7fc095a49a34"
+    },
+    {
+      "path": "taxonomy/topics_PI.json",
+      "bytes": 32040,
+      "sha256": "e30b41aaef3a2ebcdacd6126d485540473624ef86f20bf8bef220f031a7a43e3"
+    },
+    {
+      "path": "taxonomy/topics_PS.json",
+      "bytes": 19364,
+      "sha256": "754d6a396bfa93d8952d0f7257dd2b39326592ec9b1bc0da7653383a9d5aa084"
+    },
+    {
+      "path": "taxonomy/topics_RE.json",
+      "bytes": 15259,
+      "sha256": "756e3dc23d473b8d1b917cc8280c0b6c71a6569d5f381ef6046bfd7e5985ac41"
+    },
+    {
+      "path": "taxonomy/topics_SE.json",
+      "bytes": 26881,
+      "sha256": "c526360ff93400b7fc97a6b8d6b465409b1e299382fc72a205c1515c15c6f1d0"
+    },
+    {
+      "path": "taxonomy/topics_TF.json",
+      "bytes": 16525,
+      "sha256": "c49cfd143213470d4ac2807be3471f0b154cffa131593c6aca6fb53245598da5"
+    },
+    {
+      "path": "taxonomy/version.json",
+      "bytes": 510,
+      "sha256": "a357e982834f470ba45e0f747c252300149b8184edba697b3fc0ed0c5e5d8a25"
+    },
+    {
+      "path": "trends/trend_register.json",
+      "bytes": 517,
+      "sha256": "673be15480abb4fccc8f6b11933ba29472f705c18169f636cd7afe1b4209611e"
+    },
+    {
+      "path": "trends/trend_signals.json",
+      "bytes": 16747,
+      "sha256": "6b5dbf17b1ac2f6c19146204931432dba4b2566e3e7b72817a215d63f8f7cd85"
+    }
+  ],
+  "file_count": 130,
+  "validation": {
+    "generated_utc": "2026-12-12T18:18:35.358145+00:00",
+    "structural": {
+      "status": "PASS",
+      "checks": [
+        {
+          "check": "baseline_checksums",
+          "status": "PASS",
+          "detail": "90/90"
+        },
+        {
+          "check": "json_parse",
+          "status": "PASS",
+          "detail": "49 files"
+        },
+        {
+          "check": "jsonl_parse",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "unique_ids_fields",
+          "status": "PASS",
+          "detail": "67/67"
+        },
+        {
+          "check": "unique_ids_sources",
+          "status": "PASS",
+          "detail": "516/516"
+        },
+        {
+          "check": "unique_ids_claims",
+          "status": "PASS",
+          "detail": "1000/1000"
+        },
+        {
+          "check": "unique_ids_faculty",
+          "status": "PASS",
+          "detail": "101/101"
+        },
+        {
+          "check": "unique_ids_publications",
+          "status": "PASS",
+          "detail": "219/219"
+        },
+        {
+          "check": "unique_ids_trends",
+          "status": "PASS",
+          "detail": "22/22"
+        },
+        {
+          "check": "claim_targets",
+          "status": "PASS",
+          "detail": "[]"
+        },
+        {
+          "check": "claim_sources",
+          "status": "PASS",
+          "detail": "[]"
+        },
+        {
+          "check": "source_fields",
+          "status": "PASS",
+          "detail": "[]"
+        },
+        {
+          "check": "faculty_field_links",
+          "status": "PASS",
+          "detail": "[]"
+        },
+        {
+          "check": "publication_links",
+          "status": "PASS",
+          "detail": "[]"
+        },
+        {
+          "check": "trend_sources",
+          "status": "PASS",
+          "detail": "[]"
+        },
+        {
+          "check": "trend_fields",
+          "status": "PASS",
+          "detail": "[]"
+        },
+        {
+          "check": "relations",
+          "status": "PASS",
+          "detail": "0 dangling"
+        },
+        {
+          "check": "field_doc_count",
+          "status": "PASS",
+          "detail": "67"
+        },
+        {
+          "check": "field_frontmatter",
+          "status": "PASS",
+          "detail": "[]"
+        },
+        {
+          "check": "EN06_equation",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "MA02_repair",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "PS03_repair",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "SRC_RE0023_doi",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "SRC_EN0052_year",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "TRD0009_sources",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "PUB0113_link",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "authorship_coverage",
+          "status": "PASS",
+          "detail": "219/219"
+        },
+        {
+          "check": "authors_restored",
+          "status": "PASS",
+          "detail": "184"
+        },
+        {
+          "check": "history_nonempty",
+          "status": "PASS",
+          "detail": "86 entries"
+        },
+        {
+          "check": "claim_count",
+          "status": "PASS",
+          "detail": "1000"
+        },
+        {
+          "check": "claim_source_links",
+          "status": "PASS",
+          "detail": "1301"
+        },
+        {
+          "check": "source_count",
+          "status": "PASS",
+          "detail": "516"
+        },
+        {
+          "check": "deliverable_01_CORRECTION_ADJUDICATION.csv",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "deliverable_02_PUBLICATION_AUTHORSHIP_AUDIT.csv",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "deliverable_03_PRIMARY_MAPPING_REASSESSMENT.csv",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "deliverable_04_BIBLIOGRAPHIC_CORRECTION_REPORT.md",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "deliverable_05_CLAIM_SOURCE_RECONCILIATION.md",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "deliverable_06_DEPENDENCY_IMPACT_REPORT.md",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "deliverable_07_CORRECTION_HISTORY.jsonl",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "deliverable_08_UNRESOLVED_AND_DEFERRED_ISSUES.md",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "deliverable_09_CONTENT_RELEASE_MANIFEST.json",
+          "status": "PASS",
+          "detail": ""
+        },
+        {
+          "check": "deliverable_10_CORRECTION_INTEGRATION_FINAL_REPORT.md",
+          "status": "PASS",
+          "detail": ""
+        }
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    "scientific": {
+      "status": "PASS_WITH_QUALIFICATIONS",
+      "note": "All accepted corrections have evidence; 37 authorship records and 7 mappings remain unresolved by design; structural zero-errors does not imply all uncertainty resolved."
+    }
+  },
+  "reproducible_from": "PHASE3-FREEZE-2026-12-12 + accepted corrections in 07_CORRECTION_HISTORY.jsonl",
+  "website": "not modified",
+  "parent_project": "not modified"
+}

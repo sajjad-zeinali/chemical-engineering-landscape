@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/Badge.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import Limitations from '../../components/Limitations.astro';
+import Related from '../../components/Related.astro';
+import claims from '../../data/claims.json';
+import sources from '../../data/sources.json';
+import fields from '../../data/fields.json';
+import topics from '../../data/topics.json';
+import audit from '../../data/audit_semantics.json';
+import meta from '../../data/meta.json';
+
+export function getStaticPaths() {
+  return (claims as any[]).map((c) => ({ params: { id: c.id }, props: { claim: c } }));
+}
+const { claim } = Astro.props as { claim: any };
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const status: string = ((audit as any).claim_audit_status || {})[claim.id] || '';
+const depth: string = (((audit as any).claim_audit_status_raw || {})[claim.id] || {}).verification_depth || '';
+const claimInfo: Record<string, { label: string; hint: string }> = {
+  VERIFIED_WITH_QUALIFICATIONS: { label: 'Verified with qualifications', hint: 'Supported, but with stated qualifications; not presented as fully verified.' },
+  PARTIALLY_SUPPORTED: { label: 'Partially supported', hint: 'Evidence is partial or weak; the claim is not fully verified.' },
+  UNVERIFIABLE: { label: 'Unverifiable', hint: 'Evidence could not be verified.' },
+  UNSUPPORTED: { label: 'Unsupported', hint: 'The available sources did not support this finding; it is retained with its status.' },
+  NOT_APPLICABLE: { label: 'Not applicable (gap record)', hint: 'This record documents missing evidence rather than a scientific finding.' },
+  CONTRADICTED: { label: 'Contradicted', hint: 'A documented contradiction applies.' },
+};
+const info = claimInfo[status];
+const claimTypeNotes: Record<string, string> = {
+  VERIFIED_FACT: 'a registry self-description, not an audit outcome; the evidence status below is the assessment',
+  QUANTITATIVE_EXTRACTED: 'a numerical value extracted from a cited source; check the evidence status before using the number',
+  INTERPRETATION: 'an interpretation recorded in the collection, not a directly measured fact',
+  UNCERTAIN: 'an explicitly uncertain statement, not an established finding',
+  ASSUMPTION: 'an assumption recorded in the source, not a verified result',
+  DERIVED: 'a derived statement in the release, not an independent measurement',
+};
+const sourceRows = (claim.source_ids || []).map((id: string) => (sources as any[]).find(s => s.id === id)).filter(Boolean);
+const target = claim.target_id as string;
+const field = (fields as any[]).find(f => f.id === target || (target.startsWith('SUB-') && f.id === target.split('-').slice(1,3).join('-')));
+const topic = (topics as any[]).find(t => t.id === target);
+const targetHref = target.startsWith('FLD-') ? 'fields/' + target + '/'
+  : target.startsWith('SUB-') ? 'subfields/' + target + '/'
+  : target.startsWith('TOP-') ? 'topics/' + target + '/' : '';
+const limitations = [
+  'This page separates the scientific statement from its evidence assessment. The status below is carried verbatim from the release audit overlay; it is not a new judgement.',
+  sourceRows.length ? `The ${sourceRows.length} source(s) shown are the identifiers recorded directly on this claim. No source has been added by keyword or field similarity.` : 'This claim has no source anchor in the release. It is retained as an evidence-gap record; no source has been invented.',
+  'Claim type and confidence describe the registry record; they do not replace the audit status or imply unconditional verification.',
+];
+---
+<BaseLayout title={`${String(claim.statement).slice(0, 80)} — Scientific claim`} description={claim.statement} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Claims',href:'evidence/#claims'},{label:claim.id}]}>
+  <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+    <span class="mono muted">{claim.id}</span>
+    <Badge kind={claim.claim_type} text={claim.claim_type} />
+    {status ? <StatusBadge group="claim" code={status} /> : <Badge text="NO OVERLAY STATUS" />}
+    <span class="small muted">Confidence: {claim.confidence || 'not recorded'}</span>
+  </div>
+  <p class="small status-note">Claim type: <strong>{claim.claim_type}</strong> — {claimTypeNotes[claim.claim_type] || 'a category recorded in the source registry'}. This label is separate from the evidence assessment below.</p>
+
+  <section class="panel">
+    <h1 class="claim-statement">{claim.statement}</h1>
+    <p class="small muted">Registered target: {targetHref ? <a href={base + targetHref}>{target}</a> : <span class="mono">{target}</span>}{field ? ` — ${field.name}` : ''}{topic ? ` — ${topic.name}` : ''}</p>
+    <p class="small muted">Recorded locator: {claim.locator || 'not recorded'}</p>
+  </section>
+
+  <h2>Evidence assessment</h2>
+  <section class="panel info">
+    <p class="status-line">
+      <strong>Evidence status:</strong>
+      {status ? <StatusBadge group="claim" code={status} /> : <Badge text="NO OVERLAY STATUS" />}
+    </p>
+    {info ? <p class="status-note">{info.label} — {info.hint}</p>
+      : <p class="status-note">No audit overlay status is recorded for this claim in release {meta.release_id}.</p>}
+    <p class="small muted">Code <span class="mono">{status || 'NO_OVERLAY_STATUS'}</span> is preserved verbatim. Qualified, partial, unverifiable and unsupported statuses are never shown as fully verified.</p>
+    {depth && <p class="small muted">Verification depth: <span class="mono">{depth}</span>{depth === 'REGISTRY_METADATA_ONLY' ? ' — the registry metadata was checked; the source full text was not independently re-read for this assessment.' : '.'}</p>}
+  </section>
+
+  <Limitations items={limitations} />
+
+  {claim.notes && <section class="panel"><h2>Recorded note</h2><p class="small">{claim.notes}</p></section>}
+
+  <h2>Supporting sources</h2>
+  {sourceRows.length ? (
+    <table>
+      <thead><tr><th scope="col">Source</th><th scope="col">Title</th><th scope="col">Tier / year</th><th scope="col">DOI status</th><th scope="col">Verification</th></tr></thead>
+      <tbody>{sourceRows.map((s: any) => <tr>
+        <td class="mono"><a href={base + 'sources/' + s.id + '/'}>{s.id}</a></td>
+        <td class="small">{s.title}</td>
+        <td class="small">{s.tier} · {s.year ?? 'n.d.'}</td>
+        <td><StatusBadge group="doi" code={s.doi_status || 'DOI_NOT_AVAILABLE'} /></td>
+        <td class="small muted">{s.verification_status || 'not recorded'}{s.locator ? ` · ${s.locator}` : ''}</td>
+      </tr>)}</tbody>
+    </table>
+  ) : <p class="muted">No source is registered for this claim. This is an evidence-gap record, not a sourced finding.</p>}
+
+  <Related title="Continue exploring" items={[
+    ...(targetHref ? [{ label: 'Open ' + target, href: targetHref, note: 'canonical context record' }] : []),
+    { label: 'Inspect this claim in the Evidence Explorer', href: 'evidence/?q=' + encodeURIComponent(claim.id) + '&entity=claims', note: 'with the surrounding evidence table' },
+  ]} />
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>. Statement, status and source identifiers are unchanged from the authoritative release.</p>
+</BaseLayout>

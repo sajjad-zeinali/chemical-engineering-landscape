@@ -1,0 +1,109 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/Badge.astro';
+import domains from '../../data/domains.json';
+import fields from '../../data/fields.json';
+import statuses from '../../data/field_status.json';
+import topics from '../../data/topics.json';
+import trends from '../../data/trends.json';
+import links from '../../data/links.json';
+import relations from '../../data/relations.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+function domainSummary(id: string) {
+  const ids = (fields as any[]).filter(f => f.domain_id === id).map(f => f.id);
+  const set = new Set(ids);
+  const subs = (fields as any[]).filter(f => f.domain_id === id).reduce((n, f) => n + (f.indicative_subfields || []).length, 0);
+  const tops = (topics as any[]).filter(t => set.has(t.field_id)).length;
+  const meths = new Set((relations as any[]).filter(r => set.has(r.from_id) && r.to_id.startsWith('MTH-')).map(r => r.to_id)).size;
+  const people = new Set((links as any[]).filter(l => set.has(l.field_id)).map(l => l.faculty_id)).size;
+  const trs = (trends as any[]).filter(t => t.domain_id === id).length;
+  return `${ids.length} fields · ${subs} subfields · ${tops} topics · ${meths} methods · ${people} mapped researchers · ${trs} trend signals`;
+}
+---
+<BaseLayout title="Fields" crumbs={[{label:'Fields'}]} description="Browse nine domains, 67 chemical engineering fields and their indicative subfields.">
+  <h1>Research fields</h1>
+  <p class="lede">Nine domains, 67 fields and 301 indicative subfields. Field identifiers are stable at version 1.0. COMPLETE and PARTIAL describe how well a field is documented here, not its scientific importance.</p>
+
+  <nav class="panel domain-index" aria-label="Research domains">
+    <h2>Jump to a domain</h2>
+    <ul class="clean domain-index-list">
+      {domains.map((d: any) => <li><a href={'#' + d.id}>{d.name}</a> <span class="small muted">({d.id})</span></li>)}
+    </ul>
+  </nav>
+
+  <div data-filterbar>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search fields and subfields…" aria-label="Search fields" />
+      <select id="domain" aria-label="Filter by domain">
+        <option value="">All domains</option>
+        {domains.map((d: any) => <option value={d.id}>{d.id} — {d.name}</option>)}
+      </select>
+      <select id="status" aria-label="Filter by status">
+        <option value="">All statuses</option><option value="COMPLETE">COMPLETE</option><option value="PARTIAL">PARTIAL</option>
+      </select>
+      <button type="button" data-filter-reset>Reset filters</button>
+      <span class="small muted" id="count"></span>
+    </div>
+    <div class="filter-status" data-filter-status aria-live="polite"></div>
+  </div>
+
+  {domains.map((d: any) => (
+    <section id={d.id} class="domain-section">
+      <h2>{d.id} — {d.name}</h2>
+      <p class="small muted">Coverage in this collection: {domainSummary(d.id)}. These counts describe the documented collection, not the size or importance of the domain.</p>
+      <div class="grid cols-2">
+        {fields.filter((f: any) => f.domain_id === d.id).map((f: any) => (
+          <a class="card field-item" data-domain={d.id} data-status={statuses[f.id]}
+             data-text={(f.name + ' ' + f.scope_design + ' ' + (f.indicative_subfields || []).map((s: any) => s.name).join(' ')).toLowerCase()}
+             href={base + 'fields/' + f.id + '/'} style="text-decoration:none;color:inherit">
+            <div><span class="mono small muted">{f.id}</span> <Badge kind={statuses[f.id]} text={statuses[f.id]} /></div>
+            <h3>{f.name}</h3>
+            <p>{f.scope_design}</p>
+            <div class="small muted">{(f.indicative_subfields || []).length} subfields</div>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <script>
+    const q = document.getElementById('q') as HTMLInputElement;
+    const domain = document.getElementById('domain') as HTMLSelectElement;
+    const status = document.getElementById('status') as HTMLSelectElement;
+    const count = document.getElementById('count')!;
+    const items = Array.from(document.querySelectorAll<HTMLElement>('.field-item'));
+    const sections = Array.from(document.querySelectorAll<HTMLElement>('.domain-section'));
+    function apply() {
+      const term = q.value.trim().toLowerCase();
+      let shown = 0;
+      for (const el of items) {
+        const ok = (!term || (el.dataset.text || '').includes(term)) &&
+                   (!domain.value || el.dataset.domain === domain.value) &&
+                   (!status.value || el.dataset.status === status.value);
+        el.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      }
+      for (const s of sections) {
+        const visible = Array.from(s.querySelectorAll<HTMLElement>('.field-item')).some(e => e.style.display !== 'none');
+        s.style.display = visible ? '' : 'none';
+      }
+      count.textContent = `${shown} field${shown === 1 ? '' : 's'} shown`;
+    }
+    function syncUrl() {
+      const url = new URL(location.href);
+      for (const [k,v] of [['q',q.value.trim()],['domain',domain.value],['status',status.value]]) {
+        if (v) url.searchParams.set(k,v); else url.searchParams.delete(k);
+      }
+      history.replaceState(null, '', url);
+    }
+    function restore() {
+      const p = new URLSearchParams(location.search);
+      q.value = p.get('q') || ''; domain.value = p.get('domain') || ''; status.value = p.get('status') || ''; apply();
+    }
+    q.addEventListener('input', () => { apply(); syncUrl(); });
+    domain.addEventListener('change', () => { apply(); syncUrl(); });
+    status.addEventListener('change', () => { apply(); syncUrl(); });
+    window.addEventListener('popstate', restore);
+    restore();
+  </script>
+</BaseLayout>

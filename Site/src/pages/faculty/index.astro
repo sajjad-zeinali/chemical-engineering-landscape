@@ -1,0 +1,84 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/Badge.astro';
+import faculty from '../../data/faculty.json';
+import fields from '../../data/fields.json';
+import meta from '../../data/meta.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const fieldMap: Record<string,string> = Object.fromEntries((fields as any[]).map(f => [f.id, f.name]));
+const universities = Array.from(new Set((faculty as any[]).map(f => f.university))).sort();
+---
+<BaseLayout title="Researchers" crumbs={[{label:'Researchers'}]} description="Find researchers at UT, SUT and AUT and see how their work relates to chemical engineering fields.">
+  <h1>Researchers</h1>
+  <p class="lede">Browse 101 researchers at three Iranian universities (UT, SUT and AUT) and the fields their work is connected to. Connections are drawn from publications, declared research areas and supporting sources. Each tier reflects the strength of that evidence, not research quality. Coverage is limited to these three universities, so an empty result here does not mean nobody works in that area.</p>
+  <p class="small muted">Research mappings are based on the cited sources and available public information. They do not imply endorsement, collaboration, supervision, or approval by the listed researchers or their institutions.</p>
+
+  <div data-filterbar>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search name, department or field…" aria-label="Search researchers" />
+      <select id="uni" aria-label="Filter by university"><option value="">All universities</option>{universities.map(u => <option value={u}>{u}</option>)}</select>
+      <select id="tier" aria-label="Filter by mapping tier"><option value="">Any mapping</option><option value="PRIMARY">PRIMARY</option><option value="SECONDARY">SECONDARY</option><option value="OCCASIONAL">OCCASIONAL</option></select>
+      <select id="field" aria-label="Filter by field"><option value="">All fields</option>{(fields as any[]).map(f => <option value={f.id}>{f.id} — {f.name}</option>)}</select>
+      <button type="button" data-filter-reset>Reset filters</button>
+      <span class="small muted" id="count"></span>
+    </div>
+    <div class="filter-status" data-filter-status aria-live="polite"></div>
+  </div>
+
+  <div class="grid cols-3" id="people">
+    {(faculty as any[]).map(p => {
+      const fieldIds = Array.from(new Set([...p.primary_fields, ...p.secondary_fields, ...p.occasional_fields].map((a:any) => a.field_id)));
+      const fieldNames = fieldIds.map((id: string) => fieldMap[id] || id);
+      const anyPrimary = p.primary_fields.length > 0;
+      const anySecondary = p.secondary_fields.length > 0;
+      return <a class="card person" href={base + 'faculty/' + p.id + '/'} style="text-decoration:none;color:inherit"
+        data-text={(p.name + ' ' + p.department + ' ' + p.id + ' ' + fieldIds.join(' ') + ' ' + fieldNames.join(' ')).toLowerCase()}
+        data-uni={p.university} data-primary={anyPrimary} data-secondary={anySecondary}
+        data-fields={fieldIds.join(',')}>
+        <div><span class="mono small muted">{p.id}</span> <Badge kind={p.university} text={p.university} /></div>
+        <h2>{p.name}</h2>
+        <p>{p.rank} · {p.department}</p>
+        <div class="small muted">{p.primary_fields.length} primary · {p.secondary_fields.length} secondary · {p.occasional_fields.length} occasional</div>
+        <div class="small muted">{fieldNames.slice(0, 3).join(' · ')}{fieldNames.length > 3 ? ` · +${fieldNames.length - 3} more` : ''}</div>
+        {p.coverage_status === 'NO_PUBLICATION_RECORD' && <Badge kind="partial" text="NO_PUBLICATION_RECORD" />}
+      </a>;
+    })}
+  </div>
+
+  <script>
+    const q = document.getElementById('q') as HTMLInputElement;
+    const uni = document.getElementById('uni') as HTMLSelectElement;
+    const tier = document.getElementById('tier') as HTMLSelectElement;
+    const field = document.getElementById('field') as HTMLSelectElement;
+    const count = document.getElementById('count')!;
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('.person'));
+    function apply() {
+      const term = q.value.trim().toLowerCase();
+      let shown = 0;
+      for (const c of cards) {
+        const ok = (!term || (c.dataset.text || '').includes(term)) &&
+          (!uni.value || c.dataset.uni === uni.value) &&
+          (!field.value || (c.dataset.fields || '').split(',').includes(field.value)) &&
+          (!tier.value || (tier.value === 'PRIMARY' ? c.dataset.primary === 'true' : tier.value === 'SECONDARY' ? c.dataset.secondary === 'true' : (c.dataset.primary !== 'true' && c.dataset.secondary !== 'true')));
+        c.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      }
+      count.textContent = `${shown} professor${shown === 1 ? '' : 's'} shown`;
+    }
+    function syncUrl() {
+      const url = new URL(location.href);
+      for (const [k,v] of [['q',q.value.trim()],['uni',uni.value],['tier',tier.value],['field',field.value]]) {
+        if (v) url.searchParams.set(k,v); else url.searchParams.delete(k);
+      }
+      history.replaceState(null, '', url);
+    }
+    function restore() {
+      const p = new URLSearchParams(location.search);
+      q.value = p.get('q') || ''; uni.value = p.get('uni') || ''; tier.value = p.get('tier') || ''; field.value = p.get('field') || ''; apply();
+    }
+    [q,uni,tier,field].forEach(el => el.addEventListener(el === q ? 'input' : 'change', () => { apply(); syncUrl(); }));
+    window.addEventListener('popstate', restore);
+    restore();
+  </script>
+  <p class="small muted mt">Data release <span class="mono">{meta.release_id}</span> · {meta.counts.faculty_field_links} researcher–field connections with stated evidence tiers.</p>
+</BaseLayout>

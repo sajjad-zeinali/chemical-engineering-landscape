@@ -1,0 +1,3040 @@
+[
+  {
+    "faculty_id": "UT-014",
+    "core_areas_source": "Catalysis and hydrocracking; Adsorption and gas purification; DFT modelling; Surrogate optimisation",
+    "method_tags_source": "Catalyst testing; Chemical vapour deposition; Adsorption isotherms; DFT and VSA simulation",
+    "application_tags_source": "Diesel-range fuels; CO2/SO2 capture; Hydrogen production; Fuel desulfurisation",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-14",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "T8-15"
+    ],
+    "new_source_ids": [
+      "PP-SRC-105",
+      "PP-SRC-106"
+    ],
+    "evidence_limitations": "Pilot-verified metrics; DOIs partly unverified; no industrial or capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-014_Fatemi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-014_Fatemi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [
+      "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\pilot\\UT-014_Fatemi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\pilot\\UT-014_Fatemi_profile.pdf"
+    ],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir -."
+  },
+  {
+    "faculty_id": "SUT-003",
+    "core_areas_source": "Polymer/composite engineering; smart hydrogels; piezoionic sensing; coatings; MOFs",
+    "method_tags_source": "Hydrogel synthesis; RTM/curing simulation; rheology; CNC/liquid-metal hybrids; MD",
+    "application_tags_source": "Wearable sensors; self-powered panels; self-healing coatings; drug delivery; photocurable polymers",
+    "recent_publication_ids": [
+      "Mater Today Commun 2026; Mater Today Nano 2026; J Mater Design 2026"
+    ],
+    "representative_publication_ids": [
+      "PUB-0082 (ACS Nano 2024); PUB-0083 (J Mater Chem A 2024)"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-06",
+      "U-SUT-07",
+      "U-SUT-08",
+      "T4-02/03/04/12",
+      "F-04",
+      "F-06",
+      "T8-01/02; PUB-0082/0083/0084"
+    ],
+    "new_source_ids": [
+      "PP-SRC-002",
+      "PP-SRC-005",
+      "PP-SRC-013",
+      "PP-SRC-015 (pilot)"
+    ],
+    "evidence_limitations": "3 recent DOIs unverified (429); legacy PCRG pages inaccessible; no scimet metric used.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-003_Shojaei_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-003_Shojaei_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [
+      "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\pilot\\SUT-003_Shojaei_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\pilot\\SUT-003_Shojaei_profile.pdf"
+    ],
+    "scholar_identity_status": "Verified — Sharif affiliation (verified sharif.edu email) and distinctive ACS Nano 2024 hydrogel paper; no URL existed in the database"
+  },
+  {
+    "faculty_id": "AUT-024",
+    "core_areas_source": "Process systems engineering; Dynamic optimization; Model predictive control; Carbon and water networks",
+    "method_tags_source": "Robust optimization; Dynamic simulation; Model predictive control; Neural-network modelling",
+    "application_tags_source": "Pharmaceutical manufacturing; Carbon reuse networks; Crystallization; Pipeline simulation",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "U-AUT-04",
+      "T4-01",
+      "I-43",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-209",
+      "PP-SRC-210"
+    ],
+    "evidence_limitations": "CV second access 403; one conference paper retained and labelled; no industrial contract.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-024_Sahlodin_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-024_Sahlodin_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [
+      "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\pilot\\AUT-024_Sahlodin_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\pilot\\AUT-024_Sahlodin_profile.pdf"
+    ],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at imperial.ac.uk. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
+  },
+  {
+    "faculty_id": "SUT-001",
+    "core_areas_source": "Biomedical engineering; tissue engineering; drug delivery; mathematical modelling",
+    "method_tags_source": "Hydrogel/scaffold fabrication; 3D bioprinting; release modelling; diffusion analysis",
+    "application_tags_source": "Cartilage repair; disc regeneration; ocular delivery; injectable biomaterials",
+    "recent_publication_ids": [
+      "Scholar 2026 × 3"
+    ],
+    "representative_publication_ids": [
+      "Ann Biomed Eng 2020; Math Biosci 2014"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-04",
+      "U-SUT-05",
+      "U-SUT-11; T4-05",
+      "F-03; T8-01 (all Unavailable)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-079",
+      "PP-SRC-080"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; Phase 2 could not confirm attributable 2021–2026 papers; recent DOIs not verified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-001_Abdekhodaie_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-001_Abdekhodaie_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Professor, Sharif University of Technology' and biomedical/drug-delivery publications match the Phase 2 declared areas"
+  },
+  {
+    "faculty_id": "SUT-002",
+    "core_areas_source": "Biotechnology; bioprocess simulation; enzymes; CFD; fluidization",
+    "method_tags_source": "Reactor simulation; CFD; RSM optimisation; enzyme immobilisation; COMSOL",
+    "application_tags_source": "Biogas; spinal-cord enzyme therapy; fuel cells; bioplastics; waste-to-energy",
+    "recent_publication_ids": [
+      "PUB-0080; PUB-0081; Scholar 2026 × 2"
+    ],
+    "representative_publication_ids": [
+      "Heliyon 2024; IJHM 2019"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-09",
+      "U-SUT-16; T4-05",
+      "F-03",
+      "F-08; PUB-0080",
+      "PUB-0081"
+    ],
+    "new_source_ids": [
+      "PP-SRC-081",
+      "PP-SRC-082"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; centre affiliation not confirmed personally.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-002_Askaripour_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-002_Askaripour_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Assistant Professor of Chemical Engineering, Sharif University of Technology' (verified sharif.edu email); publication overlap with Phase 2"
+  },
+  {
+    "faculty_id": "SUT-004",
+    "core_areas_source": "Process intensification; multiphase CFD–DEM; flow batteries; CO₂ capture",
+    "method_tags_source": "CFD–DEM; two-fluid modelling; battery current-distribution models; pressure-drop correlations",
+    "application_tags_source": "Zinc–bromine storage; reformer-stack CO₂ capture; impinging-jets contactors; fluidized beds",
+    "recent_publication_ids": [
+      "Scholar 2026 × 2; PUB-0086"
+    ],
+    "representative_publication_ids": [
+      "PUB-0085; I&EC Res 2023"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-10; T4-05",
+      "F-09",
+      "I-50; PUB-0085",
+      "PUB-0086"
+    ],
+    "new_source_ids": [
+      "PP-SRC-083",
+      "PP-SRC-084",
+      "PP-SRC-085"
+    ],
+    "evidence_limitations": "Recent DOIs not all verified; institutional SUPRI role not a personal contract.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-004_MolaeiDehkordi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-004_MolaeiDehkordi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Professor of Chemical Engineering, Sharif University of Technology' (verified sharif.edu email); distinctive impinging-jets/CFD papers"
+  },
+  {
+    "faculty_id": "SUT-005",
+    "core_areas_source": "Porous-media flow; EOR; microfluidics; MD; hydrogen storage",
+    "method_tags_source": "Core flooding; micromodels; IFT/wettability; MD; surrogate optimisation",
+    "application_tags_source": "Low-salinity flooding; asphaltene control; H₂ storage; carbonated-water injection",
+    "recent_publication_ids": [
+      "Scholar 2026 × 2; PUB-0087"
+    ],
+    "representative_publication_ids": [
+      "PUB-0088; IJHE 2024"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-12; T4-05",
+      "F-03",
+      "F-08",
+      "F-09; PUB-0087",
+      "PUB-0088"
+    ],
+    "new_source_ids": [
+      "PP-SRC-086",
+      "PP-SRC-087",
+      "PP-SRC-088"
+    ],
+    "evidence_limitations": "Some recent DOIs unverified; annual international continuity not documented as contract.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-005_Ayatollahi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-005_Ayatollahi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Professor, School of Chemical and Petroleum Engineering, Sharif University of Technology' (verified sharif.edu email); EOR/interfacial papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-006",
+    "core_areas_source": "Electrochemistry; surface/catalysis; hydrometallurgy; reservoir simulation",
+    "method_tags_source": "Leaching kinetics; catalyst synthesis; reactive-transport upscaling; kinetic fitting",
+    "application_tags_source": "Precious-metal recovery; spent catalysts; H₂S oxidation; carbonate reservoirs",
+    "recent_publication_ids": [
+      "J Hazard Mater 2019; IJCChE 2018; Hydrometallurgy 2012"
+    ],
+    "representative_publication_ids": [
+      "IJMP 2007; Hydrometallurgy 2009"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-18; T4-05",
+      "F-03",
+      "F-06",
+      "I-12",
+      "I-13; PUB-0089",
+      "PUB-0090"
+    ],
+    "new_source_ids": [
+      "PP-SRC-089"
+    ],
+    "evidence_limitations": "Scholar Not Verified; no attributable recent papers; Ziegler–Natta title conditionally shared with SUT-025.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-006_Baghalha_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-006_Baghalha_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — no attributable Google Scholar profile was identified in two targeted searches; no value estimated or substituted"
+  },
+  {
+    "faculty_id": "SUT-007",
+    "core_areas_source": "Reactive flow; acidizing; in-situ combustion; CO₂ solubility; reservoir management",
+    "method_tags_source": "Acid-flooding; reactive-transport simulation; thermodynamic modelling; image analysis",
+    "application_tags_source": "Wormhole prediction; well stimulation; EOR; drill-bit design; CO₂ storage",
+    "recent_publication_ids": [
+      "Scholar 2026 × 2; Fuel 2025"
+    ],
+    "representative_publication_ids": [
+      "SPE J 2017; Comput Geosci 2022"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03",
+      "F-08",
+      "F-09"
+    ],
+    "new_source_ids": [
+      "PP-SRC-090",
+      "PP-SRC-091"
+    ],
+    "evidence_limitations": "Recent DOIs not all verified; no personal patent attributed.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-007_Bazargan_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-007_Bazargan_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Faculty Member, Sharif University of Technology' (verified sharif.edu email); reactive-flow/acidizing papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-008",
+    "core_areas_source": "Dynamic optimisation; multi-agent systems; AI in energy networks; nonlinear control",
+    "method_tags_source": "Ontology-based agents; DRTO; neural networks; state estimation; dFBA",
+    "application_tags_source": "Energy-to-product networks; gas transmission; Tennessee Eastman; bioplastics",
+    "recent_publication_ids": [
+      "Scientia Iranica 2026; Scholar 2025 × 2"
+    ],
+    "representative_publication_ids": [
+      "EAAI 2024 (PUB-0091); Energy 2017"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03",
+      "F-08; PUB-0091"
+    ],
+    "new_source_ids": [
+      "PP-SRC-092",
+      "PP-SRC-093"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; several recent DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-008_Bozorgmehry_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-008_Bozorgmehry_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); neural-network, gas-network and multi-agent papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-009",
+    "core_areas_source": "Process systems engineering; gas liquefaction; RPB; carbon capture; optimisation",
+    "method_tags_source": "Equation-oriented modelling; D-optimal design; flexibility analysis; RPB experiments; CFD",
+    "application_tags_source": "LNG/nitrogen rejection; ocean carbon capture; ORC; DRI energy recovery",
+    "recent_publication_ids": [
+      "CEJA 2026; Electrochim Acta 2026; Scientia Iranica 2026"
+    ],
+    "representative_publication_ids": [
+      "JERT 2020; CES 2020"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-19; F-03",
+      "F-06; PUB-0092",
+      "PUB-0093"
+    ],
+    "new_source_ids": [
+      "PP-SRC-094",
+      "PP-SRC-095",
+      "PP-SRC-096"
+    ],
+    "evidence_limitations": "Group/lab UNAVAILABLE; some recent DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-009_Eini_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-009_Eini_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); RPB/carbon-capture papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-010",
+    "core_areas_source": "Porous-media transport; microfluidics; pore-scale CFD; EOR; wettability",
+    "method_tags_source": "Micromodels; pore-scale CFD; IFT/contact-angle/zeta potential; surface complexation",
+    "application_tags_source": "Low-salinity flooding; fractured media; water shut-off; H₂ storage; foams",
+    "recent_publication_ids": [
+      "Scholar 2026 × 2; Sci Rep 2025"
+    ],
+    "representative_publication_ids": [
+      "Sci Rep 2025; Fuel 2022"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-22; T4-05",
+      "F-03",
+      "F-10; PUB-0094/0095/0096/0097"
+    ],
+    "new_source_ids": [
+      "PP-SRC-097",
+      "PP-SRC-098"
+    ],
+    "evidence_limitations": "Lab membership INFERRED; ambiguous PUB-0094/0095 not promoted to verified articles.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-010_FatemiMobeen_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-010_FatemiMobeen_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Associate Professor at Sharif University of Technology' (verified sharif.edu email); low-salinity/micromodel papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-011",
+    "core_areas_source": "Particle technology; fluidization; catalysis; biorefinery; energy",
+    "method_tags_source": "Fluidized-bed experiments; CFD; pressure-signal analysis; RSM; promoter screening",
+    "application_tags_source": "PCB pyrolysis; CO₂-to-methanol; TVSA capture; biofuels; bioplastics",
+    "recent_publication_ids": [
+      "Scholar 2026 × 3"
+    ],
+    "representative_publication_ids": [
+      "Waste Manag 2023; Powder Technol 2018"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03; PUB-0098"
+    ],
+    "new_source_ids": [
+      "PP-SRC-099",
+      "PP-SRC-100",
+      "PP-SRC-101"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; recent DOIs partly unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-011_Fotovat_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-011_Fotovat_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); electrostatics/fluidization papers match Phase 2 and ORCID"
+  },
+  {
+    "faculty_id": "SUT-012",
+    "core_areas_source": "Polymer science; nanocomposites; biopolymers; stimuli-responsive gels",
+    "method_tags_source": "Emulsion polymerisation; radiation crosslinking; morphology/barrier tests; release studies",
+    "application_tags_source": "Injectable drug delivery; barrier films; wound scaffolds; thermoelectric fabrics",
+    "recent_publication_ids": [
+      "Chem Papers 2025; Scholar 2024; Scholar 2023"
+    ],
+    "representative_publication_ids": [
+      "IJMS 2020; J Membr Sci 2006"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-05; T4-05",
+      "F-03",
+      "F-08"
+    ],
+    "new_source_ids": [
+      "PP-SRC-102",
+      "PP-SRC-103",
+      "PP-SRC-104"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; scimet table inaccessible; some DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-012_Frounchi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-012_Frounchi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Professor of Polymer Engineering, Sharif University of Technology' (verified sharif.edu email); polymer-nanocomposite papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-013",
+    "core_areas_source": "Petroleum engineering; asphaltene; EOR; porous-media transport; formation damage",
+    "method_tags_source": "Core flooding; gas injection; flow functions; micromodels; rock typing",
+    "application_tags_source": "Asphaltene control; gas/WAG injection; low-salinity flooding; drilling fluids",
+    "recent_publication_ids": [
+      "Scholar 2026 × 2; PUB-0099"
+    ],
+    "representative_publication_ids": [
+      "JPSE 2022; Energy Fuels 2016"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-16; T4-05",
+      "F-03",
+      "F-08; PUB-0099",
+      "PUB-0100"
+    ],
+    "new_source_ids": [
+      "PP-SRC-105",
+      "PP-SRC-106",
+      "PP-SRC-107"
+    ],
+    "evidence_limitations": "Some recent DOIs unverified; no personal industry contract.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-013_Ghazanfari_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-013_Ghazanfari_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); asphaltene/EOR papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-014",
+    "core_areas_source": "Thermodynamics; catalysis; MOF screening; petroleum fluids; CO₂ conversion",
+    "method_tags_source": "SAFT/PC-SAFT; GCMC; neural networks/GA; CO-oxidation kinetics; ionic-liquid measurements",
+    "application_tags_source": "H₂ storage in MOFs; CO oxidation; acid-gas solubility; biodiesel; CO₂ reduction",
+    "recent_publication_ids": [
+      "PUB-0101; Scholar 2025 × 2"
+    ],
+    "representative_publication_ids": [
+      "PUB-0103; PUB-0102"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-13",
+      "U-SUT-14; T4-05",
+      "F-03",
+      "F-06",
+      "ORCID; PUB-0101/0102/0103"
+    ],
+    "new_source_ids": [
+      "PP-SRC-108",
+      "PP-SRC-109"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; two 2025 DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-014_Ghotbi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-014_Ghotbi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); thermodynamics/ionic-liquid papers match Phase 2 and ORCID"
+  },
+  {
+    "faculty_id": "SUT-015",
+    "core_areas_source": "Reaction kinetics; environmental catalysis; photocatalysis; plasma catalysis",
+    "method_tags_source": "Kinetic fitting; catalyst characterisation; photocatalytic degradation tests; RSM",
+    "application_tags_source": "VOC/formaldehyde removal; emission control; dye degradation; flare-gas recovery",
+    "recent_publication_ids": [
+      "Scholar 2026; PUB-0112; Scholar 2025"
+    ],
+    "representative_publication_ids": [
+      "JEHSE 2023; J Hazard Mater 2019"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03; PUB-0104",
+      "PUB-0105"
+    ],
+    "new_source_ids": [
+      "PP-SRC-110",
+      "PP-SRC-111"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; some recent DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-015_Hamzelouyan_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-015_Hamzelouyan_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified uh.edu email) and environmental-catalysis papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-016",
+    "core_areas_source": "Reservoir simulation; phase behaviour; LSTM/GAN; time-series forecasting; CO₂ storage",
+    "method_tags_source": "Convolutional LSTM; GAN image enhancement; transient analysis; data-driven simulation",
+    "application_tags_source": "Production forecasting; CO₂ sequestration; digital rock; geosteering; flow metering",
+    "recent_publication_ids": [
+      "Scholar 2026; PUB-0106; Scholar 2025"
+    ],
+    "representative_publication_ids": [
+      "PUB-0107; Fluid Phase Equilibria 2014"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03",
+      "F-06",
+      "F-09; PUB-0106",
+      "PUB-0107"
+    ],
+    "new_source_ids": [
+      "PP-SRC-112",
+      "PP-SRC-113"
+    ],
+    "evidence_limitations": "Some recent DOIs unverified; no capacity or funding claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-016_Jamshidi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-016_Jamshidi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Associate Professor, Chemical & Petroleum Engineering Department, Sharif University of Technology' (verified sharif.edu email); petroleum-engineering papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-017",
+    "core_areas_source": "Catalysis; surface science; electrocatalysis; methanol; DFT/ML screening",
+    "method_tags_source": "Kinetic modelling; microreactor synthesis; DFT; ML screening; RSM",
+    "application_tags_source": "Green H₂; methanol; diesel desulfurisation; wastewater photocatalysis; MOFs",
+    "recent_publication_ids": [
+      "Scholar 2026 × 3"
+    ],
+    "representative_publication_ids": [
+      "PUB-0108; PUB-0109"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-15; T4-05",
+      "F-03",
+      "F-06; PUB-0108/0109/0110"
+    ],
+    "new_source_ids": [
+      "PP-SRC-114",
+      "PP-SRC-115"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; 2026 DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-017_Kazemeini_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-017_Kazemeini_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); catalysis and DFT papers match Phase 2 and ORCID"
+  },
+  {
+    "faculty_id": "SUT-018",
+    "core_areas_source": "Reaction kinetics; heterogeneous catalysis; reactor modelling; zeolite adsorption",
+    "method_tags_source": "Adsorption equilibrium/kinetics; deactivation modelling; microreactor synthesis; process modelling",
+    "application_tags_source": "Gas separation; emission control; CO₂ photoreduction; biodiesel; Fischer–Tropsch",
+    "recent_publication_ids": [
+      "Scholar 2026 × 2; PUB-0112"
+    ],
+    "representative_publication_ids": [
+      "PUB-0111; Renewable Energy 2021"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-20; T4-05",
+      "F-03",
+      "F-06; PUB-0111",
+      "PUB-0112"
+    ],
+    "new_source_ids": [
+      "PP-SRC-116",
+      "PP-SRC-117"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; several DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-018_Khorasheh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-018_Khorasheh_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Professor of Chemical Engineering, Sharif University of Technology'; adsorption/kinetics papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-019",
+    "core_areas_source": "EOR; H₂/gas storage; digital rock; CO₂ mineralisation; wettability",
+    "method_tags_source": "Pore-network simulation; microfluidics; interfacial viscoelasticity; ML surrogates",
+    "application_tags_source": "Low-salinity flooding; underground H₂ storage; mineralisation; natural H₂",
+    "recent_publication_ids": [
+      "Scholar 2026 × 2; Appl Energy 2026"
+    ],
+    "representative_publication_ids": [
+      "PUB-0113; PUB-0114"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-17; T4-05",
+      "F-03",
+      "F-10",
+      "ORCID; PUB-0113/0114/0115"
+    ],
+    "new_source_ids": [
+      "PP-SRC-118",
+      "PP-SRC-119"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; two recent DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-019_Mahani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-019_Mahani_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Sharif University of Technology, Shell, Imperial College London' (verified shell.com email); low-salinity/H₂-storage papers match Phase 2 and ORCID"
+  },
+  {
+    "faculty_id": "SUT-020",
+    "core_areas_source": "Nanobiotechnology; biomaterials; tissue engineering; hydrogels; 3D printing",
+    "method_tags_source": "Scaffold fabrication; 3D printing; hydrogel crosslinking; in-vitro biocompatibility",
+    "application_tags_source": "Cartilage repair; osteochondral/bone regeneration; corneal stroma; cardiac tissue",
+    "recent_publication_ids": [
+      "Scholar 2026 × 3"
+    ],
+    "representative_publication_ids": [
+      "PUB-0116; JBA 2021"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03; PUB-0116"
+    ],
+    "new_source_ids": [
+      "PP-SRC-120",
+      "PP-SRC-121"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; recent DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-020_Mashayekhan_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-020_Mashayekhan_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Department of Chemical and Petroleum Engineering, Sharif University of Technology' (verified sharif.edu email); tissue-engineering papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-021",
+    "core_areas_source": "Fractured reservoirs; dual porosity; EOR; physics-guided ML; H₂ storage",
+    "method_tags_source": "Percolation networks; physics-guided NN; pore-network simulation; imbibition tests",
+    "application_tags_source": "Reservoir connectivity; fracture gradients; CO₂ storage; shale gas; bentonite",
+    "recent_publication_ids": [
+      "PUB-0117; Scholar 2026 × 2"
+    ],
+    "representative_publication_ids": [
+      "PUB-0118; SPE J 2007"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-16; T4-05",
+      "F-03",
+      "F-09; PUB-0117",
+      "PUB-0118"
+    ],
+    "new_source_ids": [
+      "PP-SRC-122",
+      "PP-SRC-123"
+    ],
+    "evidence_limitations": "Alternate Scholar ID 404; two recent DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-021_Masihi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-021_Masihi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Professor of Petroleum Engineering, Sharif University of Technology' (verified sharif.edu email); percolation/fractured-reservoir papers match Phase 2. The alternate ID on a personal site returned 404."
+  },
+  {
+    "faculty_id": "SUT-022",
+    "core_areas_source": "Transport/separation; electric double layer; silica nanoparticles; colloid science",
+    "method_tags_source": "Classical DFT; zeta-potential modelling; adsorption dynamics; surface modification",
+    "application_tags_source": "Nanofluid EOR; desulfurisation; lab-on-chip separation; electrokinetics",
+    "recent_publication_ids": [
+      "Results Surf Interfaces 2025; 2025/2024 listings"
+    ],
+    "representative_publication_ids": [
+      "PUB-0119; J Nanopart Res 2016"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03; PUB-0119",
+      "PUB-0120"
+    ],
+    "new_source_ids": [
+      "PP-SRC-124"
+    ],
+    "evidence_limitations": "Name collision; 2025 Langmuir IUT paper excluded; Scholar and lab Not Verified/UNAVAILABLE.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-022_Mohammadi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-022_Mohammadi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — the name is shared with an IUT researcher and an organic-chemistry professor; no profile could be safely attributed in two targeted searches"
+  },
+  {
+    "faculty_id": "SUT-023",
+    "core_areas_source": "Membranes; mixed matrix; MOFs; reverse osmosis; fuel cells",
+    "method_tags_source": "Phase inversion; interfacial polymerisation; MOF synthesis; permeation/rejection tests",
+    "application_tags_source": "Water treatment; RO desalination; gas separation; antifouling; juice concentration",
+    "recent_publication_ids": [
+      "PUB-0122; Scholar 2026 × 2"
+    ],
+    "representative_publication_ids": [
+      "PUB-0121; JECE 2022"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-23; T4-05",
+      "F-03; PUB-0121",
+      "PUB-0122"
+    ],
+    "new_source_ids": [
+      "PP-SRC-125",
+      "PP-SRC-126"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; 2026 DOIs unverified; external affiliation UNCERTAIN.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-023_Mousavi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-023_Mousavi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.ir email); MOF/membrane papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-024",
+    "core_areas_source": "Process control; MPC; RL/CNN; multi-agent optimisation; PSE",
+    "method_tags_source": "dFBA; CNN soft sensing; robust optimisation; agent-based consensus; ML classification",
+    "application_tags_source": "Fermenter control; acidizing design; energy networks; electrochemotherapy; asphaltene modelling",
+    "recent_publication_ids": [
+      "Energy 2026; Scholar 2025 × 2"
+    ],
+    "representative_publication_ids": [
+      "PUB-0123; EAAI 2024"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03",
+      "F-08; PUB-0123"
+    ],
+    "new_source_ids": [
+      "PP-SRC-127",
+      "PP-SRC-128"
+    ],
+    "evidence_limitations": "No personal group appointment; several DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-024_Pishvaie_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-024_Pishvaie_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Professor of Chem. Eng., Sharif University of Technology' (verified sharif.ir email); control/optimisation papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-025",
+    "core_areas_source": "Applied polymers; nanocomposites; coatings; rheology; drilling fluids",
+    "method_tags_source": "Emulsion polymerisation; electrospinning/3D printing; rheology; MD simulation",
+    "application_tags_source": "Smart coatings; shale inhibition; bone scaffolds; thermoelectric fabrics; drug delivery",
+    "recent_publication_ids": [
+      "CEJ 2026; Scholar 2026 × 2"
+    ],
+    "representative_publication_ids": [
+      "CEJ 2021; J Ind Text 2022"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03",
+      "F-06",
+      "I-14",
+      "I-15; PUB-0124"
+    ],
+    "new_source_ids": [
+      "PP-SRC-129",
+      "PP-SRC-130"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; overlapping attribution with SUT-006 excluded; DOIs partly unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-025_Ramazani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-025_Ramazani_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Sharif University of Technology, Department of Chemical and Petroleum Engineering' (verified sharif.edu email); polymer/rheology papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-026",
+    "core_areas_source": "Process safety; process design; CFD; NLP; energy systems",
+    "method_tags_source": "SIMPLE/CFD; HAZOP NLP classifiers; stochastic optimisation; techno-economics",
+    "application_tags_source": "Explosion/domino hazards; CO₂ capture; digestion economics; refining nexus",
+    "recent_publication_ids": [
+      "Scholar 2026; Biomass Bioenergy 2026; PUB-0125"
+    ],
+    "representative_publication_ids": [
+      "PUB-0126; JLPPI 2011"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03",
+      "F-06; PUB-0125",
+      "PUB-0126"
+    ],
+    "new_source_ids": [
+      "PP-SRC-131",
+      "PP-SRC-132"
+    ],
+    "evidence_limitations": "Group/lab UNAVAILABLE; some DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-026_Rashtchian_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-026_Rashtchian_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Department of Chemical and Petroleum Engineering, Sharif University of Technology' (verified sharif.edu email); process-safety/CFD papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-027",
+    "core_areas_source": "Bioprocess; enzymes; biosurfactants; statistical optimisation; bioremediation",
+    "method_tags_source": "Fermentation; RSM; metabolomics; immobilised cells; membrane separation",
+    "application_tags_source": "Protease/rhamnolipid production; MEOR; hydrocarbon remediation; effluent treatment",
+    "recent_publication_ids": [
+      "IJBM 2021; Colloids Surf B 2017; JCTB 2016"
+    ],
+    "representative_publication_ids": [
+      "JPSE 2015; Colloids Surf B 2010"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03; PUB-0127"
+    ],
+    "new_source_ids": [
+      "PP-SRC-133"
+    ],
+    "evidence_limitations": "Scholar Not Verified; no recent annual count; lab supported only.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-027_Roostaazad_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-027_Roostaazad_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — no attributable Google Scholar profile was identified in two targeted searches; no Scopus/OpenAlex value used"
+  },
+  {
+    "faculty_id": "SUT-028",
+    "core_areas_source": "Biomedical microsystems; tissue-on-chip; cell separation; lab-on-a-disk",
+    "method_tags_source": "Microfluidic chip design; centrifugal valves; 3D cell culture; micromixers",
+    "application_tags_source": "Sperm sorting; DNA purification; cell lysis; blood typing; soft-tissue scaffolds",
+    "recent_publication_ids": [
+      "SLAS Technol 2026; Scholar 2026/2025"
+    ],
+    "representative_publication_ids": [
+      "PUB-0129; PUB-0128"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-16; T4-05",
+      "F-03",
+      "F-06; PUB-0128",
+      "PUB-0129"
+    ],
+    "new_source_ids": [
+      "PP-SRC-134",
+      "PP-SRC-135"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; several DOIs unverified; PhD advisor not a capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-028_Saadatmand_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-028_Saadatmand_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Associate Professor, Sharif University of Technology, Iran' (verified sharif.edu email); microfluidics/biomaterials papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-029",
+    "core_areas_source": "Process control; adaptive/fuzzy control; MPC; observers; fault tolerance",
+    "method_tags_source": "Backstepping; Nussbaum functions; adaptive observers; neural networks; sensor placement",
+    "application_tags_source": "Bioreactor control; diabetes glucose regulation; greenhouse climate; switched systems",
+    "recent_publication_ids": [
+      "IJRNC 2024; EJC 2024; JPC 2023"
+    ],
+    "representative_publication_ids": [
+      "PUB-0130; PUB-0131"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03",
+      "F-08; PUB-0130",
+      "PUB-0131"
+    ],
+    "new_source_ids": [
+      "PP-SRC-136"
+    ],
+    "evidence_limitations": "Scholar Not Verified; lab supported only; no capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-029_Shahrokhi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-029_Shahrokhi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — no attributable Google Scholar profile was identified in two targeted searches; same-name profiles excluded"
+  },
+  {
+    "faculty_id": "SUT-030",
+    "core_areas_source": "PSE; optimal experimental design; ML; MPC; dynamic modelling",
+    "method_tags_source": "D-optimal design; RSM/GPM surrogates; physics-based dynamic models; adaptive GPC",
+    "application_tags_source": "Methanol with CO₂ capture; SMR furnaces; fermenter control; battery estimation",
+    "recent_publication_ids": [
+      "J Clean Prod 2026; I&EC Res 2025; C&CE 2023"
+    ],
+    "representative_publication_ids": [
+      "PUB-0132; PUB-0133"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01",
+      "U-SUT-19; T4-05",
+      "F-03; PUB-0132",
+      "PUB-0133"
+    ],
+    "new_source_ids": [
+      "PP-SRC-137",
+      "PP-SRC-138"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; same-name profile excluded; no capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-030_Vafa_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-030_Vafa_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); PSE/D-optimal design papers match Phase 2"
+  },
+  {
+    "faculty_id": "SUT-031",
+    "core_areas_source": "Environmental biotechnology; bioremediation; bioleaching; microbial electrolysis",
+    "method_tags_source": "Bioreactor experiments; RSM; kinetic modelling; electrochemical cell testing",
+    "application_tags_source": "Spent-catalyst recycling; e-waste recovery; effluent treatment; H₂ from oxalate",
+    "recent_publication_ids": [
+      "Scholar 2026 × 3"
+    ],
+    "representative_publication_ids": [
+      "PSEP 2024; J Clean Prod 2023"
+    ],
+    "reused_source_ids": [
+      "U-SUT-01; T4-05",
+      "F-03",
+      "F-06; PUB-0134"
+    ],
+    "new_source_ids": [
+      "PP-SRC-139",
+      "PP-SRC-140"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; recent DOIs unverified; shared paper not double-counted.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-031_Yaghmaei_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-031_Yaghmaei_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — 'Professor of Chemical and Petroleum Engineering, Sharif University of Technology' (verified sharif.edu email); bioenvironmental papers match the stored Scholar URL"
+  },
+  {
+    "faculty_id": "UT-001",
+    "core_areas_source": "Fluidized beds and multiphase flow; CFD-DEM and recurrence CFD; Hydrogen and methanol systems; Biomass pyrolysis",
+    "method_tags_source": "CFD-DEM simulation; Recurrence CFD; Hybrid ML-DEM; Reactor experimentation; Catalyst optimisation",
+    "application_tags_source": "Gas-solid reactors; Hydrogen production; CO2-to-methanol; Biomass conversion",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-01",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "I-01",
+      "T8-11",
+      "T8-12",
+      "U-CR-01"
+    ],
+    "new_source_ids": [
+      "PP-SRC-079",
+      "PP-SRC-080"
+    ],
+    "evidence_limitations": "Recent DOIs not all retrieved; co-authored papers are not presented as sole leadership; no supervision capacity claimed.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-001_Mostoufi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-001_Mostoufi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-002",
+    "core_areas_source": "Fluidization and particle technology; CFD-DEM; Machine learning and digital twins; Biomass and CO2 utilisation",
+    "method_tags_source": "CFD-DEM; Machine-learning prediction; Digital-twin modelling; Experimental fluidization",
+    "application_tags_source": "Gas-solid contactors; Bioprocessing; Pyrolysis; Carbon utilisation",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-02",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "I-01",
+      "I-51",
+      "T8-11",
+      "T8-22",
+      "U-CR-01"
+    ],
+    "new_source_ids": [
+      "PP-SRC-081",
+      "PP-SRC-082"
+    ],
+    "evidence_limitations": "Group role INFERRED; industrial roles partly self-reported; no supervision-capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-002_Gharebagh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-002_Gharebagh_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-003",
+    "core_areas_source": "Multiphase flow; CFD-DEM; Machine learning; Photocatalytic removal",
+    "method_tags_source": "CFD and DEM simulation; Tree-based ensemble regression; Photocatalyst synthesis; Reactor modelling",
+    "application_tags_source": "Fluidized beds; Water treatment; CO2 hydrogenation; Catalytic reactors",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-03",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "T8-03",
+      "U-CR-01"
+    ],
+    "new_source_ids": [
+      "PP-SRC-083",
+      "PP-SRC-084"
+    ],
+    "evidence_limitations": "Group UNAVAILABLE; one recent DOI unavailable; no verified industrial or supervision claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-003_Zarghami_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-003_Zarghami_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-004",
+    "core_areas_source": "Reservoir simulation and upscaling; Lattice-Boltzmann methods; Underground hydrogen storage; AI/MCDM optimisation",
+    "method_tags_source": "Flow simulation; Wavelet upscaling; LBM pore-scale modelling; Multi-criteria decision-making",
+    "application_tags_source": "Depleted gas reservoirs; Hydrogen storage; Enhanced oil recovery; Carbon storage",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-04",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "I-52",
+      "T8-09",
+      "T8-10",
+      "U-CR-01"
+    ],
+    "new_source_ids": [
+      "PP-SRC-085",
+      "PP-SRC-086"
+    ],
+    "evidence_limitations": "Some international assignments uncertain; industry role self-reported; no capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-004_Rasaei_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-004_Rasaei_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir -."
+  },
+  {
+    "faculty_id": "UT-005",
+    "core_areas_source": "Reservoir simulation; Underground hydrogen storage; Matrix acidizing; AI optimisation",
+    "method_tags_source": "Compositional reservoir simulation; Two-scale continuum modelling; Sensitivity analysis; Machine learning",
+    "application_tags_source": "Saline aquifers; Depleted reservoirs; Well stimulation; Energy storage",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-05",
+      "U-UT-00",
+      "T4-11",
+      "F-05",
+      "F-06",
+      "T8-17",
+      "U-CR-01"
+    ],
+    "new_source_ids": [
+      "PP-SRC-087",
+      "PP-SRC-088"
+    ],
+    "evidence_limitations": "Group and supervision INFERRED; no industrial contract verified; DOIs not all retrieved.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-005_Sedaee_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-005_Sedaee_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-006",
+    "core_areas_source": "Reservoir characterisation; Deep learning and KAN surrogates; Seismic imaging; Lattice-Boltzmann methods",
+    "method_tags_source": "CNN/Transformer networks; U-Net segmentation; KAN surrogate modelling; Multi-objective optimisation",
+    "application_tags_source": "Micro-CT rock imaging; Enhanced oil recovery; Fractured reservoirs; Well-log prediction",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-06",
+      "U-UT-00",
+      "T4-08",
+      "F-05",
+      "F-06",
+      "T8-20",
+      "U-CR-01"
+    ],
+    "new_source_ids": [
+      "PP-SRC-089",
+      "PP-SRC-090"
+    ],
+    "evidence_limitations": "Supervision INFERRED; no industrial contract verified; metrics snapshot dated 2026-12-01.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-006_Niri_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-006_Niri_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-007",
+    "core_areas_source": "Geothermal reservoir modelling; Physics-informed neural networks; AI performance prediction; Multiphase flow",
+    "method_tags_source": "Analytical reservoir models; PINNs; Numerical simulation; Sensitivity analysis",
+    "application_tags_source": "Enhanced geothermal systems; Abandoned wells; Downhole heat exchangers; Subsurface energy",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-07",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-091",
+      "PP-SRC-092"
+    ],
+    "evidence_limitations": "Group and supervision UNAVAILABLE; international activity SUPPORTED only; no industrial claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-007_Sajjadi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-007_Sajjadi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-008",
+    "core_areas_source": "Process systems engineering; Soft sensing and deep learning; Latent heat storage; Risk assessment",
+    "method_tags_source": "Transfer learning; LSTM autoencoders; XGBoost; Experimental thermal testing",
+    "application_tags_source": "Naphtha hydrotreating; Catalytic reforming; Thermal energy storage; Process safety",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-08",
+      "U-UT-00",
+      "T4-06",
+      "T8-21",
+      "F-05",
+      "F-06",
+      "F-08",
+      "T8-04",
+      "T8-05",
+      "U-CR-01",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-093",
+      "PP-SRC-094"
+    ],
+    "evidence_limitations": "International and industrial activity UNAVAILABLE; no supervision-capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-008_Abolghasemi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-008_Abolghasemi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at dtu.dk. The profile currently lists a non-UT email domain; attribution therefore also rests on publication overlap and the official UT page."
+  },
+  {
+    "faculty_id": "UT-009",
+    "core_areas_source": "CFD-DEM and magnetic separation; Distillation optimisation; Systems biology; Bayesian fault diagnosis",
+    "method_tags_source": "CFD-DEM; Magnetic-field modelling; Homotopy continuation; Kinetic network modelling",
+    "application_tags_source": "Particle separation; Distillation systems; Insulin signalling; Process monitoring",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-UT-09",
+      "U-UT-00",
+      "T4-06",
+      "T8-12",
+      "F-05",
+      "F-06",
+      "T8-06",
+      "T8-07",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-095",
+      "PP-SRC-096"
+    ],
+    "evidence_limitations": "Scholar Not Verified; sparse publication years; no current industrial or capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-009_Farahani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-009_Farahani_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
+  },
+  {
+    "faculty_id": "UT-010",
+    "core_areas_source": "Process design and simulation; CO2-to-olefins; Electrofuels and hydrogen; Water-energy nexus",
+    "method_tags_source": "Process simulation; Pinch and exergy analysis; Optimisation; CFD-PBM modelling",
+    "application_tags_source": "Olefin production; Fischer-Tropsch fuels; Refinery integration; Flare-gas reduction",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-10",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "F-08",
+      "I-49",
+      "T8-08",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-097",
+      "PP-SRC-098"
+    ],
+    "evidence_limitations": "Industrial activity self-reported; no capacity claim; metrics snapshot dated 2026-12-01.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-010_Tahouni_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-010_Tahouni_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-011",
+    "core_areas_source": "Multiscale particle modelling; CFD compartmental models; DEM-ML; Lattice-Boltzmann methods",
+    "method_tags_source": "DEM simulation; CFD-PBM; Machine learning; Lattice-Boltzmann simulation",
+    "application_tags_source": "Polymerisation reactors; Particle mixing; Rotating equipment; Gas-solid contactors",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-11",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-08",
+      "T8-03",
+      "U-CR-01",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-099",
+      "PP-SRC-100"
+    ],
+    "evidence_limitations": "Group and supervision UNAVAILABLE; international activity SUPPORTED only.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-011_Pour_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-011_Pour_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-012",
+    "core_areas_source": "Polymer recycling and upcycling; Monte Carlo modelling; ANN for polymer properties; CFD compartmental models",
+    "method_tags_source": "Monte Carlo simulation; Artificial neural networks; Polymer synthesis; Process modelling",
+    "application_tags_source": "Recycled PET; Biodegradable PBAT; HDPE production; Polymer processing",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-12",
+      "U-UT-00",
+      "T4-10",
+      "T4-06",
+      "F-05",
+      "F-06",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-101",
+      "PP-SRC-102"
+    ],
+    "evidence_limitations": "Non-UT current Scholar email noted; name-collision exclusions; no industrial or capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-012_Najafi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-012_Najafi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at sut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-013",
+    "core_areas_source": "Ultrafiltration membranes; Janus GO/MXene nanosheets; Membrane surface modification; Machine learning for nanoparticles",
+    "method_tags_source": "Phase-inversion membrane fabrication; Nanosheet synthesis; Flux/fouling testing; Computational screening",
+    "application_tags_source": "Water treatment; Desalination; Antifouling membranes; Gas separation",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-13",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "T8-03",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-103",
+      "PP-SRC-104"
+    ],
+    "evidence_limitations": "Scholar profile contains merged unrelated items; DOIs partly unverified; no industrial/capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-013_Akbari_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-013_Akbari_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at iut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-015",
+    "core_areas_source": "Catalysis and photocatalysis; Hydrogen production; Gas sensors and membranes; Monte Carlo simulation",
+    "method_tags_source": "Atomic layer deposition; Photocatalytic testing; Gas-sensor fabrication; Monte Carlo modelling",
+    "application_tags_source": "Hydrogen evolution; CO2/CH4 separation; Exhaust-gas sensing; Nanostructured oxides",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-15",
+      "U-UT-00",
+      "T4-07",
+      "T8-13",
+      "F-05",
+      "I-02",
+      "T8-14",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-107",
+      "PP-SRC-108"
+    ],
+    "evidence_limitations": "Patent is inventor-level only; no active contract or capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-015_Mortazavi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-015_Mortazavi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir -."
+  },
+  {
+    "faculty_id": "UT-016",
+    "core_areas_source": "Heterogeneous catalysis; Atomic layer deposition; Photocatalytic hydrogen; Gas-sensing nanomaterials",
+    "method_tags_source": "ALD synthesis; Catalyst characterisation; Sensor testing; Experimental kinetics",
+    "application_tags_source": "Hydrogen evolution; Gas detection; Methane reforming; Nanostructured oxides",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-16",
+      "U-UT-00",
+      "T4-07",
+      "T8-13",
+      "F-05",
+      "F-06",
+      "I-02",
+      "I-03",
+      "T8-14",
+      "T8-19"
+    ],
+    "new_source_ids": [
+      "PP-SRC-109",
+      "PP-SRC-110"
+    ],
+    "evidence_limitations": "Patents are inventor-level; no current capacity or funding claim; some recent DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-016_Khodadadi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-016_Khodadadi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-017",
+    "core_areas_source": "Molecular dynamics simulation; Solubility parameters; Liquid-liquid extraction; Adsorption",
+    "method_tags_source": "MD simulation; Thermodynamic modelling; Extraction experiments; Parameter prediction",
+    "application_tags_source": "Supercritical CO2; Solvent screening; Nanoparticle systems; Separation processes",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-17",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-111",
+      "PP-SRC-112"
+    ],
+    "evidence_limitations": "Group and supervision UNAVAILABLE; no industrial claim; DOIs partly unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-017_Azizpour_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-017_Azizpour_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-018",
+    "core_areas_source": "Paper-based microfluidics; GCMC/MD of MOFs; Interfacial thermodynamics; Chemical EOR",
+    "method_tags_source": "Grand-canonical Monte Carlo; Molecular dynamics; Microfluidic fabrication; Surfactant characterisation",
+    "application_tags_source": "Sweat sensing; Water adsorption; Wettability alteration; Enhanced oil recovery",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-18",
+      "U-UT-00",
+      "T4-06",
+      "F-05",
+      "F-06",
+      "I-04",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-113",
+      "PP-SRC-114"
+    ],
+    "evidence_limitations": "Patent inventor-level only; supervision UNAVAILABLE; no active industrial claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-018_Bahramian_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-018_Bahramian_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-019",
+    "core_areas_source": "Anion-exchange membranes; Nanofiltration; Electrochemical applications; Machine learning for gas sweetening",
+    "method_tags_source": "Membrane fabrication; Electrochemical testing; Feature selection; Artificial neural networks",
+    "application_tags_source": "Fuel cells; Gas purification; Water treatment; H2S/CO2 removal",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-19",
+      "U-UT-00",
+      "T4-06",
+      "T8-21",
+      "F-05",
+      "F-06"
+    ],
+    "new_source_ids": [
+      "PP-SRC-115",
+      "PP-SRC-116"
+    ],
+    "evidence_limitations": "Recent DOIs partly unverified; no industrial contract or supervision-capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-019_Aroon_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-019_Aroon_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-020",
+    "core_areas_source": "CO2 and H2S absorption; Functionalised MWCNTs; Alkanolamine systems; Heat-exchanger modelling",
+    "method_tags_source": "Adsorbent synthesis; Absorption experiments; Foaming analysis; Thermo-hydraulic modelling",
+    "application_tags_source": "Natural-gas sweetening; Carbon capture; Compact heat exchangers; Gas processing",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-20",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "I-05",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-117",
+      "PP-SRC-118"
+    ],
+    "evidence_limitations": "Patent inventor-level only; group and supervision UNAVAILABLE; no industrial contract claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-020_Abbasi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-020_Abbasi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-021",
+    "core_areas_source": "Gas hydrates; Phase equilibrium; MD and SAFT modelling; Well cement and surfactants",
+    "method_tags_source": "Hydrate equilibrium experiments; Molecular dynamics; Thermodynamic modelling; Rheology testing",
+    "application_tags_source": "Flow assurance; Natural-gas production; Drilling and cementing; Hydrate inhibition",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-21",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-119",
+      "PP-SRC-120"
+    ],
+    "evidence_limitations": "Group and supervision UNAVAILABLE; no industrial or capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-021_Nakhaee_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-021_Nakhaee_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-022",
+    "core_areas_source": "Fines migration and formation damage; CO2 adsorption; Microfluidics; Surfactant remediation",
+    "method_tags_source": "Coreflood experiments; Microfluidic visualisation; Interfacial measurement; QSPR/DFT modelling",
+    "application_tags_source": "Sandstone reservoirs; Soil remediation; Carbon storage; Low-salinity flooding",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-22",
+      "U-UT-00",
+      "T4-06",
+      "T4-11",
+      "F-05",
+      "F-06"
+    ],
+    "new_source_ids": [
+      "PP-SRC-121",
+      "PP-SRC-122"
+    ],
+    "evidence_limitations": "Supervision INFERRED only; no industrial contract or capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-022_Riahi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-022_Riahi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-023",
+    "core_areas_source": "Enhanced oil recovery; WAG injection; CO2 storage; Salt precipitation",
+    "method_tags_source": "Coreflood experiments; Visual porous-media models; Relative-permeability measurement; Reservoir simulation",
+    "application_tags_source": "Carbon sequestration; Chalk and sandstone reservoirs; Brine injection; Low-salinity EOR",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-23",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "T8-03",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-123",
+      "PP-SRC-124"
+    ],
+    "evidence_limitations": "Same-name and affiliation-ambiguous Scholar items excluded; no industrial/capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-023_Rostami_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-023_Rostami_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at kemi.dtu.dk. The profile currently lists a non-UT email domain; attribution therefore also rests on publication overlap and the official UT page."
+  },
+  {
+    "faculty_id": "UT-024",
+    "core_areas_source": "Enhanced oil recovery; Low-salinity water; WAG injection; CO2 storage",
+    "method_tags_source": "Coreflood experiments; Interfacial tension measurement; Reservoir modelling; Sensitivity analysis",
+    "application_tags_source": "Associated-gas injection; Brine interactions; Carbon storage; Field-scale EOR",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-UT-24",
+      "U-UT-00",
+      "T4-06",
+      "F-05",
+      "F-06",
+      "T4-11"
+    ],
+    "new_source_ids": [
+      "PP-SRC-125",
+      "PP-SRC-126"
+    ],
+    "evidence_limitations": "Scholar Not Verified; supervision INFERRED; no industrial or capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-024_Fathollahi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-024_Fathollahi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
+  },
+  {
+    "faculty_id": "UT-025",
+    "core_areas_source": "Preformed particle gels; Water shut-off; Asphaltene control; Nanofluids",
+    "method_tags_source": "Gel synthesis; Interfacial rheology; Nanoparticle characterisation; Coreflood testing",
+    "application_tags_source": "Conformance control; Heavy-oil production; Formation-damage mitigation; Underground storage",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-25",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-127",
+      "PP-SRC-128"
+    ],
+    "evidence_limitations": "Conditional attribution excluded; no industrial/capacity claim; DOIs partly unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-025_Hosseinpour_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-025_Hosseinpour_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-026",
+    "core_areas_source": "Petroleum geochemistry; Oil shale characterisation; Organic matter analysis; Graph-based community detection",
+    "method_tags_source": "Rock-Eval pyrolysis; TGA-FTIR; Geochemical interpretation; Network analysis",
+    "application_tags_source": "Source-rock evaluation; Hydrocarbon exploration; Shale oil; Basin assessment",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-26",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-129",
+      "PP-SRC-130"
+    ],
+    "evidence_limitations": "Some international links unconfirmed; no industrial or capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-026_Shekarifard_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-026_Shekarifard_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-027",
+    "core_areas_source": "Nanomedicine; Liposomes and drug delivery; Tissue engineering; Microfluidics",
+    "method_tags_source": "Liposome formulation; Nanoparticle characterisation; Microfluidic fabrication; Bioreactor studies",
+    "application_tags_source": "Targeted cancer therapy; Bioreactors; Bioprinting; Nanosensors",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-27",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "I-06",
+      "I-07",
+      "I-08",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-131",
+      "PP-SRC-132"
+    ],
+    "evidence_limitations": "Patents inventor-level only; supervision UNAVAILABLE; no active-industry claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-027_Amoabediny_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-027_Amoabediny_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-028",
+    "core_areas_source": "Water and wastewater membranes; Electrospun nanofibres; Electrochemical oxidation; Machine-learning optimisation",
+    "method_tags_source": "Membrane fabrication; Electrochemical testing; Nanofibre spinning; Interpretable machine learning",
+    "application_tags_source": "Water reuse; Desalination; Wastewater treatment; Biofouling control",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-28",
+      "U-UT-00",
+      "T4-06",
+      "F-05",
+      "F-06",
+      "I-09",
+      "T8-03",
+      "U-CR-01"
+    ],
+    "new_source_ids": [
+      "PP-SRC-133",
+      "PP-SRC-134"
+    ],
+    "evidence_limitations": "Patent inventor/assignee record only; supervision UNAVAILABLE; no active-industry claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-028_Sarrafzadeh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-028_Sarrafzadeh_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-029",
+    "core_areas_source": "Biotechnology; Enzyme technology; Tissue engineering; Nanomedicine and biosensors",
+    "method_tags_source": "Bioprinting; Nanocarrier formulation; Enzyme assays; Cell culture testing",
+    "application_tags_source": "Regenerative medicine; Targeted drug delivery; Wound healing; Antimicrobial therapy",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-29",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-135",
+      "PP-SRC-136"
+    ],
+    "evidence_limitations": "Non-UT current Scholar email noted; supervision UNAVAILABLE; no industrial/capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-029_Rashedi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-029_Rashedi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at marquette.edu. The profile currently lists a non-UT email domain; attribution therefore also rests on publication overlap and the official UT page."
+  },
+  {
+    "faculty_id": "UT-030",
+    "core_areas_source": "Membrane bioreactors; Nanofiltration; Water and wastewater treatment; Adsorption materials",
+    "method_tags_source": "Membrane fabrication; Bioreactor operation; Fouling analysis; Adsorption testing",
+    "application_tags_source": "Wastewater reuse;  pharmaceutical removal; Hydrogen production; Biofouling mitigation",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-30",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-137",
+      "PP-SRC-138"
+    ],
+    "evidence_limitations": "Some international ties SUPPORTED only; no industrial/capacity claim; DOIs partly unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-030_Mehrnia_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-030_Mehrnia_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at alum.sharif.edu. The profile currently lists a non-UT email domain; attribution therefore also rests on publication overlap and the official UT page."
+  },
+  {
+    "faculty_id": "UT-031",
+    "core_areas_source": "Catalytic hydrogen production; Biomass conversion; Machine learning; Bioresource systems",
+    "method_tags_source": "Catalytic testing; Gasification experiments; Machine-learning modelling; Process optimisation",
+    "application_tags_source": "Hydrogen energy; Microalgae bioproducts; Waste valorisation; Biofuels",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-31",
+      "U-UT-00",
+      "T4-06",
+      "T4-11",
+      "F-05",
+      "F-06",
+      "U-CR-01"
+    ],
+    "new_source_ids": [
+      "PP-SRC-139",
+      "PP-SRC-140"
+    ],
+    "evidence_limitations": "Non-UT current Scholar email noted; no industrial/capacity claim; some DOIs unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-031_Tavakoli_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-031_Tavakoli_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at tums.ac.ir. The profile currently lists a non-UT email domain; attribution therefore also rests on publication overlap and the official UT page."
+  },
+  {
+    "faculty_id": "UT-032",
+    "core_areas_source": "Separation processes; Transport phenomena; Nanocomposite membranes; Magnetorheological fluids",
+    "method_tags_source": "Membrane fabrication; Supercritical processing; Rheological measurement; System design",
+    "application_tags_source": "Desalination; Gas separation; Smart fluids; Solar-biomass systems",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-32",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-141",
+      "PP-SRC-142"
+    ],
+    "evidence_limitations": "International/industrial activity UNAVAILABLE; no capacity claim; DOIs partly unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-032_Niassar_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-032_Niassar_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; no verified email domain is displayed."
+  },
+  {
+    "faculty_id": "UT-033",
+    "core_areas_source": "Liquid-liquid extraction; Mass transfer; Stirred extractors; Molecular dynamics",
+    "method_tags_source": "Extraction experiments; RSM and AI modelling; Hydrodynamic measurement; MD simulation",
+    "application_tags_source": "Solvent extraction; Separation equipment; Gas adsorption; Pharmaceutical separations",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-UT-33",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "F-08",
+      "T8-04",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-143",
+      "PP-SRC-144"
+    ],
+    "evidence_limitations": "Scholar Not Verified; international collaboration unconfirmed; no industrial/capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-033_Bahmanyar_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-033_Bahmanyar_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
+  },
+  {
+    "faculty_id": "UT-034",
+    "core_areas_source": "Polymer processing; Polymer composites; Biodegradation testing; Molecular dynamics",
+    "method_tags_source": "Melt compounding; Barrier and mechanical testing; Molecular dynamics; Reactive simulation",
+    "application_tags_source": "Biodegradable packaging; Rubber composites; Polyolefin production; Conductive composites",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-34",
+      "U-UT-00",
+      "T4-06",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-145",
+      "PP-SRC-146"
+    ],
+    "evidence_limitations": "Company address in one paper not treated as an active contract; no supervision/capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-034_Motlagh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-034_Motlagh_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-035",
+    "core_areas_source": "Not established from accessible evidence",
+    "method_tags_source": "Not established from accessible evidence",
+    "application_tags_source": "Not established from accessible evidence",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-UT-35",
+      "U-UT-00",
+      "T4-06",
+      "F-05",
+      "F-08",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-147",
+      "PP-SRC-148"
+    ],
+    "evidence_limitations": "No attributable recent or representative article; Scholar Not Verified; no metrics estimated.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-035_Elhamnia_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-035_Elhamnia_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
+  },
+  {
+    "faculty_id": "UT-036",
+    "core_areas_source": "Polymer blends and nanocomposites; Structure-property relationships; Conductive polymers; Sustainable polymer systems",
+    "method_tags_source": "Rheological testing; Thermal and mechanical characterisation; Additive manufacturing; Molecular simulation",
+    "application_tags_source": "Thermally conductive adhesives; Triboelectric nanogenerators; Biomedical polymers; Green coatings",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-36",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-149",
+      "PP-SRC-150"
+    ],
+    "evidence_limitations": "Retracted items excluded; no industrial/capacity claim; metrics snapshot dated 2026-12-01.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-036_Jafari_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-036_Jafari_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at bmsu.ac.ir. The profile currently lists a non-UT email domain; attribution therefore also rests on publication overlap and the official UT page."
+  },
+  {
+    "faculty_id": "UT-037",
+    "core_areas_source": "Polymer composites; Fire-safe epoxies; Thermal conductivity; Structure-property relations",
+    "method_tags_source": "Epoxy formulation; Thermal and mechanical testing; Molecular design; Composite fabrication",
+    "application_tags_source": "Flame-retardant materials; Thermally conductive adhesives; Engineering plastics; Coatings",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-UT-37",
+      "U-UT-00",
+      "T4-06",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-151",
+      "PP-SRC-152"
+    ],
+    "evidence_limitations": "Scholar Not Verified; no international/industrial/supervision evidence confirmed.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-037_Hosseini_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-037_Hosseini_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
+  },
+  {
+    "faculty_id": "UT-038",
+    "core_areas_source": "Stimuli-responsive polymers; Stretchable electronics; Strain sensors; Polymer hydrogels",
+    "method_tags_source": "Polymer synthesis; Sensor fabrication; Mechanical testing; Morphological characterisation",
+    "application_tags_source": "Wearable sensing; Soft electronics; Smart coatings; Biomedical devices",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-UT-38",
+      "U-UT-00",
+      "T4-06",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-153",
+      "PP-SRC-154"
+    ],
+    "evidence_limitations": "Scholar Not Verified; no international/industrial/supervision evidence confirmed.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-038_Tarashi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-038_Tarashi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
+  },
+  {
+    "faculty_id": "UT-039",
+    "core_areas_source": "Polymer brushes; Protein-resistant surfaces; Mixed-charged monomers; Polymer topology simulation",
+    "method_tags_source": "Surface-initiated polymerisation; Molecular dynamics; Wettability measurement; Protein-adsorption assays",
+    "application_tags_source": "Antifouling coatings; Biomedical surfaces; Membrane interfaces; Biomaterials",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-UT-39",
+      "U-UT-00",
+      "T4-06",
+      "F-05",
+      "F-06",
+      "T8-03"
+    ],
+    "new_source_ids": [
+      "PP-SRC-155",
+      "PP-SRC-156"
+    ],
+    "evidence_limitations": "Scholar Not Verified; no industrial/capacity claim; no confirmed international project.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-039_Vakili_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-039_Vakili_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
+  },
+  {
+    "faculty_id": "UT-040",
+    "core_areas_source": "Electrospun nanofibres; Molecularly imprinted polymers; Microfluidics; Drug delivery",
+    "method_tags_source": "Electrospinning; Microfluidic synthesis; Polymer characterisation; Drug-release testing",
+    "application_tags_source": "Wound dressings; Localised chemotherapy; Biosensors; Controlled release",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar top-cited listing"
+    ],
+    "reused_source_ids": [
+      "U-UT-40",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "T8-03",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-157",
+      "PP-SRC-158"
+    ],
+    "evidence_limitations": "Retracted papers excluded; laboratory role not confirmed; no industrial/capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-040_Zahedi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-040_Zahedi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
+  },
+  {
+    "faculty_id": "UT-041",
+    "core_areas_source": "Biotechnology; Enzyme immobilisation; Nanocarriers; Biocatalytic remediation",
+    "method_tags_source": "Enzyme immobilisation; Nanomaterial synthesis; Release and activity assays; Adsorption testing",
+    "application_tags_source": "Pollutant removal; Targeted drug delivery; Biosensors; Green catalysis",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-UT-41",
+      "U-UT-00",
+      "T4-06",
+      "F-05",
+      "T8-03",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-159",
+      "PP-SRC-160"
+    ],
+    "evidence_limitations": "Scholar Not Verified; no international/industrial/supervision evidence confirmed.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-041_Salehi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-041_Salehi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
+  },
+  {
+    "faculty_id": "UT-042",
+    "core_areas_source": "Microreactor catalysis; MOF adsorption; Nanozymes; Computational-experimental design",
+    "method_tags_source": "Catalyst coating; Microreactor testing; Adsorption measurement; Computational screening",
+    "application_tags_source": "Chemical sensing; Hydrogen isotope exchange; Gas purification; Green catalysis",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-UT-42",
+      "U-UT-00",
+      "T4-06",
+      "T4-07",
+      "F-05",
+      "F-06",
+      "F-08",
+      "T8-03",
+      "U-CR-01",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-161",
+      "PP-SRC-162"
+    ],
+    "evidence_limitations": "Group and supervision UNAVAILABLE; no international/industrial claim; DOIs partly unverified.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-042_KhadivParsi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-042_KhadivParsi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
+  },
+  {
+    "faculty_id": "AUT-001",
+    "core_areas_source": "Multiphase flow; CFD-DEM and coarse-grained coupling; Process design and simulation; Biomass gasification",
+    "method_tags_source": "CFD-DEM simulation; Open-source solver development; Gaussian kernel mapping; Fluidized-bed experimentation",
+    "application_tags_source": "Gas-solid reactors; Biomass conversion; Desulfurization; MTO reactors",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "U-AUT-04",
+      "T4-01",
+      "F-11",
+      "I-19",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-163",
+      "PP-SRC-164"
+    ],
+    "evidence_limitations": "Second recent title flagged Uncertain in Phase 2; group role INFERRED; industrial topics not treated as contracts.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-001_Norouzi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-001_Norouzi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at ut.ac.ir. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
+  },
+  {
+    "faculty_id": "AUT-002",
+    "core_areas_source": "Process design; Supersonic separation; Gas dehydration and NGL recovery; CO2 adsorption",
+    "method_tags_source": "CFD optimization; Experimental validation; Equilibrium measurement; Process simulation",
+    "application_tags_source": "Natural-gas processing; Petrochemical furnaces; Gas dehydration; AdsorptionSeparation",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-02",
+      "U-AUT-03",
+      "T4-01",
+      "F-11",
+      "F-07",
+      "I-20",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-165",
+      "PP-SRC-166"
+    ],
+    "evidence_limitations": "Scholar Not Verified; two author entities not merged; industrial evidence is a documented student project.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-002_Naderifar_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-002_Naderifar_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "No attributable Google Scholar profile could be verified after two bounded searches (direct-profile check, co-author-network check and targeted web search); metrics are reported as Not Verified rather than estimated or substituted."
+  },
+  {
+    "faculty_id": "AUT-003",
+    "core_areas_source": "Electrochemical water treatment; Electro-Fenton processes; Biosensors; Biomass valorisation",
+    "method_tags_source": "Electrooxidation; Electrocoagulation; Kinetic and mechanistic study; Review synthesis",
+    "application_tags_source": "Wastewater treatment; Produced water; Petrochemical effluent; Agricultural residues",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "F-08",
+      "I-16",
+      "I-21",
+      "T8-18"
+    ],
+    "new_source_ids": [
+      "PP-SRC-167",
+      "PP-SRC-168"
+    ],
+    "evidence_limitations": "Patent and theses document industrial relevance only; overlapping titles with AUT-017 are co-authored, not double-counted.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-003_Nasernejad_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-003_Nasernejad_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; no verified email domain is displayed."
+  },
+  {
+    "faculty_id": "AUT-004",
+    "core_areas_source": "Microfluidics; Physics-informed machine learning; Predictive maintenance; Nanofluids and CFD",
+    "method_tags_source": "CFD and molecular dynamics; Transformer models; Microfluidic experimentation; Statistical optimisation",
+    "application_tags_source": "Electrical submersible pumps; Bioparticle separation; Enhanced oil recovery; Petrochemical processes",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-06",
+      "U-AUT-03",
+      "U-AUT-04",
+      "T4-01",
+      "F-11",
+      "I-22",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-169",
+      "PP-SRC-170"
+    ],
+    "evidence_limitations": "Non-AUT current Scholar email domain qualified by publication overlap; preprints and one retracted item excluded.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-004_Moraveji_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-004_Moraveji_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at ou.edu. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
+  },
+  {
+    "faculty_id": "AUT-005",
+    "core_areas_source": "Membrane fabrication; Gas separation; Membrane distillation; Desalination",
+    "method_tags_source": "VIPS-NIPS fabrication; CFD modelling; DFT simulation; Adsorption measurement",
+    "application_tags_source": "Gas purification; Seawater desalination; Industrial wastewater; Whey treatment",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "T4-09",
+      "F-01",
+      "I-23",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-171",
+      "PP-SRC-172"
+    ],
+    "evidence_limitations": "Current Scholar email shows a non-AUT domain; identity rests on distinctive membrane-publication overlap and the official AUT page.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-005_Kargari_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-005_Kargari_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at araku.ac.ir. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
+  },
+  {
+    "faculty_id": "AUT-006",
+    "core_areas_source": "Plasma surface modification; Oil-water separation; Reservoir modelling; Piezo-photocatalysis",
+    "method_tags_source": "Mesh surface engineering; Chemical tracer simulation; Photocatalyst synthesis; CO2 adsorption",
+    "application_tags_source": "Produced water; Enhanced oil recovery; CO2 capture; Pharmaceutical pollutant removal",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "I-24",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-173",
+      "PP-SRC-174"
+    ],
+    "evidence_limitations": "Some older DOIs Unavailable after two attempts; international network historical; no documented industrial contract.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-006_Rashidi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-006_Rashidi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; no verified email domain is displayed."
+  },
+  {
+    "faculty_id": "AUT-007",
+    "core_areas_source": "Reaction engineering; Methanol steam reforming; Hydrogen production; CO2-to-CO conversion",
+    "method_tags_source": "Reactor configuration optimization; Kinetic modelling; Membrane reactors; Multi-objective optimization",
+    "application_tags_source": "Hydrogen energy; Methanol production; Carbon conversion; Petrochemical processes",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "F-06",
+      "I-25",
+      "T8-18"
+    ],
+    "new_source_ids": [
+      "PP-SRC-175",
+      "PP-SRC-176"
+    ],
+    "evidence_limitations": "Group and supervision records UNAVAILABLE; industrial evidence is student-thesis level only.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-007_Iranshahi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-007_Iranshahi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
+  },
+  {
+    "faculty_id": "AUT-008",
+    "core_areas_source": "Adsorption processes; Pressure/vacuum swing adsorption; Medical oxygen concentrators; Carbon capture",
+    "method_tags_source": "Process simulation; Data-driven optimization; Breakthrough analysis; Adsorption experimentation",
+    "application_tags_source": "Medical oxygen supply; CCS from cement flue gas; Gas purification; Separation processes",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "I-26",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-177",
+      "PP-SRC-178"
+    ],
+    "evidence_limitations": "Non-AUT current Scholar email domain qualified; one recent DOI Unavailable; 2022-23 gap recorded.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-008_Hejazi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-008_Hejazi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at imperial.ac.uk. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
+  },
+  {
+    "faculty_id": "AUT-009",
+    "core_areas_source": "Zeolite synthesis; Population balance modelling; Blue hydrogen; Structured catalysts",
+    "method_tags_source": "Hydrothermal synthesis; Population balance equations; Electrospinning; Chemical looping simulation",
+    "application_tags_source": "MTO conversion; Hydrogen production; Gas separation; Petrochemical air separation",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "U-AUT-04",
+      "T4-01",
+      "F-01",
+      "F-08",
+      "I-27",
+      "T8-18"
+    ],
+    "new_source_ids": [
+      "PP-SRC-179",
+      "PP-SRC-180"
+    ],
+    "evidence_limitations": "Patent and ASU project indicate industrial relevance only; no verified international collaboration; co-author name disambiguated.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-009_Halladj_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-009_Halladj_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
+  },
+  {
+    "faculty_id": "AUT-010",
+    "core_areas_source": "Adsorption theory; Membrane separation; Mesoporous materials; CO oxidation",
+    "method_tags_source": "Algorithm and code development; COSMO/thermodynamic modelling; Membrane cascade design; Catalyst synthesis",
+    "application_tags_source": "Propylene/propane separation; Desalination; Gas purification; Refinery simulation",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "F-06",
+      "I-17",
+      "I-28",
+      "T8-18"
+    ],
+    "new_source_ids": [
+      "PP-SRC-181",
+      "PP-SRC-182"
+    ],
+    "evidence_limitations": "One recent DOI Unavailable; patent is assigned to a research centre; no current contract claimed.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-010_Falamaki_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-010_Falamaki_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
+  },
+  {
+    "faculty_id": "AUT-011",
+    "core_areas_source": "Asphaltene characterization; DEM-CFD of particulate flow; Thermodynamic machine learning; Transport phenomena",
+    "method_tags_source": "FTIR/NMR analysis; DEM-CFD simulation; Machine-learning regression; Surface wettability engineering",
+    "application_tags_source": "Crude-oil flow assurance; Fog and dew harvesting; Petroleum production; Desalination",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "U-AUT-04",
+      "T4-01",
+      "F-01",
+      "F-06",
+      "I-29",
+      "T8-18"
+    ],
+    "new_source_ids": [
+      "PP-SRC-183",
+      "PP-SRC-184"
+    ],
+    "evidence_limitations": "Industrial contracts are historical/documented, not current; no supervision capacity claimed.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-011_Dabir_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-011_Dabir_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at uk.ac.ir. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
+  },
+  {
+    "faculty_id": "AUT-012",
+    "core_areas_source": "Biological wastewater treatment; Membrane bioreactors; Fouling and EPS/SMP; Bioleaching",
+    "method_tags_source": "MBR experimentation; Electrocoagulation and UASB; ANN/RSM modelling; Gas-holdup correlation",
+    "application_tags_source": "Municipal wastewater; Saline oilfield water; Food-industry effluent; Petrochemical wastewater",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "I-30",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-185",
+      "PP-SRC-186"
+    ],
+    "evidence_limitations": "Two DOIs Unavailable after two attempts; industrial theses are student projects; no supervision capacity claimed.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-012_Bonakdarpour_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-012_Bonakdarpour_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
+  },
+  {
+    "faculty_id": "AUT-013",
+    "core_areas_source": "Membrane separation; PES surface modification; CO2 separation with ZIFs; Food packaging",
+    "method_tags_source": "Dopamine/TiO2 surface modification; Plasma treatment; Mixed-matrix membrane fabrication; Gas permeation testing",
+    "application_tags_source": "Oil-water separation; CO2 capture; Dairy ultrafiltration; Food packaging",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "I-31",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-187",
+      "PP-SRC-188"
+    ],
+    "evidence_limitations": "Non-AUT current Scholar email domain qualified; several DOIs Unavailable; 2025-26 gap is missing coverage.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-013_Mashhadi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-013_Mashhadi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at austin.utexas.edu. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
+  },
+  {
+    "faculty_id": "AUT-014",
+    "core_areas_source": "Random pore model; Gas-solid reaction kinetics; Hydrogen reduction of hematite; Desulfurization",
+    "method_tags_source": "Mathematical modelling; Thermogravimetric kinetics; Reactor experimentation; Model validation",
+    "application_tags_source": "Hydrogen metallurgy; Chemical heat storage; CO2 capture; Flue-gas desulfurization",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "U-AUT-04",
+      "T4-01",
+      "F-01",
+      "F-08",
+      "I-32",
+      "T8-18"
+    ],
+    "new_source_ids": [
+      "PP-SRC-189",
+      "PP-SRC-190"
+    ],
+    "evidence_limitations": "One 2027 issue number with 2026 online-first date retained; no international or industrial claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-014_AleEbrahim_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-014_AleEbrahim_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
+  },
+  {
+    "faculty_id": "AUT-015",
+    "core_areas_source": "Bioleaching of e-waste; Environmental biotechnology; Micellar-enhanced ultrafiltration; Electro-Fenton treatment",
+    "method_tags_source": "Fungal and bacterial leaching; Bubble-column bioreactors; Response surface optimisation; Ultrafiltration",
+    "application_tags_source": "Electronic-waste recycling; Metal recovery; Wastewater treatment; Solvent recovery",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "F-06",
+      "I-33",
+      "T8-18"
+    ],
+    "new_source_ids": [
+      "PP-SRC-191",
+      "PP-SRC-192"
+    ],
+    "evidence_limitations": "Scholar current email domain non-AUT; no supervision record; one DOI Unavailable; industrial thesis only.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-015_Arshadi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-015_Arshadi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at modares.ac.ir. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
+  },
+  {
+    "faculty_id": "AUT-016",
+    "core_areas_source": "Zeolite crystallization; ZIF electrocatalysis; Hydrogen generation; Reaction engineering",
+    "method_tags_source": "Population balance modelling; Electrocatalyst synthesis; DFT and machine learning; Crystallization analysis",
+    "application_tags_source": "Hydrogen production; Catalytic reactors; Energy storage; Zeolite synthesis",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-02",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "F-07",
+      "I-34",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-193",
+      "PP-SRC-194"
+    ],
+    "evidence_limitations": "Scholar Not Verified after direct-profile 404; over-merged author entities excluded; only title-verified papers attributed.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-016_Habibzadeh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-016_Habibzadeh_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "No attributable Google Scholar profile could be verified after two bounded searches (direct-profile check, co-author-network check and targeted web search); metrics are reported as Not Verified rather than estimated or substituted."
+  },
+  {
+    "faculty_id": "AUT-017",
+    "core_areas_source": "Electrochemical wastewater treatment; Electrode fabrication; Electro-Fenton oxidation; Wastewater valorisation",
+    "method_tags_source": "MnOx/graphite electrode fabrication; Electrooxidation; Advanced oxidation processes; Review synthesis",
+    "application_tags_source": "Saline wastewater; Ammonia removal; Petrochemical effluent; Produced water",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "I-35",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-195",
+      "PP-SRC-196"
+    ],
+    "evidence_limitations": "Overlapping AUT-003 titles are co-authored; several recent DOIs Unavailable; industrial theses are student projects.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-017_Fallah_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-017_Fallah_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
+  },
+  {
+    "faculty_id": "AUT-018",
+    "core_areas_source": "Solar air heaters; Vertical-axis wind turbines; Large-eddy simulation; Thermo-hydraulic optimization",
+    "method_tags_source": "CFD and LES; Roughness optimization; Multi-objective design; Spectral methods",
+    "application_tags_source": "Renewable energy; Turbulent flow modelling; Heat-transfer enhancement; Wind energy",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-11",
+      "F-07",
+      "I-36",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-197",
+      "PP-SRC-198"
+    ],
+    "evidence_limitations": "Scholar current email domain non-AUT; no supervision record; one DOI Unavailable; no industrial contract.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-018_Azadani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-018_Azadani_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at vt.edu. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
+  },
+  {
+    "faculty_id": "AUT-019",
+    "core_areas_source": "Asphaltene thermodynamics; Aqueous two-phase systems; Stimuli-responsive nanocarriers; Machine-learning thermodynamics",
+    "method_tags_source": "Thermodynamic modelling; Machine learning; Molecular simulation; Nanocarrier design",
+    "application_tags_source": "Crude-oil processing; Drug and gene delivery; Separation processes; Carbon materials",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "U-AUT-04",
+      "T4-01",
+      "F-01",
+      "I-37",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-199",
+      "PP-SRC-200"
+    ],
+    "evidence_limitations": "Patent documented; shared co-authorship not presented as sole leadership; no supervision capacity claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-019_Mozaffarian_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-019_Mozaffarian_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
+  },
+  {
+    "faculty_id": "AUT-020",
+    "core_areas_source": "Deep eutectic solvents; COSMO-RS modelling; Molecular dynamics; Computational thermodynamics",
+    "method_tags_source": "COSMO-RS prediction; Molecular dynamics simulation; Kirkwood-Buff analysis; Experimental validation",
+    "application_tags_source": "Green solvents; Separation processes; Aqueous two-phase systems; Bioactive extraction",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-02",
+      "U-AUT-03",
+      "U-AUT-04",
+      "T4-01",
+      "F-01",
+      "F-02",
+      "I-38",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-201",
+      "PP-SRC-202"
+    ],
+    "evidence_limitations": "Over-merged author entity; topic-filtered counts Unavailable; no industrial contract or patent.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-020_Pazouki_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-020_Pazouki_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
+  },
+  {
+    "faculty_id": "AUT-021",
+    "core_areas_source": "Hydrodynamic cavitation; Separation processes; Water and wastewater treatment; Adsorbent development",
+    "method_tags_source": "Swirling-jet reactor design; CFD simulation; Adsorption experimentation; Advanced oxidation",
+    "application_tags_source": "Dye decolorization; Phenol recovery; Gas purification; Heavy-metal removal",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "F-08",
+      "I-39",
+      "T8-18"
+    ],
+    "new_source_ids": [
+      "PP-SRC-203",
+      "PP-SRC-204"
+    ],
+    "evidence_limitations": "Same-name entity excluded; industrial titles topical only; no verified international collaboration.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-021_Soleimani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-021_Soleimani_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at npc-rt.ir. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
+  },
+  {
+    "faculty_id": "AUT-022",
+    "core_areas_source": "Interpretable machine learning; Carbon capture optimization; Photobioreactor modelling; Blue hydrogen",
+    "method_tags_source": "Surrogate modelling; Process simulation; Multi-objective optimization; Machine learning",
+    "application_tags_source": "Droplet formation; CCS processes; Microalgae cultivation; Petrochemical energy",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-02",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "F-06",
+      "I-41",
+      "I-40",
+      "T8-18"
+    ],
+    "new_source_ids": [
+      "PP-SRC-205",
+      "PP-SRC-206"
+    ],
+    "evidence_limitations": "International links UNCERTAIN due to same-name merging; industry clinic is an announced initiative, not a contract.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-022_Rahmani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-022_Rahmani_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
+  },
+  {
+    "faculty_id": "AUT-023",
+    "core_areas_source": "Mixed-matrix membranes; ZIF/MOF fillers; CO2 separation; Interfacial engineering",
+    "method_tags_source": "Ligand-exchange synthesis; Membrane casting; Gas permeation testing; Interfacial characterization",
+    "application_tags_source": "CO2 capture; Gas separation; Dairy ultrafiltration; Heavy-metal removal",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "I-42",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-207",
+      "PP-SRC-208"
+    ],
+    "evidence_limitations": "Scholar Not Verified after two bounded attempts; Phase 1/2026 title discrepancy retained; CV access 403; no industrial or international claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-023_Raisi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-023_Raisi_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "No attributable Google Scholar profile could be verified after two bounded searches (direct-profile check, co-author-network check and targeted web search); metrics are reported as Not Verified rather than estimated or substituted."
+  },
+  {
+    "faculty_id": "AUT-025",
+    "core_areas_source": "Membrane fabrication; Membrane distillation; Oily-water treatment; Molecular dynamics simulation",
+    "method_tags_source": "Janus and bioinspired PVDF design; Surface modification; MD simulation; Electrocatalyst synthesis",
+    "application_tags_source": "Desalination; Oily wastewater; Hydrogen evolution; Fouling control",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "T8-18",
+      "F-01",
+      "F-07",
+      "I-44",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-211",
+      "PP-SRC-212"
+    ],
+    "evidence_limitations": "Scholar current email domain non-AUT; CV second access 403; no industrial contract; shared co-authorship noted.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-025_Ashtiani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-025_Ashtiani_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at srbiau.ac.ir. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
+  },
+  {
+    "faculty_id": "AUT-026",
+    "core_areas_source": "Gibbsian surface thermodynamics; Emulsion liquid membranes; Pickering emulsions; Microfluidics",
+    "method_tags_source": "Surface free-energy analysis; Microfluidic droplet generation; Nanoparticle synthesis; Equilibrium modelling",
+    "application_tags_source": "Drug delivery; Nanocapsules; Emulsion breaking; Separation",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "F-08",
+      "I-45",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-213",
+      "PP-SRC-214"
+    ],
+    "evidence_limitations": "2022-23 gap recorded; no international or industrial evidence; one recent DOI Unavailable.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-026_Zargarzadeh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-026_Zargarzadeh_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
+  },
+  {
+    "faculty_id": "AUT-027",
+    "core_areas_source": "Halloysite drug delivery; Hybrid pigments; G-quadruplex aptamers; Protein separation",
+    "method_tags_source": "Biopolymer interfacial assembly; Nanoclay functionalization; Spectroscopic binding analysis; pH-responsive release testing",
+    "application_tags_source": "Antibiotic delivery; Stable natural pigments; Biosensing; Biomedical separation",
+    "recent_publication_ids": [
+      "Scholar listing 2026"
+    ],
+    "representative_publication_ids": [
+      "Scholar cited listing 2026"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "T4-01",
+      "F-01",
+      "I-18",
+      "T8-18",
+      "Inline URL (no register ID)"
+    ],
+    "new_source_ids": [
+      "PP-SRC-215",
+      "PP-SRC-216"
+    ],
+    "evidence_limitations": "Scholar current email domain non-AUT; some chemistry attributions cautious; CV second access 403; patent is a published application.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-027_Zamiri_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-027_Zamiri_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at utoronto.ca. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
+  },
+  {
+    "faculty_id": "W-AUT-016",
+    "core_areas_source": "Biochar adsorbents; Bacterial cellulose composites; Nanocellulose hydrogels; Yeast-microalgae co-cultures",
+    "method_tags_source": "Adsorption experimentation; Nanocellulose fabrication; Microbial fuel cells; Co-culture bioprocessing",
+    "application_tags_source": "Wastewater remediation; Drug delivery; Carotenoid production; 3D-printed biomaterials",
+    "recent_publication_ids": [
+      "Official faculty record"
+    ],
+    "representative_publication_ids": [
+      "Official faculty record"
+    ],
+    "reused_source_ids": [
+      "U-AUT-00",
+      "U-AUT-01",
+      "U-AUT-03",
+      "U-AUT-07",
+      "T4-01",
+      "F-01",
+      "F-07",
+      "F-08",
+      "I-47",
+      "T8-18"
+    ],
+    "new_source_ids": [
+      "PP-SRC-217",
+      "PP-SRC-218"
+    ],
+    "evidence_limitations": "Scholar Not Verified after two bounded attempts; Emeritus status preserved without role claim; no industrial or international claim.",
+    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\W-AUT-016_Vahabzadeh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\W-AUT-016_Vahabzadeh_profile.pdf",
+    "production_row": true,
+    "superseded_rows": [],
+    "scholar_identity_status": "No attributable Google Scholar profile could be verified after two bounded searches (direct-profile check, co-author-network check and targeted web search); metrics are reported as Not Verified rather than estimated or substituted."
+  }
+]

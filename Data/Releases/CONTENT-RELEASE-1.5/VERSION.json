@@ -1,0 +1,19 @@
+{
+  "release_id": "CONTENT-RELEASE-1.5",
+  "version": "1.5",
+  "previous_release": "CONTENT-RELEASE-1.4",
+  "baseline": "PHASE3-FREEZE-2026-12-12 (unchanged)",
+  "generated": "2026-12-17",
+  "integration_stage": "ITERATION_8_2_SOURCE_ALIAS_RESOLUTION",
+  "source_audit": "PRODUCT_IMPROVEMENT_ITERATION_8: full scientific review of all 67 field pages (54 previously unreviewed pages read in full; 13 Iteration-7 pages spot-rechecked for shared issues)",
+  "corrections_integrated": [
+    "PC-0001..PC-0020 (from 1.2, unchanged)",
+    "CORR-0021 (from 1.3, canonical records unchanged)",
+    "CORR-0022 (from 1.4)",
+    "CORR-0023 (from 1.5)"
+  ],
+  "no_change_required": [],
+  "needs_human_decision": [],
+  "change_count": 2,
+  "note": "Versioned standalone successor release; CONTENT-RELEASE-1.4, CONTENT-RELEASE-1.3 and CONTENT-RELEASE-1.2 left immutable. CORR-0023 restores 21 topic->source and question->source relationships that CORR-0021/CORR-0022 removed from taxonomy records. The six source IDs involved (SRC-BI0010, SRC-BI0040, SRC-MA0001, SRC-MA0034, SRC-PI0067, SRC-RE0020) were mischaracterized in CORR-0021/CORR-0022 and related reports as 'non-existent' with 'no record in sources.json'; they actually exist in registry/sources.json as aliases of six real primary records, each with a REAL_DOI, but were unresolvable because the Builder resolves source_ids against primary IDs only. Each alias has been normalized to its canonical primary source ID (SRC-BI0010->SRC-RE0019, SRC-BI0040->SRC-EM0013, SRC-MA0001->SRC-RE0024, SRC-MA0034->SRC-EM0016, SRC-PI0067->SRC-SE0022, SRC-RE0020->SRC-BI0056). All 21 restored relationships are topically defensible (source title matches the topic/question). No valid source was removed; no duplicates introduced; no evidence status or confidence level changed."
+}

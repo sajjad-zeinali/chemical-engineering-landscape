@@ -1,0 +1,78 @@
+---
+import '../styles/global.css';
+import meta from '../data/meta.json';
+
+interface Props {
+  title: string;
+  description?: string;
+  crumbs?: { label: string; href?: string }[];
+}
+const { title, description = 'Evidence-based map of global Chemical Engineering research', crumbs = [] } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const nav = [
+  { href: '', label: 'Overview', matches: [] },
+  { href: 'explore/', label: 'Explore', matches: [] },
+  { href: 'taxonomy/', label: 'Fields', matches: ['taxonomy/', 'fields/', 'subfields/'] },
+  { href: 'faculty/', label: 'Researchers', matches: ['faculty/', 'publications/'] },
+  { href: 'evidence/', label: 'Evidence', matches: ['evidence/', 'claims/', 'sources/', 'topics/', 'questions/', 'methods/', 'technologies/'] },
+  { href: 'search/', label: 'Search', matches: [] },
+  { href: 'about/', label: 'About', matches: [] },
+];
+const footerNav = [
+  { href: '', label: 'Overview' }, { href: 'explore/', label: 'Explore' },
+  { href: 'taxonomy/', label: 'Fields' }, { href: 'faculty/', label: 'Researchers' },
+  { href: 'institutions/', label: 'Institutions' }, { href: 'trends/', label: 'Research trends' },
+  { href: 'evidence/', label: 'Evidence' }, { href: 'search/', label: 'Search' },
+  { href: 'about/', label: 'About' },
+];
+const path = Astro.url.pathname;
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content={description} />
+  <title>{title} — Chemical Engineering Research Landscape</title>
+  <link rel="icon" href={base + 'favicon.svg'} type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href={base}>ChE <span>Research Landscape</span></a>
+      <nav class="mainnav" aria-label="Primary navigation">
+        {nav.map((n) => {
+          const href = base + n.href;
+          const active = n.href === '' ? path === base || path === base.replace(/\/$/, '')
+            : n.matches.length ? n.matches.some((m) => path.startsWith(base + m)) : path.startsWith(href);
+          return <a href={href} aria-current={active ? 'page' : undefined}>{n.label}</a>;
+        })}
+      </nav>
+      <div class="header-meta">Data: {meta.release_id}</div>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    {crumbs.length > 0 && (
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href={base}>Home</a>{crumbs.map((c) => <span> / {c.href ? <a href={base + c.href}>{c.label}</a> : <span>{c.label}</span>}</span>)}
+      </nav>
+    )}
+    <slot />
+  </main>
+  <footer class="site-footer">
+    <div class="shell">
+      <nav aria-label="All sections">
+        <ul class="footer-nav">
+          {footerNav.map((n) => <li><a href={base + n.href}>{n.label}</a></li>)}
+        </ul>
+      </nav>
+      <p>A curated map of chemical engineering research · {meta.taxonomy_version && `Taxonomy v${meta.taxonomy_version}`} · vocabulary v{meta.vocabulary_version} · data release <span class="mono">{meta.release_id}</span>. The counts here describe this collection; they do not measure scientific importance or research quality.</p>
+    </div>
+  </footer>
+  <script>
+    import '../scripts/filter-ui';
+  </script>
+</body>
+</html>

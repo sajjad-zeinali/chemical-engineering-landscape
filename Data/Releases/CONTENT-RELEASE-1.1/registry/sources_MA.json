@@ -1,0 +1,995 @@
+[
+ {
+  "id": "SRC-MA0002",
+  "tier": "S1",
+  "title": "Copolymerization. I. A Basis for Comparing the Behavior of Monomers in Copolymerization; The Copolymerization of Styrene and Methyl Methacrylate",
+  "authors_or_org": "Frank R. Mayo; Frederick M. Lewis",
+  "year": 1944,
+  "doi": "10.1021/ja01237a052",
+  "url": "https://pubs.acs.org/doi/10.1021/ja01237a052",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society",
+  "locator": "J. Am. Chem. Soc. 66(9), 1594-1601",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-01"
+  ]
+ },
+ {
+  "id": "SRC-MA0003",
+  "tier": "S3",
+  "title": "Principles of Polymer Chemistry",
+  "authors_or_org": "Paul J. Flory",
+  "year": 1953,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://repository.cinec.edu/server/api/core/bitstreams/e6d54044-a816-4db9-88d3-c43fdbee6f65/content",
+  "access_date": "2026-12-12",
+  "publisher": "Cornell University Press",
+  "locator": "Ch. VIII (molecular weight distributions); p. 91, p. 321-322",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-01"
+  ]
+ },
+ {
+  "id": "SRC-MA0004",
+  "tier": "S1",
+  "title": "Controlled/\"living\" radical polymerization. Atom transfer radical polymerization in the presence of transition-metal complexes",
+  "authors_or_org": "Jin-Shan Wang; Krzysztof Matyjaszewski",
+  "year": 1995,
+  "doi": "10.1021/ja00125a035",
+  "url": "https://pubs.acs.org/doi/10.1021/ja00125a035",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society",
+  "locator": "J. Am. Chem. Soc. 117(20), 5614-5615",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-01"
+  ]
+ },
+ {
+  "id": "SRC-MA0005",
+  "tier": "S2",
+  "title": "Atom Transfer Radical Polymerization (ATRP): Current Status and Future Perspectives",
+  "authors_or_org": "Krzysztof Matyjaszewski",
+  "year": 2012,
+  "doi": "10.1021/ma3001719",
+  "url": "https://pubs.acs.org/doi/10.1021/ma3001719",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society",
+  "locator": "Macromolecules 45(10), 4015-4039",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-01"
+  ]
+ },
+ {
+  "id": "SRC-MA0006",
+  "tier": "S3",
+  "title": "Principles of Polymer Processing, 2nd Edition",
+  "authors_or_org": "Zehev Tadmor; Costas G. Gogos",
+  "year": 2006,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://www.wiley-vch.de/en/areas-interest/natural-sciences/principles-of-polymer-processing-978-0-471-38770-1",
+  "access_date": "2026-12-12",
+  "publisher": "John Wiley & Sons",
+  "locator": "ISBN 978-0-471-38770-1; Ch. 5-8 (melting, pumping, mixing, devolatilization); Ch. 12-13 (die forming, molding)",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-02"
+  ]
+ },
+ {
+  "id": "SRC-MA0007",
+  "tier": "S3",
+  "title": "Polymer Melt Processing: Foundations in Fluid Mechanics and Heat Transfer",
+  "authors_or_org": "Morton M. Denn",
+  "year": 2008,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://assets.cambridge.org/97805218/99697/excerpt/9780521899697_excerpt.pdf",
+  "access_date": "2026-12-12",
+  "publisher": "Cambridge University Press",
+  "locator": "ISBN 978-0-521-89969-7; Ch. 1 (extrusion, injection molding, compression molding)",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-02"
+  ]
+ },
+ {
+  "id": "SRC-MA0008",
+  "tier": "S2",
+  "title": "The key technologies for fiber-reinforced polymer composites manufacturing: A state-of-the-art review",
+  "authors_or_org": "Zheng Cao; Lihua Zhan; Bolin Ma; Shujian Li; Min Xie; Jinzhan Guo",
+  "year": 2025,
+  "doi": "10.1016/j.tws.2025.113773",
+  "url": "https://doi.org/10.1016/j.tws.2025.113773",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Thin-Walled Structures)",
+  "locator": "Abstract and Conclusions sections",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-02"
+  ]
+ },
+ {
+  "id": "SRC-MA0009",
+  "tier": "S2",
+  "title": "Toxicity of metal and metal oxide nanoparticles: a review",
+  "authors_or_org": "Ayse Busra Sengul; Eylem Asmatulu",
+  "year": 2020,
+  "doi": "10.1007/s10311-020-01033-6",
+  "url": "https://link.springer.com/article/10.1007/s10311-020-01033-6",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Environmental Chemistry Letters)",
+  "locator": "Environ. Chem. Lett. 18, 1659-1683; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-03"
+  ]
+ },
+ {
+  "id": "SRC-MA0010",
+  "tier": "S2",
+  "title": "Nanoparticle Toxicology",
+  "authors_or_org": "Wen Yang; Lin Wang; Evan M. Mettenbrink; Paul L. DeAngelis; Stefan Wilhelm",
+  "year": 2021,
+  "doi": "10.1146/annurev-pharmtox-032320-110338",
+  "url": "https://www.annualreviews.org/doi/10.1146/annurev-pharmtox-032320-110338",
+  "access_date": "2026-12-12",
+  "publisher": "Annual Reviews",
+  "locator": "Annu. Rev. Pharmacol. Toxicol. 61, 269-289; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-03"
+  ]
+ },
+ {
+  "id": "SRC-MA0011",
+  "tier": "S2",
+  "title": "Engineered nanomaterials in the environment: Are they safe?",
+  "authors_or_org": "Jian Zhao; Meiqi Lin; et al.",
+  "year": 2021,
+  "doi": "10.1080/10643389.2020.1764279",
+  "url": "https://www.tandfonline.com/doi/full/10.1080/10643389.2020.1764279",
+  "access_date": "2026-12-12",
+  "publisher": "Taylor & Francis (Critical Reviews in Environmental Science and Technology)",
+  "locator": "Crit. Rev. Environ. Sci. Technol. 51(14), 1443-1478; Abstract and Sec. 5",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-03"
+  ]
+ },
+ {
+  "id": "SRC-MA0012",
+  "tier": "S1",
+  "title": "Adsorption of Gases in Multimolecular Layers",
+  "authors_or_org": "Stephen Brunauer; P. H. Emmett; Edward Teller",
+  "year": 1938,
+  "doi": "10.1021/ja01269a023",
+  "url": "https://pubs.acs.org/doi/10.1021/ja01269a023",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society",
+  "locator": "J. Am. Chem. Soc. 60(2), 309-319; BET equation and linear form",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-04"
+  ]
+ },
+ {
+  "id": "SRC-MA0013",
+  "tier": "S5",
+  "title": "Surface Area Analysis Using the Brunauer-Emmett-Teller (BET) Method: Scientific Operating Procedure Series: SOP-C (ERDC/EL SR-16-3)",
+  "authors_or_org": "U.S. Army Engineer Research and Development Center",
+  "year": 2016,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://usace.contentdm.oclc.org/digital/api/collection/p266001coll1/id/3767/download",
+  "access_date": "2026-12-12",
+  "publisher": "U.S. Army Corps of Engineers / ERDC",
+  "locator": "Sec. 1.3 (BET theory), equations 1-3",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-04"
+  ]
+ },
+ {
+  "id": "SRC-MA0014",
+  "tier": "S1",
+  "title": "Design and synthesis of an exceptionally stable and highly porous metal-organic framework",
+  "authors_or_org": "Hailian Li; Mohamed Eddaoudi; M. O'Keeffe; Omar M. Yaghi",
+  "year": 1999,
+  "doi": "10.1038/46248",
+  "url": "https://www.nature.com/articles/46248",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Portfolio",
+  "locator": "Nature 402, 276-279; Fig. 3 (N2 isotherm)",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-04"
+  ]
+ },
+ {
+  "id": "SRC-MA0015",
+  "tier": "S2",
+  "title": "The Chemistry and Applications of Metal-Organic Frameworks",
+  "authors_or_org": "Hiroyasu Furukawa; Kyle E. Cordova; Michael O'Keeffe; Omar M. Yaghi",
+  "year": 2013,
+  "doi": "10.1126/science.1230444",
+  "url": "https://yaghi.berkeley.edu/pdfPublications/13-sci-mof-rev.pdf",
+  "access_date": "2026-12-12",
+  "publisher": "American Association for the Advancement of Science (Science)",
+  "locator": "Science 341, 1230444; MOF-5 discussion and >20,000 MOFs statement",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-04"
+  ]
+ },
+ {
+  "id": "SRC-MA0016",
+  "tier": "S1",
+  "title": "Hydrogen storage in microporous metal-organic frameworks",
+  "authors_or_org": "Nathaniel L. Rosi; Juergen Eckert; Mohamed Eddaoudi; David T. Vodak; Jaheon Kim; Michael O'Keeffe; Omar M. Yaghi",
+  "year": 2003,
+  "doi": "10.1126/science.1083440",
+  "url": "https://doi.org/10.1126/science.1083440",
+  "access_date": "2026-12-12",
+  "publisher": "American Association for the Advancement of Science (Science)",
+  "locator": "Science 300(5622), 1127-1129",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-04"
+  ]
+ },
+ {
+  "id": "SRC-MA0017",
+  "tier": "S1",
+  "title": "A chemically functionalizable nanoporous material [Cu3(TMA)2(H2O)3]n",
+  "authors_or_org": "S. S.-Y. Chui; S. M.-F. Lo; J. P. H. Charmant; A. G. Orpen; I. D. Williams",
+  "year": 1999,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://www.nature.com/articles/nnano.2014.158",
+  "access_date": "2026-12-12",
+  "publisher": "American Association for the Advancement of Science (Science)",
+  "locator": "Science 283, 1148-1150; bibliographic record verified in Nature Nanotechnology milestone article",
+  "verification_status": "PARTIAL_BIBLIOGRAPHIC",
+  "fields": [
+   "FLD-MA-04"
+  ]
+ },
+ {
+  "id": "SRC-MA0018",
+  "tier": "S2",
+  "title": "Structural analysis of hierarchically organized zeolites",
+  "authors_or_org": "Sharon Mitchell; Ana B. Pinar; Jeffrey Kenvin; Paolo Crivelli; Jorg Karger; Javier Perez-Ramirez",
+  "year": 2015,
+  "doi": "10.1038/ncomms9633",
+  "url": "https://www.nature.com/articles/ncomms9633",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Portfolio",
+  "locator": "Nat. Commun. 6, 8633; Abstract and Fig. caption",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-04"
+  ]
+ },
+ {
+  "id": "SRC-MA0019",
+  "tier": "S2",
+  "title": "Tailoring and visualizing the pore architecture of hierarchical zeolites",
+  "authors_or_org": "Ying Wei; Tanja E. Parmentier; Krijn P. de Jong; Jovana Zecevic",
+  "year": 2015,
+  "doi": "10.1039/C5CS00155B",
+  "url": "https://pubs.rsc.org/en/content/articlehtml/2015/cs/c5cs00155b",
+  "access_date": "2026-12-12",
+  "publisher": "Royal Society of Chemistry",
+  "locator": "Chem. Soc. Rev. 2015; Abstract and Sec. 4",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-04"
+  ]
+ },
+ {
+  "id": "SRC-MA0020",
+  "tier": "S2",
+  "title": "Hierarchically-Ordered Zeolites: A Critical Assessment",
+  "authors_or_org": "Martin Hartmann",
+  "year": 2021,
+  "doi": "10.1002/admi.202001841",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/admi.202001841",
+  "access_date": "2026-12-12",
+  "publisher": "Wiley (Advanced Materials Interfaces)",
+  "locator": "Adv. Mater. Interfaces 2021, 2001841; Abstract and introduction",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-04"
+  ]
+ },
+ {
+  "id": "SRC-MA0021",
+  "tier": "S1",
+  "title": "Electric Field Effect in Atomically Thin Carbon Films",
+  "authors_or_org": "K. S. Novoselov; A. K. Geim; S. V. Morozov; D. Jiang; Y. Zhang; S. V. Dubonos; I. V. Grigorieva; A. A. Firsov",
+  "year": 2004,
+  "doi": "10.1126/science.1102896",
+  "url": "https://www.science.org/doi/10.1126/science.1102896",
+  "access_date": "2026-12-12",
+  "publisher": "American Association for the Advancement of Science (Science)",
+  "locator": "Science 306(5696), 666-669; Abstract and Methods",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-05"
+  ]
+ },
+ {
+  "id": "SRC-MA0022",
+  "tier": "S1",
+  "title": "Preparation of Graphitic Oxide",
+  "authors_or_org": "William S. Hummers Jr.; Richard E. Offeman",
+  "year": 1958,
+  "doi": "10.1021/ja01539a017",
+  "url": "https://pubs.acs.org/doi/10.1021/ja01539a017",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society",
+  "locator": "J. Am. Chem. Soc. 80(6), 1339",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-05"
+  ]
+ },
+ {
+  "id": "SRC-MA0023",
+  "tier": "S1",
+  "title": "Two-Dimensional Nanocrystals Produced by Exfoliation of Ti3AlC2",
+  "authors_or_org": "Michael Naguib; Murat Kurtoglu; Volker Presser; Jun Lu; Junjie Niu; Min Heon; Lars Hultman; Yury Gogotsi; Michel W. Barsoum",
+  "year": 2011,
+  "doi": "10.1002/adma.201102306",
+  "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/adma.201102306",
+  "access_date": "2026-12-12",
+  "publisher": "Wiley (Advanced Materials)",
+  "locator": "Adv. Mater. 23(37), 4248-4253",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-05"
+  ]
+ },
+ {
+  "id": "SRC-MA0024",
+  "tier": "S1",
+  "title": "Two-Dimensional Transition Metal Carbides",
+  "authors_or_org": "Michael Naguib; Olha Mashtalir; Joshua Carle; Volker Presser; Jun Lu; Lars Hultman; Yury Gogotsi; Michel W. Barsoum",
+  "year": 2012,
+  "doi": "10.1021/nn204153h",
+  "url": "https://pubs.acs.org/doi/10.1021/nn204153h",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society",
+  "locator": "ACS Nano 6(2), 1322-1331; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-05"
+  ]
+ },
+ {
+  "id": "SRC-MA0025",
+  "tier": "S2",
+  "title": "25th Anniversary Article: MXenes: A New Family of Two-Dimensional Materials",
+  "authors_or_org": "Michael Naguib; Vadym N. Mochalin; Michel W. Barsoum; Yury Gogotsi",
+  "year": 2014,
+  "doi": "10.1002/adma.201304138",
+  "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.201304138",
+  "access_date": "2026-12-12",
+  "publisher": "Wiley (Advanced Materials)",
+  "locator": "Adv. Mater. 26(7), 992-1005; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-05"
+  ]
+ },
+ {
+  "id": "SRC-MA0026",
+  "tier": "S1",
+  "title": "Two-Dimensional, Ordered, Double Transition Metals Carbides (MXenes)",
+  "authors_or_org": "Babak Anasori; Yu Xie; Majid Beidaghi; Jun Lu; et al.",
+  "year": 2015,
+  "doi": "10.1021/acsnano.5b03591",
+  "url": "https://pubs.acs.org/doi/10.1021/acsnano.5b03591",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society",
+  "locator": "ACS Nano 9(10), 9507-9516",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-05"
+  ]
+ },
+ {
+  "id": "SRC-MA0027",
+  "tier": "S1",
+  "title": "Hydrophilic Gels for Biological Use",
+  "authors_or_org": "O. Wichterle; D. Lim",
+  "year": 1960,
+  "doi": "10.1038/185117a0",
+  "url": "https://www.nature.com/articles/185117a0",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Portfolio",
+  "locator": "Nature 185, 117-118",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-06"
+  ]
+ },
+ {
+  "id": "SRC-MA0028",
+  "tier": "S2",
+  "title": "Responsive Polymers as Smart Nanomaterials Enable Diverse Applications",
+  "authors_or_org": "Jing Zhao; Victoria E. Lee; Rui Liu; Rodney D. Priestley",
+  "year": 2019,
+  "doi": "10.1146/annurev-chembioeng-060718-030155",
+  "url": "https://www.annualreviews.org/doi/10.1146/annurev-chembioeng-060718-030155",
+  "access_date": "2026-12-12",
+  "publisher": "Annual Reviews",
+  "locator": "Annu. Rev. Chem. Biomol. Eng. 10, 361-382; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-06"
+  ]
+ },
+ {
+  "id": "SRC-MA0029",
+  "tier": "S2",
+  "title": "Stimuli-responsive polymers and their applications",
+  "authors_or_org": "Menglian Wei; Yongfeng Gao; Xue Li; Michael J. Serpe",
+  "year": 2017,
+  "doi": "10.1039/C6PY01585A",
+  "url": "https://pubs.rsc.org/en/content/articlehtml/2017/py/c6py01585a",
+  "access_date": "2026-12-12",
+  "publisher": "Royal Society of Chemistry",
+  "locator": "Polym. Chem. 8, 127-143; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-06"
+  ]
+ },
+ {
+  "id": "SRC-MA0030",
+  "tier": "S2",
+  "title": "Poly(n-isopropylacrylamide): experiment, theory and application",
+  "authors_or_org": "H. G. Schild",
+  "year": 1992,
+  "doi": "10.1016/0079-6700(92)90023-R",
+  "url": "https://doi.org/10.1016/0079-6700(92)90023-R",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Progress in Polymer Science)",
+  "locator": "Prog. Polym. Sci. 17, 163-249; bibliographic record verified in Chem 4, 2084 (2018)",
+  "verification_status": "PARTIAL_BIBLIOGRAPHIC",
+  "fields": [
+   "FLD-MA-06"
+  ]
+ },
+ {
+  "id": "SRC-MA0031",
+  "tier": "S2",
+  "title": "Self-healing polymers",
+  "authors_or_org": "Siyang Wang; Marek W. Urban",
+  "year": 2020,
+  "doi": "10.1038/s41578-020-0202-4",
+  "url": "https://www.nature.com/articles/s41578-020-0202-4",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Portfolio",
+  "locator": "Nat. Rev. Mater. 5, 562-583; Abstract and Fig. list",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-06"
+  ]
+ },
+ {
+  "id": "SRC-MA0032",
+  "tier": "S1",
+  "title": "Flexible triboelectric generator",
+  "authors_or_org": "Feng-Ru Fan; Zhong-Qun Tian; Zhong Lin Wang",
+  "year": 2012,
+  "doi": "10.1016/j.nanoen.2012.01.004",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2211285512000481",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Nano Energy)",
+  "locator": "Nano Energy 1(2), 328-334; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-06"
+  ]
+ },
+ {
+  "id": "SRC-MA0033",
+  "tier": "S1",
+  "title": "Nanoscale triboelectric-effect-enabled energy conversion for sustainably powering portable electronics",
+  "authors_or_org": "Sihong Wang; Long Lin; Zhong Lin Wang",
+  "year": 2012,
+  "doi": "10.1021/nl303573d",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/23130843",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society (Nano Letters)",
+  "locator": "Nano Lett. 12(12), 6339-6346; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-06"
+  ]
+ },
+ {
+  "id": "SRC-MA0035",
+  "tier": "S1",
+  "title": "Standards and figure-of-merits for quantifying the performance of triboelectric nanogenerators",
+  "authors_or_org": "Yunlong Zi; Simiao Niu; Jie Wang; Zhen Wen; Wei Tang; Zhong Lin Wang",
+  "year": 2015,
+  "doi": "10.1038/ncomms9376",
+  "url": "https://www.nature.com/articles/ncomms9376",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Portfolio",
+  "locator": "Nat. Commun. 6, 8376; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-06"
+  ]
+ },
+ {
+  "id": "SRC-MA0036",
+  "tier": "S2",
+  "title": "Graphene and graphene oxide as new class of materials for corrosion control and protection: Present status and future scenario",
+  "authors_or_org": "Dheeraj Singh Chauhan; M. A. Quraishi; K. R. Ansari; Tawfik A. Saleh",
+  "year": 2020,
+  "doi": "10.1016/j.porgcoat.2020.105741",
+  "url": "https://doi.org/10.1016/j.porgcoat.2020.105741",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Progress in Organic Coatings)",
+  "locator": "Prog. Org. Coat. 147, 105741; Highlights and Summary and Outlook",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-07"
+  ]
+ },
+ {
+  "id": "SRC-MA0037",
+  "tier": "S2",
+  "title": "Review of the Application of Graphene-Based Coatings as Anticorrosion Layers",
+  "authors_or_org": "Karolina Ollik; Marek Lieder",
+  "year": 2020,
+  "doi": "10.3390/coatings10090883",
+  "url": "https://www.mdpi.com/2079-6412/10/9/883",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Coatings)",
+  "locator": "Coatings 10(9), 883; Abstract and Sec. 7 (Conclusions)",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-07"
+  ]
+ },
+ {
+  "id": "SRC-MA0038",
+  "tier": "S2",
+  "title": "Review of Recent Developments in the Formulation of Graphene-Based Coatings for the Corrosion Protection of Metals and Alloys",
+  "authors_or_org": "Bronach Healy; Tian Yu; Daniele da Silva Alves; Carmel B. Breslin",
+  "year": 2020,
+  "doi": "10.3390/cmd1030015",
+  "url": "https://www.mdpi.com/2624-5558/1/3/15",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Corrosion and Materials Degradation)",
+  "locator": "Corros. Mater. Degrad. 1(3), 296-327; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-07"
+  ]
+ },
+ {
+  "id": "SRC-MA0039",
+  "tier": "S3",
+  "title": "Additive Manufacturing Technologies, 3rd Edition",
+  "authors_or_org": "Ian Gibson; David Rosen; Brent Stucker; Mahyar Khorasani",
+  "year": 2021,
+  "doi": "10.1007/978-3-030-56127-7",
+  "url": "https://link.springer.com/book/10.1007/978-3-030-56127-7",
+  "access_date": "2026-12-12",
+  "publisher": "Springer",
+  "locator": "ISBN 978-3-030-56126-0; Ch. 1-3, 5 (powder bed fusion), 8 (binder jetting)",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-08"
+  ]
+ },
+ {
+  "id": "SRC-MA0040",
+  "tier": "S2",
+  "title": "4D Printing: Multi-Material Shape Change",
+  "authors_or_org": "Skylar Tibbits",
+  "year": 2014,
+  "doi": "10.1002/ad.1710",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1002/ad.1710",
+  "access_date": "2026-12-12",
+  "publisher": "Wiley (Architectural Design)",
+  "locator": "Archit. Design 84(1), 116-121; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-08"
+  ]
+ },
+ {
+  "id": "SRC-MA0041",
+  "tier": "S2",
+  "title": "3D bioprinting of tissues and organs",
+  "authors_or_org": "Sean V. Murphy; Anthony Atala",
+  "year": 2014,
+  "doi": "10.1038/nbt.2958",
+  "url": "https://www.nature.com/articles/nbt.2958",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Portfolio (Nature Biotechnology)",
+  "locator": "Nat. Biotechnol. 32, 773-785; Abstract and Figs. 1-3",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-08"
+  ]
+ },
+ {
+  "id": "SRC-MA0042",
+  "tier": "S2",
+  "title": "Recent advances in bioprinting techniques: approaches, applications and future prospects",
+  "authors_or_org": "Jipeng Li; Mingjiao Chen; Xianqun Fan; Huifang Zhou",
+  "year": 2016,
+  "doi": "10.1186/s12967-016-1028-0",
+  "url": "https://translational-medicine.biomedcentral.com/articles/10.1186/s12967-016-1028-0",
+  "access_date": "2026-12-12",
+  "publisher": "BMC (Journal of Translational Medicine)",
+  "locator": "J. Transl. Med. 14, 271; Abstract and key-points section",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-08"
+  ]
+ },
+ {
+  "id": "SRC-MA0043",
+  "tier": "S2",
+  "title": "The 2021 flexible and printed electronics roadmap",
+  "authors_or_org": "Yvan Bonnassieux; Christoph J. Brabec; Yong Cao; Tricia Breen Carmichael; Michael L. Chabinyc; et al.",
+  "year": 2021,
+  "doi": "10.1088/2058-8585/abf986",
+  "url": "https://iopscience.iop.org/article/10.1088/2058-8585/abf986",
+  "access_date": "2026-12-12",
+  "publisher": "IOP Publishing (Flexible and Printed Electronics)",
+  "locator": "Flex. Print. Electron. 6(2), 023001; Abstract and Sec. on organic semiconductors",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-08"
+  ]
+ },
+ {
+  "id": "SRC-MA0044",
+  "tier": "S2",
+  "title": "A Review on Printed Electronics: Fabrication Methods, Inks, Substrates, Applications and Environmental Impacts",
+  "authors_or_org": "Jenny Wiklund; Alp Karakoc; Timo Palko; Haydar Yigitler; Kalle Ruttik; Riku Jantti; Jukka Paltakari",
+  "year": 2021,
+  "doi": "10.3390/jmmp5030089",
+  "url": "https://www.mdpi.com/2504-4494/5/3/89",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Journal of Manufacturing and Materials Processing)",
+  "locator": "J. Manuf. Mater. Process. 5(3), 89; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-08"
+  ]
+ },
+ {
+  "id": "SRC-MA0045",
+  "tier": "S1",
+  "title": "Intrinsic peroxidase-like activity of ferromagnetic nanoparticles",
+  "authors_or_org": "Lizeng Gao; Jie Zhuang; Leng Nie; Jinbin Zhang; Yu Zhang; Ning Gu; Taihong Wang; Jing Feng; Dongling Yang; Sarah Perrett; Xiyun Yan",
+  "year": 2007,
+  "doi": "10.1038/nnano.2007.260",
+  "url": "https://www.nature.com/articles/nnano.2007.260",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Portfolio (Nature Nanotechnology)",
+  "locator": "Nat. Nanotechnol. 2(9), 577-583; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-03"
+  ]
+ },
+ {
+  "id": "SRC-MA0046",
+  "tier": "S1",
+  "title": "Nanometre diameter fibres of polymer, produced by electrospinning",
+  "authors_or_org": "Darrell H. Reneker; Iksoo Chun",
+  "year": 1996,
+  "doi": "10.1088/0957-4484/7/3/009",
+  "url": "https://iopscience.iop.org/article/10.1088/0957-4484/7/3/009",
+  "access_date": "2026-12-12",
+  "publisher": "IOP Publishing (Nanotechnology)",
+  "locator": "Nanotechnology 7(3), 216; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-03"
+  ]
+ },
+ {
+  "id": "SRC-MA0047",
+  "tier": "S2",
+  "title": "Electrospinning and electrospun nanofibers: methods, materials, and applications",
+  "authors_or_org": "Jian Xue; Tong Wu; Yong Dai; Younan Xia",
+  "year": 2019,
+  "doi": "10.1021/acs.chemrev.8b00593",
+  "url": "https://pubs.acs.org/chreay/article/119/8/5298/879189/Electrospinning-and-Electrospun-Nanofibers-Methods",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society (Chemical Reviews)",
+  "locator": "Chem. Rev. 119(8), 5298-5415; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-03"
+  ]
+ },
+ {
+  "id": "SRC-MA0048",
+  "tier": "S2",
+  "title": "Electrospinning of nanofibres",
+  "authors_or_org": "Dongxiao Ji; Yagai Lin; Xinyue Guo; Brindha Ramasubramanian; et al.",
+  "year": 2024,
+  "doi": "10.1038/s43586-023-00278-z",
+  "url": "https://www.nature.com/articles/s43586-023-00278-z",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Portfolio (Nature Reviews Methods Primers)",
+  "locator": "Nat. Rev. Methods Primers 4, 1; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-03"
+  ]
+ },
+ {
+  "id": "SRC-MA0049",
+  "tier": "S2",
+  "title": "Multi-Stimuli-Responsive Polymer Particles, Films, and Hydrogels for Drug Delivery",
+  "authors_or_org": "Xiao Fu; Leticia Hosta-Rigau",
+  "year": 2018,
+  "doi": "10.1016/j.chempr.2018.07.002",
+  "url": "https://www.cell.com/chem/fulltext/S2451-9294(18)30312-7",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Chem)",
+  "locator": "Chem 4(9), 2084-2107; Summary and pH/Temperature section",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-03",
+   "FLD-MA-06"
+  ]
+ },
+ {
+  "id": "SRC-MA0050",
+  "tier": "S2",
+  "title": "A comprehensive review on fiber-reinforced polymer composites: Raw materials to applications, recycling, and waste management",
+  "authors_or_org": "Bibekananda De; Madhab Bera; Debashish Bhattacharjee; Bankim Chandra Ray; Subrata Mukherjee",
+  "year": 2024,
+  "doi": "10.1016/j.pmatsci.2024.101326",
+  "url": "https://doi.org/10.1016/j.pmatsci.2024.101326",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Progress in Materials Science)",
+  "locator": "Prog. Mater. Sci. 2024, 101326; Abstract and recycling section",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-02"
+  ]
+ },
+ {
+  "id": "SRC-MA0051",
+  "tier": "S2",
+  "title": "Advancements in fiber-reinforced polymer (FRP) composites: an extensive review",
+  "authors_or_org": "S. Mahboubizadeh; A. Sadeq; Z. Arzaqi",
+  "year": 2024,
+  "doi": "10.1007/s43939-024-00091-9",
+  "url": "https://link.springer.com/article/10.1007/s43939-024-00091-9",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Discover Materials)",
+  "locator": "Discov. Mater. 4, 22; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-02"
+  ]
+ },
+ {
+  "id": "SRC-MA0052",
+  "tier": "S2",
+  "title": "Review of digital printing technologies for electronic materials",
+  "authors_or_org": "Kye-Si Kwon; Md Khalilur Rahman; Thanh Huy Phung; Stephen D. Hoath; Sunho Jeong; Jang Sub Kim",
+  "year": 2020,
+  "doi": "10.1088/2058-8585/abc8ca",
+  "url": "https://iopscience.iop.org/article/10.1088/2058-8585/abc8ca",
+  "access_date": "2026-12-12",
+  "publisher": "IOP Publishing (Flexible and Printed Electronics)",
+  "locator": "Flex. Print. Electron. 5(4), 043003; Abstract",
+  "verification_status": "VERIFIED",
+  "fields": [
+   "FLD-MA-08"
+  ]
+ },
+ {
+  "id": "SRC-MA0053",
+  "tier": "S2",
+  "title": "Blend Miscibility and the Flory-Huggins Interaction Parameter: A Critical Examination",
+  "authors_or_org": "Michael Tambasco; J. E. G. Lipson; Julia S. Higgins",
+  "year": 2006,
+  "doi": "10.1021/ma060304r",
+  "url": "https://doi.org/10.1021/ma060304r",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society (Macromolecules)",
+  "locator": "Macromolecules 39(14), 4860-4868; bibliographic metadata verified via Crossref API record",
+  "verification_status": "VERIFIED_CROSSREF",
+  "fields": [
+   "FLD-MA-01"
+  ]
+ },
+ {
+  "id": "SRC-MA0054",
+  "tier": "S1",
+  "title": "Predicting the Flory-Huggins chi Parameter for Polymers with Stiffness Mismatch from Molecular Dynamics Simulations",
+  "authors_or_org": "Daniel J. Kozuch; Wenlin Zhang; Scott T. Milner",
+  "year": 2016,
+  "doi": "10.3390/polym8060241",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6432250/",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Polymers); open-access copy in US National Library of Medicine PMC",
+  "locator": "Polymers 8(6), 241; Eq. 1 chi(T)=chiS+chiH/T; Eq. 2 beta*DeltaF/N = phiA/N_A ln(phiA) + phiB/N_B ln(phiB) + chi*phiA*phiB; sections 1.1-1.4",
+  "verification_status": "VERIFIED_FULL_TEXT",
+  "fields": [
+   "FLD-MA-01"
+  ]
+ },
+ {
+  "id": "SRC-MA0055",
+  "tier": "S1",
+  "title": "Molecular simulation of polymer blend miscibility: a predictive thermodynamic framework anchored in Flory-Huggins interaction metrics",
+  "authors_or_org": "Syed Ezaz Haider Gilani; Umer Mehmood; Muhammad Younas; Muhammad Hamza Rasheed",
+  "year": 2025,
+  "doi": "10.1080/08927022.2025.2567932",
+  "url": "https://doi.org/10.1080/08927022.2025.2567932",
+  "access_date": "2026-12-12",
+  "publisher": "Taylor & Francis (Molecular Simulation)",
+  "locator": "Molecular Simulation 51(15), 999-1007; bibliographic metadata and abstract/aim verified via Crossref API record",
+  "verification_status": "VERIFIED_CROSSREF",
+  "fields": [
+   "FLD-MA-01"
+  ]
+ },
+ {
+  "id": "SRC-MA0056",
+  "tier": "S2",
+  "title": "Morphologies, Compatibilization and Properties of Immiscible PLA-Based Blends with Engineering Polymers: An Overview of Recent Works",
+  "authors_or_org": "Amulya Raj; Mohamed Yousfi; Kalappa Prashantha; Cedric Samuel",
+  "year": 2024,
+  "doi": "10.3390/polym16131776",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244106/",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Polymers); open-access copy in US National Library of Medicine PMC",
+  "locator": "Polymers 16(13), 1776; section 2 (fundamental concepts), Eq. 1-4 (capillary number, Rlim, phase inversion), section 2.3 (compatibilization)",
+  "verification_status": "VERIFIED_FULL_TEXT",
+  "fields": [
+   "FLD-MA-01"
+  ]
+ },
+ {
+  "id": "SRC-MA0057",
+  "tier": "S1",
+  "title": "Regulation of Structure and Anion-Exchange Performance of Layered Double Hydroxide: Function of the Metal Cation Composition of a Brucite-like Layer",
+  "authors_or_org": "Luwen Tang; Xiangli Xie; Cunjun Li; Yanqi Xu; Wenfeng Zhu; Linjiang Wang",
+  "year": 2022,
+  "doi": "10.3390/ma15227983",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9697245/",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Materials); open-access copy in US National Library of Medicine PMC",
+  "locator": "Materials 15(22), 7983; Abstract; sections 1-4 (intercalation driving force, interlayer domain, morphology)",
+  "verification_status": "VERIFIED_FULL_TEXT",
+  "fields": [
+   "FLD-MA-05"
+  ]
+ },
+ {
+  "id": "SRC-MA0058",
+  "tier": "S2",
+  "title": "Synthesis of two-dimensional layered double hydroxides: a systematic overview",
+  "authors_or_org": "Zongkun Chen; Qiqi Fan; Minghua Huang; Helmut Colfen",
+  "year": 2022,
+  "doi": "10.1039/d2ce00511e",
+  "url": "https://doi.org/10.1039/d2ce00511e",
+  "access_date": "2026-12-12",
+  "publisher": "Royal Society of Chemistry (CrystEngComm)",
+  "locator": "CrystEngComm 24(26), 4639-4655; bibliographic metadata verified via Crossref API record; top-down and bottom-up preparation strategies",
+  "verification_status": "VERIFIED_CROSSREF",
+  "fields": [
+   "FLD-MA-05"
+  ]
+ },
+ {
+  "id": "SRC-MA0059",
+  "tier": "S2",
+  "title": "Preparation and application of layered double hydroxide nanosheets",
+  "authors_or_org": "Yaping Zhang; Huifang Xu; Song Lu",
+  "year": 2021,
+  "doi": "10.1039/d1ra03289e",
+  "url": "https://doi.org/10.1039/d1ra03289e",
+  "access_date": "2026-12-12",
+  "publisher": "Royal Society of Chemistry (RSC Advances)",
+  "locator": "RSC Adv. 11(39), 24254-24281; bibliographic metadata verified via Crossref API record; applications in catalysts, polymer/LDH nanocomposites, anion exchange, supercapacitors, flame retardants",
+  "verification_status": "VERIFIED_CROSSREF",
+  "fields": [
+   "FLD-MA-05"
+  ]
+ },
+ {
+  "id": "SRC-MA0060",
+  "tier": "S2",
+  "title": "A Review of Structural Adhesive Joints in Hybrid Joining Processes",
+  "authors_or_org": "Sofia Maggiore; Mariana D. Banea; Paola Stagnaro; Giorgio Luciano",
+  "year": 2021,
+  "doi": "10.3390/polym13223961",
+  "url": "https://doi.org/10.3390/polym13223961",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Polymers)",
+  "locator": "Polymers 13(22), 3961; abstract; adhesive classes by chemical nature and hybrid-joining overview; bibliographic metadata verified via Crossref API record",
+  "verification_status": "VERIFIED_CROSSREF",
+  "fields": [
+   "FLD-MA-07"
+  ]
+ },
+ {
+  "id": "SRC-MA0061",
+  "tier": "S2",
+  "title": "Associative thickeners for waterborne paints: Structure, characterization, rheology, and modeling",
+  "authors_or_org": "Ronald G. Larson; Antony K. Van Dyk; Tanmay Chatterjee; Valeriy V. Ginzburg",
+  "year": 2022,
+  "doi": "10.1016/j.progpolymsci.2022.101546",
+  "url": "https://doi.org/10.1016/j.progpolymsci.2022.101546",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Progress in Polymer Science)",
+  "locator": "Prog. Polym. Sci. 129, 101546; author list and bibliographic metadata verified via publisher journal issue listing and citing Crossref records; HEUR/HASE/HMHEC associative-thickener classes",
+  "verification_status": "VERIFIED_BIBLIOGRAPHIC",
+  "fields": [
+   "FLD-MA-07"
+  ]
+ },
+ {
+  "id": "SRC-MA0062",
+  "tier": "S2",
+  "title": "Applied rheology and architectural coating performance",
+  "authors_or_org": "Richard R. Eley",
+  "year": 2019,
+  "doi": "10.1007/s11998-019-00187-5",
+  "url": "https://link.springer.com/article/10.1007/s11998-019-00187-5",
+  "access_date": "2026-12-12",
+  "publisher": "Springer Nature (Journal of Coatings Technology and Research)",
+  "locator": "J. Coat. Technol. Res. 16, 263-305 (published 25 March 2019); review article abstract; controlled-stress rheometry, shear-stress mapping, yield stress, flocculation and sedimentation",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-MA-07"
+  ]
+ },
+ {
+  "id": "SRC-MA0063",
+  "tier": "S2",
+  "title": "Application of zeolites as non-phosphate detergent builders: A review",
+  "authors_or_org": "Esmat Koohsaryan; Mansoor Anbia; Mohammad Maghsoodlu",
+  "year": 2020,
+  "doi": "10.1016/j.jece.2020.104287",
+  "url": "https://doi.org/10.1016/j.jece.2020.104287",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Journal of Environmental Chemical Engineering)",
+  "locator": "J. Environ. Chem. Eng. 8(5), 104287; bibliographic metadata verified via DOI record and multiple citing bibliographies; detergent-builder function and surfactant fraction",
+  "verification_status": "VERIFIED_BIBLIOGRAPHIC",
+  "fields": [
+   "FLD-MA-07"
+  ]
+ },
+ {
+  "id": "SRC-MA0064",
+  "tier": "S1",
+  "title": "Optimizing the Surfactant/Polymeric Dispersant Combination in Pigment-Based Aqueous Inkjet Inks",
+  "authors_or_org": "M. Jalili; M. Mohammad Raei Naeini; S. Bastani; N. Ajili",
+  "year": 2025,
+  "doi": "10.30509/pccc.2024.167361.1316",
+  "url": "https://pccc.icrc.ac.ir/article_82040.html",
+  "access_date": "2026-12-12",
+  "publisher": "Institute for Color Science and Technology (Progress in Color, Colorants and Coatings)",
+  "locator": "Prog. Color Colorants Coat. 18(2), 177-188; Abstract; HLB, dispersant coverage, Newtonian/non-Newtonian rheology, particle size | BIBLIO-ADJUDICATED (CORR-0028): Retain the five sources with status 'publisher-resolved, CrossRef-unverified'; record final landing URLs; keep precise claims from these sources marked as corroborated only by publisher landing pages, not by CrossRef metadata. Do not treat as disproven.",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-MA-07"
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+---
+interface Props { kind?: string; text?: string; }
+const { kind = '', text = '' } = Astro.props;
+const cls = /complete|primary|s1|s2|good/i.test(kind) ? 'complete'
+  : /partial|warn|s6|s8|uncertain|gap/i.test(kind) ? 'partial'
+  : /secondary/i.test(kind) ? 'secondary'
+  : /unverified|bad/i.test(kind) ? 'unverified' : '';
+---
+<span class:list={['badge', cls]}>{text || kind}</span>

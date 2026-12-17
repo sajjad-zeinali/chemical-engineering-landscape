@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/Badge.astro';
+import Related from '../../components/Related.astro';
+import vocab from '../../data/vocab.json';
+import relations from '../../data/relations.json';
+import fields from '../../data/fields.json';
+import domains from '../../data/domains.json';
+import topics from '../../data/topics.json';
+import meta from '../../data/meta.json';
+export function getStaticPaths() {
+  return (vocab.technologies as any[]).map((m) => ({ params: { id: m.id }, props: { item: m } }));
+}
+const { item } = Astro.props as any;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const fieldIds = Array.from(new Set((relations as any[]).filter(r => r.to_id === item.id && r.from_id.startsWith('FLD-')).map(r => r.from_id)));
+const fieldRows = fieldIds.map((id: string) => {
+  const f = (fields as any[]).find(x => x.id === id);
+  const rel = (relations as any[]).find(r => r.to_id === item.id && r.from_id === id);
+  const d = (domains as any[]).find(x => x.id === f?.domain_id);
+  return f ? { field: f, domain: d, relation: rel } : null;
+}).filter(Boolean);
+const topicRows = fieldIds.slice(0, 4).flatMap((id: string) => (topics as any[]).filter(t => t.field_id === id).slice(0, 2).map(t => ({ topic: t, fieldId: id })));
+const related = fieldRows.slice(0, 3).map((r: any) => ({ label: `${r.field.id} — ${r.field.name}`, href: `fields/${r.field.id}/`, note: r.domain?.name || '' }));
+---
+<BaseLayout title={`${item.name} — Technology`} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Technologies',href:'evidence/#technologies'},{label:item.id}]}>
+  <span class="mono muted">{item.id}</span>
+  <h1>{item.name}</h1>
+  <p class="lede">{item.description || 'No dedicated description is recorded for this technology in the vocabulary. Its engineering role here is established by the fields that register it as an employed technology.'}</p>
+
+  <section class="panel info">
+    <h2>What this technology is in this collection</h2>
+    <p>A technology is an engineered system or piece of equipment used in a process. It is distinct from a scientific method (a way of investigating) and from an industrial application (a process or product). This entry records the technology name and the fields whose documents register it.</p>
+  </section>
+
+  <h2>Fields that employ this technology</h2>
+  {fieldRows.length ? <ul class="clean">{fieldRows.map((r: any) => <li>
+    <a href={base + 'fields/' + r.field.id + '/'}>{r.field.name}</a> <span class="mono small muted">{r.field.id}</span>
+    <div class="small muted">{r.domain?.name ?? ''} · {r.field.scope_design}</div>
+    {r.relation?.note ? <div class="small status-note">Relation note: {r.relation.note}</div> : null}
+  </li>)}</ul> : <p class="muted">No field currently registers this technology in the relation table.</p>}
+
+  {topicRows.length > 0 && <>
+    <h2>Research topics in those fields</h2>
+    <p class="small muted">Topics are registered at field level, not against this technology itself.</p>
+    <ul class="clean">{topicRows.map((r: any) => <li><a href={base + 'topics/' + r.topic.id + '/'}>{r.topic.name}</a> <span class="small muted">— {r.topic.description || 'no description recorded'}</span></li>)}</ul>
+  </>}
+
+  <Related items={related} title="Continue exploring" />
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span>. The technology name and field relations are unchanged from the release.</p>
+</BaseLayout>

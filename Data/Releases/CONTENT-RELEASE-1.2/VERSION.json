@@ -1,0 +1,36 @@
+{
+  "release_id": "CONTENT-RELEASE-1.2",
+  "version": "1.2",
+  "previous_release": "CONTENT-RELEASE-1.1",
+  "baseline": "PHASE3-FREEZE-2026-12-12",
+  "generated": "2026-12-12",
+  "integration_stage": "STAGE_5_3",
+  "source_audit": "POST_CORRECTION_AUDIT_STAGE5_2_2026-12-12",
+  "corrections_integrated": [
+    "PC-0001",
+    "PC-0002",
+    "PC-0003",
+    "PC-0004",
+    "PC-0005",
+    "PC-0007",
+    "PC-0008",
+    "PC-0009",
+    "PC-0010",
+    "PC-0011",
+    "PC-0012",
+    "PC-0013",
+    "PC-0014",
+    "PC-0015",
+    "PC-0016"
+  ],
+  "no_change_required": [
+    "PC-0018",
+    "PC-0019",
+    "PC-0020"
+  ],
+  "needs_human_decision": [
+    "PC-0021"
+  ],
+  "change_count": 534,
+  "note": "Versioned standalone release; no original ID deleted; uncertain records preserved."
+}

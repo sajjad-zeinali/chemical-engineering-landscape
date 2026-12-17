@@ -1,0 +1,78 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TrendCard from '../../components/TrendCard.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import Limitations from '../../components/Limitations.astro';
+import trends from '../../data/trends.json';
+import domains from '../../data/domains.json';
+import audit from '../../data/audit_semantics.json';
+import meta from '../../data/meta.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const dims = Array.from(new Set((trends as any[]).map(t => t.dimension))).sort();
+const mats = Array.from(new Set((trends as any[]).map(t => t.maturity_label))).sort();
+const classes = Array.from(new Set(Object.values((audit as any).trend_classification || {}))).sort() as string[];
+const classOf = (id: string) => (audit as any).trend_classification?.[id] || '';
+---
+<BaseLayout title="Global Research Trends" crumbs={[{label:'Trends'}]} description="22 evidence-anchored qualitative signals about international Chemical Engineering research directions.">
+  <h1>Global Research Trends</h1>
+  <p class="lede">Twenty-two qualitative signals across all nine domains. Each signal names its dimension, maturity label, supporting sources and evidence limitations. No global growth rates, popularity rankings or market estimates are stored.</p>
+
+  <Limitations items={[
+    'These signals are qualitative syntheses from a curated source registry, not a representative bibliometric sample.',
+    'Publication counts, funding announcements or industrial interest are not treated as proof of scientific maturity.',
+    'Every signal has quantitative_claim = false in the underlying data.',
+  ]} />
+
+  <div data-filterbar>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search trend signals…" aria-label="Search trends" />
+      <select id="dom" aria-label="Filter by domain"><option value="">All domains</option>{domains.map((d:any) => <option value={d.id}>{d.id} — {d.name}</option>)}</select>
+      <select id="dim" aria-label="Filter by dimension"><option value="">All dimensions</option>{dims.map(d => <option value={d}>{d}</option>)}</select>
+      <select id="mat" aria-label="Filter by maturity"><option value="">All maturity labels</option>{mats.map(m => <option value={m}>{m}</option>)}</select>
+      <select id="cls" aria-label="Filter by evidence support classification"><option value="">All support levels</option>{classes.map(c => <option value={c}>{c}</option>)}</select>
+      <button type="button" data-filter-reset>Reset filters</button>
+      <span class="small muted" id="count"></span>
+    </div>
+    <div class="filter-status" data-filter-status aria-live="polite"></div>
+  </div>
+
+  <div class="grid cols-2" id="trends">
+    {(trends as any[]).map(t => <div class="trend-item" data-text={(t.title + ' ' + t.assessment + ' ' + t.domain_id).toLowerCase()} data-domain={t.domain_id} data-dim={t.dimension} data-mat={t.maturity_label} data-cls={classOf(t.id)}>
+      <TrendCard trend={t} />
+      {classOf(t.id) && <p class="small"><StatusBadge group="trend" code={classOf(t.id)} /> <span class="status-note">Qualitative support level — not a statistical measure.</span></p>}
+    </div>)}
+  </div>
+
+  <script>
+    const q = document.getElementById('q') as HTMLInputElement;
+    const dom = document.getElementById('dom') as HTMLSelectElement;
+    const dim = document.getElementById('dim') as HTMLSelectElement;
+    const mat = document.getElementById('mat') as HTMLSelectElement;
+    const cls = document.getElementById('cls') as HTMLSelectElement;
+    const count = document.getElementById('count')!;
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('.trend-item'));
+    function apply() {
+      const term = q.value.trim().toLowerCase(); let n = 0;
+      for (const c of cards) {
+        const ok = (!term || (c.dataset.text || '').includes(term)) && (!dom.value || c.dataset.domain === dom.value) && (!dim.value || c.dataset.dim === dim.value) && (!mat.value || c.dataset.mat === mat.value) && (!cls.value || c.dataset.cls === cls.value);
+        c.style.display = ok ? '' : 'none'; if (ok) n++;
+      }
+      count.textContent = `${n} signal${n === 1 ? '' : 's'} shown`;
+    }
+    function syncUrl() {
+      const url = new URL(location.href);
+      for (const [k,v] of [['q',q.value.trim()],['dom',dom.value],['dim',dim.value],['mat',mat.value],['cls',cls.value]]) {
+        if (v) url.searchParams.set(k,v); else url.searchParams.delete(k);
+      }
+      history.replaceState(null, '', url);
+    }
+    function restore() {
+      const p = new URLSearchParams(location.search);
+      q.value = p.get('q') || ''; dom.value = p.get('dom') || ''; dim.value = p.get('dim') || ''; mat.value = p.get('mat') || ''; cls.value = p.get('cls') || ''; apply();
+    }
+    [q,dom,dim,mat,cls].forEach(el => el.addEventListener(el === q ? 'input' : 'change', () => { apply(); syncUrl(); }));
+    window.addEventListener('popstate', restore);
+    restore();
+  </script>
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>. No growth rates, rankings or market estimates are stored.</p>
+</BaseLayout>

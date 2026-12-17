@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/Badge.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import pubs from '../../data/pubs.json';
+import publinks from '../../data/publinks.json';
+import faculty from '../../data/faculty.json';
+import facultyLinks from '../../data/links.json';
+import fields from '../../data/fields.json';
+import meta from '../../data/meta.json';
+
+export function getStaticPaths() {
+  return (pubs as any[]).map((p) => ({ params: { id: p.id }, props: { item: p } }));
+}
+const { item } = Astro.props as { item: any };
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const links = (publinks as any[]).filter(l => l.publication_id === item.id);
+const linkRows = links.map((l: any) => {
+  const p = (faculty as any[]).find(f => f.id === l.faculty_id);
+  const unverified = !!l.exclude_from_active_statistics || l.association_type === 'UNVERIFIED_ATTRIBUTION';
+  return {
+    id: l.publication_id,
+    name: p ? p.name : l.faculty_id,
+    facultyId: l.faculty_id,
+    provenance: p ? p.name : l.faculty_id,
+    unverified,
+    association: l.association_type,
+    note: l.attribution_note || l.audit_note || '',
+  };
+});
+const hasRealDoi = item.doi_status_normalized === 'REAL_DOI' && !!item.doi_value;
+const authorshipCode = String(item.authorship_status || 'UNVERIFIABLE');
+const fieldNames: Record<string,string> = Object.fromEntries((fields as any[]).map(f => [f.id, f.name]));
+const activeFacultyIds = Array.from(new Set((publinks as any[]).filter(l => l.publication_id === item.id && !l.exclude_from_active_statistics && l.association_type !== 'UNVERIFIED_ATTRIBUTION').map(l => l.faculty_id)));
+const contextFields = Array.from(new Map((facultyLinks as any[]).filter(l => activeFacultyIds.includes(l.faculty_id)).map(l => [l.field_id, l])).values()).slice(0, 8);
+---
+<BaseLayout title={`${String(item.title || item.id).slice(0, 90)} — Publication`} description="Publication details, authorship status and DOI verification." crumbs={[{label:'Evidence',href:'evidence/'},{label:'Publications',href:'evidence/#publications'},{label:item.id}]}>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <span class="mono muted">{item.id}</span>
+    <Badge text={String(item.year || 'n.d.')} />
+    <StatusBadge group="authorship" code={authorshipCode} />
+  </div>
+  <h1>{item.title}</h1>
+  <p class="lede">{item.journal || 'Journal not recorded'}{item.type ? ` · ${item.type}` : ''}</p>
+
+  <div class="panel info">
+    <h2>Attribution and uncertainty</h2>
+    <p class="status-line"><strong>Authorship status:</strong> <StatusBadge group="authorship" code={authorshipCode} /></p>
+    <p class="status-note">This status records how the author list was checked against bibliographic sources; it is not proof of full-text authorship. {authorshipCode === 'AUTHORSHIP_VERIFIED' ? 'Here, verified means that author names matched an external bibliographic record.' : 'Do not treat this author list as fully verified.'}</p>
+    {item.authorship_source_url && <p class="small"><a href={item.authorship_source_url} rel="noopener">Authorship verification record ↗</a></p>}
+    {item.attribution_status && <p class="status-line"><strong>Researcher attribution:</strong> <StatusBadge group="attribution" code={item.attribution_status} /></p>}
+    {item.attribution_note && <p class="small status-note">{item.attribution_note}</p>}
+  </div>
+
+  <div class="panel"><table><tbody>
+    <tr><th scope="row">Year</th><td>{item.year || 'not recorded'}</td></tr>
+    <tr><th scope="row">DOI</th><td>
+      {hasRealDoi
+        ? <><a href={'https://doi.org/' + item.doi_value} rel="noopener">{item.doi_value}</a> <StatusBadge group="doi" code="REAL_DOI" /></>
+        : <><StatusBadge group="doi" code={item.doi_status_normalized || 'DOI_NOT_AVAILABLE'} /> <span class="small muted">No DOI is available for this record; none has been substituted.</span></>}
+    </td></tr>
+    <tr><th scope="row">DOI verification</th><td><StatusBadge group="doi" code={item.doi_status || 'DOI_NOT_AVAILABLE'} /></td></tr>
+    <tr><th scope="row">Authors as recorded</th><td class="small">{item.authors || 'No author list recorded in the source.'}</td></tr>
+    <tr><th scope="row">Source identifiers</th><td class="mono small">{(item.source_ids_parent || []).join(', ') || '—'}</td></tr>
+    <tr><th scope="row">Research topic (as recorded)</th><td class="small muted">{item.research_topic_source || '—'}</td></tr>
+  </tbody></table></div>
+
+  <section class="panel info">
+    <h2>Research context</h2>
+    <p>This publication has {activeFacultyIds.length} active researcher link{activeFacultyIds.length === 1 ? '' : 's'}. The fields below are the validated research mappings of those researchers; they describe the researchers, <strong>not</strong> a classification of this publication. The "research topic" text in the metadata table is retained exactly as recorded in the source.</p>
+    {contextFields.length ? <ul class="clean">{contextFields.map((l: any) => <li>
+      <a href={base + 'fields/' + l.field_id + '/'}>{fieldNames[l.field_id] || l.field_id}</a> <span class="mono small muted">{l.field_id}</span>
+      <span class="small muted">Tier {l.tier} · Confidence {l.confidence}</span>
+    </li>)}</ul> : <p class="small muted">No validated field mapping is recorded for the linked researchers.</p>}
+  </section>
+
+  <h2>Linked researchers</h2>
+  {linkRows.length ? (
+    <ul class="clean">{linkRows.map((r: any) => <li>
+      {r.unverified
+        ? <span class="muted">{r.provenance} <span class="mono small">{r.facultyId}</span></span>
+        : <a href={base + 'faculty/' + r.facultyId + '/'}>{r.name}</a>}
+      {r.unverified
+        ? <><StatusBadge group="attribution" code="UNVERIFIED_ATTRIBUTION" /> <span class="small status-note">This link is not confirmed. It is excluded from researcher counts and kept only as the original attribution.</span></>
+        : <Badge kind={r.association === 'Primary' ? 'primary' : 'secondary'} text={r.association} />}
+      {r.note ? <div class="small status-note">{r.note}</div> : null}
+    </li>)}</ul>
+  ) : <p class="muted">No researcher is linked to this publication.</p>}
+
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>.</p>
+</BaseLayout>

@@ -1,0 +1,20 @@
+{
+  "UT": {
+    "faculty": 42,
+    "publications": 79,
+    "primary_links": 64,
+    "secondary_links": 106
+  },
+  "SUT": {
+    "faculty": 31,
+    "publications": 54,
+    "primary_links": 32,
+    "secondary_links": 46
+  },
+  "AUT": {
+    "faculty": 28,
+    "publications": 85,
+    "primary_links": 54,
+    "secondary_links": 62
+  }
+}

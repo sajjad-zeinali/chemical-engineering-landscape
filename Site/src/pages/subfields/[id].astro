@@ -1,0 +1,140 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/Badge.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import Limitations from '../../components/Limitations.astro';
+import Related from '../../components/Related.astro';
+import fields from '../../data/fields.json';
+import domains from '../../data/domains.json';
+import claims from '../../data/claims.json';
+import sources from '../../data/sources.json';
+import topics from '../../data/topics.json';
+import links from '../../data/links.json';
+import faculty from '../../data/faculty.json';
+import pubs from '../../data/pubs.json';
+import publinks from '../../data/publinks.json';
+import relations from '../../data/relations.json';
+import vocab from '../../data/vocab.json';
+import audit from '../../data/audit_semantics.json';
+import meta from '../../data/meta.json';
+
+export function getStaticPaths() {
+  const out: any[] = [];
+  for (const f of fields as any[]) {
+    for (const s of f.indicative_subfields || []) {
+      out.push({ params: { id: s.id }, props: { subfield: s, field: f } });
+    }
+  }
+  return out;
+}
+const { subfield, field } = Astro.props as { subfield: any; field: any };
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const domain = (domains as any[]).find(d => d.id === field.domain_id);
+const claimStatuses: Record<string,string> = (audit as any).claim_audit_status || {};
+const fieldClaims = (claims as any[]).filter(c => c.target_id === subfield.id);
+const sourceIds = Array.from(new Set(fieldClaims.flatMap(c => c.source_ids || [])));
+const sourceRows = sourceIds.map(id => (sources as any[]).find(s => s.id === id)).filter(Boolean);
+const siblings = (field.indicative_subfields || []).filter((s: any) => s.id !== subfield.id);
+const fieldTopics = (topics as any[]).filter(t => t.field_id === field.id).slice(0, 12);
+const fieldFacultyIds = (links as any[]).filter(l => l.field_id === field.id).map(l => l.faculty_id);
+const fieldFaculty = Array.from(new Set(fieldFacultyIds)).map(id => (faculty as any[]).find(f => f.id === id)).filter(Boolean).slice(0, 8);
+const activePubIds = Array.from(new Set((publinks as any[]).filter(l => !l.exclude_from_active_statistics && fieldFacultyIds.includes(l.faculty_id)).map(l => l.publication_id)));
+const fieldPubs = activePubIds.map(id => (pubs as any[]).find(p => p.id === id)).filter(Boolean).slice(0, 6);
+const methodIds = Array.from(new Set((relations as any[]).filter(r => r.from_id === field.id && r.to_id.startsWith('MTH-')).map(r => r.to_id))).slice(0, 6);
+const techIds = Array.from(new Set((relations as any[]).filter(r => r.from_id === field.id && r.to_id.startsWith('TEC-')).map(r => r.to_id))).slice(0, 6);
+const methodRows = methodIds.map(id => { const m = (vocab.methods as any[]).find(x => x.id === id); return m ? { id, name: m.name, detail: m.definition || '' } : null; }).filter(Boolean);
+const techRows = techIds.map(id => { const m = (vocab.technologies as any[]).find(x => x.id === id); return m ? { id, name: m.name, detail: m.description || '' } : null; }).filter(Boolean);
+const limitations = [
+  `The release records this subfield as a name under ${field.id}; it has no separate narrative document. The parent field page carries the full scientific discussion.`,
+  `The ${fieldClaims.length} claim(s) shown here are registered directly against ${subfield.id}. They do not measure the size or importance of this subfield.`,
+  'Topics, faculty and publications are listed only as parent-field context; the release does not link them directly to this subfield.',
+];
+---
+<BaseLayout title={subfield.name} description={`Subfield of ${field.name}`} crumbs={[{label:'Fields',href:'taxonomy/'},{label:domain?.name ?? field.domain_id,href:'taxonomy/#'+field.domain_id},{label:field.name,href:'fields/'+field.id+'/'},{label:subfield.name}]}>
+  <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="mono muted">{subfield.id}</span><Badge kind="primary" text="Subfield" /><span class="mono small muted">{field.domain_id}</span></div>
+  <h1>{subfield.name}</h1>
+  <p class="lede">A subfield of <a href={base + 'fields/' + field.id + '/'}>{field.name}</a> in {domain?.name ?? field.domain_id}.</p>
+
+  <div class="grid cols-3 stat-strip" style="margin:18px 0">
+    <div class="stat"><div class="num">{fieldClaims.length}</div><div class="label">Registered claims</div></div>
+    <div class="stat"><div class="num">{sourceRows.length}</div><div class="label">Supporting sources</div></div>
+    <div class="stat"><div class="num">{siblings.length}</div><div class="label">Sibling subfields</div></div>
+  </div>
+
+  <Limitations items={limitations} />
+
+  <section class="panel info">
+    <h2>Scientific foundations and concepts</h2>
+    <p>The authoritative dataset provides the subfield name and its parent field, but no separate prose description, equations or concept list for this subfield. Read the <a href={base + 'fields/' + field.id + '/'}>{field.name} field document</a> for the documented foundations, methods and applications.</p>
+    <p class="small muted">The claims below are the only scientific statements registered directly against this subfield in release <span class="mono">{meta.release_id}</span>.</p>
+  </section>
+
+  <h2>Claims registered for this subfield</h2>
+  {fieldClaims.length ? (
+    <ul class="clean">
+      {fieldClaims.map((c: any) => <li>
+        <a href={base + 'claims/' + c.id + '/'}>{c.statement}</a> <span class="mono small muted">{c.id}</span>
+        <div class="status-line">
+          {claimStatuses[c.id] ? <StatusBadge group="claim" code={claimStatuses[c.id]} /> : <Badge text="NO OVERLAY STATUS" />}
+          <span class="small muted">Confidence: {c.confidence || 'not recorded'}</span>
+        </div>
+        <div class="small mono">Sources: {(c.source_ids || []).length
+          ? c.source_ids.map((s: string, i: number) => <span>{i > 0 ? ', ' : ''}<a href={base + 'sources/' + s + '/'}>{s}</a></span>)
+          : 'none — evidence-gap record'}</div>
+      </li>)}
+    </ul>
+  ) : <p class="muted">No claim is registered directly against this subfield in the current release.</p>}
+
+  {sourceRows.length > 0 && <>
+    <h2>Sources cited by these claims</h2>
+    <table>
+      <thead><tr><th scope="col">Source</th><th scope="col">Title</th><th scope="col">Tier</th><th scope="col">DOI status</th></tr></thead>
+      <tbody>{sourceRows.map((s: any) => <tr>
+        <td class="mono"><a href={base + 'sources/' + s.id + '/'}>{s.id}</a></td>
+        <td class="small">{s.title}</td>
+        <td><Badge kind={s.tier} text={`Tier ${s.tier}`} /></td>
+        <td><StatusBadge group="doi" code={s.doi_status || 'DOI_NOT_AVAILABLE'} /></td>
+      </tr>)}</tbody>
+    </table>
+  </>}
+
+  <h2>Other subfields in {field.name}</h2>
+  {siblings.length ? <ul class="clean">{siblings.map((s: any) => <li><a href={base + 'subfields/' + s.id + '/'}>{s.name}</a> <span class="mono small muted">{s.id}</span></li>)}</ul>
+    : <p class="muted">No other subfield is registered in this field.</p>}
+
+  <section class="panel info">
+    <h2>Why parent-field context appears here</h2>
+    <p>The release records research topics, faculty mappings and publications at <strong>field</strong> level, not for individual subfields. The sections below are shown only to help you orient yourself; they do not claim that {subfield.name} itself is linked to those records.</p>
+  </section>
+
+  {fieldTopics.length > 0 && <>
+    <h2>Research topics in the parent field</h2>
+    <p class="small muted">These topics are registered against <strong>{field.id}</strong>, not specifically against {subfield.id}.</p>
+    <ul class="clean">{fieldTopics.map((t: any) => <li><a href={base + 'topics/' + t.id + '/'}>{t.name}</a> <span class="mono small muted">{t.id}</span><div class="small muted">{t.description || 'No description is recorded for this topic.'}</div></li>)}</ul>
+  </>}
+
+  {(methodRows.length > 0 || techRows.length > 0) && <>
+    <h2>Methods and technologies registered for the parent field</h2>
+    <p class="small muted">These are field-level relations. The release does not assign them directly to {subfield.id}.</p>
+    {methodRows.length > 0 && <ul class="clean">{methodRows.map((m: any) => <li><a href={base + 'methods/' + m.id + '/'}>{m.name}</a> <span class="small muted">— {m.detail || 'no definition recorded'}</span></li>)}</ul>}
+    {techRows.length > 0 && <ul class="clean">{techRows.map((t: any) => <li><a href={base + 'technologies/' + t.id + '/'}>{t.name}</a> <span class="small muted">— {t.detail || 'no description recorded'}</span></li>)}</ul>}
+  </>}
+
+  {fieldFaculty.length > 0 && <>
+    <h2>Researchers mapped in the parent field</h2>
+    <p class="small muted">Field-level context only; the release does not assign these researchers to {subfield.id}.</p>
+    <ul class="clean">{fieldFaculty.map((f: any) => <li><a href={base + 'faculty/' + f.id + '/'}>{f.name}</a> <span class="small muted">{f.university}</span></li>)}</ul>
+  </>}
+
+  {fieldPubs.length > 0 && <>
+    <h2>Publications associated with the parent field</h2>
+    <p class="small muted">Derived through mapped researchers and shown as field-level context, not as a direct subfield–publication link.</p>
+    <ul class="clean">{fieldPubs.map((p: any) => <li><a href={base + 'publications/' + p.id + '/'}>{p.title}</a> <span class="small muted">{p.year}</span></li>)}</ul>
+  </>}
+
+  <Related title="Continue exploring" items={[
+    { label: 'Parent field', href: 'fields/' + field.id + '/', note: field.name },
+    { label: 'All claims in this subfield', href: 'search/?type=claim&q=' + encodeURIComponent(subfield.id), note: 'with evidence status and sources' },
+  ]} />
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>. Subfield name and parent mapping are verbatim from the release; no relationship has been inferred from text similarity.</p>
+</BaseLayout>

@@ -1,0 +1,125 @@
+"""Validate the deterministic Guided Discovery graph.
+
+Reads the generated discovery-index.json plus the authoritative release data,
+checks every edge endpoint and relationship label, verifies that qualifications
+are retained, confirms that canonical route files exist in the built site, and
+prints a JSON summary. No file in the authoritative release is modified.
+"""
+import json, os, sys, collections
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "Site", "src", "data")
+DISCOVERY = os.path.join(ROOT, "Site", "public", "discovery-index.json")
+DIST = os.path.join(ROOT, "Site", "dist")
+
+
+def load(path):
+    return json.load(open(path, encoding="utf-8"))
+
+
+def route_exists(href):
+    if href.startswith("taxonomy/#"):
+        return os.path.exists(os.path.join(DIST, "taxonomy", "index.html"))
+    clean = href.split("#")[0].strip("/")
+    if not clean:
+        return os.path.exists(os.path.join(DIST, "index.html"))
+    return os.path.exists(os.path.join(DIST, clean, "index.html"))
+
+
+def main():
+    graph = load(DISCOVERY)
+    nodes = graph["nodes"]
+    edges = graph["edges"]
+    errors, warnings, checks = [], [], []
+
+    registered_labels = set()
+    for bucket in edges.values():
+        for e in bucket:
+            registered_labels.add(e["rel"])
+    checks.append(("Registered relationship labels", len(registered_labels)))
+
+    missing = []
+    for src, bucket in edges.items():
+        if src not in nodes:
+            errors.append("Edge source is not a node: " + src)
+        for e in bucket:
+            if e["id"] not in nodes:
+                missing.append((src, e["id"]))
+    if missing:
+        errors.append("Edges with missing target nodes: %d" % len(missing))
+    checks.append(("Edges checked", graph["edge_count"]))
+
+    bad_href = [i for i, n in nodes.items() if not n.get("href") or not route_exists(n["href"])]
+    if bad_href:
+        errors.append("Nodes without a built canonical route: %d (e.g. %s)" % (len(bad_href), bad_href[:5]))
+    checks.append(("Canonical routes checked", len(nodes)))
+
+    claims = load(os.path.join(DATA, "claims.json"))
+    sources = load(os.path.join(DATA, "sources.json"))
+    links = load(os.path.join(DATA, "links.json"))
+    publinks = load(os.path.join(DATA, "publinks.json"))
+    claim_by_id = {c["id"]: c for c in claims}
+    source_by_id = {s["id"]: s for s in sources}
+
+    fabricated = []
+    for src, bucket in edges.items():
+        for e in bucket:
+            if src.startswith("CLM-") and e["rel"] == "Sources supporting this claim":
+                if e["id"] not in claim_by_id.get(src, {}).get("source_ids", []):
+                    fabricated.append((src, e["id"]))
+    if fabricated:
+        errors.append("Claim→source edges absent from authoritative source_ids: %d" % len(fabricated))
+    checks.append(("Claim→source edges validated against claims.json",
+                   sum(1 for b in edges.values() for e in b if e["rel"] == "Sources supporting this claim")))
+
+    unqualified = []
+    for src, bucket in edges.items():
+        for e in bucket:
+            if e["rel"] == "Faculty working in this field" and "Tier " not in e.get("note", ""):
+                unqualified.append(src)
+            if e["rel"] in ("Claims registered for this field", "Claims registered for this subfield",
+                            "Claims registered for this topic", "Claims supported by this source") \
+                    and "Evidence status:" not in e.get("note", ""):
+                unqualified.append(src)
+    if unqualified:
+        errors.append("Edges missing a required qualification note: %d" % len(set(unqualified)))
+
+    excluded_edges = [(src, e["id"]) for src, bucket in edges.items() for e in bucket
+                      if src == "SUT-019" and e["id"] == "PUB-0113"]
+    if excluded_edges:
+        errors.append("Excluded PUB-0113 attribution entered the discovery graph")
+    checks.append(("Excluded unverified attribution present", 0))
+
+    type_counts = collections.Counter(n["type"] for n in nodes.values())
+    if type_counts.get("subfield") != 301 or type_counts.get("claim") != 1000:
+        errors.append("Canonical node counts wrong: %d subfields, %d claims" %
+                      (type_counts.get("subfield", 0), type_counts.get("claim", 0)))
+    checks.append(("Subfield / claim canonical nodes", "%d / %d" %
+                   (type_counts.get("subfield", 0), type_counts.get("claim", 0))))
+
+    if graph["skipped_edges"]:
+        warnings.append("Edges skipped because an endpoint has no canonical node: %d" % graph["skipped_edges"])
+
+    summary = {
+        "release": graph["release"],
+        "nodes": len(nodes), "edges": graph["edge_count"],
+        "skipped_edges": graph["skipped_edges"],
+        "skipped_examples": graph["skipped_examples"],
+        "relationship_labels": sorted(registered_labels),
+        "edge_count_by_label": dict(collections.Counter(
+            e["rel"] for bucket in edges.values() for e in bucket)),
+        "checks": [{"name": n, "value": v} for n, v in checks],
+        "errors": errors, "warnings": warnings,
+        "verdict": "PASS" if not errors else "FAIL",
+    }
+    text = json.dumps(summary, ensure_ascii=True, indent=2)
+    if len(sys.argv) > 2 and sys.argv[1] == "--output":
+        with open(sys.argv[2], "w", encoding="utf-8") as f:
+            f.write(text + "\n")
+    print(summary["verdict"], "nodes", summary["nodes"], "edges", summary["edges"],
+          "errors", len(errors), "warnings", len(warnings))
+    return 0 if not errors else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

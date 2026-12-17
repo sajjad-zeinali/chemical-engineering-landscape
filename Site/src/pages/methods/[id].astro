@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/Badge.astro';
+import Related from '../../components/Related.astro';
+import vocab from '../../data/vocab.json';
+import relations from '../../data/relations.json';
+import fields from '../../data/fields.json';
+import domains from '../../data/domains.json';
+import topics from '../../data/topics.json';
+import sources from '../../data/sources.json';
+import meta from '../../data/meta.json';
+export function getStaticPaths() {
+  return (vocab.methods as any[]).map((m) => ({ params: { id: m.id }, props: { item: m } }));
+}
+const { item } = Astro.props as any;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const definition = String(item.definition || '').replace(/\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]/g, '').trim();
+const fieldIds = Array.from(new Set((relations as any[]).filter(r => r.to_id === item.id && r.from_id.startsWith('FLD-')).map(r => r.from_id)));
+const fieldRows = fieldIds.map((id: string) => {
+  const f = (fields as any[]).find(x => x.id === id);
+  const rel = (relations as any[]).find(r => r.to_id === item.id && r.from_id === id);
+  const d = (domains as any[]).find(x => x.id === f?.domain_id);
+  return f ? { field: f, domain: d, relation: rel } : null;
+}).filter(Boolean);
+const topicRows = fieldIds.slice(0, 4).flatMap((id: string) => (topics as any[]).filter(t => t.field_id === id).slice(0, 2).map(t => ({ topic: t, fieldId: id })));
+const sourceRows = (item.source_ids || []).map((sid: string) => (sources as any[]).find(s => s.id === sid)).filter(Boolean);
+const related = fieldRows.slice(0, 3).map((r: any) => ({ label: `${r.field.id} — ${r.field.name}`, href: `fields/${r.field.id}/`, note: r.domain?.name || '' }));
+---
+<BaseLayout title={`${item.name} — Method`} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Methods',href:'evidence/#methods'},{label:item.id}]}>
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span><Badge kind={item.kind} text={item.kind || 'method'} /></div>
+  <h1>{item.name}</h1>
+  <p class="lede">{definition || 'No formal definition is recorded for this method in the vocabulary. Its role in this collection is established by the field relations listed below.'}</p>
+
+  <section class="panel info">
+    <h2>What this method is in this collection</h2>
+    <p>A method is a way of investigating or analysing a chemical system. This page records the vocabulary entry and the fields whose documents register it as a method they use. Using a method does not redefine a field, and no method-specific scientific claim is added here.</p>
+    <table><tbody>
+      <tr><th scope="row">Type</th><td>{item.kind || 'not recorded'}</td></tr>
+      <tr><th scope="row">Also known as</th><td class="mono small">{(item.aliases || []).join(', ') || '—'}</td></tr>
+    </tbody></table>
+  </section>
+
+  <h2>Fields that register this method</h2>
+  {fieldRows.length ? <ul class="clean">{fieldRows.map((r: any) => <li>
+    <a href={base + 'fields/' + r.field.id + '/'}>{r.field.name}</a> <span class="mono small muted">{r.field.id}</span>
+    <div class="small muted">{r.domain?.name ?? ''} · {r.field.scope_design}</div>
+    {r.relation?.note ? <div class="small status-note">Relation note: {r.relation.note}</div> : null}
+  </li>)}</ul> : <p class="muted">No field currently registers this method in the relation table.</p>}
+
+  {topicRows.length > 0 && <>
+    <h2>Research topics in those fields</h2>
+    <p class="small muted">Topics are registered at field level, not against this method itself.</p>
+    <ul class="clean">{topicRows.map((r: any) => <li><a href={base + 'topics/' + r.topic.id + '/'}>{r.topic.name}</a> <span class="small muted">— {r.topic.description || 'no description recorded'}</span></li>)}</ul>
+  </>}
+
+  <h2>Sources recorded in the vocabulary</h2>
+  {sourceRows.length ? <ul class="clean">{sourceRows.map((s: any) => <li><a href={base + 'sources/' + s.id + '/'}>{s.id}</a> — {s.title} <span class="small muted">Tier {s.tier} · {s.year ?? 'n.d.'}</span></li>)}</ul>
+    : <p class="muted">No individual source is attached to this vocabulary entry.</p>}
+
+  <Related items={related} title="Continue exploring" />
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span>. Definition, aliases and field relations are unchanged from the release.</p>
+</BaseLayout>

@@ -1,0 +1,19 @@
+{
+  "release_id": "CONTENT-RELEASE-1.6",
+  "version": "1.6",
+  "previous_release": "CONTENT-RELEASE-1.5",
+  "baseline": "PHASE3-FREEZE-2026-12-12 (unchanged)",
+  "generated": "2026-12-17",
+  "integration_stage": "ITERATION_12_INDEPENDENT_SCIENTIFIC_AUDIT",
+  "source_audit": "PRODUCT_IMPROVEMENT_ITERATION_12: independent pre-publication scientific & data-integrity audit (full structural recomputation; targeted equation re-examination; 3 external Crossref metadata spot-checks)",
+  "corrections_integrated": [
+    "CORR-0024 (CLM-BI00097 sourced to SRC-BI0063 Higuchi 1963)",
+    "CORR-0025 (mapping_summary stamp 1.2->1.6)"
+  ],
+  "no_change_required": [
+    "All counts, tiers, and relationships otherwise verified unchanged"
+  ],
+  "needs_human_decision": [],
+  "change_count": 2,
+  "note": "Patch successor to CONTENT-RELEASE-1.5 (left immutable). Two documented corrections only; no taxonomy, claim wording, faculty, or publication records changed. Claim-source links 1301->1302."
+}

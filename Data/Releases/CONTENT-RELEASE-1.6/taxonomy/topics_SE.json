@@ -1,0 +1,599 @@
+[
+  {
+    "id": "TOP-SE-01",
+    "field_id": "FLD-SE-01",
+    "name": "Equilibrium-stage design and the reflux–stage trade-off",
+    "description": "Object of study: how vapour–liquid equilibrium and column material/energy balances set the minimum number of stages and minimum reflux, and how practical designs choose an operating point between them.",
+    "question_ids": ["QST-SE-01", "QST-SE-02"],
+    "source_ids": ["SRC-SE0001", "SRC-SE0002", "SRC-SE0003", "SRC-SE0023"]
+  },
+  {
+    "id": "TOP-SE-02",
+    "field_id": "FLD-SE-01",
+    "name": "Intensified and thermally coupled column configurations",
+    "description": "Object of study: dividing-wall, Kaibel, reactive and double-dividing-wall columns that combine reaction and separation or suppress remixing within one shell.",
+    "question_ids": ["QST-SE-03", "QST-SE-04"],
+    "source_ids": ["SRC-SE0014", "SRC-SE0034"]
+  },
+  {
+    "id": "TOP-SE-03",
+    "field_id": "FLD-SE-01",
+    "name": "Batch and azeotropic/extractive distillation",
+    "description": "Object of study: time-dependent distillation and separations whose VLE contains azeotropes or is modified by a mass-separating agent.",
+    "question_ids": ["QST-SE-05"],
+    "source_ids": ["SRC-SE0002", "SRC-SE0003", "SRC-SE0021"]
+  },
+  {
+    "id": "TOP-SE-04",
+    "field_id": "FLD-SE-02",
+    "name": "Reactive absorption chemistry of acid gases",
+    "description": "Object of study: how amine structure (primary/secondary/tertiary, steric hindrance, polyamines) controls carbamate versus bicarbonate pathways, kinetics and equilibrium loading.",
+    "question_ids": ["QST-SE-06", "QST-SE-07"],
+    "source_ids": ["SRC-SE0003", "SRC-SE0031"]
+  },
+  {
+    "id": "TOP-SE-05",
+    "field_id": "FLD-SE-02",
+    "name": "Solvent regeneration energy and phase-change absorbents",
+    "description": "Object of study: decomposition of reboiler duty into reaction, sensible and vaporization heat, and how biphasic/lean-rich phase splitting changes each term.",
+    "question_ids": ["QST-SE-08", "QST-SE-09"],
+    "source_ids": ["SRC-SE0031", "SRC-SE0023"]
+  },
+  {
+    "id": "TOP-SE-06",
+    "field_id": "FLD-SE-02",
+    "name": "Gas–liquid contactor design and stripping",
+    "description": "Object of study: how packing/tray hydraulics, interfacial area and mass-transfer coefficients determine absorber and stripper size and operability.",
+    "question_ids": ["QST-SE-10"],
+    "source_ids": ["SRC-SE0003", "SRC-SE0012", "SRC-SE0023"]
+  },
+  {
+    "id": "TOP-SE-07",
+    "field_id": "FLD-SE-03",
+    "name": "Solvent selection beyond distribution coefficient",
+    "description": "Object of study: coupled screening of selectivity, capacity, mutual solubility, density, viscosity and downstream solvent recovery on total process cost.",
+    "question_ids": ["QST-SE-11", "QST-SE-12"],
+    "source_ids": ["SRC-SE0021", "SRC-SE0023", "SRC-SE0003"]
+  },
+  {
+    "id": "TOP-SE-08",
+    "field_id": "FLD-SE-03",
+    "name": "Extraction-column hydrodynamics and multiscale modelling",
+    "description": "Object of study: drop breakage/coalescence, hold-up, flooding and mass transfer in agitated and pulsed columns and their representation by population-balance and CFD models.",
+    "question_ids": ["QST-SE-13", "QST-SE-14"],
+    "source_ids": ["SRC-SE0020", "SRC-SE0021", "SRC-SE0012"]
+  },
+  {
+    "id": "TOP-SE-09",
+    "field_id": "FLD-SE-03",
+    "name": "Reactive and metallurgical solvent extraction",
+    "description": "Object of study: coordination-chemistry mechanisms that give extractants their strength and selectivity for metal cations, metalates and metal salts.",
+    "question_ids": ["QST-SE-15"],
+    "source_ids": ["SRC-SE0022", "SRC-SE0020"]
+  },
+  {
+    "id": "TOP-SE-10",
+    "field_id": "FLD-SE-04",
+    "name": "Adsorbent structure and host–guest interactions",
+    "description": "Object of study: how pore size, open metal sites, framework flexibility and functional groups set capacity, selectivity and isosteric heat in zeolites, carbons and MOFs.",
+    "question_ids": ["QST-SE-16", "QST-SE-17"],
+    "source_ids": ["SRC-SE0004", "SRC-SE0018", "SRC-SE0019"]
+  },
+  {
+    "id": "TOP-SE-11",
+    "field_id": "FLD-SE-04",
+    "name": "Cyclic swing processes and regeneration",
+    "description": "Object of study: PSA/VSA/TSA cycle design, equality of adsorption and regeneration steps, purge and pressure-equalization effects on recovery and productivity.",
+    "question_ids": ["QST-SE-18", "QST-SE-19"],
+    "source_ids": ["SRC-SE0005", "SRC-SE0004"]
+  },
+  {
+    "id": "TOP-SE-12",
+    "field_id": "FLD-SE-04",
+    "name": "Breakthrough behaviour and difficult gas splits",
+    "description": "Object of study: mass-transfer-zone dynamics and experimental validation for close-boiling or similarly sized molecules (light hydrocarbons, noble gases).",
+    "question_ids": ["QST-SE-20"],
+    "source_ids": ["SRC-SE0004", "SRC-SE0018"]
+  },
+  {
+    "id": "TOP-SE-13",
+    "field_id": "FLD-SE-05",
+    "name": "Membrane transport theory and structure–performance relations",
+    "description": "Object of study: solution–diffusion versus pore-flow descriptions, permeability/selectivity trade-offs and the unification of gas separation, pervaporation and RO.",
+    "question_ids": ["QST-SE-21", "QST-SE-22"],
+    "source_ids": ["SRC-SE0006", "SRC-SE0007", "SRC-SE0008", "SRC-SE0032"]
+  },
+  {
+    "id": "TOP-SE-14",
+    "field_id": "FLD-SE-05",
+    "name": "Fouling mechanisms and antifouling membrane design",
+    "description": "Object of study: organic, inorganic, colloidal and biological fouling, concentration polarization, critical flux and surface/interface engineering.",
+    "question_ids": ["QST-SE-23", "QST-SE-24"],
+    "source_ids": ["SRC-SE0017", "SRC-SE0025", "SRC-SE0024", "SRC-SE0008"]
+  },
+  {
+    "id": "TOP-SE-15",
+    "field_id": "FLD-SE-05",
+    "name": "Low-energy desalination and emerging membrane processes",
+    "description": "Object of study: thermodynamic limits of SWRO, energy-recovery devices, osmotically driven processes and membrane contactors.",
+    "question_ids": ["QST-SE-25"],
+    "source_ids": ["SRC-SE0015", "SRC-SE0006"]
+  },
+  {
+    "id": "TOP-SE-16",
+    "field_id": "FLD-SE-06",
+    "name": "Supersaturation, nucleation and growth kinetics",
+    "description": "Object of study: how thermodynamic driving force and the metastable zone control primary/secondary nucleation and crystal growth rate laws.",
+    "question_ids": ["QST-SE-26", "QST-SE-27"],
+    "source_ids": ["SRC-SE0009", "SRC-SE0033"]
+  },
+  {
+    "id": "TOP-SE-17",
+    "field_id": "FLD-SE-06",
+    "name": "Crystal size distribution control and process analytical technology",
+    "description": "Object of study: population-balance-based CSD prediction and feedback control using in-situ sensors, seeding and direct nucleation control.",
+    "question_ids": ["QST-SE-28", "QST-SE-29"],
+    "source_ids": ["SRC-SE0009", "SRC-SE0026", "SRC-SE0033"]
+  },
+  {
+    "id": "TOP-SE-18",
+    "field_id": "FLD-SE-06",
+    "name": "Crystallizer scale-up and downstream integration",
+    "description": "Object of study: micromixing and CFD–CSD coupling, kinetic parameter identification and integration with filtration/drying and polymorph specification.",
+    "question_ids": ["QST-SE-30"],
+    "source_ids": ["SRC-SE0033", "SRC-SE0009", "SRC-SE0026"]
+  },
+  {
+    "id": "TOP-SE-19",
+    "field_id": "FLD-SE-07",
+    "name": "Cake filtration physics and filter selection",
+    "description": "Object of study: medium and cake resistance, cake compressibility, cake washing and cross-flow operation and the link between particle properties and filter choice.",
+    "question_ids": ["QST-SE-31", "QST-SE-32"],
+    "source_ids": ["SRC-SE0012", "SRC-SE0003"]
+  },
+  {
+    "id": "TOP-SE-20",
+    "field_id": "FLD-SE-07",
+    "name": "Drying rate periods and energy intensity",
+    "description": "Object of study: constant- and falling-rate drying, diffusion versus capillary mechanisms, critical moisture content and dryer selection/heat recovery.",
+    "question_ids": ["QST-SE-33", "QST-SE-34"],
+    "source_ids": ["SRC-SE0012", "SRC-SE0013"]
+  },
+  {
+    "id": "TOP-SE-21",
+    "field_id": "FLD-SE-07",
+    "name": "Integrated particulate solid–fluid separations",
+    "description": "Object of study: how sedimentation, centrifugation, cyclones, evaporation and agglomeration interact with crystallization and drying in a solids flowsheet.",
+    "question_ids": ["QST-SE-35"],
+    "source_ids": ["SRC-SE0012", "SRC-SE0001", "SRC-SE0013"]
+  },
+  {
+    "id": "TOP-SE-22",
+    "field_id": "FLD-SE-08",
+    "name": "Impeller hydrodynamics and power characteristics",
+    "description": "Object of study: power number and Reynolds-number regimes, radial versus axial flow, shear and pumping, and geometry effects on mixing efficiency.",
+    "question_ids": ["QST-SE-36", "QST-SE-37"],
+    "source_ids": ["SRC-SE0029", "SRC-SE0010", "SRC-SE0028"]
+  },
+  {
+    "id": "TOP-SE-23",
+    "field_id": "FLD-SE-08",
+    "name": "Scale-up and multiphase mixing",
+    "description": "Object of study: conflicting scale-up criteria (power per volume, tip speed, Froude number), just-suspended speed and gas–liquid dispersion.",
+    "question_ids": ["QST-SE-38", "QST-SE-39"],
+    "source_ids": ["SRC-SE0027", "SRC-SE0028", "SRC-SE0010"]
+  },
+  {
+    "id": "TOP-SE-24",
+    "field_id": "FLD-SE-08",
+    "name": "Mixing-sensitive operations and equipment diversity",
+    "description": "Object of study: local micromixing effects on reactions, static/jet mixing, powder mixing and low-shear alternatives for shear-sensitive products.",
+    "question_ids": ["QST-SE-40"],
+    "source_ids": ["SRC-SE0010", "SRC-SE0029"]
+  },
+  {
+    "id": "TOP-SE-25",
+    "field_id": "FLD-SE-09",
+    "name": "Cryogenic air separation cycle design",
+    "description": "Object of study: double-column versus single-column rectification, condenser–reboiler integration, oxygen recovery/product purity trade-offs and startup flexibility.",
+    "question_ids": ["QST-SE-41", "QST-SE-42"],
+    "source_ids": ["SRC-SE0016", "SRC-SE0030", "SRC-SE0011"]
+  },
+  {
+    "id": "TOP-SE-26",
+    "field_id": "FLD-SE-09",
+    "name": "Liquefaction, refrigeration and LNG cold integration",
+    "description": "Object of study: Joule–Thomson and expander cycles, main heat-exchanger design, and use of LNG regasification cold to reduce ASU work and capital.",
+    "question_ids": ["QST-SE-43", "QST-SE-44"],
+    "source_ids": ["SRC-SE0011", "SRC-SE0036", "SRC-SE0030"]
+  },
+  {
+    "id": "TOP-SE-27",
+    "field_id": "FLD-SE-09",
+    "name": "Beyond ASU: helium, hydrogen and cryogenic energy storage",
+    "description": "Object of study: low-temperature separation of light gases and emerging cryogenic applications such as liquid air energy storage.",
+    "question_ids": ["QST-SE-45"],
+    "source_ids": ["SRC-SE0011", "SRC-SE0035", "SRC-SE0018"]
+  },
+  {
+    "id": "TOP-SE-28",
+    "field_id": "FLD-SE-06",
+    "name": "Reactive precipitation and solid–liquid isolation design rules",
+    "description": "Object of study: how reaction-generated or mixing-generated supersaturation sets particle size in precipitation, and how washing and mother-liquor removal can be designed without product dissolution or impurity re-precipitation.",
+    "question_ids": ["QST-SE-46", "QST-SE-47"],
+    "source_ids": ["SRC-SE0009", "SRC-SE0026", "SRC-SE0042", "SRC-SE0043", "SRC-SE0044"]
+  },
+  {
+    "id": "TOP-SE-29",
+    "field_id": "FLD-SE-08",
+    "name": "Static-mixer and powder-blend performance",
+    "description": "Object of study: distributive/dispersive mixing quality versus pressure drop in in-line static mixers, and selection of mixing indices that predict blend uniformity in continuous powder blending.",
+    "question_ids": ["QST-SE-48", "QST-SE-49"],
+    "source_ids": ["SRC-SE0010", "SRC-SE0047", "SRC-SE0048", "SRC-SE0049"]
+  },
+  {
+    "id": "TOP-SE-30",
+    "field_id": "FLD-SE-09",
+    "name": "NGL fractionation and light-gas (helium/hydrogen) cryogenic recovery",
+    "description": "Object of study: cryogenic NGL recovery configurations and helium recovery from LNG/NRU streams, and the ortho–para conversion and heat-exchanger limits on hydrogen liquefaction scale-up.",
+    "question_ids": ["QST-SE-50", "QST-SE-51"],
+    "source_ids": ["SRC-SE0011", "SRC-SE0050", "SRC-SE0051", "SRC-SE0052", "SRC-SE0053", "SRC-SE0054"]
+  },
+  {
+    "id": "QST-SE-01",
+    "topic_id": "TOP-SE-01",
+    "statement": "How can minimum-reflux and pinch calculations be made reliable for strongly non-ideal multicomponent systems where constant molar overflow and simple relative-volatility models fail?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0002", "SRC-SE0001"]
+  },
+  {
+    "id": "QST-SE-02",
+    "topic_id": "TOP-SE-01",
+    "statement": "How do tray and packing efficiency correlations obtained at pilot diameter transfer to industrial columns, given the documented limits of untested correlations?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0002"]
+  },
+  {
+    "id": "QST-SE-03",
+    "topic_id": "TOP-SE-02",
+    "statement": "Which dynamic controllability and operational problems still block commercialization of reactive dividing-wall columns despite simulated energy and capital savings?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0014"]
+  },
+  {
+    "id": "QST-SE-04",
+    "topic_id": "TOP-SE-02",
+    "statement": "Can multi-partition dividing-wall sequences be synthesized systematically for arbitrary multicomponent feeds rather than case by case?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0014", "SRC-SE0034"]
+  },
+  {
+    "id": "QST-SE-05",
+    "topic_id": "TOP-SE-03",
+    "statement": "Which entrainer, solvent or pressure-swing strategy minimizes the combined energy duty and solvent loss for azeotropic and extractive separations?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0002", "SRC-SE0021", "SRC-SE0023"]
+  },
+  {
+    "id": "QST-SE-06",
+    "topic_id": "TOP-SE-04",
+    "statement": "How do steric hindrance and amine class quantitatively shift the carbamate/bicarbonate product distribution and therefore capacity and rate?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0031"]
+  },
+  {
+    "id": "QST-SE-07",
+    "topic_id": "TOP-SE-04",
+    "statement": "Can a single solvent simultaneously achieve high rate, high cyclic capacity and low regeneration energy, or are these necessarily trade-offs?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0031", "SRC-SE0023"]
+  },
+  {
+    "id": "QST-SE-08",
+    "topic_id": "TOP-SE-05",
+    "statement": "How do reaction heat, sensible heat and vaporization heat change when only the CO2-rich phase is sent to regeneration under industrial stripper conditions?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0031"]
+  },
+  {
+    "id": "QST-SE-09",
+    "topic_id": "TOP-SE-05",
+    "statement": "What phase-separation kinetics and viscosity limits are acceptable for continuous decanter operation at industrial flue-gas flow rates?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0031"]
+  },
+  {
+    "id": "QST-SE-10",
+    "topic_id": "TOP-SE-06",
+    "statement": "How should packing and tray hydraulics be co-optimized with reaction rate so that absorber height and pressure drop are simultaneously minimized?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0003", "SRC-SE0012", "SRC-SE0023"]
+  },
+  {
+    "id": "QST-SE-11",
+    "topic_id": "TOP-SE-07",
+    "statement": "How strongly does mutual solubility change solvent ranking once raffinate recovery, not only distribution coefficient, is included in the total-cost objective?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0021", "SRC-SE0023"]
+  },
+  {
+    "id": "QST-SE-12",
+    "topic_id": "TOP-SE-07",
+    "statement": "Can screening from pure-component properties predict column hydrodynamics well enough to replace pilot-plant testing for novel solvent systems?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0021", "SRC-SE0020"]
+  },
+  {
+    "id": "QST-SE-13",
+    "topic_id": "TOP-SE-08",
+    "statement": "What experimental data are needed to make population-balance drop breakage/coalescence models transferable between column diameters?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0021", "SRC-SE0020"]
+  },
+  {
+    "id": "QST-SE-14",
+    "topic_id": "TOP-SE-08",
+    "statement": "How can in-situ measurement and real-time analysis of drop size and concentration fields be implemented at plant scale?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0020"]
+  },
+  {
+    "id": "QST-SE-15",
+    "topic_id": "TOP-SE-09",
+    "statement": "Can ligand design predict inner- versus outer-sphere extraction behaviour sufficiently to select extractants without empirical screening?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0022"]
+  },
+  {
+    "id": "QST-SE-16",
+    "topic_id": "TOP-SE-10",
+    "statement": "How can capacity and selectivity be decoupled in microporous adsorbents when the two normally trade off?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0019", "SRC-SE0018"]
+  },
+  {
+    "id": "QST-SE-17",
+    "topic_id": "TOP-SE-10",
+    "statement": "Which framework features give water and acid stability sufficient for cyclic industrial service without sacrificing working capacity?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0018"]
+  },
+  {
+    "id": "QST-SE-18",
+    "topic_id": "TOP-SE-11",
+    "statement": "How do pressure-equalization and purge steps alter the trade-off between product purity and recovery in PSA/VSA cycles?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0005"]
+  },
+  {
+    "id": "QST-SE-19",
+    "topic_id": "TOP-SE-11",
+    "statement": "Under what conditions is TSA preferable to PSA/VSA when regeneration heat is cheap but cycle time is long?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0005", "SRC-SE0004"]
+  },
+  {
+    "id": "QST-SE-20",
+    "topic_id": "TOP-SE-12",
+    "statement": "How predictive are IAST selectivity estimates from single-component isotherms for mixed-gas breakthrough of similarly sized molecules?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0018", "SRC-SE0004"]
+  },
+  {
+    "id": "QST-SE-21",
+    "topic_id": "TOP-SE-13",
+    "statement": "Which transport description is valid for a given dense membrane, given the unresolved debate between solution–diffusion and pore-flow/thermodynamic formulations?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0032", "SRC-SE0008", "SRC-SE0006"]
+  },
+  {
+    "id": "QST-SE-22",
+    "topic_id": "TOP-SE-13",
+    "statement": "How far can a permeability–selectivity upper bound be shifted without losing mechanical or chemical stability?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0006", "SRC-SE0008"]
+  },
+  {
+    "id": "QST-SE-23",
+    "topic_id": "TOP-SE-14",
+    "statement": "Which foulant–surface interaction dominates under real multi-foulant feed water, given that single-foulant lab tests are not representative?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0017", "SRC-SE0025"]
+  },
+  {
+    "id": "QST-SE-24",
+    "topic_id": "TOP-SE-14",
+    "statement": "Can CFD-based fouling models reach a trade-off between computational cost and accuracy usable across all fouling types?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0017", "SRC-SE0025"]
+  },
+  {
+    "id": "QST-SE-25",
+    "topic_id": "TOP-SE-15",
+    "statement": "Which of the three low-energy SWRO axes offers the largest practically obtainable reduction once operating constraints are included?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0015"]
+  },
+  {
+    "id": "QST-SE-26",
+    "topic_id": "TOP-SE-16",
+    "statement": "How can true nucleation and growth kinetics be identified at the high supersaturation typical of industrial crystallizers?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0033", "SRC-SE0009"]
+  },
+  {
+    "id": "QST-SE-27",
+    "topic_id": "TOP-SE-16",
+    "statement": "Is the apparent nucleation order in empirical rate laws transferable across supersaturation ranges and scales?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0009"]
+  },
+  {
+    "id": "QST-SE-28",
+    "topic_id": "TOP-SE-17",
+    "statement": "Which in-situ measurements give the most reliable closed-loop control of CSD under uncertain nucleation kinetics?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0026", "SRC-SE0033"]
+  },
+  {
+    "id": "QST-SE-29",
+    "topic_id": "TOP-SE-17",
+    "statement": "Can fines removal be achieved without external equipment through operating protocol alone at production scale?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0026"]
+  },
+  {
+    "id": "QST-SE-30",
+    "topic_id": "TOP-SE-18",
+    "statement": "How should upstream mixing and downstream filtration/drying constraints be included simultaneously in crystallizer design?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0009", "SRC-SE0026", "SRC-SE0033"]
+  },
+  {
+    "id": "QST-SE-31",
+    "topic_id": "TOP-SE-19",
+    "statement": "How can compressible-cake resistance be predicted from particle properties without extensive pilot filtration tests?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0012"]
+  },
+  {
+    "id": "QST-SE-32",
+    "topic_id": "TOP-SE-19",
+    "statement": "When does cross-flow operation outperform dead-end cake filtration for fine or biological suspensions?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0012", "SRC-SE0008"]
+  },
+  {
+    "id": "QST-SE-33",
+    "topic_id": "TOP-SE-20",
+    "statement": "Which internal moisture-transport mechanism controls the falling-rate period for a given product microstructure?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0012", "SRC-SE0013"]
+  },
+  {
+    "id": "QST-SE-34",
+    "topic_id": "TOP-SE-20",
+    "statement": "How much of the drying energy penalty can be recovered by heat-pump and heat-recovery configurations across dryer types?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0013"]
+  },
+  {
+    "id": "QST-SE-35",
+    "topic_id": "TOP-SE-21",
+    "statement": "How should crystallization, filtration, centrifugation and drying be designed as one integrated solids flowsheet rather than sequential units?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0012", "SRC-SE0001", "SRC-SE0013"]
+  },
+  {
+    "id": "QST-SE-36",
+    "topic_id": "TOP-SE-22",
+    "statement": "Which impeller geometry best balances power number, pumping capacity and shear for a specified multiphase duty?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0029", "SRC-SE0010"]
+  },
+  {
+    "id": "QST-SE-37",
+    "topic_id": "TOP-SE-22",
+    "statement": "How reliable are k–epsilon and related turbulence closures near impellers and in strongly swirling unbaffled tanks?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0029"]
+  },
+  {
+    "id": "QST-SE-38",
+    "topic_id": "TOP-SE-23",
+    "statement": "Which scale-up criterion is valid for solid suspension when published specific-power exponents disagree widely?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0027"]
+  },
+  {
+    "id": "QST-SE-39",
+    "topic_id": "TOP-SE-23",
+    "statement": "How do gas–liquid flow patterns and k_L a change when scaling from Rushton to modern axial impellers in aerated bioreactors?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0028", "SRC-SE0010"]
+  },
+  {
+    "id": "QST-SE-40",
+    "topic_id": "TOP-SE-24",
+    "statement": "How can local micromixing be predicted and controlled in mixing-sensitive precipitation and pharmaceutical formulations?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0010", "SRC-SE0029"]
+  },
+  {
+    "id": "QST-SE-41",
+    "topic_id": "TOP-SE-25",
+    "statement": "At what oxygen purity and load profile does a single-column ASU become preferable to a double-column design once capital and flexibility count?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0030", "SRC-SE0016"]
+  },
+  {
+    "id": "QST-SE-42",
+    "topic_id": "TOP-SE-25",
+    "statement": "How can multi-reboiler single-column ASUs be controlled without losing the rapid-startup advantage?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0030"]
+  },
+  {
+    "id": "QST-SE-43",
+    "topic_id": "TOP-SE-26",
+    "statement": "Which liquefaction cycle and cold-box heat-integration scheme minimizes total work for a specified product slate?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0011", "SRC-SE0016"]
+  },
+  {
+    "id": "QST-SE-44",
+    "topic_id": "TOP-SE-26",
+    "statement": "How transferable are LNG-cold-integration savings to sites with different regasification profiles and electricity prices?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0036"]
+  },
+  {
+    "id": "QST-SE-45",
+    "topic_id": "TOP-SE-27",
+    "statement": "Can cryogenic and adsorptive routes be combined to separate helium, hydrogen and noble gases at lower total cost than either alone?",
+    "status": "OPEN",
+    "source_ids": ["SRC-SE0011", "SRC-SE0035", "SRC-SE0018"]
+  },
+  {
+    "id": "QST-SE-46",
+    "topic_id": "TOP-SE-28",
+    "statement": "How should supersaturation generation and micromixing be co-designed in reactive precipitation to control particle size when ionic reaction rates are near-instantaneous?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0043", "SRC-SE0009"]
+  },
+  {
+    "id": "QST-SE-47",
+    "topic_id": "TOP-SE-28",
+    "statement": "Which wash-solvent and mother-liquor-removal strategy removes impurities without dissolving product or re-precipitating impurities at production scale?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0044"]
+  },
+  {
+    "id": "QST-SE-48",
+    "topic_id": "TOP-SE-29",
+    "statement": "How far can static-mixer mixing quality be inferred from pressure drop, given that predictive correlations are not generalisable?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0047", "SRC-SE0049"]
+  },
+  {
+    "id": "QST-SE-49",
+    "topic_id": "TOP-SE-29",
+    "statement": "Which powder-mixing index reliably predicts blend uniformity across different powder systems and blender geometries?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0048"]
+  },
+  {
+    "id": "QST-SE-50",
+    "topic_id": "TOP-SE-30",
+    "statement": "Which cryogenic NGL/helium configuration minimises specific energy while retaining recovery and offshore compactness, and how transferable are simulation optima to operating plants?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0050", "SRC-SE0051", "SRC-SE0052"]
+  },
+  {
+    "id": "QST-SE-51",
+    "topic_id": "TOP-SE-30",
+    "statement": "How do ortho–para conversion kinetics and catalyst-bed pressure drop limit hydrogen-liquefaction scale-up beyond current roughly 32 t/day plants?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-SE0054"]
+  }
+]

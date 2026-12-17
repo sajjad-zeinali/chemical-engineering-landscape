@@ -1,0 +1,26 @@
+{
+  "generated": "2026-12-12",
+  "sources": 516,
+  "claims": 1000,
+  "topics": 248,
+  "questions": 406,
+  "relations": 585,
+  "source_tiers": {
+    "S1": 107,
+    "S2": 263,
+    "S3": 71,
+    "S4": 22,
+    "S5": 47,
+    "S6": 4,
+    "S7": 1,
+    "S8": 1
+  },
+  "claim_types": {
+    "ASSUMPTION": 3,
+    "DERIVED": 1,
+    "INTERPRETATION": 99,
+    "QUANTITATIVE_EXTRACTED": 144,
+    "UNCERTAIN": 17,
+    "VERIFIED_FACT": 736
+  }
+}

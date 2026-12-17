@@ -1,0 +1,797 @@
+{
+  "freeze_id": "PHASE3-FREEZE-2026-12-12",
+  "frozen_at": "2026-12-12T20:11:06",
+  "project": "Chemical Engineering Research Landscape",
+  "taxonomy": {
+    "version": "1.0",
+    "domains": 9,
+    "fields": 67,
+    "indicative_subfields": 301,
+    "q2_boundary": "unchanged; FLD-PI-09 reserved and inactive"
+  },
+  "vocabulary": {
+    "version": "1.1",
+    "methods": 56,
+    "technologies": 14,
+    "processes": 10,
+    "applications": 9
+  },
+  "record_counts": {
+    "sources": 516,
+    "claims": 1000,
+    "claim_source_links": 1093,
+    "topics": 248,
+    "questions": 406,
+    "relations": 585,
+    "field_documents": 67,
+    "faculty": 101,
+    "faculty_field_links": 488,
+    "publications": 219,
+    "publication_links": 234,
+    "trend_signals": 22,
+    "contradiction_issues": 30
+  },
+  "validation": {
+    "phase1": "Scripts/validate_phase1.py — 0 errors, 0 warnings",
+    "phase2": "Scripts/validate_phase2.py — 0 errors, 0 warnings",
+    "phase3": "Scripts/validate_phase3.py — 0 errors, 0 warnings, 7 accepted exceptions",
+    "script_checksums": [
+      {
+        "path": "Scripts/_phase1_1_bi_registry_append.py",
+        "sha256": "67a37ead212ffe22bc841e35ab0ad8d8feac976bcf4855aee87835d220ba5719"
+      },
+      {
+        "path": "Scripts/audit_phase1_1_integrity.py",
+        "sha256": "1d27af226519bc2bb1391616ef14854ad570c366298de66e355324b7ccfe67b9"
+      },
+      {
+        "path": "Scripts/build_gap_matrix.py",
+        "sha256": "d29b38e6baec7586e511ed117d55a647590d26fe5911efdbc7d63ef59f0ec206"
+      },
+      {
+        "path": "Scripts/build_phase1_progress.py",
+        "sha256": "4170662b216fbd285a5727ff779f3ec39a36191d107407e7cb46f2bb4e316920"
+      },
+      {
+        "path": "Scripts/build_phase2_derived.py",
+        "sha256": "32a09fd1a5d96d9a243cdeafbc5c5d844ba8e2e7b89189ae76335d1f7ae970f9"
+      },
+      {
+        "path": "Scripts/build_phase2_mapping.py",
+        "sha256": "b898ea0d509c5b8bee0cd3779d5b254b2572e22e39244eb0aa0e4f72bb95616e"
+      },
+      {
+        "path": "Scripts/build_phase2_trends.py",
+        "sha256": "8af9a60c85b7fe782bbfe7fecbde561860b780d02368633b127ce3f78048a724"
+      },
+      {
+        "path": "Scripts/build_phase3_freeze_manifest.py",
+        "sha256": "31adc33645b2cdb77ae50e2bf6962b8207c6e1931d8406e4bffe252d9c2721f8"
+      },
+      {
+        "path": "Scripts/build_phase3_registers.py",
+        "sha256": "443eecd3bf6a0d6d20caf0229ad58f19474ebb06c234374877837cdcb24c513b"
+      },
+      {
+        "path": "Scripts/build_taxonomy_baseline.py",
+        "sha256": "e455a2321f38a5ccde8757ed82039489e7702f52d8b34716b2cb030acbccef6d"
+      },
+      {
+        "path": "Scripts/finalize_phase1_1_status.py",
+        "sha256": "81c40ef9bfb5263980fe88db6a3780caf6b99d132f37bb6ca86c8e8018cf8201"
+      },
+      {
+        "path": "Scripts/fix_generated_report_encoding.py",
+        "sha256": "51ec0adb835f4600780cc522bb04e6088c807f28ab8bbfb7de018163f4324428"
+      },
+      {
+        "path": "Scripts/merge_phase1_registries.py",
+        "sha256": "8e135dd7dcbf0b90e489631efbbd75ae1a832c0c6d041aeb5cfed20eed15a006"
+      },
+      {
+        "path": "Scripts/normalize_claim_markers.py",
+        "sha256": "a8a69f9b657ef042374acab7044f923484647767cb52e5b3d25acc8643c4b128"
+      },
+      {
+        "path": "Scripts/reconcile_phase3_coverage.py",
+        "sha256": "efab9b303abd610f60e5de79ca34d8ee4511676128814f25a6f9e83148427b74"
+      },
+      {
+        "path": "Scripts/register_proposed_methods.py",
+        "sha256": "8c183363759432819db8636fe57f648ac59f4b5a7e80461f0152ea098dd0ffb9"
+      },
+      {
+        "path": "Scripts/validate_phase1.py",
+        "sha256": "3a498a44447d2520f32a2ee051e78afbd84a1c546528ee82f889170073093118"
+      },
+      {
+        "path": "Scripts/validate_phase2.py",
+        "sha256": "75af57c0e66b40727bdd7b8b36cb87f823f04555574a1983771e7da2d0a15367"
+      },
+      {
+        "path": "Scripts/validate_phase3.py",
+        "sha256": "0e033610df912690a12a1fae0b922fa95e5b3c9d38d3f11c5f3b2edcae9637e6"
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "Data/taxonomy/domains.json",
+      "sha256": "463eda75bdb3516a8c50282d61fa39c35285792d1252ec920db0b1c193a48d2b",
+      "bytes": 1094,
+      "records": 9
+    },
+    {
+      "path": "Data/taxonomy/fields.json",
+      "sha256": "919a7c3306a654acbf2d910e52ed09ca13a1dac471f18cedfc4e3bbb7669c475",
+      "bytes": 54543,
+      "records": 67
+    },
+    {
+      "path": "Data/taxonomy/topics.json",
+      "sha256": "1f5991cfddfb1a4856e42eda0f16730278fdbf0be2226ee372882f098cda5aaa",
+      "bytes": 116461,
+      "records": 248
+    },
+    {
+      "path": "Data/taxonomy/questions.json",
+      "sha256": "382ff8a2b458c766100d96909a37f0bfb5b786263601a1cfc73e0f353df40264",
+      "bytes": 125363,
+      "records": 406
+    },
+    {
+      "path": "Data/taxonomy/version.json",
+      "sha256": "a357e982834f470ba45e0f747c252300149b8184edba697b3fc0ed0c5e5d8a25",
+      "bytes": 510,
+      "keys": [
+        "baseline_date",
+        "domains",
+        "fields",
+        "q2_decision",
+        "reserved_not_active",
+        "source_document",
+        "taxonomy_version"
+      ]
+    },
+    {
+      "path": "Data/config/vocabularies.json",
+      "sha256": "3d847d3f6986850d2dca9c21b5613b5fccf95fd4e438c9a84ceb407e3090923f",
+      "bytes": 15371,
+      "keys": [
+        "applications",
+        "generated",
+        "methods",
+        "note",
+        "processes",
+        "scales",
+        "technologies",
+        "version"
+      ]
+    },
+    {
+      "path": "Data/registry/sources.json",
+      "sha256": "1bef3f5d040c9a82c421c75ab8a1cb5a6e5924e16c8c72b6d13a81cf26cfa41c",
+      "bytes": 363370,
+      "records": 516
+    },
+    {
+      "path": "Data/registry/claims.jsonl",
+      "sha256": "5766b73ce7c9f15609cda9ac174476f49761ab21444a20ed6515860d23197988",
+      "bytes": 490277
+    },
+    {
+      "path": "Data/registry/relations.jsonl",
+      "sha256": "8cf684bf892eac923127882003440e6f13378da30df633834e589f248dfac4e0",
+      "bytes": 107303
+    },
+    {
+      "path": "Data/registry/source_crosswalk.json",
+      "sha256": "4144da5c595fb3a3d2a7dc760fd8df3b1a881d7b893ec6ffca05ab11e050a59a",
+      "bytes": 12060,
+      "keys": [
+        "note",
+        "parent_evidence_sources",
+        "parent_profile_sources"
+      ]
+    },
+    {
+      "path": "Data/faculty/faculty.json",
+      "sha256": "8120a349d7ea06e08e65b686eed5d316db94e64d985a0f081b77dd546f1ff1d9",
+      "bytes": 424596,
+      "records": 101
+    },
+    {
+      "path": "Data/faculty/faculty_field_links.json",
+      "sha256": "2d04b583f53b5f86b8b830aa058c77f19bcbfd8168d5ddfddb022e57f5694801",
+      "bytes": 196441,
+      "records": 488
+    },
+    {
+      "path": "Data/faculty/institution_coverage.json",
+      "sha256": "b5a9e07ddd35a204b5210c9cc0f1017dc318e3b4869bc3f8f85d287711d8f052",
+      "bytes": 2495,
+      "keys": [
+        "AUT",
+        "SUT",
+        "UT"
+      ]
+    },
+    {
+      "path": "Data/faculty/field_coverage.json",
+      "sha256": "1bdbf80504918d158881b2e8177aae20ca1249166a8972b6ec6658d8fa5a153e",
+      "bytes": 4684,
+      "keys": [
+        "FLD-BI-01",
+        "FLD-BI-02",
+        "FLD-BI-03",
+        "FLD-BI-04",
+        "FLD-BI-05",
+        "FLD-BI-06",
+        "FLD-BI-07",
+        "FLD-EM-01",
+        "FLD-EM-02",
+        "FLD-EM-03",
+        "FLD-EM-04",
+        "FLD-EM-05",
+        "FLD-EM-06",
+        "FLD-EN-01",
+        "FLD-EN-02",
+        "FLD-EN-03",
+        "FLD-EN-04",
+        "FLD-EN-05",
+        "FLD-EN-06",
+        "FLD-EN-07",
+        "FLD-EN-08",
+        "FLD-EN-09",
+        "FLD-MA-01",
+        "FLD-MA-02",
+        "FLD-MA-03",
+        "FLD-MA-04",
+        "FLD-MA-05",
+        "FLD-MA-06",
+        "FLD-MA-07",
+        "FLD-MA-08",
+        "FLD-PI-01",
+        "FLD-PI-02",
+        "FLD-PI-03",
+        "FLD-PI-04",
+        "FLD-PI-05",
+        "FLD-PI-06",
+        "FLD-PI-07",
+        "FLD-PI-08",
+        "FLD-PS-01",
+        "FLD-PS-02",
+        "FLD-PS-03",
+        "FLD-PS-04",
+        "FLD-PS-05",
+        "FLD-PS-06",
+        "FLD-PS-07",
+        "FLD-RE-01",
+        "FLD-RE-02",
+        "FLD-RE-03",
+        "FLD-RE-04",
+        "FLD-RE-05",
+        "FLD-RE-06",
+        "FLD-RE-07",
+        "FLD-SE-01",
+        "FLD-SE-02",
+        "FLD-SE-03",
+        "FLD-SE-04",
+        "FLD-SE-05",
+        "FLD-SE-06",
+        "FLD-SE-07",
+        "FLD-SE-08",
+        "FLD-SE-09",
+        "FLD-TF-01",
+        "FLD-TF-02",
+        "FLD-TF-03",
+        "FLD-TF-04",
+        "FLD-TF-05",
+        "FLD-TF-06"
+      ]
+    },
+    {
+      "path": "Data/faculty/cross_institution_comparison.json",
+      "sha256": "770fcdac44c5a089d89a5f4fd0875ad52784b63c7bc37c9f355f7727aabd2b51",
+      "bytes": 22223,
+      "keys": [
+        "any_valid_tier",
+        "primary_and_secondary_only",
+        "reconciliation_note"
+      ]
+    },
+    {
+      "path": "Data/faculty/mapping_summary.json",
+      "sha256": "792ba603e9e238c5aad12e5d92a19c852041ccfc6aa0565b2c3af6decff37aec",
+      "bytes": 1404,
+      "keys": [
+        "definitions",
+        "fields_occasional_only",
+        "fields_secondary_and_occasional_no_primary",
+        "fields_secondary_only",
+        "fields_with_any_valid_mapping",
+        "fields_with_no_valid_mapping",
+        "fields_with_primary_mapping",
+        "fields_with_secondary_but_no_primary",
+        "fields_without_primary",
+        "generated",
+        "links_by_tier",
+        "no_mapping_ids",
+        "note",
+        "occasional_only_ids",
+        "secondary_only_ids",
+        "total_taxonomy_fields"
+      ]
+    },
+    {
+      "path": "Data/publications/publications.json",
+      "sha256": "13d5cdc2382afa65e57bffd154fcbf3e4223d36c1566a6898c5e46a8ce4287da",
+      "bytes": 193836,
+      "records": 219
+    },
+    {
+      "path": "Data/publications/publication_links.json",
+      "sha256": "2c45d65dc9ca78fe05d650c1ccc9f0fac6b6cab74455104f6d83361eed51c439",
+      "bytes": 56516,
+      "records": 234
+    },
+    {
+      "path": "Data/trends/trend_signals.json",
+      "sha256": "c7a6ec6aa4a0f95d118c4f4d007e777752d7cfc647bfa75199f05bc4f6dabc53",
+      "bytes": 16980,
+      "records": 22
+    },
+    {
+      "path": "Data/trends/trend_register.json",
+      "sha256": "673be15480abb4fccc8f6b11933ba29472f705c18169f636cd7afe1b4209611e",
+      "bytes": 517,
+      "keys": [
+        "by_dimension",
+        "by_domain",
+        "generated",
+        "method",
+        "signals"
+      ]
+    },
+    {
+      "path": "Data/derived/run_manifest.json",
+      "sha256": "7ccf56b433f692c68c4b4c3aaea9cb02ca8d0ee0c12012bff15757d84959d675",
+      "bytes": 1798,
+      "keys": [
+        "counts",
+        "generated",
+        "inputs",
+        "outputs",
+        "reconciliation"
+      ]
+    },
+    {
+      "path": "Reports/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+      "sha256": "8db90342a284847d9d762e0ff3841acc0eb5c09eb93772f2c19cdcd235a743b3",
+      "bytes": 19644,
+      "records": 30
+    },
+    {
+      "path": "Global_Research_Taxonomy/GLOBAL_CHE_TAXONOMY.md",
+      "sha256": "e6c85591d964d408555cf9b224b6140daa5555ac179dee109193c0efb3b1c3e3",
+      "bytes": 17425,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-BI-01.md",
+      "sha256": "8a1d1e0513818822fb56a4ead4a283d53308d32e056888d4594e178a699245c7",
+      "bytes": 19762,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-BI-02.md",
+      "sha256": "01e26497187ca873a8583594ad0e429e9b4865f6a46b27bd04d538b953360a93",
+      "bytes": 17201,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-BI-03.md",
+      "sha256": "9855633c4b734c443e863a8127caed560d65f820e105bb617f62ff0d537abc45",
+      "bytes": 21914,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-BI-04.md",
+      "sha256": "62923ac5d33c50f66927ff97dfc8a1642feb4700d7e3aea3d6273bd538e25180",
+      "bytes": 21949,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-BI-05.md",
+      "sha256": "b1fcacfd80d0ea17aeabaf621ce2e26dcb9aece4882bd31639fbe116db8239fc",
+      "bytes": 22930,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-BI-06.md",
+      "sha256": "caf5cad03364191dc3c3c59850c90211bd6f9f3aa60b3dbb82003934a953bb12",
+      "bytes": 20880,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-BI-07.md",
+      "sha256": "b7d2bdc018c8651d3c0d01bca52309733203f192456bf4f302501097f114a2e8",
+      "bytes": 18735,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EM-01.md",
+      "sha256": "4bf9714cc9fd6f0607b001f7539a0b0b655be40d445d93e726987f3cf0b0cb65",
+      "bytes": 16925,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EM-02.md",
+      "sha256": "c2ec983ab82aa88fd828854fbffeb47386b0b06992021ad4e7837fca154ccdf5",
+      "bytes": 19376,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EM-03.md",
+      "sha256": "8e5738b96c135490d95dcca5ae5f48d845c0005e18949a30fae40019cb7998f6",
+      "bytes": 14274,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EM-04.md",
+      "sha256": "2256289625d3e44025a4b5689459695fe5e99c268a00ae1d8ae17298c3ea6122",
+      "bytes": 12541,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EM-05.md",
+      "sha256": "dc591ad2a69adf16a6e66d68d88542c3abba65dd1717cf9bb0c4465717543585",
+      "bytes": 12052,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EM-06.md",
+      "sha256": "5f57e62d414f2c0a46898fa25a783d79cacd837b53009b63beaed9786e553fd0",
+      "bytes": 13381,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EN-01.md",
+      "sha256": "cdb68a67a1a9d2c553ebd86fc7bf27e56d3d8d79aed6d778fe5563b48eafc134",
+      "bytes": 14196,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EN-02.md",
+      "sha256": "a7f90519fae0df1f1f300f6a42e8cb8f07bb09c3b5170dfa6cc91a53b2187ae2",
+      "bytes": 18289,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EN-03.md",
+      "sha256": "509c88625689a6a5e45d2902e62a75232ba7439ff359cb8ab61e31e32b29fcec",
+      "bytes": 14945,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EN-04.md",
+      "sha256": "c25255e94a686d941198545ff5ef495b26999001dd3c5147a3a5d3cc5b8cfa16",
+      "bytes": 10405,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EN-05.md",
+      "sha256": "4ec3f207de849dffffe0001a87d6fcbacce77b30d709f6d6da00968c0e2898d4",
+      "bytes": 11539,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EN-06.md",
+      "sha256": "0cf2e7981bd9e52210b7928521636bb206366dc90981904c6afa41e4dadc5fd6",
+      "bytes": 14492,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EN-07.md",
+      "sha256": "5caf449cae03621f68d289afa3ebcc6b0da79348ded7f21510831b3e11de6840",
+      "bytes": 15227,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EN-08.md",
+      "sha256": "d396dc616e2fe2be967213eb5056c578f6195719dfc0c44fd1c3821d02527f0e",
+      "bytes": 13000,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-EN-09.md",
+      "sha256": "afc86bf426042a271f84dff038a5c7a201af57d6946a0442de2cfce21bf1dd24",
+      "bytes": 12852,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-MA-01.md",
+      "sha256": "2dc732b58534c460cbf4ed6d6fd6b57da5e73877b30270222b615c4d473a7f27",
+      "bytes": 20930,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-MA-02.md",
+      "sha256": "1e161c6516748a9d85e68beb70d8fe842847e5730f5d453ecd1aab8e463f72f2",
+      "bytes": 12624,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-MA-03.md",
+      "sha256": "a3cea7cae713c5c3ebbd3a984de08505b1e4e7c066e582a13fb1a064190943d8",
+      "bytes": 13411,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-MA-04.md",
+      "sha256": "519e8fb6ff114fc9610a97b831460e7488806c64c3aa17a6d4699125283d9060",
+      "bytes": 13202,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-MA-05.md",
+      "sha256": "5354136aa4c7f34ce8d8c44a2e8c91ac6977a11b8863eb78d23e14643a3d1148",
+      "bytes": 16562,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-MA-06.md",
+      "sha256": "d2ee290293eadf77fb8aed06adfdf56060723b725f1029ae941a4c0c12f0d970",
+      "bytes": 19244,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-MA-07.md",
+      "sha256": "fa27557ea909ff9e7e42674a13d39ffbe0cc1ccfb98fd84d850f787c7645f4b3",
+      "bytes": 22110,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-MA-08.md",
+      "sha256": "c6a3636075cbc41889ce8efbd915e3808252ef068fae98ea82d3691cfeaa7153",
+      "bytes": 16971,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PI-01.md",
+      "sha256": "af642f229a63b29efb4cecd521635d805ac478dac985507003353b9814cecbaa",
+      "bytes": 18632,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PI-02.md",
+      "sha256": "3c8f148ae2814d827005e941416b8c570d94a9d7e31cadc733f98a65982a8d82",
+      "bytes": 16435,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PI-03.md",
+      "sha256": "5f5ec948fd6ce9b5d380ee2a87fc3456cd3f7d593b2cb8b36d6fc53abe5ecdd0",
+      "bytes": 21258,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PI-04.md",
+      "sha256": "2d3b9cc8a6e060b5731d7d5953f909dec9f6fa8c307148b38f1d9bbe5f22ee28",
+      "bytes": 19376,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PI-05.md",
+      "sha256": "d46f5657ca5cf796478d9573ec169fd614bf81c9ce6bac52544232576d158024",
+      "bytes": 18801,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PI-06.md",
+      "sha256": "237188ed67393a3fb862fdec9cd0c169920868a7471f2bf805b93ab85b6195f6",
+      "bytes": 18599,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PI-07.md",
+      "sha256": "23b0ba2c5f8f38b23638019dab4142984d6ed4add5b79736d9b28f6a1db0b856",
+      "bytes": 20034,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PI-08.md",
+      "sha256": "67a7dcda9059b4728f5d459d662549c853fc6e9d559059880194f986274dad7a",
+      "bytes": 25006,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PS-01.md",
+      "sha256": "6f1c6ab86e07709b3291fc7d20ee6504afc1e1b6405532875c028e3a8be9b891",
+      "bytes": 18751,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PS-02.md",
+      "sha256": "b395130cef3782a0c85a9e2ba794cc0127f0d0823d15ec245055cf75ddda931f",
+      "bytes": 17544,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PS-03.md",
+      "sha256": "cb0c390dcfb24aa1696e635bc7aa435dd556e22d4509b0f8e3048f764206741d",
+      "bytes": 16696,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PS-04.md",
+      "sha256": "fcc766d133c6379ae2d49e46cbfd61f63a386a5881f560708bd55258bc60e3fb",
+      "bytes": 15454,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PS-05.md",
+      "sha256": "22f4fa704dc3f93b49be097c72e6c526417e7e7fc23fb3b97db0acf7d6ce8275",
+      "bytes": 16661,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PS-06.md",
+      "sha256": "fbec7dea30bc85dde36d776e2a963dbbab34e57ab4f80397074285543440f1da",
+      "bytes": 17461,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-PS-07.md",
+      "sha256": "c31a04ac12f5572e2bd9e7bb827944084179aa8d55a65717cc5dc8252e908315",
+      "bytes": 18544,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-RE-01.md",
+      "sha256": "ccf2638b923479d665ea9c5f355b2be0d1bb49356fd1b656acd1f4fdf9cbc163",
+      "bytes": 16415,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-RE-02.md",
+      "sha256": "25e5aeaac93853cb63328030b4c014698bd8cd2c12b1de6bd686cdd91a59fafb",
+      "bytes": 16811,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-RE-03.md",
+      "sha256": "6b2f27b28686c95796b35a5d53f2901b37c878e0f9ce2cef47bce3ff26e6f8fd",
+      "bytes": 14218,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-RE-04.md",
+      "sha256": "2d3c7d51ee86adac6c676442b9cc88f0d3513d5cf8910ad48f1b6681e24ab5df",
+      "bytes": 11597,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-RE-05.md",
+      "sha256": "481ce3b907ca72ec9785e1d3143760df93e29a8d949aca486df86d2e11876bf9",
+      "bytes": 12451,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-RE-06.md",
+      "sha256": "8f7be48f36156faf70ead50777f6b830f7dec70e0c59a654e674b30fe14d2559",
+      "bytes": 11173,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-RE-07.md",
+      "sha256": "47a0f16a9450d96ffb20c1ff2f6886149f5d6000f550cc3a8cdbbef6ce77a5db",
+      "bytes": 15533,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-SE-01.md",
+      "sha256": "e866c1f1857f5407350a20c8ee5b3c5e9bce1cb3c06d509e14feeb63ed36309d",
+      "bytes": 12896,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-SE-02.md",
+      "sha256": "8364d2ba786d1c20c75d4e51084e8ccc37df240e9a313f29055ed0ec27595c59",
+      "bytes": 13033,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-SE-03.md",
+      "sha256": "d23438ca3fdc5bfc60dcc80db01dc658cf8e14352b9055ecc2474e920a1096bf",
+      "bytes": 10966,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-SE-04.md",
+      "sha256": "390c8a5e471fc1aae16e53daac2e921854c963c2682d74cb84b6425b2728d66d",
+      "bytes": 20004,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-SE-05.md",
+      "sha256": "7e463125bd4294a9af2e22f68b60757c883cfd34bd487ddc44af76b51059a7fe",
+      "bytes": 16583,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-SE-06.md",
+      "sha256": "ac154927c33265d3df8a63ef8f984e6a24336bf1c3f55da76765e699322a0080",
+      "bytes": 22050,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-SE-07.md",
+      "sha256": "925a0ab8ee2d259a2399712092bab2d57541b78871f5e184aa776c3ef9f56644",
+      "bytes": 18618,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-SE-08.md",
+      "sha256": "b5ceaa14c76a66ce340d28455f7aa1d99f67b84b75f7314f8117e475e4ca0e46",
+      "bytes": 20459,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-SE-09.md",
+      "sha256": "b021a0558f33705b29111353a78772f85be534dd7697e48d400e6b565441d2b6",
+      "bytes": 23121,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-TF-01.md",
+      "sha256": "e9442df5f2d244d09de5bccd21f4aed369e0a035695d6c0f09c0478415bda2e8",
+      "bytes": 17067,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-TF-02.md",
+      "sha256": "208ddcc35396dd11ac4dc22b0eb9c2c13be88bec1a1ee7717c5607c8c197da11",
+      "bytes": 15409,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-TF-03.md",
+      "sha256": "c0c2ae307e6cde9a34ea46157cb03d021cb8c494ec934e4913b518c14cf75cc4",
+      "bytes": 17619,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-TF-04.md",
+      "sha256": "52b43bf592bbc94f1982ee4ab6cc661716d7a04c56f82804bfb28ed89c214f8e",
+      "bytes": 16931,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-TF-05.md",
+      "sha256": "ec972be3dcd8bfa0cb9c26150b0c0b20ebbeba809d1c5b241be82bd3b58e945b",
+      "bytes": 19491,
+      "format": "markdown"
+    },
+    {
+      "path": "Global_Research_Taxonomy/fields/FLD-TF-06.md",
+      "sha256": "1f0bdba9e5a680d0f117f1158924bb8442ad8b70fd0d87fdeea419591c17ef5a",
+      "bytes": 14554,
+      "format": "markdown"
+    }
+  ],
+  "known_exceptions": [
+    "4 taxonomy fields remain PARTIAL (FLD-BI-07, FLD-EN-08, FLD-RE-05, FLD-SE-07)",
+    "16 claim records intentionally have empty source_ids (evidence-gap/assumption records)",
+    "123 of 219 parent publications carry DOI_NOT_AVAILABLE",
+    "124 OCCASIONAL and 84 INFERRED faculty-field links remain explicitly labelled",
+    "5 fields have no faculty mapping and 3 have OCCASIONAL-only mappings (coverage facts)",
+    "trend signals are qualitative; no global quantitative claims are stored",
+    "parent profile file paths are stale and preserved verbatim for later re-resolution"
+  ],
+  "excluded_from_freeze": [
+    "Site/ (not built in Phase 3)",
+    "temporary reports and superseded drafts",
+    "parent professor project files (read-only)"
+  ]
+}

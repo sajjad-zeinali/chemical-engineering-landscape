@@ -1,0 +1,13 @@
+---
+interface Props { items: { label: string; href: string; note?: string }[]; title?: string; }
+const { items = [], title = 'Related content' } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+{items.length > 0 && (
+  <section class="panel">
+    <h2>{title}</h2>
+    <ul class="clean">
+      {items.map((i) => <li><a href={base + i.href}>{i.label}</a>{i.note && <span class="small muted"> — {i.note}</span>}</li>)}
+    </ul>
+  </section>
+)}

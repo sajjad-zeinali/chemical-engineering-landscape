@@ -1,0 +1,742 @@
+"""Generate Site/src/data and Site/public/search-index.json from CONTENT-RELEASE-1.6.
+
+Stage 6 / Build Mode. This is the ONLY website data generator.
+
+Authority policy
+----------------
+The sole authoritative current-data source is:
+    Data/Releases/CONTENT-RELEASE-1.6/
+The uncorrected Phase 3 freeze under Data/ and the field documents under
+Global_Research_Taxonomy/ are NOT read by this script. They remain untouched.
+
+Before writing anything, every file listed in the release RELEASE_MANIFEST.json is
+verified against its SHA-256. The build aborts on any mismatch, so no stale or
+mixed-release data can enter the website.
+
+Run: python Scripts/build_website_data.py
+"""
+import json, os, re, glob, datetime, hashlib, collections
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = os.path.join(ROOT, "Site")
+OUT = os.path.join(SITE, "src", "data")
+PUB = os.path.join(SITE, "public")
+RELEASE = os.path.join(ROOT, "Data", "Releases", "CONTENT-RELEASE-1.6")
+RELEASE_ID = "CONTENT-RELEASE-1.6"
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+# --- Integrity gate: verify the immutable corrected release before reading it ---
+def verify_release():
+    manifest = json.load(open(os.path.join(RELEASE, "RELEASE_MANIFEST.json"), encoding="utf-8"))
+    bad = []
+    for entry in manifest.get("files", []):
+        p = os.path.join(RELEASE, entry["path"].replace("/", os.sep))
+        if not os.path.exists(p) or sha256(p) != entry["sha256"]:
+            bad.append(entry["path"])
+    if bad:
+        raise SystemExit("CONTENT-RELEASE-1.6 checksum mismatch; aborting: " + ", ".join(bad[:10]))
+    self_hash_file = os.path.join(RELEASE, "MANIFEST_SELF_SHA256.txt")
+    if os.path.exists(self_hash_file):
+        declared = open(self_hash_file, encoding="utf-8").read().strip().split()[0]
+        actual = sha256(os.path.join(RELEASE, "RELEASE_MANIFEST.json"))
+        if declared != actual:
+            raise SystemExit("CONTENT-RELEASE-1.6 manifest self-checksum mismatch; aborting")
+    return manifest
+
+
+def load(p):
+    return json.load(open(os.path.join(RELEASE, p.replace("/", os.sep)), encoding="utf-8"))
+
+
+def loadl(p):
+    return [json.loads(line) for line in open(os.path.join(RELEASE, p.replace("/", os.sep)), encoding="utf-8") if line.strip()]
+
+
+def dump(path, obj):
+    p = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
+release_manifest = verify_release()
+os.makedirs(OUT, exist_ok=True)
+os.makedirs(PUB, exist_ok=True)
+
+fields_md_dir = os.path.join(RELEASE, "fields")
+files = {
+    "domains": load("taxonomy/domains.json"),
+    "fields": load("taxonomy/fields.json"),
+    "topics": load("taxonomy/topics.json"),
+    "questions": load("taxonomy/questions.json"),
+    "sources": load("registry/sources.json"),
+    "claims": loadl("registry/claims.jsonl"),
+    "relations": loadl("registry/relations.jsonl"),
+    "vocab": load("config/vocabularies.json"),
+    "faculty": load("faculty/faculty.json"),
+    "links": load("faculty/faculty_field_links.json"),
+    "institution": load("faculty/institution_coverage.json"),
+    "fieldcov": load("faculty/field_coverage.json"),
+    "crossinst": load("faculty/cross_institution_comparison.json"),
+    "summary": load("faculty/mapping_summary.json"),
+    "pubs": load("publications/publications.json"),
+    "publinks": load("publications/publication_links.json"),
+    "trends": load("trends/trend_signals.json"),
+    "crosswalk": load("registry/source_crosswalk.json"),
+    "issues": load("CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json"),
+    # New, release-1.2-only structured-status inputs (never hard-coded).
+    "doi_status": load("derived/doi_status_summary.json"),
+    "authorship_status": load("derived/publication_authorship_summary.json"),
+}
+# Release 1.2's institution_coverage.json intentionally carries only the four
+# reconciled counts per university; the website's coverage bars additionally need
+# a per-institution field-link map. Derive it deterministically from the canonical
+# link table (all tiers), without touching the release file.
+faculty_university = {f["id"]: f.get("university") for f in files["faculty"]}
+institution_view = json.loads(json.dumps(files["institution"]))  # deep copy
+for u in institution_view:
+    counts = collections.Counter()
+    for link in files["links"]:
+        if faculty_university.get(link.get("faculty_id")) == u:
+            counts[link["field_id"]] += 1
+    institution_view[u]["fields"] = dict(sorted(counts.items()))
+    institution_view[u]["fields_basis"] = (
+        "Derived website view: count of canonical CONTENT-RELEASE-1.6 faculty_field_links "
+        "records of any tier whose faculty belongs to this institution."
+    )
+files["institution"] = institution_view
+
+# Backward-compatible derived alias for the coverage definition label. The
+# canonical release key is fields_without_any_mapping; the website historically
+# read fields_with_no_valid_mapping. Both now resolve to the same canonical list.
+summary_view = json.loads(json.dumps(files["summary"]))
+summary_view["fields_with_no_valid_mapping"] = summary_view.get(
+    "fields_without_any_mapping", [])
+files["summary"] = summary_view
+
+for k, v in files.items():
+    dump("Site/src/data/%s.json" % k, v)
+
+# Field statuses derived from the corrected release front matter (robust across bundling).
+statuses = {}
+for p in glob.glob(os.path.join(fields_md_dir, "FLD-*.md")):
+    text = open(p, encoding="utf-8").read()
+    m = re.search(r"^status:\s*(\S+)", text, re.M)
+    statuses[os.path.basename(p)[:-3]] = m.group(1) if m else "UNKNOWN"
+dump("Site/src/data/field_status.json", statuses)
+
+# Audit semantics / structured status vocabulary copied verbatim from the release overlay.
+overlay = load("AUDIT_OVERLAY.json")
+semantics = {k: overlay.get(k) for k in (
+    "release", "baseline", "status_semantics", "claim_audit_status",
+    "authorship_status", "mapping_audit", "trend_classification", "authoritative_counts",
+)}
+# The overlay stores each claim status as an object with audit_status plus
+# verification_depth/findings. Derived display code needs the canonical code
+# string; keep the full object under *_raw and expose a normalised mapping.
+semantics["claim_audit_status_raw"] = semantics.get("claim_audit_status")
+semantics["claim_audit_status"] = {
+    k: (v.get("audit_status") if isinstance(v, dict) else v)
+    for k, v in (semantics.get("claim_audit_status") or {}).items()
+}
+semantics["note"] = ("Copied from CONTENT-RELEASE-1.6/AUDIT_OVERLAY.json. claim_audit_status is "
+                     "normalised to the canonical audit_status code; the full records remain in "
+                     "claim_audit_status_raw. No status is upgraded, merged or hidden.")
+dump("Site/src/data/audit_semantics.json", semantics)
+
+# Freeze provenance comes from the release copy (byte-identical to the Phase 3 freeze).
+freeze = load("PHASE3_DATA_FREEZE_MANIFEST.json")
+pairs = sum(len(c.get("source_ids") or []) for c in files["claims"])
+tier_counts = collections.Counter(l.get("tier") for l in files["links"])
+meta = {
+    "release_id": RELEASE_ID,
+    "release_manifest_sha256": sha256(os.path.join(RELEASE, "RELEASE_MANIFEST.json")),
+    "freeze_id": freeze["freeze_id"],
+    "frozen_at": freeze["frozen_at"],
+    "taxonomy_version": load("taxonomy/version.json").get("version", "1.0"),
+    "vocabulary_version": freeze["vocabulary"]["version"],
+    "generated": datetime.date.today().isoformat(),
+    "data_source": "Data/Releases/CONTENT-RELEASE-1.6/",
+    "counts": {
+        "domains": len(files["domains"]),
+        "fields": len(files["fields"]),
+        "indicative_subfields": sum(len(f.get("indicative_subfields") or []) for f in files["fields"]),
+        "field_documents": len(glob.glob(os.path.join(fields_md_dir, "FLD-*.md"))),
+        "faculty": len(files["faculty"]),
+        "sources": len(files["sources"]),
+        "claims": len(files["claims"]),
+        "claim_source_links": pairs,
+        "topics": len(files["topics"]),
+        "questions": len(files["questions"]),
+        "relations": len(files["relations"]),
+        "faculty_field_links": len(files["links"]),
+        "tier_counts": dict(tier_counts),
+        "publications": len(files["pubs"]),
+        "publication_links": len(files["publinks"]),
+        "trend_signals": len(files["trends"]),
+        "contradiction_issues": len(files["issues"]),
+        "methods": len(files["vocab"].get("methods", [])),
+        "technologies": len(files["vocab"].get("technologies", [])),
+    },
+    "note": ("All counts are recomputed from CONTENT-RELEASE-1.6 canonical records; they are "
+             "descriptive, not measures of scientific importance."),
+}
+dump("Site/src/data/meta.json", meta)
+
+# --- Research search index: one compact entry per discoverable record ---
+# Deterministic and release-only. Human-readable titles never begin with an
+# internal ID; IDs remain in `id` for exact-ID lookup and as relation targets.
+# No placeholder DOI value is ever written into the index.
+def clean(t, limit=1200):
+    t = str(t or "")
+    t = re.sub(r"\$\$.*?\$\$", " ", t, flags=re.S)
+    t = re.sub(r"\$([^$]{0,400})\$", r" \1 ", t)
+    t = re.sub(r"\[(?:CLM|SRC|QST|SUB|FLD|TOP|MTH|TEC|PRC|APP)-[A-Za-z0-9_-]+\]", " ", t)
+    t = re.sub(r"[#*`>\[\]|_]", " ", t)
+    t = re.sub(r"[\u2010-\u2015\u2212]", "-", t)
+    t = re.sub(r"[-/]+", " ", t)
+    return " ".join(t.split())[:limit]
+
+
+def capids(ids, n=8):
+    return list(dict.fromkeys(x for x in ids if x))[:n]
+
+
+def short(text, n=150):
+    s = " ".join(str(text or "").split())
+    return s[:n].rstrip() + ("\u2026" if len(s) > n else "")
+
+
+field_by_id = {f["id"]: f for f in files["fields"]}
+domain_name = {d["id"]: d.get("name", "") for d in files["domains"]}
+field_domains = {fid: f.get("domain_id", "") for fid, f in field_by_id.items()}
+field_names = {fid: f.get("name", fid) for fid, f in field_by_id.items()}
+faculty_by_id = {f["id"]: f for f in files["faculty"]}
+topic_by_id = {t["id"]: t for t in files["topics"]}
+university_by_faculty = {f["id"]: f.get("university", "") for f in files["faculty"]}
+claim_status = semantics.get("claim_audit_status") or {}
+trend_status = semantics.get("trend_classification") or {}
+
+links_by_faculty = collections.defaultdict(list)
+links_by_field = collections.defaultdict(list)
+for l in files["links"]:
+    if l.get("faculty_id") in faculty_by_id and l.get("field_id") in field_by_id:
+        links_by_faculty[l["faculty_id"]].append(l)
+        links_by_field[l["field_id"]].append(l)
+
+# Only non-excluded publication links are used for discovery. The single
+# UNVERIFIED_ATTRIBUTION link (PUB-0113 / SUT-019) stays on the publication
+# record as a qualification, never as a researcher relationship.
+active_publinks = [l for l in files["publinks"]
+                   if not l.get("exclude_from_active_statistics")
+                   and l.get("association_type") != "UNVERIFIED_ATTRIBUTION"]
+pubs_by_faculty = collections.defaultdict(list)
+faculty_by_pub = collections.defaultdict(list)
+for l in active_publinks:
+    pubs_by_faculty[l["faculty_id"]].append(l["publication_id"])
+    faculty_by_pub[l["publication_id"]].append(l["faculty_id"])
+
+claims_by_target = collections.defaultdict(list)
+claims_by_source = collections.defaultdict(list)
+for c in files["claims"]:
+    claims_by_target[c.get("target_id", "")].append(c)
+    for sid in c.get("source_ids") or []:
+        claims_by_source[sid].append(c)
+
+topics_by_field = collections.defaultdict(list)
+for t in files["topics"]:
+    if t.get("field_id"):
+        topics_by_field[t["field_id"]].append(t)
+trends_by_field = collections.defaultdict(list)
+for t in files["trends"]:
+    for fid in t.get("field_ids") or []:
+        trends_by_field[fid].append(t)
+sources_by_field = collections.defaultdict(list)
+for s in files["sources"]:
+    for fid in s.get("fields") or []:
+        sources_by_field[fid].append(s)
+relations_by_from = collections.defaultdict(list)
+relation_records_by_from = collections.defaultdict(list)
+fields_by_related = collections.defaultdict(list)
+for r in files["relations"]:
+    relations_by_from[r["from_id"]].append(r["to_id"])
+    relation_records_by_from[r["from_id"]].append(r)
+    if r["from_id"].startswith("FLD-"):
+        fields_by_related[r["to_id"]].append(r["from_id"])
+
+linked_field_ids = {
+    fid: capids([l["field_id"] for l in links_by_faculty[fid]])
+    for fid in faculty_by_id
+}
+
+
+def domains_of(fids, extra=()):
+    return capids([field_domains[f] for f in fids if f in field_domains] + list(extra), 9)
+
+
+def parent_field_of(target):
+    if target.startswith("FLD-"):
+        return target
+    if target.startswith("SUB-"):
+        parts = target.split("-")
+        return "FLD-" + parts[1] + "-" + parts[2] if len(parts) >= 3 else ""
+    if target.startswith("TOP-") and target in topic_by_id:
+        return topic_by_id[target].get("field_id", "")
+    return ""
+
+
+def rels(**kwargs):
+    return {k: capids(v) for k, v in kwargs.items() if v}
+
+
+def href_for(t, ident):
+    if t == "domain":
+        return "taxonomy/#" + ident
+    if t == "field":
+        return "fields/" + ident + "/"
+    if t == "subfield":
+        return "subfields/" + ident + "/"
+    if t == "claim":
+        return "claims/" + ident + "/"
+    if t == "technology":
+        return "technologies/" + ident + "/"
+    return t + "s/" + ident + "/" if t != "faculty" else "faculty/" + ident + "/"
+
+
+index = []
+for d in files["domains"]:
+    fids = capids([f["id"] for f in files["fields"] if f.get("domain_id") == d["id"]], 9)
+    index.append({"id": d["id"], "type": "domain", "title": d.get("name", d["id"]),
+                  "sub": "Research domain", "text": clean(" ".join(
+                      [d.get("name", "")] + [field_names[f] for f in fids])),
+                  "href": href_for("domain", d["id"]), "domains": [d["id"]],
+                  "rels": rels(fields=fids)})
+
+for f in files["fields"]:
+    fid = f["id"]
+    body = clean(open(os.path.join(fields_md_dir, fid + ".md"), encoding="utf-8").read()) if os.path.exists(os.path.join(fields_md_dir, fid + ".md")) else ""
+    sub_names = [s.get("name", "") for s in f.get("indicative_subfields", [])]
+    faculty_ids = capids([l["faculty_id"] for l in links_by_field[fid]])
+    pub_ids = capids([pid for fac in faculty_ids for pid in pubs_by_faculty[fac]], 6)
+    related = [x for x in relations_by_from[fid]
+               if x.startswith(("FLD-", "MTH-", "TEC-", "TOP-"))]
+    index.append({"id": fid, "type": "field", "title": f.get("name", fid),
+                  "sub": short(f.get("scope_design", "")),
+                  "text": clean(" ".join([f.get("scope_design", "")] + sub_names + [body]), 900),
+                  "href": href_for("field", fid), "domains": [f.get("domain_id", "")],
+                  "doc_status": statuses.get(fid, "UNKNOWN"),
+                  "rels": rels(fields=related, subfields=[s.get("id") for s in f.get("indicative_subfields", [])],
+                               faculty=faculty_ids, publications=pub_ids,
+                               topics=[t["id"] for t in topics_by_field[fid]],
+                               trends=[t["id"] for t in trends_by_field[fid]],
+                               claims=[c["id"] for c in claims_by_target[fid]])})
+
+for f in files["fields"]:
+    for s in f.get("indicative_subfields", []):
+        sid = s.get("id")
+        if not sid:
+            continue
+        index.append({"id": sid, "type": "subfield", "title": s.get("name", sid),
+                      "sub": "Subfield of " + field_names.get(f["id"], f["id"]),
+                      "text": clean(s.get("name", "") + " " + field_names.get(f["id"], "")),
+                      "href": href_for("subfield", sid), "domains": [f.get("domain_id", "")],
+                      "rels": rels(fields=[f["id"]])})
+
+for t in files["topics"]:
+    fid = t.get("field_id", "")
+    index.append({"id": t["id"], "type": "topic", "title": t.get("name", t["id"]),
+                  "sub": short(t.get("description", "")),
+                  "text": clean(" ".join([t.get("description", ""), field_names.get(fid, "")])),
+                  "href": href_for("topic", t["id"]), "domains": domains_of([fid]),
+                  "fields": [fid] if fid else [],
+                  "rels": rels(fields=[fid], questions=t.get("question_ids") or [],
+                               sources=t.get("source_ids") or [],
+                               claims=[c["id"] for c in claims_by_target[t["id"]]])})
+
+for q in files["questions"]:
+    tid = q.get("topic_id", "")
+    fid = topic_by_id.get(tid, {}).get("field_id", "")
+    index.append({"id": q["id"], "type": "question", "title": short(q.get("statement", ""), 140),
+                  "sub": "Open research question", "text": clean(q.get("statement", "")),
+                  "href": href_for("question", q["id"]), "domains": domains_of([fid]),
+                  "fields": [fid] if fid else [], "status": q.get("status", ""),
+                  "rels": rels(topics=[tid], sources=q.get("source_ids") or [])})
+
+for f in files["faculty"]:
+    fid = f["id"]
+    fids = linked_field_ids[fid]
+    source_ids = capids([sid for a in f.get("primary_fields", []) + f.get("secondary_fields", [])
+                         + f.get("occasional_fields", []) for sid in (a.get("source_ids") or [])])
+    confidences = capids([str(a.get("confidence", "")).upper() for a in
+                          f.get("primary_fields", []) + f.get("secondary_fields", [])
+                          + f.get("occasional_fields", []) if a.get("confidence")])
+    index.append({"id": fid, "type": "faculty", "title": f.get("name", fid),
+                  "sub": short(" · ".join([f.get("rank", ""), f.get("department", "")])),
+                  "text": clean(" ".join([f.get("university", ""), f.get("rank", ""),
+                                          f.get("department", "")] + [field_names[x] for x in fids])),
+                  "href": href_for("faculty", fid), "domains": domains_of(fids),
+                  "unis": [f.get("university", "")], "confidence": confidences,
+                  "rels": rels(fields=fids, publications=pubs_by_faculty[fid], sources=source_ids)})
+
+for p in files["pubs"]:
+    pid = p["id"]
+    facs = capids(faculty_by_pub[pid])
+    fids = capids([fid for fac in facs for fid in linked_field_ids[fac]])
+    has_real_doi = p.get("doi_status_normalized") == "REAL_DOI" and p.get("doi_value")
+    index.append({"id": pid, "type": "publication", "title": p.get("title", pid),
+                  "sub": short(" · ".join([str(p.get("year", "")), p.get("journal", "")])),
+                  "text": clean(" ".join([str(p.get("year", "")), p.get("journal", ""),
+                                          p.get("authors", ""), p.get("research_topic_source", "")]), 600),
+                  "href": href_for("publication", pid), "domains": domains_of(fids),
+                  "unis": capids([university_by_faculty[f] for f in facs]),
+                  "authorship": p.get("authorship_status", ""),
+                  "doi": p.get("doi_status_normalized", ""),
+                  "rels": rels(faculty=facs, fields=fids)})
+
+for m in files["vocab"].get("methods", []):
+    fid_list = capids(fields_by_related[m["id"]])
+    index.append({"id": m["id"], "type": "method", "title": m.get("name", m["id"]),
+                  "sub": "Research method · " + str(m.get("kind", "")),
+                  "text": clean(m.get("definition", "") or m.get("name", "")),
+                  "href": href_for("method", m["id"]), "domains": domains_of(fid_list),
+                  "rels": rels(fields=fid_list)})
+
+for m in files["vocab"].get("technologies", []):
+    fid_list = capids(fields_by_related[m["id"]])
+    index.append({"id": m["id"], "type": "technology", "title": m.get("name", m["id"]),
+                  "sub": "Engineering technology",
+                  "text": clean(m.get("description", "") or m.get("name", "")),
+                  "href": href_for("technology", m["id"]), "domains": domains_of(fid_list),
+                  "rels": rels(fields=fid_list)})
+
+for t in files["trends"]:
+    tid = t["id"]
+    fids = capids(t.get("field_ids") or [])
+    index.append({"id": tid, "type": "trend", "title": t.get("title", tid),
+                  "sub": short(str(t.get("dimension", "")) + " · " + str(t.get("maturity_label", ""))),
+                  "text": clean(" ".join([t.get("assessment", ""), t.get("evidence_note", "")])),
+                  "href": href_for("trend", tid),
+                  "domains": domains_of(fids, [t.get("domain_id", "")]),
+                  "evidence": trend_status.get(tid, ""),
+                  "rels": rels(fields=fids, sources=t.get("source_ids") or [])})
+
+for c in files["claims"]:
+    cid = c["id"]
+    target = c.get("target_id", "")
+    fid = parent_field_of(target)
+    if target.startswith("TOP-") and target in topic_by_id:
+        label = topic_by_id[target].get("name", target)
+    elif fid in field_names:
+        label = field_names[fid]
+    else:
+        label = target
+    statement = c.get("statement", "")
+    no_source = not (c.get("source_ids") or [])
+    index.append({"id": cid, "type": "claim", "title": short(statement, 150),
+                  "sub": "Scientific claim · " + label + (" · evidence-gap record" if no_source else ""),
+                  "text": clean(statement, 500),
+                  "href": href_for("claim", cid), "domains": domains_of([fid]),
+                  "fields": [fid] if fid else [],
+                  "evidence": claim_status.get(cid, ""),
+                  "confidence": [str(c.get("confidence", "")).upper()] if c.get("confidence") else [],
+                  "rels": rels(sources=c.get("source_ids") or [], fields=[fid] if fid else [],
+                               topics=[target] if target.startswith("TOP-") else [])})
+
+for s in files["sources"]:
+    sid = s["id"]
+    fids = capids(s.get("fields") or [])
+    real_doi = s.get("doi_status") == "REAL_DOI" and s.get("doi_value")
+    index.append({"id": sid, "type": "source", "title": s.get("title", sid),
+                  "sub": short(" · ".join(["Tier " + str(s.get("tier", "")),
+                                           str(s.get("year", ""))])),
+                  "text": clean(" ".join([str(s.get("year", "")), s.get("authors_or_org", ""),
+                                          s.get("publisher", ""), s.get("locator", ""),
+                                          s.get("doi_value", "") if real_doi else ""]), 600),
+                  "href": href_for("source", sid), "domains": domains_of(fids),
+                  "fields": fids, "tier": s.get("tier", ""), "doi": s.get("doi_status", ""),
+                  "rels": rels(fields=fids,
+                               claims=[c["id"] for c in claims_by_source[sid]])})
+
+dump("Site/public/search-index.json", index)
+
+# --- Guided discovery graph: canonical nodes and labelled, validated edges ---
+# Nodes reuse the canonical search records. Edges are built only from explicit
+# release relationships; an edge whose endpoint has no canonical node is skipped
+# and counted so the validation report can disclose it.
+discovery_nodes = {}
+for x in index:
+    discovery_nodes[x["id"]] = {
+        "id": x["id"], "type": x["type"], "title": x.get("title", ""),
+        "sub": x.get("sub", ""), "href": x.get("href", ""),
+        "domains": x.get("domains", []),
+        "status": x.get("evidence") or x.get("doc_status") or "",
+        "authorship": x.get("authorship", ""), "doi": x.get("doi", ""),
+        "tier": x.get("tier", ""),
+    }
+
+discovery_edges = {}
+discovery_skipped = []
+
+
+def add_discovery_edge(src, dst, label, note=""):
+    if not src or not dst or src not in discovery_nodes or dst not in discovery_nodes:
+        discovery_skipped.append({"from": src, "to": dst, "rel": label})
+        return
+    bucket = discovery_edges.setdefault(src, [])
+    for e in bucket:
+        if e["id"] == dst and e["rel"] == label:
+            return
+    bucket.append({"id": dst, "rel": label, "note": note})
+
+
+source_by_id = {s["id"]: s for s in files["sources"]}
+pub_by_id = {p["id"]: p for p in files["pubs"]}
+question_by_id = {q["id"]: q for q in files["questions"]}
+
+for d in files["domains"]:
+    for f in files["fields"]:
+        if f.get("domain_id") == d["id"]:
+            add_discovery_edge(d["id"], f["id"], "Fields in this domain")
+
+RELATION_LABELS = {
+    ("related_to", "FLD"): "Related fields",
+    ("related_to", "TOP"): "Related research topics",
+    ("uses_method", "MTH"): "Methods used in this field",
+    ("employs_technology", "TEC"): "Technologies employed in this field",
+    ("subset_of", "SUB"): "Subfields recorded for this field",
+}
+
+for f in files["fields"]:
+    fid = f["id"]
+    subs = f.get("indicative_subfields", [])
+    for s in subs:
+        add_discovery_edge(fid, s["id"], "Subfields of this field")
+        add_discovery_edge(s["id"], fid, "Parent research field")
+    for s in subs:
+        for other in subs:
+            if other["id"] != s["id"]:
+                add_discovery_edge(s["id"], other["id"],
+                                   "Other subfields in " + f.get("name", fid),
+                                   "Shares a parent field; not a direct scientific relation")
+    for t in topics_by_field[fid]:
+        add_discovery_edge(fid, t["id"], "Research topics in this field")
+    for l in links_by_field[fid]:
+        note = "Tier " + str(l.get("tier", "")) + "; confidence " + str(l.get("confidence", ""))
+        add_discovery_edge(fid, l["faculty_id"], "Faculty working in this field", note)
+    pub_ids = []
+    for l in links_by_field[fid]:
+        pub_ids.extend(pubs_by_faculty[l["faculty_id"]])
+    for pid in dict.fromkeys(pub_ids):
+        add_discovery_edge(fid, pid, "Publications associated with this research",
+                           "Derived through mapped researchers; not a direct field–publication link")
+    for t in trends_by_field[fid]:
+        add_discovery_edge(fid, t["id"], "Trend signals mentioning this field")
+    for r in relation_records_by_from[fid]:
+        label = RELATION_LABELS.get((r.get("relation", ""), r["to_id"].split("-")[0]))
+        if label:
+            note = "Confidence: " + str(r.get("confidence", ""))
+            if r.get("notes"):
+                note += "; " + str(r["notes"])
+            add_discovery_edge(fid, r["to_id"], label, note)
+    for c in claims_by_target[fid]:
+        add_discovery_edge(fid, c["id"], "Claims registered for this field",
+                           "Evidence status: " + str(claim_status.get(c["id"], "")))
+
+for t in files["topics"]:
+    for qid in t.get("question_ids") or []:
+        add_discovery_edge(t["id"], qid, "Research questions for this topic")
+        if qid in question_by_id:
+            add_discovery_edge(qid, t["id"], "Topic of this question")
+    for sid in t.get("source_ids") or []:
+        add_discovery_edge(t["id"], sid, "Sources for this topic")
+        add_discovery_edge(sid, t["id"], "Topics citing this source")
+    for c in claims_by_target[t["id"]]:
+        add_discovery_edge(t["id"], c["id"], "Claims registered for this topic",
+                           "Evidence status: " + str(claim_status.get(c["id"], "")))
+
+for q in files["questions"]:
+    for sid in q.get("source_ids") or []:
+        add_discovery_edge(q["id"], sid, "Sources for this question")
+        add_discovery_edge(sid, q["id"], "Questions citing this source")
+
+for f in files["faculty"]:
+    fid = f["id"]
+    for l in links_by_faculty[fid]:
+        note = "Tier " + str(l.get("tier", "")) + "; confidence " + str(l.get("confidence", ""))
+        add_discovery_edge(fid, l["field_id"], "Fields mapped to this researcher", note)
+    for pid in pubs_by_faculty[fid]:
+        p = pub_by_id.get(pid, {})
+        note = "Authorship status: " + str(p.get("authorship_status", ""))
+        add_discovery_edge(fid, pid, "Publications linked to this researcher", note)
+        add_discovery_edge(pid, fid, "Researchers linked to this publication", note)
+
+for t in files["trends"]:
+    tid = t["id"]
+    for fid in t.get("field_ids") or []:
+        add_discovery_edge(tid, fid, "Fields connected to this trend")
+    for sid in t.get("source_ids") or []:
+        add_discovery_edge(tid, sid, "Sources supporting this signal")
+        add_discovery_edge(sid, tid, "Trend signals citing this source",
+                           "Evidence status: " + str(trend_status.get(tid, "")))
+
+for c in files["claims"]:
+    cid = c["id"]
+    status_note = "Evidence status: " + str(claim_status.get(cid, ""))
+    target = c.get("target_id", "")
+    target_label = ("Field this claim describes" if target.startswith("FLD-") else
+                    "Subfield this claim describes" if target.startswith("SUB-") else
+                    "Topic this claim describes" if target.startswith("TOP-") else "")
+    if target_label:
+        add_discovery_edge(cid, target, target_label)
+        if target.startswith("FLD-"):
+            back = "Claims registered for this field"
+        elif target.startswith("SUB-"):
+            back = "Claims registered for this subfield"
+        else:
+            back = "Claims registered for this topic"
+        add_discovery_edge(target, cid, back, status_note)
+    for sid in c.get("source_ids") or []:
+        s = source_by_id.get(sid, {})
+        note = "Tier " + str(s.get("tier", "")) + "; DOI status " + str(s.get("doi_status", ""))
+        add_discovery_edge(cid, sid, "Sources supporting this claim", note)
+        add_discovery_edge(sid, cid, "Claims supported by this source", status_note)
+
+for s in files["sources"]:
+    for fid in s.get("fields") or []:
+        add_discovery_edge(s["id"], fid, "Fields referenced by this source")
+
+for target, fids in fields_by_related.items():
+    label = ("Fields using this method" if target.startswith("MTH-") else
+             "Fields using this technology" if target.startswith("TEC-") else "")
+    if label:
+        for fid in fids:
+            add_discovery_edge(target, fid, label)
+
+for bucket in discovery_edges.values():
+    bucket.sort(key=lambda e: (e["rel"], e["id"]))
+
+discovery = {
+    "release": RELEASE_ID,
+    "node_count": len(discovery_nodes),
+    "edge_count": sum(len(v) for v in discovery_edges.values()),
+    "skipped_edges": len(discovery_skipped),
+    "skipped_examples": discovery_skipped[:20],
+    "nodes": discovery_nodes,
+    "edges": discovery_edges,
+}
+dump("Site/public/discovery-index.json", discovery)
+
+# --- Field orientation guides: structured, release-derived context only ---
+# These summaries rearrange existing records for quick reading; they do not
+# rewrite scientific text or assert a relationship not present in the release.
+field_guides = {}
+for f in files["fields"]:
+    fid = f["id"]
+    fclaims = claims_by_target[fid]
+    q_rows = []
+    for t in topics_by_field[fid]:
+        for qid in t.get("question_ids") or []:
+            q = question_by_id.get(qid)
+            if q:
+                q_rows.append({"id": qid, "statement": short(q.get("statement", ""), 110),
+                               "status": q.get("status", "")})
+    method_ids = [x for x in relations_by_from[fid] if x.startswith("MTH-")]
+    tech_ids = [x for x in relations_by_from[fid] if x.startswith("TEC-")]
+    vocab = files["vocab"]
+    method_lookup = {m["id"]: m for m in vocab.get("methods", [])}
+    tech_lookup = {m["id"]: m for m in vocab.get("technologies", [])}
+    method_rows = [{"id": x, "name": method_lookup.get(x, {}).get("name", x),
+                    "detail": short(method_lookup.get(x, {}).get("definition", ""), 160)}
+                   for x in capids(method_ids, 6)]
+    tech_rows = [{"id": x, "name": tech_lookup.get(x, {}).get("name", x),
+                  "detail": short(tech_lookup.get(x, {}).get("description", ""), 160)}
+                 for x in capids(tech_ids, 6)]
+    field_guides[fid] = {
+        "domain": f.get("domain_id", ""),
+        "scope": f.get("scope_design", ""),
+        "subfields": [s.get("name", "") for s in f.get("indicative_subfields", [])],
+        "topics": [{"id": t.get("id", ""), "name": t.get("name", ""),
+                    "description": short(t.get("description", ""), 220)}
+                   for t in topics_by_field[fid][:5]],
+        "questions": q_rows[:3],
+        "methods": method_rows,
+        "technologies": tech_rows,
+        "trends": [{"id": t.get("id", ""), "title": t.get("title", ""),
+                    "assessment": short(t.get("assessment", ""), 180)}
+                   for t in trends_by_field[fid][:3]],
+        "faculty_count": len(links_by_field[fid]),
+        "publication_count": len(dict.fromkeys(
+            pid for l in links_by_field[fid] for pid in pubs_by_faculty[l["faculty_id"]])),
+        "claim_count": len(fclaims),
+        "source_count": len({sid for c in fclaims for sid in c.get("source_ids") or []}),
+    }
+dump("Site/src/data/field_guides.json", field_guides)
+
+# --- Derived Markdown copies: quote front-matter scalars containing ': ' ---
+# The corrected release source is never modified.
+content_out = os.path.join(SITE, "src", "content", "fields")
+os.makedirs(content_out, exist_ok=True)
+fixed = 0
+for p in glob.glob(os.path.join(fields_md_dir, "FLD-*.md")):
+    text = open(p, encoding="utf-8").read()
+    if not text.startswith("---"):
+        continue
+    end = text.find("\n---", 3)
+    fm, body = text[4:end], text[end + 4:]
+    out = []
+    for line in fm.splitlines():
+        m = re.match(r"^([A-Za-z_][\w_]*): (.*)$", line)
+        if m and ": " in m.group(2) and not m.group(2).startswith(('"', "'", ">", "|")):
+            out.append("%s: %s" % (m.group(1), json.dumps(m.group(2), ensure_ascii=False)))
+            fixed += 1
+        else:
+            out.append(line)
+    open(os.path.join(content_out, os.path.basename(p)), "w", encoding="utf-8").write(
+        "---\n" + "\n".join(out) + "\n---" + body)
+
+# Editorial support: collect the inline markers embedded in the release-derived
+# field documents so the field page can present them in one expandable reference
+# area instead of interrupting the narrative. Scientific text is not altered.
+field_citations = {}
+for p in glob.glob(os.path.join(content_out, "FLD-*.md")):
+    text = open(p, encoding="utf-8").read()
+    body = text[text.find("\n---", 3) + 4:] if text.startswith("---") else text
+    ids = sorted(set(re.findall(r"\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]", body)))
+    field_citations[os.path.basename(p)[:-3]] = [i.strip("[]") for i in ids]
+dump("Site/src/data/field_citations.json", field_citations)
+
+manifest = {
+    "generated": datetime.date.today().isoformat(),
+    "release_id": RELEASE_ID,
+    "release_manifest_sha256": meta["release_manifest_sha256"],
+    "files": [],
+}
+derived = ([x for x in glob.glob(os.path.join(SITE, "src", "data", "*.json"))
+            if not x.endswith("website-data-manifest.json")]
+           + glob.glob(os.path.join(content_out, "*.md"))
+           + [os.path.join(PUB, "search-index.json"),
+              os.path.join(PUB, "discovery-index.json")])
+for p in derived:
+    manifest["files"].append({
+        "path": os.path.relpath(p, ROOT).replace("\\", "/"),
+        "sha256": sha256(p),
+        "records": (len(index) if p.endswith("search-index.json") else
+                    discovery["node_count"] if p.endswith("discovery-index.json") else None),
+    })
+dump("Site/src/data/website-data-manifest.json", manifest)
+print("release:", RELEASE_ID, "| release files verified:", len(release_manifest["files"]))
+print("site data files:", len(files) + 2, "| search entries:", len(index),
+      "| discovery nodes:", discovery["node_count"], "| discovery edges:", discovery["edge_count"],
+      "| skipped edges:", discovery["skipped_edges"],
+      "| derived markdown:", len(glob.glob(os.path.join(content_out, "*.md"))),
+      "| quoted scalars:", fixed)
+print("claim-source links:", pairs, "| tier counts:", dict(tier_counts))

@@ -1,0 +1,860 @@
+[
+  {
+    "id": "TOP-MA-01",
+    "field_id": "FLD-MA-01",
+    "name": "Chain-growth polymerization mechanisms and kinetics",
+    "description": "Initiation, propagation, termination and chain transfer in radical, ionic and coordination polymerization; how elementary rate constants control polymerization rate and chain length.",
+    "question_ids": ["QST-MA-01", "QST-MA-02"],
+    "source_ids": ["SRC-MA0001", "SRC-MA0003", "SRC-MA0004"]
+  },
+  {
+    "id": "TOP-MA-02",
+    "field_id": "FLD-MA-01",
+    "name": "Step-growth polymerization and molecular-weight distribution control",
+    "description": "Extent of reaction, Carothers and Flory-Schulz statistics, gelation in multifunctional systems, and strategies for narrowing or deliberately broadening MWD.",
+    "question_ids": ["QST-MA-03", "QST-MA-04"],
+    "source_ids": ["SRC-MA0003", "SRC-MA0001"]
+  },
+  {
+    "id": "TOP-MA-03",
+    "field_id": "FLD-MA-01",
+    "name": "Copolymer composition and sequence control",
+    "description": "Terminal-model copolymerization, reactivity ratios, azeotropic composition, composition drift and limits of the Mayo-Lewis model.",
+    "question_ids": ["QST-MA-05", "QST-MA-06"],
+    "source_ids": ["SRC-MA0002", "SRC-MA0001"]
+  },
+  {
+    "id": "TOP-MA-04",
+    "field_id": "FLD-MA-01",
+    "name": "Controlled/living polymerization and macromolecular architecture",
+    "description": "ATRP and related reversible-deactivation methods; relation of DPn to monomer/initiator ratio; block, graft, star and brush architectures.",
+    "question_ids": ["QST-MA-07", "QST-MA-08"],
+    "source_ids": ["SRC-MA0004", "SRC-MA0005"]
+  },
+  {
+    "id": "TOP-MA-05",
+    "field_id": "FLD-MA-01",
+    "name": "Polymer blends and characterization",
+    "description": "Phase behavior of polymer mixtures (Flory-Huggins chi, miscibility criteria, matrix/droplet and co-continuous morphology, compatibilization) and experimental determination of molar-mass averages, distribution, structure and thermal transitions.",
+    "question_ids": ["QST-MA-09", "QST-MA-10"],
+    "source_ids": ["SRC-MA0001", "SRC-MA0003", "SRC-MA0053", "SRC-MA0054", "SRC-MA0055", "SRC-MA0056"]
+  },
+  {
+    "id": "TOP-MA-06",
+    "field_id": "FLD-MA-02",
+    "name": "Extrusion and screw-machine design",
+    "description": "Melting, solids conveying, pressurization and mixing in single- and twin-screw extruders; elementary-step decomposition of the process.",
+    "question_ids": ["QST-MA-11", "QST-MA-12"],
+    "source_ids": ["SRC-MA0006", "SRC-MA0007"]
+  },
+  {
+    "id": "TOP-MA-07",
+    "field_id": "FLD-MA-02",
+    "name": "Injection and compression molding",
+    "description": "Fill-pack-cool cycle, mold-flow effects on morphology, short-shot formation and process windows for complex parts.",
+    "question_ids": ["QST-MA-13", "QST-MA-14"],
+    "source_ids": ["SRC-MA0007", "SRC-MA0006"]
+  },
+  {
+    "id": "TOP-MA-08",
+    "field_id": "FLD-MA-02",
+    "name": "Rheology of polymer processing",
+    "description": "Non-Newtonian and viscoelastic melt behavior, die swell, wall slip and constitutive modeling for processing flows.",
+    "question_ids": ["QST-MA-15", "QST-MA-16"],
+    "source_ids": ["SRC-MA0006", "SRC-MA0007"]
+  },
+  {
+    "id": "TOP-MA-09",
+    "field_id": "FLD-MA-02",
+    "name": "Fiber-reinforced polymer composites",
+    "description": "Fiber/matrix selection, orientation and volume fraction, interfacial bonding, porosity control, and the link between manufacturing route and mechanical performance.",
+    "question_ids": ["QST-MA-17", "QST-MA-18"],
+    "source_ids": ["SRC-MA0008", "SRC-MA0050", "SRC-MA0051"]
+  },
+  {
+    "id": "TOP-MA-10",
+    "field_id": "FLD-MA-02",
+    "name": "Reactive processing and compounding",
+    "description": "In-situ chemical modification, blending and devolatilization in high-viscosity processing equipment.",
+    "question_ids": ["QST-MA-19", "QST-MA-20"],
+    "source_ids": ["SRC-MA0006"]
+  },
+  {
+    "id": "TOP-MA-11",
+    "field_id": "FLD-MA-03",
+    "name": "Nanoparticle synthesis and bio-interfaces",
+    "description": "Controlled synthesis of functional nanoparticles and the surface chemistry that governs dispersion, protein interaction and magnetic/catalytic function.",
+    "question_ids": ["QST-MA-21", "QST-MA-22"],
+    "source_ids": ["SRC-MA0045", "SRC-MA0009"]
+  },
+  {
+    "id": "TOP-MA-12",
+    "field_id": "FLD-MA-03",
+    "name": "Electrospun nanofibres",
+    "description": "Electrohydrodynamic jet formation, process-variable control of fiber morphology, scale-up and application as scaffolds, filters and functional mats.",
+    "question_ids": ["QST-MA-23", "QST-MA-24"],
+    "source_ids": ["SRC-MA0046", "SRC-MA0047", "SRC-MA0048"]
+  },
+  {
+    "id": "TOP-MA-13",
+    "field_id": "FLD-MA-03",
+    "name": "Nanozymes and enzyme-mimetic catalysis",
+    "description": "Intrinsic enzyme-like activity of inorganic nanoparticles; kinetic descriptions, active-site structure and catalytic selectivity.",
+    "question_ids": ["QST-MA-25", "QST-MA-26"],
+    "source_ids": ["SRC-MA0045"]
+  },
+  {
+    "id": "TOP-MA-14",
+    "field_id": "FLD-MA-03",
+    "name": "Nanocarriers for delivery",
+    "description": "Responsive micelles, vesicles and core-shell nanoparticles as carriers for controlled release and targeting.",
+    "question_ids": ["QST-MA-27", "QST-MA-28"],
+    "source_ids": ["SRC-MA0049", "SRC-MA0028"]
+  },
+  {
+    "id": "TOP-MA-15",
+    "field_id": "FLD-MA-03",
+    "name": "Nanotoxicology and safe handling",
+    "description": "Mechanisms of nanotoxicity, environmental fate, dose metrics, protein corona and the development of standardized risk assessment.",
+    "question_ids": ["QST-MA-29", "QST-MA-30"],
+    "source_ids": ["SRC-MA0009", "SRC-MA0010", "SRC-MA0011"]
+  },
+  {
+    "id": "TOP-MA-16",
+    "field_id": "FLD-MA-04",
+    "name": "MOF design, porosity and gas storage",
+    "description": "Reticular synthesis, cluster/linker geometry, permanent porosity and gas uptake in metal-organic frameworks.",
+    "question_ids": ["QST-MA-31", "QST-MA-32"],
+    "source_ids": ["SRC-MA0014", "SRC-MA0015", "SRC-MA0016"]
+  },
+  {
+    "id": "TOP-MA-17",
+    "field_id": "FLD-MA-04",
+    "name": "Zeolite structure and shape-selective catalysis",
+    "description": "Microporous framework topology, active-site acidity, diffusion constraints and industrial catalytic use of zeolites.",
+    "question_ids": ["QST-MA-33", "QST-MA-34"],
+    "source_ids": ["SRC-MA0018", "SRC-MA0020"]
+  },
+  {
+    "id": "TOP-MA-18",
+    "field_id": "FLD-MA-04",
+    "name": "Surface-area and pore-size characterization",
+    "description": "BET multilayer adsorption theory, monolayer capacity, linear-range selection and pore-structure analysis of porous solids.",
+    "question_ids": ["QST-MA-35", "QST-MA-36"],
+    "source_ids": ["SRC-MA0012", "SRC-MA0013"]
+  },
+  {
+    "id": "TOP-MA-19",
+    "field_id": "FLD-MA-04",
+    "name": "Hierarchical pore architectures",
+    "description": "Combining micro-, meso- and macroporosity by templating, desilication or dealumination to improve transport while retaining active-site density and selectivity.",
+    "question_ids": ["QST-MA-37", "QST-MA-38"],
+    "source_ids": ["SRC-MA0018", "SRC-MA0019", "SRC-MA0020"]
+  },
+  {
+    "id": "TOP-MA-20",
+    "field_id": "FLD-MA-04",
+    "name": "Framework stability and deployment barriers",
+    "description": "Hydrothermal and chemical stability, cost, shaping and the gap between laboratory porosity and industrial application.",
+    "question_ids": ["QST-MA-39", "QST-MA-40"],
+    "source_ids": ["SRC-MA0014", "SRC-MA0015", "SRC-MA0020"]
+  },
+  {
+    "id": "TOP-MA-21",
+    "field_id": "FLD-MA-05",
+    "name": "Graphene synthesis and electronic quality",
+    "description": "Mechanical exfoliation, CVD growth and solution processing; layer count, defects and their effect on transport properties.",
+    "question_ids": ["QST-MA-41", "QST-MA-42"],
+    "source_ids": ["SRC-MA0021"]
+  },
+  {
+    "id": "TOP-MA-22",
+    "field_id": "FLD-MA-05",
+    "name": "Graphene oxide and reduced graphene oxide chemistry",
+    "description": "Oxidative functionalization, oxygen-group chemistry, dispersibility and reduction routes to restore conductivity.",
+    "question_ids": ["QST-MA-43", "QST-MA-44"],
+    "source_ids": ["SRC-MA0022", "SRC-MA0036"]
+  },
+  {
+    "id": "TOP-MA-23",
+    "field_id": "FLD-MA-05",
+    "name": "MXenes from MAX phases",
+    "description": "Selective etching, surface terminations, delamination, composition space and property tuning of 2D transition-metal carbides.",
+    "question_ids": ["QST-MA-45", "QST-MA-46"],
+    "source_ids": ["SRC-MA0023", "SRC-MA0024", "SRC-MA0025", "SRC-MA0026"]
+  },
+  {
+    "id": "TOP-MA-24",
+    "field_id": "FLD-MA-05",
+    "name": "Layered double hydroxides",
+    "description": "Anion-exchangeable layered inorganic materials with brucite-like positive layers; synthesis, layer-cation control of charge density and interlayer spacing, and intercalation behavior. Earlier evidence gap CLM-MA00060 is now addressed by retrieved sources.",
+    "question_ids": ["QST-MA-47", "QST-MA-48"],
+    "source_ids": ["SRC-MA0057", "SRC-MA0058", "SRC-MA0059"]
+  },
+  {
+    "id": "TOP-MA-25",
+    "field_id": "FLD-MA-05",
+    "name": "Intercalation and layered-material processing",
+    "description": "Ion/molecule intercalation, staging, delamination and restacking as routes to tailor interlayer spacing and properties.",
+    "question_ids": ["QST-MA-49", "QST-MA-50"],
+    "source_ids": ["SRC-MA0022", "SRC-MA0025"]
+  },
+  {
+    "id": "TOP-MA-26",
+    "field_id": "FLD-MA-06",
+    "name": "Stimuli-responsive polymer mechanisms",
+    "description": "LCST/UCST transitions, ionization-driven swelling, photo- and field-responsive groups and multi-stimuli combinations.",
+    "question_ids": ["QST-MA-51", "QST-MA-52"],
+    "source_ids": ["SRC-MA0028", "SRC-MA0029", "SRC-MA0030", "SRC-MA0049"]
+  },
+  {
+    "id": "TOP-MA-27",
+    "field_id": "FLD-MA-06",
+    "name": "Hydrogel network design and swelling",
+    "description": "Crosslink chemistry, network heterogeneity, equilibrium swelling, mechanical properties and biocompatibility.",
+    "question_ids": ["QST-MA-53", "QST-MA-54"],
+    "source_ids": ["SRC-MA0027", "SRC-MA0049"]
+  },
+  {
+    "id": "TOP-MA-28",
+    "field_id": "FLD-MA-06",
+    "name": "Self-healing soft materials",
+    "description": "Extrinsic capsule/vascular systems and intrinsic dynamic-bond networks; healing efficiency versus modulus trade-off.",
+    "question_ids": ["QST-MA-55", "QST-MA-56"],
+    "source_ids": ["SRC-MA0031"]
+  },
+  {
+    "id": "TOP-MA-29",
+    "field_id": "FLD-MA-06",
+    "name": "Conductive and triboelectric functional materials",
+    "description": "Contact electrification plus electrostatic induction in TENGs; material-pair selection, surface patterning, output metrics and standardization.",
+    "question_ids": ["QST-MA-57", "QST-MA-58"],
+    "source_ids": ["SRC-MA0032", "SRC-MA0033", "SRC-MA0034", "SRC-MA0035"]
+  },
+  {
+    "id": "TOP-MA-30",
+    "field_id": "FLD-MA-06",
+    "name": "Multifunctional soft systems and translation",
+    "description": "Combining responsiveness, conductivity and healing in one system; biocompatibility, scale-up and regulatory barriers.",
+    "question_ids": ["QST-MA-59", "QST-MA-60"],
+    "source_ids": ["SRC-MA0028", "SRC-MA0049", "SRC-MA0031"]
+  },
+  {
+    "id": "TOP-MA-31",
+    "field_id": "FLD-MA-07",
+    "name": "Anticorrosion and barrier coatings",
+    "description": "Barrier, sacrificial and active-inhibition mechanisms; graphene/GO fillers, dispersion, functionalization and defect-mediated failure.",
+    "question_ids": ["QST-MA-61", "QST-MA-62"],
+    "source_ids": ["SRC-MA0036", "SRC-MA0037", "SRC-MA0038"]
+  },
+  {
+    "id": "TOP-MA-32",
+    "field_id": "FLD-MA-07",
+    "name": "Adhesives and interface engineering",
+    "description": "Joining of dissimilar materials, adhesive classes, surface preparation, wetting and durable adhesion in structural and hybrid joints. Earlier evidence gap CLM-MA00083 is now addressed by a retrieved review.",
+    "question_ids": ["QST-MA-63", "QST-MA-64"],
+    "source_ids": ["SRC-MA0060"]
+  },
+  {
+    "id": "TOP-MA-33",
+    "field_id": "FLD-MA-07",
+    "name": "Inks and detergent formulation",
+    "description": "Multicomponent formulation of pigment inks (surfactant/dispersant balance, rheology) and surfactant/builder-based cleaning products. Earlier evidence gaps CLM-MA00084/00085 are now addressed by retrieved sources; functional printing electronics remain cross-referenced to FLD-MA-08.",
+    "question_ids": ["QST-MA-65", "QST-MA-66"],
+    "source_ids": ["SRC-MA0063", "SRC-MA0064"]
+  },
+  {
+    "id": "TOP-MA-34",
+    "field_id": "FLD-MA-07",
+    "name": "Rheology modifiers and formulation stability",
+    "description": "Control of viscosity, yield stress and suspension stability in coatings and formulated products by associative thickeners and controlled-stress rheometry/test protocols. Earlier evidence gap CLM-MA00082 is now addressed by retrieved sources.",
+    "question_ids": ["QST-MA-67", "QST-MA-68"],
+    "source_ids": ["SRC-MA0006", "SRC-MA0061", "SRC-MA0062"]
+  },
+  {
+    "id": "TOP-MA-35",
+    "field_id": "FLD-MA-08",
+    "name": "FFF and SLS process control",
+    "description": "Layer-wise deposition and powder-bed fusion parameters, defects, residual stress, surface finish and mechanical-property qualification.",
+    "question_ids": ["QST-MA-69", "QST-MA-70"],
+    "source_ids": ["SRC-MA0039"]
+  },
+  {
+    "id": "TOP-MA-36",
+    "field_id": "FLD-MA-08",
+    "name": "4D printing and programmable matter",
+    "description": "Multi-material printing with post-print transformation driven by water, heat or light; design rules for programmed folding.",
+    "question_ids": ["QST-MA-71", "QST-MA-72"],
+    "source_ids": ["SRC-MA0040"]
+  },
+  {
+    "id": "TOP-MA-37",
+    "field_id": "FLD-MA-08",
+    "name": "Printed and flexible electronics",
+    "description": "Functional inks, printing methods, substrates, device performance and manufacturability of printed transistors, sensors and displays.",
+    "question_ids": ["QST-MA-73", "QST-MA-74"],
+    "source_ids": ["SRC-MA0043", "SRC-MA0044", "SRC-MA0052"]
+  },
+  {
+    "id": "TOP-MA-38",
+    "field_id": "FLD-MA-08",
+    "name": "Bioprinting of tissues and organs",
+    "description": "Bioinks, cell viability, printing modalities, vascularization and progression toward functional tissue constructs.",
+    "question_ids": ["QST-MA-75", "QST-MA-76"],
+    "source_ids": ["SRC-MA0041", "SRC-MA0042"]
+  },
+  {
+    "id": "TOP-MA-39",
+    "field_id": "FLD-MA-08",
+    "name": "AM qualification, certification and maturity",
+    "description": "Process repeatability, defect control, standards and the evidence required to move AM parts from prototype to certified end-use components.",
+    "question_ids": ["QST-MA-77", "QST-MA-78"],
+    "source_ids": ["SRC-MA0039"]
+  },
+  {
+    "id": "QST-MA-01",
+    "topic_id": "TOP-MA-01",
+    "statement": "How do initiation efficiency, propagation rate and termination/transfer pathways jointly determine polymerization rate and chain length for a given monomer-initiator system?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0001", "SRC-MA0003"]
+  },
+  {
+    "id": "QST-MA-02",
+    "topic_id": "TOP-MA-01",
+    "statement": "Under what conditions does the steady-state assumption for radical concentration break down, and how does this affect predicted kinetics?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0001"]
+  },
+  {
+    "id": "QST-MA-03",
+    "topic_id": "TOP-MA-02",
+    "statement": "Can MWD be tailored independently of conversion in step-growth systems using feed strategies, and what limits the attainable dispersity?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0003", "SRC-MA0001"]
+  },
+  {
+    "id": "QST-MA-04",
+    "topic_id": "TOP-MA-02",
+    "statement": "How does cyclization in multifunctional step-growth systems shift the gel point relative to Flory's ideal prediction?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0003"]
+  },
+  {
+    "id": "QST-MA-05",
+    "topic_id": "TOP-MA-03",
+    "statement": "How reliable are terminal-model reactivity ratios for predicting copolymer composition over the full conversion range when composition drift is significant?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0002", "SRC-MA0001"]
+  },
+  {
+    "id": "QST-MA-06",
+    "topic_id": "TOP-MA-03",
+    "statement": "When does the penultimate-unit model become necessary, and can it be identified uniquely from low-conversion composition data?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0002"]
+  },
+  {
+    "id": "QST-MA-07",
+    "topic_id": "TOP-MA-04",
+    "statement": "What governs the activation-deactivation equilibrium in ATRP across different monomers, catalysts and solvents, and how does it set dispersity?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0004", "SRC-MA0005"]
+  },
+  {
+    "id": "QST-MA-08",
+    "topic_id": "TOP-MA-04",
+    "statement": "How can catalyst loading and residual metal be reduced without losing control of molecular weight and architecture?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0005"]
+  },
+  {
+    "id": "QST-MA-09",
+    "topic_id": "TOP-MA-05",
+    "statement": "Which characterization combination gives an unbiased molar-mass distribution for branched or crosslinked polymers?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0001", "SRC-MA0003"]
+  },
+  {
+    "id": "QST-MA-10",
+    "topic_id": "TOP-MA-05",
+    "statement": "What are the governing parameters of phase separation and compatibilization in polymer blends for this project's scope?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0001", "SRC-MA0053", "SRC-MA0054", "SRC-MA0055", "SRC-MA0056"]
+  },
+  {
+    "id": "QST-MA-11",
+    "topic_id": "TOP-MA-06",
+    "statement": "How do screw geometry and operating conditions couple melting and pumping to determine throughput and melt homogeneity?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0006", "SRC-MA0007"]
+  },
+  {
+    "id": "QST-MA-12",
+    "topic_id": "TOP-MA-06",
+    "statement": "Can elementary-step models predict twin-screw reactive processing outcomes across scales without extensive re-tuning?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0006"]
+  },
+  {
+    "id": "QST-MA-13",
+    "topic_id": "TOP-MA-07",
+    "statement": "How does mold-flow-induced morphology vary with gate design and fill rate, and how does it determine final part properties?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0007"]
+  },
+  {
+    "id": "QST-MA-14",
+    "topic_id": "TOP-MA-07",
+    "statement": "What is the predictive limit for short-shot formation in thin-wall, high-viscosity fills?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0007"]
+  },
+  {
+    "id": "QST-MA-15",
+    "topic_id": "TOP-MA-08",
+    "statement": "Which constitutive model best captures shear thinning plus elastic exit effects for a given polymer under processing-relevant rates?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0006", "SRC-MA0007"]
+  },
+  {
+    "id": "QST-MA-16",
+    "topic_id": "TOP-MA-08",
+    "statement": "How can die swell and wall slip be measured and incorporated into die design reliably?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0006"]
+  },
+  {
+    "id": "QST-MA-17",
+    "topic_id": "TOP-MA-09",
+    "statement": "How do fiber volume fraction, orientation and interfacial bonding jointly determine composite strength and fatigue life?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0008", "SRC-MA0051", "SRC-MA0050"]
+  },
+  {
+    "id": "QST-MA-18",
+    "topic_id": "TOP-MA-09",
+    "statement": "What manufacturing strategies simultaneously reduce porosity and preserve fiber length and alignment in complex FRP parts?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0008"]
+  },
+  {
+    "id": "QST-MA-19",
+    "topic_id": "TOP-MA-10",
+    "statement": "How can reactive compatibilization be controlled in immiscible blends during continuous compounding?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0006"]
+  },
+  {
+    "id": "QST-MA-20",
+    "topic_id": "TOP-MA-10",
+    "statement": "What governs devolatilization efficiency for high-viscosity melts in industrial extruders?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0006"]
+  },
+  {
+    "id": "QST-MA-21",
+    "topic_id": "TOP-MA-11",
+    "statement": "How does nanoparticle surface chemistry control catalytic activity and biological identity simultaneously?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0045", "SRC-MA0010"]
+  },
+  {
+    "id": "QST-MA-22",
+    "topic_id": "TOP-MA-11",
+    "statement": "Can magnetic separation and catalytic detection be integrated into one reproducible nanoparticle platform?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0045"]
+  },
+  {
+    "id": "QST-MA-23",
+    "topic_id": "TOP-MA-12",
+    "statement": "Which process variables most strongly control electrospun fiber diameter and morphology for a given polymer-solvent system?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0046", "SRC-MA0048"]
+  },
+  {
+    "id": "QST-MA-24",
+    "topic_id": "TOP-MA-12",
+    "statement": "What limits reproducible scale-up of electrospinning to industrial throughput while preserving nanofiber quality?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0047", "SRC-MA0048"]
+  },
+  {
+    "id": "QST-MA-25",
+    "topic_id": "TOP-MA-13",
+    "statement": "Which surface facets and defects in Fe3O4 nanoparticles are responsible for peroxidase-like activity?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0045"]
+  },
+  {
+    "id": "QST-MA-26",
+    "topic_id": "TOP-MA-13",
+    "statement": "How can nanozyme selectivity be engineered to match or exceed natural enzymes under mild conditions?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0045"]
+  },
+  {
+    "id": "QST-MA-27",
+    "topic_id": "TOP-MA-14",
+    "statement": "How does multi-responsiveness improve release control compared with single-stimulus nanocarriers?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0049", "SRC-MA0028"]
+  },
+  {
+    "id": "QST-MA-28",
+    "topic_id": "TOP-MA-14",
+    "statement": "What determines cargo loading and stability of responsive nanocarriers in complex biological media?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0049"]
+  },
+  {
+    "id": "QST-MA-29",
+    "topic_id": "TOP-MA-15",
+    "statement": "How should dose be normalized when comparing nanotoxicity across particle sizes, shapes and aggregation states?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0009", "SRC-MA0010"]
+  },
+  {
+    "id": "QST-MA-30",
+    "topic_id": "TOP-MA-15",
+    "statement": "Which environmental transformations most reduce or amplify nanotoxicity near point sources?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0011"]
+  },
+  {
+    "id": "QST-MA-31",
+    "topic_id": "TOP-MA-16",
+    "statement": "How do metal-cluster geometry and linker length determine MOF pore size, topology and gas uptake?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0014", "SRC-MA0015"]
+  },
+  {
+    "id": "QST-MA-32",
+    "topic_id": "TOP-MA-16",
+    "statement": "What controls reversible hydrogen uptake and retention in microporous MOFs under practical conditions?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0016"]
+  },
+  {
+    "id": "QST-MA-33",
+    "topic_id": "TOP-MA-17",
+    "statement": "How does diffusion limitation in micropores alter observed selectivity relative to intrinsic active-site selectivity?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0018", "SRC-MA0020"]
+  },
+  {
+    "id": "QST-MA-34",
+    "topic_id": "TOP-MA-17",
+    "statement": "Which characterization methods can resolve crystal, pore and active-site structure in hierarchical zeolites consistently?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0018"]
+  },
+  {
+    "id": "QST-MA-35",
+    "topic_id": "TOP-MA-18",
+    "statement": "How should the BET linear range be chosen for microporous materials where the classical 0.05-0.3 window is inadequate?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0012", "SRC-MA0013"]
+  },
+  {
+    "id": "QST-MA-36",
+    "topic_id": "TOP-MA-18",
+    "statement": "How reproducible is specific surface area across adsorbates and cross-sectional-area conventions?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0013"]
+  },
+  {
+    "id": "QST-MA-37",
+    "topic_id": "TOP-MA-19",
+    "statement": "How can mesopore volume be increased without losing micropore shape selectivity or acid-site density?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0019", "SRC-MA0020"]
+  },
+  {
+    "id": "QST-MA-38",
+    "topic_id": "TOP-MA-19",
+    "statement": "Which synthesis route gives connected rather than isolated secondary porosity at industrial scale?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0018", "SRC-MA0020"]
+  },
+  {
+    "id": "QST-MA-39",
+    "topic_id": "TOP-MA-20",
+    "statement": "What degradation mechanisms limit framework stability under hydrothermal and cyclic operating conditions?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0014", "SRC-MA0015"]
+  },
+  {
+    "id": "QST-MA-40",
+    "topic_id": "TOP-MA-20",
+    "statement": "Which cost and shaping barriers prevent high-surface-area frameworks from reaching routine industrial use?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0015", "SRC-MA0020"]
+  },
+  {
+    "id": "QST-MA-41",
+    "topic_id": "TOP-MA-21",
+    "statement": "How do layer number and defect density control the electronic mobility of graphene produced by different routes?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0021"]
+  },
+  {
+    "id": "QST-MA-42",
+    "topic_id": "TOP-MA-21",
+    "statement": "Can large-area CVD graphene reach the electronic quality of mechanically exfoliated flakes?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0021"]
+  },
+  {
+    "id": "QST-MA-43",
+    "topic_id": "TOP-MA-22",
+    "statement": "How does oxygen functional-group distribution govern GO dispersibility and subsequent reduction behavior?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0022", "SRC-MA0036"]
+  },
+  {
+    "id": "QST-MA-44",
+    "topic_id": "TOP-MA-22",
+    "statement": "Which reduction routes restore conductivity while retaining processable surface chemistry?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0022"]
+  },
+  {
+    "id": "QST-MA-45",
+    "topic_id": "TOP-MA-23",
+    "statement": "How do etching conditions determine surface terminations and hence MXene conductivity and hydrophilicity?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0023", "SRC-MA0024", "SRC-MA0025"]
+  },
+  {
+    "id": "QST-MA-46",
+    "topic_id": "TOP-MA-23",
+    "statement": "Can ordered double-transition-metal MXenes be synthesized with controlled site ordering at scale?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0026"]
+  },
+  {
+    "id": "QST-MA-47",
+    "topic_id": "TOP-MA-24",
+    "statement": "What are the dominant synthesis and anion-exchange mechanisms in layered double hydroxides within this taxonomy's scope?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0057", "SRC-MA0058"]
+  },
+  {
+    "id": "QST-MA-48",
+    "topic_id": "TOP-MA-24",
+    "statement": "How does interlayer anion identity affect LDH stability and functional performance?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0057", "SRC-MA0059"]
+  },
+  {
+    "id": "QST-MA-49",
+    "topic_id": "TOP-MA-25",
+    "statement": "How does intercalation change interlayer spacing and electronic coupling in layered hosts?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0022", "SRC-MA0025"]
+  },
+  {
+    "id": "QST-MA-50",
+    "topic_id": "TOP-MA-25",
+    "statement": "Can delamination and restacking be controlled to produce predictable multilayer architectures?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0025"]
+  },
+  {
+    "id": "QST-MA-51",
+    "topic_id": "TOP-MA-26",
+    "statement": "How do LCST and UCST transitions depend on polymer-solvent interactions and chain architecture?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0030", "SRC-MA0029"]
+  },
+  {
+    "id": "QST-MA-52",
+    "topic_id": "TOP-MA-26",
+    "statement": "Can multiple stimuli be combined without cross-interference in a single reproducible material?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0028", "SRC-MA0049"]
+  },
+  {
+    "id": "QST-MA-53",
+    "topic_id": "TOP-MA-27",
+    "statement": "How do crosslink density and network heterogeneity set the swelling-mechanics relationship in hydrogels?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0027", "SRC-MA0049"]
+  },
+  {
+    "id": "QST-MA-54",
+    "topic_id": "TOP-MA-27",
+    "statement": "What design rules give high water content together with adequate mechanical strength?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0027"]
+  },
+  {
+    "id": "QST-MA-55",
+    "topic_id": "TOP-MA-28",
+    "statement": "Which dynamic bond chemistries give fast healing at ambient temperature without sacrificing modulus?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0031"]
+  },
+  {
+    "id": "QST-MA-56",
+    "topic_id": "TOP-MA-28",
+    "statement": "How many healing cycles can intrinsic self-healing networks sustain before performance decays?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0031"]
+  },
+  {
+    "id": "QST-MA-57",
+    "topic_id": "TOP-MA-29",
+    "statement": "How do material pair tribopolarity and surface micropatterning determine TENG output?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0032", "SRC-MA0034", "SRC-MA0035"]
+  },
+  {
+    "id": "QST-MA-58",
+    "topic_id": "TOP-MA-29",
+    "statement": "Which figures of merit allow fair comparison of TENGs across different modes and geometries?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0035"]
+  },
+  {
+    "id": "QST-MA-59",
+    "topic_id": "TOP-MA-30",
+    "statement": "Can responsiveness, conductivity and self-healing be integrated without mutual property degradation?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0028", "SRC-MA0031"]
+  },
+  {
+    "id": "QST-MA-60",
+    "topic_id": "TOP-MA-30",
+    "statement": "What evidence is required to move multifunctional soft materials from laboratory demonstration to regulated use?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0049"]
+  },
+  {
+    "id": "QST-MA-61",
+    "topic_id": "TOP-MA-31",
+    "statement": "Under what conditions do graphene-based fillers act as a barrier versus as a galvanic corrosion accelerator?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0036", "SRC-MA0037", "SRC-MA0038"]
+  },
+  {
+    "id": "QST-MA-62",
+    "topic_id": "TOP-MA-31",
+    "statement": "Which functionalization routes give stable GO dispersion and durable adhesion in industrial coating resins?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0037", "SRC-MA0038"]
+  },
+  {
+    "id": "QST-MA-63",
+    "topic_id": "TOP-MA-32",
+    "statement": "Which adhesion mechanisms dominate for polymer-metal and polymer-polymer joints in demanding environments?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0060"]
+  },
+  {
+    "id": "QST-MA-64",
+    "topic_id": "TOP-MA-32",
+    "statement": "How can durable adhesion be predicted from surface energy and interphase structure?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0060"]
+  },
+  {
+    "id": "QST-MA-65",
+    "topic_id": "TOP-MA-33",
+    "statement": "What rheological window enables reliable ink deposition across printing technologies?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0064"]
+  },
+  {
+    "id": "QST-MA-66",
+    "topic_id": "TOP-MA-33",
+    "statement": "How do surfactant architecture and concentration control cleaning performance and formulation stability?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0063"]
+  },
+  {
+    "id": "QST-MA-67",
+    "topic_id": "TOP-MA-34",
+    "statement": "How do rheology modifiers establish yield stress without impairing coating application or visual quality?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0006", "SRC-MA0061", "SRC-MA0062"]
+  },
+  {
+    "id": "QST-MA-68",
+    "topic_id": "TOP-MA-34",
+    "statement": "What accelerates filler sedimentation or syneresis in concentrated formulated products?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0006", "SRC-MA0062"]
+  },
+  {
+    "id": "QST-MA-69",
+    "topic_id": "TOP-MA-35",
+    "statement": "How do energy density, layer thickness and build orientation determine porosity and tensile performance in SLS parts?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0039"]
+  },
+  {
+    "id": "QST-MA-70",
+    "topic_id": "TOP-MA-35",
+    "statement": "What process-monitoring signals reliably predict catastrophic failure in layer-wise builds?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0039"]
+  },
+  {
+    "id": "QST-MA-71",
+    "topic_id": "TOP-MA-36",
+    "statement": "How can the time to transformation and final shape be programmed independently in a multimaterial print?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0040"]
+  },
+  {
+    "id": "QST-MA-72",
+    "topic_id": "TOP-MA-36",
+    "statement": "What materials and trigger mechanisms give repeatable, large-deformation 4D actuation at useful scale?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0040"]
+  },
+  {
+    "id": "QST-MA-73",
+    "topic_id": "TOP-MA-37",
+    "statement": "Which ink formulations give both high electrical performance and printability on flexible substrates?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0043", "SRC-MA0044", "SRC-MA0052"]
+  },
+  {
+    "id": "QST-MA-74",
+    "topic_id": "TOP-MA-37",
+    "statement": "How can print-related variability be modeled well enough to give predictive compact device models?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0043"]
+  },
+  {
+    "id": "QST-MA-75",
+    "topic_id": "TOP-MA-38",
+    "statement": "Which bioink formulations preserve cell viability while giving sufficient structural fidelity for large constructs?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": ["SRC-MA0041", "SRC-MA0042"]
+  },
+  {
+    "id": "QST-MA-76",
+    "topic_id": "TOP-MA-38",
+    "statement": "How can vascular networks be printed reliably enough to sustain thick tissue constructs after implantation?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0041"]
+  },
+  {
+    "id": "QST-MA-77",
+    "topic_id": "TOP-MA-39",
+    "statement": "What repeatability evidence is needed to certify AM parts for safety-critical service?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0039"]
+  },
+  {
+    "id": "QST-MA-78",
+    "topic_id": "TOP-MA-39",
+    "statement": "How do standards and process qualification differ between polymer and metal powder-bed-fusion systems?",
+    "status": "OPEN",
+    "source_ids": ["SRC-MA0039"]
+  }
+]

@@ -1,0 +1,482 @@
+{
+  "generated": "2026-12-17",
+  "release_id": "CONTENT-RELEASE-1.6",
+  "release_manifest_sha256": "4a46885dcd8163bdf5e9ddbebb598a8577856d010d1747a86fb61a7123770d5a",
+  "files": [
+    {
+      "path": "Site/src/data/audit_semantics.json",
+      "sha256": "c002c56dfa7ce24536ff3449ef736d9407d83d70e50e38c6ef7971facdb0109c",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/authorship_status.json",
+      "sha256": "fe4874c57b2b2502ebee241a2a30cf109bef5a2be56aff912722182a1476026e",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/claims.json",
+      "sha256": "c14e2f696e3fdd2023f4dc9881051389351da018a05891931c69cf01616bcaaa",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/crossinst.json",
+      "sha256": "770fcdac44c5a089d89a5f4fd0875ad52784b63c7bc37c9f355f7727aabd2b51",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/crosswalk.json",
+      "sha256": "4144da5c595fb3a3d2a7dc760fd8df3b1a881d7b893ec6ffca05ab11e050a59a",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/doi_status.json",
+      "sha256": "55616725a38f5059b1c9464ca7867b6587e9df71598ec176e4d68d2062870fd9",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/domains.json",
+      "sha256": "463eda75bdb3516a8c50282d61fa39c35285792d1252ec920db0b1c193a48d2b",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/faculty.json",
+      "sha256": "58f3e264d1ce37c20626f84e96d64b0e863060d8242f46dc634d6f7913ff9585",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/fieldcov.json",
+      "sha256": "1ed726c842e3841d063dbcac6ed31c8ef224787e8b8e38d28f4037f024a786b9",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/fields.json",
+      "sha256": "919a7c3306a654acbf2d910e52ed09ca13a1dac471f18cedfc4e3bbb7669c475",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/field_citations.json",
+      "sha256": "0709f8778bfacb2e0816c1997b791659a5a476fb2de9fac6d86954df45e09dd5",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/field_guides.json",
+      "sha256": "6171160fc02a27b18a990eb244c390b2c0e10441656b771ba175cf67cd2de325",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/field_status.json",
+      "sha256": "a9802692452e3b2003a5ebb18a89f5dff5f0687627c13b9a62c293883a37482a",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/institution.json",
+      "sha256": "6634ff0401f98af99c2fceabe223e02fd74feb9984776498d94a3c7dfd99c946",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/issues.json",
+      "sha256": "8db90342a284847d9d762e0ff3841acc0eb5c09eb93772f2c19cdcd235a743b3",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/links.json",
+      "sha256": "2d7a13b01dc6349f050d77dce73f06f78faed50d0e09549d06c6f6cc0d73bf86",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/meta.json",
+      "sha256": "bacc6e5586ef47ecb7dce005108c16e7b1d263601849595635304ab5298d12dc",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/publinks.json",
+      "sha256": "df6e5be8794ba29e61fba6a853f6273ae65a280fe8eb500a608f4440fbc00004",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/pubs.json",
+      "sha256": "23d60ac3252e24e84227ab07cbc3fe2ca2cec00b10868d038baabab1676bbdfd",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/questions.json",
+      "sha256": "1cdfd2d61c7a88f7ef237e011a8eff4a9369e53a07ab70ce42937d125a35d004",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/relations.json",
+      "sha256": "de40a5fbe08d38927b3bed4b20504fe9c0f9ff5714a5172b4661326fffff6a3a",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/sources.json",
+      "sha256": "b5583048e1adddc8ebc6f416e2dbf521621b53b094b31408c40bc7c30e82daf5",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/summary.json",
+      "sha256": "b104ba38b44f80e19fabe9e1a6c9e36bd32f7dde425de6b0e36cb3ce8c062402",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/topics.json",
+      "sha256": "616e330867774d1cf0e2ad7b4015acf31b691f17147444a51dbacd09bf77efaa",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/trends.json",
+      "sha256": "3ac89a794bf6ada7b4d53da8333ba3ccb5ce880e54aa115fa3898ba918c74bcb",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/vocab.json",
+      "sha256": "3d847d3f6986850d2dca9c21b5613b5fccf95fd4e438c9a84ceb407e3090923f",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-BI-01.md",
+      "sha256": "17b3cfeebfc3261abc5eabe82f21f0f32249373a518d1d4ee047ad9a8190caba",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-BI-02.md",
+      "sha256": "99b5d21142b301837aa7bba68183fd65fe3722cee201247a6983144aeadbdd0d",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-BI-03.md",
+      "sha256": "f212691bbcdfaeb521da9e941b7df2c8b241c248db8777796c24c511d229c6c9",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-BI-04.md",
+      "sha256": "9a3a47104b5bde8570c9bc952666108f95130ab5210934ed66515169a09dccdd",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-BI-05.md",
+      "sha256": "02dc84b8cee1937e2791d66a64821f64bf8541365034efbfc8889e206324ca35",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-BI-06.md",
+      "sha256": "fa56db5c8fb4198d662c5a273a5a30ffd3fff5d4c3cfd17985c6e0401a19f271",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-BI-07.md",
+      "sha256": "f30bb9dd903744024b17c14476e74133355c6e0fe228a4fd6f86a59894213c44",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EM-01.md",
+      "sha256": "4bf9714cc9fd6f0607b001f7539a0b0b655be40d445d93e726987f3cf0b0cb65",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EM-02.md",
+      "sha256": "1c6f41bd9f6a42197824167b67586ef92ee2a42873d66705e786f37d4c24db63",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EM-03.md",
+      "sha256": "b7a08e63909a8939a8d3dfeb45a07a94efebdb51b3a71442d3e150fbb71a0194",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EM-04.md",
+      "sha256": "2256289625d3e44025a4b5689459695fe5e99c268a00ae1d8ae17298c3ea6122",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EM-05.md",
+      "sha256": "dc591ad2a69adf16a6e66d68d88542c3abba65dd1717cf9bb0c4465717543585",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EM-06.md",
+      "sha256": "5f57e62d414f2c0a46898fa25a783d79cacd837b53009b63beaed9786e553fd0",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EN-01.md",
+      "sha256": "85ae032dfaf21305843af4ef6acdd2e5a3f5508282e9c303d4eba99353181692",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EN-02.md",
+      "sha256": "7e0577d9579391dc922b3aa365ae7f4382953e6bd76e963b5e55b9a0922ff021",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EN-03.md",
+      "sha256": "c42f337d3c81fd933ec2e3fcadb7a9e5850ada770236d5c7a70ac5514b3725b0",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EN-04.md",
+      "sha256": "bd9c465995547afaff29de9686d0d8d3fbf1a2d750988cd95461aec670fbc15b",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EN-05.md",
+      "sha256": "281c5d661861eb71452a32a65abb9deb6a2f13d06b8d4739f3b71d1e50e7da6d",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EN-06.md",
+      "sha256": "9f84931d92a21f7b7c525f76758c3bc8c05c38ed70301d5c0e9653a051d82523",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EN-07.md",
+      "sha256": "55b6c98e9311a9167f76022a8df62e01a4ac1b8fc37748f25d4a004314158d6c",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EN-08.md",
+      "sha256": "f63f50412e6e9ca27ac89ae016a896ac6b241567a75549fcbf22ca128b06b47c",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-EN-09.md",
+      "sha256": "b259ac089af89e37092b06285f7f181c525705f6e0054d070a098120412bf35e",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-MA-01.md",
+      "sha256": "1c81d82e0de25686485fcc39c589019c3533aa68c5e473ab0a6023be65a4071c",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-MA-02.md",
+      "sha256": "a780a87110f75ad7477fae4e9eebed36db90b800b8db8694f66c22ae16892903",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-MA-03.md",
+      "sha256": "fc849fdf084b28afd13dc2f84f0c2589e35f3b63c54fee2882c79ae495f5a34b",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-MA-04.md",
+      "sha256": "7775c368b0e8bbb76090e0fc37602f3abcb0e08bd43f22e1cc8d66503f73fcf4",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-MA-05.md",
+      "sha256": "60f4b270f9ec61014db9b06ac56ac3f7b5f2abc51f2515fc24a490505982cf80",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-MA-06.md",
+      "sha256": "f052afd22620ab19d482e3c90355695bb17b48b314a469c8a09131c9a31cfddd",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-MA-07.md",
+      "sha256": "54b5b15b376ba5b4f7de2fd84208546e826ed67b8ea40467a249a87982e6f29f",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-MA-08.md",
+      "sha256": "c6a3636075cbc41889ce8efbd915e3808252ef068fae98ea82d3691cfeaa7153",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PI-01.md",
+      "sha256": "c297c51af79ddd43c36d2e1a5c06f72e6086abad7a2a2e66dc407e780099c615",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PI-02.md",
+      "sha256": "564f369b4267c26d15a178e27e1a8489c25c01d9a9bc08a699e0f5e32b1f9afe",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PI-03.md",
+      "sha256": "897292c77eccf31c9c7c62f4f9a3099066ab5bb3bbf2ad817fb79e31344df834",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PI-04.md",
+      "sha256": "28530468d0f0bb193bb22dc5a14f54c417b163fd2b42c47f2c7eb17d399b6768",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PI-05.md",
+      "sha256": "086533b7cc4d288226b9479eed400a56021dc54438eb8e7cbe210c02894b76f3",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PI-06.md",
+      "sha256": "d9abb6a9cbc41995e7dcb94114eeb82d7f056abfe137610d392706d5f014c628",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PI-07.md",
+      "sha256": "2951a939017dd68080500629c163e93ad1d808ebc591a8a154a5119b3a7e081a",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PI-08.md",
+      "sha256": "015fbecd21c2044bc8dce714b09d811f75038f906b8dd0c2edc3b1c203761633",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PS-01.md",
+      "sha256": "4b4b150f883f1de650fe6c27bee7702e206e03f3440f8c49ce8f23adbbddf598",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PS-02.md",
+      "sha256": "7de3fa2309a36257ccc2a2c9f82299a32dd8be769cb0ea98aee2a0fcd897d9ac",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PS-03.md",
+      "sha256": "8f2c071be2a48c581c2183dcc8ba2ad6e960010b8fbfdab29363bfec06ce6d15",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PS-04.md",
+      "sha256": "f787d25ea5062f3936a5c41265787c93f8f1ce42ad10dc6d035e8f76ae3a5885",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PS-05.md",
+      "sha256": "f3b31708aaa513b028d799b0b5663492976931150c1153bb6878795c9f98db3d",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PS-06.md",
+      "sha256": "5c83c7133b0a4db6fdf9ae2a572521ebc2971f4e1899589716d0c5536cf4a422",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-PS-07.md",
+      "sha256": "65126f184f5f9d393e3dd46359483c20f004d90320e52c881e8a16bca5598347",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-RE-01.md",
+      "sha256": "31cf6a552dec18d34fc92855c39365825613d5c7f0d746755673464677b4d361",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-RE-02.md",
+      "sha256": "fe4a46e1e99521a112029fd23b7dcbd33dcbf3c138e6078e7e000410041a05eb",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-RE-03.md",
+      "sha256": "ba87fc9f275162e81637b418e7b292946523d27995743024bdcee00e67977d6b",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-RE-04.md",
+      "sha256": "2d3c7d51ee86adac6c676442b9cc88f0d3513d5cf8910ad48f1b6681e24ab5df",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-RE-05.md",
+      "sha256": "dac07cff1aacb0de5a90165c7f9ddcdc8577ba1fbd213f2bf2b59fc5e19e0b37",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-RE-06.md",
+      "sha256": "715f342483bc2fc771f0c53b469c751c641db54fe431743fe3628b8c96222c3d",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-RE-07.md",
+      "sha256": "ddf6ba570143e33d66005ecea422b5a6e70710af6516fbded69478f0ac855b7f",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-SE-01.md",
+      "sha256": "6d7055805bdde995bf0b4fd560bef3bc97addebfe16f9cf3fc788da9ea3de2f9",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-SE-02.md",
+      "sha256": "b92b4b3b9117e6b15f31294f492c1d716ac2f355fd6ac0db761ecf6798ec0e4c",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-SE-03.md",
+      "sha256": "bb107640c758be7af90e0614266136a525f6dc346d56db410f26cd9b7cf09b01",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-SE-04.md",
+      "sha256": "390c8a5e471fc1aae16e53daac2e921854c963c2682d74cb84b6425b2728d66d",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-SE-05.md",
+      "sha256": "c7708cff0ebf2881a8009bd5af46bc8176f48400525dfc249ba876024e665440",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-SE-06.md",
+      "sha256": "ac154927c33265d3df8a63ef8f984e6a24336bf1c3f55da76765e699322a0080",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-SE-07.md",
+      "sha256": "47002cf72d16c2c7fb0b88292b2bceb76a0ebe76274265ad9d5534aaedf21bf8",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-SE-08.md",
+      "sha256": "08d8fa6e7a845de695461f1626dd2e835ca447e197a373f1a2d3c94e20d07282",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-SE-09.md",
+      "sha256": "09fab94a37837031cb0b3f255973958a15ad9efa7e13a1b91734392be51c591d",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-TF-01.md",
+      "sha256": "6019cec7403650bb8a81d5238e3d62888ccc683614b9f53a1e5e571fdbe51f6f",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-TF-02.md",
+      "sha256": "cc12d643bde2076de0f488fb57bdc8ff6c44823b97af0a34a587e8fb612c96a5",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-TF-03.md",
+      "sha256": "fd74ed8e5ab6399c5d5850e89aec034c2f444cb06f99b879082d569964b9fad1",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-TF-04.md",
+      "sha256": "52fbc8072655d329f4a5558a107389927101dcefb9f582aba77de6f067d6781e",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-TF-05.md",
+      "sha256": "88cc8228fd19110c3439688bf5774dd44909088e1bb94fd69c823b55fdc8d120",
+      "records": null
+    },
+    {
+      "path": "Site/src/content/fields/FLD-TF-06.md",
+      "sha256": "9873e9be2472584377302ea61abd1533b627fecf996b05d8daf5d8f18d89ae33",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index.json",
+      "sha256": "7c112a4a7fb11045a1efb28f2368eb6d38c6c89d30ea287d3b833af228073543",
+      "records": 2959
+    },
+    {
+      "path": "Site/public/discovery-index.json",
+      "sha256": "af9052d8d93942d2c50e3f31ab6e472bbc9f70b307396f6d1cd5c638c0b13b02",
+      "records": 2959
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+---
+// Stage 6 / D2–D8: render canonical release status codes as concise,
+// understandable labels. The code is always kept visible alongside the label,
+// so no status is silently normalised or hidden.
+interface Props { code?: string; group?: string; }
+const { code = '', group = '' } = Astro.props;
+
+const labels: Record<string, { label: string; cls: string; hint: string }> = {
+  // Publication authorship (CONTENT-RELEASE-1.2 canonical vocabulary)
+  AUTHORSHIP_VERIFIED: { label: 'Verified authorship', cls: 'complete', hint: 'Author names matched an external bibliographic record; not proof of full-text authorship.' },
+  AUTHORSHIP_PARTIALLY_VERIFIED: { label: 'Partially verified authorship', cls: 'partial', hint: 'Only part of the author list could be matched; the list is incomplete or ambiguous.' },
+  PLACEHOLDER_DOI_CONFIRMED: { label: 'Placeholder DOI confirmed', cls: 'partial', hint: 'The record is confirmed but has no DOI; no identifier was invented.' },
+  AUTHORSHIP_AMBIGUOUS: { label: 'Ambiguous authorship', cls: 'partial', hint: 'Author identity could not be resolved with confidence.' },
+  AUTHORSHIP_UNVERIFIABLE: { label: 'Authorship unverifiable', cls: 'unverified', hint: 'Author list could not be verified against an external record.' },
+  PUBLICATION_IDENTITY_UNVERIFIED: { label: 'Publication identity unverified', cls: 'unverified', hint: 'The publication identity itself is not verified.' },
+  // DOI status
+  REAL_DOI: { label: 'Verified DOI', cls: 'complete', hint: 'A DOI is recorded for this source.' },
+  DOI_NOT_AVAILABLE: { label: 'DOI unavailable', cls: 'partial', hint: 'No DOI exists for this record; any original placeholder is kept in the data and never displayed as an identifier.' },
+  DOI_NOT_VERIFIED: { label: 'DOI not verified', cls: 'partial', hint: 'A DOI was recorded but external verification did not confirm it.' },
+  // Faculty–publication / mapping attribution
+  VERIFIED_ATTRIBUTION: { label: 'Verified attribution', cls: 'complete', hint: 'Supported by matching author names in the cited publication.' },
+  ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS: { label: 'Qualified attribution', cls: 'qualified', hint: 'Attribution supported only with qualifications; do not treat as fully verified.' },
+  UNVERIFIED_ATTRIBUTION: { label: 'Unverified attribution', cls: 'unverified', hint: 'This researcher–publication link is not confirmed and is excluded from active counts.' },
+  INSUFFICIENT_EVIDENCE_TO_ASSESS: { label: 'Insufficient evidence to assess', cls: 'unverified', hint: 'No adequate evidence was available to assess this relationship.' },
+  // Claim evidence status (audit overlay)
+  VERIFIED_WITH_QUALIFICATIONS: { label: 'Verified with qualifications', cls: 'qualified', hint: 'Supported, but with stated qualifications; not presented as fully verified.' },
+  PARTIALLY_SUPPORTED: { label: 'Partially supported', cls: 'partial', hint: 'Evidence is partial or weak; the claim is not fully verified.' },
+  NOT_APPLICABLE: { label: 'Not applicable (gap record)', cls: 'gap', hint: 'This record documents missing evidence rather than a scientific finding.' },
+  UNVERIFIABLE: { label: 'Unverifiable', cls: 'unverified', hint: 'Evidence could not be verified.' },
+  UNSUPPORTED: { label: 'Unsupported', cls: 'unverified', hint: 'The available sources did not support this finding; it is retained with its status.' },
+  CONTRADICTED: { label: 'Contradicted', cls: 'unverified', hint: 'A documented contradiction applies.' },
+  // Trend classification
+  SUPPORTED: { label: 'Supported', cls: 'complete', hint: 'Qualitative support in the collected sources.' },
+  SUPPORTED_WITH_QUALIFICATIONS: { label: 'Supported with qualifications', cls: 'qualified', hint: 'Qualitative support with stated limitations.' },
+  WEAKLY_SUPPORTED: { label: 'Weakly supported', cls: 'partial', hint: 'Limited qualitative support; no statistical strength is implied.' },
+  // Mapping confidence (visible but unobtrusive)
+  High: { label: 'High confidence', cls: 'complete', hint: 'The strongest evidence tier used here.' },
+  Medium: { label: 'Medium confidence', cls: 'medium', hint: 'Moderate evidence with a recorded note; not equivalent to high-confidence evidence.' },
+  Low: { label: 'Low confidence', cls: 'low', hint: 'Based on declared or limited evidence; not an established specialisation.' },
+};
+const entry = labels[code];
+const cls = entry ? entry.cls : '';
+const label = entry ? entry.label : code;
+const hint = entry ? entry.hint : '';
+const hintId = hint ? `status-hint-${code}-${Math.random().toString(36).slice(2, 8)}` : '';
+---
+{hint ? (
+  <span class="status-wrap">
+    <button type="button" class:list={['badge', cls, 'status-toggle']} aria-expanded="false" aria-controls={hintId} aria-describedby={hintId} data-status={code || undefined} data-status-group={group || undefined}>{label} <span class="mono status-code">{code}</span></button>
+    <span id={hintId} class="status-hint" role="note">{hint}</span>
+  </span>
+) : (
+  <span class:list={['badge', cls]} data-status={code || undefined} data-status-group={group || undefined}>{label} <span class="mono status-code">{code}</span></span>
+)}
+<script>
+  // Status explanations (Iteration 10): the badge is a native button.
+  // Click/tap/Enter/Space toggles its hint (pinned open); keyboard focus
+  // reveals it via CSS :focus-within; Escape closes and refocuses the badge.
+  // Only one hint stays pinned open at a time.
+  function closeStatusHints(except) {
+    document.querySelectorAll('.status-wrap.is-open').forEach((w) => {
+      if (w !== except) {
+        w.classList.remove('is-open');
+        w.querySelector('.status-toggle')?.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.status-toggle');
+    if (!btn) { closeStatusHints(null); return; }
+    const wrap = btn.closest('.status-wrap');
+    const willOpen = wrap && !wrap.classList.contains('is-open');
+    closeStatusHints(null);
+    if (wrap && willOpen) {
+      wrap.classList.add('is-open');
+      btn.setAttribute('aria-expanded', 'true');
+    }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const open = document.querySelector('.status-wrap.is-open');
+    if (!open) return;
+    closeStatusHints(null);
+    open.querySelector('.status-toggle')?.focus();
+  });
+</script>

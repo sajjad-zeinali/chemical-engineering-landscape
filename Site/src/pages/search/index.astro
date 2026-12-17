@@ -1,0 +1,366 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import meta from '../../data/meta.json';
+---
+<BaseLayout title="Search" crumbs={[{label:'Search'}]} description="Search and filter the research landscape: fields, subfields, topics, researchers, publications, trends, claims and sources.">
+  <section class="explorer-head">
+    <p class="eyebrow">Search everything in the collection</p>
+    <h1>Search</h1>
+    <p class="lede">Start with a research question, a field, a researcher or a publication. Search across the collection, narrow the results, and follow validated links through to the supporting evidence.</p>
+  </section>
+
+  <div data-filterbar>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search a topic, field, researcher, publication, trend, claim or source…" aria-label="Search query" data-filter-label="Search" />
+      <select id="type" aria-label="Filter by record type" data-filter-label="Type"><option value="">All record types</option></select>
+      <select id="domain" aria-label="Filter by research domain" data-filter-label="Domain"><option value="">All domains</option></select>
+      <button type="button" id="reset" data-filter-reset>Reset</button>
+      <span class="small muted" id="count" aria-live="polite"></span>
+    </div>
+
+    <details class="explorer-advanced" id="advanced">
+      <summary>Advanced filters</summary>
+      <div class="advanced-grid">
+        <div class="adv-control" data-dim="uni"><label for="uni">Institution</label><select id="uni" aria-label="Filter by institution" data-filter-label="Institution"><option value="">All institutions</option></select></div>
+        <div class="adv-control" data-dim="evidence"><label for="evidence">Evidence status</label><select id="evidence" aria-label="Filter by evidence status" data-filter-label="Evidence"><option value="">Any evidence status</option></select></div>
+        <div class="adv-control" data-dim="confidence"><label for="confidence">Confidence level</label><select id="confidence" aria-label="Filter by confidence level" data-filter-label="Confidence"><option value="">Any confidence level</option></select></div>
+        <div class="adv-control" data-dim="authorship"><label for="authorship">Authorship status</label><select id="authorship" aria-label="Filter by publication authorship status" data-filter-label="Authorship"><option value="">Any authorship status</option></select></div>
+        <div class="adv-control" data-dim="doi"><label for="doi">DOI status</label><select id="doi" aria-label="Filter by DOI status" data-filter-label="DOI"><option value="">Any DOI status</option></select></div>
+      </div>
+      <p class="small muted">Advanced filters appear only where the selected record type has that metadata. A status filter never changes the status itself; qualifications remain visible on each result.</p>
+    </details>
+
+    <div class="filter-status" data-filter-status aria-live="polite"></div>
+  </div>
+
+  <div id="results" class="explorer-results"></div>
+  <p class="small muted">Index: <span class="mono" id="index-count">…</span> records from data release <span class="mono">{meta.release_id}</span>. Search runs locally in your browser; no external service is used.</p>
+
+  <script>
+    const basePath = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+    const ids = ['q','type','domain','uni','evidence','confidence','authorship','doi'] as const;
+    type Key = typeof ids[number];
+    const controls = Object.fromEntries(ids.map(k => [k, document.getElementById(k) as HTMLInputElement | HTMLSelectElement])) as Record<Key, HTMLInputElement | HTMLSelectElement>;
+    const count = document.getElementById('count')!;
+    const resultsEl = document.getElementById('results')!;
+    const advanced = document.getElementById('advanced') as HTMLDetailsElement;
+    const indexCount = document.getElementById('index-count')!;
+
+    const TYPE_LABELS: Record<string,string> = {
+      domain: 'Domain', field: 'Field', subfield: 'Subfield', topic: 'Research topic',
+      question: 'Research question', faculty: 'Researcher', publication: 'Publication',
+      trend: 'Research trend', claim: 'Scientific claim', source: 'Source / reference',
+      method: 'Method', technology: 'Technology',
+    };
+    const TYPE_ORDER = ['domain','field','subfield','topic','question','faculty','publication','trend','claim','source','method','technology'];
+    const STATUS_LABELS: Record<string,string> = {
+      VERIFIED_WITH_QUALIFICATIONS: 'Verified with qualifications',
+      PARTIALLY_SUPPORTED: 'Partially supported', UNVERIFIABLE: 'Unverifiable',
+      UNSUPPORTED: 'Unsupported', SUPPORTED: 'Supported',
+      SUPPORTED_WITH_QUALIFICATIONS: 'Supported with qualifications',
+      WEAKLY_SUPPORTED: 'Weakly supported',
+      AUTHORSHIP_VERIFIED: 'Verified authorship',
+      AUTHORSHIP_PARTIALLY_VERIFIED: 'Partially verified authorship',
+      PLACEHOLDER_DOI_CONFIRMED: 'Placeholder DOI confirmed',
+      AUTHORSHIP_AMBIGUOUS: 'Ambiguous authorship',
+      AUTHORSHIP_UNVERIFIABLE: 'Authorship unverifiable',
+      PUBLICATION_IDENTITY_UNVERIFIED: 'Publication identity unverified',
+      REAL_DOI: 'Verified DOI', DOI_NOT_AVAILABLE: 'DOI unavailable', DOI_NOT_VERIFIED: 'DOI not verified',
+      HIGH: 'High', MEDIUM: 'Medium', LOW: 'Low',
+      COMPLETE: 'Documentation COMPLETE', PARTIAL: 'Documentation PARTIAL',
+    };
+    const STATUS_HINTS: Record<string,string> = {
+      VERIFIED_WITH_QUALIFICATIONS: 'Supported, but with stated qualifications; not presented as fully verified.',
+      PARTIALLY_SUPPORTED: 'Evidence is partial or weak; the claim is not fully verified.',
+      UNVERIFIABLE: 'Evidence could not be verified.',
+      UNSUPPORTED: 'The available sources did not support this finding; it is retained with its status.',
+      SUPPORTED: 'Qualitative support in the collected sources.',
+      SUPPORTED_WITH_QUALIFICATIONS: 'Qualitative support with stated limitations.',
+      WEAKLY_SUPPORTED: 'Limited qualitative support; no statistical strength is implied.',
+      AUTHORSHIP_VERIFIED: 'Author names matched an external bibliographic record; not proof of full-text authorship.',
+      AUTHORSHIP_PARTIALLY_VERIFIED: 'Only part of the author list could be matched; the list is incomplete or ambiguous.',
+      PLACEHOLDER_DOI_CONFIRMED: 'The record is confirmed but has no DOI; no identifier was invented.',
+      AUTHORSHIP_AMBIGUOUS: 'Author identity could not be resolved with confidence.',
+      AUTHORSHIP_UNVERIFIABLE: 'Author list could not be verified against an external record.',
+      PUBLICATION_IDENTITY_UNVERIFIED: 'The publication identity itself is not verified.',
+      REAL_DOI: 'A DOI is recorded for this source.',
+      DOI_NOT_AVAILABLE: 'No DOI exists for this record; any original placeholder is kept in the data and never displayed as an identifier.',
+      DOI_NOT_VERIFIED: 'A DOI was recorded but external verification did not confirm it.',
+      COMPLETE: 'Documentation is complete for this collection.',
+      PARTIAL: 'Documentation is partial; gaps remain visible on the record page.',
+    };
+    const REL_LABELS: Record<string,string> = {
+      sources: 'Sources', fields: 'Fields', faculty: 'Researchers', publications: 'Publications',
+      topics: 'Topics', claims: 'Claims', trends: 'Trends', subfields: 'Subfields', questions: 'Questions',
+    };
+    const REL_ORDER = ['sources','fields','faculty','publications','topics','claims','trends','subfields','questions'];
+    const ADV_KEYS: Key[] = ['uni','evidence','confidence','authorship','doi'];
+
+    let index: any[] = [];
+    let byId: Record<string, any> = {};
+    let domainNames: Record<string,string> = {};
+    let restoring = false;
+    let urlTimer: number | undefined;
+
+    function esc(s: any) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c] || c)); }
+    function norm(v: any) {
+      return String(v ?? '').toLowerCase().normalize('NFKD')
+        .replace(/[\u2010-\u2015\u2212]/g, '-')
+        .replace(/[-/_,.،؛]+/g, ' ')
+        .replace(/\s+/g, ' ').trim();
+    }
+    function values(x: any, key: string): string[] {
+      const v = x?.[key];
+      if (v == null || v === '') return [];
+      return Array.isArray(v) ? v.map(String) : [String(v)];
+    }
+    function badgeClass(code: string) {
+      if (/^(VERIFIED_WITH_QUALIFICATIONS|SUPPORTED_WITH_QUALIFICATIONS|AUTHORSHIP_PARTIALLY_VERIFIED|QUALIFIED)$/.test(code)) return 'qualified';
+      if (/(UNVERIFIED|UNSUPPORTED|UNVERIFIABLE|AMBIGUOUS|NOT_VERIFIED|BAD)/.test(code)) return 'unverified';
+      if (/(PARTIAL|WEAKLY|MEDIUM|NOT_AVAILABLE|PLACEHOLDER)/.test(code)) return 'partial';
+      if (code === 'LOW') return 'low';
+      return 'complete';
+    }
+    function badge(code: string, label?: string) {
+      if (!code) return '';
+      const text = label || STATUS_LABELS[code] || code;
+      const hint = STATUS_HINTS[code] ? `<span class="sr-only"> — ${esc(STATUS_HINTS[code])}</span>` : '';
+      return `<span class="badge ${badgeClass(code)}">${esc(text)} <span class="mono status-code">${esc(code)}</span>${hint}</span>`;
+    }
+    function populateSelect(el: HTMLSelectElement, pairs: {value:string,label:string}[], allLabel: string) {
+      const current = el.value;
+      el.replaceChildren();
+      const all = document.createElement('option'); all.value = ''; all.textContent = allLabel; el.appendChild(all);
+      for (const p of pairs) { const o = document.createElement('option'); o.value = p.value; o.textContent = p.label; el.appendChild(o); }
+      if (pairs.some(p => p.value === current)) el.value = current;
+    }
+
+    function uniqueValues(key: string) {
+      const set = new Set<string>();
+      for (const x of index) for (const v of values(x, key)) if (v) set.add(v);
+      return Array.from(set).sort();
+    }
+
+    function hideIrrelevantAdvanced() {
+      const pool = controls.type.value ? index.filter(x => x.type === controls.type.value) : index;
+      for (const key of ADV_KEYS) {
+        const wrapper = (controls[key] as HTMLElement).closest('.adv-control') as HTMLElement | null;
+        const available = new Set<string>();
+        for (const x of pool) for (const v of values(x, key)) if (v) available.add(v);
+        if (!available.size) {
+          if (controls[key].value) { controls[key].value = ''; controls[key].dispatchEvent(new Event('change', { bubbles: true })); return; }
+          if (wrapper) wrapper.hidden = true;
+        } else if (wrapper) wrapper.hidden = false;
+      }
+    }
+
+    function scoreRecord(x: any, terms: string[], rawId: string) {
+      const title = norm(x.title), sub = norm(x.sub), text = norm(x.text), idn = norm(x.id);
+      const hay = title + ' ' + sub + ' ' + text + ' ' + idn;
+      if (terms.length > 1 && !terms.every(t => hay.includes(t))) return 0;
+      let s = 0;
+      for (const t of terms) {
+        if (title === t) s += 120;
+        else if (title.startsWith(t + ' ')) s += 80;
+        else if (title.includes(t)) s += 50;
+        if (sub.includes(t)) s += 12;
+        if (text.includes(t)) s += 6;
+        if (idn.includes(t)) s += 3;
+      }
+      if (rawId && idn === norm(rawId)) s += 200;
+      return s;
+    }
+
+    function matchFilters(x: any) {
+      if (controls.type.value && x.type !== controls.type.value) return false;
+      for (const key of ['domain','uni','evidence','confidence','authorship','doi'] as Key[]) {
+        const v = controls[key].value;
+        const dataKey = key === 'domain' ? 'domains' : key;
+        if (v && !values(x, dataKey).includes(v)) return false;
+      }
+      return true;
+    }
+
+    function contextLine(x: any) {
+      const parts: string[] = [];
+      const doms = values(x, 'domains').map(d => domainNames[d] || d);
+      if (doms.length) parts.push(doms.join(', '));
+      if (values(x, 'unis').length) parts.push(values(x, 'unis').join(' · '));
+      if (x.tier) parts.push('Tier ' + x.tier);
+      if (values(x, 'fields').length) {
+        const names = values(x, 'fields').slice(0, 2).map(f => byId[f]?.title || f);
+        parts.push('Field: ' + names.join(', '));
+      }
+      return parts.length ? `<p class="small muted">${esc(parts.join(' · '))}</p>` : '';
+    }
+
+    function statusLine(x: any) {
+      const badges: string[] = [];
+      if (x.evidence) badges.push(badge(x.evidence));
+      if (x.doc_status) badges.push(badge(x.doc_status));
+      if (x.authorship) badges.push(badge(x.authorship));
+      if (x.doi) badges.push(badge(x.doi));
+      if (values(x, 'confidence').length) badges.push(`<span class="small muted">Confidence: ${esc(values(x, 'confidence').join(', '))}</span>`);
+      return badges.length ? `<div class="result-status">${badges.join(' ')}</div>` : '';
+    }
+
+    function pathwayLine(x: any) {
+      const rel = x.rels || {};
+      const links: string[] = [];
+      for (const key of REL_ORDER) {
+        const idsForRel = (rel[key] || []).slice(0, 2);
+        if (!idsForRel.length) continue;
+        const items = idsForRel.map((rid: string) => {
+          const target = byId[rid];
+          const href = target ? basePath + target.href : basePath + (key === 'sources' ? 'sources/' : 'fields/') + rid + '/';
+          return `<a href="${esc(href)}">${esc(target?.title || rid)}</a>`;
+        });
+        links.push(`<span><span class="small muted">${REL_LABELS[key] || key}:</span> ${items.join(', ')}</span>`);
+        if (links.length >= 3) break;
+      }
+      if (x.type === 'field' && (rel.faculty || []).length) {
+        links.push(`<a href="${esc(basePath + 'faculty/?field=' + encodeURIComponent(x.id))}">Browse ${rel.faculty.length} mapped researchers →</a>`);
+      }
+      if (x.type === 'claim' && !(rel.sources || []).length) {
+        links.push('<span class="small status-note">Evidence-gap record — no source is cited.</span>');
+      }
+      if (x.type === 'publication' && x.authorship === 'AUTHORSHIP_UNVERIFIABLE' && !(rel.faculty || []).length) {
+        links.push('<span class="small status-note">Attribution unverified — no active researcher link is shown.</span>');
+      }
+      return links.length ? `<div class="result-pathways">${links.join('')}</div>` : '';
+    }
+
+    function render(matches: any[], shown: any[], terms: string[]) {
+      if (!shown.length) {
+        const hasQuery = terms.length > 0;
+        const filtered = ids.some(k => controls[k].value);
+        resultsEl.innerHTML = !hasQuery && !filtered
+          ? '<div class="empty"><strong>Ready to explore</strong><span>Type a topic, field, researcher, publication, trend, claim or source — or choose a record type or domain above to browse. You can also paste an identifier such as FLD-SE-01.</span><br /><span class="small muted">Try:</span> <button type="button" class="button small example-search" data-q="polymer">polymer</button> <button type="button" class="button small example-search" data-q="heat transfer">heat transfer</button> <button type="button" class="button small example-search" data-q="enzyme">enzyme</button></div>'
+          : hasQuery && terms.join('').length < 2
+            ? '<div class="empty"><strong>Keep typing</strong><span>Enter at least two characters, or paste an identifier such as FLD-SE-01.</span></div>'
+            : '<div class="empty"><strong>No matches in this collection</strong><span>Try a shorter term, a different spelling, or remove an active filter.</span><br /><button type="button" class="button" id="empty-reset">Clear all filters</button></div>';
+        document.querySelectorAll<HTMLButtonElement>('.example-search').forEach(b => b.addEventListener('click', () => {
+          controls.q.value = b.dataset.q || '';
+          run(); writeUrl(true);
+          (controls.q as HTMLElement).focus();
+        }));
+        document.getElementById('empty-reset')?.addEventListener('click', () => {
+          for (const k of ids) {
+            controls[k].value = '';
+            controls[k].dispatchEvent(new Event(k === 'q' ? 'input' : 'change', { bubbles: true }));
+          }
+          run(); writeUrl(true);
+        });
+        return;
+      }
+      const groups = new Map<string, any[]>();
+      for (const x of shown) { if (!groups.has(x.type)) groups.set(x.type, []); groups.get(x.type)!.push(x); }
+      const ordered = TYPE_ORDER.filter(t => groups.has(t));
+      resultsEl.innerHTML = ordered.map(type => {
+        const items = groups.get(type)!;
+        return `<section class="result-group"><h2>${esc(TYPE_LABELS[type] || type)} <span class="mono small muted">${items.length}</span></h2><div class="result-grid">` +
+          items.map(x => `<article class="result-card">
+            <div class="result-meta"><span class="badge primary">${esc(TYPE_LABELS[x.type] || x.type)}</span> <span class="mono small muted">${esc(x.id)}</span></div>
+            <h3><a href="${esc(basePath + x.href)}">${esc(x.title)}</a></h3>
+            ${x.sub ? `<p class="result-sub">${esc(x.sub)}</p>` : ''}
+            ${contextLine(x)}${statusLine(x)}${pathwayLine(x)}
+          </article>`).join('') + '</div></section>';
+      }).join('');
+      if (matches.length > shown.length) {
+        const note = document.createElement('p');
+        note.className = 'small muted';
+        note.textContent = `Showing the first ${shown.length} of ${matches.length} matching records. Narrow the search or add a filter to see more.`;
+        resultsEl.appendChild(note);
+      }
+    }
+
+    function run() {
+      hideIrrelevantAdvanced();
+      const raw = controls.q.value.trim();
+      const terms = norm(raw).split(' ').filter(Boolean);
+      const hasFilter = ids.some(k => controls[k].value);
+      const hasOtherFilter = ids.some(k => k !== 'q' && controls[k].value);
+      const tooShort = terms.length === 1 && terms[0].length < 2 && !/^[a-z]+-/.test(norm(raw));
+      let matched: any[] = [];
+      if (!terms.length && !hasFilter) {
+        // Landing state: show the "Ready to explore" guidance instead of
+        // dumping the first 200 records of the whole collection.
+        matched = [];
+      } else if (terms.length === 0 || tooShort) {
+        // A lone 1-character query shows the "Keep typing" state; an empty
+        // query with a type/domain filter is ordinary browsing.
+        matched = (tooShort && !hasOtherFilter) ? [] : index.filter(matchFilters);
+      } else {
+        matched = index.map((x, i) => ({ x, i, s: scoreRecord(x, terms, raw) }))
+          .filter(r => r.s > 0 && matchFilters(r.x))
+          .sort((a, b) => b.s - a.s || a.i - b.i).map(r => r.x);
+      }
+      const shown = matched.slice(0, 200);
+      const label = matched.length === 1 ? '1 result' : `${matched.length} results`;
+      count.textContent = (!terms.length && !hasFilter)
+        ? 'Type to search — or choose a record type or domain above to browse'
+        : (tooShort && !hasOtherFilter)
+          ? 'Keep typing — at least two characters'
+          : shown.length < matched.length ? `${shown.length} shown of ${matched.length}` : label;
+      render(matched, shown, terms);
+    }
+
+    function writeUrl(push: boolean) {
+      const url = new URL(location.href);
+      for (const k of ids) {
+        const v = controls[k].value.trim();
+        if (v) url.searchParams.set(k, v); else url.searchParams.delete(k);
+      }
+      url.searchParams.delete('status');
+      if (url.href === location.href) return;
+      if (push) history.pushState(null, '', url); else history.replaceState(null, '', url);
+    }
+    function scheduleUrl() { window.clearTimeout(urlTimer); urlTimer = window.setTimeout(() => writeUrl(true), 350); }
+    function readUrl() {
+      const p = new URLSearchParams(location.search);
+      for (const k of ids) controls[k].value = p.get(k) || '';
+      if (!p.get('evidence') && p.get('status')) controls.evidence.value = p.get('status') || '';
+    }
+
+    fetch(basePath + 'search-index.json').then(r => r.json()).then((d: any[]) => {
+      index = d;
+      byId = Object.fromEntries(index.map(x => [x.id, x]));
+      domainNames = Object.fromEntries(index.filter(x => x.type === 'domain').map(x => [x.id, x.title]));
+      indexCount.textContent = String(index.length);
+      const types = TYPE_ORDER.filter(t => index.some(x => x.type === t));
+      populateSelect(controls.type as HTMLSelectElement, types.map(t => ({ value: t, label: TYPE_LABELS[t] || t })), 'All record types');
+      populateSelect(controls.domain as HTMLSelectElement, Array.from(new Set(index.flatMap(x => values(x, 'domains')))).sort().map(v => ({ value: v, label: domainNames[v] || v })), 'All domains');
+      for (const [key, allLabel] of [['uni','All institutions'],['evidence','Any evidence status'],['confidence','Any confidence level'],['authorship','Any authorship status'],['doi','Any DOI status']] as [Key,string][]) {
+        populateSelect(controls[key] as HTMLSelectElement, uniqueValues(key).map(v => ({ value: v, label: STATUS_LABELS[v] || v })), allLabel);
+      }
+      readUrl();
+      if (ADV_KEYS.some(k => controls[k].value)) advanced.open = true;
+      restoring = true;
+      for (const k of ids) controls[k].dispatchEvent(new Event(k === 'q' ? 'input' : 'change', { bubbles: true }));
+      restoring = false;
+      run();
+      writeUrl(false);
+    }).catch(() => {
+      resultsEl.innerHTML = '<div class="empty"><strong>Index unavailable</strong><span>The local search index could not be loaded. The rest of the site remains available.</span></div>';
+    });
+
+    for (const k of ids) {
+      controls[k].addEventListener(k === 'q' ? 'input' : 'change', () => {
+        if (restoring) return;
+        run();
+        if (k === 'q') scheduleUrl(); else writeUrl(true);
+      });
+    }
+    document.getElementById('reset')?.addEventListener('click', () => {
+      for (const k of ids) controls[k].value = '';
+      run(); writeUrl(true);
+    });
+    window.addEventListener('popstate', () => {
+      restoring = true;
+      readUrl();
+      for (const k of ids) controls[k].dispatchEvent(new Event(k === 'q' ? 'input' : 'change', { bubbles: true }));
+      restoring = false;
+      run();
+    });
+  </script>
+</BaseLayout>

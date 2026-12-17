@@ -1,0 +1,9 @@
+---
+interface Props { num: string | number; label: string; sub?: string; }
+const { num, label, sub } = Astro.props;
+---
+<div class="stat">
+  <div class="num">{num}</div>
+  <div class="label">{label}</div>
+  {sub && <div class="small muted">{sub}</div>}
+</div>

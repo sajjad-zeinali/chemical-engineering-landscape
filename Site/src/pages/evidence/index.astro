@@ -1,0 +1,195 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/Badge.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import Limitations from '../../components/Limitations.astro';
+import sources from '../../data/sources.json';
+import claims from '../../data/claims.json';
+import topics from '../../data/topics.json';
+import questions from '../../data/questions.json';
+import relations from '../../data/relations.json';
+import vocab from '../../data/vocab.json';
+import issues from '../../data/issues.json';
+import audit from '../../data/audit_semantics.json';
+import meta from '../../data/meta.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const sentinels = ['DOI_NOT_AVAILABLE','NO_CITABLE_DATA_FOUND','INDUSTRY_CLAIMED','PREPRINT','ASSUMPTION','UNCERTAIN','DERIVED'];
+const sentinelSources = (sources as any[]).filter(s => sentinels.some(x => String(s.verification_status || '').includes(x) || String(s.notes || '').includes(x))).slice(0,20);
+const claimStatuses: Record<string,string> = (audit as any).claim_audit_status || {};
+const claimStatusCodes = Array.from(new Set(Object.values(claimStatuses))).sort() as string[];
+const doiCodes = Array.from(new Set((sources as any[]).map(s => s.doi_status))).sort() as string[];
+const statusLabels: Record<string,string> = {
+  VERIFIED_WITH_QUALIFICATIONS: 'Verified with qualifications',
+  PARTIALLY_SUPPORTED: 'Partially supported',
+  UNVERIFIABLE: 'Unverifiable',
+  UNSUPPORTED: 'Unsupported',
+  NOT_APPLICABLE: 'Not applicable (gap record)',
+  CONTRADICTED: 'Contradicted',
+  SUPPORTED: 'Supported',
+  SUPPORTED_WITH_QUALIFICATIONS: 'Supported with qualifications',
+  WEAKLY_SUPPORTED: 'Weakly supported',
+};
+const doiLabels: Record<string,string> = {
+  REAL_DOI: 'Verified DOI',
+  DOI_NOT_AVAILABLE: 'DOI unavailable',
+  DOI_NOT_VERIFIED: 'DOI not verified',
+};
+const cap = (arr: any[], n: number) => arr.map((x, i) => ({ x, extra: i >= n }));
+---
+<BaseLayout title="Evidence Explorer" crumbs={[{label:'Evidence'}]} description="Explore sources, claims, topics, questions, methods, technologies, relations and documented contradictions.">
+  <h1>Evidence Explorer</h1>
+  <p class="lede">Every important scientific claim resolves to a registered source. This explorer makes identifiers, provenance, uncertainty, accepted exceptions and unresolved contradictions visible rather than hiding them.</p>
+  <p class="small">New to the evidence behind a page? Start from a <a href={base + 'taxonomy/'}>field page</a>, open any claim there to see its assessment and sources, and check the contradictions and gaps section below when records disagree. Looking across record types? <a href={base + 'search/'}>Open Search →</a> to search fields, researchers, publications, trends, claims and sources together. This Evidence Explorer remains independently usable.</p>
+  <details class="panel evidence-legend" open>
+    <summary>How to read claim types and evidence statuses</summary>
+    <ul class="tight small">
+      <li><strong>Claim type</strong> describes how a statement entered the registry. <span class="mono">VERIFIED_FACT</span> is a registry self-description, <strong>not</strong> an audit outcome.</li>
+      <li><strong>Evidence status</strong> is the assessment: Verified with qualifications, Partially supported, Unverifiable or Unsupported. Qualified and partial records are never shown as fully verified.</li>
+      <li><strong>Confidence</strong> is a separate field recorded on the claim. It does not replace the evidence status.</li>
+      <li><strong>DOI status</strong> applies to sources and publications. Placeholder or unverified DOI values are never presented as clickable identifiers.</li>
+      <li>Sixteen claims have no source by design; they document missing evidence, assumptions or uncertainty rather than unsupported factual findings.</li>
+    </ul>
+    <p class="small muted">Open any claim identifier to see its statement and assessment on a dedicated page.</p>
+  </details>
+
+  <Limitations items={[
+    `The ${meta.counts.sources} sources here form a curated collection, not a representative sample of the global literature.`,
+    'Sixteen claims have no source by design. They document missing evidence, assumptions or uncertainty; they are not unsupported factual findings.',
+    'DOI_NOT_AVAILABLE, DOI_NOT_VERIFIED, NO_CITABLE_DATA_FOUND and INDUSTRY_CLAIMED are shown as explicit statuses, never as blanks or verified facts.',
+    'Long tables start with a fixed number of rows. Each section states the total and offers a “Show all remaining” control, so nothing is silently hidden.',
+  ]} />
+
+  <div data-filterbar>
+    <div class="controls">
+      <input type="search" id="q" placeholder="Find an identifier, title or claim…" aria-label="Filter evidence rows" />
+      <select id="entity" aria-label="Filter by entity section"><option value="">All sections</option><option value="sources">Sources</option><option value="claims">Claims</option><option value="topics">Topics</option><option value="questions">Questions</option><option value="methods">Methods</option><option value="technologies">Technologies</option><option value="relations">Relations</option><option value="issues">Contradictions &amp; gaps</option><option value="sentinels">Status sentinels</option></select>
+      <select id="evidence" aria-label="Filter by claim evidence status"><option value="">All evidence statuses</option>{claimStatusCodes.map(c => <option value={c}>{statusLabels[c] ? `${statusLabels[c]} (${c})` : c}</option>)}</select>
+      <select id="doi" aria-label="Filter by DOI status"><option value="">All DOI statuses</option>{doiCodes.map(c => <option value={c}>{doiLabels[c] ? `${doiLabels[c]} (${c})` : c}</option>)}</select>
+      <button type="button" id="reset" data-filter-reset>Reset filters</button>
+      <span class="small muted" id="count"></span>
+    </div>
+    <div class="filter-status" data-filter-status aria-live="polite"></div>
+  </div>
+
+  <section id="sources" class="panel" data-section="sources">
+    <h2>Sources <span class="mono small muted">{(sources as any[]).length} documents</span></h2>
+    <p class="small muted">Browse <a href={base + 'search/?type=source'}>all sources in search</a>. Each has a detail page with its metadata and the claims it supports.</p>
+    <table><thead><tr><th scope="col">ID</th><th scope="col">Title</th><th scope="col">Tier</th><th scope="col">Year</th><th scope="col">DOI status</th></tr></thead><tbody>
+      {cap(sources as any[], 30).map(({x: s, extra}) => <tr class="frow" data-entity="sources" data-doi={s.doi_status || ''} data-text={(s.id+' '+s.title+' '+s.tier+' '+(s.verification_status||'')+' '+(s.notes||'')+' '+(s.doi_status||'')).toLowerCase()} style={extra ? 'display:none' : undefined} data-extra={extra ? '1' : undefined}>
+        <td class="mono"><a href={base + 'sources/' + s.id + '/'}>{s.id}</a></td><td>{s.title}</td><td><Badge kind={s.tier} text={s.tier} /></td><td>{s.year}</td>
+        <td><StatusBadge group="doi" code={s.doi_status || 'DOI_NOT_AVAILABLE'} /></td>
+      </tr>)}
+    </tbody></table>
+    <p class="small muted">Showing first 30 of {(sources as any[]).length}. <button type="button" class="show-all" data-target="sources">Show all remaining sources</button></p>
+  </section>
+
+  <section id="claims" class="panel" data-section="claims">
+    <h2>Claims <span class="mono small muted">{(claims as any[]).length} statements</span></h2>
+    <table><thead><tr><th scope="col">ID</th><th scope="col">Type</th><th scope="col">Target</th><th scope="col">Statement</th><th scope="col">Sources</th><th scope="col">Evidence status</th></tr></thead><tbody>
+      {cap(claims as any[], 30).map(({x: c, extra}) => <tr class="frow" data-entity="claims" data-evidence={claimStatuses[c.id] || ''} data-text={(c.id+' '+c.claim_type+' '+c.statement+' '+(claimStatuses[c.id]||'')).toLowerCase()} style={extra ? 'display:none' : undefined} data-extra={extra ? '1' : undefined}>
+        <td class="mono"><a href={base + 'claims/' + c.id + '/'}>{c.id}</a></td><td><Badge kind={c.claim_type} text={c.claim_type} /></td><td class="mono small">{c.target_id}</td>
+        <td class="small">{c.statement}</td><td class="mono small">{(c.source_ids || []).join(', ') || 'none — evidence-gap record'}</td>
+        <td>{claimStatuses[c.id] ? <StatusBadge group="claim" code={claimStatuses[c.id]} /> : <span class="small muted">No overlay status</span>}</td>
+      </tr>)}
+    </tbody></table>
+    <p class="small muted">Showing first 30 of {(claims as any[]).length}. <button type="button" class="show-all" data-target="claims">Show all remaining claims</button></p>
+  </section>
+
+  <section id="topics" class="panel" data-section="topics">
+    <h2>Research topics <span class="mono small muted">{(topics as any[]).length}</span></h2>
+    <ul class="clean">{cap(topics as any[], 40).map(({x: t, extra}) => <li class="frow" data-entity="topics" data-text={(t.id+' '+t.name).toLowerCase()} style={extra ? 'display:none' : undefined} data-extra={extra ? '1' : undefined}><a href={base + 'topics/' + t.id + '/'}>{t.id}</a> — {t.name} <span class="small muted">({t.field_id})</span></li>)}</ul>
+    <p class="small muted">Showing first 40 of {(topics as any[]).length}. <button type="button" class="show-all" data-target="topics">Show all remaining topics</button></p>
+  </section>
+
+  <section id="questions" class="panel" data-section="questions">
+    <h2>Research questions <span class="mono small muted">{(questions as any[]).length}</span></h2>
+    <ul class="clean">{cap(questions as any[], 40).map(({x: q, extra}) => <li class="frow" data-entity="questions" data-text={(q.id+' '+q.statement).toLowerCase()} style={extra ? 'display:none' : undefined} data-extra={extra ? '1' : undefined}><a href={base + 'questions/' + q.id + '/'}>{q.id}</a> — {q.statement} <Badge kind={q.status === 'OPEN' ? 'partial' : ''} text={q.status} /></li>)}</ul>
+    <p class="small muted">Showing first 40 of {(questions as any[]).length}. <button type="button" class="show-all" data-target="questions">Show all remaining questions</button></p>
+  </section>
+
+  <section id="methods" class="grid cols-2">
+    <div class="panel" data-section="methods"><h2>Methods ({(vocab.methods as any[]).length})</h2>
+      <ul class="clean">{(vocab.methods as any[]).map(m => <li class="frow" data-entity="methods" data-text={(m.id+' '+m.name).toLowerCase()}><a href={base + 'methods/' + m.id + '/'}>{m.id}</a> — {m.name} <span class="small muted">{m.kind}</span></li>)}</ul></div>
+    <div class="panel" data-section="technologies"><h2>Technologies ({(vocab.technologies as any[]).length})</h2>
+      <ul class="clean">{(vocab.technologies as any[]).map(m => <li class="frow" data-entity="technologies" data-text={(m.id+' '+m.name).toLowerCase()}><a href={base + 'technologies/' + m.id + '/'}>{m.id}</a> — {m.name}</li>)}</ul></div>
+  </section>
+
+  <section id="relations" class="panel" data-section="relations">
+    <h2>Typed relations <span class="mono small muted">{(relations as any[]).length} edges</span></h2>
+    <p class="small muted">Field-to-method, technology, process, application and field edges support the related-record panels on field pages. List-based navigation is always available; no graph is required.</p>
+    <table><thead><tr><th scope="col">From</th><th scope="col">Relation</th><th scope="col">To</th></tr></thead><tbody>
+      {cap(relations as any[], 25).map(({x: r, extra}) => <tr class="frow" data-entity="relations" data-text={(r.from_id+' '+r.relation+' '+r.to_id).toLowerCase()} style={extra ? 'display:none' : undefined} data-extra={extra ? '1' : undefined}><td class="mono">{r.from_id}</td><td>{r.relation}</td><td class="mono">{r.to_id}</td></tr>)}
+    </tbody></table>
+    <p class="small muted">Showing first 25 of {(relations as any[]).length}. <button type="button" class="show-all" data-target="relations">Show all remaining relations</button></p>
+  </section>
+
+  <section id="issues" class="panel warn" data-section="issues">
+    <h2>Contradictions and evidence gaps <span class="mono small muted">{(issues as any[]).length} registered issues</span></h2>
+    <p class="small muted">Unresolved disagreements are presented with both sources. An ACCEPTED_EXCEPTION marks a documented limitation. Nothing has been averaged or silently removed.</p>
+    {(issues as any[]).map(i => <div class="issue frow" data-entity="issues" data-text={(i.id+' '+i.affected_entity+' '+i.resolution).toLowerCase()}>
+      <strong><span class="mono">{i.id}</span> — {i.affected_entity}</strong> <Badge kind={i.status === 'UNRESOLVED' ? 'partial' : ''} text={i.status} />
+      <p class="small">{i.conflicting_claims_or_records}</p>
+      <p class="small muted">Resolution: {i.resolution} · Limitation: {i.limitation}</p>
+      {i.source_ids.length > 0 && <p class="small mono muted">Sources: {i.source_ids.join(', ')}</p>}
+    </div>)}
+  </section>
+
+  <section id="sentinels" class="panel" data-section="sentinels">
+    <h2>Status sentinels</h2>
+    <p class="small muted">Examples of sources whose metadata or notes carry an explicit limitation:</p>
+    <ul class="clean">{sentinelSources.map(s => <li class="frow" data-entity="sentinels" data-text={(s.id+' '+s.title+' '+s.verification_status+' '+s.notes+' '+(s.doi_status||'')).toLowerCase()}><a href={base+'sources/'+s.id+'/'}>{s.id}</a> — {s.title} <StatusBadge group="doi" code={s.doi_status || 'DOI_NOT_AVAILABLE'} /> <span class="small muted">{s.verification_status}</span></li>)}</ul>
+    <p class="small muted">Showing 20 examples; the full collection is available through <a href={base + 'search/?type=source'}>search</a>.</p>
+  </section>
+
+  <script>
+    const q = document.getElementById('q') as HTMLInputElement;
+    const entity = document.getElementById('entity') as HTMLSelectElement;
+    const evidence = document.getElementById('evidence') as HTMLSelectElement;
+    const doi = document.getElementById('doi') as HTMLSelectElement;
+    const reset = document.getElementById('reset') as HTMLButtonElement;
+    const count = document.getElementById('count')!;
+    const rows = Array.from(document.querySelectorAll<HTMLElement>('.frow'));
+    function apply() {
+      const term = q.value.trim().toLowerCase(); let n = 0;
+      const sections = Array.from(document.querySelectorAll<HTMLElement>('[data-section]'));
+      for (const s of sections) {
+        const label = s.dataset.section || '';
+        let shownInSection = 0;
+        for (const r of Array.from(s.querySelectorAll<HTMLElement>('.frow'))) {
+          const ok = (!term || (r.dataset.text || '').includes(term)) &&
+            (!entity.value || r.dataset.entity === entity.value) &&
+            (!evidence.value || r.dataset.evidence === evidence.value) &&
+            (!doi.value || r.dataset.doi === doi.value);
+          r.style.display = ok ? '' : 'none';
+          if (ok) { shownInSection++; n++; }
+        }
+        (s as HTMLElement).style.display = shownInSection ? '' : 'none';
+      }
+      count.textContent = `${n} row${n===1?'':'s'} shown`;
+    }
+    function syncUrl() {
+      const url = new URL(location.href);
+      for (const [k,v] of [['q',q.value.trim()],['entity',entity.value],['evidence',evidence.value],['doi',doi.value]]) {
+        if (v) url.searchParams.set(k,v); else url.searchParams.delete(k);
+      }
+      history.replaceState(null, '', url);
+    }
+    function restore() {
+      const p = new URLSearchParams(location.search);
+      q.value = p.get('q') || ''; entity.value = p.get('entity') || ''; evidence.value = p.get('evidence') || ''; doi.value = p.get('doi') || ''; apply();
+    }
+    q.addEventListener('input', () => { apply(); syncUrl(); });
+    [entity,evidence,doi].forEach(el => el.addEventListener('change', () => { apply(); syncUrl(); }));
+    reset.addEventListener('click', () => { q.value=''; entity.value=''; evidence.value=''; doi.value=''; apply(); syncUrl(); });
+    window.addEventListener('popstate', restore);
+    restore();
+    document.querySelectorAll<HTMLButtonElement>('.show-all').forEach(b => b.addEventListener('click', () => {
+      const target = b.dataset.target || '';
+      const section = document.querySelector<HTMLElement>(`[data-section="${target}"]`);
+      if (section) section.querySelectorAll<HTMLElement>('[data-extra]').forEach(r => { r.removeAttribute('data-extra'); r.style.display=''; });
+      b.textContent = 'All records shown'; b.disabled = true; apply();
+    }));
+    apply();
+  </script>
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>.</p>
+</BaseLayout>

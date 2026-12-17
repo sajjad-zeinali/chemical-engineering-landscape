@@ -1,0 +1,543 @@
+[
+ {
+  "id": "SRC-EM0001",
+  "tier": "S2",
+  "title": "Machine learning in chemical engineering: A perspective",
+  "authors_or_org": "Artur M. Schweidtmann; Erik Esche; Asja Fischer; Marius Kloft; Jens-Uwe Repke; Sebastian Sager; Alexander Mitsos",
+  "year": 2021,
+  "doi": "10.1002/cite.202100083",
+  "url": "https://doi.org/10.1002/cite.202100083",
+  "access_date": "2026-12-12",
+  "publisher": "Wiley-VCH / Chemie Ingenieur Technik",
+  "locator": "Chemie Ingenieur Technik 93(12), 2029-2039; Section 2 (established ML methods), Section 3 (six emerging challenges)",
+  "verification_status": "VERIFIED_PUBLISHER_AND_INSTITUTIONAL_REPOSITORY",
+  "fields": [
+   "FLD-EM-01",
+   "FLD-EM-05"
+  ],
+  "notes": "DOI, volume, issue, pages and author list corroborated on the Wiley Online Library page, the TU Delft research portal record and the PI Research group publication page (websearch/webfetch, 2026-12-12). Review/perspective (S2), not an original experimental report."
+ },
+ {
+  "id": "SRC-EM0002",
+  "tier": "S1",
+  "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+  "authors_or_org": "Maziar Raissi; Paris Perdikaris; George Em Karniadakis",
+  "year": 2019,
+  "doi": "10.1016/j.jcp.2018.10.045",
+  "url": "https://doi.org/10.1016/j.jcp.2018.10.045",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier BV / Journal of Computational Physics",
+  "locator": "Journal of Computational Physics 378, 686-707",
+  "verification_status": "VERIFIED_CROSSREF_API",
+  "fields": [
+   "FLD-EM-01",
+   "FLD-EM-06"
+  ],
+  "notes": "Full metadata (title, three authors, year, journal, volume, pages, publisher) returned by Crossref REST API, and an author-hosted PDF was retrieved. Original peer-reviewed method paper."
+ },
+ {
+  "id": "SRC-EM0003",
+  "tier": "S2",
+  "title": "Scientific Machine Learning Through Physics-Informed Neural Networks: Where we are and What's Next",
+  "authors_or_org": "Salvatore Cuomo; Vincenzo Schiano Di Cola; Fabio Giampaolo; Gianluigi Rozza; Maziar Raissi; Francesco Piccialli",
+  "year": 2022,
+  "doi": "10.1007/s10915-022-01939-z",
+  "url": "https://doi.org/10.1007/s10915-022-01939-z",
+  "access_date": "2026-12-12",
+  "publisher": "Springer / Journal of Scientific Computing",
+  "locator": "Journal of Scientific Computing 92, article 88",
+  "verification_status": "VERIFIED_PUBLISHER_AND_PREPRINT",
+  "fields": [
+   "FLD-EM-01"
+  ],
+  "notes": "DOI and bibliographic record verified on the Springer article page, the arXiv record (arXiv:2201.05624) and the University of Naples IRIS record. NOTE: published in Journal of Scientific Computing, NOT Journal of Computational Physics; an earlier DOI guess was rejected after Crossref returned a different title."
+ },
+ {
+  "id": "SRC-EM0004",
+  "tier": "S2",
+  "title": "A review and perspective on hybrid modeling methodologies",
+  "authors_or_org": "Artur M. Schweidtmann; Dong Zhang; Moritz von Stosch",
+  "year": 2024,
+  "doi": "10.1016/j.dche.2023.100136",
+  "url": "https://doi.org/10.1016/j.dche.2023.100136",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier / Digital Chemical Engineering",
+  "locator": "Digital Chemical Engineering 10, 100136 (12 pages)",
+  "verification_status": "VERIFIED_INSTITUTIONAL_REPOSITORY",
+  "fields": [
+   "FLD-EM-01",
+   "FLD-EM-06"
+  ],
+  "notes": "DOI, journal, volume, article number and author list verified on the TU Delft research portal, the PI Research publication page and the repository PDF landing page. The DOI string contains '2023' although the issue year is 2024."
+ },
+ {
+  "id": "SRC-EM0005",
+  "tier": "S2",
+  "title": "Inverse molecular design using machine learning: Generative models for matter engineering",
+  "authors_or_org": "Benjamin Sanchez-Lengeling; Alan Aspuru-Guzik",
+  "year": 2018,
+  "doi": "10.1126/science.aat2663",
+  "url": "https://doi.org/10.1126/science.aat2663",
+  "access_date": "2026-12-12",
+  "publisher": "American Association for the Advancement of Science / Science",
+  "locator": "Science 361(6400), 360-365",
+  "verification_status": "VERIFIED_INDEX_AND_PUBLISHER",
+  "fields": [
+   "FLD-EM-01",
+   "FLD-EM-05"
+  ],
+  "notes": "DOI, authors, journal, volume, issue and pages verified via PubMed (PMID 30049875), the Science publisher page and multiple independent index records."
+ },
+ {
+  "id": "SRC-EM0006",
+  "tier": "S3",
+  "title": "Understanding Molecular Simulation: From Algorithms to Applications, 3rd edition",
+  "authors_or_org": "Daan Frenkel; Berend Smit",
+  "year": 2023,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://www.educate.elsevier.com/book/details/9780323902922",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier",
+  "locator": "ISBN 978-0-323-90292-2; chapters 2-4 (statistical mechanics, Monte Carlo, molecular dynamics), 6-7 (ensembles), 8-10 (free energy), 13-16 (sampling, rare events, mesoscopic models)",
+  "verification_status": "PARTIAL_METADATA_VERIFIED",
+  "fields": [
+   "FLD-EM-02"
+  ],
+  "notes": "Edition (3rd), authors, publisher, ISBN and full chapter list verified on Elsevier Educate and Elsevier Inspection Copies pages. The 2023 publication year is taken from the publisher catalogue listing; no DOI is assigned to the book. Record PARTIAL_METADATA_VERIFIED because the year was not confirmed on a separate bibliographic authority."
+ },
+ {
+  "id": "SRC-EM0007",
+  "tier": "S3",
+  "title": "Computer Simulation of Liquids, 2nd edition",
+  "authors_or_org": "Michael P. Allen; Dominic J. Tildesley",
+  "year": 2017,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://academic.oup.com/book/27866",
+  "access_date": "2026-12-12",
+  "publisher": "Oxford University Press",
+  "locator": "Print ISBN 9780198803195; 640 pp.; published 22 June 2017",
+  "verification_status": "VERIFIED_PUBLISHER_AND_INSTITUTIONAL_PAGE",
+  "fields": [
+   "FLD-EM-02"
+  ],
+  "notes": "Authors, edition, publisher, date, page count and ISBN verified on Oxford Academic and the University of Warwick authors' publications page. Standard reference text (S3)."
+ },
+ {
+  "id": "SRC-EM0008",
+  "tier": "S1",
+  "title": "Self-Consistent Equations Including Exchange and Correlation Effects",
+  "authors_or_org": "W. Kohn; L. J. Sham",
+  "year": 1965,
+  "doi": "10.1103/PhysRev.140.A1133",
+  "url": "https://doi.org/10.1103/PhysRev.140.A1133",
+  "access_date": "2026-12-12",
+  "publisher": "American Physical Society / Physical Review",
+  "locator": "Physical Review 140(4A), A1133-A1138",
+  "verification_status": "VERIFIED_CROSSREF_API",
+  "fields": [
+   "FLD-EM-02"
+  ],
+  "notes": "Full metadata verified via Crossref REST API. Foundational electronic-structure paper; retained for merit despite age."
+ },
+ {
+  "id": "SRC-EM0009",
+  "tier": "S1",
+  "title": "New reference equation of state for associating liquids",
+  "authors_or_org": "Walter G. Chapman; Keith E. Gubbins; George Jackson; Maciej Radosz",
+  "year": 1990,
+  "doi": "10.1021/ie00104a021",
+  "url": "https://doi.org/10.1021/ie00104a021",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society / Industrial & Engineering Chemistry Research",
+  "locator": "Industrial & Engineering Chemistry Research 29(8), 1709-1721",
+  "verification_status": "VERIFIED_INDEX_AND_PUBLISHER",
+  "fields": [
+   "FLD-EM-02"
+  ],
+  "notes": "DOI, title and authors verified on the ACS publisher page and in Crossref reference metadata of a later paper. Year 1990 (I&EC Research) is distinguished from the related 1989 Fluid Phase Equilibria SAFT paper; sources in the literature sometimes conflate the two."
+ },
+ {
+  "id": "SRC-EM0010",
+  "tier": "S3",
+  "title": "COSMO-RS: From Quantum Chemistry to Fluid Phase Thermodynamics and Drug Design",
+  "authors_or_org": "Andreas Klamt",
+  "year": 2005,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://shop.elsevier.com/books/cosmo-rs/klamt/978-0-444-51994-8",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier",
+  "locator": "1st edition, 26 July 2005; ISBN 978-0-444-51994-8 (0-444-51994-7); 234/246 pp.",
+  "verification_status": "VERIFIED_PUBLISHER_AND_LIBRARY_CATALOG",
+  "fields": [
+   "FLD-EM-02"
+  ],
+  "notes": "Publisher, author, edition, year, ISBN and page count verified on the Elsevier shop page, a Journal of Chemical and Engineering Data book review and the Princeton University Library catalogue."
+ },
+ {
+  "id": "SRC-EM0011",
+  "tier": "S2",
+  "title": "The origins and the future of microfluidics",
+  "authors_or_org": "George M. Whitesides",
+  "year": 2006,
+  "doi": "10.1038/nature05058",
+  "url": "https://doi.org/10.1038/nature05058",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Publishing Group / Nature",
+  "locator": "Nature 442(7101), 368-373; overview text and figures 1-3",
+  "verification_status": "VERIFIED_INDEX_AND_FULLTEXT",
+  "fields": [
+   "FLD-EM-03"
+  ],
+  "notes": "DOI, journal, volume, issue, pages and author verified via PubMed (PMID 16871203), the Nature 'Lab on a chip' collection page and a retrieved full-text copy of the overview."
+ },
+ {
+  "id": "SRC-EM0012",
+  "tier": "S2",
+  "title": "Physics and applications of microfluidics in biology",
+  "authors_or_org": "David J. Beebe; Glenn A. Mensing; Glenn M. Walker",
+  "year": 2002,
+  "doi": "10.1146/annurev.bioeng.4.112601.125916",
+  "url": "https://doi.org/10.1146/annurev.bioeng.4.112601.125916",
+  "access_date": "2026-12-12",
+  "publisher": "Annual Reviews / Annual Review of Biomedical Engineering",
+  "locator": "Annual Review of Biomedical Engineering 4, 261-286",
+  "verification_status": "PARTIAL_METADATA_VERIFIED",
+  "fields": [
+   "FLD-EM-03"
+  ],
+  "notes": "Title, authors, journal and DOI verified in multiple independent reference lists (including an institutional lab-on-a-chip bibliography). Volume/pages from the standard index record; Crossref lookup was rate-limited at retrieval time. Marked PARTIAL rather than full verification."
+ },
+ {
+  "id": "SRC-EM0013",
+  "tier": "S2",
+  "title": "Microfluidic organs-on-chips",
+  "authors_or_org": "Sangeeta N. Bhatia; Donald E. Ingber",
+  "year": 2014,
+  "doi": "10.1038/nbt.2989",
+  "url": "https://doi.org/10.1038/nbt.2989",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Biotechnology",
+  "locator": "Nature Biotechnology 32(8), 760-772",
+  "verification_status": "VERIFIED_CROSSREF_API",
+  "fields": [
+   "FLD-EM-03",
+   "FLD-EM-04"
+  ],
+  "notes": "Full metadata verified via Crossref REST API; also cited in the Nature Reviews Materials 'Interplay between materials and microfluidics' reference list retrieved during search.",
+  "aliases": [
+   "SRC-BI0040"
+  ]
+ },
+ {
+  "id": "SRC-EM0014",
+  "tier": "S1",
+  "title": "Epidermal electronics",
+  "authors_or_org": "Dae-Hyeong Kim; Nanshu Lu; Rui Ma; Yun-Soung Kim; Rak-Hwan Kim; Shuodao Wang; Jian Wu; et al. (including Yonggang Huang, Todd Coleman, John A. Rogers)",
+  "year": 2011,
+  "doi": "10.1126/science.1206157",
+  "url": "https://doi.org/10.1126/science.1206157",
+  "access_date": "2026-12-12",
+  "publisher": "American Association for the Advancement of Science / Science",
+  "locator": "Science 333(6044), 838-843",
+  "verification_status": "VERIFIED_CROSSREF_API_AND_PUBMED",
+  "fields": [
+   "FLD-EM-04"
+  ],
+  "notes": "Full metadata verified via Crossref REST API and PubMed (PMID 21836009). Original peer-reviewed demonstration paper."
+ },
+ {
+  "id": "SRC-EM0015",
+  "tier": "S2",
+  "title": "Triboelectric nanogenerators as flexible power sources",
+  "authors_or_org": "Yang Wang; Ya Yang; Zhong Lin Wang",
+  "year": 2017,
+  "doi": "10.1038/s41528-017-0007-8",
+  "url": "https://doi.org/10.1038/s41528-017-0007-8",
+  "access_date": "2026-12-12",
+  "publisher": "npj Flexible Electronics / Nature",
+  "locator": "npj Flexible Electronics 1, article 10",
+  "verification_status": "VERIFIED_CROSSREF_API",
+  "fields": [
+   "FLD-EM-04"
+  ],
+  "notes": "Full metadata verified via Crossref REST API; Nature article page also retrieved in search. Review of TENG power sources."
+ },
+ {
+  "id": "SRC-EM0016",
+  "tier": "S2",
+  "title": "Triboelectric nanogenerators as new energy technology for self-powered systems and as active mechanical and chemical sensors",
+  "authors_or_org": "Zhong Lin Wang",
+  "year": 2013,
+  "doi": "10.1021/nn404614z",
+  "url": "https://doi.org/10.1021/nn404614z",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society / ACS Nano",
+  "locator": "ACS Nano 7(11), 9533-9557",
+  "verification_status": "VERIFIED_INDEX_AND_PUBLISHER",
+  "fields": [
+   "FLD-EM-04"
+  ],
+  "notes": "DOI, author, journal, volume, issue and pages verified on PubMed (PMID 24079963) and the ACS publisher page. An earlier DOI guess (10.1021/nn4041774) returned 404 and was rejected.",
+  "aliases": [
+   "SRC-MA0034"
+  ]
+ },
+ {
+  "id": "SRC-EM0017",
+  "tier": "S2",
+  "title": "End-to-end design of wearable sensors",
+  "authors_or_org": "H. Ceren Ates; et al.",
+  "year": 2022,
+  "doi": "10.1038/s41578-022-00460-x",
+  "url": "https://doi.org/10.1038/s41578-022-00460-x",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Reviews Materials",
+  "locator": "Nature Reviews Materials (2022); review covering substrate materials, sensing mechanisms and power modules",
+  "verification_status": "PARTIAL_METADATA_VERIFIED",
+  "fields": [
+   "FLD-EM-04"
+  ],
+  "notes": "Title, first author, year, journal and DOI verified on the Nature Reviews Materials article page retrieved via websearch. Complete author list and page range were not captured; marked PARTIAL."
+ },
+ {
+  "id": "SRC-EM0018",
+  "tier": "S2",
+  "title": "Recent progress in printing flexible electronics: A review",
+  "authors_or_org": "S. Bi; et al.",
+  "year": 2022,
+  "doi": "10.1007/s11431-021-2093-4",
+  "url": "https://doi.org/10.1007/s11431-021-2093-4",
+  "access_date": "2026-12-12",
+  "publisher": "Springer / Science China Technological Sciences",
+  "locator": "Science China Technological Sciences; review of printing process systems, inks, substrates and production routes",
+  "verification_status": "PARTIAL_METADATA_VERIFIED",
+  "fields": [
+   "FLD-EM-04"
+  ],
+  "notes": "Title, first author, journal and DOI verified on SciEngine and Springer article pages. Full author list, volume and year of issue not captured from the retrieved pages; year reflects the publication record associated with the DOI."
+ },
+ {
+  "id": "SRC-EM0019",
+  "tier": "S2",
+  "title": "Active learning in materials science with emphasis on adaptive sampling using uncertainties for targeted design",
+  "authors_or_org": "Turab Lookman; Prasanna V. Balachandran; Dezhen Xue; et al.",
+  "year": 2019,
+  "doi": "10.1038/s41524-019-0153-8",
+  "url": "https://doi.org/10.1038/s41524-019-0153-8",
+  "access_date": "2026-12-12",
+  "publisher": "npj Computational Materials / Nature",
+  "locator": "npj Computational Materials 5, article (2019); review of uncertainty-based adaptive sampling",
+  "verification_status": "VERIFIED_CROSSREF_API",
+  "fields": [
+   "FLD-EM-05",
+   "FLD-EM-06"
+  ],
+  "notes": "Title, first three authors, journal, volume, issue and year verified via Crossref REST API; Nature article page also retrieved."
+ },
+ {
+  "id": "SRC-EM0020",
+  "tier": "S2",
+  "title": "Accelerated data-driven materials science with the Materials Project",
+  "authors_or_org": "Matthew K. Horton; Patrick Huck; Ruo Xi Yang; Jason M. Munro; Jason Dwaraknath; et al. (including Kristin A. Persson)",
+  "year": 2025,
+  "doi": "10.1038/s41563-025-02272-0",
+  "url": "https://doi.org/10.1038/s41563-025-02272-0",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Materials",
+  "locator": "Nature Materials 24(10), 1522-1532; launched 2011; >145,000 DOIs minted",
+  "verification_status": "VERIFIED_INDEX_PUBLISHER_AND_LAB_REPORT",
+  "fields": [
+   "FLD-EM-05"
+  ],
+  "notes": "DOI, authors, journal, volume, issue, pages and the two quantitative statements verified on the Nature article page, PubMed (PMID 40610673), OSTI record and the LBNL authors' PDF."
+ },
+ {
+  "id": "SRC-EM0021",
+  "tier": "S2",
+  "title": "Data-Driven Materials Science: Status, Challenges, and Perspectives",
+  "authors_or_org": "Lauri Himanen; Amber Geurts; Adam Stuart Foster; Patrick Rinke",
+  "year": 2019,
+  "doi": "10.1002/advs.201900808",
+  "url": "https://doi.org/10.1002/advs.201900808",
+  "access_date": "2026-12-12",
+  "publisher": "Wiley / Advanced Science",
+  "locator": "Advanced Science 6(21), 1900808",
+  "verification_status": "VERIFIED_INDEX_AND_PUBLISHER",
+  "fields": [
+   "FLD-EM-05"
+  ],
+  "notes": "DOI, complete author list, journal, volume, issue, article number and year verified via PubMed (PMID 31728276), Wiley publisher page and institutional repository records (Aalto, TUM, TNO)."
+ },
+ {
+  "id": "SRC-EM0022",
+  "tier": "S5",
+  "title": "Materials Genome Initiative Strategic Plan",
+  "authors_or_org": "National Science and Technology Council, Subcommittee on the Materials Genome Initiative, Committee on Technology (Executive Office of the President, USA)",
+  "year": 2021,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://www.mgi.gov/sites/mgi/files/MGI-2021-Strategic-Plan.pdf",
+  "access_date": "2026-12-12",
+  "publisher": "National Science and Technology Council / materialsgenome.gov",
+  "locator": "Report dated November 2021; goal stated in the 2016-2017 SMGI Charter as reducing time to develop a new material to market by at least 50%",
+  "verification_status": "VERIFIED_GOVERNMENT_SOURCE",
+  "fields": [
+   "FLD-EM-05"
+  ],
+  "notes": "Report title, issuing body, date and URL verified on whitehouse.gov/mgi.gov pages retrieved via websearch. The 50% goal is quoted from the associated NSTC SMGI charter, not invented."
+ },
+ {
+  "id": "SRC-EM0023",
+  "tier": "S2",
+  "title": "Self-Driving Laboratories for Chemistry and Materials Science",
+  "authors_or_org": "Gary Tom; Stefan P. Schmid; Sterling G. Baird; et al.",
+  "year": 2024,
+  "doi": "10.1021/acs.chemrev.4c00055",
+  "url": "https://doi.org/10.1021/acs.chemrev.4c00055",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society / Chemical Reviews",
+  "locator": "Chemical Reviews 124(16), 9633-9732",
+  "verification_status": "VERIFIED_CROSSREF_API",
+  "fields": [
+   "FLD-EM-06",
+   "FLD-EM-01",
+   "FLD-EM-05"
+  ],
+  "notes": "Full metadata verified via Crossref REST API; ACS article page also retrieved. Comprehensive peer-reviewed review (S2)."
+ },
+ {
+  "id": "SRC-EM0024",
+  "tier": "S1",
+  "title": "Artificial intelligence-driven autonomous laboratory for accelerating chemical discovery",
+  "authors_or_org": "Chen et al. (EPFL authors; full list available at DOI landing page)",
+  "year": 2025,
+  "doi": "10.20517/cs.2025.66",
+  "url": "https://doi.org/10.20517/cs.2025.66",
+  "access_date": "2026-12-12",
+  "publisher": "Chemistry Synthesis (Chem. Synth.)",
+  "locator": "Chem. Synth. 2025, 5, 76",
+  "verification_status": "VERIFIED_INSTITUTIONAL_REPOSITORY",
+  "fields": [
+   "FLD-EM-06"
+  ],
+  "notes": "Title, journal, volume, article number, year and DOI verified on the EPFL Infoscience repository PDF record. Complete author names beyond 'Chen et al.' were not captured; marked accordingly rather than guessed."
+ },
+ {
+  "id": "SRC-EM0025",
+  "tier": "S2",
+  "title": "Digital twin in the chemical industry: A review",
+  "authors_or_org": "Samruddhi Mane; Ritesh R. Dhote; Adityakumar Sinha; Raja Thirumalaiswamy",
+  "year": 2024,
+  "doi": "10.1049/dgt2.12019",
+  "url": "https://doi.org/10.1049/dgt2.12019",
+  "access_date": "2026-12-12",
+  "publisher": "IET / Wiley, Digital Twins and Applications",
+  "locator": "Digital Twins and Applications (2024); abstract and review sections on process optimisation, operational efficiency and safety management",
+  "verification_status": "VERIFIED_PUBLISHER_AND_INDEX",
+  "fields": [
+   "FLD-EM-06"
+  ],
+  "notes": "DOI, complete author list, title, journal and year verified on the IET Digital Library page, Wiley page and C-DAC institutional record."
+ },
+ {
+  "id": "SRC-EM0026",
+  "tier": "S2",
+  "title": "Machine learning interatomic potential: Bridge the gap between small-scale models and realistic device-scale simulations",
+  "authors_or_org": "Wang, Guanjie; Wang, Changrui; Zhang, Xuanguang; Li, Zefeng; Zhou, Jian; Sun, Zhimei",
+  "year": 2024,
+  "doi": "10.1016/j.isci.2024.109673",
+  "url": "https://doi.org/10.1016/j.isci.2024.109673",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier BV (iScience)",
+  "locator": "Vol. 27, No. 5, article 109673; abstract and stages 1-4",
+  "verification_status": "VERIFIED_CROSSREF_API_AND_PUBMED",
+  "fields": [
+   "FLD-EM-02"
+  ],
+  "notes": "Metadata verified via Crossref REST API and PubMed (PMID 38646181, PMCID PMC11033164); abstract retrieved. Review of data generation, descriptors, six learning algorithms, software and open transferability/generalization issues. Method-development source; it does not itself establish commercial maturity."
+ },
+ {
+  "id": "SRC-EM0027",
+  "tier": "S2",
+  "title": "Multiscale modelling: an industrial perspective",
+  "authors_or_org": "Fonte, Carlos; Cooper, Crispin; Abena, Alessandro; Perry, Christopher; Chuma, Moyahabo Hellen; Mugo, Jane Ngima; et al.",
+  "year": 2026,
+  "doi": "10.1098/rsta.2024.0477",
+  "url": "https://doi.org/10.1098/rsta.2024.0477",
+  "access_date": "2026-12-12",
+  "publisher": "The Royal Society (Philosophical Transactions of the Royal Society A)",
+  "locator": "Vol. 384, No. 2318; theme issue 'Surfaces, interfaces and heterogeneous catalysis'",
+  "verification_status": "VERIFIED_CROSSREF_API",
+  "fields": [
+   "FLD-EM-02"
+  ],
+  "notes": "Metadata and abstract verified via Crossref REST API. Documents industrial use of atomic-to-continuum multiscale models for materials and catalysis and the link to experimental validation; provides documented deployment context but no product-specific TRL or market figure."
+ },
+ {
+  "id": "SRC-EM0028",
+  "tier": "S2",
+  "title": "Human organs-on-chips for disease modelling, drug development and personalized medicine",
+  "authors_or_org": "Ingber, Donald E.",
+  "year": 2022,
+  "doi": "10.1038/s41576-022-00466-9",
+  "url": "https://doi.org/10.1038/s41576-022-00466-9",
+  "access_date": "2026-12-12",
+  "publisher": "Springer Nature / Nature Reviews Genetics",
+  "locator": "Vol. 23, No. 8, pp. 467-491; published online 25 March 2022",
+  "verification_status": "VERIFIED_CROSSREF_API_AND_PUBMED",
+  "fields": [
+   "FLD-EM-03"
+  ],
+  "notes": "Metadata and abstract verified via Crossref and PubMed (PMID 35338360, PMCID PMC8951665). Review of single- and multi-organ chips and of acceptance challenges. Conflict of interest declared by the author: equity in Emulate and chair of its scientific advisory board — commercial claims from this source are treated cautiously."
+ },
+ {
+  "id": "SRC-EM0029",
+  "tier": "S2",
+  "title": "Lab-on-a-chip: an advanced technology for the modernization of traditional Chinese medicine",
+  "authors_or_org": "Lu, Zenghui; Yuan, Yue; Han, Qiang; Wang, Yu; Liang, Qionglin",
+  "year": 2024,
+  "doi": "10.1186/s13020-024-00956-4",
+  "url": "https://doi.org/10.1186/s13020-024-00956-4",
+  "access_date": "2026-12-12",
+  "publisher": "Springer Science and Business Media LLC (Chinese Medicine)",
+  "locator": "Vol. 19, No. 1, article 80; published 9 June 2024",
+  "verification_status": "VERIFIED_CROSSREF_API_AND_PUBMED",
+  "fields": [
+   "FLD-EM-03"
+  ],
+  "notes": "Metadata and abstract verified via Crossref and PubMed (PMID 38853247, PMCID PMC11163804). Recent lab-on-chip/organoids-on-chip review covering quality control, separation, analysis and assays; domain application is outside chemical engineering but the fluidic-platform methods are relevant here."
+ },
+ {
+  "id": "SRC-EM0030",
+  "tier": "S2",
+  "title": "Integration of microphysiological systems with computational and digital twin modeling for pharmaceutical development: a systematic review",
+  "authors_or_org": "Soheili, Marzieh; Gilzad Kohan, Behdad; Rastegar, Leila; Moradi, Yousef; Gilzad Kohan, Hamed",
+  "year": 2026,
+  "doi": "10.3389/jpps.2026.16454",
+  "url": "https://doi.org/10.3389/jpps.2026.16454",
+  "access_date": "2026-12-12",
+  "publisher": "Frontiers Media SA (Journal of Pharmacy & Pharmaceutical Sciences)",
+  "locator": "Vol. 29, article 16454; PRISMA 2020 systematic review, PubMed/Europe PMC 2010-2025",
+  "verification_status": "VERIFIED_CROSSREF_API_AND_PUBMED",
+  "fields": [
+   "FLD-EM-03"
+  ],
+  "notes": "Full abstract verified via PubMed (PMID 42761162, PMCID PMC13585699) and Crossref. Reports 2,044 screened records, 123 included studies and commercial-platform counts; those counts describe studies that used a platform and are not mutually exclusive market shares. Regulatory statements (FDA Modernization Act 2.0, ISTAND) are reported by the review, not independently verified here."
+ },
+ {
+  "id": "SRC-EM0031",
+  "tier": "S2",
+  "title": "Fluids and Electrolytes under Confinement in Single-Digit Nanopores",
+  "authors_or_org": "Aluru, Narayana R.; Aydin, Fikret; Bazant, Martin Z.; Blankschtein, Daniel; Brozena, Alexandra H.; de Souza, J. Pedro; et al.",
+  "year": 2023,
+  "doi": "10.1021/acs.chemrev.2c00155",
+  "url": "https://doi.org/10.1021/acs.chemrev.2c00155",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society (Chemical Reviews)",
+  "locator": "Vol. 123, No. 6, pp. 2737-2831",
+  "verification_status": "VERIFIED_CROSSREF_API",
+  "fields": [
+   "FLD-EM-03"
+  ],
+  "notes": "Crossref-verified review of confinement physics in nanopores. Cited here only for the transport mechanism relevant to pore-on-chip devices; the general nanopore-science home is outside FLD-EM-03, preserving the method/field boundary."
+ }
+]

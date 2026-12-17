@@ -1,0 +1,1200 @@
+[
+  {
+    "entity": "topic",
+    "id": "TOP-BI-01",
+    "field_id": "FLD-BI-01",
+    "name": "Oxygen transfer and kLa in bioreactors",
+    "description": "Objects of study: gas-liquid oxygen transfer, volumetric mass-transfer coefficient, dissolved-oxygen gradients, and the coupling of oxygen supply to microbial uptake.",
+    "question_ids": [
+      "QST-BI-01",
+      "QST-BI-02"
+    ],
+    "source_ids": [
+      "SRC-BI0001",
+      "SRC-BI0007"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-02",
+    "field_id": "FLD-BI-01",
+    "name": "Bioreactor scale-up and scale-down",
+    "description": "Objects of study: criteria for transferring a bioprocess across vessel sizes (constant kLa, P/V, vvm, mixing time, shear) and laboratory models that reproduce large-scale heterogeneity.",
+    "question_ids": [
+      "QST-BI-03",
+      "QST-BI-04"
+    ],
+    "source_ids": [
+      "SRC-BI0001",
+      "SRC-BI0007"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-03",
+    "field_id": "FLD-BI-01",
+    "name": "Sterile operation and contamination control",
+    "description": "Objects of study: sterilization kinetics, sterilisation-in-place/cleaning-in-place, and maintenance of defined cultures over production time.",
+    "question_ids": [
+      "QST-BI-05"
+    ],
+    "source_ids": [
+      "SRC-BI0005",
+      "SRC-BI0006"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-04",
+    "field_id": "FLD-BI-01",
+    "name": "Kinetics-coupled bioreactor design",
+    "description": "Objects of study: integration of growth and product-formation kinetics with mixing, heat removal and transport in reactor configuration selection.",
+    "question_ids": [
+      "QST-BI-06",
+      "QST-BI-07"
+    ],
+    "source_ids": [
+      "SRC-BI0002",
+      "SRC-BI0003"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-01",
+    "topic_id": "TOP-BI-01",
+    "statement": "How can kLa be predicted across scales from operating variables without re-measuring it in every vessel geometry?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0001"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-02",
+    "topic_id": "TOP-BI-01",
+    "statement": "Under what conditions does dissolved-oxygen heterogeneity rather than bulk kLa control culture physiology at production scale?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0001"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-03",
+    "topic_id": "TOP-BI-02",
+    "statement": "Which single scale-up criterion, or combination, best preserves product quality when oxygen transfer, mixing and shear cannot all be kept constant?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0007"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-04",
+    "topic_id": "TOP-BI-02",
+    "statement": "Which small-scale scale-down models faithfully reproduce large-scale substrate and oxygen gradients?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0001"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-05",
+    "topic_id": "TOP-BI-03",
+    "statement": "How should sterilisation time and temperature be optimised to achieve sterility without degrading medium components?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0005",
+      "SRC-BI0006"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-06",
+    "topic_id": "TOP-BI-04",
+    "statement": "How do growth-associated and non-growth-associated product formation change the optimal feeding profile?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0002"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-07",
+    "topic_id": "TOP-BI-04",
+    "statement": "How should heat-removal limits constrain maximum achievable cell density in high-cell-density processes?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0001",
+      "SRC-BI0007"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-05",
+    "field_id": "FLD-BI-02",
+    "name": "Strain and process development",
+    "description": "Objects of study: classical strain improvement, systems metabolic engineering, feed profiles and performance metrics (titre, rate, yield).",
+    "question_ids": [
+      "QST-BI-08",
+      "QST-BI-09"
+    ],
+    "source_ids": [
+      "SRC-BI0013"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-06",
+    "field_id": "FLD-BI-02",
+    "name": "Enzyme stability and immobilisation",
+    "description": "Objects of study: operational enzyme stability, additive effects, immobilisation chemistry and reactor reuse of biocatalysts.",
+    "question_ids": [
+      "QST-BI-10",
+      "QST-BI-11"
+    ],
+    "source_ids": [
+      "SRC-BI0011",
+      "SRC-BI0012"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-07",
+    "field_id": "FLD-BI-02",
+    "name": "Media design and sterilisation",
+    "description": "Objects of study: medium composition, sterilisation of medium and equipment, and effects on contamination and yield.",
+    "question_ids": [
+      "QST-BI-12"
+    ],
+    "source_ids": [
+      "SRC-BI0005",
+      "SRC-BI0003"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-08",
+    "field_id": "FLD-BI-02",
+    "name": "Fermentation modes and downstream integration",
+    "description": "Objects of study: batch/fed-batch/continuous operation and how broth composition determines recovery difficulty.",
+    "question_ids": [
+      "QST-BI-13"
+    ],
+    "source_ids": [
+      "SRC-BI0004",
+      "SRC-BI0009"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-08",
+    "topic_id": "TOP-BI-05",
+    "statement": "What combination of modelling and high-throughput screening minimises the number of design-build-test-learn cycles needed for a production strain?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0013"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-09",
+    "topic_id": "TOP-BI-05",
+    "statement": "How should titre, rate and yield be weighted when choosing a strain for a specific manufacturing context?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0013"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-10",
+    "topic_id": "TOP-BI-06",
+    "statement": "Which additive or formulation strategy best preserves enzyme activity under process-relevant temperature, pH and solvent conditions?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0012"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-11",
+    "topic_id": "TOP-BI-06",
+    "statement": "How do internal diffusion and support geometry interact with immobilisation chemistry to set the observed reaction rate?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0011"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-12",
+    "topic_id": "TOP-BI-07",
+    "statement": "Can sterilisation be achieved with less thermal damage to medium using alternative physical methods at industrial scale?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0005",
+      "SRC-BI0006"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-13",
+    "topic_id": "TOP-BI-08",
+    "statement": "How should fermentation conditions be chosen to reduce downstream purification burden rather than only maximise titre?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0004"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-09",
+    "field_id": "FLD-BI-03",
+    "name": "Primary recovery and clarification",
+    "description": "Objects of study: cell removal, depth filtration, harvest yield and impurity carryover into capture steps.",
+    "question_ids": [
+      "QST-BI-14"
+    ],
+    "source_ids": [
+      "SRC-BI0045"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-10",
+    "field_id": "FLD-BI-03",
+    "name": "Affinity capture and chromatographic polishing",
+    "description": "Objects of study: Protein A capture, ion-exchange and hydrophobic-interaction polishing, selectivity and resolution.",
+    "question_ids": [
+      "QST-BI-15",
+      "QST-BI-16"
+    ],
+    "source_ids": [
+      "SRC-BI0045",
+      "SRC-BI0046"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-11",
+    "field_id": "FLD-BI-03",
+    "name": "Viral clearance and sterile filtration",
+    "description": "Objects of study: low-pH inactivation, virus-removal filtration, sterilising-filter compatibility and validated log reduction.",
+    "question_ids": [
+      "QST-BI-17"
+    ],
+    "source_ids": [
+      "SRC-BI0045",
+      "SRC-BI0029"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-12",
+    "field_id": "FLD-BI-03",
+    "name": "Alternative and continuous bioseparation media",
+    "description": "Objects of study: membrane adsorbers, monoliths, ordered 3D-printed phases and continuous chromatographic operation.",
+    "question_ids": [
+      "QST-BI-18"
+    ],
+    "source_ids": [
+      "SRC-BI0047"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-13",
+    "field_id": "FLD-BI-03",
+    "name": "Formulation and final drug-substance preparation",
+    "description": "Objects of study: ultrafiltration/diafiltration, buffer exchange, concentration, and process validation of the complete purification train.",
+    "question_ids": [
+      "QST-BI-19"
+    ],
+    "source_ids": [
+      "SRC-BI0045",
+      "SRC-BI0030"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-14",
+    "topic_id": "TOP-BI-09",
+    "statement": "How can clarification be designed to minimise host-cell protein and DNA load without sacrificing product recovery?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0045"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-15",
+    "topic_id": "TOP-BI-10",
+    "statement": "Which polishing sequence gives required aggregate and host-cell-protein clearance with the fewest steps and lowest product loss?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0045",
+      "SRC-BI0046"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-16",
+    "topic_id": "TOP-BI-10",
+    "statement": "How does ligand density and mass-transfer kinetics set binding capacity at process flow rates?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0047"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-17",
+    "topic_id": "TOP-BI-11",
+    "statement": "How can viral-clearance and sterilising-filtration claims be validated without compromising product structure?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0045",
+      "SRC-BI0029"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-18",
+    "topic_id": "TOP-BI-12",
+    "statement": "Can ordered 3D-printed stationary phases deliver resin-like capacity with membrane-like productivity at production scale?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0047"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-19",
+    "topic_id": "TOP-BI-13",
+    "statement": "How should lifecycle process validation be applied to integrated continuous downstream processes?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0030"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-14",
+    "field_id": "FLD-BI-04",
+    "name": "Genome-scale metabolic reconstruction",
+    "description": "Objects of study: draft reconstruction, gap filling, annotation quality and standards for a curated genome-scale model.",
+    "question_ids": [
+      "QST-BI-20",
+      "QST-BI-21"
+    ],
+    "source_ids": [
+      "SRC-BI0014",
+      "SRC-BI0024"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-15",
+    "field_id": "FLD-BI-04",
+    "name": "Flux analysis and model validation",
+    "description": "Objects of study: FBA, FVA, thermodynamic constraints, 13C flux analysis and the underdetermination of flux states.",
+    "question_ids": [
+      "QST-BI-22",
+      "QST-BI-23"
+    ],
+    "source_ids": [
+      "SRC-BI0016",
+      "SRC-BI0015",
+      "SRC-BI0022"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-16",
+    "field_id": "FLD-BI-04",
+    "name": "Model-guided strain design",
+    "description": "Objects of study: bilevel optimisation, growth coupling, knockout strategies and prediction of biological capabilities.",
+    "question_ids": [
+      "QST-BI-24",
+      "QST-BI-25"
+    ],
+    "source_ids": [
+      "SRC-BI0021",
+      "SRC-BI0023",
+      "SRC-BI0013"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-17",
+    "field_id": "FLD-BI-04",
+    "name": "Synthetic circuits and genome engineering",
+    "description": "Objects of study: bistable switches, oscillators, multiplex genome engineering and modular pathway assembly.",
+    "question_ids": [
+      "QST-BI-26",
+      "QST-BI-27"
+    ],
+    "source_ids": [
+      "SRC-BI0017",
+      "SRC-BI0018",
+      "SRC-BI0019"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-18",
+    "field_id": "FLD-BI-04",
+    "name": "Dynamic regulation and systems biology",
+    "description": "Objects of study: biosensor-regulator systems, multi-omics integration and context-specific network models.",
+    "question_ids": [
+      "QST-BI-28"
+    ],
+    "source_ids": [
+      "SRC-BI0013",
+      "SRC-BI0023"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-20",
+    "topic_id": "TOP-BI-14",
+    "statement": "What minimum evidence is sufficient to assign a reaction to a gene and close a metabolic gap without over-fitting?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0014"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-21",
+    "topic_id": "TOP-BI-14",
+    "statement": "How should genome-scale models be standardised so that alternative reconstructions of the same organism are comparable?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0024"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-22",
+    "topic_id": "TOP-BI-15",
+    "statement": "Which objective function and constraint set best predict measured intracellular fluxes for a given organism and condition?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0015"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-23",
+    "topic_id": "TOP-BI-15",
+    "statement": "How can 13C flux data be combined with FBA to resolve alternative optimal flux distributions?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0022",
+      "SRC-BI0016"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-24",
+    "topic_id": "TOP-BI-16",
+    "statement": "Which growth-coupled designs remain stable after implementation rather than being bypassed by evolution?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0021"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-25",
+    "topic_id": "TOP-BI-16",
+    "statement": "How broadly can genome-scale predictions of biological capabilities be transferred between laboratory and industrial strains?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0023"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-26",
+    "topic_id": "TOP-BI-17",
+    "statement": "How robust are synthetic switches and oscillators to changes in growth rate and cellular context?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0017",
+      "SRC-BI0018"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-27",
+    "topic_id": "TOP-BI-17",
+    "statement": "What limits the number of simultaneous genome edits achievable by multiplex engineering in non-model industrial hosts?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0019"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-28",
+    "topic_id": "TOP-BI-18",
+    "statement": "How should dynamic pathway control be designed so that flux is redirected only when precursor supply permits?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0013"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-19",
+    "field_id": "FLD-BI-05",
+    "name": "Liposome formulation and manufacturing",
+    "description": "Objects of study: phospholipid vesicle classification, preparation methods, loading, purification, scale-up and sterilising filtration.",
+    "question_ids": [
+      "QST-BI-29",
+      "QST-BI-30"
+    ],
+    "source_ids": [
+      "SRC-BI0025",
+      "SRC-BI0029"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-20",
+    "field_id": "FLD-BI-05",
+    "name": "Polymeric micelles",
+    "description": "Objects of study: block-copolymer self-assembly, critical micelle concentration, hydrophobic drug solubilisation and micelle stability after dilution.",
+    "question_ids": [
+      "QST-BI-31",
+      "QST-BI-32"
+    ],
+    "source_ids": [
+      "SRC-BI0026",
+      "SRC-BI0027"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-21",
+    "field_id": "FLD-BI-05",
+    "name": "Controlled-release systems",
+    "description": "Objects of study: diffusion-, swelling- and degradation-controlled release, matrix and reservoir architectures, implantable systems.",
+    "question_ids": [
+      "QST-BI-33",
+      "QST-BI-34"
+    ],
+    "source_ids": [
+      "SRC-BI0028",
+      "SRC-BI0048"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-22",
+    "field_id": "FLD-BI-05",
+    "name": "Pharmaceutical process validation and CMC",
+    "description": "Objects of study: lifecycle process validation, critical process parameters, in vitro release testing and recognised analytical standards.",
+    "question_ids": [
+      "QST-BI-35",
+      "QST-BI-36"
+    ],
+    "source_ids": [
+      "SRC-BI0030",
+      "SRC-BI0049",
+      "SRC-BI0031"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-23",
+    "field_id": "FLD-BI-05",
+    "name": "Lipid nanoparticles for genetic drugs",
+    "description": "Objects of study: continuity between liposome and LNP design, particle size, encapsulation, circulation longevity and scalable manufacture.",
+    "question_ids": [
+      "QST-BI-37"
+    ],
+    "source_ids": [
+      "SRC-BI0031"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-29",
+    "topic_id": "TOP-BI-19",
+    "statement": "Which manufacturing variables most strongly control liposome size distribution and encapsulation efficiency when batch size changes?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0029"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-30",
+    "topic_id": "TOP-BI-19",
+    "statement": "How can sterilising filtration be validated without damaging the lipid bilayer or clogging the filter matrix?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0029"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-31",
+    "topic_id": "TOP-BI-20",
+    "statement": "How stable are polymeric micelles after intravenous dilution below the critical micelle concentration?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0026",
+      "SRC-BI0027"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-32",
+    "topic_id": "TOP-BI-20",
+    "statement": "How can micelle core chemistry be tuned to load and release poorly soluble drugs reproducibly at scale?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0026"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-33",
+    "topic_id": "TOP-BI-21",
+    "statement": "Which release mechanism dominates in a given matrix formulation under physiological conditions?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0028"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-34",
+    "topic_id": "TOP-BI-21",
+    "statement": "How can in vitro release tests predict in vivo performance for complex, long-acting dosage forms?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0031"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-35",
+    "topic_id": "TOP-BI-22",
+    "statement": "How should critical process parameters be identified and justified across the three lifecycle validation stages?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0030",
+      "SRC-BI0029"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-36",
+    "topic_id": "TOP-BI-22",
+    "statement": "Which orthogonal analytical methods give reliable size and lipid-composition data for liposomal products?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0049",
+      "SRC-BI0031"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-37",
+    "topic_id": "TOP-BI-23",
+    "statement": "Which liposome-design principles transfer directly to lipid nanoparticles, and which must be changed for genetic payloads?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0031"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-24",
+    "field_id": "FLD-BI-06",
+    "name": "Biocompatibility and regulatory evaluation",
+    "description": "Objects of study: biological evaluation of devices, endpoint selection by contact type and duration, risk-based test justification, and standards transitions.",
+    "question_ids": [
+      "QST-BI-38",
+      "QST-BI-39"
+    ],
+    "source_ids": [
+      "SRC-BI0043",
+      "SRC-BI0050"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-25",
+    "field_id": "FLD-BI-06",
+    "name": "Scaffolds and biomaterials",
+    "description": "Objects of study: scaffold material chemistry, degradation, pore architecture, surface cues and mechanical compatibility.",
+    "question_ids": [
+      "QST-BI-40",
+      "QST-BI-41"
+    ],
+    "source_ids": [
+      "SRC-BI0038",
+      "SRC-BI0039",
+      "SRC-BI0042"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-26",
+    "field_id": "FLD-BI-06",
+    "name": "Three-dimensional bioprinting",
+    "description": "Objects of study: bioink formulation, layer-by-layer fabrication, cell viability and vascularisation of printed constructs.",
+    "question_ids": [
+      "QST-BI-42",
+      "QST-BI-43"
+    ],
+    "source_ids": [
+      "SRC-BI0041"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-27",
+    "field_id": "FLD-BI-06",
+    "name": "Organs-on-chips and microfluidic cell analysis",
+    "description": "Objects of study: microengineered cell culture, perfusion, gradients, tissue-interface models and their use in mechanistic studies.",
+    "question_ids": [
+      "QST-BI-44",
+      "QST-BI-45"
+    ],
+    "source_ids": []
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-28",
+    "field_id": "FLD-BI-06",
+    "name": "Biosensors",
+    "description": "Objects of study: recognition elements, transduction principles, selectivity, stability and calibration in biological matrices.",
+    "question_ids": [
+      "QST-BI-46"
+    ],
+    "source_ids": [
+      "SRC-BI0044"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-38",
+    "topic_id": "TOP-BI-24",
+    "statement": "How can existing chemical and nonclinical data be used to avoid unnecessary biocompatibility testing while preserving safety?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0043"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-39",
+    "topic_id": "TOP-BI-24",
+    "statement": "How will the 2025 revision of ISO 10993-1 change endpoint selection during the transition to July 2029?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0050"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-40",
+    "topic_id": "TOP-BI-25",
+    "statement": "Which scaffold degradation profiles match tissue formation rates for a given defect?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0039",
+      "SRC-BI0042"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-41",
+    "topic_id": "TOP-BI-25",
+    "statement": "How do pore architecture and surface chemistry jointly determine cell infiltration and differentiation?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0042"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-42",
+    "topic_id": "TOP-BI-26",
+    "statement": "How can printing resolution be increased without reducing cell viability?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0041"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-43",
+    "topic_id": "TOP-BI-26",
+    "statement": "What fabrication route produces perfusable vascular networks in thick printed tissues?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0041"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-44",
+    "topic_id": "TOP-BI-27",
+    "statement": "Which organ functions must be reproduced for a chip model to be predictive of a human response?",
+    "status": "OPEN",
+    "source_ids": []
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-45",
+    "topic_id": "TOP-BI-27",
+    "statement": "How should perfusion and mechanical cues be scaled to match physiological transport in vitro?",
+    "status": "OPEN",
+    "source_ids": []
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-46",
+    "topic_id": "TOP-BI-28",
+    "statement": "How can biosensor selectivity and drift be maintained in complex biological or process matrices?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0044"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-29",
+    "field_id": "FLD-BI-07",
+    "name": "Thermal and non-thermal preservation",
+    "description": "Objects of study: microbial inactivation kinetics, dehydration, high hydrostatic pressure and combined preservation hurdles.",
+    "question_ids": [
+      "QST-BI-47",
+      "QST-BI-48"
+    ],
+    "source_ids": [
+      "SRC-BI0033",
+      "SRC-BI0034",
+      "SRC-BI0035"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-30",
+    "field_id": "FLD-BI-07",
+    "name": "Food safety and HACCP",
+    "description": "Objects of study: hazard analysis, critical control points, prerequisite hygiene programmes and national risk-based control systems.",
+    "question_ids": [
+      "QST-BI-49",
+      "QST-BI-50"
+    ],
+    "source_ids": [
+      "SRC-BI0036",
+      "SRC-BI0037"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-31",
+    "field_id": "FLD-BI-07",
+    "name": "Food packaging and labelling",
+    "description": "Objects of study: containment, modified atmospheres, shelf-life extension and accurate labelling within regulatory control.",
+    "question_ids": [
+      "QST-BI-51"
+    ],
+    "source_ids": [
+      "SRC-BI0036",
+      "SRC-BI0037"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-32",
+    "field_id": "FLD-BI-07",
+    "name": "Dehydration and water activity",
+    "description": "Objects of study: water removal mechanisms, water activity, drying kinetics and product stability.",
+    "question_ids": [
+      "QST-BI-52"
+    ],
+    "source_ids": [
+      "SRC-BI0033"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-33",
+    "field_id": "FLD-BI-07",
+    "name": "Nutraceuticals and functional foods",
+    "description": "Objects of study: bioactive compound retention, functional-food formulation and stability. Evidence in this batch is insufficient for dedicated claims.",
+    "question_ids": [
+      "QST-BI-53"
+    ],
+    "source_ids": []
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-47",
+    "topic_id": "TOP-BI-29",
+    "statement": "How can thermal-process severity be minimised while achieving a defined microbial safety objective for a specific product?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0033"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-48",
+    "topic_id": "TOP-BI-29",
+    "statement": "Which foods and enzymes respond to high hydrostatic pressure in a way that preserves quality better than thermal treatment?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0034",
+      "SRC-BI0035"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-49",
+    "topic_id": "TOP-BI-30",
+    "statement": "How should hazard analysis distinguish hazards controllable by prerequisite programmes from those requiring critical control points?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0036"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-50",
+    "topic_id": "TOP-BI-30",
+    "statement": "How can risk-based inspection resources be allocated across food business operators with different risk profiles?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-BI0037"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-51",
+    "topic_id": "TOP-BI-31",
+    "statement": "How do packaging atmosphere and labelling choices interact with HACCP hazard control and consumer safety?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0036"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-52",
+    "topic_id": "TOP-BI-32",
+    "statement": "How can drying rate and final water activity be selected to balance microbial stability against quality loss?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0033"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-53",
+    "topic_id": "TOP-BI-33",
+    "statement": "What unit operations preserve bioactive compound stability during functional-food manufacture?",
+    "status": "OPEN",
+    "source_ids": []
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-34",
+    "field_id": "FLD-BI-01",
+    "name": "Industrial-scale hydrodynamics and oxygen-transfer characterisation",
+    "description": "Objects of study: industrial-scale mixing times, local kL and OTR fields, kLa measurement methods, oxygen uptake demand and cell-line-specific hydrodynamic stress thresholds.",
+    "question_ids": [
+      "QST-BI-54"
+    ],
+    "source_ids": [
+      "SRC-BI0051",
+      "SRC-BI0052",
+      "SRC-BI0053",
+      "SRC-BI0054"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-35",
+    "field_id": "FLD-BI-02",
+    "name": "Enzyme operational stability and immobilisation chemistry",
+    "description": "Objects of study: enzyme half-life and inactivation constants, multipoint covalent attachment, cross-linked enzyme aggregates, recycle stability and continuous-flow operation.",
+    "question_ids": [
+      "QST-BI-55"
+    ],
+    "source_ids": [
+      "SRC-BI0055",
+      "SRC-BI0056"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-36",
+    "field_id": "FLD-BI-03",
+    "name": "Quantitative purification performance and alternative media",
+    "description": "Objects of study: host-cell-protein log reduction, step yield, resin and membrane binding capacity, 3D-printed ordered phases and continuous versus batch chromatography productivity.",
+    "question_ids": [
+      "QST-BI-56"
+    ],
+    "source_ids": [
+      "SRC-BI0057",
+      "SRC-BI0058",
+      "SRC-BI0059",
+      "SRC-BI0060"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-37",
+    "field_id": "FLD-BI-04",
+    "name": "Achieved production metrics of engineered strains",
+    "description": "Objects of study: reported fed-batch titer, yield and productivity for specifically engineered strains and heterologous natural-product pathways.",
+    "question_ids": [
+      "QST-BI-57"
+    ],
+    "source_ids": [
+      "SRC-BI0061",
+      "SRC-BI0062"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-38",
+    "field_id": "FLD-BI-05",
+    "name": "Nanocarrier circulation and release characterisation",
+    "description": "Objects of study: liposome size/lamellarity effects, PEGylation and accelerated blood clearance, formulation-specific half-life values and the assumptions of the Higuchi matrix-release equation.",
+    "question_ids": [
+      "QST-BI-58"
+    ],
+    "source_ids": [
+      "SRC-BI0063",
+      "SRC-BI0064",
+      "SRC-BI0065"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-39",
+    "field_id": "FLD-BI-06",
+    "name": "Printed scaffold structure-viability relationships",
+    "description": "Objects of study: pore size, porosity and pore shape versus cell proliferation; extrusion pressure, nozzle geometry, viscosity and temperature versus post-printing viability.",
+    "question_ids": [
+      "QST-BI-59"
+    ],
+    "source_ids": [
+      "SRC-BI0066",
+      "SRC-BI0067"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-40",
+    "field_id": "FLD-BI-07",
+    "name": "Thermal-process parameters and nutraceutical stability",
+    "description": "Objects of study: D, z and F0 values for low-acid canned foods, the 12D botulinum cook, and encapsulation of heat-labile bioactive compounds for functional foods.",
+    "question_ids": [
+      "QST-BI-60"
+    ],
+    "source_ids": [
+      "SRC-BI0068",
+      "SRC-BI0069",
+      "SRC-BI0070"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-54",
+    "topic_id": "TOP-BI-34",
+    "statement": "How can kLa, OTR and cell-line-specific shear limits be predicted at industrial scale without plant-scale measurements?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0051",
+      "SRC-BI0052",
+      "SRC-BI0053",
+      "SRC-BI0054"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-55",
+    "topic_id": "TOP-BI-35",
+    "statement": "Which immobilisation chemistry gives the highest operational half-life and recycle count for a given industrial enzyme?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0055",
+      "SRC-BI0056"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-56",
+    "topic_id": "TOP-BI-36",
+    "statement": "How are HCP log reduction, step yield and binding capacity traded off when moving from resin to membrane or printed media and from batch to continuous operation?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0057",
+      "SRC-BI0058",
+      "SRC-BI0059",
+      "SRC-BI0060"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-57",
+    "topic_id": "TOP-BI-37",
+    "statement": "Which fed-batch titer, yield and productivity values are demonstrably achieved for a named engineered strain or heterologous natural product?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0061",
+      "SRC-BI0062"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-58",
+    "topic_id": "TOP-BI-38",
+    "statement": "How do size, lamellarity and PEGylation set liposome circulation half-life, and which Higuchi assumptions limit a square-root-of-time release interpretation?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0063",
+      "SRC-BI0064",
+      "SRC-BI0065"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-59",
+    "topic_id": "TOP-BI-39",
+    "statement": "What pore size/porosity and extrusion settings preserve cell viability while retaining scaffold mechanical integrity?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0066",
+      "SRC-BI0067"
+    ]
+  },
+  {
+    "entity": "question",
+    "id": "QST-BI-60",
+    "topic_id": "TOP-BI-40",
+    "statement": "How should D, z and F0 be reported for a named low-acid product, and which encapsulation routes best retain heat-labile bioactives during processing?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-BI0068",
+      "SRC-BI0069",
+      "SRC-BI0070"
+    ]
+  }
+]

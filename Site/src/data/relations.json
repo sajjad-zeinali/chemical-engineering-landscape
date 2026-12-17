@@ -1,0 +1,4682 @@
+[
+  {
+    "from_id": "FLD-BI-01",
+    "relation": "related_to",
+    "to_id": "FLD-RE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-01",
+    "relation": "related_to",
+    "to_id": "FLD-RE-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-01",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-01",
+    "relation": "related_to",
+    "to_id": "FLD-SE-08",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-01",
+    "relation": "related_to",
+    "to_id": "FLD-PS-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-01",
+    "relation": "related_to",
+    "to_id": "FLD-BI-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-01",
+    "relation": "implemented_as",
+    "to_id": "FLD-BI-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-01",
+    "relation": "related_to",
+    "to_id": "FLD-EN-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-01",
+    "relation": "serves_application",
+    "to_id": "APP-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-01",
+    "relation": "related_to",
+    "to_id": "TOP-BI-34",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-02",
+    "relation": "related_to",
+    "to_id": "FLD-BI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-02",
+    "relation": "implemented_as",
+    "to_id": "FLD-BI-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-02",
+    "relation": "related_to",
+    "to_id": "FLD-RE-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-02",
+    "relation": "related_to",
+    "to_id": "FLD-BI-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-02",
+    "relation": "related_to",
+    "to_id": "FLD-EN-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-02",
+    "relation": "related_to",
+    "to_id": "FLD-BI-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-02",
+    "relation": "serves_application",
+    "to_id": "APP-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-02",
+    "relation": "related_to",
+    "to_id": "TOP-BI-35",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-03",
+    "relation": "related_to",
+    "to_id": "FLD-BI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-03",
+    "relation": "related_to",
+    "to_id": "FLD-BI-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-03",
+    "relation": "related_to",
+    "to_id": "FLD-BI-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-03",
+    "relation": "related_to",
+    "to_id": "FLD-SE-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-03",
+    "relation": "related_to",
+    "to_id": "FLD-SE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-03",
+    "relation": "related_to",
+    "to_id": "FLD-SE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-03",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-03",
+    "relation": "serves_application",
+    "to_id": "APP-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-03",
+    "relation": "related_to",
+    "to_id": "TOP-BI-36",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-04",
+    "relation": "related_to",
+    "to_id": "FLD-BI-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-04",
+    "relation": "related_to",
+    "to_id": "FLD-BI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-04",
+    "relation": "related_to",
+    "to_id": "FLD-RE-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-04",
+    "relation": "serves_application",
+    "to_id": "FLD-BI-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-04",
+    "relation": "uses_method",
+    "to_id": "FLD-EM-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-04",
+    "relation": "serves_application",
+    "to_id": "APP-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-04",
+    "relation": "related_to",
+    "to_id": "TOP-BI-37",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-05",
+    "relation": "related_to",
+    "to_id": "FLD-BI-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-05",
+    "relation": "related_to",
+    "to_id": "FLD-BI-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-05",
+    "relation": "related_to",
+    "to_id": "FLD-BI-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-05",
+    "relation": "related_to",
+    "to_id": "FLD-MA-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-05",
+    "relation": "employs_technology",
+    "to_id": "FLD-SE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-05",
+    "relation": "serves_application",
+    "to_id": "APP-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-05",
+    "relation": "related_to",
+    "to_id": "TOP-BI-38",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-06",
+    "relation": "related_to",
+    "to_id": "FLD-BI-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-06",
+    "relation": "employs_technology",
+    "to_id": "FLD-MA-08",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-06",
+    "relation": "related_to",
+    "to_id": "FLD-MA-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-06",
+    "relation": "related_to",
+    "to_id": "FLD-MA-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-06",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-06",
+    "relation": "uses_method",
+    "to_id": "FLD-EM-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-07",
+    "relation": "related_to",
+    "to_id": "FLD-BI-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-07",
+    "relation": "related_to",
+    "to_id": "FLD-BI-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-07",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-07",
+    "relation": "related_to",
+    "to_id": "FLD-SE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-07",
+    "relation": "related_to",
+    "to_id": "FLD-PS-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-BI-07",
+    "relation": "serves_application",
+    "to_id": "APP-008",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-01",
+    "relation": "related_to",
+    "to_id": "FLD-EM-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-01",
+    "relation": "related_to",
+    "to_id": "FLD-EM-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-01",
+    "relation": "employs_technology",
+    "to_id": "FLD-PS-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-01",
+    "relation": "related_to",
+    "to_id": "FLD-PS-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-01",
+    "relation": "related_to",
+    "to_id": "FLD-PS-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-02",
+    "relation": "related_to",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-02",
+    "relation": "serves_application",
+    "to_id": "FLD-MA-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-02",
+    "relation": "serves_application",
+    "to_id": "FLD-SE-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-02",
+    "relation": "related_to",
+    "to_id": "FLD-EM-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-02",
+    "relation": "related_to",
+    "to_id": "FLD-EM-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-02",
+    "relation": "related_to",
+    "to_id": "FLD-PI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-03",
+    "relation": "related_to",
+    "to_id": "FLD-RE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-03",
+    "relation": "related_to",
+    "to_id": "FLD-TF-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-03",
+    "relation": "related_to",
+    "to_id": "FLD-BI-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-03",
+    "relation": "related_to",
+    "to_id": "FLD-EM-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-03",
+    "relation": "related_to",
+    "to_id": "FLD-MA-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-03",
+    "relation": "related_to",
+    "to_id": "FLD-EM-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-04",
+    "relation": "related_to",
+    "to_id": "FLD-EM-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-04",
+    "relation": "related_to",
+    "to_id": "FLD-MA-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-04",
+    "relation": "employs_technology",
+    "to_id": "FLD-MA-08",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-04",
+    "relation": "serves_application",
+    "to_id": "FLD-BI-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-04",
+    "relation": "related_to",
+    "to_id": "FLD-EN-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-04",
+    "relation": "related_to",
+    "to_id": "FLD-PS-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-05",
+    "relation": "related_to",
+    "to_id": "FLD-EM-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-05",
+    "relation": "related_to",
+    "to_id": "FLD-EM-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-05",
+    "relation": "serves_application",
+    "to_id": "FLD-MA-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-05",
+    "relation": "related_to",
+    "to_id": "FLD-PS-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-05",
+    "relation": "related_to",
+    "to_id": "FLD-EN-09",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-06",
+    "relation": "uses_method",
+    "to_id": "FLD-EM-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-06",
+    "relation": "related_to",
+    "to_id": "FLD-EM-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-06",
+    "relation": "related_to",
+    "to_id": "FLD-PS-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-06",
+    "relation": "related_to",
+    "to_id": "FLD-PS-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-06",
+    "relation": "related_to",
+    "to_id": "FLD-PS-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EM-06",
+    "relation": "serves_application",
+    "to_id": "FLD-RE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "related_to",
+    "to_id": "FLD-EN-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "related_to",
+    "to_id": "FLD-EN-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "related_to",
+    "to_id": "FLD-RE-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "related_to",
+    "to_id": "FLD-MA-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "related_to",
+    "to_id": "FLD-MA-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "related_to",
+    "to_id": "FLD-SE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "uses_method",
+    "to_id": "MTH-019",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "uses_method",
+    "to_id": "MTH-020",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "uses_method",
+    "to_id": "MTH-021",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "uses_method",
+    "to_id": "MTH-023",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "employs_technology",
+    "to_id": "TEC-007",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "employs_technology",
+    "to_id": "TEC-008",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "employs_technology",
+    "to_id": "TEC-009",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-01",
+    "relation": "serves_application",
+    "to_id": "APP-007",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "related_to",
+    "to_id": "FLD-EN-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "related_to",
+    "to_id": "FLD-PI-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "related_to",
+    "to_id": "FLD-RE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "related_to",
+    "to_id": "FLD-PI-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "related_to",
+    "to_id": "FLD-EN-09",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "uses_method",
+    "to_id": "MTH-031",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "uses_method",
+    "to_id": "MTH-032",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "uses_method",
+    "to_id": "MTH-033",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "uses_method",
+    "to_id": "MTH-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "employs_technology",
+    "to_id": "TEC-007",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "employs_technology",
+    "to_id": "TEC-008",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "employs_technology",
+    "to_id": "TEC-013",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-02",
+    "relation": "serves_application",
+    "to_id": "APP-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-03",
+    "relation": "related_to",
+    "to_id": "FLD-BI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-03",
+    "relation": "related_to",
+    "to_id": "FLD-RE-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-03",
+    "relation": "related_to",
+    "to_id": "FLD-EN-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-03",
+    "relation": "related_to",
+    "to_id": "FLD-EN-09",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-03",
+    "relation": "related_to",
+    "to_id": "FLD-MA-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-03",
+    "relation": "uses_method",
+    "to_id": "MTH-024",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-03",
+    "relation": "uses_method",
+    "to_id": "MTH-027",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-03",
+    "relation": "uses_method",
+    "to_id": "MTH-031",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-03",
+    "relation": "uses_method",
+    "to_id": "MTH-032",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-03",
+    "relation": "employs_technology",
+    "to_id": "TEC-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-03",
+    "relation": "implemented_as",
+    "to_id": "PRC-008",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-04",
+    "relation": "related_to",
+    "to_id": "FLD-EN-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-04",
+    "relation": "related_to",
+    "to_id": "FLD-EN-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-04",
+    "relation": "uses_method",
+    "to_id": "FLD-PS-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-04",
+    "relation": "related_to",
+    "to_id": "FLD-MA-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-04",
+    "relation": "uses_method",
+    "to_id": "MTH-024",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-04",
+    "relation": "uses_method",
+    "to_id": "MTH-026",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-04",
+    "relation": "uses_method",
+    "to_id": "MTH-034",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-04",
+    "relation": "uses_method",
+    "to_id": "MTH-032",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-04",
+    "relation": "employs_technology",
+    "to_id": "TEC-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-04",
+    "relation": "serves_application",
+    "to_id": "APP-007",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "related_to",
+    "to_id": "FLD-SE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "related_to",
+    "to_id": "FLD-SE-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "related_to",
+    "to_id": "FLD-SE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "related_to",
+    "to_id": "FLD-PI-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "related_to",
+    "to_id": "FLD-RE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "related_to",
+    "to_id": "FLD-RE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "related_to",
+    "to_id": "FLD-EN-09",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "uses_method",
+    "to_id": "MTH-027",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "uses_method",
+    "to_id": "MTH-029",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "uses_method",
+    "to_id": "MTH-031",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "uses_method",
+    "to_id": "MTH-032",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "employs_technology",
+    "to_id": "TEC-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "employs_technology",
+    "to_id": "TEC-013",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "employs_technology",
+    "to_id": "TEC-003",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-05",
+    "relation": "serves_application",
+    "to_id": "APP-002",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-06",
+    "relation": "related_to",
+    "to_id": "FLD-SE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-06",
+    "relation": "related_to",
+    "to_id": "FLD-SE-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-06",
+    "relation": "related_to",
+    "to_id": "FLD-SE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-06",
+    "relation": "related_to",
+    "to_id": "FLD-RE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-06",
+    "relation": "related_to",
+    "to_id": "FLD-PS-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-06",
+    "relation": "related_to",
+    "to_id": "FLD-PS-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-06",
+    "relation": "uses_method",
+    "to_id": "MTH-029",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-06",
+    "relation": "uses_method",
+    "to_id": "MTH-027",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-06",
+    "relation": "uses_method",
+    "to_id": "MTH-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-06",
+    "relation": "employs_technology",
+    "to_id": "TEC-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-06",
+    "relation": "employs_technology",
+    "to_id": "TEC-013",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-06",
+    "relation": "serves_application",
+    "to_id": "APP-005",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-07",
+    "relation": "related_to",
+    "to_id": "FLD-SE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-07",
+    "relation": "related_to",
+    "to_id": "FLD-BI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-07",
+    "relation": "related_to",
+    "to_id": "FLD-BI-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-07",
+    "relation": "related_to",
+    "to_id": "FLD-EN-09",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-07",
+    "relation": "related_to",
+    "to_id": "FLD-EN-08",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-07",
+    "relation": "uses_method",
+    "to_id": "MTH-027",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-07",
+    "relation": "uses_method",
+    "to_id": "MTH-023",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-07",
+    "relation": "uses_method",
+    "to_id": "MTH-031",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-07",
+    "relation": "employs_technology",
+    "to_id": "TEC-003",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-07",
+    "relation": "serves_application",
+    "to_id": "APP-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-07",
+    "relation": "serves_application",
+    "to_id": "APP-005",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-08",
+    "relation": "related_to",
+    "to_id": "FLD-EN-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-08",
+    "relation": "related_to",
+    "to_id": "FLD-EN-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-08",
+    "relation": "related_to",
+    "to_id": "FLD-PI-08",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-08",
+    "relation": "related_to",
+    "to_id": "FLD-MA-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-08",
+    "relation": "related_to",
+    "to_id": "FLD-MA-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-08",
+    "relation": "uses_method",
+    "to_id": "MTH-031",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-08",
+    "relation": "uses_method",
+    "to_id": "MTH-032",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-08",
+    "relation": "uses_method",
+    "to_id": "MTH-024",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-08",
+    "relation": "uses_method",
+    "to_id": "MTH-027",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-08",
+    "relation": "implemented_as",
+    "to_id": "PRC-008",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-09",
+    "relation": "related_to",
+    "to_id": "FLD-EN-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-09",
+    "relation": "related_to",
+    "to_id": "FLD-EN-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-09",
+    "relation": "related_to",
+    "to_id": "FLD-EN-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-09",
+    "relation": "uses_method",
+    "to_id": "FLD-PS-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-09",
+    "relation": "uses_method",
+    "to_id": "FLD-EM-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-09",
+    "relation": "uses_method",
+    "to_id": "MTH-031",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-09",
+    "relation": "uses_method",
+    "to_id": "MTH-032",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-09",
+    "relation": "uses_method",
+    "to_id": "MTH-034",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-09",
+    "relation": "serves_application",
+    "to_id": "APP-002",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-EN-09",
+    "relation": "serves_application",
+    "to_id": "APP-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-01",
+    "relation": "related_to",
+    "to_id": "FLD-RE-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-01",
+    "relation": "related_to",
+    "to_id": "FLD-RE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-01",
+    "relation": "related_to",
+    "to_id": "FLD-TF-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-01",
+    "relation": "related_to",
+    "to_id": "FLD-MA-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-01",
+    "relation": "related_to",
+    "to_id": "FLD-MA-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-01",
+    "relation": "uses_method",
+    "to_id": "MTH-022",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-01",
+    "relation": "uses_method",
+    "to_id": "MTH-023",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-01",
+    "relation": "uses_method",
+    "to_id": "MTH-030",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-01",
+    "relation": "implemented_as",
+    "to_id": "PRC-010",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-02",
+    "relation": "related_to",
+    "to_id": "FLD-MA-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-02",
+    "relation": "related_to",
+    "to_id": "FLD-TF-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-02",
+    "relation": "related_to",
+    "to_id": "FLD-RE-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-02",
+    "relation": "related_to",
+    "to_id": "FLD-MA-08",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-02",
+    "relation": "implemented_as",
+    "to_id": "PRC-010",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-02",
+    "relation": "uses_method",
+    "to_id": "MTH-026",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-02",
+    "relation": "uses_method",
+    "to_id": "MTH-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-02",
+    "relation": "uses_method",
+    "to_id": "MTH-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-02",
+    "relation": "uses_method",
+    "to_id": "MTH-031",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-02",
+    "relation": "related_to",
+    "to_id": "TEC-012",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-03",
+    "relation": "related_to",
+    "to_id": "FLD-MA-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-03",
+    "relation": "related_to",
+    "to_id": "FLD-MA-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-03",
+    "relation": "related_to",
+    "to_id": "FLD-RE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-03",
+    "relation": "related_to",
+    "to_id": "FLD-BI-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-03",
+    "relation": "related_to",
+    "to_id": "FLD-MA-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-03",
+    "relation": "uses_method",
+    "to_id": "MTH-019",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-03",
+    "relation": "uses_method",
+    "to_id": "MTH-020",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-03",
+    "relation": "uses_method",
+    "to_id": "MTH-021",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-03",
+    "relation": "employs_technology",
+    "to_id": "TEC-011",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-04",
+    "relation": "related_to",
+    "to_id": "FLD-SE-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-04",
+    "relation": "related_to",
+    "to_id": "FLD-RE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-04",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-04",
+    "relation": "related_to",
+    "to_id": "FLD-MA-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-04",
+    "relation": "uses_method",
+    "to_id": "MTH-025",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-04",
+    "relation": "uses_method",
+    "to_id": "MTH-021",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-04",
+    "relation": "uses_method",
+    "to_id": "MTH-020",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-04",
+    "relation": "uses_method",
+    "to_id": "MTH-028",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-04",
+    "relation": "employs_technology",
+    "to_id": "TEC-013",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-05",
+    "relation": "related_to",
+    "to_id": "FLD-MA-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-05",
+    "relation": "related_to",
+    "to_id": "FLD-MA-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-05",
+    "relation": "serves_application",
+    "to_id": "FLD-MA-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-05",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-05",
+    "relation": "related_to",
+    "to_id": "FLD-MA-08",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-05",
+    "relation": "uses_method",
+    "to_id": "MTH-020",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-05",
+    "relation": "uses_method",
+    "to_id": "MTH-021",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-06",
+    "relation": "related_to",
+    "to_id": "FLD-MA-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-06",
+    "relation": "related_to",
+    "to_id": "FLD-MA-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-06",
+    "relation": "serves_application",
+    "to_id": "FLD-BI-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-06",
+    "relation": "related_to",
+    "to_id": "FLD-MA-08",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-06",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-06",
+    "relation": "uses_method",
+    "to_id": "MTH-026",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-06",
+    "relation": "uses_method",
+    "to_id": "MTH-020",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-06",
+    "relation": "uses_method",
+    "to_id": "MTH-023",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-06",
+    "relation": "employs_technology",
+    "to_id": "TEC-012",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-07",
+    "relation": "related_to",
+    "to_id": "FLD-MA-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-07",
+    "relation": "uses_method",
+    "to_id": "FLD-MA-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-07",
+    "relation": "related_to",
+    "to_id": "FLD-MA-08",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-07",
+    "relation": "related_to",
+    "to_id": "FLD-PS-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-07",
+    "relation": "uses_method",
+    "to_id": "MTH-026",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-07",
+    "relation": "uses_method",
+    "to_id": "MTH-020",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-07",
+    "relation": "uses_method",
+    "to_id": "MTH-019",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-08",
+    "relation": "related_to",
+    "to_id": "FLD-MA-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-08",
+    "relation": "uses_method",
+    "to_id": "FLD-MA-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-08",
+    "relation": "related_to",
+    "to_id": "FLD-MA-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-08",
+    "relation": "serves_application",
+    "to_id": "FLD-BI-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-08",
+    "relation": "related_to",
+    "to_id": "FLD-PS-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-08",
+    "relation": "employs_technology",
+    "to_id": "TEC-012",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-08",
+    "relation": "uses_method",
+    "to_id": "MTH-026",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-MA-08",
+    "relation": "uses_method",
+    "to_id": "MTH-020",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "related_to",
+    "to_id": "FLD-TF-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "related_to",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "related_to",
+    "to_id": "FLD-PI-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "related_to",
+    "to_id": "FLD-PI-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "related_to",
+    "to_id": "FLD-PI-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "uses_method",
+    "to_id": "FLD-EM-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "uses_method",
+    "to_id": "MTH-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "uses_method",
+    "to_id": "MTH-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "uses_method",
+    "to_id": "MTH-005",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "uses_method",
+    "to_id": "MTH-010",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "uses_method",
+    "to_id": "MTH-017",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-01",
+    "relation": "employs_technology",
+    "to_id": "TEC-014",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "related_to",
+    "to_id": "FLD-PI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "related_to",
+    "to_id": "FLD-PI-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "related_to",
+    "to_id": "FLD-PI-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "related_to",
+    "to_id": "FLD-MA-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "related_to",
+    "to_id": "FLD-MA-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "uses_method",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "implemented_as",
+    "to_id": "PRC-007",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "serves_application",
+    "to_id": "APP-002",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "uses_method",
+    "to_id": "MTH-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "uses_method",
+    "to_id": "MTH-026",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "uses_method",
+    "to_id": "MTH-027",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "uses_method",
+    "to_id": "MTH-030",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "employs_technology",
+    "to_id": "TEC-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "employs_technology",
+    "to_id": "TEC-005",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-02",
+    "relation": "employs_technology",
+    "to_id": "TEC-014",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-03",
+    "relation": "related_to",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-03",
+    "relation": "related_to",
+    "to_id": "FLD-PI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-03",
+    "relation": "related_to",
+    "to_id": "FLD-PI-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-03",
+    "relation": "related_to",
+    "to_id": "FLD-PI-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-03",
+    "relation": "uses_method",
+    "to_id": "FLD-SE-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-03",
+    "relation": "uses_method",
+    "to_id": "MTH-023",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-03",
+    "relation": "uses_method",
+    "to_id": "MTH-024",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-03",
+    "relation": "uses_method",
+    "to_id": "MTH-027",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-03",
+    "relation": "uses_method",
+    "to_id": "MTH-030",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-03",
+    "relation": "employs_technology",
+    "to_id": "TEC-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-03",
+    "relation": "subset_of",
+    "to_id": "SUB-PI-03-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-03",
+    "relation": "subset_of",
+    "to_id": "SUB-PI-03-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "related_to",
+    "to_id": "FLD-PI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "related_to",
+    "to_id": "FLD-PI-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "related_to",
+    "to_id": "FLD-PI-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "related_to",
+    "to_id": "FLD-TF-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "related_to",
+    "to_id": "FLD-MA-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "uses_method",
+    "to_id": "MTH-020",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "uses_method",
+    "to_id": "MTH-021",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "uses_method",
+    "to_id": "MTH-026",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "uses_method",
+    "to_id": "MTH-027",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "uses_method",
+    "to_id": "MTH-030",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "employs_technology",
+    "to_id": "TEC-014",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "subset_of",
+    "to_id": "SUB-PI-04-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-04",
+    "relation": "subset_of",
+    "to_id": "SUB-PI-04-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "uses_method",
+    "to_id": "FLD-SE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "related_to",
+    "to_id": "FLD-SE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "related_to",
+    "to_id": "FLD-RE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "related_to",
+    "to_id": "FLD-RE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "related_to",
+    "to_id": "FLD-PI-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "related_to",
+    "to_id": "FLD-PI-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "implemented_as",
+    "to_id": "PRC-002",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "implemented_as",
+    "to_id": "PRC-003",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "serves_application",
+    "to_id": "APP-003",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "employs_technology",
+    "to_id": "TEC-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "employs_technology",
+    "to_id": "TEC-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "employs_technology",
+    "to_id": "TEC-014",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "subset_of",
+    "to_id": "SUB-PI-05-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-05",
+    "relation": "subset_of",
+    "to_id": "SUB-PI-05-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-06",
+    "relation": "related_to",
+    "to_id": "FLD-RE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-06",
+    "relation": "related_to",
+    "to_id": "FLD-RE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-06",
+    "relation": "related_to",
+    "to_id": "FLD-PI-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-06",
+    "relation": "related_to",
+    "to_id": "FLD-PI-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-06",
+    "relation": "related_to",
+    "to_id": "FLD-PI-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-06",
+    "relation": "implemented_as",
+    "to_id": "PRC-002",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-06",
+    "relation": "employs_technology",
+    "to_id": "TEC-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-06",
+    "relation": "employs_technology",
+    "to_id": "TEC-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-06",
+    "relation": "employs_technology",
+    "to_id": "TEC-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-06",
+    "relation": "subset_of",
+    "to_id": "SUB-PI-06-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-06",
+    "relation": "subset_of",
+    "to_id": "SUB-PI-06-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "related_to",
+    "to_id": "FLD-PI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "related_to",
+    "to_id": "FLD-PI-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "related_to",
+    "to_id": "FLD-PI-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "related_to",
+    "to_id": "FLD-EN-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "uses_method",
+    "to_id": "FLD-EM-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "serves_application",
+    "to_id": "APP-007",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "uses_method",
+    "to_id": "MTH-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "uses_method",
+    "to_id": "MTH-028",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "uses_method",
+    "to_id": "MTH-029",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "uses_method",
+    "to_id": "MTH-030",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "employs_technology",
+    "to_id": "TEC-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "employs_technology",
+    "to_id": "TEC-013",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "employs_technology",
+    "to_id": "TEC-014",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "subset_of",
+    "to_id": "SUB-PI-07-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-07",
+    "relation": "subset_of",
+    "to_id": "SUB-PI-07-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "related_to",
+    "to_id": "FLD-SE-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "related_to",
+    "to_id": "FLD-TF-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "related_to",
+    "to_id": "FLD-RE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-08",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "related_to",
+    "to_id": "FLD-EN-09",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "implemented_as",
+    "to_id": "PRC-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "serves_application",
+    "to_id": "APP-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "employs_technology",
+    "to_id": "TEC-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "employs_technology",
+    "to_id": "TEC-005",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "employs_technology",
+    "to_id": "TEC-007",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "uses_method",
+    "to_id": "MTH-021",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "uses_method",
+    "to_id": "MTH-025",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "uses_method",
+    "to_id": "MTH-027",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "uses_method",
+    "to_id": "MTH-029",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "uses_method",
+    "to_id": "MTH-030",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "uses_method",
+    "to_id": "MTH-031",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "subset_of",
+    "to_id": "SUB-PI-08-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PI-08",
+    "relation": "subset_of",
+    "to_id": "SUB-PI-08-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PS-03",
+    "relation": "employs_technology",
+    "to_id": "TEC-014",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PS-05",
+    "relation": "uses_method",
+    "to_id": "MTH-033",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PS-07",
+    "relation": "related_to",
+    "to_id": "FLD-PS-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PS-07",
+    "relation": "related_to",
+    "to_id": "FLD-PS-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PS-07",
+    "relation": "related_to",
+    "to_id": "FLD-PS-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PS-07",
+    "relation": "serves_application",
+    "to_id": "FLD-PS-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PS-07",
+    "relation": "uses_method",
+    "to_id": "MTH-008",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PS-07",
+    "relation": "uses_method",
+    "to_id": "MTH-009",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PS-07",
+    "relation": "uses_method",
+    "to_id": "MTH-011",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PS-07",
+    "relation": "uses_method",
+    "to_id": "MTH-012",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PS-07",
+    "relation": "uses_method",
+    "to_id": "MTH-016",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-PS-07",
+    "relation": "employs_technology",
+    "to_id": "TEC-014",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-01",
+    "relation": "related_to",
+    "to_id": "FLD-TF-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-01",
+    "relation": "related_to",
+    "to_id": "FLD-TF-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-01",
+    "relation": "related_to",
+    "to_id": "FLD-RE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-01",
+    "relation": "related_to",
+    "to_id": "FLD-RE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-01",
+    "relation": "uses_method",
+    "to_id": "FLD-PS-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-01",
+    "relation": "related_to",
+    "to_id": "FLD-PS-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-01",
+    "relation": "employs_technology",
+    "to_id": "TEC-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-01",
+    "relation": "employs_technology",
+    "to_id": "TEC-002",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-01",
+    "relation": "uses_method",
+    "to_id": "MTH-030",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-01",
+    "relation": "uses_method",
+    "to_id": "MTH-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-01",
+    "relation": "serves_application",
+    "to_id": "APP-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-02",
+    "relation": "related_to",
+    "to_id": "FLD-TF-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-02",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-02",
+    "relation": "related_to",
+    "to_id": "FLD-RE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-02",
+    "relation": "related_to",
+    "to_id": "FLD-RE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-02",
+    "relation": "related_to",
+    "to_id": "FLD-RE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-02",
+    "relation": "employs_technology",
+    "to_id": "TEC-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-02",
+    "relation": "uses_method",
+    "to_id": "MTH-025",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-02",
+    "relation": "uses_method",
+    "to_id": "MTH-028",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-02",
+    "relation": "uses_method",
+    "to_id": "MTH-030",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-02",
+    "relation": "serves_application",
+    "to_id": "APP-003",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-02",
+    "relation": "serves_application",
+    "to_id": "APP-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-03",
+    "relation": "related_to",
+    "to_id": "FLD-RE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-03",
+    "relation": "related_to",
+    "to_id": "FLD-EN-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-03",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-03",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-03",
+    "relation": "related_to",
+    "to_id": "FLD-MA-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-03",
+    "relation": "employs_technology",
+    "to_id": "TEC-010",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-03",
+    "relation": "employs_technology",
+    "to_id": "TEC-007",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-03",
+    "relation": "uses_method",
+    "to_id": "MTH-019",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-03",
+    "relation": "uses_method",
+    "to_id": "MTH-023",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-03",
+    "relation": "uses_method",
+    "to_id": "MTH-022",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-03",
+    "relation": "serves_application",
+    "to_id": "APP-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-03",
+    "relation": "serves_application",
+    "to_id": "APP-002",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-04",
+    "relation": "related_to",
+    "to_id": "FLD-BI-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-04",
+    "relation": "related_to",
+    "to_id": "FLD-BI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-04",
+    "relation": "related_to",
+    "to_id": "FLD-RE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-04",
+    "relation": "employs_technology",
+    "to_id": "FLD-RE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-04",
+    "relation": "employs_technology",
+    "to_id": "TEC-002",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-04",
+    "relation": "employs_technology",
+    "to_id": "TEC-003",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-04",
+    "relation": "uses_method",
+    "to_id": "MTH-030",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-04",
+    "relation": "uses_method",
+    "to_id": "MTH-027",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-04",
+    "relation": "uses_method",
+    "to_id": "MTH-028",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-04",
+    "relation": "serves_application",
+    "to_id": "APP-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-05",
+    "relation": "related_to",
+    "to_id": "FLD-RE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-05",
+    "relation": "related_to",
+    "to_id": "FLD-RE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-05",
+    "relation": "related_to",
+    "to_id": "FLD-RE-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-05",
+    "relation": "related_to",
+    "to_id": "FLD-PS-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-05",
+    "relation": "related_to",
+    "to_id": "FLD-EM-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-05",
+    "relation": "employs_technology",
+    "to_id": "TEC-002",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-05",
+    "relation": "uses_method",
+    "to_id": "MTH-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-05",
+    "relation": "uses_method",
+    "to_id": "MTH-030",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-05",
+    "relation": "serves_application",
+    "to_id": "APP-003",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-06",
+    "relation": "related_to",
+    "to_id": "FLD-MA-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-06",
+    "relation": "related_to",
+    "to_id": "FLD-MA-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-06",
+    "relation": "related_to",
+    "to_id": "FLD-RE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-06",
+    "relation": "uses_method",
+    "to_id": "FLD-PS-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-06",
+    "relation": "related_to",
+    "to_id": "FLD-EM-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-06",
+    "relation": "uses_method",
+    "to_id": "MTH-017",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-06",
+    "relation": "uses_method",
+    "to_id": "MTH-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-06",
+    "relation": "uses_method",
+    "to_id": "MTH-008",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-06",
+    "relation": "related_to",
+    "to_id": "PRC-010",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-07",
+    "relation": "related_to",
+    "to_id": "FLD-RE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-07",
+    "relation": "related_to",
+    "to_id": "FLD-MA-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-07",
+    "relation": "related_to",
+    "to_id": "FLD-MA-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-07",
+    "relation": "serves_application",
+    "to_id": "FLD-PI-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-07",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-07",
+    "relation": "employs_technology",
+    "to_id": "TEC-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-07",
+    "relation": "uses_method",
+    "to_id": "MTH-019",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-07",
+    "relation": "uses_method",
+    "to_id": "MTH-020",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-07",
+    "relation": "uses_method",
+    "to_id": "MTH-021",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-07",
+    "relation": "uses_method",
+    "to_id": "MTH-025",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-07",
+    "relation": "serves_application",
+    "to_id": "APP-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-RE-07",
+    "relation": "serves_application",
+    "to_id": "APP-003",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-01",
+    "relation": "related_to",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-01",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-01",
+    "relation": "uses_method",
+    "to_id": "FLD-PS-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-01",
+    "relation": "related_to",
+    "to_id": "FLD-PS-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-01",
+    "relation": "related_to",
+    "to_id": "FLD-SE-09",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-01",
+    "relation": "related_to",
+    "to_id": "FLD-RE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-01",
+    "relation": "employs_technology",
+    "to_id": "TEC-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-01",
+    "relation": "implemented_as",
+    "to_id": "PRC-003",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-02",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-02",
+    "relation": "related_to",
+    "to_id": "FLD-TF-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-02",
+    "relation": "related_to",
+    "to_id": "FLD-SE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-02",
+    "relation": "related_to",
+    "to_id": "FLD-SE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-02",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-02",
+    "relation": "employs_technology",
+    "to_id": "TEC-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-02",
+    "relation": "uses_method",
+    "to_id": "MTH-023",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-03",
+    "relation": "related_to",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-03",
+    "relation": "related_to",
+    "to_id": "FLD-TF-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-03",
+    "relation": "related_to",
+    "to_id": "FLD-SE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-03",
+    "relation": "serves_application",
+    "to_id": "FLD-PI-08",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-03",
+    "relation": "employs_technology",
+    "to_id": "TEC-005",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-03",
+    "relation": "uses_method",
+    "to_id": "MTH-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-03",
+    "relation": "uses_method",
+    "to_id": "MTH-032",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-04",
+    "relation": "related_to",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-04",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-04",
+    "relation": "related_to",
+    "to_id": "FLD-SE-09",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-04",
+    "relation": "related_to",
+    "to_id": "FLD-SE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-04",
+    "relation": "related_to",
+    "to_id": "FLD-MA-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-04",
+    "relation": "implemented_as",
+    "to_id": "PRC-004",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-04",
+    "relation": "employs_technology",
+    "to_id": "TEC-013",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-04",
+    "relation": "uses_method",
+    "to_id": "MTH-028",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-04",
+    "relation": "uses_method",
+    "to_id": "MTH-029",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-05",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-05",
+    "relation": "related_to",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-05",
+    "relation": "serves_application",
+    "to_id": "FLD-EN-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-05",
+    "relation": "related_to",
+    "to_id": "FLD-SE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-05",
+    "relation": "related_to",
+    "to_id": "FLD-SE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-05",
+    "relation": "related_to",
+    "to_id": "FLD-MA-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-05",
+    "relation": "employs_technology",
+    "to_id": "TEC-003",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-05",
+    "relation": "implemented_as",
+    "to_id": "PRC-005",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-05",
+    "relation": "uses_method",
+    "to_id": "MTH-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-06",
+    "relation": "related_to",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-06",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-06",
+    "relation": "related_to",
+    "to_id": "FLD-SE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-06",
+    "relation": "uses_method",
+    "to_id": "FLD-PS-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-06",
+    "relation": "implemented_as",
+    "to_id": "PRC-009",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-06",
+    "relation": "serves_application",
+    "to_id": "APP-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-06",
+    "relation": "uses_method",
+    "to_id": "MTH-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-07",
+    "relation": "related_to",
+    "to_id": "FLD-TF-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-07",
+    "relation": "related_to",
+    "to_id": "FLD-SE-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-07",
+    "relation": "related_to",
+    "to_id": "FLD-SE-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-07",
+    "relation": "related_to",
+    "to_id": "FLD-PS-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-07",
+    "relation": "employs_technology",
+    "to_id": "TEC-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-07",
+    "relation": "employs_technology",
+    "to_id": "TEC-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-07",
+    "relation": "uses_method",
+    "to_id": "MTH-034",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-08",
+    "relation": "related_to",
+    "to_id": "FLD-TF-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-08",
+    "relation": "related_to",
+    "to_id": "FLD-RE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-08",
+    "relation": "related_to",
+    "to_id": "FLD-SE-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-08",
+    "relation": "related_to",
+    "to_id": "FLD-SE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-08",
+    "relation": "uses_method",
+    "to_id": "MTH-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-08",
+    "relation": "uses_method",
+    "to_id": "MTH-026",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-09",
+    "relation": "related_to",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-09",
+    "relation": "related_to",
+    "to_id": "FLD-SE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-09",
+    "relation": "related_to",
+    "to_id": "FLD-SE-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-09",
+    "relation": "related_to",
+    "to_id": "FLD-PS-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-09",
+    "relation": "employs_technology",
+    "to_id": "TEC-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-09",
+    "relation": "uses_method",
+    "to_id": "MTH-032",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-SE-09",
+    "relation": "serves_application",
+    "to_id": "APP-007",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-01",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-01",
+    "relation": "related_to",
+    "to_id": "FLD-TF-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-01",
+    "relation": "related_to",
+    "to_id": "FLD-TF-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-01",
+    "relation": "related_to",
+    "to_id": "FLD-PI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-01",
+    "relation": "related_to",
+    "to_id": "FLD-SE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-01",
+    "relation": "uses_method",
+    "to_id": "FLD-EM-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-01",
+    "relation": "employs_technology",
+    "to_id": "TEC-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-01",
+    "relation": "serves_application",
+    "to_id": "APP-003",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-01",
+    "relation": "serves_application",
+    "to_id": "APP-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-02",
+    "relation": "related_to",
+    "to_id": "FLD-TF-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-02",
+    "relation": "related_to",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-02",
+    "relation": "related_to",
+    "to_id": "FLD-RE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-02",
+    "relation": "related_to",
+    "to_id": "FLD-PS-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-02",
+    "relation": "related_to",
+    "to_id": "FLD-MA-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-02",
+    "relation": "employs_technology",
+    "to_id": "TEC-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-02",
+    "relation": "serves_application",
+    "to_id": "APP-007",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-02",
+    "relation": "serves_application",
+    "to_id": "APP-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "related_to",
+    "to_id": "FLD-TF-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "related_to",
+    "to_id": "FLD-TF-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "related_to",
+    "to_id": "FLD-TF-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "uses_method",
+    "to_id": "FLD-EM-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "serves_application",
+    "to_id": "FLD-SE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "serves_application",
+    "to_id": "FLD-SE-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "related_to",
+    "to_id": "FLD-PI-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "related_to",
+    "to_id": "FLD-PI-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "serves_application",
+    "to_id": "APP-002",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "serves_application",
+    "to_id": "APP-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-04",
+    "relation": "related_to",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-04",
+    "relation": "related_to",
+    "to_id": "FLD-TF-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-04",
+    "relation": "related_to",
+    "to_id": "FLD-TF-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-04",
+    "relation": "related_to",
+    "to_id": "FLD-RE-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-04",
+    "relation": "related_to",
+    "to_id": "FLD-RE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-04",
+    "relation": "uses_method",
+    "to_id": "FLD-EM-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-04",
+    "relation": "employs_technology",
+    "to_id": "TEC-002",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-04",
+    "relation": "employs_technology",
+    "to_id": "TEC-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-04",
+    "relation": "serves_application",
+    "to_id": "APP-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-04",
+    "relation": "serves_application",
+    "to_id": "APP-003",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-05",
+    "relation": "related_to",
+    "to_id": "FLD-TF-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-05",
+    "relation": "related_to",
+    "to_id": "FLD-TF-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-05",
+    "relation": "related_to",
+    "to_id": "FLD-MA-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-05",
+    "relation": "related_to",
+    "to_id": "FLD-MA-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-05",
+    "relation": "related_to",
+    "to_id": "FLD-MA-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-05",
+    "relation": "uses_method",
+    "to_id": "FLD-EM-02",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-05",
+    "relation": "employs_technology",
+    "to_id": "TEC-012",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-05",
+    "relation": "employs_technology",
+    "to_id": "TEC-011",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-05",
+    "relation": "serves_application",
+    "to_id": "APP-008",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-05",
+    "relation": "serves_application",
+    "to_id": "APP-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-06",
+    "relation": "related_to",
+    "to_id": "FLD-TF-01",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-06",
+    "relation": "related_to",
+    "to_id": "FLD-TF-05",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-06",
+    "relation": "related_to",
+    "to_id": "FLD-SE-06",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-06",
+    "relation": "related_to",
+    "to_id": "FLD-SE-07",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-06",
+    "relation": "related_to",
+    "to_id": "FLD-MA-03",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-06",
+    "relation": "related_to",
+    "to_id": "FLD-PI-04",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-06",
+    "relation": "employs_technology",
+    "to_id": "TEC-001",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-06",
+    "relation": "employs_technology",
+    "to_id": "TEC-013",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  },
+  {
+    "from_id": "FLD-TF-06",
+    "relation": "serves_application",
+    "to_id": "APP-006",
+    "evidence": [],
+    "confidence": "DOCUMENTED",
+    "notes": "Extracted from field document cross-reference table"
+  }
+]

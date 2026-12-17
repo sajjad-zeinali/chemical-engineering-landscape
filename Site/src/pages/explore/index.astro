@@ -1,0 +1,238 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import domains from '../../data/domains.json';
+import fields from '../../data/fields.json';
+import topics from '../../data/topics.json';
+import faculty from '../../data/faculty.json';
+import trends from '../../data/trends.json';
+import questions from '../../data/questions.json';
+import meta from '../../data/meta.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<BaseLayout title="Guided Research Discovery" crumbs={[{label:'Explore'}]} description="Follow validated connections between research domains, fields, subfields, topics, researchers, publications, claims and sources.">
+  <section class="explorer-head">
+    <p class="eyebrow">Guided discovery</p>
+    <h1>Explore research connections</h1>
+    <p class="lede">Start with a research interest and follow the connections that actually exist in the collection: domains, fields, subfields, topics, researchers, publications, claims and their sources. Each step tells you why it is linked.</p>
+  </section>
+
+  <section class="panel explore-entry" aria-labelledby="start-heading">
+    <h2 id="start-heading">Choose a starting point</h2>
+    <p class="small muted">Every option below is an existing record in release <span class="mono">{meta.release_id}</span>. This is a possible path, not a required hierarchy.</p>
+    <div class="controls">
+      <label class="small" for="entry-filter">Filter starting points</label>
+      <input type="search" id="entry-filter" placeholder="Type to filter — e.g. polymer, enzyme, a researcher’s name…" aria-label="Filter starting points" />
+      <span class="small muted" id="entry-count"></span>
+    </div>
+    <div class="controls">
+      <label class="small" for="entry">Start from</label>
+      <select id="entry" aria-label="Choose a starting record">
+        <optgroup label="Research domains">{domains.map((d: any) => <option value={d.id}>{d.name}</option>)}</optgroup>
+        <optgroup label="Fields">{fields.map((f: any) => <option value={f.id}>{f.name}</option>)}</optgroup>
+        <optgroup label="Research topics">{topics.map((t: any) => <option value={t.id}>{t.name || t.id}</option>)}</optgroup>
+        <optgroup label="Researchers">{faculty.map((f: any) => <option value={f.id}>{f.name}</option>)}</optgroup>
+        <optgroup label="Research trends">{trends.map((t: any) => <option value={t.id}>{t.title}</option>)}</optgroup>
+        <optgroup label="Research questions">{questions.map((q: any) => <option value={q.id}>{q.statement.slice(0,110)}</option>)}</optgroup>
+      </select>
+      <button type="button" id="start" class="button button-primary">Start exploring →</button>
+      <button type="button" id="restart" class="button">Restart</button>
+    </div>
+    <p class="small muted">Or jump straight into a domain:
+      {domains.map((d: any, i: number) => <span>{i > 0 ? ' · ' : ''}<a href={base + 'explore/?path=' + d.id}>{d.id}</a></span>)}
+    </p>
+  </section>
+
+  <div id="explore-notice" class="small status-note" role="status" aria-live="polite"></div>
+  <nav id="trail" class="trail" aria-label="Exploration trail"></nav>
+  <div id="current" class="current-entity"></div>
+  <div id="steps" class="step-groups"></div>
+  <p class="small muted">Discovery uses a prebuilt local relationship index. It adds no new scientific relationship; unavailable connections are shown as empty states.</p>
+
+  <script>
+    const basePath = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+    const entry = document.getElementById('entry') as HTMLSelectElement;
+    const notice = document.getElementById('explore-notice')!;
+    const trailEl = document.getElementById('trail')!;
+    const currentEl = document.getElementById('current')!;
+    const stepsEl = document.getElementById('steps')!;
+    const entryFilter = document.getElementById('entry-filter') as HTMLInputElement;
+    const entryCount = document.getElementById('entry-count')!;
+    function applyEntryFilter() {
+      const term = (entryFilter?.value || '').trim().toLowerCase();
+      let shown = 0; let total = 0;
+      entry.querySelectorAll('optgroup').forEach(g => {
+        let gShown = 0;
+        g.querySelectorAll('option').forEach(o => {
+          total++;
+          const ok = !term || (o.textContent || '').toLowerCase().includes(term);
+          (o as HTMLOptionElement).hidden = !ok;
+          (o as HTMLElement).style.display = ok ? '' : 'none';
+          if (ok) { shown++; gShown++; }
+        });
+        (g as HTMLOptGroupElement).hidden = gShown === 0;
+        (g as HTMLElement).style.display = gShown === 0 ? 'none' : '';
+      });
+      entryCount.textContent = term ? `${shown} of ${total} shown` : `${total} starting points`;
+    }
+    entryFilter?.addEventListener('input', applyEntryFilter);
+    applyEntryFilter();
+
+    const TYPE_LABELS: Record<string,string> = {
+      domain: 'Research domain', field: 'Field', subfield: 'Subfield', topic: 'Research topic',
+      question: 'Research question', faculty: 'Researcher', publication: 'Publication',
+      trend: 'Research trend', claim: 'Scientific claim', source: 'Source / reference',
+      method: 'Method', technology: 'Technology',
+    };
+    const STATUS_LABELS: Record<string,string> = {
+      VERIFIED_WITH_QUALIFICATIONS: 'Verified with qualifications',
+      PARTIALLY_SUPPORTED: 'Partially supported', UNVERIFIABLE: 'Unverifiable',
+      UNSUPPORTED: 'Unsupported', SUPPORTED: 'Supported',
+      SUPPORTED_WITH_QUALIFICATIONS: 'Supported with qualifications',
+      WEAKLY_SUPPORTED: 'Weakly supported',
+      AUTHORSHIP_VERIFIED: 'Verified authorship',
+      AUTHORSHIP_PARTIALLY_VERIFIED: 'Partially verified authorship',
+      AUTHORSHIP_UNVERIFIABLE: 'Authorship unverifiable',
+      AUTHORSHIP_AMBIGUOUS: 'Ambiguous authorship',
+      PLACEHOLDER_DOI_CONFIRMED: 'Placeholder DOI confirmed',
+      PUBLICATION_IDENTITY_UNVERIFIED: 'Publication identity unverified',
+      REAL_DOI: 'Verified DOI', DOI_NOT_AVAILABLE: 'DOI unavailable', DOI_NOT_VERIFIED: 'DOI not verified',
+      COMPLETE: 'Documentation COMPLETE', PARTIAL: 'Documentation PARTIAL',
+      HIGH: 'High', MEDIUM: 'Medium', LOW: 'Low',
+    };
+    function esc(s: any) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c] || c)); }
+    function badgeClass(code: string) {
+      if (/QUALIFIED/.test(code)) return 'qualified';
+      if (/(UNVERIFIED|UNSUPPORTED|UNVERIFIABLE|AMBIGUOUS|NOT_VERIFIED)/.test(code)) return 'unverified';
+      if (/(PARTIAL|WEAKLY|MEDIUM|NOT_AVAILABLE|PLACEHOLDER)/.test(code)) return 'partial';
+      if (code === 'LOW') return 'low';
+      return 'complete';
+    }
+    const STATUS_HINTS: Record<string,string> = {
+      VERIFIED_WITH_QUALIFICATIONS: 'Supported, but with stated qualifications; not presented as fully verified.',
+      PARTIALLY_SUPPORTED: 'Evidence is partial or weak; the claim is not fully verified.',
+      UNVERIFIABLE: 'Evidence could not be verified.',
+      UNSUPPORTED: 'The available sources did not support this finding; it is retained with its status.',
+      SUPPORTED: 'Qualitative support in the collected sources.',
+      SUPPORTED_WITH_QUALIFICATIONS: 'Qualitative support with stated limitations.',
+      WEAKLY_SUPPORTED: 'Limited qualitative support; no statistical strength is implied.',
+      AUTHORSHIP_VERIFIED: 'Author names matched an external bibliographic record; not proof of full-text authorship.',
+      AUTHORSHIP_PARTIALLY_VERIFIED: 'Only part of the author list could be matched; the list is incomplete or ambiguous.',
+      PLACEHOLDER_DOI_CONFIRMED: 'The record is confirmed but has no DOI; no identifier was invented.',
+      AUTHORSHIP_AMBIGUOUS: 'Author identity could not be resolved with confidence.',
+      AUTHORSHIP_UNVERIFIABLE: 'Author list could not be verified against an external record.',
+      PUBLICATION_IDENTITY_UNVERIFIED: 'The publication identity itself is not verified.',
+      REAL_DOI: 'A DOI is recorded for this source.',
+      DOI_NOT_AVAILABLE: 'No DOI exists for this record; any original placeholder is kept in the data and never displayed as an identifier.',
+      DOI_NOT_VERIFIED: 'A DOI was recorded but external verification did not confirm it.',
+      COMPLETE: 'Documentation is complete for this collection.',
+      PARTIAL: 'Documentation is partial; gaps remain visible on the record page.',
+    };
+    function badgeSpan(code: string) {
+      const hint = STATUS_HINTS[code] ? `<span class="sr-only"> — ${esc(STATUS_HINTS[code])}</span>` : '';
+      return `<span class="badge ${badgeClass(code)}">${esc(STATUS_LABELS[code] || code)} <span class="mono status-code">${esc(code)}</span>${hint}</span>`;
+    }
+    function badges(n: any) {
+      const out: string[] = [];
+      if (n.status) out.push(badgeSpan(n.status));
+      if (n.authorship) out.push(badgeSpan(n.authorship));
+      if (n.doi) out.push(badgeSpan(n.doi));
+      if (n.tier) out.push(`<span class="badge">Tier ${esc(n.tier)}</span>`);
+      return out.join(' ');
+    }
+
+    let nodes: Record<string, any> = {};
+    let edges: Record<string, any[]> = {};
+    let path: string[] = [];
+
+    function writeUrl(push: boolean) {
+      const url = new URL(location.href);
+      url.search = path.length ? '?path=' + path.map(encodeURIComponent).join('/') : '';
+      if (url.href === location.href) return;
+      if (push) history.pushState(null, '', url); else history.replaceState(null, '', url);
+    }
+    function readUrl() {
+      const raw = new URLSearchParams(location.search).get('path') || '';
+      const parts = raw.split('/').filter(Boolean);
+      path = [];
+      for (const id of parts) if (nodes[id] && !path.includes(id)) path.push(id);
+      if (parts.length !== path.length) notice.textContent = 'Some identifiers in the link were not recognised; the trail was trimmed to valid records.';
+      else notice.textContent = '';
+    }
+
+    function render() {
+      trailEl.replaceChildren();
+      currentEl.replaceChildren();
+      stepsEl.replaceChildren();
+      if (!path.length) {
+        currentEl.innerHTML = '<div class="empty"><strong>No record selected</strong><span>Choose a starting point above to begin following validated connections.</span></div>';
+        return;
+      }
+      const current = nodes[path[path.length - 1]];
+      if (!current) return;
+      trailEl.innerHTML = '<span class="small muted">Trail:</span> ' + path.map((id, i) =>
+        `<button type="button" class="trail-step" data-index="${i}" ${i === path.length - 1 ? 'aria-current="step"' : ''}>${esc(nodes[id]?.title || id)}</button>`
+      ).join('<span class="small muted"> → </span>');
+      trailEl.querySelectorAll<HTMLButtonElement>('.trail-step').forEach(b => b.addEventListener('click', () => {
+        path = path.slice(0, Number(b.dataset.index) + 1); writeUrl(true); render();
+      }));
+
+      currentEl.innerHTML = `<section class="panel current-card">
+        <div class="result-meta"><span class="badge primary">${esc(TYPE_LABELS[current.type] || current.type)}</span> <span class="mono small muted">${esc(current.id)}</span> ${badges(current)}</div>
+        <h2>${esc(current.title)}</h2>
+        ${current.sub ? `<p class="small muted">${esc(current.sub)}</p>` : ''}
+        <p><a class="button" href="${esc(basePath + current.href)}">Open canonical page →</a> <button type="button" class="button" id="back-step">← Back one step</button></p>
+      </section>`;
+      document.getElementById('back-step')?.addEventListener('click', () => {
+        path = path.slice(0, -1); writeUrl(true); render();
+      });
+
+      const available = (edges[current.id] || []).filter(e => !path.includes(e.id));
+      if (!available.length) {
+        stepsEl.innerHTML = '<div class="empty"><strong>No further validated connection</strong><span>This record has no additional relationship in the current collection. Use “Back one step”, choose another point in the trail, or restart.</span></div>';
+        return;
+      }
+      const groups = new Map<string, any[]>();
+      for (const e of available) { if (!groups.has(e.rel)) groups.set(e.rel, []); groups.get(e.rel)!.push(e); }
+      const STEP_ORDER = ['Subfields', 'Other subfields', 'Parent research field', 'Research topics',
+        'Faculty', 'Publications', 'Trend', 'Related fields', 'Methods', 'Technologies',
+        'Fields in this domain', 'Fields', 'Claims', 'Sources', 'Questions', 'Topics'];
+      const orderedGroups = Array.from(groups.entries()).sort((a, b) => {
+        const rank = (label: string) => {
+          const i = STEP_ORDER.findIndex(k => label.startsWith(k));
+          return i === -1 ? STEP_ORDER.length : i;
+        };
+        return rank(a[0]) - rank(b[0]) || a[0].localeCompare(b[0]);
+      });
+      stepsEl.innerHTML = orderedGroups.map(([rel, items]) =>
+        `<section class="step-group"><h3>${esc(rel)} <span class="mono small muted">${items.length}</span></h3><div class="step-options">` +
+        items.map(e => `<button type="button" class="step-option" data-id="${esc(e.id)}">
+          <span>${esc(nodes[e.id]?.title || e.id)}</span>
+          <span class="badge">${esc(TYPE_LABELS[nodes[e.id]?.type] || nodes[e.id]?.type || '')}</span>
+          ${e.note ? `<span class="small muted">${esc(e.note)}</span>` : ''}
+        </button>`).join('') + '</div></section>').join('');
+      stepsEl.querySelectorAll<HTMLButtonElement>('.step-option').forEach(b => b.addEventListener('click', () => {
+        const id = b.dataset.id!;
+        if (path.includes(id)) return;
+        path.push(id); writeUrl(true); render();
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        trailEl.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
+      }));
+    }
+
+    document.getElementById('start')?.addEventListener('click', () => {
+      const id = entry.value;
+      if (!nodes[id]) return;
+      path = [id]; notice.textContent = ''; writeUrl(true); render();
+    });
+    document.getElementById('restart')?.addEventListener('click', () => {
+      path = []; notice.textContent = ''; writeUrl(true); render();
+    });
+    window.addEventListener('popstate', () => { readUrl(); render(); });
+
+    fetch(basePath + 'discovery-index.json').then(r => r.json()).then((d: any) => {
+      nodes = d.nodes; edges = d.edges; readUrl(); writeUrl(false); render();
+    }).catch(() => {
+      stepsEl.innerHTML = '<div class="empty"><strong>Relationship index unavailable</strong><span>The local discovery index could not be loaded. Field browsing and Search remain available.</span></div>';
+    });
+  </script>
+</BaseLayout>

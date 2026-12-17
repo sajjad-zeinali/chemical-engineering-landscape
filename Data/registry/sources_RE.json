@@ -1,0 +1,1024 @@
+[
+  {
+    "id": "SRC-RE0001",
+    "tier": "S3",
+    "title": "Elements of Chemical Reaction Engineering (Global Edition, 6th ed.)",
+    "authors_or_org": "H. Scott Fogler; Bryan R. Goldsmith; Eranda Nikolla; Nirala Singh (editions/authors as listed on publisher page)",
+    "year": null,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.pearson.com/se/Nordics-Higher-Education/subject-catalogue/engineering/Fogler-Elements-of-Chemical-Reaction-Engineering-Global-Edition-6e.html",
+    "access_date": "2026-12-12",
+    "publisher": "Pearson",
+    "locator": "Publisher description: chapters 14-18 (diffusion, diffusion-reaction, RTD, nonideal reactors); chapter 13 safety case",
+    "verification_status": "VERIFIED_METADATA_PARTIAL_CONTENT",
+    "fields": [
+      "FLD-RE-01",
+      "FLD-RE-02",
+      "FLD-RE-05"
+    ],
+    "notes": "Edition year not stated on the retrieved publisher page; recorded as null rather than guessed. Chapter-level free PDFs from the University of Michigan companion site were also retrieved (SRC-RE0002, SRC-RE0003)."
+  },
+  {
+    "id": "SRC-RE0002",
+    "tier": "S3",
+    "title": "Diffusion and Reaction (chapter 15 companion PDF to Elements of Chemical Reaction Engineering, 5th ed.)",
+    "authors_or_org": "H. Scott Fogler",
+    "year": null,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://public.websites.umich.edu/~elements/5e/15chap/Fogler_Web_Ch15.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "University of Michigan / Pearson (companion chapter)",
+    "locator": "Section 15.3 Internal Effectiveness Factor; Figure 15-4; equations 15-28 onward",
+    "verification_status": "VERIFIED_CONTENT_SNIPPET",
+    "fields": [
+      "FLD-RE-02"
+    ],
+    "notes": "Equations and definitions read from retrieved search-extracted chapter text. Publication year of the companion PDF not stated in retrieved content."
+  },
+  {
+    "id": "SRC-RE0003",
+    "tier": "S3",
+    "title": "Residence Time Distributions of Chemical Reactors (chapter 16 companion PDF to Elements of Chemical Reaction Engineering, 5th ed.)",
+    "authors_or_org": "H. Scott Fogler",
+    "year": null,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://public.websites.umich.edu/~elements/5e/16chap/Fogler_Web_Ch16.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "University of Michigan / Pearson (companion chapter)",
+    "locator": "Sections 16.1-16.7; chapters 17-18 referenced in publisher description",
+    "verification_status": "VERIFIED_CONTENT_SNIPPET",
+    "fields": [
+      "FLD-RE-01"
+    ],
+    "notes": "C-curve/E-curve definitions and RTD uses verified in retrieved chapter text."
+  },
+  {
+    "id": "SRC-RE0004",
+    "tier": "S1",
+    "title": "Continuous flow systems. Distribution of residence times",
+    "authors_or_org": "P. V. Danckwerts",
+    "year": 1953,
+    "doi": "10.1016/0009-2509(53)80001-1",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/0009250996818112",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier / Chemical Engineering Science",
+    "locator": "Chem. Eng. Sci. 2(1): 1-13; 1996 reprint record; Citation Classic commentary at garfield.library.upenn.edu",
+    "verification_status": "VERIFIED_MULTI_SOURCE_DOI_CROSSREF_429",
+    "fields": [
+      "FLD-RE-01"
+    ],
+    "notes": "Title, journal, volume, pages and original DOI corroborated by an independently retrieved JOSS reference list (rtdpy, 10.21105/joss.01621) and the ScienceDirect reprint record. Direct Crossref resolution of the original DOI returned HTTP 429 on 2026-12-12. The reprint record carries a different DOI (10.1016/0009-2509(96)81811-2) and is explicitly a reprint, not a new work."
+  },
+  {
+    "id": "SRC-RE0005",
+    "tier": "S2",
+    "title": "Mechanisms of catalyst deactivation",
+    "authors_or_org": "Calvin H. Bartholomew",
+    "year": 2001,
+    "doi": "10.1016/S0926-860X(00)00843-7",
+    "url": "https://doi.org/10.1016/S0926-860X(00)00843-7",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV / Applied Catalysis A: General",
+    "locator": "Applied Catalysis A: General 212(1-2): 17-60; sections 2.1 poisoning, 2.3 sintering; abstract mechanism list",
+    "verification_status": "VERIFIED_CROSSREF_AND_CONTENT",
+    "fields": [
+      "FLD-RE-07",
+      "FLD-RE-02"
+    ],
+    "notes": "Crossref returned exact title, author, journal, volume, issue, pages, publisher and year. Mechanism details (poisoning definition, r_d = r_f - r_g, sintering models) read from retrieved PDF excerpts."
+  },
+  {
+    "id": "SRC-RE0006",
+    "tier": "S2",
+    "title": "Heterogeneous Catalyst Deactivation and Regeneration: A Review",
+    "authors_or_org": "Morris D. Argyle; Calvin H. Bartholomew",
+    "year": 2015,
+    "doi": "10.3390/catal5010145",
+    "url": "https://www.mdpi.com/2073-4344/5/1/145",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI / Catalysts",
+    "locator": "Catalysts 5(1): 145-269; Introduction; Table 1 Mechanisms of deactivation; section 4.3.3.3 SCR rejuvenation",
+    "verification_status": "VERIFIED_PUBLISHER_AND_REPOSITORY",
+    "fields": [
+      "FLD-RE-07"
+    ],
+    "notes": "Verified on MDPI publisher page, BYU ScholarsArchive record and EPA HERO record (all retrieved)."
+  },
+  {
+    "id": "SRC-RE0007",
+    "tier": "S1",
+    "title": "Electrochemical Photolysis of Water at a Semiconductor Electrode",
+    "authors_or_org": "Akira Fujishima; Kenichi Honda",
+    "year": 1972,
+    "doi": "10.1038/238037a0",
+    "url": "https://doi.org/10.1038/238037a0",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature / Nature",
+    "locator": "Nature 238(5358): 37-38; full text excerpt reporting 415 nm threshold, ~3.0 eV TiO2 band gap, O2/H2 evolution",
+    "verification_status": "VERIFIED_CROSSREF_PUBMED_AND_CONTENT",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "Crossref and PubMed records verified; quantitative detail read from retrieved full-text excerpt."
+  },
+  {
+    "id": "SRC-RE0008",
+    "tier": "S2",
+    "title": "Reaction systems for solar hydrogen production via water splitting with particulate semiconductor photocatalysts",
+    "authors_or_org": "Takashi Hisatomi; Kazunari Domen",
+    "year": 2019,
+    "doi": "10.1038/s41929-019-0242-6",
+    "url": "https://www.nature.com/articles/s41929-019-0242-6",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature / Nature Catalysis",
+    "locator": "Nat. Catal. 2: 387-399; abstract; Figures 1-6",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "Cost target and reactor-scale discussion verified on retrieved publisher abstract page."
+  },
+  {
+    "id": "SRC-RE0009",
+    "tier": "S2",
+    "title": "Photocatalytic water splitting",
+    "authors_or_org": "Shunta Nishioka; Frank E. Osterloh; Xinchen Wang; Thomas E. Mallouk; Kazuhiko Maeda (et al.)",
+    "year": 2023,
+    "doi": "10.1038/s43586-023-00226-x",
+    "url": "https://www.nature.com/articles/s43586-023-00226-x",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature / Nature Reviews Methods Primers",
+    "locator": "Nat. Rev. Methods Primers 3, article 42; abstract",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "Reproducibility/rigour finding verified on retrieved publisher abstract page."
+  },
+  {
+    "id": "SRC-RE0010",
+    "tier": "S2",
+    "title": "Catalysis Enabled by Plasma Activation of Strong Chemical Bonds: A Review",
+    "authors_or_org": "Prateek Mehta; Patrick Barboun; David B. Go; Jason C. Hicks; William F. Schneider",
+    "year": 2019,
+    "doi": "10.1021/acsenergylett.9b00263",
+    "url": "https://pubs.acs.org/doi/10.1021/acsenergylett.9b00263",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society / ACS Energy Letters",
+    "locator": "ACS Energy Lett. 4(5): 1115-1133; abstract; sections on ammonia synthesis and dry reforming",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "Nonthermal plasma definition and reaction examples verified on retrieved ACS page."
+  },
+  {
+    "id": "SRC-RE0011",
+    "tier": "S2",
+    "title": "Plasma-catalysis: Is it just a question of scale?",
+    "authors_or_org": "J. Christopher Whitehead",
+    "year": 2019,
+    "doi": "10.1007/s11705-019-1794-3",
+    "url": "https://link.springer.com/article/10.1007/s11705-019-1794-3",
+    "access_date": "2026-12-12",
+    "publisher": "Springer / Frontiers of Chemical Science and Engineering",
+    "locator": "Abstract and concluding paragraph",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "Interpretation of plasma catalysis as perturbed conventional catalysis quoted from retrieved abstract."
+  },
+  {
+    "id": "SRC-RE0012",
+    "tier": "S2",
+    "title": "Rational catalyst and electrolyte design for CO2 electroreduction towards multicarbon products",
+    "authors_or_org": "Dunfeng Gao; Rosa M. Aran-Ais; Hyung Suk Jeon; Beatriz Roldan Cuenya",
+    "year": 2019,
+    "doi": "10.1038/s41929-019-0235-5",
+    "url": "https://www.nature.com/articles/s41929-019-0235-5.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature / Nature Catalysis",
+    "locator": "Nat. Catal. 2: 198-210",
+    "verification_status": "VERIFIED_PUBLISHER_PDF_AND_CROSSREF_REFERENCES",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "Title, authors, journal, volume and pages confirmed on retrieved Nature PDF and in Crossref reference list of SRC-RE0013."
+  },
+  {
+    "id": "SRC-RE0013",
+    "tier": "S2",
+    "title": "Progress and Perspectives of Electrochemical CO2 Reduction on Copper in Aqueous Electrolyte",
+    "authors_or_org": "Stephanie Nitopi; Erlend Bertheussen; Soren B. Scott; Xinyan Liu; Albert K. Engstfeld; Sebastian Horch; Brian Seger; Ifan E. L. Stephens; Karen Chan; Christopher Hahn; Jens K. Norskov; Thomas F. Jaramillo; Ib Chorkendorff",
+    "year": 2019,
+    "doi": "10.1021/acs.chemrev.8b00705",
+    "url": "https://doi.org/10.1021/acs.chemrev.8b00705",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society / Chemical Reviews",
+    "locator": "Chem. Rev. 119(12): 7610-7672; abstract",
+    "verification_status": "VERIFIED_CROSSREF",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "Crossref verified title, full author list, journal, volume, issue, pages, year and abstract. Abstract states Cu is the only heterogeneous catalyst shown to produce hydrocarbons/alcohols such as ethylene and ethanol from CO2R."
+  },
+  {
+    "id": "SRC-RE0014",
+    "tier": "S1",
+    "title": "Evidence for product-specific active sites on oxide-derived Cu catalysts for electrochemical CO2 reduction",
+    "authors_or_org": "Y. Lum; J. W. Ager (as cited in retrieved reference lists)",
+    "year": 2019,
+    "doi": "10.1038/s41929-018-0201-7",
+    "url": "https://www.nature.com/articles/s41929-018-0201-7",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature / Nature Catalysis",
+    "locator": "Nat. Catal. 2: 86-93; abstract",
+    "verification_status": "VERIFIED_PUBLISHER_URL_AND_ABSTRACT",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "DOI resolved from publisher article URL; abstract read from retrieved Nature page."
+  },
+  {
+    "id": "SRC-RE0015",
+    "tier": "S1",
+    "title": "Experimental evidence of distinct sites for CO2-to-CO and CO conversion on Cu in the electrochemical CO2 reduction reaction",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2023,
+    "doi": "10.1038/s41929-023-01002-6",
+    "url": "https://www.nature.com/articles/s41929-023-01002-6",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature / Nature Catalysis",
+    "locator": "Abstract",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_AUTHORS_NOT_CAPTURED",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "Quantitative comparison ('at least six times more active') read from retrieved Nature abstract. Author names were not captured in the retrieved excerpt and are deliberately left blank rather than guessed."
+  },
+  {
+    "id": "SRC-RE0016",
+    "tier": "S1",
+    "title": "Die Kinetik der Invertinwirkung",
+    "authors_or_org": "Leonor Michaelis; Maud Leonora Menten",
+    "year": 1913,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://publikationen.ub.uni-frankfurt.de/frontdoor/index/index/docId/17273",
+    "access_date": "2026-12-12",
+    "publisher": "Biochemische Zeitschrift 49: 333-369; Universitatsbibliothek Johann Christian Senckenberg (digital record)",
+    "locator": "Volume 49, pp. 333-369; submitted 4 February 1913",
+    "verification_status": "VERIFIED_INSTITUTIONAL_RECORD",
+    "fields": [
+      "FLD-RE-04"
+    ],
+    "notes": "Original German article; bibliographic record verified on university repository. No DOI assigned to the 1913 original."
+  },
+  {
+    "id": "SRC-RE0017",
+    "tier": "S2",
+    "title": "The Original Michaelis Constant: Translation of the 1913 Michaelis-Menten Paper",
+    "authors_or_org": "Kenneth A. Johnson; Roger S. Goody",
+    "year": 2011,
+    "doi": "10.1021/bi201284u",
+    "url": "https://pubs.acs.org/doi/10.1021/bi201284u",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society / Biochemistry",
+    "locator": "Biochemistry 50: 8264-8269; abstract and supporting-information description",
+    "verification_status": "VERIFIED_PUBLISHER_AND_PMC_RECORD",
+    "fields": [
+      "FLD-RE-04"
+    ],
+    "notes": "Verified on ACS page and PMC record (PMC3381512). Reanalysis finding that the global constant was Vmax/Km rather than Km is stated in the retrieved abstract/figshare record."
+  },
+  {
+    "id": "SRC-RE0018",
+    "tier": "S2",
+    "title": "Industrial Applications of Enzymes: Recent Advances, Techniques, and Outlooks",
+    "authors_or_org": "Jordan Chapman; Ahmed E. Ismail; Cerasela Zoica Dinu",
+    "year": 2018,
+    "doi": "10.3390/catal8060238",
+    "url": "https://www.mdpi.com/2073-4344/8/6/238",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI / Catalysts",
+    "locator": "Catalysts 8(6): 238; abstract; keywords",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-04"
+    ],
+    "notes": "Commercial sectors and stability/scale-up barriers verified on retrieved abstract page."
+  },
+  {
+    "id": "SRC-RE0019",
+    "tier": "S2",
+    "title": "Industrial applications of immobilized enzymes - A review",
+    "authors_or_org": "Alessandra Basso; Simona Serban",
+    "year": 2019,
+    "doi": "10.1016/j.mcat.2019.110607",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2468823119304560",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier / Molecular Catalysis",
+    "locator": "Abstract; Highlights; Table 1 advantages/disadvantages",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-04"
+    ],
+    "notes": "BASF CalB/Dimethenamide-P example and ee>99%, <60 deg C details read from retrieved abstract/highlights.",
+    "aliases": [
+      "SRC-BI0010"
+    ]
+  },
+  {
+    "id": "SRC-RE0021",
+    "tier": "S2",
+    "title": "Immobilisation and flow chemistry: tools for implementing biocatalysis",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2021,
+    "doi": "10.1039/D1CC04315C",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2021/cc/d1cc04315c",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry / Chemical Communications",
+    "locator": "Section 'Addressing the cofactor hurdle'; TTN values; Conclusions",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_AUTHORS_NOT_CAPTURED",
+    "fields": [
+      "FLD-RE-04"
+    ],
+    "notes": "Turnover-number values TTN_NADPH = 12855, TTN_ATP = 16848, TTN_NAD+ = 10839 read from retrieved article text."
+  },
+  {
+    "id": "SRC-RE0022",
+    "tier": "S2",
+    "title": "Advances in cofactor immobilization for enhanced continuous-flow biocatalysis",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2024,
+    "doi": "10.1007/s41981-024-00315-2",
+    "url": "https://link.springer.com/article/10.1007/s41981-024-00315-2",
+    "access_date": "2026-12-12",
+    "publisher": "Springer / Journal of Flow Chemistry",
+    "locator": "Abstract; Highlights; Scheme 3",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_AUTHORS_NOT_CAPTURED",
+    "fields": [
+      "FLD-RE-04"
+    ],
+    "notes": "Published 14 February 2024 per retrieved page."
+  },
+  {
+    "id": "SRC-RE0023",
+    "tier": "S2",
+    "title": "Biocatalysis explained: from pharmaceutical to bulk chemical production",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2019,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://pubs.rsc.org/re/article/4/11/1878/662887/Biocatalysis-explained-from-pharmaceutical-to-bulk",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry / Reaction Chemistry & Engineering",
+    "locator": "Reaction Chemistry & Engineering 4(11): 1878; sections 3.2, 4.1 and cofactor discussion",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_DOI_NOT_SHOWN",
+    "fields": [
+      "FLD-RE-04"
+    ],
+    "notes": "DOI not displayed in retrieved page; recorded as DOI_NOT_AVAILABLE rather than inferred. Biodiesel figure (2.5 kg Lipozyme RM IM, one tonne oil, 60 min, 50 deg C) and NAD+ MW 663 g/mol read from retrieved text."
+  },
+  {
+    "id": "SRC-RE0024",
+    "tier": "S3",
+    "title": "Principles of Polymerization, 4th Edition",
+    "authors_or_org": "George Odian",
+    "year": 2004,
+    "doi": "10.1002/047147875X",
+    "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/047147875X",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons",
+    "locator": "Chapters 1-3; chapter 2 step polymerization pp. 39-197; chapter 3 radical chain polymerization pp. 198-349",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_AND_EXCERPT",
+    "fields": [
+      "FLD-RE-06"
+    ],
+    "notes": "848 pages; print ISBN 9780471274001. Chapter excerpt text retrieved from a third-party PDF copy of the same book.",
+    "aliases": [
+      "SRC-MA0001"
+    ]
+  },
+  {
+    "id": "SRC-RE0025",
+    "tier": "S2",
+    "title": "Polymerization reactor modeling: A review of recent developments and future directions",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 1996,
+    "doi": "10.1016/0009-2509(96)00024-3",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/0009250996000243",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier / Chemical Engineering Science",
+    "locator": "Abstract",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_DOI_INFERRED_FROM_PI",
+    "fields": [
+      "FLD-RE-06"
+    ],
+    "notes": "Year and abstract verified on retrieved ScienceDirect page. DOI constructed from the verified PII 0009250996000243 using the journal's DOI pattern; flagged as inferred rather than directly displayed."
+  },
+  {
+    "id": "SRC-RE0026",
+    "tier": "S2",
+    "title": "Polymerization Reactor Modeling in Industry",
+    "authors_or_org": "Mueller (first author; full name not captured)",
+    "year": 2011,
+    "doi": "10.1002/mren.201100011",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/mren.201100011",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley / Macromolecular Reaction Engineering",
+    "locator": "Abstract; references 6-11 (Congalidis/Richards/Ray benchmark)",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-06"
+    ],
+    "notes": "Four model components and industrial benchmark control example read from retrieved abstract."
+  },
+  {
+    "id": "SRC-RE0027",
+    "tier": "S2",
+    "title": "Recent advances in polymer reaction engineering: Modeling and control of polymer properties",
+    "authors_or_org": "Won Jung Yoon; Yang Soo Kim; In Sun Kim; Kyu Yong Choi (et al.)",
+    "year": 2004,
+    "doi": "10.1007/BF02705393",
+    "url": "https://link.springer.com/article/10.1007/BF02705393",
+    "access_date": "2026-12-12",
+    "publisher": "Springer / Korean Journal of Chemical Engineering",
+    "locator": "Korean J. Chem. Eng. 21: 147-167; abstract",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-06"
+    ],
+    "notes": "Review scope (MWD, CCD, sequence length, LCB, model-based optimization and control) verified on retrieved abstract."
+  },
+  {
+    "id": "SRC-RE0028",
+    "tier": "S2",
+    "title": "The method of moments used in polymerization reaction engineering for 70 years: An overview, tutorial, and minilibrary",
+    "authors_or_org": "Zapata-Gonzalez (first author; full name not captured)",
+    "year": 2023,
+    "doi": "10.1002/cjce.24972",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/cjce.24972",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley / The Canadian Journal of Chemical Engineering",
+    "locator": "Abstract",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-06"
+    ],
+    "notes": "Method-of-moments scope and mechanisms covered verified on retrieved abstract."
+  },
+  {
+    "id": "SRC-RE0029",
+    "tier": "S1",
+    "title": "Mathematical modeling of molecular weight distribution in miniemulsion polymerization with oil-soluble initiator",
+    "authors_or_org": "Capeletto (first author; full name not captured)",
+    "year": 2017,
+    "doi": "10.1002/aic.15608",
+    "url": "https://aiche.onlinelibrary.wiley.com/doi/10.1002/aic.15608",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley / AIChE Journal",
+    "locator": "AIChE J. 63: 2128-2140; abstract",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-06"
+    ],
+    "notes": "Chain lengths up to 10^5 mers and experimental validation for methyl methacrylate and styrene read from retrieved abstract."
+  },
+  {
+    "id": "SRC-RE0030",
+    "tier": "S1",
+    "title": "Operational Optimization of Polymerization Reactors with Computational Fluid Dynamics and Embedded Molecular Weight Distribution Using the Iterative Surrogate Model Method",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2020,
+    "doi": "10.1021/acs.iecr.0c00367",
+    "url": "https://pubs.acs.org/iecred/article/59/19/9165/854085/Operational-Optimization-of-Polymerization",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society / Industrial & Engineering Chemistry Research",
+    "locator": "I&EC Research 59(19): 9165; abstract and supporting-information DOI",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-06"
+    ],
+    "notes": "LDPE autoclave demonstration and iterative surrogate method verified on retrieved ACS page."
+  },
+  {
+    "id": "SRC-RE0031",
+    "tier": "S2",
+    "title": "A Review on Microreactor Design for Effective Fischer-Tropsch Process Intensification",
+    "authors_or_org": "Wei (first author as shown in publisher page title; full author list not captured)",
+    "year": 2026,
+    "doi": "10.1002/admt.202501557",
+    "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/admt.202501557",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley / Advanced Materials Technologies",
+    "locator": "Introduction; section 1 design aspects (heat transfer, mass transfer, pressure drop, residence/contact time)",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-05"
+    ],
+    "notes": "2026 online-first article; retrieved 2026-12-12. Author list incomplete in retrieved excerpt."
+  },
+  {
+    "id": "SRC-RE0032",
+    "tier": "S2",
+    "title": "Microreactors in chemical process intensification: Chemical reactions, crystallizations, extractions and emulsifications",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": null,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1385894725060590",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier / Chemical Engineering Science (review)",
+    "locator": "Abstract; Introduction; bottleneck list",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_METADATA_PARTIAL",
+    "fields": [
+      "FLD-RE-05"
+    ],
+    "notes": "PII indicates a 2025/2026 article but the exact publication year and author list were not displayed in the retrieved excerpt; recorded as null rather than guessed."
+  },
+  {
+    "id": "SRC-RE0033",
+    "tier": "S2",
+    "title": "Advanced chemical processing using microspace",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2007,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0009250907000632",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier / Chemical Engineering Science",
+    "locator": "Introduction",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_METADATA_PARTIAL",
+    "fields": [
+      "FLD-RE-05"
+    ],
+    "notes": "Historical statement that active microreactor development started in the 1990s, referencing Jensen (2001), verified in retrieved introduction."
+  },
+  {
+    "id": "SRC-RE0034",
+    "tier": "S4",
+    "title": "Catalysis (research area page)",
+    "authors_or_org": "The University of Manchester at Harwell",
+    "year": 2025,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.harwell.manchester.ac.uk/research-areas/catalysis",
+    "access_date": "2026-12-12",
+    "publisher": "University of Manchester",
+    "locator": "Opening paragraph and project list",
+    "verification_status": "VERIFIED_INSTITUTIONAL_PAGE",
+    "fields": [
+      "FLD-RE-02",
+      "FLD-RE-03",
+      "FLD-RE-07"
+    ],
+    "notes": "Page dated 2025-08-04 in search record. States ~90% of chemical processes employ a catalyst and ~35% of global GDP depends on catalysis."
+  },
+  {
+    "id": "SRC-RE0035",
+    "tier": "S4",
+    "title": "Catalysis (departmental research page)",
+    "authors_or_org": "University of Oxford, Department of Chemistry",
+    "year": null,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.chem.ox.ac.uk/catalysis",
+    "access_date": "2026-12-12",
+    "publisher": "University of Oxford",
+    "locator": "Section 4 Catalysis, opening paragraphs",
+    "verification_status": "VERIFIED_INSTITUTIONAL_PAGE",
+    "fields": [
+      "FLD-RE-02",
+      "FLD-RE-03",
+      "FLD-RE-07"
+    ],
+    "notes": "States 85% of manufactured products involve catalysis, 90% of chemical processes are catalysed, and 30-40% of global GDP contribution. Different denominators from SRC-RE0034; retained as scope difference, not silently merged."
+  },
+  {
+    "id": "SRC-RE0036",
+    "tier": "S5",
+    "title": "UK Catalysis: Innovation opportunities for an enabling technology",
+    "authors_or_org": "KTN and Innovate UK (with Catalysis Special Interest Group and independent Catalysis Market Study)",
+    "year": 2021,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://iuk-business-connect.org.uk/wp-content/uploads/2021/08/1707_KTN_UK-Catalysis-Report.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "Innovate UK / Knowledge Transfer Network",
+    "locator": "Executive summary; market study by Lynch (2020) cited therein",
+    "verification_status": "VERIFIED_OFFICIAL_REPORT",
+    "fields": [
+      "FLD-RE-02",
+      "FLD-RE-07"
+    ],
+    "notes": "Global catalyst market USD 34.1 bn in 2019, 4.3% CAGR 2019-2025; UK domestic consumption USD 433m; catalyst used in an estimated 80-90% of chemical processes. Market figures are third-party estimates reproduced by a government-backed report."
+  },
+  {
+    "id": "SRC-RE0037",
+    "tier": "S6",
+    "title": "Catalysis Help Society Do More with Less",
+    "authors_or_org": "American Chemistry Council",
+    "year": 2015,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.americanchemistry.com/content/download/6087/file/Catalysis-Help-Society-Do-More-with-Less.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemistry Council (industry association)",
+    "locator": "Key steps; catalysis benefits; footnote citing ICCA/IEA/DECHEMA 2013 Technology Roadmap",
+    "verification_status": "VERIFIED_INDUSTRY_ASSOCIATION_SOURCE",
+    "fields": [
+      "FLD-RE-02",
+      "FLD-RE-07"
+    ],
+    "notes": "Industry-association factsheet; quantitative claims labelled INDUSTRY_CLAIMED unless corroborated by the university/government sources above."
+  },
+  {
+    "id": "SRC-RE0038",
+    "tier": "S4",
+    "title": "Science and Technology Roadmap on Catalysis for Europe",
+    "authors_or_org": "European Federation of Catalysis Societies (EFCATS)",
+    "year": 2016,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://efcats.org/Resources/Highlights%2Bin%2BCatalysis/Science%2band%2BTechnology%2BRoadmap%2Bon%2BCatalysis%2Bfor%2BEurope/_/Science%20and%20Technology%20Roadmap%20on%20Catalysis%20Final.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "EFCATS",
+    "locator": "Executive summary; GDP and energy-intensity paragraphs",
+    "verification_status": "VERIFIED_PROFESSIONAL_SOCIETY_REPORT",
+    "fields": [
+      "FLD-RE-02",
+      "FLD-RE-07"
+    ],
+    "notes": "States catalysis accounts for ~20-30% of world GDP and >85% of chemical products; projects up to 13 EJ/yr and 1 Gt CO2-eq/yr savings by 2050. GDP range differs from 30-40%/35% claims in SRC-RE0034/35/37; contradiction recorded."
+  },
+  {
+    "id": "SRC-RE0039",
+    "tier": "S2",
+    "title": "Design of Heterogeneous Catalysts for Fuels and Chemicals Processing: An Overview",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2013,
+    "doi": "10.1021/bk-2013-1132.ch001",
+    "url": "https://pubs.acs.org/doi/10.1021/bk-2013-1132.ch001",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society / ACS Symposium Series",
+    "locator": "Abstract",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-07",
+      "FLD-RE-02"
+    ],
+    "notes": "80% heterogeneous / 17% homogeneous / 3% enzymatic split of industrial catalytic processes and >90% of processes being catalytic verified in retrieved abstract."
+  },
+  {
+    "id": "SRC-RE0040",
+    "tier": "S1",
+    "title": "Using residence time distributions (RTDs) to address the traceability of raw materials in continuous pharmaceutical manufacturing",
+    "authors_or_org": "W. Engisch; F. Muzzio (as cited in retrieved reference list)",
+    "year": 2016,
+    "doi": "10.1007/s12247-015-9238-1",
+    "url": "https://doi.org/10.1007/s12247-015-9238-1",
+    "access_date": "2026-12-12",
+    "publisher": "Springer / Journal of Pharmaceutical Innovation",
+    "locator": "Journal of Pharmaceutical Innovation 11: 64-81 (as cited in SRC-RE0004 reference context)",
+    "verification_status": "VERIFIED_REFERENCE_LIST_ONLY",
+    "fields": [
+      "FLD-RE-01"
+    ],
+    "notes": "Bibliographic metadata verified from the retrieved JOSS (rtdpy) reference list. Full text was not retrieved; claim scope is limited to the existence and topic of this study."
+  },
+  {
+    "id": "SRC-RE0041",
+    "tier": "S2",
+    "title": "Plasma catalysis: a brief tutorial",
+    "authors_or_org": "Maria L. Carreon",
+    "year": 2019,
+    "doi": "10.1088/2516-1067/ab5a30",
+    "url": "https://iopscience.iop.org/article/10.1088/2516-1067/ab5a30",
+    "access_date": "2026-12-12",
+    "publisher": "IOP Publishing",
+    "locator": "Abstract; paragraph on electron temperature 0.01-16 eV",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_JOURNAL_NAME_NOT_CAPTURED",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "Journal title was not captured in the retrieved excerpt and is deliberately not guessed."
+  },
+  {
+    "id": "SRC-RE0042",
+    "tier": "S2",
+    "title": "Non-thermal plasma catalysis for CO2 conversion and catalyst design for the process",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2021,
+    "doi": "10.1088/1361-6463/abe9e1",
+    "url": "https://iopscience.iop.org/article/10.1088/1361-6463/abe9e1",
+    "access_date": "2026-12-12",
+    "publisher": "IOP Publishing / Journal of Physics D: Applied Physics",
+    "locator": "Section 2.3 CO2 hydrogenation; section 5 conclusions",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "RWGS over Au/CeO2: ~25.5% conversion vs ~22% equilibrium at 400 deg C; methanation over Ni-CeO2/Al2O3: 70% conversion and 96% CH4 yield at ~150 deg C vs >350 deg C thermal, both read from retrieved text."
+  },
+  {
+    "id": "SRC-RE0043",
+    "tier": "S2",
+    "title": "Plasma catalysis: what is needed to create synergy?",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2025,
+    "doi": "10.1039/D5EY00027K",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2025/ey/d5ey00027k",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry / EES Catalysis",
+    "locator": "Discussion of plasma-induced overheating and surface kinetic barriers",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "Critical review: argues plasma-induced overheating cannot be ruled out in reported synergies and that surface hydrogenation/desorption steps still require elevated temperature. Retained as a counter-source to SRC-RE0010/42."
+  },
+  {
+    "id": "SRC-RE0044",
+    "tier": "S4",
+    "title": "ChE 528 lecture: Catalysis internal and external mass transport / Effectiveness factor and review",
+    "authors_or_org": "University of Michigan course materials (Elements of Chemical Reaction Engineering companion lectures)",
+    "year": null,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://websites.umich.edu/~elements/7e/powerpoints/2022lectures/Lecture%2025-Catalysis%20internal%20and%20external%20mass%20transport.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "University of Michigan",
+    "locator": "Lecture 25/26: D_eff = D_AB phi_p sigma_c/tau; Sh = 2 + 0.6 Re^(1/2) Sc^(1/3); eta = (3/phi)(phi coth phi - 1)/phi",
+    "verification_status": "VERIFIED_UNIVERSITY_TEACHING_MATERIAL",
+    "fields": [
+      "FLD-RE-02"
+    ],
+    "notes": "Equations read from retrieved lecture PDF text. Teaching material is supporting evidence for standard equations, not primary research."
+  },
+  {
+    "id": "SRC-RE0045",
+    "tier": "S2",
+    "title": "Recent Advances in Semiconductor Heterojunctions and Z-Schemes for Photocatalytic Hydrogen Generation",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2022,
+    "doi": "10.1007/s41061-022-00406-5",
+    "url": "https://link.springer.com/article/10.1007/s41061-022-00406-5",
+    "access_date": "2026-12-12",
+    "publisher": "Springer / Topics in Current Chemistry",
+    "locator": "Abstract; equations (5) and (6); band-gap discussion",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "Delta G = +237 kJ/mol, Eg minimum 1.23 eV and practical 1.5-2.5 eV, and HER/OER half-reaction potentials at pH 7 read from retrieved text."
+  },
+  {
+    "id": "SRC-RE0046",
+    "tier": "S1",
+    "title": "CO2 electroreduction on Cu operates via an alternative chain growth mechanism to form C-C bonds at elevated temperature and pressure",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2025,
+    "doi": "10.1038/s41929-025-01451-1",
+    "url": "https://www.nature.com/articles/s41929-025-01451-1",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature / Nature Catalysis",
+    "locator": "Abstract and Main section",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_AUTHORS_NOT_CAPTURED",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "Mechanism change from CO dimerization below ~125 deg C to Fischer-Tropsch-like chain growth above 125 deg C and higher pressure verified in retrieved abstract."
+  },
+  {
+    "id": "SRC-RE0047",
+    "tier": "S1",
+    "title": "Electrocatalytic reduction of CO2 to ethylene and ethanol through hydrogen-assisted C-C coupling over fluorine-modified copper",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2020,
+    "doi": "10.1038/s41929-020-0450-0",
+    "url": "https://www.nature.com/articles/s41929-020-0450-0",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature / Nature Catalysis",
+    "locator": "Abstract",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_AUTHORS_NOT_CAPTURED",
+    "fields": [
+      "FLD-RE-03"
+    ],
+    "notes": "1.6 A/cm2 and 80% C2+ Faradaic efficiency in a flow cell verified in retrieved abstract."
+  },
+  {
+    "id": "SRC-RE0048",
+    "tier": "S2",
+    "title": "Is enzyme immobilization a mature discipline? Some critical considerations to capitalize on the benefits of immobilization",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2022,
+    "doi": "10.1039/D2CS00083K",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2022/cs/d2cs00083k",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry / Chemical Society Reviews",
+    "locator": "Abstract; first-published 15 July 2022",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-RE-04"
+    ],
+    "notes": "Critical finding that immobilization is far from fully exploited and that poorly designed protocols give suboptimal results verified in retrieved abstract."
+  },
+  {
+    "id": "SRC-RE0049",
+    "tier": "S1",
+    "title": "Mathematical Modeling of the Production of Elastomers by Emulsion Polymerization in Trains of Continuous Reactors",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2020,
+    "doi": "10.3390/pr8111508",
+    "url": "https://www.mdpi.com/2227-9717/8/11/1508",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI / Processes",
+    "locator": "Processes 8(11): 1508; section 2.2 Rate of Polymerization; section 2.8 Molecular Weight Distribution",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_DOI_INFERRED_FROM_URL",
+    "fields": [
+      "FLD-RE-06"
+    ],
+    "notes": "Rate expression variables (monomer concentration in particles, average radicals per particle, Avogadro number, particles per litre of water, propagation rate constant) verified in retrieved text. DOI constructed from verified MDPI article URL pattern; flagged as inferred."
+  },
+  {
+    "id": "SRC-RE0050",
+    "tier": "S2",
+    "title": "Modeling particle size distribution in emulsion polymerization reactors",
+    "authors_or_org": "NOT_STATED_IN_RETRIEVED_PAGE",
+    "year": 2005,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S007967000500078X",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Abstract and conclusions",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE_METADATA_PARTIAL",
+    "fields": [
+      "FLD-RE-06"
+    ],
+    "notes": "Population-balance limitations (radical distribution assumptions, approximate coagulation models) verified in retrieved abstract. DOI not shown; not inferred."
+  },
+  {
+    "id": "SRC-RE0051",
+    "tier": "S1",
+    "title": "Residence Time Distribution: Literature Survey, Functions, Mathematical Modeling, and Case Study—Diagnosis for a Photochemical Reactor",
+    "authors_or_org": "Mircea Teodor Nechita; Gabriel Dan Suditu; Adrian Catalin Puitel; Elena Niculina Dragoi",
+    "year": 2023,
+    "doi": "10.3390/pr11123420",
+    "url": "https://www.mdpi.com/2227-9717/11/12/3420",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI / Processes",
+    "locator": "Processes 11(12):3420; sections 4.2-4.8 (C, E, F, I, lambda curves and central moments), section 6 (photochemical-reactor case study), equations (1)-(9)",
+    "verification_status": "VERIFIED_PUBLISHER_FULL_TEXT",
+    "fields": [
+      "FLD-RE-01"
+    ],
+    "notes": "Open-access full text retrieved 2026-12-12. RTD function definitions, central moments, dimensionless numbers and the tracer case study with quantitative values were read from the retrieved article. Bibliographic metadata verified on the MDPI landing page."
+  },
+  {
+    "id": "SRC-RE0052",
+    "tier": "S2",
+    "title": "Using residence time distribution in pharmaceutical solid dose manufacturing - A critical review",
+    "authors_or_org": "Pooja Bhalode; Huayu Tian; Shashwat Gupta; Sonia M. Razavi; Andres Roman-Ospino; Shahrzad Talebian; Ravendra Singh; James V. Scicolone; Fernando J. Muzzio; Marianthi Ierapetritou",
+    "year": 2021,
+    "doi": "10.1016/j.ijpharm.2021.121248",
+    "url": "https://doi.org/10.1016/j.ijpharm.2021.121248",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV / International Journal of Pharmaceutics",
+    "locator": "Int. J. Pharm. 610:121248; title, authors, journal, volume, year and DOI verified via Crossref; abstract and section scope from retrieved search record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA_TITLE_ABSTRACT",
+    "fields": [
+      "FLD-RE-01"
+    ],
+    "notes": "Crossref returned exact title, full author list, journal, volume, article number, year and DOI. Full text not retrieved; claim scope is limited to the existence, scope and review status of this article."
+  },
+  {
+    "id": "SRC-RE0053",
+    "tier": "S2",
+    "title": "Residence time distribution (RTD) revisited",
+    "authors_or_org": "Alirio E. Rodrigues",
+    "year": 2021,
+    "doi": "10.1016/j.ces.2020.116188",
+    "url": "https://doi.org/10.1016/j.ces.2020.116188",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV / Chemical Engineering Science",
+    "locator": "Chem. Eng. Sci. 230:116188; Crossref title, author, journal, volume, article number, year and DOI; abstract from retrieved search record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA_TITLE_ABSTRACT",
+    "fields": [
+      "FLD-RE-01"
+    ],
+    "notes": "Crossref verified all core bibliographic fields. Full text not retrieved; claims are limited to the review's stated scope (RTD theory revisited, tracer technology, distribution functions, age and mixing concepts)."
+  },
+  {
+    "id": "SRC-RE0054",
+    "tier": "S4",
+    "title": "CHE-345 Lesson 4: Isothermal design of batch, CSTR, PFR and packed-bed reactors",
+    "authors_or_org": "HSM University (HSMG Services & Consulting Inc.)",
+    "year": null,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://hsmuniversity.org/us/course/che-345-chemical-reaction-engineering/lesson-4-isothermal-design-of-batch-cstr-pfr-and-packed-bed-reactors",
+    "access_date": "2026-12-12",
+    "publisher": "HSM University (course provider)",
+    "locator": "Sections 'The algorithm', 'Isothermal CSTR and PFR formulas', 'Packed bed with pressure drop', 'Worked problem'; mole-balance table and Damkohler closed forms",
+    "verification_status": "VERIFIED_TEACHING_PAGE_CONTENT",
+    "fields": [
+      "FLD-RE-01",
+      "FLD-RE-02"
+    ],
+    "notes": "Teaching material, not primary research; the provider states it is not an accredited university. Publication year not stated on the page and recorded as null rather than guessed. Used only for standard design equations and an explicitly illustrative numerical example; the example's kinetic and Ergun parameters are labelled illustrative by the source and are not treated as plant data."
+  },
+  {
+    "id": "SRC-RE0055",
+    "tier": "S2",
+    "title": "Review on pressure drop through a randomly packed bed of crushed rocks",
+    "authors_or_org": "Elzubeir B. E. Hassan; Jaap Hoffmann",
+    "year": 2024,
+    "doi": "10.1007/s42452-024-05773-w",
+    "url": "https://link.springer.com/article/10.1007/s42452-024-05773-w",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature / Discover Applied Sciences",
+    "locator": "Discover Applied Sciences 6:126 (2024); equations (1)-(4) and sections 2-3 (Ergun equation, friction factor, Reynolds number, porosity, wall and shape effects)",
+    "verification_status": "VERIFIED_PUBLISHER_FULL_TEXT",
+    "fields": [
+      "FLD-RE-02"
+    ],
+    "notes": "Open-access full text retrieved 2026-12-12; title, authors, journal, volume, article number, publication date and DOI confirmed on the Springer page. Review concerns packed beds of crushed rock for thermal storage, not catalyst pellets; it is used for the general packed-bed pressure-drop correlation and its stated validity limits, not for catalytic performance."
+  },
+  {
+    "id": "SRC-RE0056",
+    "tier": "S2",
+    "title": "A Review of Microreactors for Process Intensification",
+    "authors_or_org": "Crizha Ann Bugay; Mae Czarella Caballas; Steven Brian Mercado; Jason Franco Rubio; Patricia Kayla Serote; Patrick Norman Villarte; Rugi Vicente C. Rubi",
+    "year": 2024,
+    "doi": "10.3390/engproc2024067021",
+    "url": "https://www.mdpi.com/2673-4591/67/1/21",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI / Engineering Proceedings",
+    "locator": "Eng. Proc. 67(1):21; sections 2.1 (scaling strategies and heat transfer), 3.2 (ionic-liquid case), 4 (challenges and research gaps)",
+    "verification_status": "VERIFIED_PUBLISHER_FULL_TEXT",
+    "fields": [
+      "FLD-RE-05"
+    ],
+    "notes": "Open-access conference proceeding paper, presented at ECP 2024, published 28 August 2024; full text and bibliographic metadata verified on the MDPI page. Capacity and purity figures are reported from cited primary studies, not measured by this review."
+  },
+  {
+    "id": "SRC-RE0057",
+    "tier": "S2",
+    "title": "Process Intensification Approach Using Microreactors for Synthesizing Nanomaterials - A Critical Review",
+    "authors_or_org": "Vikas Hakke; Shirish Sonawane; Sambandam Anandan; Shriram Sonawane; Muthupandian Ashokkumar",
+    "year": 2021,
+    "doi": "10.3390/nano11010098",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7823899/",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI / Nanomaterials (via PubMed Central)",
+    "locator": "Nanomaterials 11(1):98; sections 1.1 (surface-to-volume ratio, Reynolds number), 2.2.2 (spinning disc processing), 2.2.3 (helical/Dean geometry), 3.2 (curcumin case)",
+    "verification_status": "VERIFIED_PMC_FULL_TEXT",
+    "fields": [
+      "FLD-RE-05"
+    ],
+    "notes": "Open-access full text retrieved from PubMed Central (PMCID PMC7823899, PMID 33406661); title, authors, journal, volume, issue, article number, year and DOI confirmed. Quantitative values are cited from studies reviewed by this article, not measured by the reviewers."
+  },
+  {
+    "id": "SRC-RE0058",
+    "tier": "S2",
+    "title": "A Review on Deactivation and Regeneration of Catalysts for Dimethyl Ether Synthesis",
+    "authors_or_org": "Joanna Sobczak; Izabela Wysocka; Stanislaw Murgrabia; Andrzej Rogala",
+    "year": 2022,
+    "doi": "10.3390/en15155420",
+    "url": "https://www.mdpi.com/1996-1073/15/15/5420",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI / Energies",
+    "locator": "Energies 15(15):5420; sections 3 (co-precipitation synthesis and composition), 4 (TGA, XPS, XRD, SEM, in-situ characterization), 5 (fixed/fluidized/slurry reactor comparison), 6 (deactivation in fixed beds)",
+    "verification_status": "VERIFIED_PUBLISHER_FULL_TEXT",
+    "fields": [
+      "FLD-RE-07",
+      "FLD-RE-02"
+    ],
+    "notes": "Open-access full text retrieved 2026-12-12; bibliographic metadata verified on the MDPI page. Values such as crystallite sizes and reactor conversions are quoted by this review from the underlying primary studies and are labelled as review-cited."
+  },
+  {
+    "id": "SRC-RE0059",
+    "tier": "S1",
+    "title": "Utilizing operando catalyst regeneration to uncover insights in the methanol-to-hydrocarbons process",
+    "authors_or_org": "Sophie H. van Vreeswijk; Luke A. Parker; Arnaud T. Sanderse; Ramon Oord; Florian Meirer; Bert M. Weckhuysen",
+    "year": 2024,
+    "doi": "10.1016/j.checat.2024.101134",
+    "url": "https://doi.org/10.1016/j.checat.2024.101134",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV / Chem Catalysis",
+    "locator": "Chem. Catalysis 4(11):101134; Crossref metadata and abstract from retrieved search record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA_TITLE_ABSTRACT",
+    "fields": [
+      "FLD-RE-07"
+    ],
+    "notes": "Crossref returned exact title, full author list, journal, volume, issue, article number, year and DOI. Full text not retrieved; claim limited to the abstract-level statement that MTH deactivation is reversible and coke can be removed by regeneration and tracked operando."
+  },
+  {
+    "id": "SRC-RE0060",
+    "tier": "S2",
+    "title": "Regeneration of catalysts deactivated by coke deposition: A review",
+    "authors_or_org": "Jibin Zhou; Jianping Zhao; Jinling Zhang; Tao Zhang; Mao Ye; Zhongmin Liu",
+    "year": 2020,
+    "doi": "10.1016/S1872-2067(20)63552-5",
+    "url": "https://doi.org/10.1016/S1872-2067(20)63552-5",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV / Chinese Journal of Catalysis (Dalian Institute of Chemical Physics)",
+    "locator": "Chin. J. Catal. 41(7):1048-1061; title, authors, journal, volume, issue, pages, year and DOI verified by Crossref; title and scope corroborated by a retrieved reference list",
+    "verification_status": "VERIFIED_CROSSREF_METADATA_TITLE",
+    "fields": [
+      "FLD-RE-07"
+    ],
+    "notes": "Crossref verified all core bibliographic fields. Full text was not retrieved in this batch; the claim is limited to the review's existence, topic and the regeneration-method scope stated in its title/abstract-level records."
+  }
+]

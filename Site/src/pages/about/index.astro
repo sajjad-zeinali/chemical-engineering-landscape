@@ -1,0 +1,59 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Limitations from '../../components/Limitations.astro';
+import meta from '../../data/meta.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<BaseLayout title="About & Limitations" crumbs={[{label:'About'}]} description="Scope, evidence authority policy and limitations of the Chemical Engineering Research Landscape.">
+  <h1>About this platform</h1>
+  <p class="lede">This site presents a carefully checked collection of research evidence in a readable form. It does not produce new scientific claims, rank institutions or researchers, or recommend a field of study.</p>
+
+  <h2>Authoritative data release</h2>
+  <div class="panel info">
+    <table><tbody>
+      <tr><th scope="row">Authoritative release</th><td class="mono">{meta.release_id}</td></tr>
+      <tr><th scope="row">Data source</th><td class="mono">{meta.data_source}</td></tr>
+      <tr><th scope="row">Immutable baseline</th><td class="mono">{meta.freeze_id}</td></tr>
+      <tr><th scope="row">Baseline recorded</th><td>{meta.frozen_at}</td></tr>
+      <tr><th scope="row">Taxonomy</th><td>v{meta.taxonomy_version} — {meta.counts.domains} domains / {meta.counts.fields} fields / {meta.counts.indicative_subfields} indicative subfields</td></tr>
+      <tr><th scope="row">Vocabulary</th><td>v{meta.vocabulary_version}</td></tr>
+      <tr><th scope="row">Sources / claims</th><td>{meta.counts.sources} sources · {meta.counts.claims} claims · {meta.counts.claim_source_links} claim–source links</td></tr>
+      <tr><th scope="row">Faculty / links</th><td>{meta.counts.faculty} faculty · {meta.counts.faculty_field_links} field links ({meta.counts.tier_counts.PRIMARY} PRIMARY / {meta.counts.tier_counts.SECONDARY} SECONDARY / {meta.counts.tier_counts.OCCASIONAL} OCCASIONAL) · {meta.counts.publications} publications · {meta.counts.publication_links} publication links</td></tr>
+      <tr><th scope="row">Topics / questions / relations</th><td>{meta.counts.topics} · {meta.counts.questions} · {meta.counts.relations}</td></tr>
+      <tr><th scope="row">DOI status</th><td>{meta.counts.sources} sources carry structured DOI status; 136 DOI_NOT_AVAILABLE and 5 DOI_NOT_VERIFIED are preserved by the release.</td></tr>
+    </tbody></table>
+    <p class="small muted">Each content file is checked against its SHA-256 manifest before the site is generated. The website only reads the release; it never changes the release or the baseline.</p>
+  </div>
+
+  <h2>Evidence authority</h2>
+  <p>The records inside <span class="mono">{meta.release_id}</span> are the authority for this site. Source records define bibliographic details, and the contradiction register records unresolved disagreements. Everything displayed here is derived from those records; the earlier baseline is kept as provenance and is not used as current data.</p>
+  <p class="small muted">When evidence is weighed, primary research is preferred, followed by authoritative reviews, textbooks, official sources, databases, industry reports and preprints. Preferences do not remove weaker claims: contradictions remain visible in the <a href={base + 'evidence/#issues'}>Evidence Explorer</a>.</p>
+
+  <h2>What the counts mean</h2>
+  <p>Every count refers to this collection and has a defined scope. The {meta.counts.sources} sources are not a representative sample of the world's chemical engineering literature. The {meta.counts.publications} publications come from three universities and are not a global publication census. Trend signals are qualitative summaries; no growth rates or popularity scores are calculated.</p>
+
+  <Limitations items={[
+    'Four fields are PARTIAL; their evidence gaps remain visible on the field pages.',
+    'Sixteen claims have no source by design: they record missing evidence, assumptions or unresolved uncertainty.',
+    'OCCASIONAL and INFERRED researcher mappings are weak evidence, not established specialisation.',
+    'INDUSTRY_CLAIMED, PREPRINT, DOI_NOT_AVAILABLE and NO_CITABLE_DATA_FOUND are explicit statuses, never blanks.',
+    "A field with no mapped researcher reflects coverage in this collection, not the field's importance or local activity.",
+    'Some original profile file paths are out of date and are retained as recorded.',
+  ]} />
+
+  <h2>Status vocabulary</h2>
+  <p>Every status is shown with a plain-language label and its original code, so qualifications are never hidden:</p>
+  <ul class="clean small">
+    <li><strong>Authorship:</strong> AUTHORSHIP_VERIFIED · AUTHORSHIP_PARTIALLY_VERIFIED · PLACEHOLDER_DOI_CONFIRMED · AUTHORSHIP_AMBIGUOUS · AUTHORSHIP_UNVERIFIABLE · PUBLICATION_IDENTITY_UNVERIFIED.</li>
+    <li><strong>DOI:</strong> REAL_DOI (linked) · DOI_NOT_AVAILABLE (no link, no invented DOI) · DOI_NOT_VERIFIED (unconfirmed).</li>
+    <li><strong>Attribution:</strong> VERIFIED_ATTRIBUTION · ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS · UNVERIFIED_ATTRIBUTION (excluded from active statistics) · INSUFFICIENT_EVIDENCE_TO_ASSESS.</li>
+    <li><strong>Claims:</strong> VERIFIED_WITH_QUALIFICATIONS · PARTIALLY_SUPPORTED · NOT_APPLICABLE (gap record) · UNVERIFIABLE · UNSUPPORTED.</li>
+    <li><strong>Trends:</strong> SUPPORTED · SUPPORTED_WITH_QUALIFICATIONS · WEAKLY_SUPPORTED · UNSUPPORTED — all qualitative, never quantitative.</li>
+    <li><strong>Confidence:</strong> High · Medium · Low. Medium-confidence primary connections carry a visible indicator and are not shown as equivalent to high-confidence evidence.</li>
+  </ul>
+
+  <h2>Navigation and accessibility</h2>
+  <p>The site is static HTML with client-side search and filters. It uses a dark theme, semantic landmarks, a skip link, keyboard-operable controls and responsive layouts. A list-based alternative is provided for all relationships; no graph is required to understand the content.</p>
+
+  <p class="small muted">Prepared from data release <span class="mono">{meta.release_id}</span> and the baseline <span class="mono">{meta.freeze_id}</span>.</p>
+</BaseLayout>

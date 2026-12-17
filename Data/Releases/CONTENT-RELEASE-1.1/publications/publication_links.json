@@ -1,0 +1,1407 @@
+[
+ {
+  "publication_id": "PUB-0001",
+  "faculty_id": "UT-001",
+  "association_type": "Primary",
+  "title": "Accuracy assessment of recurrence CFD for continuous flow systems"
+ },
+ {
+  "publication_id": "PUB-0001",
+  "faculty_id": "UT-003",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "Accuracy assessment of recurrence CFD for continuous flow systems"
+ },
+ {
+  "publication_id": "PUB-0002",
+  "faculty_id": "UT-001",
+  "association_type": "Primary",
+  "title": "Multi-factor optimization of a hybrid Cu-ZnO/Al2O3/MWCNT catalyst for enhanced CO2 hydrogenation to methanol"
+ },
+ {
+  "publication_id": "PUB-0003",
+  "faculty_id": "UT-002",
+  "association_type": "Primary",
+  "title": "Machine learning prediction of lateral mixing in fluidized beds"
+ },
+ {
+  "publication_id": "PUB-0003",
+  "faculty_id": "UT-003",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "Machine learning prediction of lateral mixing in fluidized beds"
+ },
+ {
+  "publication_id": "PUB-0004",
+  "faculty_id": "UT-002",
+  "association_type": "Primary",
+  "title": "CFD-DEM modeling of parallel bubbles in a gas–solid fluidized bed"
+ },
+ {
+  "publication_id": "PUB-0005",
+  "faculty_id": "UT-002",
+  "association_type": "Primary",
+  "title": "On digital twins in bioprocessing: Opportunities and limitations"
+ },
+ {
+  "publication_id": "PUB-0006",
+  "faculty_id": "UT-003",
+  "association_type": "Primary",
+  "title": "Cu/Cu(OH)2-ZnCo2O4/graphene oxide photocatalyst for removal of ciprofloxacin and prediction using tree-based ensemble regression models"
+ },
+ {
+  "publication_id": "PUB-0007",
+  "faculty_id": "UT-004",
+  "association_type": "Primary",
+  "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs"
+ },
+ {
+  "publication_id": "PUB-0007",
+  "faculty_id": "UT-005",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs"
+ },
+ {
+  "publication_id": "PUB-0008",
+  "faculty_id": "UT-004",
+  "association_type": "Primary",
+  "title": "AI-driven- high-fidelity optimization of Underground Hydrogen Storage in depleted gas reservoirs"
+ },
+ {
+  "publication_id": "PUB-0009",
+  "faculty_id": "UT-005",
+  "association_type": "Primary",
+  "title": "The critical role of water brine salinity and ion types on underground hydrogen storage in saline aquifers"
+ },
+ {
+  "publication_id": "PUB-0010",
+  "faculty_id": "UT-005",
+  "association_type": "Primary",
+  "title": "Wellbore-Scale Matrix Acidizing with a Two-Scale Continuum Model: Breakthrough and Performance Analysis"
+ },
+ {
+  "publication_id": "PUB-0011",
+  "faculty_id": "UT-006",
+  "association_type": "Primary",
+  "title": "Multi-objective optimization of FAWAG EOR in fractured reservoirs using a KAN-based surrogate and NSGA-III"
+ },
+ {
+  "publication_id": "PUB-0012",
+  "faculty_id": "UT-006",
+  "association_type": "Primary",
+  "title": "LERSNet: A lightweight CNN-Transformer hybrid for high-accuracy multi-mineral segmentation in micro-CT rock images"
+ },
+ {
+  "publication_id": "PUB-0013",
+  "faculty_id": "UT-007",
+  "association_type": "Primary",
+  "title": "Application of self-adaptive physics-informed neural network for the modeling of deep bottomhole heat exchangers"
+ },
+ {
+  "publication_id": "PUB-0014",
+  "faculty_id": "UT-007",
+  "association_type": "Primary",
+  "title": "Repurposing of abandoned oil and gas wells as geothermal power plants: A comprehensive sensitivity analysis and AI based performance prediction"
+ },
+ {
+  "publication_id": "PUB-0015",
+  "faculty_id": "UT-008",
+  "association_type": "Primary",
+  "title": "Heterogeneous transfer learning for dynamic soft sensing in naphtha hydrotreating and catalytic reforming units using semi-supervised long short-term memory autoencoder and extreme gradient boosting"
+ },
+ {
+  "publication_id": "PUB-0016",
+  "faculty_id": "UT-008",
+  "association_type": "Primary",
+  "title": "Bio-inspired fins and obround shell geometry for enhanced shell-and-tube latent heat storage: An experimental and numerical study"
+ },
+ {
+  "publication_id": "PUB-0017",
+  "faculty_id": "UT-009",
+  "association_type": "Primary",
+  "title": "CFD–DEM investigation on particle separation from fluid flow using magnetic fields"
+ },
+ {
+  "publication_id": "PUB-0018",
+  "faculty_id": "UT-009",
+  "association_type": "Primary",
+  "title": "Insulin Signaling Pathway Model in Adipocyte Cells"
+ },
+ {
+  "publication_id": "PUB-0019",
+  "faculty_id": "UT-010",
+  "association_type": "Primary",
+  "title": "Design and Analysis of a CO2-to-Olefins Process, Using Renewable Energy"
+ },
+ {
+  "publication_id": "PUB-0020",
+  "faculty_id": "UT-010",
+  "association_type": "Primary",
+  "title": "Design of an integrated system for electrofuels production through Fischer-tropsch process"
+ },
+ {
+  "publication_id": "PUB-0021",
+  "faculty_id": "UT-011",
+  "association_type": "Primary",
+  "title": "DEM-based machine learning approach for predicting binary mixing of spherical and rod-like particles in a rotary drum"
+ },
+ {
+  "publication_id": "PUB-0022",
+  "faculty_id": "UT-011",
+  "association_type": "Primary",
+  "title": "A CFD-based compartmental model development for an LDPE production process"
+ },
+ {
+  "publication_id": "PUB-0023",
+  "faculty_id": "UT-012",
+  "association_type": "Primary",
+  "title": "From waste to value: production of biodegradable poly(butylene adipate-co-terephthalate) from recycled polyethylene terephthalate"
+ },
+ {
+  "publication_id": "PUB-0024",
+  "faculty_id": "UT-012",
+  "association_type": "Primary",
+  "title": "Decoding the predesigned HDPE synthesis recipe: utilizing the power of ANN and Monte Carlo for tailored molecular weight distribution"
+ },
+ {
+  "publication_id": "PUB-0025",
+  "faculty_id": "UT-013",
+  "association_type": "Primary",
+  "title": "Modification degree-driven control of flux and fouling resistance in Janus graphene oxide/polysulfone ultrafiltration membranes"
+ },
+ {
+  "publication_id": "PUB-0025",
+  "faculty_id": "UT-032",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "Modification degree-driven control of flux and fouling resistance in Janus graphene oxide/polysulfone ultrafiltration membranes"
+ },
+ {
+  "publication_id": "PUB-0026",
+  "faculty_id": "UT-013",
+  "association_type": "Primary",
+  "title": "Novel Method for Synthesis of Janus MXene Nanosheets by Masking Starch"
+ },
+ {
+  "publication_id": "PUB-0027",
+  "faculty_id": "UT-014",
+  "association_type": "Primary",
+  "title": "Catalytic morphology-driven hydrocracking of vacuum residue over Ni foam and electrospun nanofibers: Selective production of diesel-range hydrocarbons"
+ },
+ {
+  "publication_id": "PUB-0028",
+  "faculty_id": "UT-014",
+  "association_type": "Primary",
+  "title": "Multi-objective optimal design of CO₂/SO₂ removal from flue gas via vacuum swing adsorption with MAF-66 based on rigorous and surrogate models"
+ },
+ {
+  "publication_id": "PUB-0029",
+  "faculty_id": "UT-015",
+  "association_type": "Primary",
+  "title": "A new nanoporous alucone-amine hybrid membrane with extremely high CO2/CH4 selectivity"
+ },
+ {
+  "publication_id": "PUB-0029",
+  "faculty_id": "UT-016",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "A new nanoporous alucone-amine hybrid membrane with extremely high CO2/CH4 selectivity"
+ },
+ {
+  "publication_id": "PUB-0030",
+  "faculty_id": "UT-015",
+  "association_type": "Primary",
+  "title": "Innovative MFexOy (M = Zn, Ni, Co) Photocatalyst: Achieving enhanced hydrogen production through UV and visible light-driven water splitting"
+ },
+ {
+  "publication_id": "PUB-0030",
+  "faculty_id": "UT-016",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "Innovative MFexOy (M = Zn, Ni, Co) Photocatalyst: Achieving enhanced hydrogen production through UV and visible light-driven water splitting"
+ },
+ {
+  "publication_id": "PUB-0031",
+  "faculty_id": "UT-016",
+  "association_type": "Primary",
+  "title": "Innovative Photocatalyst Design: Advancing ZnO/MIL‐100(Fe) through Atomic Layer Deposition in Hydrogen Evolution"
+ },
+ {
+  "publication_id": "PUB-0032",
+  "faculty_id": "UT-017",
+  "association_type": "Primary",
+  "title": "Prediction of supercritical carbon dioxide solubility parameter using molecular dynamics simulation and developed models"
+ },
+ {
+  "publication_id": "PUB-0033",
+  "faculty_id": "UT-017",
+  "association_type": "Primary",
+  "title": "Investigation of solvent extraction of acetic acid and acetone from water in the presence of SiO2 nanoparticles using molecular dynamics simulation"
+ },
+ {
+  "publication_id": "PUB-0034",
+  "faculty_id": "UT-018",
+  "association_type": "Primary",
+  "title": "Dual-mode paper-based epidermal microfluidics for sweat rate normalized chloride sensing"
+ },
+ {
+  "publication_id": "PUB-0035",
+  "faculty_id": "UT-018",
+  "association_type": "Primary",
+  "title": "Molecular insights into water adsorption-desorption in MOF-801: A parametric study via GCMC and MD simulations"
+ },
+ {
+  "publication_id": "PUB-0036",
+  "faculty_id": "UT-019",
+  "association_type": "Primary",
+  "title": "Optimized Pore-Filled PTFE Anion Exchange Membranes Incorporating Graphene Oxide for Durable Electrochemical Applications"
+ },
+ {
+  "publication_id": "PUB-0037",
+  "faculty_id": "UT-019",
+  "association_type": "Primary",
+  "title": "Advancing Predictive Analytics for Gas Sweetening Plants Through Machine Learning and Feature Selection"
+ },
+ {
+  "publication_id": "PUB-0038",
+  "faculty_id": "UT-020",
+  "association_type": "Primary",
+  "title": "Synthesis of optimal carbon dioxide adsorbent using modified multi-wall carbon nanotubes with 1,3-diaminopropane: concerning isotherms and regeneration"
+ },
+ {
+  "publication_id": "PUB-0039",
+  "faculty_id": "UT-020",
+  "association_type": "Primary",
+  "title": "Experimental investigation of CO2 and H2S absorption from real gas and foaming investigation of alkanolamine mixtures in T-shaped microchannel"
+ },
+ {
+  "publication_id": "PUB-0040",
+  "faculty_id": "UT-021",
+  "association_type": "Primary",
+  "title": "Experimental and modeling investigation of gas hydrate phase equilibrium for methane/propane/n-heptane (MPH) ternary hydrates"
+ },
+ {
+  "publication_id": "PUB-0041",
+  "faculty_id": "UT-021",
+  "association_type": "Primary",
+  "title": "Molecular dynamics simulation of methane hydrates: Prediction of the phase equilibria using extracted microscopic parameters from SAFT-VR Mie EOS"
+ },
+ {
+  "publication_id": "PUB-0042",
+  "faculty_id": "UT-022",
+  "association_type": "Primary",
+  "title": "Brine-chemistry-controlled fines migration and formation damage in clay-bearing sandstone: From fine release index to electrostatic detachment mapping"
+ },
+ {
+  "publication_id": "PUB-0043",
+  "faculty_id": "UT-022",
+  "association_type": "Primary",
+  "title": "Advancing in-situ oil-contaminated soil remediation through microfluidic studies of plant-based surfactants"
+ },
+ {
+  "publication_id": "PUB-0044",
+  "faculty_id": "UT-023",
+  "association_type": "Primary",
+  "title": "Revealing the Role of Heterogeneity in Capillary‐Driven Backflow During Salt Precipitation"
+ },
+ {
+  "publication_id": "PUB-0044",
+  "faculty_id": "UT-024",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "Revealing the Role of Heterogeneity in Capillary‐Driven Backflow During Salt Precipitation"
+ },
+ {
+  "publication_id": "PUB-0045",
+  "faculty_id": "UT-023",
+  "association_type": "Primary",
+  "title": "Experimental investigation of the intermittent injection of brine-scCO2 to mitigate salt precipitation during CO2 storage in saline aquifers"
+ },
+ {
+  "publication_id": "PUB-0046",
+  "faculty_id": "UT-024",
+  "association_type": "Primary",
+  "title": "Synergistic effects of low-salinity water and associated gas injection in a WAG process for enhanced oil recovery"
+ },
+ {
+  "publication_id": "PUB-0047",
+  "faculty_id": "UT-025",
+  "association_type": "Primary",
+  "title": "Synthesis and performance evaluation of novel polyacrylonitrile-based preformed particle gel (PPG) for water shut-off applications at high-salinity and high-temperature conditions of petroleum reservoirs"
+ },
+ {
+  "publication_id": "PUB-0048",
+  "faculty_id": "UT-025",
+  "association_type": "Primary",
+  "title": "Control of Asphaltene Damage by In Situ Preparation of α-Fe2O3 Nanoparticles in Reservoir Model Oils: Miscible Displacement in Low-Perm Carbonates at Typical Reservoir Pressure and Temperature"
+ },
+ {
+  "publication_id": "PUB-0049",
+  "faculty_id": "UT-026",
+  "association_type": "Primary",
+  "title": "Graph-based community detection of molecular oil populations from cretaceous reservoirs of the Abadan Plain, SW Iran"
+ },
+ {
+  "publication_id": "PUB-0050",
+  "faculty_id": "UT-026",
+  "association_type": "Primary",
+  "title": "Characterization of organic matter and petroleum generation potential of the Middle Jurassic Kashafrud Formation, Eastern Koppeh-Dagh, NE Iran: Implications for improved petroleum system understanding"
+ },
+ {
+  "publication_id": "PUB-0051",
+  "faculty_id": "UT-027",
+  "association_type": "Primary",
+  "title": "Design and manufacturing of novel smart pegylated nano-liposome co-encapsulating two herbal compounds: Silibinin and Glycyrrhizic acid with HAb18 monoclonal antibody for targeted co-delivery to liver cancer cells"
+ },
+ {
+  "publication_id": "PUB-0052",
+  "faculty_id": "UT-027",
+  "association_type": "Primary",
+  "title": "Insights into additional lactone-based signaling circuits in Streptomyces: existence of acyl-homoserine lactones and LuxI/LuxR homologs in six Streptomyces species"
+ },
+ {
+  "publication_id": "PUB-0053",
+  "faculty_id": "UT-028",
+  "association_type": "Primary",
+  "title": "Energy optimization in electrochemical oxidation for wastewater treatment using interpretable machine learning"
+ },
+ {
+  "publication_id": "PUB-0054",
+  "faculty_id": "UT-028",
+  "association_type": "Primary",
+  "title": "Effective biofouling control of reverse osmosis membranes via plant extract coatings"
+ },
+ {
+  "publication_id": "PUB-0055",
+  "faculty_id": "UT-029",
+  "association_type": "Primary",
+  "title": "From light to life: Photocrosslinkable bioinks and their role in 3D bioprinting for shaping future regenerative medicine"
+ },
+ {
+  "publication_id": "PUB-0056",
+  "faculty_id": "UT-029",
+  "association_type": "Primary",
+  "title": "Gentamicin-loaded nanoformulations: From passive carriers to infection-responsive delivery systems"
+ },
+ {
+  "publication_id": "PUB-0057",
+  "faculty_id": "UT-030",
+  "association_type": "Primary",
+  "title": "A Critical Review of Economic, Microbial, and Design Aspects of High-rate Activated Sludge Process: Is HRAS the Future of Sustainable Wastewater Treatment?"
+ },
+ {
+  "publication_id": "PUB-0058",
+  "faculty_id": "UT-030",
+  "association_type": "Primary",
+  "title": "Enhanced adsorption capacity of mesoporous composite agarose beads for glycoprotein separation: Experiments and mathematical modeling as a prerequisite for scale-up"
+ },
+ {
+  "publication_id": "PUB-0059",
+  "faculty_id": "UT-031",
+  "association_type": "Primary",
+  "title": "Species- and reactor-aware machine learning for prediction and optimization of microalgal biomass productivity in photobioreactor-based bioresource systems"
+ },
+ {
+  "publication_id": "PUB-0060",
+  "faculty_id": "UT-031",
+  "association_type": "Primary",
+  "title": "Catalytic optimization in hydrogen production from co-gasification of canola meal and N95 filter mask through supercritical water: Products analysis and reaction pathway"
+ },
+ {
+  "publication_id": "PUB-0061",
+  "faculty_id": "UT-032",
+  "association_type": "Primary",
+  "title": "Design and comprehensive analysis of a solar-biomass hybrid system with hydrogen production and storage: Towards self-sufficient wastewater treatment plants"
+ },
+ {
+  "publication_id": "PUB-0062",
+  "faculty_id": "UT-033",
+  "association_type": "Primary",
+  "title": "Flooding characteristics in updated design of a stirred extractor with random packing and correlation analysis under combination of multilayer perceptron and cascade feedforward methods"
+ },
+ {
+  "publication_id": "PUB-0063",
+  "faculty_id": "UT-033",
+  "association_type": "Primary",
+  "title": "Artificial Intelligence Modeling, RSM regression, and correlation analysis to predict of dispersed phase hold-up in the new agitated extraction column with randomly packing"
+ },
+ {
+  "publication_id": "PUB-0064",
+  "faculty_id": "UT-034",
+  "association_type": "Primary",
+  "title": "Enhanced Barrier Properties and Tailored Biodegradation of Poly(Butylene Adipate‐Co‐Terephthalate) Composites With Expanded Graphite for Sustainable Packaging"
+ },
+ {
+  "publication_id": "PUB-0065",
+  "faculty_id": "UT-034",
+  "association_type": "Primary",
+  "title": "Molecular dynamics study of short-chain branching effects on melt behavior of entangled polyethylene: A deep insight of efficacy of branches length, content and distribution"
+ },
+ {
+  "publication_id": "PUB-0066",
+  "faculty_id": "UT-036",
+  "association_type": "Primary",
+  "title": "Multiscale carbon fiber reinforcement in FFF-printed ABS: a pathway to superior strength and impact resistance"
+ },
+ {
+  "publication_id": "PUB-0067",
+  "faculty_id": "UT-036",
+  "association_type": "Primary",
+  "title": "High performance integrated multilayered triboelectric nanogenerator fabricated using ethylene vinyl acetate and MXene nanoparticle"
+ },
+ {
+  "publication_id": "PUB-0068",
+  "faculty_id": "UT-037",
+  "association_type": "Primary",
+  "title": "From molecular design to fire-safe epoxies: mechanistic insights into the dual functionality of phosphorus–imidazole flame retardants"
+ },
+ {
+  "publication_id": "PUB-0069",
+  "faculty_id": "UT-037",
+  "association_type": "Primary",
+  "title": "From molecular mobility to phonon transport: Mechanistic insights into thermally conductive epoxy–alumina adhesives"
+ },
+ {
+  "publication_id": "PUB-0070",
+  "faculty_id": "UT-038",
+  "association_type": "Primary",
+  "title": "Unveiling the pivotal role of pH in the development of a mechanically strong and adsorptive nanocomposite double-network hydrogel"
+ },
+ {
+  "publication_id": "PUB-0071",
+  "faculty_id": "UT-038",
+  "association_type": "Primary",
+  "title": "High-performance strain sensor based on stretchable and flexible nanocomposite double network hydrogel"
+ },
+ {
+  "publication_id": "PUB-0072",
+  "faculty_id": "UT-039",
+  "association_type": "Primary",
+  "title": "A mixed-charged monomer approach to robust protein-resistant polyurethane coatings"
+ },
+ {
+  "publication_id": "PUB-0073",
+  "faculty_id": "UT-039",
+  "association_type": "Primary",
+  "title": "Molecular Insight into the Effect of Polymer Topology on Wettability of Block Copolymers: The Case of Amphiphilic Polyurethanes"
+ },
+ {
+  "publication_id": "PUB-0074",
+  "faculty_id": "UT-040",
+  "association_type": "Primary",
+  "title": "A comparative study of drug-loaded core-sheath nanofibers based on PVA-PCL and PVA-PLA for wound healing applications: A correlation between controlled drug release and cell culture"
+ },
+ {
+  "publication_id": "PUB-0075",
+  "faculty_id": "UT-040",
+  "association_type": "Primary",
+  "title": "Interfacial effects of microfluidics versus bulk method on drug delivery of pH-responsive micelles based on docetaxel-loaded oxazoline triblock copolymer: A molecular dynamics study"
+ },
+ {
+  "publication_id": "PUB-0076",
+  "faculty_id": "UT-041",
+  "association_type": "Primary",
+  "title": "A robust and reusable biocatalyst for p-nitrophenol removal based on crude laccase immobilised on Fe3O4/HKUST-1"
+ },
+ {
+  "publication_id": "PUB-0077",
+  "faculty_id": "UT-041",
+  "association_type": "Primary",
+  "title": "Enhanced delivery of regorafenib in TPGS-based nanomicelles incorporated into hyaluronic acid-methylcellulose hydrogel against colon cancer cells"
+ },
+ {
+  "publication_id": "PUB-0078",
+  "faculty_id": "UT-042",
+  "association_type": "Primary",
+  "title": "Integrated computational and experimental design of copper–gallic acid nanozymes for selective salbutamol detection"
+ },
+ {
+  "publication_id": "PUB-0079",
+  "faculty_id": "UT-042",
+  "association_type": "Primary",
+  "title": "Highly efficient Pd/anodic γ-Al2O3/Al catalyst coated on replaceable microreactor to enhance the H/D exchange reaction of methane and deuterium"
+ },
+ {
+  "publication_id": "PUB-0080",
+  "faculty_id": "SUT-002",
+  "association_type": "Primary",
+  "title": "Simulation of anaerobic biodegradation process in a tubular bioreactor with a biofilm layer: Steady-state and unsteady-state conditions"
+ },
+ {
+  "publication_id": "PUB-0081",
+  "faculty_id": "SUT-002",
+  "association_type": "Primary",
+  "title": "Review on strategies for enhancing stability of chondroitinase ABC in the treatment of spinal cord injury"
+ },
+ {
+  "publication_id": "PUB-0082",
+  "faculty_id": "SUT-003",
+  "association_type": "Primary",
+  "title": "Liquid Metal Nanoparticles Physically Hybridized with Cellulose Nanocrystals Initiate and Toughen Hydrogels with Piezoionic Properties"
+ },
+ {
+  "publication_id": "PUB-0083",
+  "faculty_id": "SUT-003",
+  "association_type": "Primary",
+  "title": "A highly conductive and ultra-stretchable polyaniline/cellulose nanocrystal/polyacrylamide hydrogel… for wearable strain sensors"
+ },
+ {
+  "publication_id": "PUB-0084",
+  "faculty_id": "SUT-003",
+  "association_type": "Primary",
+  "title": "A state-of-the-art review of multi-cross-linked hydrophobic associated hydrogels…"
+ },
+ {
+  "publication_id": "PUB-0085",
+  "faculty_id": "SUT-004",
+  "association_type": "Primary",
+  "title": "Current distribution in a zinc–bromine redox flow battery: Modeling and simulation"
+ },
+ {
+  "publication_id": "PUB-0086",
+  "faculty_id": "SUT-004",
+  "association_type": "Primary",
+  "title": "Comprehensive analysis of CO2 capture from reformer stack in methanol production…"
+ },
+ {
+  "publication_id": "PUB-0087",
+  "faculty_id": "SUT-005",
+  "association_type": "Primary",
+  "title": "Salinity-dependent interfacial site density of oil acidic molecules with application to low-salinity waterflooding"
+ },
+ {
+  "publication_id": "PUB-0088",
+  "faculty_id": "SUT-005",
+  "association_type": "Primary",
+  "title": "The Effect of Dynamic Interaction between Crude Oil and Low-Salinity Water on Asphaltene Instability…"
+ },
+ {
+  "publication_id": "PUB-0089",
+  "faculty_id": "SUT-006",
+  "association_type": "Primary",
+  "title": "Modeling and Simulation of Alternative Injections of CO2 and Water into Porous Carbonate Formations"
+ },
+ {
+  "publication_id": "PUB-0090",
+  "faculty_id": "SUT-006",
+  "association_type": "Primary",
+  "title": "Effects of nano graphene oxide as support on… Ziegler–Natta catalyst… UHMWPE"
+ },
+ {
+  "publication_id": "PUB-0090",
+  "faculty_id": "SUT-025",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "Effects of nano graphene oxide as support on… Ziegler–Natta catalyst… UHMWPE"
+ },
+ {
+  "publication_id": "PUB-0091",
+  "faculty_id": "SUT-008",
+  "association_type": "Primary",
+  "title": "Consensus-based dynamic optimization of the integrated energy-to-product networks through an ontologically-aware multi-agent system"
+ },
+ {
+  "publication_id": "PUB-0091",
+  "faculty_id": "SUT-024",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "Consensus-based dynamic optimization of the integrated energy-to-product networks through an ontologically-aware multi-agent system"
+ },
+ {
+  "publication_id": "PUB-0092",
+  "faculty_id": "SUT-009",
+  "association_type": "Primary",
+  "title": "Optimization of cryogenic nitrogen rejection process with rejected nitrogen utilization"
+ },
+ {
+  "publication_id": "PUB-0093",
+  "faculty_id": "SUT-009",
+  "association_type": "Primary",
+  "title": "Cost optimization and flexibility analysis for the liquefaction of an associated natural gas stream"
+ },
+ {
+  "publication_id": "PUB-0094",
+  "faculty_id": "SUT-010",
+  "association_type": "Primary",
+  "title": "Mechanistic analysis of flow functions…"
+ },
+ {
+  "publication_id": "PUB-0095",
+  "faculty_id": "SUT-010",
+  "association_type": "Primary",
+  "title": "Fatemi M"
+ },
+ {
+  "publication_id": "PUB-0096",
+  "faculty_id": "SUT-010",
+  "association_type": "Primary",
+  "title": ""
+ },
+ {
+  "publication_id": "PUB-0097",
+  "faculty_id": "SUT-010",
+  "association_type": "Primary",
+  "title": "Low Salinity Water Flooding: Pore Scale CFD Simulation"
+ },
+ {
+  "publication_id": "PUB-0098",
+  "faculty_id": "SUT-011",
+  "association_type": "Primary",
+  "title": "Co-pyrolysis of phenolic printed circuit boards with CaO and Ca(OH)2 mixture in a fluidized bed reactor…"
+ },
+ {
+  "publication_id": "PUB-0098",
+  "faculty_id": "SUT-031",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "Co-pyrolysis of phenolic printed circuit boards with CaO and Ca(OH)2 mixture in a fluidized bed reactor…"
+ },
+ {
+  "publication_id": "PUB-0099",
+  "faculty_id": "SUT-013",
+  "association_type": "Primary",
+  "title": "Mechanistic analysis of flow functions in tertiary enriched gas injection following secondary lean gas injection"
+ },
+ {
+  "publication_id": "PUB-0100",
+  "faculty_id": "SUT-013",
+  "association_type": "Primary",
+  "title": "A holistic review of two methods (chemical and low-salinity water) for EOR…"
+ },
+ {
+  "publication_id": "PUB-0101",
+  "faculty_id": "SUT-014",
+  "association_type": "Primary",
+  "title": "Accelerating discovery of MOFs for hydrogen storage via machine learning in energy related applications"
+ },
+ {
+  "publication_id": "PUB-0102",
+  "faculty_id": "SUT-014",
+  "association_type": "Primary",
+  "title": ""
+ },
+ {
+  "publication_id": "PUB-0103",
+  "faculty_id": "SUT-014",
+  "association_type": "Primary",
+  "title": "Enhanced CO oxidation via synergistic interactions of Pd and phosphotungstic acid confined within MIL-101(Cr)"
+ },
+ {
+  "publication_id": "PUB-0104",
+  "faculty_id": "SUT-015",
+  "association_type": "Primary",
+  "title": "Effect of synthesis pH on the Morphology and Photocatalytic Performance of BiVO4/g-C3N4 for Acid Blue 92 Degradation"
+ },
+ {
+  "publication_id": "PUB-0105",
+  "faculty_id": "SUT-015",
+  "association_type": "Primary",
+  "title": "Synergistic effects of plasma and catalyst in formaldehyde conversion over a Ni/α-Al2O3 catalyst…"
+ },
+ {
+  "publication_id": "PUB-0106",
+  "faculty_id": "SUT-016",
+  "association_type": "Primary",
+  "title": "Long-Term Reservoir Fluid Production Forecasting Based on Multivariate Time-Series Analysis and a Novel Residual 3D Convolutional Long Short-Term Memory Neural Network"
+ },
+ {
+  "publication_id": "PUB-0107",
+  "faculty_id": "SUT-016",
+  "association_type": "Primary",
+  "title": "Simulation and experimentation of CO2 sequestration in depleted hydrocarbon reservoir…"
+ },
+ {
+  "publication_id": "PUB-0108",
+  "faculty_id": "SUT-017",
+  "association_type": "Primary",
+  "title": "A robust kinetic modeling of CO2 hydrogenation to methanol over an industrial copper–zinc oxide catalyst…"
+ },
+ {
+  "publication_id": "PUB-0109",
+  "faculty_id": "SUT-017",
+  "association_type": "Primary",
+  "title": "DFT screening of single atom catalysts in van der Waals gap of Ti3C2Tx MXenes for enhanced hydrogen evolution reaction"
+ },
+ {
+  "publication_id": "PUB-0110",
+  "faculty_id": "SUT-017",
+  "association_type": "Primary",
+  "title": ""
+ },
+ {
+  "publication_id": "PUB-0111",
+  "faculty_id": "SUT-018",
+  "association_type": "Primary",
+  "title": "Equilibrium and Kinetic Insights into… CO2, CH4, and N2 Adsorption on Cation-Exchanged X and Y Faujasite Zeolites"
+ },
+ {
+  "publication_id": "PUB-0112",
+  "faculty_id": "SUT-018",
+  "association_type": "Primary",
+  "title": "Kinetic Modeling of Hydrothermal Aging Deactivation of a Pt–Pd-Based Wiremesh Catalyst…"
+ },
+ {
+  "publication_id": "PUB-0113",
+  "faculty_id": "SUT-019",
+  "association_type": "UNVERIFIED_ATTRIBUTION",
+  "title": "Simulating Carbon Mineralization at Pore Scale in Capillary Networks of Digital Rock",
+  "audit_note": "Crossref author list (10.1007/s11242-025-02193-1, accessed 2026-12-12) contains neither 'Hassan' nor 'Mahani'; attribution excluded from active tier statistics."
+ },
+ {
+  "publication_id": "PUB-0114",
+  "faculty_id": "SUT-019",
+  "association_type": "Primary",
+  "title": "Pore-scale simulation of the effects of the interfacial viscoelasticity on oil displacement by low-salinity water…"
+ },
+ {
+  "publication_id": "PUB-0115",
+  "faculty_id": "SUT-019",
+  "association_type": "Primary",
+  "title": ""
+ },
+ {
+  "publication_id": "PUB-0116",
+  "faculty_id": "SUT-020",
+  "association_type": "Primary",
+  "title": "A hybrid cartilage extracellular matrix-based hydrogel/poly (ε-caprolactone) scaffold incorporated with Kartogenin for cartilage tissue engineering"
+ },
+ {
+  "publication_id": "PUB-0117",
+  "faculty_id": "SUT-021",
+  "association_type": "Primary",
+  "title": "A physics-informed hybrid ML framework for pore pressure and fracture gradient prediction in carbonate reservoirs"
+ },
+ {
+  "publication_id": "PUB-0118",
+  "faculty_id": "SUT-021",
+  "association_type": "Primary",
+  "title": "Extending Dual Porosity Models to Anisotropic Fractured Reservoirs Using Physics-Guided Neural Networks"
+ },
+ {
+  "publication_id": "PUB-0119",
+  "faculty_id": "SUT-022",
+  "association_type": "Primary",
+  "title": "Adsorption Dynamics of Surface-Modified Silica Nanoparticles at Solid–Liquid Interfaces"
+ },
+ {
+  "publication_id": "PUB-0120",
+  "faculty_id": "SUT-022",
+  "association_type": "Primary",
+  "title": "Electric Double Layer Structure, Diffuse, and Zeta Potentials… Using Classical Density Functional Theory"
+ },
+ {
+  "publication_id": "PUB-0121",
+  "faculty_id": "SUT-023",
+  "association_type": "Primary",
+  "title": "Improving ofloxacin removal and antifouling performances of polysulfone-based mixed matrix membranes using chitosan-grafted UiO-66-NH2 MOFs"
+ },
+ {
+  "publication_id": "PUB-0122",
+  "faculty_id": "SUT-023",
+  "association_type": "Primary",
+  "title": "Regulating interfacial polymerization via a hybrid PVA/BCN nanocomposite interlayer for high-performance reverse osmosis membranes"
+ },
+ {
+  "publication_id": "PUB-0123",
+  "faculty_id": "SUT-024",
+  "association_type": "Primary",
+  "title": "Model predictive control of a fermenter using dynamic flux balance analysis coupled with convolutional neural networks"
+ },
+ {
+  "publication_id": "PUB-0124",
+  "faculty_id": "SUT-025",
+  "association_type": "Primary",
+  "title": "Composition-optimized AM–AMPS–XG hybrid copolymer for rheological stability and shale inhibition…"
+ },
+ {
+  "publication_id": "PUB-0125",
+  "faculty_id": "SUT-026",
+  "association_type": "Primary",
+  "title": "Applying a momentum-based variable formulation in the SIMPLE algorithm to numerically solve thermo-buoyant turbulent flow in enclosures"
+ },
+ {
+  "publication_id": "PUB-0126",
+  "faculty_id": "SUT-026",
+  "association_type": "Primary",
+  "title": "Predicting possible recommendations related to causes and consequences in HAZOP study worksheet using natural language processing"
+ },
+ {
+  "publication_id": "PUB-0127",
+  "faculty_id": "SUT-027",
+  "association_type": "Primary",
+  "title": "Integrating Metabolomics and Statistical Analysis for Enhanced Serine Alkaline Protease Production in Bacillus subtilis"
+ },
+ {
+  "publication_id": "PUB-0128",
+  "faculty_id": "SUT-028",
+  "association_type": "Primary",
+  "title": "Design clues for motility and rheotaxis-based microfluidic chips for sperm sorting"
+ },
+ {
+  "publication_id": "PUB-0129",
+  "faculty_id": "SUT-028",
+  "association_type": "Primary",
+  "title": "Microfluidic 3D cell culture: potential application of collagen hydrogels with an optimal dose of bioactive glasses"
+ },
+ {
+  "publication_id": "PUB-0130",
+  "faculty_id": "SUT-029",
+  "association_type": "Primary",
+  "title": "Control of an anaerobic bioreactor using a fuzzy supervisory controller"
+ },
+ {
+  "publication_id": "PUB-0131",
+  "faculty_id": "SUT-029",
+  "association_type": "Primary",
+  "title": "Optimal sensor placement and estimator-based temperature control for a deep drawing process"
+ },
+ {
+  "publication_id": "PUB-0132",
+  "faculty_id": "SUT-030",
+  "association_type": "Primary",
+  "title": "A Process Systems Engineering Approach to Decision‐Making in the Chemical Industry"
+ },
+ {
+  "publication_id": "PUB-0133",
+  "faculty_id": "SUT-030",
+  "association_type": "Primary",
+  "title": "Simple Method for Incorporating Prior Parameter Information during Model-Based D-Optimal Design of Experiments…"
+ },
+ {
+  "publication_id": "PUB-0134",
+  "faculty_id": "SUT-031",
+  "association_type": "Primary",
+  "title": "[MEC] for converting oxalate into hydrogen"
+ },
+ {
+  "publication_id": "PUB-0135",
+  "faculty_id": "AUT-001",
+  "association_type": "Primary",
+  "title": "Analysis of biomass gasification in a fluidized bed using CFD-DEM"
+ },
+ {
+  "publication_id": "PUB-0136",
+  "faculty_id": "AUT-001",
+  "association_type": "Primary",
+  "title": "Adaptive Gaussian mapping for unresolved CFD-DEM coupling"
+ },
+ {
+  "publication_id": "PUB-0137",
+  "faculty_id": "AUT-001",
+  "association_type": "Primary",
+  "title": "PhasicFlow…"
+ },
+ {
+  "publication_id": "PUB-0138",
+  "faculty_id": "AUT-001",
+  "association_type": "Primary",
+  "title": "Adjusted Gaussian kernel for coarse-grained CFD-DEM at extreme cell-to-particle size ratios"
+ },
+ {
+  "publication_id": "PUB-0139",
+  "faculty_id": "AUT-002",
+  "association_type": "Primary",
+  "title": "CFD-based optimization and experimental validation of supersonic separator design with angular injection swirler for efficient gas dehydration"
+ },
+ {
+  "publication_id": "PUB-0140",
+  "faculty_id": "AUT-002",
+  "association_type": "Primary",
+  "title": "Simultaneous enhancement of CO2 adsorption capacity and kinetics on a novel micro-mesoporous MIL-101…"
+ },
+ {
+  "publication_id": "PUB-0141",
+  "faculty_id": "AUT-002",
+  "association_type": "Primary",
+  "title": "Experimental analysis of liquid-liquid equilibrium of Benzene/Heptane/Deep eutectic solvent mixture…"
+ },
+ {
+  "publication_id": "PUB-0142",
+  "faculty_id": "AUT-003",
+  "association_type": "Primary",
+  "title": "Challenges and Future Roadmaps in Heterogeneous Electro-Fenton Process for Wastewater Treatment"
+ },
+ {
+  "publication_id": "PUB-0143",
+  "faculty_id": "AUT-003",
+  "association_type": "Primary",
+  "title": "Electrochemical-based processes for produced water and oily wastewater treatment: A review"
+ },
+ {
+  "publication_id": "PUB-0143",
+  "faculty_id": "AUT-017",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "Electrochemical-based processes for produced water and oily wastewater treatment: A review"
+ },
+ {
+  "publication_id": "PUB-0144",
+  "faculty_id": "AUT-003",
+  "association_type": "Primary",
+  "title": "Electrochemical oxidation treatment of real saline wastewater: fabrication of durable graphite/MnOx electrodes by direct electrodepositon method"
+ },
+ {
+  "publication_id": "PUB-0144",
+  "faculty_id": "AUT-017",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "Electrochemical oxidation treatment of real saline wastewater: fabrication of durable graphite/MnOx electrodes by direct electrodepositon method"
+ },
+ {
+  "publication_id": "PUB-0145",
+  "faculty_id": "AUT-003",
+  "association_type": "Primary",
+  "title": "Development of a sustainable biofilter packed with waste agriculture for benzene biodegradation…"
+ },
+ {
+  "publication_id": "PUB-0146",
+  "faculty_id": "AUT-004",
+  "association_type": "Primary",
+  "title": "A physics-informed multi-modal transformer framework for predictive maintenance and remaining useful life estimation of electrical submersible pumps"
+ },
+ {
+  "publication_id": "PUB-0147",
+  "faculty_id": "AUT-004",
+  "association_type": "Primary",
+  "title": "Advances in Technical Assessment of Spiral Inertial Microfluidic Devices Toward Bioparticle Separation"
+ },
+ {
+  "publication_id": "PUB-0148",
+  "faculty_id": "AUT-004",
+  "association_type": "Primary",
+  "title": "Effect of initial pressure on the particle diffusion and permeability of carbon nanotubes in reverse electrodialysis process using molecular dynamics simulation"
+ },
+ {
+  "publication_id": "PUB-0149",
+  "faculty_id": "AUT-005",
+  "association_type": "Primary",
+  "title": "CO2/N2/CH4 adsorption on pseudo-boehmite: Effective synthesis, adsorption experiments, and DFT simulation"
+ },
+ {
+  "publication_id": "PUB-0150",
+  "faculty_id": "AUT-005",
+  "association_type": "Primary",
+  "title": "3D-CFD simulation of hollow fiber direct contact membrane distillation module"
+ },
+ {
+  "publication_id": "PUB-0151",
+  "faculty_id": "AUT-005",
+  "association_type": "Primary",
+  "title": "Beyond PEBAX Membranes: Enhancing Gas Separation Performance of Poly (ether-block-amide) Membranes by Molecular Rearrangement: A Molecular Dynamics Simulation Study"
+ },
+ {
+  "publication_id": "PUB-0152",
+  "faculty_id": "AUT-006",
+  "association_type": "Primary",
+  "title": "Enhancement of CO2 capture in post combustion process using actived carbon modified by amino ac…"
+ },
+ {
+  "publication_id": "PUB-0153",
+  "faculty_id": "AUT-006",
+  "association_type": "Primary",
+  "title": "Schottky-driven piezo-photocatalytic degradation of diclofenac…"
+ },
+ {
+  "publication_id": "PUB-0154",
+  "faculty_id": "AUT-006",
+  "association_type": "Primary",
+  "title": "superhydrophobic… CNT and BNNT coated copper meshes"
+ },
+ {
+  "publication_id": "PUB-0155",
+  "faculty_id": "AUT-006",
+  "association_type": "Primary",
+  "title": "Development of superhydrophobic and superoleophilic CNT and BNNT coated copper meshes for oil/water separation"
+ },
+ {
+  "publication_id": "PUB-0156",
+  "faculty_id": "AUT-006",
+  "association_type": "Primary",
+  "title": "Modeling of formation damage during smart water flooding in sandstone reservoirs"
+ },
+ {
+  "publication_id": "PUB-0157",
+  "faculty_id": "AUT-007",
+  "association_type": "Primary",
+  "title": "Simultaneous OPEX and carbon footprint reduction with hydrogen enhancement in autothermal reforming…"
+ },
+ {
+  "publication_id": "PUB-0158",
+  "faculty_id": "AUT-007",
+  "association_type": "Primary",
+  "title": "Application of a new axial flow spherical membrane reactor in methanol steam reforming process…"
+ },
+ {
+  "publication_id": "PUB-0159",
+  "faculty_id": "AUT-007",
+  "association_type": "Primary",
+  "title": "Modeling and Multi-objective Optimization of Thermal Coupling of the Methanol Steam Reforming Reactor with the Chemical Looping Combustion: A Clean Heat Source for H2 Generation"
+ },
+ {
+  "publication_id": "PUB-0160",
+  "faculty_id": "AUT-007",
+  "association_type": "Primary",
+  "title": "Design principles and mechanistic advances in CO2-to-CO conversion across electrochemical, photochemical, and photoelectrochemical catalysis"
+ },
+ {
+  "publication_id": "PUB-0161",
+  "faculty_id": "AUT-008",
+  "association_type": "Primary",
+  "title": "A data-driven framework for performance optimization and cost-effective design of adsorption-based medical oxygen concentrators"
+ },
+ {
+  "publication_id": "PUB-0162",
+  "faculty_id": "AUT-008",
+  "association_type": "Primary",
+  "title": "Marrying Materials and Processes: A Unified Optimization for Adsorption Processes"
+ },
+ {
+  "publication_id": "PUB-0163",
+  "faculty_id": "AUT-008",
+  "association_type": "Primary",
+  "title": "Process simulation and analysis of pressure equalization and reflux in flue gas CO2 capture via vacuum pressure swing adsorption"
+ },
+ {
+  "publication_id": "PUB-0164",
+  "faculty_id": "AUT-009",
+  "association_type": "Primary",
+  "title": "Crystallization and particle size distribution of hydrothermally synthesized SAPO-34: an experimental and population balance study"
+ },
+ {
+  "publication_id": "PUB-0164",
+  "faculty_id": "AUT-016",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "Crystallization and particle size distribution of hydrothermally synthesized SAPO-34: an experimental and population balance study"
+ },
+ {
+  "publication_id": "PUB-0165",
+  "faculty_id": "AUT-009",
+  "association_type": "Primary",
+  "title": "Novel blue hydrogen production process… (CLWS+ SE-SMR) coupling"
+ },
+ {
+  "publication_id": "PUB-0165",
+  "faculty_id": "AUT-022",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "Novel blue hydrogen production process… (CLWS+ SE-SMR) coupling"
+ },
+ {
+  "publication_id": "PUB-0166",
+  "faculty_id": "AUT-009",
+  "association_type": "Primary",
+  "title": "Novel blue hydrogen production process through chemical looping water splitting with sorption enhanced—steam methane reforming (CLWS+ SE-SMR) coupling"
+ },
+ {
+  "publication_id": "PUB-0167",
+  "faculty_id": "AUT-010",
+  "association_type": "Primary",
+  "title": "Application of the Alinaghipour–Falamaki Theory to Mesoporous Materials: Algorithm and Computational Code"
+ },
+ {
+  "publication_id": "PUB-0168",
+  "faculty_id": "AUT-010",
+  "association_type": "Primary",
+  "title": "Techno-Economic and Environmental Assessment of Propylene/Propane Separation in Two-Stage ZIF-67-Based Membrane Cascades"
+ },
+ {
+  "publication_id": "PUB-0169",
+  "faculty_id": "AUT-011",
+  "association_type": "Primary",
+  "title": "A Thermodynamic-Machine Learning Framework for Predicting Bubble Point Pressure in Crude Oils Considering Asphaltene Phase Behavior"
+ },
+ {
+  "publication_id": "PUB-0169",
+  "faculty_id": "AUT-019",
+  "association_type": "Co-author faculty (same publication)",
+  "title": "A Thermodynamic-Machine Learning Framework for Predicting Bubble Point Pressure in Crude Oils Considering Asphaltene Phase Behavior"
+ },
+ {
+  "publication_id": "PUB-0170",
+  "faculty_id": "AUT-011",
+  "association_type": "Primary",
+  "title": "A coupled DEM-CFD analysis of asphaltene particles agglomeration in turbulent pipe flow"
+ },
+ {
+  "publication_id": "PUB-0171",
+  "faculty_id": "AUT-012",
+  "association_type": "Primary",
+  "title": "How high salt shock affects performance and membrane fouling characteristics of a halophilic membrane bioreactor"
+ },
+ {
+  "publication_id": "PUB-0172",
+  "faculty_id": "AUT-012",
+  "association_type": "Primary",
+  "title": "High-loaded MBR…"
+ },
+ {
+  "publication_id": "PUB-0173",
+  "faculty_id": "AUT-012",
+  "association_type": "Primary",
+  "title": "High-loaded MBR treating municipal wastewater: Does increasing organic loading rate lead to better performance and energy recovery?"
+ },
+ {
+  "publication_id": "PUB-0174",
+  "faculty_id": "AUT-012",
+  "association_type": "Primary",
+  "title": "Lowering the current density as a strategy to improve biogas upgrading… hybrid electrocoagulation–up-flow anaerobic sludge blanket reactor"
+ },
+ {
+  "publication_id": "PUB-0175",
+  "faculty_id": "AUT-013",
+  "association_type": "Primary",
+  "title": "Antifouling performance enhancement of PES membranes using hydrophilic nanoparticles of poly (dopamine-acrylate) for oil/water separation"
+ },
+ {
+  "publication_id": "PUB-0176",
+  "faculty_id": "AUT-013",
+  "association_type": "Primary",
+  "title": "Tailoring filler/gas vs. filler/polymer interactions… Co/Zn ratio in bimetallic ZIFs…"
+ },
+ {
+  "publication_id": "PUB-0177",
+  "faculty_id": "AUT-013",
+  "association_type": "Primary",
+  "title": "Tailoring filler/gas vs. filler/polymer interactions via optimizing Co/Zn ratio in bimetallic ZIFs… for enhanced CO2 separation"
+ },
+ {
+  "publication_id": "PUB-0178",
+  "faculty_id": "AUT-014",
+  "association_type": "Primary",
+  "title": "A generalized random pore model for reversible and irreversible gas–solid reactions: application to hematite reduction by H2, CO, and their mixtures"
+ },
+ {
+  "publication_id": "PUB-0179",
+  "faculty_id": "AUT-014",
+  "association_type": "Primary",
+  "title": "A comprehensive random pore model kinetic study of hematite to iron reduction by hydrogen"
+ },
+ {
+  "publication_id": "PUB-0180",
+  "faculty_id": "AUT-014",
+  "association_type": "Primary",
+  "title": "Towards random pore model for non-catalytic gas-solid reactions"
+ },
+ {
+  "publication_id": "PUB-0181",
+  "faculty_id": "AUT-014",
+  "association_type": "Primary",
+  "title": "Flue gas desulfurization by natural recyclable manganese ore in packed bed reactor and its performance prediction by random pore model"
+ },
+ {
+  "publication_id": "PUB-0182",
+  "faculty_id": "AUT-015",
+  "association_type": "Primary",
+  "title": "Improving bioleaching of Cu and Zn from e-waste with graphene and activated carbon with Acidithiobacillus bacteria"
+ },
+ {
+  "publication_id": "PUB-0183",
+  "faculty_id": "AUT-015",
+  "association_type": "Primary",
+  "title": "Fungal bioleaching of e-waste utilizing molasses as the carbon source in a bubble column bioreactor"
+ },
+ {
+  "publication_id": "PUB-0184",
+  "faculty_id": "AUT-015",
+  "association_type": "Primary",
+  "title": "Selective gold recovery from waste mobile phone printed circuit boards through Micellar-enhanced ultrafiltration"
+ },
+ {
+  "publication_id": "PUB-0185",
+  "faculty_id": "AUT-016",
+  "association_type": "Primary",
+  "title": "Efficient hierarchical ZIF-based electro/photocatalyst toward hydrogen generation and evolution"
+ },
+ {
+  "publication_id": "PUB-0186",
+  "faculty_id": "AUT-017",
+  "association_type": "Primary",
+  "title": "Fabrication of durable mono-electrocatalyst layer of MnOx nanostructures on graphite… electrooxidation of ammonia wastewater"
+ },
+ {
+  "publication_id": "PUB-0187",
+  "faculty_id": "AUT-018",
+  "association_type": "Primary",
+  "title": "Thermo-hydraulic performance of wavy channel configurations in flat plate solar air heaters"
+ },
+ {
+  "publication_id": "PUB-0188",
+  "faculty_id": "AUT-018",
+  "association_type": "Primary",
+  "title": "Multi objective optimization of cylindrical shape roughness parameters in a solar air heater"
+ },
+ {
+  "publication_id": "PUB-0189",
+  "faculty_id": "AUT-018",
+  "association_type": "Primary",
+  "title": "Applying the Scale-Dependent Dynamic Smagorinsky Model in LES of the Turbulent non-Newtonian Burgers' Equation"
+ },
+ {
+  "publication_id": "PUB-0190",
+  "faculty_id": "AUT-018",
+  "association_type": "Primary",
+  "title": "Applying the Scale-Dependent Dynamic Smagorinsky Model in Large Eddy Simulation of the Turbulent non-Newtonian Burgers’ Equation"
+ },
+ {
+  "publication_id": "PUB-0191",
+  "faculty_id": "AUT-019",
+  "association_type": "Primary",
+  "title": "Artificial intelligence-assisted design and optimization of stimuli-responsive nanocarriers for smart drug delivery"
+ },
+ {
+  "publication_id": "PUB-0192",
+  "faculty_id": "AUT-020",
+  "association_type": "Primary",
+  "title": "Novel glycerol–sugar natural deep eutectic solvents: a combined computational and experimental study of physicochemical properties"
+ },
+ {
+  "publication_id": "PUB-0193",
+  "faculty_id": "AUT-020",
+  "association_type": "Primary",
+  "title": "Molecular insights into two-phase systems of water and deep eutectic solvents based on menthol and fatty acids: A combined COSMO-RS and molecular dynamics study"
+ },
+ {
+  "publication_id": "PUB-0194",
+  "faculty_id": "AUT-020",
+  "association_type": "Primary",
+  "title": "Molecular dynamics and COSMO-RS model of menthol–fatty acid deep eutectic solvents"
+ },
+ {
+  "publication_id": "PUB-0195",
+  "faculty_id": "AUT-021",
+  "association_type": "Primary",
+  "title": "CFD simulation and experimental investigation of a novel swirling jet induced cavitation reactor for methyl orange decolorization"
+ },
+ {
+  "publication_id": "PUB-0196",
+  "faculty_id": "AUT-021",
+  "association_type": "Primary",
+  "title": "Intensifying Orange G decolorization through hydrodynamic cavitation with a swirling jet-induced reactor and sodium persulfate process"
+ },
+ {
+  "publication_id": "PUB-0197",
+  "faculty_id": "AUT-022",
+  "association_type": "Primary",
+  "title": "Interpretable machine learning for predicting and optimizing water-in-oil droplet formation in minichannel flow"
+ },
+ {
+  "publication_id": "PUB-0198",
+  "faculty_id": "AUT-022",
+  "association_type": "Primary",
+  "title": "A hybrid approach for photobioreactor modeling in CO2 biofixation using microalgae cultivation"
+ },
+ {
+  "publication_id": "PUB-0199",
+  "faculty_id": "AUT-022",
+  "association_type": "Primary",
+  "title": "Multi-objective optimization of the amine-based natural gas-fired post-combustion carbon capture process using machine learning surrogate modeling"
+ },
+ {
+  "publication_id": "PUB-0200",
+  "faculty_id": "AUT-023",
+  "association_type": "Primary",
+  "title": "ZIF@MOF core–shell functional structure synthesized via controlled ligand-exchange for enhanced…"
+ },
+ {
+  "publication_id": "PUB-0201",
+  "faculty_id": "AUT-023",
+  "association_type": "Primary",
+  "title": "Interfacial engineering of cellulose acetate mixed matrix membranes via a CoNi-ZIF-67@ Fe-MIL-100 heterostructure…"
+ },
+ {
+  "publication_id": "PUB-0202",
+  "faculty_id": "AUT-023",
+  "association_type": "Primary",
+  "title": "Bimetallic CoNi-ZIF-67 MOFs for adsorption-driven CO2 separation performance of PEG-modified cellulose acetate mixed matrix membranes"
+ },
+ {
+  "publication_id": "PUB-0203",
+  "faculty_id": "AUT-023",
+  "association_type": "Primary",
+  "title": "Ternary synergy in PU/PC/ZIF-8 mixed matrix membranes…"
+ },
+ {
+  "publication_id": "PUB-0204",
+  "faculty_id": "AUT-024",
+  "association_type": "Primary",
+  "title": "Systematic inter-plant carbon integration through emission-optimal design of robust carbon dioxide reuse networks"
+ },
+ {
+  "publication_id": "PUB-0205",
+  "faculty_id": "AUT-024",
+  "association_type": "Primary",
+  "title": "A new dynamic operability index based on on-specification production for continuous pharmaceutical manufacturing under uncertainty"
+ },
+ {
+  "publication_id": "PUB-0206",
+  "faculty_id": "AUT-024",
+  "association_type": "Primary",
+  "title": "Application of the OpenModelica-Matlab Interface to Integrated Simulation…"
+ },
+ {
+  "publication_id": "PUB-0207",
+  "faculty_id": "AUT-025",
+  "association_type": "Primary",
+  "title": "Development of a high flux Janus PVDF membrane for oily saline water desalination by membrane distillation"
+ },
+ {
+  "publication_id": "PUB-0208",
+  "faculty_id": "AUT-025",
+  "association_type": "Primary",
+  "title": "New insights into the hydrogen evolution reaction using Ni-ZIF8/67-derived electrocatalysts"
+ },
+ {
+  "publication_id": "PUB-0209",
+  "faculty_id": "AUT-025",
+  "association_type": "Primary",
+  "title": "Surface-modified porous polycarbonate membrane with tannic acid anchored by functionalized TiO2@ GA…"
+ },
+ {
+  "publication_id": "PUB-0210",
+  "faculty_id": "AUT-025",
+  "association_type": "Primary",
+  "title": "Solution interactions with omniphobic PVDF/SiO₂/FAS-17 membrane in membrane distillation by molecular dynamics simulation approach…"
+ },
+ {
+  "publication_id": "PUB-0211",
+  "faculty_id": "AUT-026",
+  "association_type": "Primary",
+  "title": "Gibbsian surface thermodynamic analysis of emulsion liquid membranes"
+ },
+ {
+  "publication_id": "PUB-0212",
+  "faculty_id": "AUT-026",
+  "association_type": "Primary",
+  "title": "Thermodynamic Investigation of Droplet–Droplet and Bubble–Droplet Equilibrium in an Immiscible…"
+ },
+ {
+  "publication_id": "PUB-0213",
+  "faculty_id": "AUT-026",
+  "association_type": "Primary",
+  "title": "Effect of geometry, wettability, and Janus amphiphilicity on the interfacial attachment strength of peanut-shaped solid particles in Pickering emulsions"
+ },
+ {
+  "publication_id": "PUB-0214",
+  "faculty_id": "AUT-027",
+  "association_type": "Primary",
+  "title": "Engineering functional halloysite nanotubes via dual-biopolymer interfacial assembly for pH-responsive antibiotic delivery"
+ },
+ {
+  "publication_id": "PUB-0215",
+  "faculty_id": "AUT-027",
+  "association_type": "Primary",
+  "title": "Anthocyanin/halloysite hybrid pigments with enhanced thermal and acid stability"
+ },
+ {
+  "publication_id": "PUB-0216",
+  "faculty_id": "AUT-027",
+  "association_type": "Primary",
+  "title": "Binding of a cyclometalated Pd(II)-phenylalanine complex to AS1411 G-quadruplex aptamers…"
+ },
+ {
+  "publication_id": "PUB-0217",
+  "faculty_id": "W-AUT-016",
+  "association_type": "Primary",
+  "title": "Production of activated biochar from Luffa cylindrica and its application for adsorption of 4-N…"
+ },
+ {
+  "publication_id": "PUB-0218",
+  "faculty_id": "W-AUT-016",
+  "association_type": "Primary",
+  "title": "Crystalline and Hairy Nanocelluloses for 3D Printed Hydrogels and Strongly Structured Cryogels"
+ },
+ {
+  "publication_id": "PUB-0219",
+  "faculty_id": "W-AUT-016",
+  "association_type": "Primary",
+  "title": "Yeast–microalgae co-cultures for wastewater remediation and co-production of carotenoids and bi…"
+ }
+]

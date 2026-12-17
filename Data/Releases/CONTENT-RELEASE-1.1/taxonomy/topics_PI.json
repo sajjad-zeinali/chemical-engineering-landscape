@@ -1,0 +1,1015 @@
+[
+  {
+    "kind": "topic",
+    "id": "TOP-PI-01",
+    "field_id": "FLD-PI-01",
+    "name": "Reservoir simulation and automatic history matching",
+    "description": "Construction and calibration of dynamic reservoir models against production, pressure and seismic data; inverse-problem formulation, objective functions, parameterization, data assimilation and uncertainty quantification.",
+    "question_ids": [
+      "QST-PI-001",
+      "QST-PI-002"
+    ],
+    "source_ids": [
+      "SRC-PI0005",
+      "SRC-PI0006",
+      "SRC-PI0008"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-001",
+    "topic_id": "TOP-PI-01",
+    "statement": "How can non-unique history-matched reservoir models be constrained so that forecasts, not just historical fits, are reliable?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0005",
+      "SRC-PI0006"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-002",
+    "topic_id": "TOP-PI-01",
+    "statement": "Which surrogate and data-assimilation architectures reduce simulation cost without losing the physics needed for field-scale forecasts?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0006",
+      "SRC-PI0008"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-02",
+    "field_id": "FLD-PI-01",
+    "name": "Pore-scale flow, volume averaging and upscaling",
+    "description": "Derivation of Darcy-scale behaviour from pore-scale Stokes flow, representative elementary volume concepts, Brinkman corrections and closure problems in heterogeneous media.",
+    "question_ids": [
+      "QST-PI-003"
+    ],
+    "source_ids": [
+      "SRC-PI0001",
+      "SRC-PI0003",
+      "SRC-PI0004"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-003",
+    "topic_id": "TOP-PI-02",
+    "statement": "Under what heterogeneity conditions does a single Darcian proportionality fail, and what upscaling closure restores predictive accuracy?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0003",
+      "SRC-PI0004"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-03",
+    "field_id": "FLD-PI-01",
+    "name": "Digital rock physics and permeability prediction",
+    "description": "Image-based and computational estimation of porosity, absolute and relative permeability from micro-CT and other digital rock representations, including machine-learning approaches.",
+    "question_ids": [
+      "QST-PI-004"
+    ],
+    "source_ids": [
+      "SRC-PI0003",
+      "SRC-PI0007",
+      "SRC-PI0008"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-004",
+    "topic_id": "TOP-PI-03",
+    "statement": "Can digital-rock permeability predictions be made reliable for complex, low-permeability and heterogeneous rocks beyond simple high-permeability systems?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0007",
+      "SRC-PI0008"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-04",
+    "field_id": "FLD-PI-01",
+    "name": "Multiphase and non-Darcy flow in heterogeneous reservoirs",
+    "description": "Relative permeability, capillary pressure, wettability effects, non-Darcy high-velocity flow and coupled transport in fractured or layered formations.",
+    "question_ids": [
+      "QST-PI-005"
+    ],
+    "source_ids": [
+      "SRC-PI0001",
+      "SRC-PI0004",
+      "SRC-PI0007"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-005",
+    "topic_id": "TOP-PI-04",
+    "statement": "How should relative-permeability and capillary-pressure functions be measured and scaled when rock-fluid interactions vary laterally within a reservoir?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0004",
+      "SRC-PI0007"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-05",
+    "field_id": "FLD-PI-02",
+    "name": "Water-alternating-gas and gas-injection EOR",
+    "description": "WAG injection and its variants (SAG, LS-WAG, NWAG, FWAG), gas mobility control, three-phase relative permeability and coupled CO2 storage.",
+    "question_ids": [
+      "QST-PI-006"
+    ],
+    "source_ids": [
+      "SRC-PI0009",
+      "SRC-PI0014",
+      "SRC-PI0015"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-006",
+    "topic_id": "TOP-PI-05",
+    "statement": "Which WAG variant best balances microscopic displacement, macroscopic sweep and CO2 retention for a given reservoir wettability and heterogeneity?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0009",
+      "SRC-PI0014"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-06",
+    "field_id": "FLD-PI-02",
+    "name": "Low-salinity water injection mechanisms",
+    "description": "Wettability alteration, ion exchange and geochemical reactions during low-salinity flooding, including hybrid low-salinity surfactant and low-salinity WAG processes.",
+    "question_ids": [
+      "QST-PI-007"
+    ],
+    "source_ids": [
+      "SRC-PI0009",
+      "SRC-PI0015"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-007",
+    "topic_id": "TOP-PI-06",
+    "statement": "Which interfacial mechanism - wettability alteration, fines mobilization, pH change or ion exchange - dominates low-salinity recovery in carbonate versus sandstone systems?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0009"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-07",
+    "field_id": "FLD-PI-02",
+    "name": "Surfactant-polymer and chemical EOR",
+    "description": "IFT reduction, microemulsion formation, emulsification, polymer mobility control, alkali-free SP flooding, retention and chemical degradation under reservoir salinity and temperature.",
+    "question_ids": [
+      "QST-PI-008",
+      "QST-PI-009"
+    ],
+    "source_ids": [
+      "SRC-PI0011",
+      "SRC-PI0012",
+      "SRC-PI0013",
+      "SRC-PI0017"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-008",
+    "topic_id": "TOP-PI-07",
+    "statement": "How should surfactant screening incorporate emulsification capacity in addition to equilibrium IFT for heterogeneous and heavy-oil reservoirs?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0017"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-009",
+    "topic_id": "TOP-PI-07",
+    "statement": "What polymer architectures retain viscosity and stability at high salinity, hardness and temperature while limiting chromatographic separation in SP flooding?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0011",
+      "SRC-PI0012"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-08",
+    "field_id": "FLD-PI-02",
+    "name": "Foam EOR and mobility control",
+    "description": "Foam generation, lamella stability, surfactant/polymer/nanoparticle stabilization, foam-assisted WAG and flow diversion in heterogeneous reservoirs.",
+    "question_ids": [
+      "QST-PI-010"
+    ],
+    "source_ids": [
+      "SRC-PI0010",
+      "SRC-PI0011"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-010",
+    "topic_id": "TOP-PI-08",
+    "statement": "How can foam stability be maintained at reservoir temperature, salinity and oil contact sufficiently long for field-scale conformance control?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0010",
+      "SRC-PI0011"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-09",
+    "field_id": "FLD-PI-02",
+    "name": "Thermal and in-situ improved recovery",
+    "description": "Steam and hot-water injection, in-situ combustion and solvent-based improved recovery for heavy oil, including interactions with formation damage.",
+    "question_ids": [
+      "QST-PI-011"
+    ],
+    "source_ids": [
+      "SRC-PI0044",
+      "SRC-PI0016"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-011",
+    "topic_id": "TOP-PI-09",
+    "statement": "Which thermally induced formation-damage pathways most limit the net gain from steam, ISC and solvent injection in heavy-oil reservoirs?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0016",
+      "SRC-PI0044"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-10",
+    "field_id": "FLD-PI-03",
+    "name": "Asphaltene molecular architecture and characterization",
+    "description": "Island versus archipelago structural models, molecular-weight determination, heteroatom content, and spectroscopic/spectrometric characterization methods, including recent island/archipelago-enriched fraction studies and synthetic model compounds.",
+    "question_ids": [
+      "QST-PI-012"
+    ],
+    "source_ids": [
+      "SRC-PI0018",
+      "SRC-PI0025",
+      "SRC-PI0087",
+      "SRC-PI0088"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-012",
+    "topic_id": "TOP-PI-10",
+    "statement": "Can a single analytical framework reconcile island and archipelago asphaltene models, or are they sample-dependent descriptions?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0025",
+      "SRC-PI0087",
+      "SRC-PI0088"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-11",
+    "field_id": "FLD-PI-03",
+    "name": "Biomarkers, occluded hydrocarbons and oil-source correlation",
+    "description": "Sterane, terpane, hopane and other molecular fossils in maltenes and asphaltene-occluded fractions used for genetic affinity, age and depositional-environment reconstruction.",
+    "question_ids": [
+      "QST-PI-013"
+    ],
+    "source_ids": [
+      "SRC-PI0018",
+      "SRC-PI0020",
+      "SRC-PI0021"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-013",
+    "topic_id": "TOP-PI-11",
+    "statement": "How reliably do asphaltene-occluded biomarkers preserve original source character when the maltene fraction has been biodegraded or altered?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0018"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-12",
+    "field_id": "FLD-PI-03",
+    "name": "Thermal maturity, kerogen typing and shale geochemistry",
+    "description": "Rock-Eval, vitrinite reflectance, isotope ratios, kerogen classification and maturity proxies for source-rock and shale-resource evaluation.",
+    "question_ids": [
+      "QST-PI-014"
+    ],
+    "source_ids": [
+      "SRC-PI0019",
+      "SRC-PI0024"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-014",
+    "topic_id": "TOP-PI-12",
+    "statement": "Which maturity indicator or combination of proxies is most reliable where vitrinite reflectance and biomarker ratios disagree?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0019",
+      "SRC-PI0024"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-13",
+    "field_id": "FLD-PI-03",
+    "name": "Oil shale conversion and retorting chemistry",
+    "description": "Kerogen pyrolysis and retorting, with temperature, residence time, particle size and heating rate controlling shale-oil yield and product distribution.",
+    "question_ids": [
+      "QST-PI-015"
+    ],
+    "source_ids": [
+      "SRC-PI0023"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-015",
+    "topic_id": "TOP-PI-13",
+    "statement": "How can retorting conditions be optimized to raise shale-oil yield while limiting environmental burdens from spent shale?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0023"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-14",
+    "field_id": "FLD-PI-04",
+    "name": "Drilling-fluid design, filter cake and wellbore stability",
+    "description": "Water- and oil-based muds, drill-in fluids, bridging and filter-cake formation, mud-weight window and filtrate invasion control.",
+    "question_ids": [
+      "QST-PI-016"
+    ],
+    "source_ids": [
+      "SRC-PI0031",
+      "SRC-PI0030"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-016",
+    "topic_id": "TOP-PI-14",
+    "statement": "What bridging-particle and filter-cake designs minimize invasion while remaining removable on flowback in depleted or fragile formations?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0031",
+      "SRC-PI0030"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-15",
+    "field_id": "FLD-PI-04",
+    "name": "Cement slurries, placement and zonal isolation",
+    "description": "Cement slurry rheology, fluid loss, static gel strength, spacer-fluid design, drilling-fluid/cement contamination and long-term sheath integrity.",
+    "question_ids": [
+      "QST-PI-017"
+    ],
+    "source_ids": [
+      "SRC-PI0026",
+      "SRC-PI0033"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-017",
+    "topic_id": "TOP-PI-15",
+    "statement": "Which spacer and slurry formulations best prevent OBF contamination and channel formation in deviated and high-temperature wells?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0026"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-16",
+    "field_id": "FLD-PI-04",
+    "name": "Formation damage and fines migration",
+    "description": "Solids plugging, clay swelling, fines detachment and migration, salinity/flow-rate sensitivity, and pore-scale characterization of permeability impairment.",
+    "question_ids": [
+      "QST-PI-018"
+    ],
+    "source_ids": [
+      "SRC-PI0027",
+      "SRC-PI0029",
+      "SRC-PI0032"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-018",
+    "topic_id": "TOP-PI-16",
+    "statement": "How do critical salinity and critical flow rate interact with clay morphology to trigger fines migration in unconsolidated reservoirs?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0029",
+      "SRC-PI0032"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-17",
+    "field_id": "FLD-PI-04",
+    "name": "Stimulation and near-wellbore damage control",
+    "description": "Acidizing, hydraulic-fracturing fluid compatibility and damage removal, including induced damage during EOR and shale-gas stimulation.",
+    "question_ids": [
+      "QST-PI-019"
+    ],
+    "source_ids": [
+      "SRC-PI0028",
+      "SRC-PI0016",
+      "SRC-PI0058"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-019",
+    "topic_id": "TOP-PI-17",
+    "statement": "Can stimulation-fluid chemistry be designed to increase fracture conductivity without reprecipitating dissolved minerals in the matrix?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0058",
+      "SRC-PI0028"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-18",
+    "field_id": "FLD-PI-05",
+    "name": "Fluid catalytic cracking and zeolite catalysts",
+    "description": "Riser-regenerator FCC, carbocation chemistry, zeolite accessibility, metal poisoning, steam deactivation, propylene selectivity and residuum processing.",
+    "question_ids": [
+      "QST-PI-020"
+    ],
+    "source_ids": [
+      "SRC-PI0035",
+      "SRC-PI0036",
+      "SRC-PI0037"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-020",
+    "topic_id": "TOP-PI-18",
+    "statement": "How can zeolite stability and accessibility be preserved while increasing propylene yield and processing heavier, metal-containing feeds?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0035"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-19",
+    "field_id": "FLD-PI-05",
+    "name": "Distillation, hydrocracking and conversion balance",
+    "description": "Crude distillation, vacuum gas-oil conversion, hydrogen-addition versus carbon-rejection routes and middle-distillate production.",
+    "question_ids": [
+      "QST-PI-021"
+    ],
+    "source_ids": [
+      "SRC-PI0040",
+      "SRC-PI0042",
+      "SRC-PI0037"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-021",
+    "topic_id": "TOP-PI-19",
+    "statement": "What conversion sequence minimizes hydrogen consumption while meeting middle-distillate sulfur specifications for a given crude slate?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0042",
+      "SRC-PI0040"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-20",
+    "field_id": "FLD-PI-05",
+    "name": "Gas sweetening and acid-gas removal",
+    "description": "Alkanolamine absorption/stripping, selective H2S removal, solvent degradation, corrosion, regeneration energy and phase-change or hybrid solvent alternatives.",
+    "question_ids": [
+      "QST-PI-022"
+    ],
+    "source_ids": [
+      "SRC-PI0038",
+      "SRC-PI0039",
+      "SRC-PI0040"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-022",
+    "topic_id": "TOP-PI-20",
+    "statement": "Which solvent formulations lower regeneration duty below conventional MEA without sacrificing H2S selectivity or causing excessive degradation?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0038",
+      "SRC-PI0039"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-21",
+    "field_id": "FLD-PI-05",
+    "name": "Petrochemical intermediates from refining",
+    "description": "Light olefins, LPG and naphtha routed to polymer and chemical production; refinery-petrochemical integration.",
+    "question_ids": [
+      "QST-PI-023"
+    ],
+    "source_ids": [
+      "SRC-PI0035",
+      "SRC-PI0037",
+      "SRC-PI0040"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-023",
+    "topic_id": "TOP-PI-21",
+    "statement": "How does changing FCC severity to maximize light olefins affect gasoline yield, catalyst life and overall refinery economics?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0035",
+      "SRC-PI0037"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-22",
+    "field_id": "FLD-PI-06",
+    "name": "Carbon rejection versus hydrogen addition for residues",
+    "description": "Choice between visbreaking/coking/deasphalting and hydroprocessing routes based on feed quality, product slate and hydrogen cost.",
+    "question_ids": [
+      "QST-PI-024"
+    ],
+    "source_ids": [
+      "SRC-PI0042",
+      "SRC-PI0048",
+      "SRC-PI0045"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-024",
+    "topic_id": "TOP-PI-22",
+    "statement": "At what feed metal, CCR and asphaltene levels does hydrogen addition cease to be economic relative to carbon rejection?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0042",
+      "SRC-PI0045"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-23",
+    "field_id": "FLD-PI-06",
+    "name": "Solvent deasphalting and combined schemes",
+    "description": "Light-paraffin extraction of DAO and pitch, supercritical solvent variants, and integration of SDA upstream or downstream of hydroconversion, cracking or gasification.",
+    "question_ids": [
+      "QST-PI-025"
+    ],
+    "source_ids": [
+      "SRC-PI0045",
+      "SRC-PI0047",
+      "SRC-PI0049"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-025",
+    "topic_id": "TOP-PI-23",
+    "statement": "What 'high-lift' deasphalting severity maximizes DAO yield without overloading downstream hydroprocessing with micro-carbon residue?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0045",
+      "SRC-PI0049"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-24",
+    "field_id": "FLD-PI-06",
+    "name": "Residue hydrocracking, catalyst deactivation and slurry-phase systems",
+    "description": "Fixed/moving/ebullated/slurry-bed hydroconversion, bifunctional catalysts, asphaltene conversion, coke induction and H2 consumption.",
+    "question_ids": [
+      "QST-PI-026"
+    ],
+    "source_ids": [
+      "SRC-PI0043",
+      "SRC-PI0046",
+      "SRC-PI0042"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-026",
+    "topic_id": "TOP-PI-24",
+    "statement": "Can low-temperature slurry-phase operation achieve high asphaltene conversion with acceptable hydrogen consumption and negligible coke?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0046",
+      "SRC-PI0043"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-25",
+    "field_id": "FLD-PI-06",
+    "name": "In-situ heavy-oil upgrading",
+    "description": "Solvent-based, in-situ combustion and catalytic upgrading conducted in the reservoir, with reaction-mechanism and economic constraints.",
+    "question_ids": [
+      "QST-PI-027"
+    ],
+    "source_ids": [
+      "SRC-PI0044"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-027",
+    "topic_id": "TOP-PI-25",
+    "statement": "How can catalytic in-situ upgrading be made selective enough to lower viscosity without excessive coke or metal deposition downhole?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0044"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-26",
+    "field_id": "FLD-PI-07",
+    "name": "Gas hydrate fundamentals and flow assurance",
+    "description": "Clathrate structure, phase equilibria, formation/dissociation kinetics, hydrate inhibitors and pipeline blockage prevention.",
+    "question_ids": [
+      "QST-PI-028"
+    ],
+    "source_ids": [
+      "SRC-PI0050",
+      "SRC-PI0051"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-028",
+    "topic_id": "TOP-PI-26",
+    "statement": "Which green kinetic inhibitors can replace conventional thermodynamic inhibitors under high-pressure deepwater conditions?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0051"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-27",
+    "field_id": "FLD-PI-07",
+    "name": "Natural gas hydrate production and CO2 exchange",
+    "description": "Depressurization, thermal stimulation, chemical methods and CH4-CO2 replacement, with field trials and simulation-based resource assessment.",
+    "question_ids": [
+      "QST-PI-029"
+    ],
+    "source_ids": [
+      "SRC-PI0052",
+      "SRC-PI0053",
+      "SRC-PI0061",
+      "SRC-PI0054"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-029",
+    "topic_id": "TOP-PI-27",
+    "statement": "Can CH4-CO2 replacement simultaneously recover methane and store CO2 at commercially relevant rates and with stable hydrate mechanics?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0054",
+      "SRC-PI0061"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-28",
+    "field_id": "FLD-PI-07",
+    "name": "Shale and coalbed methane transport and stimulation",
+    "description": "Multi-mechanism nanopore transport, adsorption/desorption, apparent permeability, horizontal wells and hydraulic-fracturing chemical interactions.",
+    "question_ids": [
+      "QST-PI-030"
+    ],
+    "source_ids": [
+      "SRC-PI0057",
+      "SRC-PI0059",
+      "SRC-PI0060",
+      "SRC-PI0058",
+      "SRC-PI0062"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-030",
+    "topic_id": "TOP-PI-28",
+    "statement": "How should apparent-permeability models integrate slip, Knudsen and surface diffusion so that history matching and forecasts remain transferable between basins?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0059",
+      "SRC-PI0060",
+      "SRC-PI0062"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-29",
+    "field_id": "FLD-PI-07",
+    "name": "Underground hydrogen, CO2 and natural-gas storage",
+    "description": "Storage in depleted reservoirs, aquifers and salt caverns; cushion gas, injectivity, purity, caprock and well integrity under cyclic operation.",
+    "question_ids": [
+      "QST-PI-031",
+      "QST-PI-032"
+    ],
+    "source_ids": [
+      "SRC-PI0055",
+      "SRC-PI0056",
+      "SRC-PI0014"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-031",
+    "topic_id": "TOP-PI-29",
+    "statement": "How do biogeochemical reactions and cyclic stress alter injectivity and seal integrity over many hydrogen storage cycles?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0056",
+      "SRC-PI0055"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-032",
+    "topic_id": "TOP-PI-29",
+    "statement": "What cushion-gas strategy minimizes hydrogen loss and separation cost while maintaining deliverability?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0055"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-30",
+    "field_id": "FLD-PI-08",
+    "name": "Froth flotation mechanisms and reagent chemistry",
+    "description": "Bubble-particle attachment, froth stability, collectors, frothers, froth washing and grade-recovery optimization.",
+    "question_ids": [
+      "QST-PI-033"
+    ],
+    "source_ids": [
+      "SRC-PI0063",
+      "SRC-PI0064",
+      "SRC-PI0065",
+      "SRC-PI0066"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-033",
+    "topic_id": "TOP-PI-30",
+    "statement": "How can froth washing and frother selection be co-optimized to raise concentrate grade without losing coarse-particle recovery?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0065",
+      "SRC-PI0066"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-31",
+    "field_id": "FLD-PI-08",
+    "name": "Hydrometallurgical leaching and solvent extraction",
+    "description": "Leaching, SX extractant classes, coordination-chemistry selectivity, electrowinning, solvometallurgy and rare-earth/base-metal recovery.",
+    "question_ids": [
+      "QST-PI-034",
+      "QST-PI-035"
+    ],
+    "source_ids": [
+      "SRC-PI0067",
+      "SRC-PI0068",
+      "SRC-PI0069",
+      "SRC-PI0070"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-034",
+    "topic_id": "TOP-PI-31",
+    "statement": "Which extractant architectures improve selectivity between chemically similar rare earths while allowing reagent recycling at low acid consumption?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0067",
+      "SRC-PI0070"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-035",
+    "topic_id": "TOP-PI-31",
+    "statement": "Can solvometallurgy reach higher technology readiness while avoiding silica-gel formation and large water demand?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0068"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-32",
+    "field_id": "FLD-PI-08",
+    "name": "Ammonia, fertilizers and bulk nitrogen chemicals",
+    "description": "Haber-Bosch synthesis, green ammonia integration, nitric acid/ammonium nitrate routes and fertilizer production.",
+    "question_ids": [
+      "QST-PI-036"
+    ],
+    "source_ids": [
+      "SRC-PI0071",
+      "SRC-PI0079"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-036",
+    "topic_id": "TOP-PI-32",
+    "statement": "How can ammonia synthesis be made flexible enough for renewable power while retaining acceptable conversion and catalyst lifetime?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0071"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-33",
+    "field_id": "FLD-PI-08",
+    "name": "Cement clinker production and decarbonisation",
+    "description": "Raw-meal preparation, calcination and clinkering, alternative clinkers, clinker substitution, alternative fuels and kiln electrification.",
+    "question_ids": [
+      "QST-PI-037"
+    ],
+    "source_ids": [
+      "SRC-PI0076",
+      "SRC-PI0077",
+      "SRC-PI0078",
+      "SRC-PI0082",
+      "SRC-PI0083"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-037",
+    "topic_id": "TOP-PI-33",
+    "statement": "Which combination of clinker substitution and electrified process heat can remove the process and combustion CO2 that grid decarbonisation alone cannot address?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0083",
+      "SRC-PI0078"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-34",
+    "field_id": "FLD-PI-08",
+    "name": "Sulfuric acid, industrial bases and inorganic bulk chemicals",
+    "description": "Contact-process SO2 oxidation, vanadium catalyst operation, absorption, double-contact/double-absorption BAT and major use in phosphate fertilizers.",
+    "question_ids": [
+      "QST-PI-038"
+    ],
+    "source_ids": [
+      "SRC-PI0080",
+      "SRC-PI0081",
+      "SRC-PI0079"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-038",
+    "topic_id": "TOP-PI-34",
+    "statement": "How can SO2 conversion and heat recovery be improved further in existing single-contact plants without full replacement of the converter?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0079",
+      "SRC-PI0080"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-35",
+    "field_id": "FLD-PI-08",
+    "name": "Nuclear fuel-cycle solvent extraction and radioactive stream treatment",
+    "description": "Uranium leaching and purification, actinide/lanthanide separation flowsheets, centrifugal contactor intensification, and separation of U/Th/Ra from REE streams. Chemical processing is housed within this existing field with cross-references to FLD-SE-03 and FLD-EN-07/08; no standalone nuclear field is created.",
+    "question_ids": [
+      "QST-PI-039",
+      "QST-PI-040"
+    ],
+    "source_ids": [
+      "SRC-PI0072",
+      "SRC-PI0073",
+      "SRC-PI0074",
+      "SRC-PI0075",
+      "SRC-PI0084"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-039",
+    "topic_id": "TOP-PI-35",
+    "statement": "Which ligand designs give higher actinide/lanthanide selectivity while limiting third-phase formation and solvent degradation in concentrated nitrate media?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0073",
+      "SRC-PI0075"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-040",
+    "topic_id": "TOP-PI-35",
+    "statement": "How should radioactive waste streams from REE and fuel-cycle processing be treated to recover value while meeting long-term disposal requirements?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PI0084",
+      "SRC-PI0074"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-36",
+    "field_id": "FLD-PI-03",
+    "name": "Coupled thermal analysis and evolved-gas FTIR of heavy petroleum fractions",
+    "description": "TGA/TG-FTIR (EGA-FTIR) protocols and results for asphaltenes and heavy petroleum fractions: mass loss, evolved-gas identification, ASTM D6560 separation, kinetics and links to coking and catalyst deactivation.",
+    "question_ids": [
+      "QST-PI-041"
+    ],
+    "source_ids": [
+      "SRC-PI0085",
+      "SRC-PI0086",
+      "SRC-PI0089",
+      "SRC-PI0090"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-041",
+    "topic_id": "TOP-PI-36",
+    "statement": "Which TGA-FTIR protocol and evolved-gas markers reliably distinguish asphaltene thermal decomposition/coking from other heavy fractions for a given oil?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0085",
+      "SRC-PI0086",
+      "SRC-PI0090"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-37",
+    "field_id": "FLD-PI-08",
+    "name": "Pulp and paper: kraft pulping and delignification",
+    "description": "Kraft cooking with NaOH/Na2S at 145-170 C and 6-7 bar, delignification chemistry and phenomena-based process models, black-liquor recovery, and documented environmental and co-product constraints. Assigned SUB-PI-08-06 was previously an evidence gap.",
+    "question_ids": [
+      "QST-PI-042"
+    ],
+    "source_ids": [
+      "SRC-PI0091",
+      "SRC-PI0092"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PI-042",
+    "topic_id": "TOP-PI-37",
+    "statement": "How can delignification be modelled and intensified while retaining pulp strength and reducing sulfurous emissions, water use and degraded co-products?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PI0091",
+      "SRC-PI0092"
+    ]
+  }
+]

@@ -1,0 +1,1526 @@
+[
+ {
+  "id": "SRC-PI0001",
+  "tier": "S3",
+  "title": "Dynamics of Fluids in Porous Media",
+  "authors_or_org": "Jacob Bear",
+  "year": 1972,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://store.doverpublications.com/products/9780486131801",
+  "access_date": "2026-12-12",
+  "publisher": "American Elsevier (1972); Dover Publications reprint (2013)",
+  "locator": "Chapters: Fluids and Porous Matrix Properties; The Fundamental Fluid Transport Equations; Flow of Immiscible Fluids; Hydrodynamic Dispersion",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-01",
+   "FLD-PI-04",
+   "FLD-PI-07"
+  ]
+ },
+ {
+  "id": "SRC-PI0002",
+  "tier": "S3",
+  "title": "Fundamentals of Reservoir Engineering",
+  "authors_or_org": "L. P. Dake",
+  "year": 1978,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://ebin.pub/fundamentals-of-reservoir-engineering-044441830x-9780444418302-9780080568980.html",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier",
+  "locator": "Chapter 4: Darcy's Law and Applications; Chapter 5: Basic Differential Equation for Radial Flow",
+  "verification_status": "VERIFIED_BOOK_CONTENT_EXCERPT",
+  "fields": [
+   "FLD-PI-01"
+  ]
+ },
+ {
+  "id": "SRC-PI0003",
+  "tier": "S1",
+  "title": "Flow in porous media I: A theoretical derivation of Darcy's law",
+  "authors_or_org": "Stephen Whitaker",
+  "year": 1986,
+  "doi": "10.1007/BF01036523",
+  "url": "https://doi.org/10.1007/BF01036523",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Transport in Porous Media)",
+  "locator": "Abstract; volume-averaging derivation",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-01"
+  ]
+ },
+ {
+  "id": "SRC-PI0004",
+  "tier": "S2",
+  "title": "Critical review on challenges in the application of Darcy's law for multi-phase fluid flow in petroleum reservoirs",
+  "authors_or_org": "Suresh Kumar Govindarajan; Tummuri Naga Venkata Pavan; Srinivasa Reddy Devarapu",
+  "year": 2025,
+  "doi": "10.1007/s42452-025-06632-y",
+  "url": "https://doi.org/10.1007/s42452-025-06632-y",
+  "access_date": "2026-12-12",
+  "publisher": "Springer Nature (Discover Applied Sciences)",
+  "locator": "Abstract; Section 1.1 Navier-Stokes equation versus Darcy's law",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE_AND_CROSSREF",
+  "fields": [
+   "FLD-PI-01"
+  ]
+ },
+ {
+  "id": "SRC-PI0005",
+  "tier": "S2",
+  "title": "Recent progress on reservoir history matching: a review",
+  "authors_or_org": "Dean S. Oliver; Yan Chen",
+  "year": 2011,
+  "doi": "10.1007/s10596-010-9194-2",
+  "url": "https://doi.org/10.1007/s10596-010-9194-2",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Computational Geosciences) 15:185-221",
+  "locator": "Abstract; reparameterization, sensitivity coefficients, uncertainty quantification",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-01"
+  ]
+ },
+ {
+  "id": "SRC-PI0006",
+  "tier": "S2",
+  "title": "A review on optimization algorithms and surrogate models for reservoir automatic history matching",
+  "authors_or_org": "Yulong Zhao; Ruike Luo; Longxin Li; Ruihan Zhang; Deliang Zhang; Tao Zhang; Zehao Xie; Shangui Luo; Liehui Zhang",
+  "year": 2024,
+  "doi": "10.1016/j.geoen.2023.212554",
+  "url": "https://doi.org/10.1016/j.geoen.2023.212554",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Geoenergy Science and Engineering) 233:212554",
+  "locator": "Abstract; Highlights; surrogate-model and data-assimilation sections",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-01"
+  ]
+ },
+ {
+  "id": "SRC-PI0007",
+  "tier": "S3",
+  "title": "The Mathematics of Fluid Flow Through Porous Media",
+  "authors_or_org": "Myron B. Allen",
+  "year": 2021,
+  "doi": "10.1002/9781119663881",
+  "url": "https://doi.org/10.1002/9781119663881",
+  "access_date": "2026-12-12",
+  "publisher": "Wiley",
+  "locator": "Book overview: Darcy's law, non-Darcy flow, single-phase flow equation, wells, multiphase flow/capillarity",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-01"
+  ]
+ },
+ {
+  "id": "SRC-PI0008",
+  "tier": "S2",
+  "title": "Applications of Machine Learning in Subsurface Reservoir Simulation - A Review - Part I",
+  "authors_or_org": "Team of authors, National Technical University of Athens / Institute of Geoenergy (FORTH)",
+  "year": 2023,
+  "doi": "10.3390/en16166079",
+  "url": "https://doi.org/10.3390/en16166079",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Energies) 16(16):6079",
+  "locator": "Abstract; Table 2 history-matching applications summary",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-01"
+  ]
+ },
+ {
+  "id": "SRC-PI0009",
+  "tier": "S2",
+  "title": "Literature Review of Hybrid CO2 Low Salinity Water-Alternating-Gas Injection and Investigation on Hysteresis Effect",
+  "authors_or_org": "Shijia Ma; Lesley James",
+  "year": 2022,
+  "doi": "10.3390/en15217891",
+  "url": "https://doi.org/10.3390/en15217891",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Energies) 15(21):7891",
+  "locator": "Abstract; Introduction",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE_AND_CROSSREF",
+  "fields": [
+   "FLD-PI-02"
+  ]
+ },
+ {
+  "id": "SRC-PI0010",
+  "tier": "S2",
+  "title": "Foam EOR as an Optimization Technique for Gas EOR: A Comprehensive Review of Laboratory and Field Implementations",
+  "authors_or_org": "Ayomikun Bello; Anastasia Ivanova; Alexey Cheremisin",
+  "year": 2023,
+  "doi": "10.3390/en16020972",
+  "url": "https://doi.org/10.3390/en16020972",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Energies) 16(2):972",
+  "locator": "Abstract; Section 7 Laboratory Studies of Foam-EOR",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-02"
+  ]
+ },
+ {
+  "id": "SRC-PI0011",
+  "tier": "S2",
+  "title": "Application of Polymers for Chemical Enhanced Oil Recovery: A Review",
+  "authors_or_org": "Authors of Polymers 14(7):1433 (open-access review)",
+  "year": 2022,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://www.mdpi.com/2073-4360/14/7/1433",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Polymers) 14(7):1433",
+  "locator": "Abstract; polymer flooding and polymer-stabilised foam sections",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-02"
+  ]
+ },
+ {
+  "id": "SRC-PI0012",
+  "tier": "S2",
+  "title": "Evaluation of Polymeric Materials for Chemical Enhanced Oil Recovery",
+  "authors_or_org": "Department of Chemical Engineering, University of New Brunswick (review authors)",
+  "year": 2020,
+  "doi": "10.3390/pr8030361",
+  "url": "https://doi.org/10.3390/pr8030361",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Processes) 8(3):361",
+  "locator": "Abstract; polymer characterisation and flooding-performance evaluation sections",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-02"
+  ]
+ },
+ {
+  "id": "SRC-PI0013",
+  "tier": "S2",
+  "title": "Enhancement of oil recovery by surfactant-polymer synergy flooding: A review",
+  "authors_or_org": "Yuxiu An; Xiutian Yao; Jinpan Zhong; Shaocong Pang; Hailong Xie",
+  "year": 2022,
+  "doi": "10.1177/09673911221145834",
+  "url": "https://doi.org/10.1177/09673911221145834",
+  "access_date": "2026-12-12",
+  "publisher": "SAGE (Polymers and Polymer Composites)",
+  "locator": "Abstract; Mechanism of SP flooding section",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-02"
+  ]
+ },
+ {
+  "id": "SRC-PI0014",
+  "tier": "S2",
+  "title": "A mini-review of water-alternating-CO2 injection process and derivations for enhanced oil recovery and CO2 storage in subsurface reservoirs",
+  "authors_or_org": "Authors of Petroleum journal mini-review",
+  "year": 2025,
+  "doi": "10.1016/j.petlm.2025.07.001",
+  "url": "https://doi.org/10.1016/j.petlm.2025.07.001",
+  "access_date": "2026-12-12",
+  "publisher": "KeAi / Elsevier (Petroleum)",
+  "locator": "Abstract; WAG variants SAG, LS-WAG, NWAG, FWAG",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-02",
+   "FLD-PI-07"
+  ]
+ },
+ {
+  "id": "SRC-PI0015",
+  "tier": "S1",
+  "title": "Low-salinity water-alternating-CO2 EOR",
+  "authors_or_org": "Tadesse Weldu Teklu; Waleed Alameri; Ramona M. Graves; et al.",
+  "year": 2016,
+  "doi": "10.1016/j.petrol.2016.01.031",
+  "url": "https://doi.org/10.1016/j.petrol.2016.01.031",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Journal of Petroleum Science and Engineering)",
+  "locator": "Title/abstract record via Crossref and publisher",
+  "verification_status": "VERIFIED_CROSSREF",
+  "fields": [
+   "FLD-PI-02"
+  ]
+ },
+ {
+  "id": "SRC-PI0016",
+  "tier": "S2",
+  "title": "A comprehensive review of formation damage during enhanced oil recovery",
+  "authors_or_org": "Bin Yuan; David A. Wood",
+  "year": 2018,
+  "doi": "10.1016/j.petrol.2018.04.018",
+  "url": "https://doi.org/10.1016/j.petrol.2018.04.018",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Journal of Petroleum Science and Engineering)",
+  "locator": "Abstract; Highlights; risk/opportunity framework",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-02",
+   "FLD-PI-04"
+  ]
+ },
+ {
+  "id": "SRC-PI0017",
+  "tier": "S2",
+  "title": "Role of Surfactant Emulsification Ability in Chemical Flooding and Advances in Enhanced Oil Recovery",
+  "authors_or_org": "Yin et al.",
+  "year": 2025,
+  "doi": "10.1155/jge5/2292980",
+  "url": "https://doi.org/10.1155/jge5/2292980",
+  "access_date": "2026-12-12",
+  "publisher": "Wiley (Journal of GeoEnergy)",
+  "locator": "Abstract; emulsification versus IFT reduction discussion",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-02"
+  ]
+ },
+ {
+  "id": "SRC-PI0018",
+  "tier": "S1",
+  "title": "The organic geochemistry of asphaltenes and occluded biomarkers",
+  "authors_or_org": "Lloyd R. Snowdon; John K. Volkman; Zhirong Zhang; et al.",
+  "year": 2016,
+  "doi": "10.1016/j.orggeochem.2015.11.005",
+  "url": "https://doi.org/10.1016/j.orggeochem.2015.11.005",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Organic Geochemistry)",
+  "locator": "Abstract; Highlights; Introduction",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE_AND_CROSSREF",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0019",
+  "tier": "S2",
+  "title": "Characterization of Organic-Rich Shales for Petroleum Exploration & Exploitation: A Review-Part 2: Geochemistry, Thermal Maturity, Isotopes and Biomarkers",
+  "authors_or_org": "David A. Wood; Bodhisatwa Hazra",
+  "year": 2017,
+  "doi": "10.1007/s12583-017-0733-9",
+  "url": "https://doi.org/10.1007/s12583-017-0733-9",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Journal of Earth Science) 28(5):758-778",
+  "locator": "Abstract; biomarkers and thermal-maturity discussion",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-03",
+   "FLD-PI-07"
+  ]
+ },
+ {
+  "id": "SRC-PI0020",
+  "tier": "S2",
+  "title": "Applying biomarkers as paleoenvironmental indicators to reveal the organic matter enrichment of shale during deep energy exploration: a review",
+  "authors_or_org": "Abiodun Busuyi Ogbesejana; Bo Liu; Shuo Gao; et al.",
+  "year": 2023,
+  "doi": "10.1039/D3RA04435A",
+  "url": "https://doi.org/10.1039/D3RA04435A",
+  "access_date": "2026-12-12",
+  "publisher": "Royal Society of Chemistry (RSC Advances) 13:25635-25659",
+  "locator": "Abstract; Sections 3 and 6",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0021",
+  "tier": "S3",
+  "title": "Biomarkers: Assessment of Petroleum Source-Rock Age and Depositional Environment",
+  "authors_or_org": "K. E. Peters; C. C. Walters; J. M. Moldowan",
+  "year": 2017,
+  "doi": "10.1007/978-3-319-02330-4_9-1",
+  "url": "https://doi.org/10.1007/978-3-319-02330-4_9-1",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Encyclopedia of Petroleum Geoscience)",
+  "locator": "Definition; oil-oil and oil-source correlation discussion",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0022",
+  "tier": "S2",
+  "title": "Geochemical applications in petroleum systems analysis: new constraints and the power of integration",
+  "authors_or_org": "Authors of Geological Society Special Publication 468",
+  "year": 2018,
+  "doi": "10.1144/sp468.6",
+  "url": "https://doi.org/10.1144/sp468.6",
+  "access_date": "2026-12-12",
+  "publisher": "Geological Society of London (Special Publications)",
+  "locator": "Abstract; historical development section",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0023",
+  "tier": "S2",
+  "title": "Advancements and Environmental Implications in Oil Shale Exploration and Processing",
+  "authors_or_org": "Authors of Applied Sciences 13(13):7657",
+  "year": 2023,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://www.mdpi.com/2076-3417/13/13/7657",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Applied Sciences) 13(13):7657",
+  "locator": "Abstract; retorting/pyrolysis parameters discussion",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0024",
+  "tier": "S3",
+  "title": "Biomarkers: Assessment of Source Rock Thermal Maturity",
+  "authors_or_org": "Kenneth E. Peters; J. Michael Moldowan",
+  "year": 2017,
+  "doi": "10.1007/978-3-319-02330-4_10-1",
+  "url": "https://doi.org/10.1007/978-3-319-02330-4_10-1",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Encyclopedia of Petroleum Geoscience)",
+  "locator": "Definition; diagenesis/catagenesis/metagenesis stages",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0025",
+  "tier": "S2",
+  "title": "Review on molecular structures of asphaltene macromolecules and instrumental analytical approaches",
+  "authors_or_org": "Authors of Petroleum Geology & Experiment 45(5):963 (English abstract available)",
+  "year": 2023,
+  "doi": "10.11781/sysydz202305963",
+  "url": "https://www.sysydz.net/article/doi/10.11781/sysydz202305963",
+  "access_date": "2026-12-12",
+  "publisher": "Petroleum Geology & Experiment",
+  "locator": "Abstract; island versus archipelago model discussion",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0026",
+  "tier": "S2",
+  "title": "A Review of Recent Research on Contamination of Oil Well Cement with Oil-based Drilling Fluid and the Need of New and Accurate Correlations",
+  "authors_or_org": "Nachiket Arbad; Catalin Teodoriu",
+  "year": 2020,
+  "doi": "10.3390/chemengineering4020028",
+  "url": "https://doi.org/10.3390/chemengineering4020028",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (ChemEngineering) 4(2):28",
+  "locator": "Abstract; introduction; contamination-property discussion",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE_AND_CROSSREF",
+  "fields": [
+   "FLD-PI-04"
+  ]
+ },
+ {
+  "id": "SRC-PI0027",
+  "tier": "S2",
+  "title": "Pore-scale analysis of formation damage; A review of existing digital and analytical approaches",
+  "authors_or_org": "Mahmoud Rezaeizadeh; Seyed Hasan Hajiabadi; Hamed Aghaei; Martin J. Blunt",
+  "year": 2021,
+  "doi": "10.1016/j.cis.2020.102345",
+  "url": "https://doi.org/10.1016/j.cis.2020.102345",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Advances in Colloid and Interface Science)",
+  "locator": "Abstract; Highlights; formation-damage mechanisms and analysis approaches",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-04",
+   "FLD-PI-01"
+  ]
+ },
+ {
+  "id": "SRC-PI0028",
+  "tier": "S2",
+  "title": "Review on formation damage mechanisms and processes in shale gas reservoir: Known and to be known",
+  "authors_or_org": "Chengyuan Xu; Yili Kang; Zhenjiang You; Mingjun Chen",
+  "year": 2016,
+  "doi": "10.1016/j.jngse.2016.03.096",
+  "url": "https://doi.org/10.1016/j.jngse.2016.03.096",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Journal of Natural Gas Science and Engineering)",
+  "locator": "Abstract; Highlights",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-04",
+   "FLD-PI-07"
+  ]
+ },
+ {
+  "id": "SRC-PI0029",
+  "tier": "S1",
+  "title": "Formation damage mechanisms associated with drilling and completion fluids for deepwater reservoirs",
+  "authors_or_org": "Xin Zhao; Zhengsong Qiu; Baojiang Sun; Shujie Liu; Xijin Xing; Mingliang Wang",
+  "year": 2019,
+  "doi": "10.1016/j.petrol.2018.09.098",
+  "url": "https://doi.org/10.1016/j.petrol.2018.09.098",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Journal of Petroleum Science and Engineering)",
+  "locator": "Abstract; Highlights; core-flow test results",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-04"
+  ]
+ },
+ {
+  "id": "SRC-PI0030",
+  "tier": "S2",
+  "title": "Minimizing Formation Damage in Drilling Operations: A Critical Point for Optimizing Productivity in Sandstone Reservoirs Intercalated with Clay",
+  "authors_or_org": "Authors of Energies 15(1):162, University of Aberdeen",
+  "year": 2022,
+  "doi": "10.3390/en15010162",
+  "url": "https://doi.org/10.3390/en15010162",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Energies) 15(1):162",
+  "locator": "Abstract; Section 2 Formation Damage Mechanisms; Figure 1",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-04"
+  ]
+ },
+ {
+  "id": "SRC-PI0031",
+  "tier": "S4",
+  "title": "Drilling induced formation damage (PetroWiki article)",
+  "authors_or_org": "Society of Petroleum Engineers (collaboratively authored, peer-review pending)",
+  "year": 2025,
+  "doi": "10.2118/PW0262",
+  "url": "https://doi.org/10.2118/PW0262",
+  "access_date": "2026-12-12",
+  "publisher": "Society of Petroleum Engineers",
+  "locator": "Drill-in fluids to reduce formation damage section",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-04"
+  ]
+ },
+ {
+  "id": "SRC-PI0032",
+  "tier": "S4",
+  "title": "Formation damage (PetroWiki article)",
+  "authors_or_org": "Society of Petroleum Engineers (collaboratively authored, peer-review pending)",
+  "year": 2025,
+  "doi": "10.2118/PW0376",
+  "url": "https://doi.org/10.2118/PW0376",
+  "access_date": "2026-12-12",
+  "publisher": "Society of Petroleum Engineers",
+  "locator": "Damage mechanisms section",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-04"
+  ]
+ },
+ {
+  "id": "SRC-PI0033",
+  "tier": "S2",
+  "title": "Global regulations and practices for well integrity management: a review",
+  "authors_or_org": "M. Schulz; M. Talukdar; I. Pfander; et al. (reported as Blum et al. in publisher record)",
+  "year": 2025,
+  "doi": "10.1007/s13202-025-01997-7",
+  "url": "https://doi.org/10.1007/s13202-025-01997-7",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Journal of Petroleum Exploration and Production Technology) 15:90",
+  "locator": "Abstract",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-04"
+  ]
+ },
+ {
+  "id": "SRC-PI0034",
+  "tier": "S3",
+  "title": "Reservoir Formation Damage: Fundamentals, Modeling, Assessment, and Mitigation, 4th Edition",
+  "authors_or_org": "Faruk Civan (editor)",
+  "year": 2023,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://business.elsevier.com/reservoir-formation-damage-978-0-323-90228-1-html.html",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier",
+  "locator": "Book description and chapter list",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-04"
+  ]
+ },
+ {
+  "id": "SRC-PI0035",
+  "tier": "S2",
+  "title": "Fluid catalytic cracking: recent developments on the grand old lady of zeolite catalysis",
+  "authors_or_org": "E. T. C. Vogt; B. M. Weckhuysen",
+  "year": 2015,
+  "doi": "10.1039/C5CS00376H",
+  "url": "https://doi.org/10.1039/C5CS00376H",
+  "access_date": "2026-12-12",
+  "publisher": "Royal Society of Chemistry (Chemical Society Reviews) 44:7342-7370",
+  "locator": "Abstract; Section 2.3 The FCC unit in an oil refinery",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE_AND_PMC",
+  "fields": [
+   "FLD-PI-05"
+  ]
+ },
+ {
+  "id": "SRC-PI0036",
+  "tier": "S3",
+  "title": "Fluid-Bed Catalytic Cracking",
+  "authors_or_org": "James G. Speight",
+  "year": 2017,
+  "doi": "10.1007/978-3-319-49347-3_19",
+  "url": "https://doi.org/10.1007/978-3-319-49347-3_19",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Springer Handbook of Petroleum Technology)",
+  "locator": "Abstract; pp. 617-648",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-05"
+  ]
+ },
+ {
+  "id": "SRC-PI0037",
+  "tier": "S3",
+  "title": "Fluid Catalytic Cracking (FCC) in Petroleum Refining",
+  "authors_or_org": "Warren Letzsch",
+  "year": 2014,
+  "doi": "10.1007/978-3-319-05545-9_2-1",
+  "url": "https://doi.org/10.1007/978-3-319-05545-9_2-1",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Handbook of Petroleum Processing)",
+  "locator": "Abstract",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-05"
+  ]
+ },
+ {
+  "id": "SRC-PI0038",
+  "tier": "S2",
+  "title": "New Solvents for CO2 and H2S Removal from Gaseous Streams",
+  "authors_or_org": "Laura A. Pellegrini; Matteo Gilardi; Fabio Giudici; Elvira Spatolisano",
+  "year": 2021,
+  "doi": "10.3390/en14206687",
+  "url": "https://doi.org/10.3390/en14206687",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Energies) 14:6687",
+  "locator": "Introduction; Figure 1 typical gas sweetening by chemical absorption; regeneration-duty statement",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE_AND_PDF",
+  "fields": [
+   "FLD-PI-05",
+   "FLD-EN-05"
+  ]
+ },
+ {
+  "id": "SRC-PI0039",
+  "tier": "S2",
+  "title": "Latest technological advances and insights into capture and removal of hydrogen sulfide: a critical review",
+  "authors_or_org": "Authors of RSC Sustainability review",
+  "year": 2024,
+  "doi": "10.1039/D3SU00484H",
+  "url": "https://doi.org/10.1039/D3SU00484H",
+  "access_date": "2026-12-12",
+  "publisher": "Royal Society of Chemistry (RSC Sustainability)",
+  "locator": "Section 2.1.1 Alkanolamines",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-05"
+  ]
+ },
+ {
+  "id": "SRC-PI0040",
+  "tier": "S3",
+  "title": "Fundamentals of Petroleum and Petrochemical Engineering",
+  "authors_or_org": "Uttam Ray Chaudhuri",
+  "year": 2011,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://chemindia.chemicals.gov.in/Reportpdf/FundamentalsofPetroleumandPetrochemicalEngineering.pdf",
+  "access_date": "2026-12-12",
+  "publisher": "CRC Press (Taylor & Francis), Chemical Industries series",
+  "locator": "Sections 3.5 Amine absorption; 3.6 De-ethaniser; 3.23 Fluid catalytic cracking; Figure 3.5",
+  "verification_status": "VERIFIED_FULL_TEXT_PDF",
+  "fields": [
+   "FLD-PI-05"
+  ]
+ },
+ {
+  "id": "SRC-PI0041",
+  "tier": "S3",
+  "title": "Catalytic Cracking Processes (chapter in The Chemistry and Technology of Petroleum, 6th ed.)",
+  "authors_or_org": "James G. Speight",
+  "year": 2026,
+  "doi": "10.1201/9781003767763-22",
+  "url": "https://doi.org/10.1201/9781003767763-22",
+  "access_date": "2026-12-12",
+  "publisher": "CRC Press (Taylor & Francis)",
+  "locator": "Chapter abstract",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-05"
+  ]
+ },
+ {
+  "id": "SRC-PI0042",
+  "tier": "S2",
+  "title": "A review of recent advances on process technologies for upgrading of heavy oils and residua",
+  "authors_or_org": "Mohan S. Rana; Vicente Samano; Jorge Ancheyta; J. A. I. Diaz",
+  "year": 2007,
+  "doi": "10.1016/j.fuel.2006.08.004",
+  "url": "https://doi.org/10.1016/j.fuel.2006.08.004",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Fuel)",
+  "locator": "Abstract; selection of residue upgrading process section; Table 6",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-06"
+  ]
+ },
+ {
+  "id": "SRC-PI0043",
+  "tier": "S1",
+  "title": "A Comparative study on hydrocracking and hydrovisbreaking combination for heavy vacuum residue conversion",
+  "authors_or_org": "M. F. Menoufy; H. S. Ahmed; M. A. Betiha; M. A. Sayed",
+  "year": 2014,
+  "doi": "10.1016/j.fuel.2013.11.017",
+  "url": "https://doi.org/10.1016/j.fuel.2013.11.017",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Fuel)",
+  "locator": "Abstract; Highlights; experimental conditions and results",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE_AND_CROSSREF",
+  "fields": [
+   "FLD-PI-06"
+  ]
+ },
+ {
+  "id": "SRC-PI0044",
+  "tier": "S2",
+  "title": "A review of in situ upgrading technology for heavy crude oil",
+  "authors_or_org": "Yibo Li; Zhiqiang Wang; Zhiming Hu; Boqiang Xu; Yalong Li; Wanfen Pu; Jinzhou Zhao",
+  "year": 2021,
+  "doi": "10.1016/j.petlm.2020.09.004",
+  "url": "https://doi.org/10.1016/j.petlm.2020.09.004",
+  "access_date": "2026-12-12",
+  "publisher": "KeAi / Elsevier (Petroleum) 7(2):117-122",
+  "locator": "Abstract; solvent-based, ISC and catalytic categories",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-06",
+   "FLD-PI-02"
+  ]
+ },
+ {
+  "id": "SRC-PI0045",
+  "tier": "S2",
+  "title": "Advancement in heavy oil upgrading and sustainable exploration emerging technologies",
+  "authors_or_org": "Authors of Arabian Journal of Chemistry special issue",
+  "year": 2024,
+  "doi": "10.1016/j.arabjc.2024.105610",
+  "url": "https://doi.org/10.1016/j.arabjc.2024.105610",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier / Scientific Scholar (Arabian Journal of Chemistry) 17:105610",
+  "locator": "Abstract; Table 4 non-catalytic heavy oil processing technologies",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-06"
+  ]
+ },
+ {
+  "id": "SRC-PI0046",
+  "tier": "S1",
+  "title": "Comparative study of single- and two-stage slurry-phase catalytic hydrocracking of vacuum residue for selective conversion of heavy oil",
+  "authors_or_org": "Authors of Catalysis Today article S0920586123004157",
+  "year": 2024,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://www.sciencedirect.com/science/article/abs/pii/S0920586123004157",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Catalysis Today)",
+  "locator": "Abstract; conclusions on low-temperature operation and coke suppression",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-06"
+  ]
+ },
+ {
+  "id": "SRC-PI0047",
+  "tier": "S6",
+  "title": "Residue Upgrading (UOP/FWUSA Solvent Deasphalting and Visbreaking process descriptions)",
+  "authors_or_org": "Honeywell International (UOP)",
+  "year": 2026,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://www.honeywell.com/us/en/process-automation-technology/solutions/refining/residue-upgrading",
+  "access_date": "2026-12-12",
+  "publisher": "Honeywell",
+  "locator": "Residue Upgrading product page (vendor technical description)",
+  "verification_status": "VERIFIED_VENDOR_PAGE",
+  "fields": [
+   "FLD-PI-06"
+  ]
+ },
+ {
+  "id": "SRC-PI0048",
+  "tier": "S2",
+  "title": "Advances in Upgrading Process of Petroleum Residue: A Review",
+  "authors_or_org": "Authors of European Journal of Engineering Research and Science 4(6)",
+  "year": 2019,
+  "doi": "10.24018/ejers.2019.4.6.1123",
+  "url": "https://doi.org/10.24018/ejers.2019.4.6.1123",
+  "access_date": "2026-12-12",
+  "publisher": "EJERS",
+  "locator": "Abstract; Section III Upgrading processes",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE_AND_PDF",
+  "fields": [
+   "FLD-PI-06"
+  ]
+ },
+ {
+  "id": "SRC-PI0049",
+  "tier": "S1",
+  "title": "Asphaltene cracking in catalytic hydrotreating of heavy oils. 1. Processing of heavy oils by catalytic hydroprocessing and solvent deasphalting",
+  "authors_or_org": "Authors of OSTI technical report 5799955",
+  "year": 1993,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://www.osti.gov/biblio/5799955",
+  "access_date": "2026-12-12",
+  "publisher": "Office of Scientific and Technical Information (US DOE)",
+  "locator": "Abstract; ABC process and solvent deasphalting description",
+  "verification_status": "VERIFIED_REPOSITORY_RECORD",
+  "fields": [
+   "FLD-PI-06"
+  ]
+ },
+ {
+  "id": "SRC-PI0050",
+  "tier": "S2",
+  "title": "Fundamental principles and applications of natural gas hydrates",
+  "authors_or_org": "E. Dendy Sloan Jr",
+  "year": 2003,
+  "doi": "10.1038/nature02135",
+  "url": "https://doi.org/10.1038/nature02135",
+  "access_date": "2026-12-12",
+  "publisher": "Nature 426:353-359",
+  "locator": "Abstract; article metadata",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-07"
+  ]
+ },
+ {
+  "id": "SRC-PI0051",
+  "tier": "S2",
+  "title": "Gas hydrates in sustainable chemistry",
+  "authors_or_org": "Aliakbar Hassanpouryouzband; Edris Joonaki; Mehrdad Vasheghani Farahani; et al.",
+  "year": 2020,
+  "doi": "10.1039/C8CS00989A",
+  "url": "https://doi.org/10.1039/C8CS00989A",
+  "access_date": "2026-12-12",
+  "publisher": "Royal Society of Chemistry (Chemical Society Reviews) 49:5225-5309",
+  "locator": "Abstract; Section 1 Introduction",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-07"
+  ]
+ },
+ {
+  "id": "SRC-PI0052",
+  "tier": "S2",
+  "title": "Investigation into gas production from natural gas hydrate: A review",
+  "authors_or_org": "Xiao-Sen Li; Chun-Gang Xu; Yu Zhang; Xu-Ke Ruan; Gang Li; Yi Wang",
+  "year": 2016,
+  "doi": "10.1016/j.apenergy.2016.03.101",
+  "url": "https://doi.org/10.1016/j.apenergy.2016.03.101",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Applied Energy)",
+  "locator": "Abstract; Highlights",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-07"
+  ]
+ },
+ {
+  "id": "SRC-PI0053",
+  "tier": "S2",
+  "title": "Modeling and Numerical Investigations of Gas Production from Natural Gas Hydrates",
+  "authors_or_org": "Zi-Jie Ning; Hong-Feng Lu; Shao-Fei Zheng; Dong-Hui Xing; Xian Li; Lei Liu",
+  "year": 2023,
+  "doi": "10.3390/en16207184",
+  "url": "https://doi.org/10.3390/en16207184",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Energies) 16(20):7184",
+  "locator": "Abstract; fundamental dissociation models",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-07"
+  ]
+ },
+ {
+  "id": "SRC-PI0054",
+  "tier": "S2",
+  "title": "Natural gas hydrate production and CO2 storage via clathrate hydrates: Challenges and opportunities",
+  "authors_or_org": "Authors of International Journal of Coal Science & Technology review",
+  "year": 2026,
+  "doi": "10.1007/s40789-025-00847-5",
+  "url": "https://doi.org/10.1007/s40789-025-00847-5",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (International Journal of Coal Science & Technology)",
+  "locator": "Highlights; abstract",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-07",
+   "FLD-EN-05"
+  ]
+ },
+ {
+  "id": "SRC-PI0055",
+  "tier": "S2",
+  "title": "Underground hydrogen storage: A comprehensive review",
+  "authors_or_org": "Davood Zivar; Sunil Kumar; Jalal Foroozesh",
+  "year": 2021,
+  "doi": "10.1016/j.ijhydene.2020.08.138",
+  "url": "https://doi.org/10.1016/j.ijhydene.2020.08.138",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (International Journal of Hydrogen Energy)",
+  "locator": "Abstract; storage types (depleted reservoirs, aquifers, caverns)",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE_AND_CROSSREF",
+  "fields": [
+   "FLD-PI-07",
+   "FLD-EN-02"
+  ]
+ },
+ {
+  "id": "SRC-PI0056",
+  "tier": "S2",
+  "title": "A Review of Underground Hydrogen Storage in Depleted Oil and Gas Reservoirs",
+  "authors_or_org": "Song et al.",
+  "year": 2025,
+  "doi": "10.1155/er/9246074",
+  "url": "https://doi.org/10.1155/er/9246074",
+  "access_date": "2026-12-12",
+  "publisher": "Wiley (International Journal of Energy Research)",
+  "locator": "Abstract; Section 2.1 Integrity of the Caprock",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-07"
+  ]
+ },
+ {
+  "id": "SRC-PI0057",
+  "tier": "S2",
+  "title": "Review of micro seepage mechanisms in shale gas reservoirs",
+  "authors_or_org": "Zhang Liehui; Shan Baochao; Zhao Yulong; Guo Zhaoli",
+  "year": 2019,
+  "doi": "10.1016/j.ijheatmasstransfer.2019.04.141",
+  "url": "https://doi.org/10.1016/j.ijheatmasstransfer.2019.04.141",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (International Journal of Heat and Mass Transfer)",
+  "locator": "Abstract; gas transporting characteristics in shale nanopores",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-07",
+   "FLD-PI-01"
+  ]
+ },
+ {
+  "id": "SRC-PI0058",
+  "tier": "S2",
+  "title": "Chemical and Reactive Transport Processes Associated with Hydraulic Fracturing of Unconventional Oil/Gas Shales",
+  "authors_or_org": "Authors of Chemical Reviews review",
+  "year": 2022,
+  "doi": "10.1021/acs.chemrev.1c00504",
+  "url": "https://doi.org/10.1021/acs.chemrev.1c00504",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society (Chemical Reviews)",
+  "locator": "Abstract; recovery estimates <25% gas and <5% oil; HFF additive-mineral reactions",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-07",
+   "FLD-PI-04"
+  ]
+ },
+ {
+  "id": "SRC-PI0059",
+  "tier": "S2",
+  "title": "Gas Flow Models of Shale: A Review",
+  "authors_or_org": "Authors of Energy & Fuels review",
+  "year": 2021,
+  "doi": "10.1021/acs.energyfuels.0c04381",
+  "url": "https://doi.org/10.1021/acs.energyfuels.0c04381",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society (Energy & Fuels)",
+  "locator": "Abstract",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-07",
+   "FLD-PI-01"
+  ]
+ },
+ {
+  "id": "SRC-PI0060",
+  "tier": "S2",
+  "title": "Transport of Shale Gas in Microporous/Nanoporous Media: Molecular to Pore-Scale Simulations",
+  "authors_or_org": "Authors of Energy & Fuels review",
+  "year": 2020,
+  "doi": "10.1021/acs.energyfuels.0c03276",
+  "url": "https://doi.org/10.1021/acs.energyfuels.0c03276",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society (Energy & Fuels)",
+  "locator": "Abstract; MD, LBM and pore-network modelling discussion",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-07",
+   "FLD-PI-01"
+  ]
+ },
+ {
+  "id": "SRC-PI0061",
+  "tier": "S5",
+  "title": "Toward production from gas hydrates: Current status, assessment of resources, and simulation-based evaluation of technology and potential",
+  "authors_or_org": "G. J. Moridis; T. S. Collett; R. Boswell; M. Kurihara; M. T. Reagan; C. Koh; E. D. Sloan",
+  "year": 2008,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://pubs.usgs.gov/publication/70010015",
+  "access_date": "2026-12-12",
+  "publisher": "US Geological Survey / Society of Petroleum Engineers",
+  "locator": "Abstract and suggested citation (SPE Unconventional Reservoirs Conference, pp. 30-71)",
+  "verification_status": "VERIFIED_OFFICIAL_REPOSITORY",
+  "fields": [
+   "FLD-PI-07"
+  ]
+ },
+ {
+  "id": "SRC-PI0062",
+  "tier": "S2",
+  "title": "Review of Formation and Gas Characteristics in Shale Gas Reservoirs",
+  "authors_or_org": "Authors of Energies 13(20):5427",
+  "year": 2020,
+  "doi": "10.3390/en13205427",
+  "url": "https://doi.org/10.3390/en13205427",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Energies) 13(20):5427",
+  "locator": "Abstract; adsorbed-gas fraction discussion",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-07",
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0063",
+  "tier": "S2",
+  "title": "Phenomena in the froth phase of flotation - A review",
+  "authors_or_org": "Seher Ata",
+  "year": 2012,
+  "doi": "10.1016/j.minpro.2011.09.008",
+  "url": "https://doi.org/10.1016/j.minpro.2011.09.008",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (International Journal of Mineral Processing)",
+  "locator": "Abstract; Introduction; froth stability discussion",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0064",
+  "tier": "S2",
+  "title": "A Comparative and Critical Review of Flotation Mechanisms for Mineral Processing and Wastewater Treatment",
+  "authors_or_org": "Sasan Mirshekari; Hossein Kamran Haghighi; Mehdi Irannajad; Koorosh Behroozi",
+  "year": 2026,
+  "doi": "10.1007/s42461-026-01655-4",
+  "url": "https://doi.org/10.1007/s42461-026-01655-4",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Mining, Metallurgy & Exploration) 43:4833-4850",
+  "locator": "Abstract",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0065",
+  "tier": "S2",
+  "title": "A Review on Froth Washing in Flotation",
+  "authors_or_org": "Tawona Martin Jera; Clayton Bhondayi",
+  "year": 2022,
+  "doi": "10.3390/min12111462",
+  "url": "https://doi.org/10.3390/min12111462",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Minerals) 12(11):1462",
+  "locator": "Abstract; froth-washing systems and industrial uptake",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0066",
+  "tier": "S2",
+  "title": "Frothers in flotation: A review of performance and function in the context of chemical classification",
+  "authors_or_org": "Piotr Pawliszak; Bronwyn H. Bradshaw-Hajek; William Skinner; David A. Beattie; Marta Krasowska",
+  "year": 2024,
+  "doi": "10.1016/j.mineng.2023.108567",
+  "url": "https://doi.org/10.1016/j.mineng.2023.108567",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Minerals Engineering)",
+  "locator": "Abstract; Highlights",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0068",
+  "tier": "S2",
+  "title": "Solvometallurgy: An Emerging Branch of Extractive Metallurgy",
+  "authors_or_org": "Koen Binnemans; Peter Tom Jones",
+  "year": 2017,
+  "doi": "10.1007/s40831-017-0128-2",
+  "url": "https://doi.org/10.1007/s40831-017-0128-2",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Journal of Sustainable Metallurgy)",
+  "locator": "Abstract; non-aqueous solvent extraction section; TRL statement",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0069",
+  "tier": "S2",
+  "title": "Prospects for solvent extraction processes in the Indian context for the recovery of base metals. A review",
+  "authors_or_org": "Vinay Kumar; S. K. Sahu; B. D. Pandey",
+  "year": 2010,
+  "doi": "10.1016/j.hydromet.2010.02.016",
+  "url": "https://doi.org/10.1016/j.hydromet.2010.02.016",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Hydrometallurgy) 103:45-53",
+  "locator": "Abstract; introduction; conclusions",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0070",
+  "tier": "S2",
+  "title": "Advancements in Rare Earth Elements Leaching and Separation Process: A Review",
+  "authors_or_org": "D. Asubonteng; A. Mahtar; S. T. H. Zaidi; et al.",
+  "year": 2026,
+  "doi": "10.1007/s42461-026-01477-4",
+  "url": "https://doi.org/10.1007/s42461-026-01477-4",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Mining, Metallurgy & Exploration) 43:1359-1381",
+  "locator": "Article metadata and abstract",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0071",
+  "tier": "S2",
+  "title": "Transitioning Ammonia Production: Green Hydrogen-Based Haber-Bosch and Emerging Nitrogen Reduction Technologies",
+  "authors_or_org": "Authors of Hydrogen 7(2):49",
+  "year": 2024,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://www.mdpi.com/2571-8797/7/2/49",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Hydrogen) 7(2):49",
+  "locator": "Sections 1 and 4; green Haber-Bosch schematic",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08",
+   "FLD-EN-02"
+  ]
+ },
+ {
+  "id": "SRC-PI0072",
+  "tier": "S2",
+  "title": "Review and Prospect of Uranium Hydrometallurgy in China",
+  "authors_or_org": "SU Xue-bin; YUAN Yuan; JIA Xiu-min; et al.",
+  "year": 2025,
+  "doi": "10.7538/hhx.2025.47.04.0313",
+  "url": "https://doi.org/10.7538/hhx.2025.47.04.0313",
+  "access_date": "2026-12-12",
+  "publisher": "Journal of Nuclear and Radiochemistry 47(4):313-326",
+  "locator": "Abstract; typical uranium hydrometallurgy process discussion",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0073",
+  "tier": "S2",
+  "title": "Solvent extraction of uranium from an acidic medium for the front-end of nuclear fuel cycle: from mechanisms understanding to innovative process design",
+  "authors_or_org": "Fabrice Giusti; Elise Guerinoni; David Lemire; Marine Thimotee; Guilhem Arrachart; Sandrine Dourdain; Stephane Pellet-Rostaing",
+  "year": 2024,
+  "doi": "10.5802/crchim.293",
+  "url": "https://doi.org/10.5802/crchim.293",
+  "access_date": "2026-12-12",
+  "publisher": "Comptes Rendus Chimie (Centre Mersenne) 27(S4):153-183",
+  "locator": "Abstract; introduction to nuclear fuel cycle front/back end",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE_AND_PDF",
+  "fields": [
+   "FLD-PI-08",
+   "FLD-SE-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0074",
+  "tier": "S2",
+  "title": "Process intensification of element extraction using centrifugal contactors in the nuclear fuel cycle",
+  "authors_or_org": "Alastair Baker; Alex Fells; Michael J. Carrott; Chris J. Maher; Bruce C. Hanson",
+  "year": 2022,
+  "doi": "10.1039/d2cs00192f",
+  "url": "https://doi.org/10.1039/d2cs00192f",
+  "access_date": "2026-12-12",
+  "publisher": "Royal Society of Chemistry (Chemical Society Reviews) 51(10):3964-3999",
+  "locator": "Abstract; aims and objectives; conclusions",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08",
+   "FLD-SE-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0075",
+  "tier": "S2",
+  "title": "An overview of solvent extraction processes developed in Europe for advanced nuclear fuel recycling, Part 2 - homogeneous recycling",
+  "authors_or_org": "Authors of Solvent Extraction and Ion Exchange review",
+  "year": 2021,
+  "doi": "10.1080/01496395.2021.2001531",
+  "url": "https://doi.org/10.1080/01496395.2021.2001531",
+  "access_date": "2026-12-12",
+  "publisher": "Taylor & Francis (Solvent Extraction and Ion Exchange)",
+  "locator": "Abstract; GANEX-1 and GANEX-2 cycle descriptions",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08",
+   "FLD-SE-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0076",
+  "tier": "S5",
+  "title": "EMEP/EEA air pollutant emission inventory guidebook 2023, Chapter 2.A.1 Cement production",
+  "authors_or_org": "European Environment Agency / EMEP",
+  "year": 2023,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://www.eea.europa.eu/en/analysis/publications/emep-eea-guidebook-2023/part-b-sectoral-guidance-chapters/2-industrial-processes-and-product-use/2-a-mineral-products/2-a-1-cement-production-2023/@@download/file",
+  "access_date": "2026-12-12",
+  "publisher": "European Environment Agency",
+  "locator": "Section 2.1 Process description; calcination and clinkering temperatures; energy demand",
+  "verification_status": "VERIFIED_OFFICIAL_REPORT_PDF",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0077",
+  "tier": "S1",
+  "title": "Global CO2 emissions from cement production, 1928-2018",
+  "authors_or_org": "Robbie M. Andrew",
+  "year": 2019,
+  "doi": "10.5194/essd-11-1675-2019",
+  "url": "https://doi.org/10.5194/essd-11-1675-2019",
+  "access_date": "2026-12-12",
+  "publisher": "Copernicus (Earth System Science Data) 11:1675-1710",
+  "locator": "Abstract; 2018 process emissions estimate",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0078",
+  "tier": "S2",
+  "title": "Alternative Clinker Technologies for Reducing Carbon Emissions in Cement Industry: A Critical Review",
+  "authors_or_org": "Authors of Materials 15(1):209",
+  "year": 2022,
+  "doi": "10.3390/ma15010209",
+  "url": "https://doi.org/10.3390/ma15010209",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Materials) 15(1):209",
+  "locator": "Abstract; Table 1 alternative clinker technologies",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0079",
+  "tier": "S5",
+  "title": "Large Volume Inorganic Chemicals - Ammonia, Acids and Fertilisers (BAT Reference Document)",
+  "authors_or_org": "European Commission, Joint Research Centre",
+  "year": 2007,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2022-03/LVIC-AAF.pdf",
+  "access_date": "2026-12-12",
+  "publisher": "European Commission JRC",
+  "locator": "Executive Summary; Chapter 4.2.2 Sulfuric acid catalysts",
+  "verification_status": "VERIFIED_OFFICIAL_REPORT_PDF",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0080",
+  "tier": "S5",
+  "title": "AP-42 Chapter 8.10 Sulfuric Acid",
+  "authors_or_org": "US Environmental Protection Agency",
+  "year": 1995,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://gaftp.epa.gov/ap42/ch08/s10/final/c08s10_1995.pdf",
+  "access_date": "2026-12-12",
+  "publisher": "US EPA",
+  "locator": "Sections 8.10.1-8.10.2; contact-process reactions and catalyst description",
+  "verification_status": "VERIFIED_OFFICIAL_REPORT_PDF",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0081",
+  "tier": "S3",
+  "title": "Sulfuric Acid Manufacture: Analysis, Control and Optimization",
+  "authors_or_org": "Matt King; Michael Moats; William G. Davenport; Matthew J. King",
+  "year": 2005,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://shop.elsevier.com/books/sulfuric-acid-manufacture/king/978-0-08-044428-4",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier",
+  "locator": "Book description and chapter list",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0082",
+  "tier": "S3",
+  "title": "Cement Production Technology: Principles and Practice, 2nd Edition",
+  "authors_or_org": "Anjan Kumar Chatterjee",
+  "year": 2026,
+  "doi": "10.1201/9781003563006",
+  "url": "https://doi.org/10.1201/9781003563006",
+  "access_date": "2026-12-12",
+  "publisher": "CRC Press (Taylor & Francis)",
+  "locator": "Book description; chapters 5-6",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0083",
+  "tier": "S2",
+  "title": "Towards a net zero built environment: decarbonisation of the UK cement industry",
+  "authors_or_org": "Authors of npj Materials Sustainability article",
+  "year": 2025,
+  "doi": "10.1038/s44296-025-00052-0",
+  "url": "https://doi.org/10.1038/s44296-025-00052-0",
+  "access_date": "2026-12-12",
+  "publisher": "Nature Portfolio (npj Materials Sustainability)",
+  "locator": "Overview of cement production; calcination emissions statement",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0084",
+  "tier": "S2",
+  "title": "Solvent Extraction and Isolation Strategies for Uranium, Thorium, and Radium in Rare Earth Element Recovery from Ores: A Review",
+  "authors_or_org": "Authors of Solvent Extraction and Ion Exchange review",
+  "year": 2025,
+  "doi": "10.1080/07366299.2025.2580668",
+  "url": "https://doi.org/10.1080/07366299.2025.2580668",
+  "access_date": "2026-12-12",
+  "publisher": "Taylor & Francis (Solvent Extraction and Ion Exchange)",
+  "locator": "Abstract; extractant-class comparison",
+  "verification_status": "VERIFIED_PUBLISHER_PAGE",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0085",
+  "tier": "S2",
+  "title": "On-Line Thermally Induced Evolved Gas Analysis: An Update—Part 2: EGA-FTIR",
+  "authors_or_org": "Giuseppina Gullifa; Laura Barone; Elena Papa; Stefano Materazzi; Roberta Risoluti",
+  "year": 2022,
+  "doi": "10.3390/molecules27248926",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9788466/",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Molecules); open-access copy in US National Library of Medicine PMC",
+  "locator": "Molecules 27(24), 8926; Abstract; section 1 (heated transfer line/coupling principle) and section 9 (Applications to Oil and Bitumen)",
+  "verification_status": "VERIFIED_FULL_TEXT",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0086",
+  "tier": "S1",
+  "title": "Thermoanalytical evaluation of asphaltene heavy fractions obtained from petroleum extraction",
+  "authors_or_org": "Michelle Goncalves Mothe; Mauricio Perin; Larissa Morais Viana; Maria Luisa Aleixo Goncalves; Sergio Neves Monteiro; Cheila Goncalves Mothe",
+  "year": 2026,
+  "doi": "10.1007/s10973-025-15118-3",
+  "url": "https://doi.org/10.1007/s10973-025-15118-3",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Journal of Thermal Analysis and Calorimetry)",
+  "locator": "J. Therm. Anal. Calorim. 151(4), 3249-3260; first online 31 January 2026; abstract retrieved via Crossref; ASTM D6560 extraction, TG/DTG/DTA and FTIR comparison with asphaltene standard",
+  "verification_status": "VERIFIED_CROSSREF",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0087",
+  "tier": "S1",
+  "title": "Investigation of Island/Single-Core- and Archipelago/Multicore-Enriched Asphaltenes and Their Solubility Fractions by Thermal Analysis Coupled with High-Resolution Fourier Transform Ion Cyclotron Resonance Mass Spectrometry",
+  "authors_or_org": "Anika Neumann; Martha Liliana Chacon-Patino; Ryan P. Rodgers; Christopher P. Ruger; Ralf Zimmermann",
+  "year": 2021,
+  "doi": "10.1021/acs.energyfuels.0c03751",
+  "url": "https://doi.org/10.1021/acs.energyfuels.0c03751",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society (Energy & Fuels)",
+  "locator": "Energy Fuels 35(5), 3808-3824; bibliographic metadata verified via Crossref API record; island/archipelago-enriched fractions and thermal analysis coupled to FT-ICR MS",
+  "verification_status": "VERIFIED_CROSSREF",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0088",
+  "tier": "S2",
+  "title": "Deciphering structure and aggregation in asphaltenes: hypothesis-driven design and development of synthetic model compounds",
+  "authors_or_org": "David E. Scott; Matthias Schulze; Jeffrey M. Stryker; Rik R. Tykwinski",
+  "year": 2021,
+  "doi": "10.1039/d1cs00048a",
+  "url": "https://doi.org/10.1039/d1cs00048a",
+  "access_date": "2026-12-12",
+  "publisher": "Royal Society of Chemistry (Chemical Society Reviews)",
+  "locator": "Chem. Soc. Rev. 50(16), 9202-9239; abstract and bibliographic metadata verified via Crossref API record; archipelago defined as multiple PAH islands tethered by alkyl bridges",
+  "verification_status": "VERIFIED_CROSSREF",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0089",
+  "tier": "S1",
+  "title": "Crude oil characterization using TGA-DTA, TGA-FTIR and TGA-MS techniques",
+  "authors_or_org": "M. V. Kok; M. A. Varfolomeev; D. K. Nurgaliev",
+  "year": 2017,
+  "doi": "10.1016/j.petrol.2016.12.018",
+  "url": "https://doi.org/10.1016/j.petrol.2016.12.018",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier (Journal of Petroleum Science and Engineering)",
+  "locator": "Title, authors, year and DOI verified from the Crossref reference list of SRC-PI0086; TGA-DTA/TGA-FTIR/TGA-MS characterization of crude oil",
+  "verification_status": "VERIFIED_CROSSREF_REFERENCE",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0090",
+  "tier": "S1",
+  "title": "TG-DSC and TG-FTIR analysis of heavy fuel oil and vacuum residual oil pyrolysis and combustion: characterization, kinetics, and evolved gas analysis",
+  "authors_or_org": "M. AlAbbad; R. Gautam; E. G. Romero; S. Saxena; E. Barradah; O. Chatakonda; et al.",
+  "year": 2023,
+  "doi": "10.1007/s10973-022-11871-x",
+  "url": "https://doi.org/10.1007/s10973-022-11871-x",
+  "access_date": "2026-12-12",
+  "publisher": "Springer (Journal of Thermal Analysis and Calorimetry)",
+  "locator": "Title, authors, year and DOI verified from the Crossref reference list of SRC-PI0086; TG-FTIR evolved gas analysis of heavy petroleum fractions",
+  "verification_status": "VERIFIED_CROSSREF_REFERENCE",
+  "fields": [
+   "FLD-PI-03"
+  ]
+ },
+ {
+  "id": "SRC-PI0091",
+  "tier": "S1",
+  "title": "Detailed Modeling of Kraft Pulping Chemistry. Delignification",
+  "authors_or_org": "Olesya Fearon; Susanna Kuitunen; Kyosti Ruuttunen; Ville Alopaeus; Tapani Vuorinen",
+  "year": 2020,
+  "doi": "10.1021/acs.iecr.0c02110",
+  "url": "https://doi.org/10.1021/acs.iecr.0c02110",
+  "access_date": "2026-12-12",
+  "publisher": "American Chemical Society (Industrial & Engineering Chemistry Research)",
+  "locator": "Ind. Eng. Chem. Res. 59(29), 12977-12985; abstract verified via Crossref API record; phenomena-based delignification model validated on pine wood meal",
+  "verification_status": "VERIFIED_CROSSREF",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0092",
+  "tier": "S2",
+  "title": "Is Kraft Pulping the Future of Biorefineries? A Perspective on the Sustainability of Lignocellulosic Product Development",
+  "authors_or_org": "Kalavathy Rajan; Paula Berton; Robin D Rogers; Julia L Shamshina",
+  "year": 2024,
+  "doi": "10.3390/polym16233438",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11644358/",
+  "access_date": "2026-12-12",
+  "publisher": "MDPI (Polymers); open-access copy in US National Library of Medicine PMC",
+  "locator": "Polymers 16(23), 3438; section 3 (kraft conditions 145-170 C, 6-7 bar, 2-4 h; black liquor; mill counts and production figures are dated source-reported snapshots)",
+  "verification_status": "VERIFIED_FULL_TEXT",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0093",
+  "tier": "S5",
+  "title": "Mineral Commodity Summaries 2024 - Sulfur",
+  "authors_or_org": "U.S. Geological Survey (USGS)",
+  "year": 2024,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-sulfur.pdf",
+  "access_date": "2026-12-12",
+  "publisher": "U.S. Geological Survey",
+  "locator": "World sulfur production table; world total 82,000 thousand metric tons (2023 estimate/2024 forecast); note: reports elemental sulfur, not sulfuric acid output; figures confirmed via search-result table excerpt, PDF not directly parsed",
+  "verification_status": "VERIFIED_SEARCH_SNIPPET",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0094",
+  "tier": "S3",
+  "title": "Haber-Bosch Process (ScienceDirect Topics engineering overview)",
+  "authors_or_org": "Elsevier ScienceDirect Topics (reference-work overview)",
+  "year": 2026,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://sciencedirect.com/topics/engineering/haber-bosch-process",
+  "access_date": "2026-12-12",
+  "publisher": "Elsevier",
+  "locator": "Overview statement: process carried out at 400-500 C and 10-30 MPa over an iron catalyst; text confirmed via search-result excerpt, page not directly fetched",
+  "verification_status": "VERIFIED_SEARCH_SNIPPET",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ },
+ {
+  "id": "SRC-PI0095",
+  "tier": "S3",
+  "title": "Haber-Bosch process | Definition, Conditions, Importance, & Facts",
+  "authors_or_org": "Encyclopaedia Britannica",
+  "year": 2026,
+  "doi": "DOI_NOT_AVAILABLE",
+  "url": "https://www.britannica.com/technology/Haber-Bosch-process",
+  "access_date": "2026-12-12",
+  "publisher": "Encyclopaedia Britannica",
+  "locator": "Commercial production statement: pressures of 200-400 atmospheres and temperatures of 400-650 C; text confirmed via search-result excerpt, page not directly fetched (403 on direct access)",
+  "verification_status": "VERIFIED_SEARCH_SNIPPET",
+  "fields": [
+   "FLD-PI-08"
+  ]
+ }
+]

@@ -1,0 +1,1168 @@
+[
+  {
+    "id": "SRC-EN0001",
+    "tier": "S5",
+    "title": "Fuel Cell Handbook, Seventh Edition",
+    "authors_or_org": "U.S. Department of Energy, National Energy Technology Laboratory (NETL)",
+    "year": 2004,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://netl.doe.gov/sites/default/files/netl-file/FCHandbook7.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. DOE / NETL",
+    "locator": "Chapter 3 (Fuel Cell Electrochemistry); Chapter 4 (Fuel Cell Performance)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-01",
+      "FLD-EN-02"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0002",
+    "tier": "S2",
+    "title": "Electrocatalysis in Alkaline Media and Alkaline Membrane-Based Energy Technologies",
+    "authors_or_org": "Yang, Y., et al.",
+    "year": 2022,
+    "doi": "10.1021/acs.chemrev.1c00331",
+    "url": "https://doi.org/10.1021/acs.chemrev.1c00331",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society (Chemical Reviews)",
+    "locator": "Chemical Reviews 122(6), 2022",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-01",
+      "FLD-EN-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1021/acs.chemrev.1c00331"
+  },
+  {
+    "id": "SRC-EN0003",
+    "tier": "S2",
+    "title": "Design of electrocatalysts for oxygen- and hydrogen-involving energy conversion reactions",
+    "authors_or_org": "Chemical Society Reviews (author list not captured in retrieved record)",
+    "year": 2015,
+    "doi": "10.1039/c4cs00470a",
+    "url": "https://pubs.rsc.org/en/content/articlelanding/10.1039/c4cs00470a",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry (Chemical Society Reviews)",
+    "locator": "Chem. Soc. Rev., 2015, DOI 10.1039/c4cs00470a",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-01"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1039/c4cs00470a"
+  },
+  {
+    "id": "SRC-EN0004",
+    "tier": "S2",
+    "title": "Progress in Flow Battery Research and Development",
+    "authors_or_org": "Skyllas-Kazacos, M., Chakrabarti, M. H., Hajimolana, S. A., Mjalli, F. S., Saleem, M.",
+    "year": 2011,
+    "doi": "10.1149/1.3599565",
+    "url": "http://dx.doi.org/10.1149/1.3599565",
+    "access_date": "2026-12-12",
+    "publisher": "ECS / IOP Publishing (Journal of The Electrochemical Society)",
+    "locator": "J. Electrochem. Soc. 158(8): R55-R79",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-01"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1149/1.3599565"
+  },
+  {
+    "id": "SRC-EN0005",
+    "tier": "S2",
+    "title": "Redox Species of Redox Flow Batteries: A Review",
+    "authors_or_org": "Pan, F., Wang, Q.",
+    "year": 2015,
+    "doi": "10.3390/molecules201119711",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6332057/",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI (Molecules)",
+    "locator": "Molecules 20(11): 20499-20517; Abstract and section 1",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-01"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3390/molecules201119711"
+  },
+  {
+    "id": "SRC-EN0006",
+    "tier": "S5",
+    "title": "Fundamental Studies of Electrocatalysis for Low Temperature Fuel Cells (progress report)",
+    "authors_or_org": "Markovic, N. (U.S. DOE Hydrogen and Fuel Cell Technologies Program)",
+    "year": 2010,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/progress10/v_p_8_markovic.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. DOE Hydrogen and Fuel Cell Technologies Program",
+    "locator": "Progress report PDF, p. 1 (ORR limitation statement)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-01"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0007",
+    "tier": "S5",
+    "title": "Global Hydrogen Trade to Meet the 1.5°C Climate Goal: Part III - Green Hydrogen Cost and Potential",
+    "authors_or_org": "International Renewable Energy Agency (IRENA)",
+    "year": 2022,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://irena.org/-/media/Files/IRENA/Agency/Publication/2022/May/IRENA_Global_Hydrogen_Trade_Costs_2022.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "IRENA",
+    "locator": "Report pp. 1-3 (LCOH scenarios); IRENA electrolyser-costs topic page",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-02"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0008",
+    "tier": "S4",
+    "title": "IEA/JRC Hydrogen Technology Assessment: alkaline, PEM, solid oxide and anion-exchange membrane electrolysis",
+    "authors_or_org": "Joint Research Centre (European Commission)",
+    "year": 2022,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC130683/2022.5468_kjna31282enn.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "European Commission, Joint Research Centre (JRC)",
+    "locator": "Report JRC130683, section listing main electrolysis technologies",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-02"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0009",
+    "tier": "S5",
+    "title": "Renewable energy statistics 2023 - highlights",
+    "authors_or_org": "International Renewable Energy Agency (IRENA)",
+    "year": 2023,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/Jul/Renewable_energy_highlights_July_2023.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "IRENA",
+    "locator": "Highlights PDF, bioenergy generation breakdown paragraph",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-03"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0010",
+    "tier": "S5",
+    "title": "Renewable power generation costs in 2023",
+    "authors_or_org": "International Renewable Energy Agency (IRENA)",
+    "year": 2024,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://testing.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Sep/IRENA_Renewable_power_generation_costs_in_2023.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "IRENA",
+    "locator": "Report, geothermal LCOE paragraph (USD 0.071/kWh in 2023)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-03"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0011",
+    "tier": "S2",
+    "title": "Biomass gasification for syngas and biochar co-production",
+    "authors_or_org": "Yao, Z., et al.",
+    "year": 2018,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0306261917315003",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier (Applied Energy)",
+    "locator": "Applied Energy, review abstract (comparison of slow/fast pyrolysis, gasification, torrefaction)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-03"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0012",
+    "tier": "S2",
+    "title": "Review of the pyrolysis platform for coproducing bio-oil and biochar",
+    "authors_or_org": "Laird, D. A., et al.",
+    "year": 2009,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.css.cornell.edu/faculty/lehmann/publ/BiofBioproBioref%203,%20547-562,%202009%20Laird.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (Biofuels, Bioproducts and Biorefining)",
+    "locator": "Review abstract; Biofpr 3: 547-562",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-03"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0013",
+    "tier": "S2",
+    "title": "Bioenergy and biofuel production from biomass using thermochemical conversions technologies - a review",
+    "authors_or_org": "AIMS Press (author list not captured in retrieved record)",
+    "year": 2022,
+    "doi": "10.3934/energy.2022030",
+    "url": "https://aimspress.com/article/doi/10.3934/energy.2022030",
+    "access_date": "2026-12-12",
+    "publisher": "AIMS Press (AIMS Energy)",
+    "locator": "Review, thermochemical pathway classification (torrefaction/combustion/gasification/pyrolysis; liquefaction/SCWG)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3934/energy.2022030"
+  },
+  {
+    "id": "SRC-EN0014",
+    "tier": "S5",
+    "title": "Technology Strategy Assessment - Thermal Energy Storage",
+    "authors_or_org": "U.S. Department of Energy (Office of Energy Efficiency and Renewable Energy)",
+    "year": 2023,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://energy.gov/sites/default/files/2023-07/Technology%20Strategy%20Assessment%20-%20Thermal%20Energy%20Storage.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. DOE",
+    "locator": "Assessment PDF, molten nitrate salt (solar salt 60% NaNO3/40% KNO3) paragraph",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-04"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0015",
+    "tier": "S5",
+    "title": "Energy Storage Handbook, Chapter 12: Thermal Energy Storage Technologies",
+    "authors_or_org": "Sandia National Laboratories (U.S. DOE)",
+    "year": 2020,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://sandia.gov/ess-ssl/wp-content/uploads/2020/12/ESHB_Ch12_Thermal_Ho.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "Sandia National Laboratories / U.S. DOE",
+    "locator": "Chapter 12, high-temperature latent storage (silicon ~1400 °C) subsection",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-04"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0016",
+    "tier": "S2",
+    "title": "Review on the challenges of salt phase change materials for energy storage",
+    "authors_or_org": "Ong, T. C., et al.",
+    "year": 2024,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.sciencedirect.com/science/article/pii/S135943112302063X",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier (Applied Thermal Engineering)",
+    "locator": "Review abstract (eutectic salt PCMs, low cost, challenges)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-04"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0017",
+    "tier": "S4",
+    "title": "Thermal Storage System - Concentrating Solar-Thermal Power Basics",
+    "authors_or_org": "U.S. Department of Energy (Clean Energy Innovation)",
+    "year": 2024,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://energy.gov/cmei/systems/thermal-storage-system-concentrating-solar-thermal-power-basics",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. DOE",
+    "locator": "Web page, paragraph on SEGS (mineral oil) and Solar Two (molten salt)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-04"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0018",
+    "tier": "S5",
+    "title": "IPCC Special Report on Carbon dioxide Capture and Storage",
+    "authors_or_org": "Intergovernmental Panel on Climate Change (B. Metz, O. Davidson, H. de Coninck, M. Loos, L. Meyer, eds.)",
+    "year": 2005,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.ipcc.ch/site/assets/uploads/2018/03/srccs_wholereport.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "Cambridge University Press for IPCC",
+    "locator": "Summary for Policymakers; Chapters 3 (capture) and 5 (geological storage)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0019",
+    "tier": "S5",
+    "title": "Carbon Capture, Utilisation and Storage - Energy System (IEA CCUS hub, data current to June 2026)",
+    "authors_or_org": "International Energy Agency (IEA)",
+    "year": 2026,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://iea.org/fuels-and-technologies/carbon-capture-utilisation-and-storage",
+    "access_date": "2026-12-12",
+    "publisher": "IEA",
+    "locator": "Landing page, 'Latest findings' section (CCUS Projects Explorer; installed CO2 capture capacity 2015-2024)",
+    "verification_status": "VERIFIED_LANDING_PAGE",
+    "fields": [
+      "FLD-EN-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0020",
+    "tier": "S5",
+    "title": "CCUS in Clean Energy Transitions (flagship report)",
+    "authors_or_org": "International Energy Agency (IEA)",
+    "year": 2020,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://iea.org/reports/ccus-in-clean-energy-transitions",
+    "access_date": "2026-12-12",
+    "publisher": "IEA",
+    "locator": "Report chapter 'CCUS technology innovation' (natural gas processing/ethanol/methanol/hydrogen plants at TRL 9-11)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0021",
+    "tier": "S2",
+    "title": "Highly effective hydrogenation of CO2 to methanol over Cu/ZnO/Al2O3 catalyst",
+    "authors_or_org": "Yusuf, N., et al.",
+    "year": 2023,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0016236122028514",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier (Fuel)",
+    "locator": "Article abstract/intro (CO2 hydrogenation to methanol as a promising utilisation route)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0022",
+    "tier": "S5",
+    "title": "About CCUS",
+    "authors_or_org": "International Energy Agency (IEA)",
+    "year": 2022,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.iea.org/reports/about-ccus",
+    "access_date": "2026-12-12",
+    "publisher": "IEA",
+    "locator": "Report page (facilities capture more than 40 MtCO2 per year)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0023",
+    "tier": "S5",
+    "title": "IPCC SRCCS Chapter 5: Underground geological storage",
+    "authors_or_org": "Intergovernmental Panel on Climate Change",
+    "year": 2005,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.ipcc.ch/site/assets/uploads/2018/03/srccs_chapter5-1.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "IPCC",
+    "locator": "Chapter 5, Figure 5.2 discussion (CO2 becomes dense supercritical state at ~800 m or greater)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0024",
+    "tier": "S5",
+    "title": "Emission Control Technologies (Air Pollution Control Technology chapter)",
+    "authors_or_org": "U.S. Environmental Protection Agency (EPA)",
+    "year": 2019,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://epa.gov/sites/default/files/2019-03/documents/chapter_5.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. EPA",
+    "locator": "Chapter 5, SCR section (SCR achieves greater NOx reductions than SNCR due to catalyst)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-06"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0025",
+    "tier": "S5",
+    "title": "Air Pollution Control Technology Fact Sheet: Fabric Filter (Reverse-Air/Shaker types)",
+    "authors_or_org": "U.S. Environmental Protection Agency (EPA)",
+    "year": 1998,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100RQ6R.TXT",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. EPA (NEPIS)",
+    "locator": "Fact sheet, 'Achievable Emission Limits/Reductions' (new equipment design efficiency 99-99.9%)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-06"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0026",
+    "tier": "S5",
+    "title": "AP-42 Supplement E: Compilation of Air Pollutant Emission Factors, Volume 1 (Stationary Point and Area Sources)",
+    "authors_or_org": "U.S. Environmental Protection Agency (EPA)",
+    "year": 2008,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=2000UQBK.TXT",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. EPA (NEPIS)",
+    "locator": "Supplement E, particulate control devices list (ESP, fabric filter, wet scrubber, cyclone)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-06"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0027",
+    "tier": "S5",
+    "title": "Cost Reports and Guidance for Air Pollution Regulations",
+    "authors_or_org": "U.S. Environmental Protection Agency (EPA)",
+    "year": 2024,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://epa.gov/economic-and-cost-analysis-air-pollution-regulations/cost-reports-and-guidance-air-pollution",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. EPA",
+    "locator": "Web page, list of control categories (VOC, PM, NOx, acid gases SO2/HCl)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-06"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0028",
+    "tier": "S2",
+    "title": "Membrane-Based Processes Used in Municipal Wastewater Treatment for Water Reuse: State-Of-The-Art and Performance Analysis",
+    "authors_or_org": "Yang, J., Monnot, M., Ercolei, L., Moulin, P.",
+    "year": 2020,
+    "doi": "10.3390/membranes10060131",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7344726/",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI (Membranes)",
+    "locator": "Membranes 10(6):131; abstract and WHO 2006 reuse guideline discussion",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3390/membranes10060131"
+  },
+  {
+    "id": "SRC-EN0029",
+    "tier": "S5",
+    "title": "The United Nations World Water Development Report 2017: Wastewater - The Untapped Resource",
+    "authors_or_org": "UNESCO / UN-Water",
+    "year": 2017,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://unesdoc.unesco.org/ark:/48223/pf0000247153",
+    "access_date": "2026-12-12",
+    "publisher": "UNESCO",
+    "locator": "Report, wastewater reuse definition and beneficial-use discussion",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-07"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0030",
+    "tier": "S5",
+    "title": "2012 Guidelines for Water Reuse",
+    "authors_or_org": "U.S. Environmental Protection Agency (EPA)",
+    "year": 2012,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://epa.gov/sites/default/files/2019-08/documents/2012-guidelines-water-reuse.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. EPA",
+    "locator": "Guidelines PDF, WHO/EPA guideline context section",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-07"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0031",
+    "tier": "S2",
+    "title": "Advanced oxidation processes for water and wastewater treatment",
+    "authors_or_org": "Hübner, U., et al.",
+    "year": 2024,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11079112/",
+    "access_date": "2026-12-12",
+    "publisher": "PMC / review journal",
+    "locator": "Review, oxidant/radical generation section",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-07"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0032",
+    "tier": "S2",
+    "title": "A review of the recent advances on the treatment of industrial wastewaters by Sulfate Radical-based Advanced Oxidation Processes (SR-AOPs)",
+    "authors_or_org": "Giannakis, S., et al.",
+    "year": 2021,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S1385894720332113",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier (Chemical Engineering Journal)",
+    "locator": "Review abstract (SR-AOP advantages)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-07"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0033",
+    "tier": "S5",
+    "title": "Global Waste Management Outlook 2024",
+    "authors_or_org": "UN Environment Programme (UNEP), jointly with International Solid Waste Association (ISWA)",
+    "year": 2024,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.unep.org/en/publications/report/global-waste-management-outlook-2024",
+    "access_date": "2026-12-12",
+    "publisher": "UNEP",
+    "locator": "Landing page 'Key findings' (MSW 2.1→3.8 billion tonnes; costs USD 252/361/640.3/270.2 bn; circular gain USD 108.5 bn/yr)",
+    "verification_status": "VERIFIED_LANDING_PAGE",
+    "fields": [
+      "FLD-EN-08",
+      "FLD-EN-09"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0034",
+    "tier": "S5",
+    "title": "Turning off the Tap: How the world can end plastic pollution and create a circular economy",
+    "authors_or_org": "UN Environment Programme (UNEP)",
+    "year": 2023,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.unep.org/en/publications/report/turning-tap-how-world-can-end-plastic-pollution-and-create-circular-economy",
+    "access_date": "2026-12-12",
+    "publisher": "UNEP",
+    "locator": "Report landing page (integrated systemic shift from linear to circular economy)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-08"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0035",
+    "tier": "S2",
+    "title": "Revitalizing the circular economy: An exploration of e-waste recycling (review)",
+    "authors_or_org": "Elgarahy, A. M., et al.",
+    "year": 2024,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2949839224000671",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Review abstract (global e-waste generation trends and recycling advancements)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-08"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0036",
+    "tier": "S5",
+    "title": "E-waste Statistics Guidelines on Classification, Reporting and Indicators, Third Edition",
+    "authors_or_org": "UNEP, International Telecommunication Union (ITU), International Solid Waste Association (ISWA)",
+    "year": 2026,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://sdgs.unep.org/sites/default/files/2026-05/E-waste-Statistics-Guidelines-Third-Edition.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "UNEP",
+    "locator": "Guidelines, foreword (origin of e-waste statistics collaboration in 2017)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-08"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0037",
+    "tier": "S2",
+    "title": "Recent advances in chemical recycling and upcycling of plastic waste into valuable materials, chemicals, and energy: a comprehensive review",
+    "authors_or_org": "RSC Sustainability (author list not captured in retrieved record)",
+    "year": 2026,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://pubs.rsc.org/en/content/articlepdf/2026/su/d5su00506j",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry (RSC Sustainability)",
+    "locator": "Review introduction (mechanical vs chemical recycling context)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-08"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0038",
+    "tier": "S5",
+    "title": "Waste to Energy (Summary)",
+    "authors_or_org": "UN Environment Programme (UNEP) / ISWA",
+    "year": 2018,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://wedocs.unep.org/bitstream/handle/20.500.11822/28388/WTESum.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "UNEP",
+    "locator": "Summary PDF (incineration share and energy recovery figures)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-08"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0039",
+    "tier": "S3",
+    "title": "Green Chemistry: Theory and Practice",
+    "authors_or_org": "Anastas, P. T., Warner, J. C.",
+    "year": 1998,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://global.oup.com/academic/product/green-chemistry-9780198506980",
+    "access_date": "2026-12-12",
+    "publisher": "Oxford University Press",
+    "locator": "Book, twelve principles (p. 30 in common reprints); Oxford Academic record",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-09"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0040",
+    "tier": "S4",
+    "title": "12 Principles of Green Chemistry",
+    "authors_or_org": "American Chemical Society (ACS) Green Chemistry Institute",
+    "year": 2024,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.acs.org/green-chemistry-sustainability/principles/12-principles-of-green-chemistry.html",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society",
+    "locator": "Web page, list of 12 principles and attribution to Anastas & Warner (1998)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-09"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0041",
+    "tier": "S4",
+    "title": "ISO 14040 and ISO 14044: The Standards Behind Every LCA (secondary explanation of ISO 14040:2006 and ISO 14044:2006)",
+    "authors_or_org": "2.-0 LCA consultants (secondary source; underlying standards ISO 14040:2006 / ISO 14044:2006)",
+    "year": 2023,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://2-0-lca.com/resources/what-is-lca/iso-14040-and-44/",
+    "access_date": "2026-12-12",
+    "publisher": "2.-0 LCA consultants",
+    "locator": "Web page (four LCA phases; distinction between 14040 principles/framework and 14044 requirements/guidelines)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-09"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0042",
+    "tier": "S5",
+    "title": "Global Guidance Principles for Life Cycle Assessment Databases",
+    "authors_or_org": "UNEP / Life Cycle Initiative",
+    "year": 2011,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.lifecycleinitiative.org/wp-content/uploads/2012/12/2011%20-%20Global%20Guidance%20Principles.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "UNEP Life Cycle Initiative",
+    "locator": "Guidance document, reference to ISO 14040/14044 data collection sheets",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-09"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0043",
+    "tier": "S4",
+    "title": "Circular Economy - Definition and Glossary of Terms",
+    "authors_or_org": "Ellen MacArthur Foundation",
+    "year": 2024,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://ellenmacarthurfoundation.org/topics/circular-economy-introduction/glossary",
+    "access_date": "2026-12-12",
+    "publisher": "Ellen MacArthur Foundation",
+    "locator": "Glossary and overview pages (three principles: eliminate waste/pollution, circulate products/materials, regenerate nature)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-09"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0044",
+    "tier": "S4",
+    "title": "JRC report containing the Twelve Green Chemistry Principles by Anastas and Warner (1998)",
+    "authors_or_org": "Joint Research Centre (European Commission)",
+    "year": 2023,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://parc-ssbd.eu/wp-content/uploads/2023/10/JRC127109_01.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "European Commission, Joint Research Centre (JRC127109)",
+    "locator": "Report, section listing 12 Green Chemistry principles with Anastas & Warner (1998) attribution",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-09"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0045",
+    "tier": "S5",
+    "title": "Making Green Hydrogen a Cost-Competitive Climate Solution (IRENA press release)",
+    "authors_or_org": "International Renewable Energy Agency (IRENA)",
+    "year": 2020,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://irena.org/news/pressreleases/2020/Dec/Making-Green-Hydrogen-a-Cost-Competitive-Climate-Solution",
+    "access_date": "2026-12-12",
+    "publisher": "IRENA",
+    "locator": "Press release, electrolyser cost-reduction targets paragraph",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-02"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0046",
+    "tier": "S2",
+    "title": "Thermochemical conversion of biomass waste: thermal analysis, kinetic insights, pyrolysis, gasification, and biochar applications",
+    "authors_or_org": "Springer (Journal of Thermal Analysis and Calorimetry; author list not captured)",
+    "year": 2026,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://link.springer.com/article/10.1007/s10973-026-16476-2",
+    "access_date": "2026-12-12",
+    "publisher": "Springer",
+    "locator": "Review, temperature-window comparison (pyrolysis 300-700 °C; gasification 700-1200 °C)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-03"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0047",
+    "tier": "S2",
+    "title": "Concentrated solar power technologies: a comprehensive critical review of thermal energy storage, AI integration, and deployment pathways with insights from India",
+    "authors_or_org": "Springer (author list not captured in retrieved record)",
+    "year": 2026,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://link.springer.com/article/10.1007/s10973-026-16529-6",
+    "access_date": "2026-12-12",
+    "publisher": "Springer",
+    "locator": "Review, storage-classification paragraph (sensible, latent, thermochemical; molten salts, cascaded latent systems)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-04"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0048",
+    "tier": "S1",
+    "title": "Toxicological Comparison of Water, Wastewaters, and Processed Wastewaters",
+    "authors_or_org": "Author list not captured in retrieved record",
+    "year": 2019,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31283199",
+    "access_date": "2026-12-12",
+    "publisher": "PubMed-indexed journal",
+    "locator": "Abstract, AOP safety/reuse toxicology statement",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-07"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0049",
+    "tier": "S2",
+    "title": "Recent Advances in Solid-State Hydrogen Storage Based on Metal Hydrides and Nanoporous Carbon Materials",
+    "authors_or_org": "Lesbayev, B., Auyelkhankyzy, M., Ustayeva, G., Rakhymzhan, N., Tolynbekov, A., Zhamash, A., Nazhipkyzy, M.",
+    "year": 2026,
+    "doi": "10.3390/nano16171049",
+    "url": "https://www.mdpi.com/2079-4991/16/17/1049",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI (Nanomaterials)",
+    "locator": "Nanomaterials 16(17):1049; abstract; §2.1-2.3 (DOE targets; Van't Hoff / Dubinin-Astakhov / Clausius-Clapeyron relations; MgH2 composite table)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3390/nano16171049"
+  },
+  {
+    "id": "SRC-EN0050",
+    "tier": "S2",
+    "title": "Underground hydrogen storage: The techno-economic perspective",
+    "authors_or_org": "Gianni, E., Tyrologou, P., Couto, N., Carneiro, J. F., Scholtzová, E., Koukouzas, N.",
+    "year": 2024,
+    "doi": "10.12688/openreseurope.16974.2",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11101923/",
+    "access_date": "2026-12-12",
+    "publisher": "Open Research Europe (version 2)",
+    "locator": "Open Res Eur 4:17; Table 2 (TRL by underground storage option); 'State of the art' section",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.12688/openreseurope.16974.2"
+  },
+  {
+    "id": "SRC-EN0051",
+    "tier": "S5",
+    "title": "Subsurface Hydrogen and Natural Gas Storage: State of Knowledge and Research Recommendations Report (DOE/NETL-2022/3236)",
+    "authors_or_org": "U.S. Department of Energy, National Energy Technology Laboratory; Pacific Northwest National Laboratory; Lawrence Livermore National Laboratory (Goodman, A., Kutchko, B., Lackey, G., Gulliver, D., Strazisar, B., Tinker, K., Wright, R., Haeri, F., et al.)",
+    "year": 2022,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.netl.doe.gov/projects/files/SubsurfaceHydrogenandNaturalGasStorageStateofKnowledgeandResearchRecommendationsReport_041122.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. DOE / NETL",
+    "locator": "Report §1-3: field experience (Teesside UK; Clemens Dome, Moss Bluff, Beaumont USA), town-gas analogues (Beynes, Lobodice), porous reservoirs ~2 cycles/yr vs salt caverns up to 10, H2/CH4 gravity segregation",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-02"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0052",
+    "tier": "S4",
+    "title": "Hydrogen Compared To Other Fuels (H2Tools hydrogen safety best-practices portal)",
+    "authors_or_org": "Pacific Northwest National Laboratory, with funding from the U.S. DOE Office of Energy Efficiency and Renewable Energy, Hydrogen and Fuel Cell Technologies Office",
+    "year": null,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://h2tools.org/bestpractices/hydrogen-compared-other-fuels",
+    "access_date": "2026-12-12",
+    "publisher": "PNNL / U.S. DOE (H2Tools)",
+    "locator": "Web page, 'Hydrogen Combustion' section (4-75% flammability in air; near-invisible flame; lower ignition energy at ~29% H2 in air). Live page with no stated publication year; year set to access year. | PUBLICATION YEAR NOT STATED ON LIVE PAGE; previous year 2026 was an access-year surrogate.",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-02"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0053",
+    "tier": "S5",
+    "title": "Safety aspects of hydrogen and its main derivatives: A literature review for policy makers (Live Wire 2025/142)",
+    "authors_or_org": "Conde Pardavila, C. (World Bank, Energy & Extractives Global Practice / ESMAP)",
+    "year": 2025,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://documents1.worldbank.org/curated/en/099912203072514332/pdf/IDU-a8d887a9-8d40-402f-a6b8-6a8ffd0fd51e.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "World Bank",
+    "locator": "Live Wire, February 2025, pp.1-3: 4-75% flammability in air, 0.02 mJ ignition energy, compressed storage up to 700 bar, liquid below -253 C, hydrogen embrittlement of metals",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-02"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0054",
+    "tier": "S2",
+    "title": "Recent Advancements in Photo-Bioreactors for Microalgae Cultivation: A Brief Overview",
+    "authors_or_org": "Penloglou, G., Pavlou, A., Kiparissides, C.",
+    "year": 2024,
+    "doi": "10.3390/pr12061104",
+    "url": "https://www.mdpi.com/2227-9717/12/6/1104",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI (Processes)",
+    "locator": "Processes 12(6):1104; §2.1-2.7 and Tables 2-3 (PBR configurations and productivities); §3 (commercialisation barriers)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3390/pr12061104"
+  },
+  {
+    "id": "SRC-EN0055",
+    "tier": "S2",
+    "title": "Regenerative Oxidation Technology for VOC Treatment: A Review",
+    "authors_or_org": "Yang, P., Zhang, T., Ling, Z., Liu, M., Zeng, X.",
+    "year": 2025,
+    "doi": "10.3390/en18133430",
+    "url": "https://www.mdpi.com/1996-1073/18/13/3430",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI (Energies)",
+    "locator": "Energies 18(13):3430; §1.2 Table 2 (treatment efficiencies), §2.1-2.2 and Table 3 (RTO types), §3.1 (RCO temperature and surface mechanisms)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-06"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3390/en18133430"
+  },
+  {
+    "id": "SRC-EN0056",
+    "tier": "S4",
+    "title": "40 CFR Part 75 - Continuous Emission Monitoring (electronic Code of Federal Regulations)",
+    "authors_or_org": "U.S. Environmental Protection Agency (eCFR, Title 40, Chapter I, Subchapter C, Part 75)",
+    "year": 2026,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.ecfr.gov/current/title-40/part-75",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. EPA / Government Publishing Office (eCFR)",
+    "locator": "Subpart B §§75.10-75.15 (monitoring of SO2 mass emissions, NOx emission rate, CO2 mass emissions, opacity, stack gas flow). Live regulation; year set to access year.",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-06"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0057",
+    "tier": "S2",
+    "title": "Electrocoagulation of domestic wastewater: Systematic review of operational effects",
+    "authors_or_org": "Castillo, J., Moreira, Y., Banchón, C.",
+    "year": 2025,
+    "doi": "10.33448/rsd-v14i5.48700",
+    "url": "https://rsdjournal.org/rsd/article/view/48700",
+    "access_date": "2026-12-12",
+    "publisher": "Research, Society and Development",
+    "locator": "RSD 14(5):e2814548700, abstract: >90% removal of COD, turbidity and organic matter, Al or Al-Fe electrodes, pH/current/reactor dependencies, cost and sludge trade-offs | BIBLIO-ADJUDICATED (CORR-0029): For the 26 cosmetic cases add a note that CrossRef omits container/edition/qualifier text; no title change needed. For SRC-EN0057 store both titles with a language-of-record note (publisher English title as primary; CrossRef-deposited Spanish title as alias) and keep the similarity=0.5424 flag as 'language difference, not a different paper'.",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.33448/rsd-v14i5.48700"
+  },
+  {
+    "id": "SRC-EN0058",
+    "tier": "S2",
+    "title": "A comprehensive review of energy consumption of seawater reverse osmosis desalination plants",
+    "authors_or_org": "Kim, J., Park, K., Yang, D. R., Hong, S.",
+    "year": 2019,
+    "doi": "10.1016/j.apenergy.2019.113652",
+    "url": "https://www.sciencedirect.com/science/article/pii/S030626191931339X",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier (Applied Energy)",
+    "locator": "Applied Energy 254:113652; introduction and 'Factors affecting energy consumption': 1.07 kWh/m3 minimum at 35,000 mg/L and 50% recovery, 2.5-4.0 and 3.5-4.5 kWh/m3 SEC, ~1 kWh/m3 pre/post-treatment",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.apenergy.2019.113652"
+  },
+  {
+    "id": "SRC-EN0059",
+    "tier": "S1",
+    "title": "Intensification of a new electrocoagulation system characterized by minimum energy consumption and maximum removal efficiency of heavy metals from simulated wastewater",
+    "authors_or_org": "El-Ashtoukhy, E. S. Z., Amin, N. K., Fouad, Y. O., Hamad, H. A.",
+    "year": 2020,
+    "doi": "10.1016/j.cep.2020.108026",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0255270120304876",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier (Chemical Engineering and Processing - Process Intensification)",
+    "locator": "Chem. Eng. Process. 154:108026; abstract/introduction: Al anode and Al screen cathode, cathodic H2 mixing, Cu2+ vs Ni2+ removal, 4.43-75.71 kWh/kg, 34.56-100% removal",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.cep.2020.108026"
+  },
+  {
+    "id": "SRC-EN0060",
+    "tier": "S5",
+    "title": "Municipal waste down by second consecutive year (Eurostat News, dataset env_wasmun)",
+    "authors_or_org": "Eurostat (European Commission)",
+    "year": 2025,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250213-1",
+    "access_date": "2026-12-12",
+    "publisher": "Eurostat, European Commission",
+    "locator": "News item published 2025-02-13: 511 kg/person generated (2023), 246 kg recycled = 48.0% of generated, 129 kg incinerated = 25.2%, 115 kg landfilled = 22.5%; source dataset env_wasmun",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-08"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-EN0061",
+    "tier": "S2",
+    "title": "Deep Eutectic Solvent as Green Solvent in Extraction of Biological Macromolecules: A Review",
+    "authors_or_org": "Ling, J. K. U., Hadinoto, K.",
+    "year": 2022,
+    "doi": "10.3390/ijms23063381",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8949459/",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI (International Journal of Molecular Sciences)",
+    "locator": "IJMS 23(6):3381; §1 (oleuropein example), §2.2 Table 1 (melting points/viscosity), §3 (viscosity and polarity), §4 Table 2 (protein extraction yields)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-09"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3390/ijms23063381"
+  },
+  {
+    "id": "SRC-EN0062",
+    "tier": "S2",
+    "title": "Principles of green chemistry: building a sustainable future",
+    "authors_or_org": "Kurul, F., Doruk, B., Topkaya, S. N.",
+    "year": 2025,
+    "doi": "10.1007/s44371-025-00152-9",
+    "url": "https://link.springer.com/article/10.1007/s44371-025-00152-9",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature (Discover Chemistry)",
+    "locator": "Discover Chemistry 2, article 68 (2025); §1.4 (12 principles), §1.5 (green chemistry metrics), §1.6 (proposed principles 13-15), DES discussion",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-EN-09"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1007/s44371-025-00152-9"
+  }
+]

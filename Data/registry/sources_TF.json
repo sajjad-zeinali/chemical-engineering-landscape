@@ -1,0 +1,466 @@
+[
+  {
+    "id": "SRC-TF0001",
+    "tier": "S3",
+    "title": "Transport Phenomena, Revised 2nd Edition",
+    "authors_or_org": "R. Byron Bird; Warren E. Stewart; Edwin N. Lightfoot",
+    "year": 2006,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.wiley.com/en-us/Transport+Phenomena,+Revised+2nd+Edition-p-9780470115398",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons",
+    "locator": "Chapters 1-8, 9-12 (momentum, energy and mass transport; two-phase systems; polymeric liquids)",
+    "verification_status": "VERIFIED_PUBLISHER_METADATA",
+    "notes": "ISBN 978-0-470-11539-8, 928 pages. Book: no DOI assigned by publisher. Retrieved Wiley product page and a scanned 2nd-edition copy; title, authors, edition, publisher and year confirmed. Foundational text for momentum/energy/mass balances across FLD-TF-01, FLD-TF-02 and FLD-TF-05.",
+    "fields": [
+      "FLD-TF-01",
+      "FLD-TF-02",
+      "FLD-TF-05"
+    ]
+  },
+  {
+    "id": "SRC-TF0002",
+    "tier": "S3",
+    "title": "An Introduction to Fluid Dynamics",
+    "authors_or_org": "G. K. Batchelor",
+    "year": 1967,
+    "doi": "10.1017/CBO9780511800955",
+    "url": "https://www.cambridge.org/core/books/an-introduction-to-fluid-dynamics/18AA1576B9C579CE25621E80F9266993",
+    "access_date": "2026-12-12",
+    "publisher": "Cambridge University Press",
+    "locator": "Chapters 1-3 (kinematics, conservation laws), Chapters 5-7 (viscous flow, boundary layers), Chapter 9 (turbulence)",
+    "verification_status": "VERIFIED_PUBLISHER_METADATA",
+    "notes": "First published 1967; Cambridge Mathematical Library reissue 2000, ISBN 9780521663960. DOI is for the Cambridge digital edition. Metadata and book description confirmed on Cambridge Core. Retained on foundational merit despite age.",
+    "fields": [
+      "FLD-TF-01"
+    ]
+  },
+  {
+    "id": "SRC-TF0003",
+    "tier": "S2",
+    "title": "Turbulent Dispersed Multiphase Flow",
+    "authors_or_org": "S. Balachandar; John K. Eaton",
+    "year": 2010,
+    "doi": "10.1146/annurev.fluid.010908.165243",
+    "url": "https://www.annualreviews.org/doi/10.1146/annurev.fluid.010908.165243",
+    "access_date": "2026-12-12",
+    "publisher": "Annual Reviews",
+    "locator": "Annual Review of Fluid Mechanics 42:111-133; abstract and section list (preferential concentration, two-way coupling, turbulence modulation)",
+    "verification_status": "VERIFIED_METADATA_AND_ABSTRACT",
+    "notes": "Review article. Abstract, authors, volume, pages, year and DOI confirmed on Annual Reviews, ADS, OpenAlex and Semantic Scholar records. First published online 17 August 2009.",
+    "fields": [
+      "FLD-TF-01"
+    ]
+  },
+  {
+    "id": "SRC-TF0004",
+    "tier": "S1",
+    "title": "Types of gas fluidization",
+    "authors_or_org": "D. Geldart",
+    "year": 1973,
+    "doi": "10.1016/0032-5910(73)80037-3",
+    "url": "https://doi.org/10.1016/0032-5910(73)80037-3",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Powder Technology 7(5):285-292; abstract and conclusions",
+    "verification_status": "VERIFIED_METADATA_AND_ABSTRACT",
+    "notes": "Original peer-reviewed research. Abstract retrieved from ScienceDirect and an openly accessible PDF of the 1973 paper; title, author, journal, volume, pages, DOI confirmed.",
+    "fields": [
+      "FLD-TF-01",
+      "FLD-TF-06"
+    ]
+  },
+  {
+    "id": "SRC-TF0005",
+    "tier": "S2",
+    "title": "50 years of Geldart classification",
+    "authors_or_org": "Ray Cocco; Jia Wei Chew",
+    "year": 2023,
+    "doi": "10.1016/j.powtec.2023.118861",
+    "url": "https://doi.org/10.1016/j.powtec.2023.118861",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Powder Technology 428:118861; abstract, highlights and introduction",
+    "verification_status": "VERIFIED_METADATA_AND_ABSTRACT",
+    "notes": "Review/commemorative article. Full text retrieved from Chalmers research portal; DOI, authors, journal, year confirmed. Notes the classification remains the most used for particle fluidization.",
+    "fields": [
+      "FLD-TF-06"
+    ]
+  },
+  {
+    "id": "SRC-TF0006",
+    "tier": "S1",
+    "title": "A discrete numerical model for granular assemblies",
+    "authors_or_org": "P. A. Cundall; O. D. L. Strack",
+    "year": 1979,
+    "doi": "10.1680/geot.1979.29.1.47",
+    "url": "https://doi.org/10.1680/geot.1979.29.1.47",
+    "access_date": "2026-12-12",
+    "publisher": "ICE Publishing (Thomas Telford)",
+    "locator": "Geotechnique 29(1):47-65; abstract and method description",
+    "verification_status": "VERIFIED_METADATA_AND_ABSTRACT",
+    "notes": "Original peer-reviewed research introducing the distinct/discrete element method; abstract retrieved from Emerald, ICE Virtual Library, ADS and OpenAlex. Foundational for granular mechanics and DEM.",
+    "fields": [
+      "FLD-TF-01",
+      "FLD-TF-06"
+    ]
+  },
+  {
+    "id": "SRC-TF0007",
+    "tier": "S3",
+    "title": "Fundamentals of Heat and Mass Transfer, 7th Edition",
+    "authors_or_org": "Theodore L. Bergman; Adrienne S. Lavine; Frank P. Incropera; David P. DeWitt",
+    "year": 2011,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://bcs.wiley.com/he-bcs/Books?action=index&bcsId=6563&itemId=0470501979",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons",
+    "locator": "Chapter 1 (introduction), Chapters 2-5 (conduction), 6-9 (convection), 10-13 (radiation, phase change), 14 (diffusion mass transfer)",
+    "verification_status": "VERIFIED_PUBLISHER_METADATA",
+    "notes": "ISBN 978-0-470-50197-9, 1048 pages. Book: no DOI. Metadata and front matter confirmed on Wiley companion site, Google Books and an archived full-text copy. Covers conduction/convection/radiation, boiling/condensation, diffusion and coupled heat-mass transfer.",
+    "fields": [
+      "FLD-TF-02"
+    ]
+  },
+  {
+    "id": "SRC-TF0008",
+    "tier": "S2",
+    "title": "Boiling Heat Transfer",
+    "authors_or_org": "V. K. Dhir",
+    "year": 1998,
+    "doi": "10.1146/annurev.fluid.30.1.365",
+    "url": "https://www.annualreviews.org/doi/10.1146/annurev.fluid.30.1.365",
+    "access_date": "2026-12-12",
+    "publisher": "Annual Reviews",
+    "locator": "Annual Review of Fluid Mechanics 30:365-401; abstract",
+    "verification_status": "VERIFIED_METADATA_AND_ABSTRACT",
+    "notes": "Review of nucleate boiling, maximum (critical) heat flux, transition boiling and film boiling, focused on pool boiling of pure liquids with brief treatment of flow boiling. DOI and metadata confirmed on Annual Reviews.",
+    "fields": [
+      "FLD-TF-02"
+    ]
+  },
+  {
+    "id": "SRC-TF0009",
+    "tier": "S2",
+    "title": "Modelling of Boiling Flows for Nuclear Thermal Hydraulics Applications - A Brief Review",
+    "authors_or_org": "Giovanni Giustini",
+    "year": 2020,
+    "doi": "10.3390/inventions5030047",
+    "url": "https://www.mdpi.com/2411-5134/5/3/47",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI",
+    "locator": "Inventions 5(3):47; abstract and introduction",
+    "verification_status": "VERIFIED_METADATA_AND_ABSTRACT",
+    "notes": "Open-access review retrieved in full; DOI, author, journal and year confirmed. Documents critical heat flux as an upper operability limit in water-cooled reactors and the state of CFD modelling of boiling.",
+    "fields": [
+      "FLD-TF-02"
+    ]
+  },
+  {
+    "id": "SRC-TF0010",
+    "tier": "S3",
+    "title": "Introduction to Chemical Engineering Thermodynamics, 8th Edition",
+    "authors_or_org": "J. M. Smith; H. C. Van Ness; M. M. Abbott; M. T. Swihart",
+    "year": 2018,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://searchworks.stanford.edu/view/13970445",
+    "access_date": "2026-12-12",
+    "publisher": "McGraw-Hill Education",
+    "locator": "Chapters 2-6 (first and second laws, properties), 10-13 (solution thermodynamics, VLE), 14 (reaction equilibrium), 15 (phase equilibrium)",
+    "verification_status": "VERIFIED_PUBLISHER_METADATA",
+    "notes": "ISBN 9781259696527, 750-768 pages. Copyright 2018 (published 2017). Book: no DOI. Metadata confirmed on Stanford SearchWorks, publisher and an archived full-text copy. Standard ChE thermodynamics text.",
+    "fields": [
+      "FLD-TF-03"
+    ]
+  },
+  {
+    "id": "SRC-TF0011",
+    "tier": "S3",
+    "title": "Statistical Mechanics",
+    "authors_or_org": "Donald A. McQuarrie",
+    "year": 1976,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://mitpress.mit.edu/9781891389153/statistical-mechanics",
+    "access_date": "2026-12-12",
+    "publisher": "Harper & Row (original); University Science Books / MIT Press (reprint)",
+    "locator": "Chapters 1-3 (foundations, canonical ensemble), chapters on other ensembles and fluctuations",
+    "verification_status": "VERIFIED_PUBLISHER_METADATA",
+    "notes": "Original ISBN 0060443669 (1976); reprint ISBN 9781891389153 (2000), text unchanged. Book: no DOI. Full-text front matter retrieved from archive.org; metadata confirmed on MIT Press. Foundational statistical thermodynamics text.",
+    "fields": [
+      "FLD-TF-03"
+    ]
+  },
+  {
+    "id": "SRC-TF0012",
+    "tier": "S1",
+    "title": "A New Two-Constant Equation of State",
+    "authors_or_org": "Ding-Yu Peng; Donald B. Robinson",
+    "year": 1976,
+    "doi": "10.1021/i160057a011",
+    "url": "https://pubs.acs.org/doi/10.1021/i160057a011",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society",
+    "locator": "Industrial & Engineering Chemistry Fundamentals 15(1):59-64; abstract, equations 1-5 and conclusions",
+    "verification_status": "VERIFIED_METADATA_AND_ABSTRACT",
+    "notes": "Original peer-reviewed research. Title, authors, journal, volume, pages, year and DOI confirmed on ACS, OpenAlex and a PDF of the paper. Introduces the Peng-Robinson cubic equation of state.",
+    "fields": [
+      "FLD-TF-03"
+    ]
+  },
+  {
+    "id": "SRC-TF0013",
+    "tier": "S1",
+    "title": "SAFT: Equation-of-state solution model for associating fluids",
+    "authors_or_org": "W. G. Chapman; K. E. Gubbins; G. Jackson; M. Radosz",
+    "year": 1989,
+    "doi": "10.1016/0378-3812(89)80308-5",
+    "url": "https://doi.org/10.1016/0378-3812(89)80308-5",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Fluid Phase Equilibria 52:31-38; abstract, residual Helmholtz energy section and results",
+    "verification_status": "VERIFIED_METADATA_AND_ABSTRACT",
+    "notes": "Original peer-reviewed research; abstract and PDF retrieved. DOI, authors, journal and year confirmed on ScienceDirect, ADS and OpenAlex. Founding paper of Statistical Associating Fluid Theory.",
+    "fields": [
+      "FLD-TF-03",
+      "FLD-TF-05"
+    ]
+  },
+  {
+    "id": "SRC-TF0014",
+    "tier": "S1",
+    "title": "Conductor-like Screening Model for Real Solvents: A New Approach to the Quantitative Calculation of Solvation Phenomena",
+    "authors_or_org": "Andreas Klamt",
+    "year": 1995,
+    "doi": "10.1021/j100007a062",
+    "url": "https://doi.org/10.1021/j100007a062",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society",
+    "locator": "Journal of Physical Chemistry 99:2224-2235",
+    "verification_status": "VERIFIED_METADATA",
+    "notes": "Original peer-reviewed research introducing COSMO-RS. DOI, title, author, journal, volume and pages confirmed on the SCM documentation reference list, Wiley WIREs article references and Wikipedia reference list (bibliographic metadata only; Wikipedia not used as evidence). Full text not retrieved.",
+    "fields": [
+      "FLD-TF-03"
+    ]
+  },
+  {
+    "id": "SRC-TF0015",
+    "tier": "S1",
+    "title": "Refinement and Parametrization of COSMO-RS",
+    "authors_or_org": "Andreas Klamt; Volker Jonas; Thorsten Bürger; John C. W. Lohrenz",
+    "year": 1998,
+    "doi": "10.1021/jp980017s",
+    "url": "https://pubs.acs.org/doi/10.1021/jp980017s",
+    "access_date": "2026-12-12",
+    "publisher": "American Chemical Society",
+    "locator": "Journal of Physical Chemistry A 102(26):5074-5085; abstract",
+    "verification_status": "VERIFIED_METADATA_AND_ABSTRACT",
+    "notes": "Original peer-reviewed research. DOI, authors, journal, volume, issue, pages and abstract confirmed on ACS and SCM documentation. Abstract states parametrization against 642 data points.",
+    "fields": [
+      "FLD-TF-03"
+    ]
+  },
+  {
+    "id": "SRC-TF0016",
+    "tier": "S2",
+    "title": "COSMO-RS: An Alternative to Simulation for Calculating Thermodynamic Properties of Liquid Mixtures",
+    "authors_or_org": "Andreas Klamt; Frank Eckert; Wolfgang Arlt",
+    "year": 2010,
+    "doi": "10.1146/annurev-chembioeng-073009-100903",
+    "url": "https://doi.org/10.1146/annurev-chembioeng-073009-100903",
+    "access_date": "2026-12-12",
+    "publisher": "Annual Reviews",
+    "locator": "Annual Review of Chemical and Biomolecular Engineering 1:101-122",
+    "verification_status": "VERIFIED_METADATA",
+    "notes": "Review. DOI, title, authors, journal, volume, pages and year confirmed in the SCM documentation reference list and the Wikipedia reference list (bibliographic metadata only). Full text not retrieved.",
+    "fields": [
+      "FLD-TF-03"
+    ]
+  },
+  {
+    "id": "SRC-TF0017",
+    "tier": "S3",
+    "title": "Elements of Chemical Reaction Engineering, 6th Edition",
+    "authors_or_org": "H. Scott Fogler",
+    "year": 2020,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.pearson.com/en-us/subject-catalog/p/elements-of-chemical-reaction-engineering/P200000000249/9780135486269",
+    "access_date": "2026-12-12",
+    "publisher": "Pearson",
+    "locator": "Chapters 1-8 (mole balances, rate laws, data analysis), 9-10 (mechanisms, catalysis), 14-15 (mass transfer limitations, diffusion and reaction)",
+    "verification_status": "VERIFIED_PUBLISHER_METADATA",
+    "notes": "ISBN 9780135486221 (print), 1088 pages, copyright 2021, published 2020. Book: no DOI. Metadata and table of contents confirmed on Pearson and InformIT. Standard reaction-engineering text; used here for kinetics fundamentals.",
+    "fields": [
+      "FLD-TF-04"
+    ]
+  },
+  {
+    "id": "SRC-TF0018",
+    "tier": "S2",
+    "title": "Density functional theory in surface chemistry and catalysis",
+    "authors_or_org": "Jens K. Nørskov; Frank Abild-Pedersen; Felix Studt; Thomas Bligaard",
+    "year": 2011,
+    "doi": "10.1073/pnas.1006652108",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3024687",
+    "access_date": "2026-12-12",
+    "publisher": "National Academy of Sciences",
+    "locator": "PNAS 108(3):937-943; abstract, d-band discussion, scaling/BEP discussion and Fig. 5",
+    "verification_status": "VERIFIED_METADATA_AND_ABSTRACT",
+    "notes": "Review retrieved in full text via PubMed Central. DOI, authors, journal, volume, pages, year and PMID 21220337 confirmed.",
+    "fields": [
+      "FLD-TF-04"
+    ]
+  },
+  {
+    "id": "SRC-TF0019",
+    "tier": "S1",
+    "title": "The Brønsted-Evans-Polanyi relation and the volcano curve in heterogeneous catalysis",
+    "authors_or_org": "T. Bligaard; J. K. Nørskov; S. Dahl; J. Matthiesen; C. H. Christensen; J. Sehested",
+    "year": 2004,
+    "doi": "10.1016/j.jcat.2004.02.034",
+    "url": "https://doi.org/10.1016/j.jcat.2004.02.034",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Journal of Catalysis 224(1):206-217",
+    "verification_status": "VERIFIED_METADATA",
+    "notes": "Original peer-reviewed research. DOI, authors, journal, volume, issue, pages and year confirmed in the reference lists of the Nørskov PNAS review and a 2025 RSC review. Full text not retrieved.",
+    "fields": [
+      "FLD-TF-04"
+    ]
+  },
+  {
+    "id": "SRC-TF0020",
+    "tier": "S2",
+    "title": "The nature of the active site in heterogeneous metal catalysis",
+    "authors_or_org": "Jens K. Nørskov; Thomas Bligaard; Britt Hvolbæk; Frank Abild-Pedersen; Ib Chorkendorff; Claus H. Christensen",
+    "year": 2008,
+    "doi": "10.1039/b800260f",
+    "url": "https://pubs.rsc.org/en/content/articlelanding/2008/cs/b800260f",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry",
+    "locator": "Chemical Society Reviews 37(10):2163-2171; abstract and visual abstract",
+    "verification_status": "VERIFIED_METADATA_AND_ABSTRACT",
+    "notes": "Tutorial review. DOI, authors, journal, volume, issue, pages, year and abstract confirmed on RSC Publishing.",
+    "fields": [
+      "FLD-TF-04"
+    ]
+  },
+  {
+    "id": "SRC-TF0021",
+    "tier": "S3",
+    "title": "The Structure and Rheology of Complex Fluids",
+    "authors_or_org": "Ronald G. Larson",
+    "year": 1999,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://global.oup.com/academic/product/the-structure-and-rheology-of-complex-fluids-9780195121971",
+    "access_date": "2026-12-12",
+    "publisher": "Oxford University Press",
+    "locator": "Part I (fundamentals), Part II (polymers, glasses, gels), Part III (suspensions), chapters on liquid crystals and emulsions",
+    "verification_status": "VERIFIED_PUBLISHER_METADATA",
+    "notes": "ISBN 9780195121971, ~663-688 pages. Book: no DOI. Metadata, table of contents and front matter confirmed on Oxford University Press, Google Books and GlobalSpec.",
+    "fields": [
+      "FLD-TF-05"
+    ]
+  },
+  {
+    "id": "SRC-TF0022",
+    "tier": "S3",
+    "title": "The Theory of Polymer Dynamics",
+    "authors_or_org": "Masao Doi; Samuel F. Edwards",
+    "year": 1986,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://global.oup.com/academic/product/the-theory-of-polymer-dynamics-9780198520337",
+    "access_date": "2026-12-12",
+    "publisher": "Clarendon Press / Oxford University Press",
+    "locator": "Chapters 1-3 (Gaussian chain, Rouse and Zimm models), Chapter 4 (tube model and reptation), Chapter 10 (liquid crystals)",
+    "verification_status": "VERIFIED_PUBLISHER_METADATA",
+    "notes": "ISBN 9780198520337 (1988 paperback), original hardback 1986, ~391-406 pages. Book: no DOI. Metadata and contents confirmed on Oxford University Press, Indiana University catalogue and a PDF of the text.",
+    "fields": [
+      "FLD-TF-05"
+    ]
+  },
+  {
+    "id": "SRC-TF0023",
+    "tier": "S2",
+    "title": "Whither tube theory: From believing to measuring",
+    "authors_or_org": "Alexei E. Likhtman",
+    "year": 2009,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0377025708001912",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Journal of Non-Newtonian Fluid Mechanics 157(3):158-161; abstract, introduction and section headings",
+    "verification_status": "VERIFIED_METADATA_AND_ABSTRACT",
+    "notes": "Review/perspective. DOI not resolved from the retrieved ScienceDirect page and is therefore recorded as DOI_NOT_AVAILABLE rather than guessed. Title, author, journal, volume, issue, pages and year confirmed on the publisher page.",
+    "fields": [
+      "FLD-TF-05"
+    ]
+  },
+  {
+    "id": "SRC-TF0024",
+    "tier": "S3",
+    "title": "Introduction to Particle Technology, 2nd Edition",
+    "authors_or_org": "Martin J. Rhodes (Editor)",
+    "year": 2008,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.wiley.com/en-us/Introduction+to+Particle+Technology,+2nd+Edition-p-9781118681541",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons",
+    "locator": "Chapters 1-3 (size analysis, single/multiple particles), 6-10 (packed beds, fluidization, pneumatic transport, cyclones, hoppers), 12-15 (size reduction, size enlargement, health effects, fire and explosion hazards)",
+    "verification_status": "VERIFIED_PUBLISHER_METADATA",
+    "notes": "ISBN 9780470014288 (print), ~450-472 pages. Book: no DOI. Metadata and full table of contents confirmed on Wiley, Wiley-VCH, Open Library and CERN Library catalogue.",
+    "fields": [
+      "FLD-TF-06"
+    ]
+  },
+  {
+    "id": "SRC-TF0025",
+    "tier": "S2",
+    "title": "Rheology of Gels and Yielding Liquids",
+    "authors_or_org": "Alexander Ya. Malkin; Svetlana R. Derkach; Valery G. Kulichikhin",
+    "year": 2023,
+    "doi": "10.3390/gels9090715",
+    "url": "https://www.mdpi.com/2310-2861/9/9/715",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI / Gels",
+    "locator": "Gels 9(9):715; sections 2 (gels and gel-like states), 3 (yield stress in soft matter), equations (1)-(7); abstract and definitions",
+    "verification_status": "VERIFIED_PUBLISHER_FULL_TEXT",
+    "fields": [
+      "FLD-TF-05"
+    ],
+    "notes": "Open-access full text retrieved 2026-12-12; title, authors, journal, volume, issue, article number, publication date and DOI confirmed on the MDPI page. Provides a recent, subfield-specific source for gels and yielding liquids."
+  },
+  {
+    "id": "SRC-TF0026",
+    "tier": "S2",
+    "title": "A review of the shear rheology of carbon black suspensions",
+    "authors_or_org": "Jeffrey J. Richards; Paolo Z. Ramos; Qingsong Liu",
+    "year": 2023,
+    "doi": "10.3389/fphy.2023.1245847",
+    "url": "https://frontiersin.org/journals/physics/articles/10.3389/fphy.2023.1245847/full",
+    "access_date": "2026-12-12",
+    "publisher": "Frontiers / Frontiers in Physics (Soft Matter Physics)",
+    "locator": "Front. Phys. 11:1245847; sections 2-4; abstract, Mason-number discussion, Figures 1-5",
+    "verification_status": "VERIFIED_PUBLISHER_FULL_TEXT",
+    "fields": [
+      "FLD-TF-05"
+    ],
+    "notes": "Open-access full text retrieved 2026-12-12; title, authors, journal, volume, article number, publication date and DOI confirmed on the Frontiers page. Recent subfield-specific source for suspensions."
+  },
+  {
+    "id": "SRC-TF0027",
+    "tier": "S1",
+    "title": "The complex rheological behavior of a simple yield stress fluid",
+    "authors_or_org": "Francesco Accetta; David C. Venerus",
+    "year": 2024,
+    "doi": "10.1007/s00397-024-01468-6",
+    "url": "https://link.springer.com/article/10.1007/s00397-024-01468-6",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature / Rheologica Acta",
+    "locator": "Rheol. Acta 63:719-730 (2024); equations (1)-(9), Figures 1-10; abstract and materials/methods sections",
+    "verification_status": "VERIFIED_PUBLISHER_FULL_TEXT",
+    "fields": [
+      "FLD-TF-05"
+    ],
+    "notes": "Open-access original research retrieved 2026-12-12; title, authors, journal, volume, pages, publication date and DOI confirmed on the Springer page. Provides measured values for a Carbopol microgel and addresses emulsions/foams/microgels as yield-stress fluids."
+  }
+]

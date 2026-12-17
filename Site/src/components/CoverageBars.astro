@@ -1,0 +1,17 @@
+---
+interface Props { rows: { label: string; value: number; max: number; note?: string }[]; }
+const { rows = [] } = Astro.props;
+---
+<table>
+  <thead><tr><th scope="col">Category</th><th scope="col">Count</th><th scope="col">Share</th><th scope="col">Note</th></tr></thead>
+  <tbody>
+    {rows.map((r) => (
+      <tr>
+        <td>{r.label}</td>
+        <td class="mono">{r.value}</td>
+        <td><div class="bar" role="img" aria-label={`${r.value} of ${r.max}`}><span style={`width:${Math.round(100 * r.value / (r.max || 1))}%`}></span></div></td>
+        <td class="small muted">{r.note ?? ''}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>

@@ -1,0 +1,10 @@
+---
+interface Props { title?: string; items: string[]; }
+const { title = 'Scope and evidence notes', items = [] } = Astro.props;
+---
+<section class="panel warn">
+  <h2>{title}</h2>
+  <ul class="tight">
+    {items.map((i) => <li>{i}</li>)}
+  </ul>
+</section>

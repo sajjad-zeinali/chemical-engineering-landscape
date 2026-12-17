@@ -1,0 +1,255 @@
+{
+  "topics": [
+    {
+      "id": "TOP-EN-01",
+      "field_id": "FLD-EN-01",
+      "name": "Oxygen reduction and evolution electrocatalysis",
+      "description": "Object of study: the interfacial reaction kinetics of ORR/OER (and HOR/HER) on electrode surfaces in acidic and alkaline electrolytes, including catalyst active-site structure, support interactions and degradation. Uses subfields SUB-EN-01-01 (HER/ORR/OER) and SUB-EN-01-05 (membrane-electrode assemblies).",
+      "question_ids": ["QST-EN-01", "QST-EN-02"],
+      "source_ids": ["SRC-EN0002", "SRC-EN0003", "SRC-EN0006"]
+    },
+    {
+      "id": "TOP-EN-02",
+      "field_id": "FLD-EN-01",
+      "name": "Redox-flow batteries for long-duration stationary storage",
+      "description": "Object of study: redox couples, electrolyte chemistry, membrane transport and stack scaling in flow batteries, including the all-vanadium system and alternatives. Uses subfield SUB-EN-01-03 (redox-flow batteries).",
+      "question_ids": ["QST-EN-03", "QST-EN-04"],
+      "source_ids": ["SRC-EN0004", "SRC-EN0005"]
+    },
+    {
+      "id": "TOP-EN-03",
+      "field_id": "FLD-EN-02",
+      "name": "Low-carbon hydrogen production routes",
+      "description": "Object of study: hydrogen production by reforming and by water electrolysis (alkaline, PEM, solid oxide, AEM), including coupling to variable renewable power. Uses subfields SUB-EN-02-01 and SUB-EN-02-02.",
+      "question_ids": ["QST-EN-05", "QST-EN-06"],
+      "source_ids": ["SRC-EN0007", "SRC-EN0008", "SRC-EN0045"]
+    },
+    {
+      "id": "TOP-EN-04",
+      "field_id": "FLD-EN-02",
+      "name": "Hydrogen storage, safety and delivery economics",
+      "description": "Object of study: storage of hydrogen in compressed, liquefied and material-based forms, together with safety characteristics and delivered-cost drivers. Uses subfields SUB-EN-02-03 and SUB-EN-02-05.",
+      "question_ids": ["QST-EN-07", "QST-EN-08"],
+      "source_ids": ["SRC-EN0007", "SRC-EN0008", "SRC-EN0049", "SRC-EN0050", "SRC-EN0051", "SRC-EN0052", "SRC-EN0053"]
+    },
+    {
+      "id": "TOP-EN-05",
+      "field_id": "FLD-EN-03",
+      "name": "Biomass pyrolysis and gasification mechanism and products",
+      "description": "Object of study: thermal decomposition of lignocellulosic feedstocks, product slates (bio-oil, biochar, syngas), kinetics and reactor configurations. Uses subfield SUB-EN-03-02 (pyrolysis/gasification).",
+      "question_ids": ["QST-EN-09", "QST-EN-10"],
+      "source_ids": ["SRC-EN0011", "SRC-EN0012", "SRC-EN0013", "SRC-EN0046"]
+    },
+    {
+      "id": "TOP-EN-06",
+      "field_id": "FLD-EN-03",
+      "name": "Bioenergy resource assessment and deployment",
+      "description": "Object of study: the contribution of solid biofuels, biogas and renewable municipal waste to energy supply, and the cost competitiveness of renewable conversion including geothermal. Uses subfields SUB-EN-03-03 and SUB-EN-03-04.",
+      "question_ids": ["QST-EN-11", "QST-EN-12"],
+      "source_ids": ["SRC-EN0009", "SRC-EN0010"]
+    },
+    {
+      "id": "TOP-EN-07",
+      "field_id": "FLD-EN-04",
+      "name": "Molten-salt and high-temperature latent thermal storage",
+      "description": "Object of study: sensible and latent heat storage media, temperature limits, freeze protection, tank design and coupling to concentrating solar power. Uses subfields SUB-EN-04-01 and SUB-EN-04-02.",
+      "question_ids": ["QST-EN-13", "QST-EN-14"],
+      "source_ids": ["SRC-EN0014", "SRC-EN0015", "SRC-EN0016", "SRC-EN0017", "SRC-EN0047"]
+    },
+    {
+      "id": "TOP-EN-08",
+      "field_id": "FLD-EN-04",
+      "name": "Thermochemical storage for long-duration heat",
+      "description": "Object of study: reversible chemical reactions and sorption systems that store heat as chemical potential, aimed at near-lossless seasonal storage. Uses subfield SUB-EN-04-03.",
+      "question_ids": ["QST-EN-15", "QST-EN-16"],
+      "source_ids": ["SRC-EN0014", "SRC-EN0047"]
+    },
+    {
+      "id": "TOP-EN-09",
+      "field_id": "FLD-EN-05",
+      "name": "Post-combustion CO2 capture by reversible amine absorption",
+      "description": "Object of study: the capture half of the CCS chain — solvent chemistry, absorber/stripper performance, regeneration energy and degradation — located at the boundary with FLD-SE-02. Uses subfield SUB-EN-05-01.",
+      "question_ids": ["QST-EN-17", "QST-EN-18"],
+      "source_ids": ["SRC-EN0018", "SRC-EN0020"]
+    },
+    {
+      "id": "TOP-EN-10",
+      "field_id": "FLD-EN-05",
+      "name": "CO2 conversion to methanol and hydrocarbon fuels",
+      "description": "Object of study: catalytic and non-catalytic transformation of captured CO2 into energy carriers and chemicals, including Cu/ZnO-based hydrogenation and Fischer-Tropsch routes. Uses subfield SUB-EN-05-02.",
+      "question_ids": ["QST-EN-19", "QST-EN-20"],
+      "source_ids": ["SRC-EN0021", "SRC-EN0020", "SRC-EN0019"]
+    },
+    {
+      "id": "TOP-EN-11",
+      "field_id": "FLD-EN-05",
+      "name": "Geological storage and long-term containment of CO2",
+      "description": "Object of study: supercritical CO2 injection, plume migration, trapping mechanisms, caprock integrity and monitoring. Uses subfield SUB-EN-05-03; boundary with FLD-PI-07 for underground storage.",
+      "question_ids": ["QST-EN-21", "QST-EN-22"],
+      "source_ids": ["SRC-EN0018", "SRC-EN0023"]
+    },
+    {
+      "id": "TOP-EN-12",
+      "field_id": "FLD-EN-06",
+      "name": "NOx control by selective catalytic and non-catalytic reduction",
+      "description": "Object of study: reaction pathways, reductant selection, temperature windows and catalyst deactivation in SCR/SNCR. Uses subfield SUB-EN-06-03.",
+      "question_ids": ["QST-EN-23", "QST-EN-24"],
+      "source_ids": ["SRC-EN0024", "SRC-EN0027"]
+    },
+    {
+      "id": "TOP-EN-13",
+      "field_id": "FLD-EN-06",
+      "name": "Particulate, acid-gas and VOC control",
+      "description": "Object of study: capture of PM by fabric filters/ESPs, acid-gas removal by scrubbing, and VOC abatement; includes monitoring of stack emissions. Uses subfields SUB-EN-06-01, SUB-EN-06-02, SUB-EN-06-04 and SUB-EN-06-05.",
+      "question_ids": ["QST-EN-25", "QST-EN-26"],
+      "source_ids": ["SRC-EN0024", "SRC-EN0025", "SRC-EN0026", "SRC-EN0027", "SRC-EN0055", "SRC-EN0056"]
+    },
+    {
+      "id": "TOP-EN-14",
+      "field_id": "FLD-EN-07",
+      "name": "Membrane bioreactors and membrane-based water reuse",
+      "description": "Object of study: integration of biological treatment with MF/UF/NF/RO separation for reuse, including fouling control and product-water quality. Uses subfield SUB-EN-07-01; boundary with FLD-SE-05 for membrane science.",
+      "question_ids": ["QST-EN-27", "QST-EN-28"],
+      "source_ids": ["SRC-EN0028", "SRC-EN0030", "SRC-EN0029"]
+    },
+    {
+      "id": "TOP-EN-15",
+      "field_id": "FLD-EN-07",
+      "name": "Advanced oxidation of refractory micropollutants",
+      "description": "Object of study: hydroxyl- and sulfate-radical generation, contaminant transformation pathways and the toxicology of treated effluent. Uses subfield SUB-EN-07-02.",
+      "question_ids": ["QST-EN-29", "QST-EN-30"],
+      "source_ids": ["SRC-EN0031", "SRC-EN0032", "SRC-EN0048"]
+    },
+    {
+      "id": "TOP-EN-16",
+      "field_id": "FLD-EN-08",
+      "name": "Plastics circularity: mechanical vs chemical recycling and upcycling",
+      "description": "Object of study: routes that return post-consumer plastics to material, monomer, fuel or higher-value product streams, and their environmental and economic boundaries. Uses subfield SUB-EN-08-03.",
+      "question_ids": ["QST-EN-31", "QST-EN-32"],
+      "source_ids": ["SRC-EN0034", "SRC-EN0037", "SRC-EN0033"]
+    },
+    {
+      "id": "TOP-EN-17",
+      "field_id": "FLD-EN-08",
+      "name": "E-waste characterisation and metal recovery",
+      "description": "Object of study: generation statistics, informal processing, and recovery of metals using pyro/hydrometallurgical and bio-assisted routes such as bioleaching. Uses subfields SUB-EN-08-01 and SUB-EN-08-02.",
+      "question_ids": ["QST-EN-33", "QST-EN-34"],
+      "source_ids": ["SRC-EN0035", "SRC-EN0036"]
+    },
+    {
+      "id": "TOP-EN-18",
+      "field_id": "FLD-EN-09",
+      "name": "LCA methodology, standards and database quality",
+      "description": "Object of study: goal/scope definition, inventory modelling, impact assessment and interpretation under ISO 14040/14044, including data-quality guidance and allocation choices. Uses subfield SUB-EN-09-01.",
+      "question_ids": ["QST-EN-35", "QST-EN-36"],
+      "source_ids": ["SRC-EN0041", "SRC-EN0042", "SRC-EN0033"]
+    },
+    {
+      "id": "TOP-EN-19",
+      "field_id": "FLD-EN-09",
+      "name": "Green-chemistry metrics and circular product design",
+      "description": "Object of study: waste prevention, atom economy, safer solvents and design-for-degradation metrics, and how these connect to circular-economy product design. Uses subfields SUB-EN-09-03 and SUB-EN-09-04.",
+      "question_ids": ["QST-EN-37", "QST-EN-38"],
+      "source_ids": ["SRC-EN0039", "SRC-EN0040", "SRC-EN0044", "SRC-EN0043", "SRC-EN0061", "SRC-EN0062"]
+    },
+    {
+      "id": "TOP-EN-20",
+      "field_id": "FLD-EN-02",
+      "name": "Underground and material-based hydrogen storage",
+      "description": "Object of study: reversible hydrogen binding in intermetallic, magnesium and complex hydrides and nanoporous carbons, and subsurface storage in salt caverns and porous media, including maturity, cycling and deliverability. Uses subfields SUB-EN-02-03 and SUB-EN-02-05.",
+      "question_ids": ["QST-EN-39", "QST-EN-40"],
+      "source_ids": ["SRC-EN0049", "SRC-EN0050", "SRC-EN0051", "SRC-EN0052", "SRC-EN0053"]
+    },
+    {
+      "id": "TOP-EN-21",
+      "field_id": "FLD-EN-03",
+      "name": "Photobioreactor design and microalgal biomass productivity",
+      "description": "Object of study: closed photobioreactor configurations (stirred-tank, tubular, air-lift, flat-panel, membrane, biofilm) and their areal/volumetric productivity, light and mass-transfer limitations, and scale-up barriers. Uses subfield SUB-EN-03-01.",
+      "question_ids": ["QST-EN-41", "QST-EN-42"],
+      "source_ids": ["SRC-EN0054"]
+    },
+    {
+      "id": "TOP-EN-22",
+      "field_id": "FLD-EN-06",
+      "name": "VOC abatement by regenerative oxidation and continuous emission monitoring",
+      "description": "Object of study: regenerative thermal and catalytic oxidation mechanisms, catalyst deactivation and VOC removal efficiency, together with the regulatory continuous-emission-monitoring framework. Uses subfields SUB-EN-06-04 and SUB-EN-06-05.",
+      "question_ids": ["QST-EN-43", "QST-EN-44"],
+      "source_ids": ["SRC-EN0055", "SRC-EN0056"]
+    },
+    {
+      "id": "TOP-EN-23",
+      "field_id": "FLD-EN-07",
+      "name": "Electrocoagulation and desalination energy",
+      "description": "Object of study: in-situ coagulant generation by sacrificial anodes and removal/energy performance, and the specific energy consumption of seawater reverse osmosis relative to its thermodynamic minimum. Uses subfields SUB-EN-07-03 and SUB-EN-07-04.",
+      "question_ids": ["QST-EN-45", "QST-EN-46"],
+      "source_ids": ["SRC-EN0057", "SRC-EN0058", "SRC-EN0059"]
+    },
+    {
+      "id": "TOP-EN-24",
+      "field_id": "FLD-EN-08",
+      "name": "Waste-to-energy statistics and denominator consistency",
+      "description": "Object of study: how thermal-treatment shares are defined and reported across jurisdictions and measurement points, and why collected-waste and total-generated-waste denominators yield different rates. Uses subfield SUB-EN-08-04.",
+      "question_ids": ["QST-EN-47"],
+      "source_ids": ["SRC-EN0060", "SRC-EN0038"]
+    },
+    {
+      "id": "TOP-EN-25",
+      "field_id": "FLD-EN-09",
+      "name": "Deep eutectic solvents as green extraction media",
+      "description": "Object of study: hydrogen-bond-donor/acceptor solvent design, viscosity and polarity control, extraction yields for biomolecules, and the verification of life-cycle benefit at process scale. Uses subfield SUB-EN-09-03.",
+      "question_ids": ["QST-EN-48", "QST-EN-49"],
+      "source_ids": ["SRC-EN0061", "SRC-EN0062"]
+    }
+  ],
+  "questions": [
+    {"id":"QST-EN-01","topic_id":"TOP-EN-01","statement":"How can ORR/OER overpotential be reduced without iridium or platinum while retaining durability at practical current density?","status":"OPEN","source_ids":["SRC-EN0003","SRC-EN0006"]},
+    {"id":"QST-EN-02","topic_id":"TOP-EN-01","statement":"How do alkaline-medium transformations of catalyst structure and ionomer/electrolyte interfaces change activity relative to acidic media?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0002"]},
+    {"id":"QST-EN-03","topic_id":"TOP-EN-02","statement":"What electrolyte formulations and membrane chemistries can raise energy density without accelerating crossover and capacity fade?","status":"OPEN","source_ids":["SRC-EN0005","SRC-EN0004"]},
+    {"id":"QST-EN-04","topic_id":"TOP-EN-02","statement":"Which degradation mechanisms dominate vanadium-electrolyte and stack lifetime under long-duration cycling?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0005","SRC-EN0004"]},
+    {"id":"QST-EN-05","topic_id":"TOP-EN-03","statement":"Which electrolyser architecture minimises levelised hydrogen cost under a given renewable-capacity factor and electricity price?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0007","SRC-EN0008"]},
+    {"id":"QST-EN-06","topic_id":"TOP-EN-03","statement":"Can the 40%/80% electrolyser cost-reduction targets be met without critical-material constraints at gigawatt scale?","status":"OPEN","source_ids":["SRC-EN0045","SRC-EN0008"]},
+    {"id":"QST-EN-07","topic_id":"TOP-EN-04","statement":"What storage mode (compressed, liquefied, material-based or underground) minimises delivered cost for a given duty cycle?","status":"OPEN","source_ids":["SRC-EN0007","SRC-EN0008"]},
+    {"id":"QST-EN-08","topic_id":"TOP-EN-04","statement":"How do leakage, embrittlement and ignition behaviour constrain safety margins in large-scale hydrogen infrastructure?","status":"OPEN","source_ids":["SRC-EN0007"]},
+    {"id":"QST-EN-09","topic_id":"TOP-EN-05","statement":"How does heating rate and vapour residence time control the bio-oil/biochar/syngas split in fast versus slow pyrolysis?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0012","SRC-EN0046"]},
+    {"id":"QST-EN-10","topic_id":"TOP-EN-05","statement":"Which gasification configurations suppress tar formation while preserving syngas quality for downstream synthesis?","status":"OPEN","source_ids":["SRC-EN0011","SRC-EN0013"]},
+    {"id":"QST-EN-11","topic_id":"TOP-EN-06","statement":"How much bioenergy can be expanded without competing with food production or causing indirect land-use change?","status":"OPEN","source_ids":["SRC-EN0009"]},
+    {"id":"QST-EN-12","topic_id":"TOP-EN-06","statement":"Under what resource and policy conditions is renewable thermal electricity (e.g. geothermal) cost-competitive with other renewables?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0010"]},
+    {"id":"QST-EN-13","topic_id":"TOP-EN-07","statement":"Can salt formulations extend the 290-565 °C operating window while avoiding freezing and corrosion?","status":"OPEN","source_ids":["SRC-EN0014","SRC-EN0016"]},
+    {"id":"QST-EN-14","topic_id":"TOP-EN-07","statement":"At what scale do high-temperature latent systems (e.g. silicon at ~1400 °C) become competitive with two-tank molten salt?","status":"OPEN","source_ids":["SRC-EN0015","SRC-EN0017"]},
+    {"id":"QST-EN-15","topic_id":"TOP-EN-08","statement":"Which reversible reactions maintain energy density over thousands of cycles without sorbent degradation?","status":"OPEN","source_ids":["SRC-EN0014","SRC-EN0047"]},
+    {"id":"QST-EN-16","topic_id":"TOP-EN-08","statement":"Is near-zero standby loss achievable at seasonal storage duration at acceptable capital cost?","status":"OPEN","source_ids":["SRC-EN0047"]},
+    {"id":"QST-EN-17","topic_id":"TOP-EN-09","statement":"How can solvent regeneration energy be reduced without losing capture capacity or increasing degradation?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0018","SRC-EN0020"]},
+    {"id":"QST-EN-18","topic_id":"TOP-EN-09","statement":"What is the measured long-term impact of impurities (O2, SOx, NOx) on amine solvent lifetime at commercial scale?","status":"OPEN","source_ids":["SRC-EN0018"]},
+    {"id":"QST-EN-19","topic_id":"TOP-EN-10","statement":"Can CO2-to-methanol operate durably at high pressure with non-precious Cu-ZnO catalysts and renewable hydrogen?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0021"]},
+    {"id":"QST-EN-20","topic_id":"TOP-EN-10","statement":"Under what cost and boundary conditions does CO2 utilisation yield a net emissions reduction rather than merely delaying release?","status":"OPEN","source_ids":["SRC-EN0019","SRC-EN0020"]},
+    {"id":"QST-EN-21","topic_id":"TOP-EN-11","statement":"Which monitoring methods reliably detect early caprock leakage and plume migration over decades?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0018","SRC-EN0023"]},
+    {"id":"QST-EN-22","topic_id":"TOP-EN-11","statement":"How fast do mineral-trapping reactions immobilise CO2 in different lithologies, and how should this be credited in storage accounting?","status":"OPEN","source_ids":["SRC-EN0023"]},
+    {"id":"QST-EN-23","topic_id":"TOP-EN-12","statement":"How can SCR systems maintain high NOx conversion at low exhaust temperature without excess ammonia slip?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0024"]},
+    {"id":"QST-EN-24","topic_id":"TOP-EN-12","statement":"Which catalyst formulations resist sulfur and alkali poisoning in real flue gas over long campaigns?","status":"OPEN","source_ids":["SRC-EN0024","SRC-EN0027"]},
+    {"id":"QST-EN-25","topic_id":"TOP-EN-13","statement":"How does filter-cake properties versus fabric properties control fine-particle collection and pressure-drop growth?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0025","SRC-EN0026"]},
+    {"id":"QST-EN-26","topic_id":"TOP-EN-13","statement":"What integrated configurations remove NOx, acid gas, VOC and PM simultaneously without cross-media waste?","status":"OPEN","source_ids":["SRC-EN0024","SRC-EN0027"]},
+    {"id":"QST-EN-27","topic_id":"TOP-EN-14","statement":"Which fouling-control strategies preserve membrane permeability in long-run MBR operation for reuse?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0028"]},
+    {"id":"QST-EN-28","topic_id":"TOP-EN-14","statement":"What treatment train reliably meets pathogen and micropollutant targets for potable reuse at acceptable energy cost?","status":"OPEN","source_ids":["SRC-EN0028","SRC-EN0030","SRC-EN0029"]},
+    {"id":"QST-EN-29","topic_id":"TOP-EN-15","statement":"How do radical identity (·OH vs SO4·−) and water matrix determine transformation pathways of refractory micropollutants?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0031","SRC-EN0032"]},
+    {"id":"QST-EN-30","topic_id":"TOP-EN-15","statement":"Do AOP transformation products pose lower or higher chronic toxicity than parent compounds under realistic reuse conditions?","status":"OPEN","source_ids":["SRC-EN0048","SRC-EN0031"]},
+    {"id":"QST-EN-31","topic_id":"TOP-EN-16","statement":"Where is the break-even point between mechanical recycling, chemical recycling and energy recovery for mixed plastic waste?","status":"OPEN","source_ids":["SRC-EN0037","SRC-EN0034"]},
+    {"id":"QST-EN-32","topic_id":"TOP-EN-16","statement":"Can upcycling routes produce products with stable markets at scale, or do they remain laboratory demonstrations?","status":"OPEN","source_ids":["SRC-EN0037","SRC-EN0033"]},
+    {"id":"QST-EN-33","topic_id":"TOP-EN-17","statement":"How can metal recovery yields from e-waste be raised without generating secondary hazardous residues?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0035"]},
+    {"id":"QST-EN-34","topic_id":"TOP-EN-17","statement":"Which e-waste categories and informal processing routes dominate unaccounted material losses globally?","status":"OPEN","source_ids":["SRC-EN0036","SRC-EN0035"]},
+    {"id":"QST-EN-35","topic_id":"TOP-EN-18","statement":"How should allocation and system boundaries be chosen so that comparative LCAs of waste and energy systems are defensible?","status":"OPEN","source_ids":["SRC-EN0041","SRC-EN0042"]},
+    {"id":"QST-EN-36","topic_id":"TOP-EN-18","statement":"How do background database choices change the ranking of circular versus linear waste scenarios?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0033","SRC-EN0042"]},
+    {"id":"QST-EN-37","topic_id":"TOP-EN-19","statement":"Which green-chemistry metric best predicts life-cycle impact reduction at process scale?","status":"OPEN","source_ids":["SRC-EN0039","SRC-EN0040","SRC-EN0044"]},
+    {"id":"QST-EN-38","topic_id":"TOP-EN-19","statement":"How can product design for disassembly and material circulation be reconciled with current manufacturing and cost constraints?","status":"OPEN","source_ids":["SRC-EN0043","SRC-EN0039"]},
+    {"id":"QST-EN-39","topic_id":"TOP-EN-20","statement":"Can material-based hydrogen storage meet the >=7.5 wt.% system-level target while releasing hydrogen at 60-120 degrees C and moderate pressure?","status":"OPEN","source_ids":["SRC-EN0049"]},
+    {"id":"QST-EN-40","topic_id":"TOP-EN-20","statement":"Which underground geological option delivers required cycling and deliverability at acceptable cost in a given region?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0050","SRC-EN0051"]},
+    {"id":"QST-EN-41","topic_id":"TOP-EN-21","statement":"How can closed-photobioreactor volumetric and areal productivity be raised without severe shading, dead zones or contamination at scale?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0054"]},
+    {"id":"QST-EN-42","topic_id":"TOP-EN-21","statement":"Which photobioreactor configuration is most scalable for a given product under CAPEX/OPEX and light-management constraints?","status":"OPEN","source_ids":["SRC-EN0054"]},
+    {"id":"QST-EN-43","topic_id":"TOP-EN-22","statement":"Can regenerative-catalytic-oxidation catalysts retain high VOC conversion at 250-400 degrees C despite sulfur and halogen poisoning in real gas streams?","status":"OPEN","source_ids":["SRC-EN0055"]},
+    {"id":"QST-EN-44","topic_id":"TOP-EN-22","statement":"How can continuous-emission-monitoring data be integrated with RTO/RCO operation to verify compliance under variable VOC loads?","status":"OPEN","source_ids":["SRC-EN0055","SRC-EN0056"]},
+    {"id":"QST-EN-45","topic_id":"TOP-EN-23","statement":"How can electrocoagulation energy consumption be reduced while retaining above-90% COD and turbidity removal at full scale?","status":"OPEN","source_ids":["SRC-EN0057","SRC-EN0059"]},
+    {"id":"QST-EN-46","topic_id":"TOP-EN-23","statement":"How close can practical seawater reverse-osmosis plants approach the 1.07 kWh/m3 thermodynamic minimum once pre- and post-treatment are included?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0058"]},
+    {"id":"QST-EN-47","topic_id":"TOP-EN-24","statement":"How should waste-to-energy shares be reported so that denominators and measurement points are comparable across jurisdictions?","status":"OPEN","source_ids":["SRC-EN0060","SRC-EN0038"]},
+    {"id":"QST-EN-48","topic_id":"TOP-EN-25","statement":"How should deep-eutectic-solvent viscosity and polarity be tailored to retain extraction yield at industrial scale?","status":"PARTLY_ADDRESSED","source_ids":["SRC-EN0061"]},
+    {"id":"QST-EN-49","topic_id":"TOP-EN-25","statement":"Do deep-eutectic-solvent extractions deliver a verified life-cycle advantage over conventional solvents at process scale?","status":"OPEN","source_ids":["SRC-EN0061","SRC-EN0062"]}
+  ]
+}

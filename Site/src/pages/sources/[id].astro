@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/Badge.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import Related from '../../components/Related.astro';
+import sources from '../../data/sources.json';
+import fields from '../../data/fields.json';
+import claims from '../../data/claims.json';
+import audit from '../../data/audit_semantics.json';
+import meta from '../../data/meta.json';
+
+export function getStaticPaths() {
+  return (sources as any[]).map((source) => ({ params: { id: source.id }, props: { source } }));
+}
+const { source } = Astro.props as { source: any };
+const relatedClaims = (claims as any[]).filter(c => (c.source_ids || []).includes(source.id));
+const claimStatuses: Record<string,string> = (audit as any).claim_audit_status || {};
+const hasRealDoi = source.doi_status === 'REAL_DOI' && !!source.doi_value;
+const url = hasRealDoi ? 'https://doi.org/' + source.doi_value : (source.url || '');
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const sourceDomain = (fields as any[]).find(f => (source.fields || []).includes(f.id))?.domain_id || '';
+---
+<BaseLayout title={`${String(source.title).slice(0, 90)} — Source`} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Sources',href:'evidence/#sources'},{label:source.id}]} description={source.title}>
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{source.id}</span><Badge kind={source.tier} text={`Tier ${source.tier}`} /><Badge text={String(source.year ?? 'n.d.')} /><StatusBadge group="doi" code={source.doi_status || 'DOI_NOT_AVAILABLE'} /></div>
+  <h1>{source.title}</h1>
+  <p class="lede">{source.authors_or_org || 'Author or organisation not recorded'}</p>
+  <div class="panel">
+    <h2>Bibliographic metadata</h2>
+    <table><tbody>
+      <tr><th scope="row">Publisher</th><td>{source.publisher || 'not recorded'}</td></tr>
+      <tr><th scope="row">Year</th><td>{source.year ?? 'not recorded'}</td></tr>
+      <tr><th scope="row">DOI</th><td>{hasRealDoi ? <><a href={'https://doi.org/' + source.doi_value} rel="noopener">{source.doi_value}</a> <StatusBadge group="doi" code="REAL_DOI" /></> : <><StatusBadge group="doi" code={source.doi_status || 'DOI_NOT_AVAILABLE'} /> <span class="small muted">No DOI is shown for this record. Any original placeholder is retained in the underlying data, not presented as an identifier.</span></>}</td></tr>
+      <tr><th scope="row">URL</th><td>{source.url ? <a href={source.url} rel="noopener">{source.url}</a> : 'not recorded'}</td></tr>
+      <tr><th scope="row">Access date</th><td>{source.access_date || 'not recorded'}</td></tr>
+      <tr><th scope="row">Locator</th><td>{source.locator || 'not recorded'}</td></tr>
+      <tr><th scope="row">Verification status</th><td class="small">{source.verification_status || 'not recorded'}</td></tr>
+      <tr><th scope="row">Related fields</th><td class="mono small">{(source.fields || []).join(', ') || '—'}</td></tr>
+      {source.aliases?.length ? <tr><th scope="row">Aliases</th><td class="mono small">{source.aliases.join(', ')}</td></tr> : null}
+    </tbody></table>
+    {source.notes && <p class="small muted">{source.notes}</p>}
+    {url ? <p><a class="button" href={url} rel="noopener">Open source ↗</a></p> : <p class="small muted">No verified source URL is available. You can still find this record through its identifier in search.</p>}
+  </div>
+  <h2>Claims supported by this source</h2>
+  {relatedClaims.length ? (
+    <>
+    <ul class="clean">
+      {relatedClaims.slice(0,80).map((c: any) => <li><a class="mono small" href={base + 'claims/' + c.id + '/'}>{c.id}</a> <Badge kind={c.claim_type} text={c.claim_type} /> {claimStatuses[c.id] ? <StatusBadge group="claim" code={claimStatuses[c.id]} /> : null} {c.statement} <span class="small muted">→ {c.target_id}</span></li>)}
+    </ul>
+    {relatedClaims.length > 80 && <p class="small muted">Showing the first 80 of {relatedClaims.length} claims. <a href={base + 'evidence/?q=' + encodeURIComponent(source.id)}>Find all linked claims →</a></p>}
+    </>
+  ) : <p class="muted">No claim in this collection cites this source directly.</p>}
+  <Related title="Continue exploring" items={[
+    { label: 'Find this source in Search', href: 'search/?type=source&q=' + encodeURIComponent(source.title || source.id), note: 'with DOI status and linked fields' },
+    ...(sourceDomain ? [{ label: 'Claims in this domain', href: 'search/?type=claim&domain=' + encodeURIComponent(sourceDomain), note: 'with evidence status and supporting sources' }] : []),
+  ]} />
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>.</p>
+</BaseLayout>

@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/Badge.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import Limitations from '../../components/Limitations.astro';
+import Related from '../../components/Related.astro';
+import trends from '../../data/trends.json';
+import domains from '../../data/domains.json';
+import fields from '../../data/fields.json';
+import sources from '../../data/sources.json';
+import topics from '../../data/topics.json';
+import audit from '../../data/audit_semantics.json';
+import meta from '../../data/meta.json';
+export function getStaticPaths() {
+  return (trends as any[]).map((t) => ({ params: { id: t.id }, props: { item: t } }));
+}
+const { item } = Astro.props as { item: any };
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const srcs = (sources as any[]).filter(s => (item.source_ids || []).includes(s.id));
+const classification = (audit as any).trend_classification?.[item.id];
+const domain = (domains as any[]).find(d => d.id === item.domain_id);
+const related = (item.field_ids || []).map((id: string) => {
+  const f = (fields as any[]).find(x => x.id === id);
+  return f ? { label: `${id} — ${f.name}`, href: `fields/${id}/` } : null;
+}).filter(Boolean);
+const topicRows = (item.field_ids || []).slice(0, 4).flatMap((id: string) =>
+  (topics as any[]).filter(t => t.field_id === id).slice(0, 2).map(t => ({ topic: t, fieldId: id })));
+---
+<BaseLayout title={item.title} crumbs={[{label:'Trends',href:'trends/'},{label:item.id}]} description={item.assessment}>
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span><Badge kind={item.dimension} text={item.dimension} /><Badge kind="partial" text={item.maturity_label} /><Badge text="QUALITATIVE" />{classification && <StatusBadge group="trend" code={classification} />}</div>
+  <h1>{item.title}</h1>
+  <p class="lede">{item.assessment}</p>
+  <p class="small muted">What this signal represents: a qualitative observation of type “{item.dimension}” with the maturity label “{item.maturity_label}”. These are descriptive labels from the collection, not growth rates, popularity rankings or forecasts.</p>
+
+  <Limitations title="Evidence limitation" items={[item.evidence_note, 'No global publication-growth rate, popularity ranking, market size or forecast is inferred from these sources.']} />
+
+  <h2>Domain and related fields</h2>
+  <p>{domain ? domain.name : item.domain_id} <span class="mono small muted">{item.domain_id}</span></p>
+  <Related items={related} title="Related taxonomy fields" />
+
+  {topicRows.length > 0 && <>
+    <h2>Research topics in the affected fields</h2>
+    <p class="small muted">Topics are registered at field level; the trend record does not link to them individually.</p>
+    <ul class="clean">{topicRows.map((r: any) => <li><a href={base + 'topics/' + r.topic.id + '/'}>{r.topic.name}</a> <span class="small muted">— {r.topic.description || 'no description recorded'}</span> <span class="mono small muted">{r.fieldId}</span></li>)}</ul>
+  </>}
+
+  <h2>Supporting sources</h2>
+  {srcs.length ? <ul class="clean">{srcs.map((s: any) => <li>
+    <a href={base + 'sources/' + s.id + '/'}>{s.id} — {s.title}</a> <Badge kind={s.tier} text={`Tier ${s.tier}`} /> <span class="small muted">{s.year}</span> <StatusBadge group="doi" code={s.doi_status || 'DOI_NOT_AVAILABLE'} />
+  </li>)}</ul> : <p class="muted">No source is linked to this signal.</p>}
+
+  <Related title="Continue exploring" items={[
+    { label: 'Open this signal in Search', href: 'search/?type=trend&q=' + encodeURIComponent(item.title), note: 'with its qualitative support classification' },
+    { label: 'Browse sources in this domain', href: 'search/?type=source&domain=' + encodeURIComponent(item.domain_id), note: 'sources registered for this domain' },
+  ]} />
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>. All 22 signals are qualitative; maturity and support labels are not statistical rankings.</p>
+</BaseLayout>

@@ -1,0 +1,36 @@
+{
+ "generated": "2026-12-12",
+ "release": "CONTENT-RELEASE-1.1",
+ "baseline": "PHASE3-FREEZE-2026-12-12",
+ "definitions": {
+  "valid_mapping": "any faculty_field_links record with tier PRIMARY, SECONDARY or OCCASIONAL",
+  "primary_mapping": "tier PRIMARY",
+  "all_tier": "any of the three tiers",
+  "primary_secondary": "PRIMARY or SECONDARY"
+ },
+ "total_taxonomy_fields": 67,
+ "fields_with_any_valid_mapping": 63,
+ "fields_with_primary_mapping": 48,
+ "fields_with_primary_or_secondary_mapping": 60,
+ "fields_without_any_mapping": [
+  "FLD-EM-05",
+  "FLD-PI-06",
+  "FLD-RE-07",
+  "FLD-SE-07"
+ ],
+ "fields_without_primary_or_secondary": [
+  "FLD-BI-02",
+  "FLD-BI-03",
+  "FLD-BI-07",
+  "FLD-EM-05",
+  "FLD-PI-06",
+  "FLD-RE-07",
+  "FLD-SE-07"
+ ],
+ "tier_counts": {
+  "SECONDARY": 203,
+  "OCCASIONAL": 124,
+  "PRIMARY": 161
+ },
+ "unverified_attribution_links": 1
+}

@@ -1,0 +1,79 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Stat from '../components/Stat.astro';
+import domains from '../data/domains.json';
+import fields from '../data/fields.json';
+import meta from '../data/meta.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const c = meta.counts;
+const domainAccents: Record<string, string> = {
+  'DOM-TF': '#62c6d6', 'DOM-RE': '#8ea9ff', 'DOM-SE': '#66d19e',
+  'DOM-PS': '#e3b341', 'DOM-MA': '#b98cff', 'DOM-BI': '#f07178',
+  'DOM-EN': '#5fd0a8', 'DOM-PI': '#d99a6c', 'DOM-EM': '#7cc7ff',
+};
+---
+<BaseLayout title="Overview" description="A guided map of chemical engineering research: fields, researchers, publications, evidence and open questions.">
+  <section class="hero">
+    <p class="eyebrow">Evidence-based knowledge resource</p>
+    <h1>Chemical Engineering Research Landscape</h1>
+    <p class="lede">A carefully documented map of chemical engineering research, written for students and early-career researchers who are still learning how the discipline fits together. Learn what each field covers, find researchers working in it, and follow claims back to their supporting sources — no prior knowledge of this site is assumed.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href={base + 'taxonomy/'}>Browse research fields →</a>
+      <a class="button" href={base + 'search/'}>Search the collection</a>
+    </div>
+    <p class="hero-note">This is a curated collection, not a complete survey of the discipline. Every count describes this collection only.</p>
+  </section>
+
+  <section class="panel" aria-labelledby="choose-heading">
+    <h2 id="choose-heading">Choose how to explore</h2>
+    <p class="small muted">Four clear ways in. Pick the one that matches what you already know.</p>
+    <ul class="clean route-list">
+      <li><strong>Browse fields</strong> — see how the discipline is organized, domain by domain. <a href={base + 'taxonomy/'}>Browse the fields →</a></li>
+      <li><strong>Search</strong> — you know a name, topic or term. <a href={base + 'search/'}>Find matching records →</a></li>
+      <li><strong>Explore connections</strong> — you have a starting interest and want to follow validated links. <a href={base + 'explore/'}>Start a guided path →</a></li>
+      <li><strong>Evidence</strong> — inspect claims, sources, uncertainty and documented gaps. <a href={base + 'evidence/'}>Open the Evidence Explorer →</a></li>
+    </ul>
+  </section>
+
+  <h2>The collection at a glance</h2>
+  <div class="grid cols-4 stat-strip" style="margin-top:16px">
+    <Stat num={c.domains} label="Domains" sub="broad areas of the discipline" />
+    <Stat num={c.fields} label="Fields" sub="with explanatory documents" />
+    <Stat num={c.faculty} label="Researchers" sub="at three Iranian universities" />
+    <Stat num={c.sources} label="Sources" sub="underpinning the evidence" />
+  </div>
+  <details class="panel">
+    <summary>More about this collection</summary>
+    <div class="grid cols-4 stat-strip" style="margin-top:14px">
+      <Stat num={c.claims} label="Claims" sub={`${c.claim_source_links} claim–source links`} />
+      <Stat num={c.publications} label="Publications" sub="associated with the researchers" />
+      <Stat num={c.faculty_field_links} label="Research links" sub="tiered by evidence strength" />
+      <Stat num={c.trend_signals} label="Trend signals" sub="qualitative research directions" />
+    </div>
+    <p class="small muted">Research links: {c.tier_counts.PRIMARY} PRIMARY, {c.tier_counts.SECONDARY} SECONDARY and {c.tier_counts.OCCASIONAL} OCCASIONAL out of {c.faculty_field_links} in total. These tiers indicate the strength of the supporting evidence, not research quality. One attribution marked UNVERIFIED_ATTRIBUTION is excluded from active counts.</p>
+  </details>
+
+  <section class="panel info">
+    <h2>How to read this site</h2>
+    <p>This is a <strong>curated collection of evidence</strong>, not a representative survey of chemical engineering worldwide. The counts describe what is documented here; they are <strong>not</strong> measures of scientific importance, research quality or institutional standing. Researcher coverage is limited to the three participating universities. Trend signals are qualitative descriptions, not statistical measurements.</p>
+    <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>. Read <a href={base + 'about/'}>About &amp; limitations</a> for the evidence policy.</p>
+  </section>
+
+  <h2>The nine domains</h2>
+  <p class="small muted">Each domain groups related fields. Open a domain to see its fields and subfields.</p>
+  <div class="domain-grid">
+    {domains.map((d: any, i: number) => {
+      const domainFields = fields.filter((f: any) => f.domain_id === d.id);
+      const n = domainFields.length;
+      const examples = domainFields.slice(0, 3).map((f: any) => f.name).join(' · ');
+      return <a class="domain-card" style={`--domain-accent:${domainAccents[d.id] || '#62c6d6'}`} href={base + 'taxonomy/#' + d.id}>
+        <span class="mono small muted">{String(i + 1).padStart(2, '0')} · {d.id}</span>
+        <h3>{d.name}</h3>
+        <span class="small muted">Including {examples}{n > 3 ? '…' : ''}</span>
+        <span class="domain-meta">{n} documented fields · see its fields →</span>
+      </a>;
+    })}
+  </div>
+
+  <p class="small">Also explore <a href={base + 'faculty/'}>researchers</a>, <a href={base + 'trends/'}>research trends</a> and <a href={base + 'institutions/'}>institutional coverage</a>.</p>
+</BaseLayout>

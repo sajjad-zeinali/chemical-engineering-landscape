@@ -1,0 +1,41 @@
+{
+  "generated": "2026-12-12",
+  "definitions": {
+    "valid_mapping": "any faculty_field_links record with tier PRIMARY, SECONDARY or OCCASIONAL",
+    "primary_mapping": "tier PRIMARY (publication-backed and coherent)",
+    "secondary_only": "has SECONDARY but no PRIMARY link",
+    "occasional_only": "has OCCASIONAL but no PRIMARY or SECONDARY link",
+    "no_mapping": "no link of any tier",
+    "institution_coverage": "field has >=1 valid link at that institution; overlap counts use the same tier basis for all institutions"
+  },
+  "total_taxonomy_fields": 67,
+  "fields_with_any_valid_mapping": 63,
+  "fields_with_primary_mapping": 49,
+  "fields_without_primary": 14,
+  "fields_with_secondary_but_no_primary": 11,
+  "fields_secondary_only": 2,
+  "fields_secondary_and_occasional_no_primary": 9,
+  "fields_occasional_only": 3,
+  "fields_with_no_valid_mapping": 4,
+  "no_mapping_ids": [
+    "FLD-EM-05",
+    "FLD-PI-06",
+    "FLD-RE-07",
+    "FLD-SE-07"
+  ],
+  "occasional_only_ids": [
+    "FLD-BI-02",
+    "FLD-BI-03",
+    "FLD-BI-07"
+  ],
+  "secondary_only_ids": [
+    "FLD-EN-06",
+    "FLD-RE-04"
+  ],
+  "links_by_tier": {
+    "SECONDARY": 56,
+    "OCCASIONAL": 47,
+    "PRIMARY": 49
+  },
+  "note": "counts derive from links (not from per-professor arrays); OCCASIONAL links are valid but weak, so 'represented' and 'no mapping' are distinct concepts."
+}

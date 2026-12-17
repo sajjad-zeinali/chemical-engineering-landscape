@@ -1,0 +1,21 @@
+Creative Commons CC0 1.0 Universal (CC0 1.0) — Data License (Dedication)
+
+To the extent possible under law, the project owner has waived all copyright
+and related or neighboring rights in the project-authored structured taxonomy
+and factual research datasets contained in this repository — including the
+canonical records under `Data/` (taxonomy, registries, mappings) and generated
+derived data under `Site/src/data/` and `Site/public/` — under the Creative
+Commons CC0 1.0 Universal Public Domain Dedication.
+
+The full text of the CC0 1.0 legal code is available at:
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+IMPORTANT SCOPE LIMITS (see also NOTICE):
+- CC0 applies only to rights the project owner actually holds in the
+  compilation/database as assembled. It dedicates no rights in underlying
+  third-party publications, facts, DOI metadata of others' works, or assets.
+- Bibliographic facts, DOI metadata, and publication titles recorded in this
+  project remain factual references to works owned by their respective
+  rights holders, under their own terms.
+- No article full text or copyrighted abstract is included or relicensed by
+  virtue of its metadata appearing in this project.

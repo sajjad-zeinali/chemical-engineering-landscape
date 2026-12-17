@@ -1,0 +1,57 @@
+# GitHub Pages deployment (project site) — INERT until the owner pushes
+# to GitHub and enables Pages (Settings > Pages > Source: GitHub Actions).
+# Repository: chemical-engineering-landscape (Project Pages subpath).
+# Before first run: set `site` in Site/astro.config.mjs to
+# https://<github-owner>.github.io/chemical-engineering-landscape
+name: Deploy site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generate website data from CONTENT-RELEASE-1.6 (checksum-gated)
+        run: python Scripts/build_website_data.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: Site/package-lock.json
+      - name: Install dependencies (exact lockfile)
+        working-directory: Site
+        run: npm ci
+      - name: Build static site
+        working-directory: Site
+        run: npm run build
+      - name: Validate built site
+        run: python Scripts/validate_website.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: Site/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

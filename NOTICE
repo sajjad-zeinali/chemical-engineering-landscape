@@ -1,0 +1,47 @@
+Chemical Engineering Research Landscape — NOTICE
+
+Licensing in this repository is split by material type (see LICENSE,
+LICENSE-CONTENT, LICENSE-DATA):
+
+  * Original code (website source, build/validation scripts): MIT License.
+  * Original explanatory prose and documentation: CC BY 4.0.
+  * Project-authored structured taxonomy and factual datasets: CC0 1.0,
+    to the extent the project owner holds rights to dedicate them.
+
+Owner statement (scope-limited): the original project work — code, prose,
+taxonomy compilation, and datasets as assembled by the project — was created
+by the project owner using OpenCode. This statement covers original project
+work only. It does not extend to third-party publications, assets, or
+externally sourced material referenced by the project.
+
+Bibliographic facts and third-party works:
+- Bibliographic facts, DOI metadata, publication titles, and other factual
+  records in this project do not transfer ownership of the underlying
+  publications. The original publications remain subject to their respective
+  rights holders' terms.
+- No article full text or copyrighted abstract is being relicensed merely
+  because its metadata appears in this project. This project stores
+  bibliographic metadata and original summaries/claims that cite sources;
+  it does not reproduce abstracts or full texts.
+
+Third-party assets and dependencies:
+- Third-party images, icons, fonts, and other assets retain their original
+  licenses. Direct software dependencies (astro, katex, rehype-katex,
+  remark-math) are distributed under their own permissive licenses; their
+  notices are retained with the packages (see package-lock.json). KaTeX fonts
+  ship inside the katex package under its license.
+- The site favicon (`Site/public/favicon.svg`) is treated as project artwork;
+  if its provenance cannot be established by the owner, it must be replaced
+  before public release (tracked as an open item in Iteration 13.3).
+
+No endorsement:
+- Research mappings are based on the cited sources and available public
+  information. They do not imply endorsement, collaboration, supervision, or
+  approval by the listed researchers or their institutions.
+- Inclusion of a researcher, institution, publication, or source in this
+  project does not imply endorsement of this project by them.
+
+Provenance: authoritative records live in versioned, checksummed data
+releases under `Data/Releases/` with correction histories; the website is a
+generated presentation layer. If any statement here conflicts with a release
+record, the release record prevails.

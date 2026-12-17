@@ -1,0 +1,1410 @@
+[
+  {
+    "id_parent": "U-UT-01",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~mostoufi/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-00",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/faculty-members",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-CR-01",
+    "title": "متاداده Crossref",
+    "url": "https://api.crossref.org/works",
+    "type_parent": "T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; Counts from official profile / OpenAlex; DOI retrieval incomplete (429); 2027 items are online-first, not confirmed 2027 publication."
+  },
+  {
+    "id_parent": "T4-06",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "https://web.archive.org/web/20250604175828/https://cheeng.ut.ac.ir/en/research-group-directors",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "T4-07",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "https://web.archive.org/web/20250604175910/https://cheeng.ut.ac.ir/en/%D8%A7%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AA%D8%AD%D9%82%DB%8C%D9%82%D8%A7%D8%AA%DB%8C",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "F-05",
+    "title": "تسهیلات/بینالملل (F)",
+    "url": "https://cheeng.ut.ac.ir/آزمایشگاه-های-تحقیقاتی · https://cheeng.ut.ac.ir/en/research-group-directors",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 lab lists, T2 OpenAlex; OpenAlex budget exhausted; JS challenges on UT pages."
+  },
+  {
+    "id_parent": "F-06",
+    "title": "تسهیلات/بینالملل (F)",
+    "url": "https://openalex.org/A{id} · https://api.openalex.org/works?filter=author.id:{id},from_publication_date:2020-01-01",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 lab lists, T2 OpenAlex; OpenAlex budget exhausted; JS challenges on UT pages."
+  },
+  {
+    "id_parent": "I-01",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://sciencedirect.com/science/article/pii/S1385894703001335",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "T8-11",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://elmnet.ir/doc/10768751-21991",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "T8-12",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://elmnet.ir/doc/10016631-1231",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-UT-02",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~sotudeh/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "I-51",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://linkedin.com/in/sotudeh",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "T8-22",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://elmnet.ir/author/%d8%b1%d9%88%d8%b2%d8%a8%d9%87-%d8%ac%d8%b9%d9%81%d8%b1%db%8c-%d9%b-%d8%b1%d8%ad%d9%85%d8%aa-%d8%b3%d8%aa%d9%88%d8%af%d9%87-%d9%82%d8%b1%d9%87-%d8%a8%d8%a7%d8%ba-%d9%b-%d9%86%d9%88%db%8c%d8%af-%d9%85%d8%b3%d8%aa%d9%88%d9%81%db%8c",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-UT-03",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~rzarghami/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "T8-03",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://ut.ac.ir/fa/thesis?ThesisSearch%5BmajorName%5D=%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C+%D8%B4%DB%8C%D9%85%DB%8C&sort=defendedAt",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-UT-04",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~mrasaei/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "I-52",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://linkedin.com/in/mohammad-reza-rasaei-76037939",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "T8-09",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://elmnet.ir/doc/10461907-52512",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "T8-10",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://noordoc.ir/thesis/38338",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-UT-05",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~sedaee/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "T4-11",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "https://elmnet.ir/author/%d8%a8%d9%87%d9%86%d8%a7%d9%85-%d8%b5%d8%af%d8%a7%db%8c%db%8c",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "T8-17",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-UT-06",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~emami.m/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "T4-08",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "https://profile.ut.ac.ir/~emami.m",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "T8-20",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://elmnet.ir/author/%d9%85%d8%ad%d9%85%d8%af-%d8%a7%d9%85%d8%a7%d9%85%db%8c-%d9%86%db%8c%d8%b1%db%8c",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-UT-07",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~sajjadi.mozhdeh/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-08",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~hoab/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "T8-21",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://www.ijche.ir/?_action=article&_au=%D8%AD%D8%B3%DB%8C%D9%86++%D8%A7%D8%A8%D9%88%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85%DB%8C&au=733950",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "F-08",
+    "title": "تسهیلات/بینالملل (F)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 OpenAlex coaffiliation; JS-based Scholar pages and name ambiguity; Unavailable is not evidence of no collaboration."
+  },
+  {
+    "id_parent": "Inline URL (no register ID)",
+    "title": "URL cited directly in Phase 2 profile",
+    "url": "https://profile.ut.ac.ir/en/~hoab",
+    "type_parent": "Inline URL in profile",
+    "access_date": "2026-12-01",
+    "verification_notes": "No Phase 1/2 register Source ID; URL preserved exactly as written in the profile. T2 OpenAlex coaffiliation; JS-based Scholar pages and name ambiguity; Unavailable is not evidence of no collaboration."
+  },
+  {
+    "id_parent": "T8-04",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://noordoc.ir/thesis/38173",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "T8-05",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://noordoc.ir/author/147125",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-UT-09",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~fjalali/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "T8-06",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://elmnet.ir/doc/10146167-61103",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "T8-07",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://elmnet.ir/doc/10743243-2172",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-UT-10",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~ntahuni/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "I-49",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://linkedin.com/in/nassim-tahouni-4406ba36",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "T8-08",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://noordoc.ir/thesis/234323",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-UT-11",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~mansourp/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-12",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~najafi.m/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "T4-10",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "https://cheeng.ut.ac.ir/~najafi.m/research",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "U-UT-13",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~mehdiakbari/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-14",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~shfatemi/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "T8-15",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://ut.ac.ir/fa/thesis?ThesisSearch%5BmajorName%5D=%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C+%D8%B4%DB%8C%D9%85%DB%8C&sort=defendedAt&page=32&per-page=10",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-UT-15",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~mortazav/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "T8-13",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://noordoc.ir/thesis/36582",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "I-02",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/US20110002837A1/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "T8-14",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://ut.ac.ir/fa/thesis?ThesisSearch%5BmajorName%5D=%D9%85%D9%87%D9%86%D8%AF%D8%B3%DB%8C+%D8%B4%DB%8C%D9%85%DB%8C-%DA%A9%D8%A7%D8%AA%D8%A7%D9%84%DB%8C%D8%B3%D8%AA&sort=defendedAt",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-UT-16",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~khodadad/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "I-03",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/US20050016848A1/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "T8-19",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://noordoc.ir/author/144754",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-UT-17",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~h.azizpour/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-18",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~abahram/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "I-04",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/WO2019123433A1/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "U-UT-19",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~maaroon/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-20",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~mojganabbasi/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "I-05",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/WO2025022466A1/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "U-UT-21",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~anakhaee/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-22",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~riahi/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-23",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~brostami/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-24",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~a_fathollahi/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-25",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~nhosseinpour/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-26",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~ashekary/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-27",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~amoabediny/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "I-06",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/US20170010259A1/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-07",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/US20160272661A1/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-08",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/US20210283292A1/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "U-UT-28",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~sarrafzdh/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "I-09",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/US11261112B2/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "U-UT-29",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~hrashedi/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-30",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~mmehrnia/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-31",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~otavakoli/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-32",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~mshariat/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-33",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~hbahmany/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-34",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~ghmotlagh/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-35",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~m.elhamnia/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-36",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~shjafari/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-37",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~smostaffahosseini/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-38",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~s.tarashi/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-39",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~vakili.helma/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-40",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~phdzahedi/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-41",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~zsalehy/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-UT-42",
+    "title": "صفحه رسمی Faculty/Articles UT",
+    "url": "https://cheeng.ut.ac.ir/en/~kparsi/articles",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-01",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "http://che.sharif.edu/~cheweb/index.php?Service=profile&Task=LIST&Lang=en",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-04",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "http://che.sharif.edu/~cheweb/index.php?Service=profile&Task=LIST&Lang=en",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-05",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "http://scimet.sharif.edu/Faculty.php?collection=0&id=7",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-11",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-24",
+    "title": "دو تلاش Crossref ناموفق (Abdekhodaie)",
+    "url": "https://api.crossref.org/works",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; Counts from official profile / OpenAlex; DOI retrieval incomplete (429); 2027 items are online-first, not confirmed 2027 publication."
+  },
+  {
+    "id_parent": "T4-05",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "http://supri.sharif.ir/fa/",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "F-03",
+    "title": "تسهیلات/بینالملل (F)",
+    "url": "http://che.sharif.edu/~cheweb/index.php?Lang=en",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 lab lists, T2 OpenAlex; OpenAlex budget exhausted; JS challenges on UT pages."
+  },
+  {
+    "id_parent": "I-10",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/US10058505B2/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-11",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/WO2026185653A1/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "T8-01",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://che.sharif.ir/~pcrg/people.html",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-SUT-09",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-16",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=41741621,40774309,41407769,39165955&retmode=json",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-07",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "https://pub.orcid.org/v3.0/0000-0003-3708-4706/works",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-08",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "https://api.crossref.org/works?query.author=Akbar+Shojaei&query.title=hydrogel&filter=from-pub-date:2023-01-01&rows=10&select=title,published,DOI,container-title,author",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-06",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "http://scimet.sharif.ac.ir/Akbar_Shojaei",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; Counts from official profile / OpenAlex; DOI retrieval incomplete (429); 2027 items are online-first, not confirmed 2027 publication."
+  },
+  {
+    "id_parent": "T4-02",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "https://che.sharif.ir/~pcrg/",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "T4-03",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "https://che.sharif.ir/~pcrg/people.html",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "T4-04",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "https://che.sharif.ir/~pcrg/news.html",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "T4-12",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "https://che.sharif.ir/~pcrg/contact.html",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "F-04",
+    "title": "تسهیلات/بینالملل (F)",
+    "url": "https://che.sharif.ir/~pcrg/",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 lab lists, T2 OpenAlex; OpenAlex budget exhausted; JS challenges on UT pages."
+  },
+  {
+    "id_parent": "T8-02",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://che.sharif.ir/~pcrg/news.html",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-SUT-10",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "F-09",
+    "title": "تسهیلات/بینالملل (F)",
+    "url": "http://supri.sharif.ir/fa/",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 lab lists, T2 OpenAlex; OpenAlex budget exhausted; JS challenges on UT pages."
+  },
+  {
+    "id_parent": "I-50",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "http://che.sharif.edu/~cheweb/index.php?Lang=en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "U-SUT-12",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-18",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; Counts from official profile / OpenAlex; DOI retrieval incomplete (429); 2027 items are online-first, not confirmed 2027 publication."
+  },
+  {
+    "id_parent": "I-12",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/US20040237721A1/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-13",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/CA2363969C/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "U-SUT-22",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; Counts from official profile / OpenAlex; DOI retrieval incomplete (429); 2027 items are online-first, not confirmed 2027 publication."
+  },
+  {
+    "id_parent": "F-10",
+    "title": "تسهیلات/بینالملل (F)",
+    "url": "https://www.researchgate.net/lab/Transport-in-Porous-Media-TiPM-Lab-Mobeen-Fatemi",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 lab lists, T2 OpenAlex; OpenAlex budget exhausted; JS challenges on UT pages."
+  },
+  {
+    "id_parent": "U-SUT-13",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-14",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=41851282&retmode=json",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "T8-16",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://elmnet.ir/doc/10542767-22212",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-SUT-15",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-20",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "https://api.crossref.org/works?query.author=<NAME>&query.title=<TOPIC>&filter=from-pub-date:2021-01-01&rows=6-10&select=title,published,DOI,container-title",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-17",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-SUT-23",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; Counts from official profile / OpenAlex; DOI retrieval incomplete (429); 2027 items are online-first, not confirmed 2027 publication."
+  },
+  {
+    "id_parent": "I-14",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/US20150148269A1/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-15",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/US10137393B2/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "U-SUT-19",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; Counts from official profile / OpenAlex; DOI retrieval incomplete (429); 2027 items are online-first, not confirmed 2027 publication."
+  },
+  {
+    "id_parent": "U-AUT-00",
+    "title": "Phase1/AUT faculty/OpenAlex/Crossref/Stage1",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-AUT-01",
+    "title": "Phase1/AUT faculty/OpenAlex/Crossref/Stage1",
+    "url": "https://chemeng.aut.ac.ir/page/3291/Faculty-Members",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-AUT-03",
+    "title": "Phase1/AUT faculty/OpenAlex/Crossref/Stage1",
+    "url": "https://api.openalex.org/works?filter=author.id:<ID>,from_publication_date:2021-01-01&per-page=200",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "U-AUT-04",
+    "title": "Phase1/AUT faculty/OpenAlex/Crossref/Stage1",
+    "url": "https://api.crossref.org/works/<DOI>",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; Counts from official profile / OpenAlex; DOI retrieval incomplete (429); 2027 items are online-first, not confirmed 2027 publication."
+  },
+  {
+    "id_parent": "T4-01",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "https://chemeng.aut.ac.ir/page/2807/Laboratories-and-Centers",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "F-11",
+    "title": "تسهیلات/بینالملل (F)",
+    "url": "http://www.cemf.ir/ · https://chemeng.aut.ac.ir/content/5880/",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 lab lists, T2 OpenAlex; OpenAlex budget exhausted; JS challenges on UT pages."
+  },
+  {
+    "id_parent": "I-19",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2185/HamidReza-Noroozi",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "T8-18",
+    "title": "مخزن پایاننامه/همکاری professor-student (T8)",
+    "url": "https://aut.ac.ir/deptdatam_project_list.php?sid=8&slc_lang=fa",
+    "type_parent": "T1/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 thesis repositories / T3 elmnet-noordoc; AUT public repository hides student names; historical records labelled as such."
+  },
+  {
+    "id_parent": "U-AUT-02",
+    "title": "Phase1/AUT faculty/OpenAlex/Crossref/Stage1",
+    "url": "https://api.openalex.org/authors/<ID>",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "F-07",
+    "title": "تسهیلات/بینالملل (F)",
+    "url": "https://chemeng.aut.ac.ir/page/3291/Faculty-Members · https://aut.ac.ir/cv.php?slc_lang=en&show_all=1",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 lab lists, T2 OpenAlex; OpenAlex budget exhausted; JS challenges on UT pages."
+  },
+  {
+    "id_parent": "I-20",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2375/ABASS-NADERIFAR",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "F-01",
+    "title": "تسهیلات/بینالملل (F)",
+    "url": "https://chemeng.aut.ac.ir/page/2807/Laboratories-and-Centers",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 lab lists, T2 OpenAlex; OpenAlex budget exhausted; JS challenges on UT pages."
+  },
+  {
+    "id_parent": "I-16",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/US9327025B2/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-21",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2101/BAHRAM-NASERNEJAD",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "U-AUT-06",
+    "title": "Phase1/AUT faculty/OpenAlex/Crossref/Stage1",
+    "url": "https://scholar.google.com/citations?hl=en&org=6418904117290021063&view_op=view_org",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; UT official Articles pages lack DOIs; Crossref 429; scimet JS; ORCID coverage to 2022."
+  },
+  {
+    "id_parent": "I-22",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2348/MOSTAFA-KESHAVARZ-MORAVEJI",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "T4-09",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "https://chemeng.aut.ac.ir/content/4139/Membrane-Lab",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T1 group/lab lists and T3 coauthor indexes; absence of a direct appointment document is recorded as Unavailable/INFERRED, not absence of activity."
+  },
+  {
+    "id_parent": "I-23",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2244/ALI-KARGARI",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-24",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2421/Fariborz-Rashidi",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-25",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2230/DAVOOD-IRANSHAHI",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-26",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/21255/Sayed-Alireza-Hosseinzadeh-Hejazi",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-27",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2199/ROUEIN-HALLADJ",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-17",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/DE60212601T2/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-28",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2113/Cavus-Falamaki",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-29",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2127/BAHRAM-DABIR",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-30",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2099/BABAK-BONAKDARPOUR",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-31",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2081/ABDOLREZA-AROUJALIAN-MASHHADI",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-32",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2053/HABIB-ALEEBRAHIM",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-33",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/26572/Mahdokht-Arshadi?slc_lang=en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-34",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2459/Sajad-Habibzadeh",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-35",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2385/NARGES-FALLAH",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-36",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2270/LEILA-NASR-AZADANI",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-37",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2353/MEHRDAD-MOZAFFARIAN",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "F-02",
+    "title": "تسهیلات/بینالملل (F)",
+    "url": "https://chemeng.aut.ac.ir/content/4256/?&slct_pg_id=3364&sid=8&slc_lang=en",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 OpenAlex coaffiliation; JS-based Scholar pages and name ambiguity; Unavailable is not evidence of no collaboration."
+  },
+  {
+    "id_parent": "I-38",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2179/GHOLAMREZA-PAZOUKI",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-39",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2497/MANSOOREH-SOLEIMANI",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-41",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://ana.ir/en/news/8348/sharif-university-to-establish-petrochemical-innovation-technology-chamber",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-40",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2281/Mohammad%20Rahmani",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-42",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2418/Ahmadreza%20Raeisi",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-43",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2456/Ali%20Mohammad%20Sahlodin",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-44",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2534/Farzin%20Zokaee%20Ashtiani",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-45",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/21370/Leila-Zargarzadeh?slc_lang=en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "I-18",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://patents.google.com/patent/US20220411463A1/en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "U-AUT-07",
+    "title": "Phase1/AUT faculty/OpenAlex/Crossref/Stage1",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; Counts from official profile / OpenAlex; DOI retrieval incomplete (429); 2027 items are online-first, not confirmed 2027 publication."
+  },
+  {
+    "id_parent": "I-47",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/2156/Farzaneh-Vahabzadeh?slc_lang=en",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Phase 2 claim traceability; T2 Google Patents + T1 AUT CVs; false positives removed; Unavailable is not evidence of no industrial activity."
+  },
+  {
+    "id_parent": "U-SUT-02",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Register record not directly referenced in an 8-dimension faculty claim; retained to prevent silent loss of Source IDs."
+  },
+  {
+    "id_parent": "U-SUT-03",
+    "title": "Phase1/scimet/ORCID/Crossref/PubMed (SUT)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Register record not directly referenced in an 8-dimension faculty claim; retained to prevent silent loss of Source IDs."
+  },
+  {
+    "id_parent": "U-AUT-05",
+    "title": "Phase1/AUT faculty/OpenAlex/Crossref/Stage1",
+    "url": "https://api.openalex.org/institutions/I158248296",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Register record not directly referenced in an 8-dimension faculty claim; retained to prevent silent loss of Source IDs."
+  },
+  {
+    "id_parent": "T4-13",
+    "title": "گروه/آزمایشگاه رسمی (T4)",
+    "url": "https://aut.ac.ir/deptdatam_student_list.php?sid=8&slc_lang=en",
+    "type_parent": "T1",
+    "access_date": "2026-12-01",
+    "verification_notes": "Register record not directly referenced in an 8-dimension faculty claim; retained to prevent silent loss of Source IDs."
+  },
+  {
+    "id_parent": "F-12",
+    "title": "تسهیلات/بینالملل (F)",
+    "url": "",
+    "type_parent": "T1/T2",
+    "access_date": "2026-12-01",
+    "verification_notes": "Register record not directly referenced in an 8-dimension faculty claim; retained to prevent silent loss of Source IDs."
+  },
+  {
+    "id_parent": "I-46",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://aut.ac.ir/cv/21256/Bita%20Zamiri",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Register record not directly referenced in an 8-dimension faculty claim; retained to prevent silent loss of Source IDs."
+  },
+  {
+    "id_parent": "I-48",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://chemeng.aut.ac.ir/page/3291/Faculty-Members (فهرست CVهای رسمی AUT)",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Register record not directly referenced in an 8-dimension faculty claim; retained to prevent silent loss of Source IDs."
+  },
+  {
+    "id_parent": "I-53",
+    "title": "صنعتی/پتنت/CV/خبر (I)",
+    "url": "https://danaenergy.com/dana-energy-amirkabir-university-sign-mou-to-further-advance-the-industry-academia-relations",
+    "type_parent": "T1/T2/T3",
+    "access_date": "2026-12-01",
+    "verification_notes": "Register record not directly referenced in an 8-dimension faculty claim; retained to prevent silent loss of Source IDs."
+  }
+]
