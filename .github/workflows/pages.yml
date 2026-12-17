@@ -1,4 +1,4 @@
-# GitHub Pages deployment (project site) — INERT until the owner pushes
+# GitHub Pages deployment (project site) ??? INERT until the owner pushes
 # to GitHub and enables Pages (Settings > Pages > Source: GitHub Actions).
 # Repository: chemical-engineering-landscape (Project Pages subpath).
 # Before first run: set `site` in Site/astro.config.mjs to
@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Generate website data from CONTENT-RELEASE-1.6 (checksum-gated)
+      - name: Generate website data from CONTENT-RELEASE-1.7 (checksum-gated)
         run: python Scripts/build_website_data.py
       - uses: actions/setup-node@v4
         with:
