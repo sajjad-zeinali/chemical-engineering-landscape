@@ -1,0 +1,18 @@
+{
+  "release_id": "CONTENT-RELEASE-1.7",
+  "version": "1.7",
+  "previous_release": "CONTENT-RELEASE-1.6",
+  "baseline": "PHASE3-FREEZE-2026-12-12 (unchanged)",
+  "generated": "2026-12-17",
+  "integration_stage": "ITERATION_13_7_PATH_PRIVACY_NORMALIZATION",
+  "source_audit": "PRODUCT_IMPROVEMENT_ITERATION_13_6/13.7: 1,466 real-username path occurrences in 16 public-destination files (Iterations 13.1-13.6 evidence chain)",
+  "corrections_integrated": [
+    "CORR-0026 (historical Windows profile paths normalized to project-relative form in derived/profile_metadata.json and CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json)"
+  ],
+  "no_change_required": [
+    "All scientific records, claims, taxonomy, faculty mappings, and publications unchanged"
+  ],
+  "needs_human_decision": [],
+  "change_count": 1,
+  "note": "Privacy-normalization successor to CONTENT-RELEASE-1.6 (left immutable). 209 personal-filesystem-path occurrences normalized (208 profile_metadata + 1 register) to concise project-relative professor_profiles/... paths; generic fallback prefix <user-profile>/ applied where needed. No scientific content changed; counts unchanged."
+}

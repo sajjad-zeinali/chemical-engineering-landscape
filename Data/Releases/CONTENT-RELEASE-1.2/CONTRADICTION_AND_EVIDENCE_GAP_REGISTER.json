@@ -355,7 +355,7 @@
   {
     "id": "ISS-0025",
     "affected_entity": "Parent profiles",
-    "conflicting_claims_or_records": "All profile file paths in parent metadata point to a stale C:\\Users\\AST\\Desktop location.",
+    "conflicting_claims_or_records": "All profile file paths in parent metadata point to a stale <user-profile>/Desktop location.",
     "source_ids": [],
     "nature": "Path staleness",
     "authority_note": "Faculty ID is authoritative",

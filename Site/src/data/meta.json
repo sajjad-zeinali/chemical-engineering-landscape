@@ -1,12 +1,12 @@
 {
-  "release_id": "CONTENT-RELEASE-1.6",
-  "release_manifest_sha256": "4a46885dcd8163bdf5e9ddbebb598a8577856d010d1747a86fb61a7123770d5a",
+  "release_id": "CONTENT-RELEASE-1.7",
+  "release_manifest_sha256": "8fe1163399fff703f08a5dfafb5610b7ec2edde17f5243420d6435b65950a773",
   "freeze_id": "PHASE3-FREEZE-2026-12-12",
   "frozen_at": "2026-12-12T20:11:06",
   "taxonomy_version": "1.0",
   "vocabulary_version": "1.1",
   "generated": "2026-12-17",
-  "data_source": "Data/Releases/CONTENT-RELEASE-1.6/",
+  "data_source": "Data/Releases/CONTENT-RELEASE-1.7/",
   "counts": {
     "domains": 9,
     "fields": 67,
@@ -32,5 +32,5 @@
     "methods": 56,
     "technologies": 14
   },
-  "note": "All counts are recomputed from CONTENT-RELEASE-1.6 canonical records; they are descriptive, not measures of scientific importance."
+  "note": "All counts are recomputed from CONTENT-RELEASE-1.7 canonical records; they are descriptive, not measures of scientific importance."
 }

@@ -2,7 +2,7 @@
 
 > Developer/build document for the website in this directory. For a general introduction to the project, start with the repository-root `README.md`.
 
-English-language static site built **only** from `Data/Releases/CONTENT-RELEASE-1.6/` (`CONTENT-RELEASE-1.6`), with `PHASE3-FREEZE-2026-12-12` retained solely as an immutable provenance baseline. No backend, no database, no runtime external API, no authentication, no telemetry. The build verifies all 133 release checksums and the release manifest self-hash before reading any content.
+English-language static site built **only** from `Data/Releases/CONTENT-RELEASE-1.7/` (`CONTENT-RELEASE-1.7`), with `PHASE3-FREEZE-2026-12-12` retained solely as an immutable provenance baseline. No backend, no database, no runtime external API, no authentication, no telemetry. The build verifies all 133 release checksums and the release manifest self-hash before reading any content.
 
 ## Prerequisites
 
@@ -44,7 +44,7 @@ Upload the contents of `Site/dist/` to any static host. Keep the `base` value in
 
 ## Data flow
 
-- Sole authoritative current data: `Data/Releases/CONTENT-RELEASE-1.6/` (all JSON/JSONL, 67 field Markdown documents, audit overlay, status vocabulary and manifest).
+- Sole authoritative current data: `Data/Releases/CONTENT-RELEASE-1.7/` (all JSON/JSONL, 67 field Markdown documents, audit overlay, status vocabulary and manifest).
 - Phase 3 freeze under `Data/` and field documents under `Global_Research_Taxonomy/` are **not read** by the generator; they remain immutable provenance.
 - `Scripts/build_website_data.py` verifies the release manifest, then creates derived inputs in `Site/src/data/`, derived Markdown in `Site/src/content/fields/`, and `Site/public/search-index.json`. Counts are recomputed (claim–source pairs = 1,302; tiers = 150/214/124).
 - Two deterministic derived views are added because the release stores only canonical facts: a per-institution field-link map (from the canonical link table) and a compatibility alias for the coverage-definition key. Neither edits the release.
@@ -63,7 +63,7 @@ Upload the contents of `Site/dist/` to any static host. Keep the `base` value in
 | `/trends/` · `/trends/<TRD-ID>/` | 22 qualitative trend signals with sources and limitations |
 | `/evidence/` | Sources, claims, topics, questions, methods, technologies, relations, contradictions, sentinels |
 | `/sources/`, `/publications/`, `/topics/`, `/questions/`, `/methods/`, `/technologies/` | Entity detail pages |
-| `/search/` | Client-side search over 2,959 build-time records from release 1.6, with type and status filters |
+| `/search/` | Client-side search over 2,959 build-time records from release 1.7, with type and status filters |
 | `/about/` | Authority policy, freeze metadata and mandatory disclosures |
 
 ## Components and conventions

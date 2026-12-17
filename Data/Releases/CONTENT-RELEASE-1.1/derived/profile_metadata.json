@@ -24,10 +24,10 @@
       "PP-SRC-106"
     ],
     "evidence_limitations": "Pilot-verified metrics; DOIs partly unverified; no industrial or capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-014_Fatemi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-014_Fatemi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-014_Fatemi_profile.docx | professor_profiles/UT\\UT-014_Fatemi_profile.pdf",
     "production_row": true,
     "superseded_rows": [
-      "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\pilot\\UT-014_Fatemi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\pilot\\UT-014_Fatemi_profile.pdf"
+      "professor_profiles/pilot\\UT-014_Fatemi_profile.docx | professor_profiles/pilot\\UT-014_Fatemi_profile.pdf"
     ],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir -."
   },
@@ -59,10 +59,10 @@
       "PP-SRC-015 (pilot)"
     ],
     "evidence_limitations": "3 recent DOIs unverified (429); legacy PCRG pages inaccessible; no scimet metric used.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-003_Shojaei_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-003_Shojaei_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-003_Shojaei_profile.docx | professor_profiles/SUT\\SUT-003_Shojaei_profile.pdf",
     "production_row": true,
     "superseded_rows": [
-      "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\pilot\\SUT-003_Shojaei_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\pilot\\SUT-003_Shojaei_profile.pdf"
+      "professor_profiles/pilot\\SUT-003_Shojaei_profile.docx | professor_profiles/pilot\\SUT-003_Shojaei_profile.pdf"
     ],
     "scholar_identity_status": "Verified — Sharif affiliation (verified sharif.edu email) and distinctive ACS Nano 2024 hydrogel paper; no URL existed in the database"
   },
@@ -92,10 +92,10 @@
       "PP-SRC-210"
     ],
     "evidence_limitations": "CV second access 403; one conference paper retained and labelled; no industrial contract.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-024_Sahlodin_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-024_Sahlodin_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-024_Sahlodin_profile.docx | professor_profiles/AUT\\AUT-024_Sahlodin_profile.pdf",
     "production_row": true,
     "superseded_rows": [
-      "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\pilot\\AUT-024_Sahlodin_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\pilot\\AUT-024_Sahlodin_profile.pdf"
+      "professor_profiles/pilot\\AUT-024_Sahlodin_profile.docx | professor_profiles/pilot\\AUT-024_Sahlodin_profile.pdf"
     ],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at imperial.ac.uk. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
   },
@@ -122,7 +122,7 @@
       "PP-SRC-080"
     ],
     "evidence_limitations": "Group UNAVAILABLE; Phase 2 could not confirm attributable 2021–2026 papers; recent DOIs not verified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-001_Abdekhodaie_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-001_Abdekhodaie_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-001_Abdekhodaie_profile.docx | professor_profiles/SUT\\SUT-001_Abdekhodaie_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Professor, Sharif University of Technology' and biomedical/drug-delivery publications match the Phase 2 declared areas"
@@ -151,7 +151,7 @@
       "PP-SRC-082"
     ],
     "evidence_limitations": "Group UNAVAILABLE; centre affiliation not confirmed personally.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-002_Askaripour_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-002_Askaripour_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-002_Askaripour_profile.docx | professor_profiles/SUT\\SUT-002_Askaripour_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Assistant Professor of Chemical Engineering, Sharif University of Technology' (verified sharif.edu email); publication overlap with Phase 2"
@@ -180,7 +180,7 @@
       "PP-SRC-085"
     ],
     "evidence_limitations": "Recent DOIs not all verified; institutional SUPRI role not a personal contract.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-004_MolaeiDehkordi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-004_MolaeiDehkordi_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-004_MolaeiDehkordi_profile.docx | professor_profiles/SUT\\SUT-004_MolaeiDehkordi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Professor of Chemical Engineering, Sharif University of Technology' (verified sharif.edu email); distinctive impinging-jets/CFD papers"
@@ -210,7 +210,7 @@
       "PP-SRC-088"
     ],
     "evidence_limitations": "Some recent DOIs unverified; annual international continuity not documented as contract.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-005_Ayatollahi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-005_Ayatollahi_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-005_Ayatollahi_profile.docx | professor_profiles/SUT\\SUT-005_Ayatollahi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Professor, School of Chemical and Petroleum Engineering, Sharif University of Technology' (verified sharif.edu email); EOR/interfacial papers match Phase 2"
@@ -239,7 +239,7 @@
       "PP-SRC-089"
     ],
     "evidence_limitations": "Scholar Not Verified; no attributable recent papers; Ziegler–Natta title conditionally shared with SUT-025.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-006_Baghalha_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-006_Baghalha_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-006_Baghalha_profile.docx | professor_profiles/SUT\\SUT-006_Baghalha_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — no attributable Google Scholar profile was identified in two targeted searches; no value estimated or substituted"
@@ -266,7 +266,7 @@
       "PP-SRC-091"
     ],
     "evidence_limitations": "Recent DOIs not all verified; no personal patent attributed.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-007_Bazargan_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-007_Bazargan_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-007_Bazargan_profile.docx | professor_profiles/SUT\\SUT-007_Bazargan_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Faculty Member, Sharif University of Technology' (verified sharif.edu email); reactive-flow/acidizing papers match Phase 2"
@@ -292,7 +292,7 @@
       "PP-SRC-093"
     ],
     "evidence_limitations": "Group UNAVAILABLE; several recent DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-008_Bozorgmehry_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-008_Bozorgmehry_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-008_Bozorgmehry_profile.docx | professor_profiles/SUT\\SUT-008_Bozorgmehry_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); neural-network, gas-network and multi-agent papers match Phase 2"
@@ -320,7 +320,7 @@
       "PP-SRC-096"
     ],
     "evidence_limitations": "Group/lab UNAVAILABLE; some recent DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-009_Eini_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-009_Eini_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-009_Eini_profile.docx | professor_profiles/SUT\\SUT-009_Eini_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); RPB/carbon-capture papers match Phase 2"
@@ -347,7 +347,7 @@
       "PP-SRC-098"
     ],
     "evidence_limitations": "Lab membership INFERRED; ambiguous PUB-0094/0095 not promoted to verified articles.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-010_FatemiMobeen_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-010_FatemiMobeen_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-010_FatemiMobeen_profile.docx | professor_profiles/SUT\\SUT-010_FatemiMobeen_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Associate Professor at Sharif University of Technology' (verified sharif.edu email); low-salinity/micromodel papers match Phase 2"
@@ -373,7 +373,7 @@
       "PP-SRC-101"
     ],
     "evidence_limitations": "Group UNAVAILABLE; recent DOIs partly unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-011_Fotovat_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-011_Fotovat_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-011_Fotovat_profile.docx | professor_profiles/SUT\\SUT-011_Fotovat_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); electrostatics/fluidization papers match Phase 2 and ORCID"
@@ -401,7 +401,7 @@
       "PP-SRC-104"
     ],
     "evidence_limitations": "Group UNAVAILABLE; scimet table inaccessible; some DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-012_Frounchi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-012_Frounchi_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-012_Frounchi_profile.docx | professor_profiles/SUT\\SUT-012_Frounchi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Professor of Polymer Engineering, Sharif University of Technology' (verified sharif.edu email); polymer-nanocomposite papers match Phase 2"
@@ -430,7 +430,7 @@
       "PP-SRC-107"
     ],
     "evidence_limitations": "Some recent DOIs unverified; no personal industry contract.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-013_Ghazanfari_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-013_Ghazanfari_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-013_Ghazanfari_profile.docx | professor_profiles/SUT\\SUT-013_Ghazanfari_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); asphaltene/EOR papers match Phase 2"
@@ -459,7 +459,7 @@
       "PP-SRC-109"
     ],
     "evidence_limitations": "Group UNAVAILABLE; two 2025 DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-014_Ghotbi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-014_Ghotbi_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-014_Ghotbi_profile.docx | professor_profiles/SUT\\SUT-014_Ghotbi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); thermodynamics/ionic-liquid papers match Phase 2 and ORCID"
@@ -485,7 +485,7 @@
       "PP-SRC-111"
     ],
     "evidence_limitations": "Group UNAVAILABLE; some recent DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-015_Hamzelouyan_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-015_Hamzelouyan_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-015_Hamzelouyan_profile.docx | professor_profiles/SUT\\SUT-015_Hamzelouyan_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified uh.edu email) and environmental-catalysis papers match Phase 2"
@@ -513,7 +513,7 @@
       "PP-SRC-113"
     ],
     "evidence_limitations": "Some recent DOIs unverified; no capacity or funding claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-016_Jamshidi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-016_Jamshidi_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-016_Jamshidi_profile.docx | professor_profiles/SUT\\SUT-016_Jamshidi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Associate Professor, Chemical & Petroleum Engineering Department, Sharif University of Technology' (verified sharif.edu email); petroleum-engineering papers match Phase 2"
@@ -540,7 +540,7 @@
       "PP-SRC-115"
     ],
     "evidence_limitations": "Group UNAVAILABLE; 2026 DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-017_Kazemeini_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-017_Kazemeini_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-017_Kazemeini_profile.docx | professor_profiles/SUT\\SUT-017_Kazemeini_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); catalysis and DFT papers match Phase 2 and ORCID"
@@ -568,7 +568,7 @@
       "PP-SRC-117"
     ],
     "evidence_limitations": "Group UNAVAILABLE; several DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-018_Khorasheh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-018_Khorasheh_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-018_Khorasheh_profile.docx | professor_profiles/SUT\\SUT-018_Khorasheh_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Professor of Chemical Engineering, Sharif University of Technology'; adsorption/kinetics papers match Phase 2"
@@ -596,7 +596,7 @@
       "PP-SRC-119"
     ],
     "evidence_limitations": "Group UNAVAILABLE; two recent DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-019_Mahani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-019_Mahani_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-019_Mahani_profile.docx | professor_profiles/SUT\\SUT-019_Mahani_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Sharif University of Technology, Shell, Imperial College London' (verified shell.com email); low-salinity/H₂-storage papers match Phase 2 and ORCID"
@@ -621,7 +621,7 @@
       "PP-SRC-121"
     ],
     "evidence_limitations": "Group UNAVAILABLE; recent DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-020_Mashayekhan_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-020_Mashayekhan_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-020_Mashayekhan_profile.docx | professor_profiles/SUT\\SUT-020_Mashayekhan_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Department of Chemical and Petroleum Engineering, Sharif University of Technology' (verified sharif.edu email); tissue-engineering papers match Phase 2"
@@ -649,7 +649,7 @@
       "PP-SRC-123"
     ],
     "evidence_limitations": "Alternate Scholar ID 404; two recent DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-021_Masihi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-021_Masihi_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-021_Masihi_profile.docx | professor_profiles/SUT\\SUT-021_Masihi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Professor of Petroleum Engineering, Sharif University of Technology' (verified sharif.edu email); percolation/fractured-reservoir papers match Phase 2. The alternate ID on a personal site returned 404."
@@ -674,7 +674,7 @@
       "PP-SRC-124"
     ],
     "evidence_limitations": "Name collision; 2025 Langmuir IUT paper excluded; Scholar and lab Not Verified/UNAVAILABLE.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-022_Mohammadi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-022_Mohammadi_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-022_Mohammadi_profile.docx | professor_profiles/SUT\\SUT-022_Mohammadi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — the name is shared with an IUT researcher and an organic-chemistry professor; no profile could be safely attributed in two targeted searches"
@@ -701,7 +701,7 @@
       "PP-SRC-126"
     ],
     "evidence_limitations": "Group UNAVAILABLE; 2026 DOIs unverified; external affiliation UNCERTAIN.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-023_Mousavi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-023_Mousavi_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-023_Mousavi_profile.docx | professor_profiles/SUT\\SUT-023_Mousavi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.ir email); MOF/membrane papers match Phase 2"
@@ -727,7 +727,7 @@
       "PP-SRC-128"
     ],
     "evidence_limitations": "No personal group appointment; several DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-024_Pishvaie_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-024_Pishvaie_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-024_Pishvaie_profile.docx | professor_profiles/SUT\\SUT-024_Pishvaie_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Professor of Chem. Eng., Sharif University of Technology' (verified sharif.ir email); control/optimisation papers match Phase 2"
@@ -755,7 +755,7 @@
       "PP-SRC-130"
     ],
     "evidence_limitations": "Group UNAVAILABLE; overlapping attribution with SUT-006 excluded; DOIs partly unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-025_Ramazani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-025_Ramazani_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-025_Ramazani_profile.docx | professor_profiles/SUT\\SUT-025_Ramazani_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Sharif University of Technology, Department of Chemical and Petroleum Engineering' (verified sharif.edu email); polymer/rheology papers match Phase 2"
@@ -782,7 +782,7 @@
       "PP-SRC-132"
     ],
     "evidence_limitations": "Group/lab UNAVAILABLE; some DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-026_Rashtchian_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-026_Rashtchian_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-026_Rashtchian_profile.docx | professor_profiles/SUT\\SUT-026_Rashtchian_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Department of Chemical and Petroleum Engineering, Sharif University of Technology' (verified sharif.edu email); process-safety/CFD papers match Phase 2"
@@ -806,7 +806,7 @@
       "PP-SRC-133"
     ],
     "evidence_limitations": "Scholar Not Verified; no recent annual count; lab supported only.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-027_Roostaazad_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-027_Roostaazad_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-027_Roostaazad_profile.docx | professor_profiles/SUT\\SUT-027_Roostaazad_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — no attributable Google Scholar profile was identified in two targeted searches; no Scopus/OpenAlex value used"
@@ -834,7 +834,7 @@
       "PP-SRC-135"
     ],
     "evidence_limitations": "Group UNAVAILABLE; several DOIs unverified; PhD advisor not a capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-028_Saadatmand_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-028_Saadatmand_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-028_Saadatmand_profile.docx | professor_profiles/SUT\\SUT-028_Saadatmand_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Associate Professor, Sharif University of Technology, Iran' (verified sharif.edu email); microfluidics/biomaterials papers match Phase 2"
@@ -860,7 +860,7 @@
       "PP-SRC-136"
     ],
     "evidence_limitations": "Scholar Not Verified; lab supported only; no capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-029_Shahrokhi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-029_Shahrokhi_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-029_Shahrokhi_profile.docx | professor_profiles/SUT\\SUT-029_Shahrokhi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — no attributable Google Scholar profile was identified in two targeted searches; same-name profiles excluded"
@@ -887,7 +887,7 @@
       "PP-SRC-138"
     ],
     "evidence_limitations": "Group UNAVAILABLE; same-name profile excluded; no capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-030_Vafa_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-030_Vafa_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-030_Vafa_profile.docx | professor_profiles/SUT\\SUT-030_Vafa_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Sharif University of Technology' (verified sharif.edu email); PSE/D-optimal design papers match Phase 2"
@@ -913,7 +913,7 @@
       "PP-SRC-140"
     ],
     "evidence_limitations": "Group UNAVAILABLE; recent DOIs unverified; shared paper not double-counted.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-031_Yaghmaei_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\SUT\\SUT-031_Yaghmaei_profile.pdf",
+    "profile_paths_source": "professor_profiles/SUT\\SUT-031_Yaghmaei_profile.docx | professor_profiles/SUT\\SUT-031_Yaghmaei_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — 'Professor of Chemical and Petroleum Engineering, Sharif University of Technology' (verified sharif.edu email); bioenvironmental papers match the stored Scholar URL"
@@ -946,7 +946,7 @@
       "PP-SRC-080"
     ],
     "evidence_limitations": "Recent DOIs not all retrieved; co-authored papers are not presented as sole leadership; no supervision capacity claimed.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-001_Mostoufi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-001_Mostoufi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-001_Mostoufi_profile.docx | professor_profiles/UT\\UT-001_Mostoufi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -980,7 +980,7 @@
       "PP-SRC-082"
     ],
     "evidence_limitations": "Group role INFERRED; industrial roles partly self-reported; no supervision-capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-002_Gharebagh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-002_Gharebagh_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-002_Gharebagh_profile.docx | professor_profiles/UT\\UT-002_Gharebagh_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1011,7 +1011,7 @@
       "PP-SRC-084"
     ],
     "evidence_limitations": "Group UNAVAILABLE; one recent DOI unavailable; no verified industrial or supervision claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-003_Zarghami_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-003_Zarghami_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-003_Zarghami_profile.docx | professor_profiles/UT\\UT-003_Zarghami_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1044,7 +1044,7 @@
       "PP-SRC-086"
     ],
     "evidence_limitations": "Some international assignments uncertain; industry role self-reported; no capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-004_Rasaei_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-004_Rasaei_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-004_Rasaei_profile.docx | professor_profiles/UT\\UT-004_Rasaei_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir -."
@@ -1074,7 +1074,7 @@
       "PP-SRC-088"
     ],
     "evidence_limitations": "Group and supervision INFERRED; no industrial contract verified; DOIs not all retrieved.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-005_Sedaee_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-005_Sedaee_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-005_Sedaee_profile.docx | professor_profiles/UT\\UT-005_Sedaee_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1104,7 +1104,7 @@
       "PP-SRC-090"
     ],
     "evidence_limitations": "Supervision INFERRED; no industrial contract verified; metrics snapshot dated 2026-12-01.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-006_Niri_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-006_Niri_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-006_Niri_profile.docx | professor_profiles/UT\\UT-006_Niri_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1134,7 +1134,7 @@
       "PP-SRC-092"
     ],
     "evidence_limitations": "Group and supervision UNAVAILABLE; international activity SUPPORTED only; no industrial claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-007_Sajjadi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-007_Sajjadi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-007_Sajjadi_profile.docx | professor_profiles/UT\\UT-007_Sajjadi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1168,7 +1168,7 @@
       "PP-SRC-094"
     ],
     "evidence_limitations": "International and industrial activity UNAVAILABLE; no supervision-capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-008_Abolghasemi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-008_Abolghasemi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-008_Abolghasemi_profile.docx | professor_profiles/UT\\UT-008_Abolghasemi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at dtu.dk. The profile currently lists a non-UT email domain; attribution therefore also rests on publication overlap and the official UT page."
@@ -1200,7 +1200,7 @@
       "PP-SRC-096"
     ],
     "evidence_limitations": "Scholar Not Verified; sparse publication years; no current industrial or capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-009_Farahani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-009_Farahani_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-009_Farahani_profile.docx | professor_profiles/UT\\UT-009_Farahani_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
@@ -1233,7 +1233,7 @@
       "PP-SRC-098"
     ],
     "evidence_limitations": "Industrial activity self-reported; no capacity claim; metrics snapshot dated 2026-12-01.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-010_Tahouni_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-010_Tahouni_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-010_Tahouni_profile.docx | professor_profiles/UT\\UT-010_Tahouni_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1265,7 +1265,7 @@
       "PP-SRC-100"
     ],
     "evidence_limitations": "Group and supervision UNAVAILABLE; international activity SUPPORTED only.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-011_Pour_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-011_Pour_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-011_Pour_profile.docx | professor_profiles/UT\\UT-011_Pour_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1295,7 +1295,7 @@
       "PP-SRC-102"
     ],
     "evidence_limitations": "Non-UT current Scholar email noted; name-collision exclusions; no industrial or capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-012_Najafi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-012_Najafi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-012_Najafi_profile.docx | professor_profiles/UT\\UT-012_Najafi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at sut.ac.ir."
@@ -1325,7 +1325,7 @@
       "PP-SRC-104"
     ],
     "evidence_limitations": "Scholar profile contains merged unrelated items; DOIs partly unverified; no industrial/capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-013_Akbari_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-013_Akbari_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-013_Akbari_profile.docx | professor_profiles/UT\\UT-013_Akbari_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at iut.ac.ir."
@@ -1356,7 +1356,7 @@
       "PP-SRC-108"
     ],
     "evidence_limitations": "Patent is inventor-level only; no active contract or capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-015_Mortazavi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-015_Mortazavi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-015_Mortazavi_profile.docx | professor_profiles/UT\\UT-015_Mortazavi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir -."
@@ -1389,7 +1389,7 @@
       "PP-SRC-110"
     ],
     "evidence_limitations": "Patents are inventor-level; no current capacity or funding claim; some recent DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-016_Khodadadi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-016_Khodadadi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-016_Khodadadi_profile.docx | professor_profiles/UT\\UT-016_Khodadadi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1419,7 +1419,7 @@
       "PP-SRC-112"
     ],
     "evidence_limitations": "Group and supervision UNAVAILABLE; no industrial claim; DOIs partly unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-017_Azizpour_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-017_Azizpour_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-017_Azizpour_profile.docx | professor_profiles/UT\\UT-017_Azizpour_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1449,7 +1449,7 @@
       "PP-SRC-114"
     ],
     "evidence_limitations": "Patent inventor-level only; supervision UNAVAILABLE; no active industrial claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-018_Bahramian_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-018_Bahramian_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-018_Bahramian_profile.docx | professor_profiles/UT\\UT-018_Bahramian_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1478,7 +1478,7 @@
       "PP-SRC-116"
     ],
     "evidence_limitations": "Recent DOIs partly unverified; no industrial contract or supervision-capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-019_Aroon_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-019_Aroon_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-019_Aroon_profile.docx | professor_profiles/UT\\UT-019_Aroon_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1509,7 +1509,7 @@
       "PP-SRC-118"
     ],
     "evidence_limitations": "Patent inventor-level only; group and supervision UNAVAILABLE; no industrial contract claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-020_Abbasi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-020_Abbasi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-020_Abbasi_profile.docx | professor_profiles/UT\\UT-020_Abbasi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1539,7 +1539,7 @@
       "PP-SRC-120"
     ],
     "evidence_limitations": "Group and supervision UNAVAILABLE; no industrial or capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-021_Nakhaee_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-021_Nakhaee_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-021_Nakhaee_profile.docx | professor_profiles/UT\\UT-021_Nakhaee_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1568,7 +1568,7 @@
       "PP-SRC-122"
     ],
     "evidence_limitations": "Supervision INFERRED only; no industrial contract or capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-022_Riahi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-022_Riahi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-022_Riahi_profile.docx | professor_profiles/UT\\UT-022_Riahi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1599,7 +1599,7 @@
       "PP-SRC-124"
     ],
     "evidence_limitations": "Same-name and affiliation-ambiguous Scholar items excluded; no industrial/capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-023_Rostami_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-023_Rostami_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-023_Rostami_profile.docx | professor_profiles/UT\\UT-023_Rostami_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at kemi.dtu.dk. The profile currently lists a non-UT email domain; attribution therefore also rests on publication overlap and the official UT page."
@@ -1628,7 +1628,7 @@
       "PP-SRC-126"
     ],
     "evidence_limitations": "Scholar Not Verified; supervision INFERRED; no industrial or capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-024_Fathollahi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-024_Fathollahi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-024_Fathollahi_profile.docx | professor_profiles/UT\\UT-024_Fathollahi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
@@ -1658,7 +1658,7 @@
       "PP-SRC-128"
     ],
     "evidence_limitations": "Conditional attribution excluded; no industrial/capacity claim; DOIs partly unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-025_Hosseinpour_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-025_Hosseinpour_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-025_Hosseinpour_profile.docx | professor_profiles/UT\\UT-025_Hosseinpour_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1688,7 +1688,7 @@
       "PP-SRC-130"
     ],
     "evidence_limitations": "Some international links unconfirmed; no industrial or capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-026_Shekarifard_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-026_Shekarifard_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-026_Shekarifard_profile.docx | professor_profiles/UT\\UT-026_Shekarifard_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1721,7 +1721,7 @@
       "PP-SRC-132"
     ],
     "evidence_limitations": "Patents inventor-level only; supervision UNAVAILABLE; no active-industry claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-027_Amoabediny_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-027_Amoabediny_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-027_Amoabediny_profile.docx | professor_profiles/UT\\UT-027_Amoabediny_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1752,7 +1752,7 @@
       "PP-SRC-134"
     ],
     "evidence_limitations": "Patent inventor/assignee record only; supervision UNAVAILABLE; no active-industry claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-028_Sarrafzadeh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-028_Sarrafzadeh_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-028_Sarrafzadeh_profile.docx | professor_profiles/UT\\UT-028_Sarrafzadeh_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1782,7 +1782,7 @@
       "PP-SRC-136"
     ],
     "evidence_limitations": "Non-UT current Scholar email noted; supervision UNAVAILABLE; no industrial/capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-029_Rashedi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-029_Rashedi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-029_Rashedi_profile.docx | professor_profiles/UT\\UT-029_Rashedi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at marquette.edu. The profile currently lists a non-UT email domain; attribution therefore also rests on publication overlap and the official UT page."
@@ -1812,7 +1812,7 @@
       "PP-SRC-138"
     ],
     "evidence_limitations": "Some international ties SUPPORTED only; no industrial/capacity claim; DOIs partly unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-030_Mehrnia_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-030_Mehrnia_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-030_Mehrnia_profile.docx | professor_profiles/UT\\UT-030_Mehrnia_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at alum.sharif.edu. The profile currently lists a non-UT email domain; attribution therefore also rests on publication overlap and the official UT page."
@@ -1842,7 +1842,7 @@
       "PP-SRC-140"
     ],
     "evidence_limitations": "Non-UT current Scholar email noted; no industrial/capacity claim; some DOIs unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-031_Tavakoli_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-031_Tavakoli_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-031_Tavakoli_profile.docx | professor_profiles/UT\\UT-031_Tavakoli_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at tums.ac.ir. The profile currently lists a non-UT email domain; attribution therefore also rests on publication overlap and the official UT page."
@@ -1872,7 +1872,7 @@
       "PP-SRC-142"
     ],
     "evidence_limitations": "International/industrial activity UNAVAILABLE; no capacity claim; DOIs partly unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-032_Niassar_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-032_Niassar_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-032_Niassar_profile.docx | professor_profiles/UT\\UT-032_Niassar_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; no verified email domain is displayed."
@@ -1904,7 +1904,7 @@
       "PP-SRC-144"
     ],
     "evidence_limitations": "Scholar Not Verified; international collaboration unconfirmed; no industrial/capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-033_Bahmanyar_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-033_Bahmanyar_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-033_Bahmanyar_profile.docx | professor_profiles/UT\\UT-033_Bahmanyar_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
@@ -1933,7 +1933,7 @@
       "PP-SRC-146"
     ],
     "evidence_limitations": "Company address in one paper not treated as an active contract; no supervision/capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-034_Motlagh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-034_Motlagh_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-034_Motlagh_profile.docx | professor_profiles/UT\\UT-034_Motlagh_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -1963,7 +1963,7 @@
       "PP-SRC-148"
     ],
     "evidence_limitations": "No attributable recent or representative article; Scholar Not Verified; no metrics estimated.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-035_Elhamnia_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-035_Elhamnia_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-035_Elhamnia_profile.docx | professor_profiles/UT\\UT-035_Elhamnia_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
@@ -1993,7 +1993,7 @@
       "PP-SRC-150"
     ],
     "evidence_limitations": "Retracted items excluded; no industrial/capacity claim; metrics snapshot dated 2026-12-01.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-036_Jafari_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-036_Jafari_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-036_Jafari_profile.docx | professor_profiles/UT\\UT-036_Jafari_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at bmsu.ac.ir. The profile currently lists a non-UT email domain; attribution therefore also rests on publication overlap and the official UT page."
@@ -2022,7 +2022,7 @@
       "PP-SRC-152"
     ],
     "evidence_limitations": "Scholar Not Verified; no international/industrial/supervision evidence confirmed.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-037_Hosseini_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-037_Hosseini_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-037_Hosseini_profile.docx | professor_profiles/UT\\UT-037_Hosseini_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
@@ -2051,7 +2051,7 @@
       "PP-SRC-154"
     ],
     "evidence_limitations": "Scholar Not Verified; no international/industrial/supervision evidence confirmed.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-038_Tarashi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-038_Tarashi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-038_Tarashi_profile.docx | professor_profiles/UT\\UT-038_Tarashi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
@@ -2080,7 +2080,7 @@
       "PP-SRC-156"
     ],
     "evidence_limitations": "Scholar Not Verified; no industrial/capacity claim; no confirmed international project.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-039_Vakili_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-039_Vakili_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-039_Vakili_profile.docx | professor_profiles/UT\\UT-039_Vakili_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
@@ -2110,7 +2110,7 @@
       "PP-SRC-158"
     ],
     "evidence_limitations": "Retracted papers excluded; laboratory role not confirmed; no industrial/capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-040_Zahedi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-040_Zahedi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-040_Zahedi_profile.docx | professor_profiles/UT\\UT-040_Zahedi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive publications match the UT faculty record and Phase 2 evidence; verified email at ut.ac.ir."
@@ -2139,7 +2139,7 @@
       "PP-SRC-160"
     ],
     "evidence_limitations": "Scholar Not Verified; no international/industrial/supervision evidence confirmed.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-041_Salehi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-041_Salehi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-041_Salehi_profile.docx | professor_profiles/UT\\UT-041_Salehi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
@@ -2172,7 +2172,7 @@
       "PP-SRC-162"
     ],
     "evidence_limitations": "Group and supervision UNAVAILABLE; no international/industrial claim; DOIs partly unverified.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-042_KhadivParsi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\UT\\UT-042_KhadivParsi_profile.pdf",
+    "profile_paths_source": "professor_profiles/UT\\UT-042_KhadivParsi_profile.docx | professor_profiles/UT\\UT-042_KhadivParsi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Not Verified — no attributable Scholar profile was confirmed after two bounded searches (institutional page check, co-author-network check and targeted web search). No metric value was estimated or substituted."
@@ -2204,7 +2204,7 @@
       "PP-SRC-164"
     ],
     "evidence_limitations": "Second recent title flagged Uncertain in Phase 2; group role INFERRED; industrial topics not treated as contracts.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-001_Norouzi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-001_Norouzi_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-001_Norouzi_profile.docx | professor_profiles/AUT\\AUT-001_Norouzi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at ut.ac.ir. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
@@ -2237,7 +2237,7 @@
       "PP-SRC-166"
     ],
     "evidence_limitations": "Scholar Not Verified; two author entities not merged; industrial evidence is a documented student project.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-002_Naderifar_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-002_Naderifar_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-002_Naderifar_profile.docx | professor_profiles/AUT\\AUT-002_Naderifar_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "No attributable Google Scholar profile could be verified after two bounded searches (direct-profile check, co-author-network check and targeted web search); metrics are reported as Not Verified rather than estimated or substituted."
@@ -2269,7 +2269,7 @@
       "PP-SRC-168"
     ],
     "evidence_limitations": "Patent and theses document industrial relevance only; overlapping titles with AUT-017 are co-authored, not double-counted.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-003_Nasernejad_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-003_Nasernejad_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-003_Nasernejad_profile.docx | professor_profiles/AUT\\AUT-003_Nasernejad_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; no verified email domain is displayed."
@@ -2302,7 +2302,7 @@
       "PP-SRC-170"
     ],
     "evidence_limitations": "Non-AUT current Scholar email domain qualified by publication overlap; preprints and one retracted item excluded.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-004_Moraveji_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-004_Moraveji_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-004_Moraveji_profile.docx | professor_profiles/AUT\\AUT-004_Moraveji_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at ou.edu. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
@@ -2334,7 +2334,7 @@
       "PP-SRC-172"
     ],
     "evidence_limitations": "Current Scholar email shows a non-AUT domain; identity rests on distinctive membrane-publication overlap and the official AUT page.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-005_Kargari_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-005_Kargari_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-005_Kargari_profile.docx | professor_profiles/AUT\\AUT-005_Kargari_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at araku.ac.ir. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
@@ -2365,7 +2365,7 @@
       "PP-SRC-174"
     ],
     "evidence_limitations": "Some older DOIs Unavailable after two attempts; international network historical; no documented industrial contract.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-006_Rashidi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-006_Rashidi_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-006_Rashidi_profile.docx | professor_profiles/AUT\\AUT-006_Rashidi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; no verified email domain is displayed."
@@ -2396,7 +2396,7 @@
       "PP-SRC-176"
     ],
     "evidence_limitations": "Group and supervision records UNAVAILABLE; industrial evidence is student-thesis level only.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-007_Iranshahi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-007_Iranshahi_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-007_Iranshahi_profile.docx | professor_profiles/AUT\\AUT-007_Iranshahi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
@@ -2426,7 +2426,7 @@
       "PP-SRC-178"
     ],
     "evidence_limitations": "Non-AUT current Scholar email domain qualified; one recent DOI Unavailable; 2022-23 gap recorded.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-008_Hejazi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-008_Hejazi_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-008_Hejazi_profile.docx | professor_profiles/AUT\\AUT-008_Hejazi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at imperial.ac.uk. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
@@ -2458,7 +2458,7 @@
       "PP-SRC-180"
     ],
     "evidence_limitations": "Patent and ASU project indicate industrial relevance only; no verified international collaboration; co-author name disambiguated.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-009_Halladj_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-009_Halladj_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-009_Halladj_profile.docx | professor_profiles/AUT\\AUT-009_Halladj_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
@@ -2490,7 +2490,7 @@
       "PP-SRC-182"
     ],
     "evidence_limitations": "One recent DOI Unavailable; patent is assigned to a research centre; no current contract claimed.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-010_Falamaki_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-010_Falamaki_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-010_Falamaki_profile.docx | professor_profiles/AUT\\AUT-010_Falamaki_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
@@ -2522,7 +2522,7 @@
       "PP-SRC-184"
     ],
     "evidence_limitations": "Industrial contracts are historical/documented, not current; no supervision capacity claimed.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-011_Dabir_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-011_Dabir_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-011_Dabir_profile.docx | professor_profiles/AUT\\AUT-011_Dabir_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at uk.ac.ir. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
@@ -2553,7 +2553,7 @@
       "PP-SRC-186"
     ],
     "evidence_limitations": "Two DOIs Unavailable after two attempts; industrial theses are student projects; no supervision capacity claimed.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-012_Bonakdarpour_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-012_Bonakdarpour_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-012_Bonakdarpour_profile.docx | professor_profiles/AUT\\AUT-012_Bonakdarpour_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
@@ -2584,7 +2584,7 @@
       "PP-SRC-188"
     ],
     "evidence_limitations": "Non-AUT current Scholar email domain qualified; several DOIs Unavailable; 2025-26 gap is missing coverage.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-013_Mashhadi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-013_Mashhadi_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-013_Mashhadi_profile.docx | professor_profiles/AUT\\AUT-013_Mashhadi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at austin.utexas.edu. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
@@ -2616,7 +2616,7 @@
       "PP-SRC-190"
     ],
     "evidence_limitations": "One 2027 issue number with 2026 online-first date retained; no international or industrial claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-014_AleEbrahim_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-014_AleEbrahim_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-014_AleEbrahim_profile.docx | professor_profiles/AUT\\AUT-014_AleEbrahim_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
@@ -2647,7 +2647,7 @@
       "PP-SRC-192"
     ],
     "evidence_limitations": "Scholar current email domain non-AUT; no supervision record; one DOI Unavailable; industrial thesis only.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-015_Arshadi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-015_Arshadi_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-015_Arshadi_profile.docx | professor_profiles/AUT\\AUT-015_Arshadi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at modares.ac.ir. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
@@ -2680,7 +2680,7 @@
       "PP-SRC-194"
     ],
     "evidence_limitations": "Scholar Not Verified after direct-profile 404; over-merged author entities excluded; only title-verified papers attributed.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-016_Habibzadeh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-016_Habibzadeh_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-016_Habibzadeh_profile.docx | professor_profiles/AUT\\AUT-016_Habibzadeh_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "No attributable Google Scholar profile could be verified after two bounded searches (direct-profile check, co-author-network check and targeted web search); metrics are reported as Not Verified rather than estimated or substituted."
@@ -2711,7 +2711,7 @@
       "PP-SRC-196"
     ],
     "evidence_limitations": "Overlapping AUT-003 titles are co-authored; several recent DOIs Unavailable; industrial theses are student projects.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-017_Fallah_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-017_Fallah_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-017_Fallah_profile.docx | professor_profiles/AUT\\AUT-017_Fallah_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
@@ -2743,7 +2743,7 @@
       "PP-SRC-198"
     ],
     "evidence_limitations": "Scholar current email domain non-AUT; no supervision record; one DOI Unavailable; no industrial contract.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-018_Azadani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-018_Azadani_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-018_Azadani_profile.docx | professor_profiles/AUT\\AUT-018_Azadani_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at vt.edu. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
@@ -2775,7 +2775,7 @@
       "PP-SRC-200"
     ],
     "evidence_limitations": "Patent documented; shared co-authorship not presented as sole leadership; no supervision capacity claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-019_Mozaffarian_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-019_Mozaffarian_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-019_Mozaffarian_profile.docx | professor_profiles/AUT\\AUT-019_Mozaffarian_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
@@ -2809,7 +2809,7 @@
       "PP-SRC-202"
     ],
     "evidence_limitations": "Over-merged author entity; topic-filtered counts Unavailable; no industrial contract or patent.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-020_Pazouki_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-020_Pazouki_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-020_Pazouki_profile.docx | professor_profiles/AUT\\AUT-020_Pazouki_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
@@ -2840,7 +2840,7 @@
       "PP-SRC-204"
     ],
     "evidence_limitations": "Same-name entity excluded; industrial titles topical only; no verified international collaboration.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-021_Soleimani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-021_Soleimani_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-021_Soleimani_profile.docx | professor_profiles/AUT\\AUT-021_Soleimani_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at npc-rt.ir. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
@@ -2873,7 +2873,7 @@
       "PP-SRC-206"
     ],
     "evidence_limitations": "International links UNCERTAIN due to same-name merging; industry clinic is an announced initiative, not a contract.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-022_Rahmani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-022_Rahmani_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-022_Rahmani_profile.docx | professor_profiles/AUT\\AUT-022_Rahmani_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
@@ -2904,7 +2904,7 @@
       "PP-SRC-208"
     ],
     "evidence_limitations": "Scholar Not Verified after two bounded attempts; Phase 1/2026 title discrepancy retained; CV access 403; no industrial or international claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-023_Raisi_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-023_Raisi_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-023_Raisi_profile.docx | professor_profiles/AUT\\AUT-023_Raisi_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "No attributable Google Scholar profile could be verified after two bounded searches (direct-profile check, co-author-network check and targeted web search); metrics are reported as Not Verified rather than estimated or substituted."
@@ -2936,7 +2936,7 @@
       "PP-SRC-212"
     ],
     "evidence_limitations": "Scholar current email domain non-AUT; CV second access 403; no industrial contract; shared co-authorship noted.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-025_Ashtiani_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-025_Ashtiani_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-025_Ashtiani_profile.docx | professor_profiles/AUT\\AUT-025_Ashtiani_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at srbiau.ac.ir. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
@@ -2968,7 +2968,7 @@
       "PP-SRC-214"
     ],
     "evidence_limitations": "2022-23 gap recorded; no international or industrial evidence; one recent DOI Unavailable.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-026_Zargarzadeh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-026_Zargarzadeh_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-026_Zargarzadeh_profile.docx | professor_profiles/AUT\\AUT-026_Zargarzadeh_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at aut.ac.ir."
@@ -2999,7 +2999,7 @@
       "PP-SRC-216"
     ],
     "evidence_limitations": "Scholar current email domain non-AUT; some chemistry attributions cautious; CV second access 403; patent is a published application.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-027_Zamiri_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\AUT-027_Zamiri_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\AUT-027_Zamiri_profile.docx | professor_profiles/AUT\\AUT-027_Zamiri_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and Phase 2 evidence; verified email at utoronto.ca. The profile currently lists a non-AUT email domain, so attribution also rests on distinctive publication overlap and the official AUT page."
@@ -3032,7 +3032,7 @@
       "PP-SRC-218"
     ],
     "evidence_limitations": "Scholar Not Verified after two bounded attempts; Emeritus status preserved without role claim; no industrial or international claim.",
-    "profile_paths_source": "C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\W-AUT-016_Vahabzadeh_profile.docx | C:\\Users\\AST\\Desktop\\ChE_MSc_Selection\\professor_profiles\\AUT\\W-AUT-016_Vahabzadeh_profile.pdf",
+    "profile_paths_source": "professor_profiles/AUT\\W-AUT-016_Vahabzadeh_profile.docx | professor_profiles/AUT\\W-AUT-016_Vahabzadeh_profile.pdf",
     "production_row": true,
     "superseded_rows": [],
     "scholar_identity_status": "No attributable Google Scholar profile could be verified after two bounded searches (direct-profile check, co-author-network check and targeted web search); metrics are reported as Not Verified rather than estimated or substituted."

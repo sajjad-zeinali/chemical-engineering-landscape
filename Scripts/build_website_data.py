@@ -1,11 +1,11 @@
-"""Generate Site/src/data and Site/public/search-index.json from CONTENT-RELEASE-1.6.
+"""Generate Site/src/data and Site/public/search-index.json from CONTENT-RELEASE-1.7.
 
 Stage 6 / Build Mode. This is the ONLY website data generator.
 
 Authority policy
 ----------------
 The sole authoritative current-data source is:
-    Data/Releases/CONTENT-RELEASE-1.6/
+    Data/Releases/CONTENT-RELEASE-1.7/
 The uncorrected Phase 3 freeze under Data/ and the field documents under
 Global_Research_Taxonomy/ are NOT read by this script. They remain untouched.
 
@@ -21,8 +21,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "Site")
 OUT = os.path.join(SITE, "src", "data")
 PUB = os.path.join(SITE, "public")
-RELEASE = os.path.join(ROOT, "Data", "Releases", "CONTENT-RELEASE-1.6")
-RELEASE_ID = "CONTENT-RELEASE-1.6"
+RELEASE = os.path.join(ROOT, "Data", "Releases", "CONTENT-RELEASE-1.7")
+RELEASE_ID = "CONTENT-RELEASE-1.7"
 
 
 def sha256(path):
@@ -42,13 +42,13 @@ def verify_release():
         if not os.path.exists(p) or sha256(p) != entry["sha256"]:
             bad.append(entry["path"])
     if bad:
-        raise SystemExit("CONTENT-RELEASE-1.6 checksum mismatch; aborting: " + ", ".join(bad[:10]))
+        raise SystemExit("CONTENT-RELEASE-1.7 checksum mismatch; aborting: " + ", ".join(bad[:10]))
     self_hash_file = os.path.join(RELEASE, "MANIFEST_SELF_SHA256.txt")
     if os.path.exists(self_hash_file):
         declared = open(self_hash_file, encoding="utf-8").read().strip().split()[0]
         actual = sha256(os.path.join(RELEASE, "RELEASE_MANIFEST.json"))
         if declared != actual:
-            raise SystemExit("CONTENT-RELEASE-1.6 manifest self-checksum mismatch; aborting")
+            raise SystemExit("CONTENT-RELEASE-1.7 manifest self-checksum mismatch; aborting")
     return manifest
 
 
@@ -110,7 +110,7 @@ for u in institution_view:
             counts[link["field_id"]] += 1
     institution_view[u]["fields"] = dict(sorted(counts.items()))
     institution_view[u]["fields_basis"] = (
-        "Derived website view: count of canonical CONTENT-RELEASE-1.6 faculty_field_links "
+        "Derived website view: count of canonical CONTENT-RELEASE-1.7 faculty_field_links "
         "records of any tier whose faculty belongs to this institution."
     )
 files["institution"] = institution_view
@@ -148,7 +148,7 @@ semantics["claim_audit_status"] = {
     k: (v.get("audit_status") if isinstance(v, dict) else v)
     for k, v in (semantics.get("claim_audit_status") or {}).items()
 }
-semantics["note"] = ("Copied from CONTENT-RELEASE-1.6/AUDIT_OVERLAY.json. claim_audit_status is "
+semantics["note"] = ("Copied from CONTENT-RELEASE-1.7/AUDIT_OVERLAY.json. claim_audit_status is "
                      "normalised to the canonical audit_status code; the full records remain in "
                      "claim_audit_status_raw. No status is upgraded, merged or hidden.")
 dump("Site/src/data/audit_semantics.json", semantics)
@@ -165,7 +165,7 @@ meta = {
     "taxonomy_version": load("taxonomy/version.json").get("version", "1.0"),
     "vocabulary_version": freeze["vocabulary"]["version"],
     "generated": datetime.date.today().isoformat(),
-    "data_source": "Data/Releases/CONTENT-RELEASE-1.6/",
+    "data_source": "Data/Releases/CONTENT-RELEASE-1.7/",
     "counts": {
         "domains": len(files["domains"]),
         "fields": len(files["fields"]),
@@ -187,7 +187,7 @@ meta = {
         "methods": len(files["vocab"].get("methods", [])),
         "technologies": len(files["vocab"].get("technologies", [])),
     },
-    "note": ("All counts are recomputed from CONTENT-RELEASE-1.6 canonical records; they are "
+    "note": ("All counts are recomputed from CONTENT-RELEASE-1.7 canonical records; they are "
              "descriptive, not measures of scientific importance."),
 }
 dump("Site/src/data/meta.json", meta)

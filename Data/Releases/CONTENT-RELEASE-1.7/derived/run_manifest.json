@@ -1,0 +1,62 @@
+{
+  "generated": "2026-12-12",
+  "inputs": [
+    {
+      "path": "D:\\ChE_MSc_Selection\\Faculty_Master_Database.xlsx",
+      "sha256": "52f64851d6866a59265f4a6ad9dc44fe257dd2783c8b3a2e593bdd1b6f2fa94a"
+    },
+    {
+      "path": "D:\\ChE_MSc_Selection\\professor_profiles\\Professor_Profile_Metadata.xlsx",
+      "sha256": "7b22323eaf7e318a322f109a6260bddae9aa30cc1a7fdd3b08eca384c82f2e0c"
+    },
+    {
+      "path": "D:\\ChE_MSc_Selection\\professor_profiles\\sources\\Professor_Profile_Source_Register.xlsx",
+      "sha256": "0f481a7faa5152f1373ebc2365a496bdadbebe7195c3c3eb3f3395d4b868e77c"
+    }
+  ],
+  "outputs": [
+    "faculty_identity.json",
+    "research_profiles.json",
+    "publications.json",
+    "publication_links.json",
+    "evidence_links.json",
+    "evidence_sources_parent.json",
+    "profile_metadata.json",
+    "profile_source_register.json"
+  ],
+  "counts": {
+    "faculty_unique": 101,
+    "faculty_by_university": {
+      "UT": 42,
+      "SUT": 31,
+      "AUT": 28
+    },
+    "research_profiles": 101,
+    "publications_unique": 219,
+    "publication_links": 234,
+    "link_types": {
+      "Primary": 219,
+      "Co-author faculty (same publication)": 15
+    },
+    "evidence_rows": 1060,
+    "distinct_evidence_sources": 176,
+    "university_level_evidence_rows": 8,
+    "metadata_rows": 104,
+    "metadata_unique_faculty": 101,
+    "metadata_duplicate_faculty_resolved": [
+      "AUT-024",
+      "SUT-003",
+      "UT-014"
+    ],
+    "profile_source_register": 218
+  },
+  "reconciliation": {
+    "faculty_101": true,
+    "publications_219": true,
+    "links_234": true,
+    "evidence_1060": true,
+    "evidence_sources_176": true,
+    "metadata_104_rows_101_faculty": true,
+    "profile_sources_218": true
+  }
+}

@@ -1,11 +1,11 @@
 {
   "generated": "2026-12-17",
-  "release_id": "CONTENT-RELEASE-1.6",
-  "release_manifest_sha256": "4a46885dcd8163bdf5e9ddbebb598a8577856d010d1747a86fb61a7123770d5a",
+  "release_id": "CONTENT-RELEASE-1.7",
+  "release_manifest_sha256": "8fe1163399fff703f08a5dfafb5610b7ec2edde17f5243420d6435b65950a773",
   "files": [
     {
       "path": "Site/src/data/audit_semantics.json",
-      "sha256": "c002c56dfa7ce24536ff3449ef736d9407d83d70e50e38c6ef7971facdb0109c",
+      "sha256": "276d223240ce12dfdd2007f3fd414feacf6ff0cbe50c92904cf5acf7b94d1dd7",
       "records": null
     },
     {
@@ -70,12 +70,12 @@
     },
     {
       "path": "Site/src/data/institution.json",
-      "sha256": "6634ff0401f98af99c2fceabe223e02fd74feb9984776498d94a3c7dfd99c946",
+      "sha256": "c4ae6702528c77c69769c7bdf7d7269a97e85370d4294bbaef93b853d839a815",
       "records": null
     },
     {
       "path": "Site/src/data/issues.json",
-      "sha256": "8db90342a284847d9d762e0ff3841acc0eb5c09eb93772f2c19cdcd235a743b3",
+      "sha256": "18cc23785c07611bfd39d106fe9d7c5e112a29322e3e88d8013fd0e1c91ea3f1",
       "records": null
     },
     {
@@ -85,7 +85,7 @@
     },
     {
       "path": "Site/src/data/meta.json",
-      "sha256": "bacc6e5586ef47ecb7dce005108c16e7b1d263601849595635304ab5298d12dc",
+      "sha256": "c5634c0f17975e3d63c0fbba55a3f880ae620ff43cecd38d6c1fd4cf8062832f",
       "records": null
     },
     {
@@ -475,7 +475,7 @@
     },
     {
       "path": "Site/public/discovery-index.json",
-      "sha256": "af9052d8d93942d2c50e3f31ab6e472bbc9f70b307396f6d1cd5c638c0b13b02",
+      "sha256": "6737213f0a2402fc9c7130f736be4545c11f5b20e1ad9a34f23f42a7eda57f4b",
       "records": 2959
     }
   ]

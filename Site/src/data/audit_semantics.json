@@ -6820,5 +6820,5 @@
       "findings": "Registry records full-text access and a specific locator; this audit did not independently reopen the source for this row."
     }
   },
-  "note": "Copied from CONTENT-RELEASE-1.6/AUDIT_OVERLAY.json. claim_audit_status is normalised to the canonical audit_status code; the full records remain in claim_audit_status_raw. No status is upgraded, merged or hidden."
+  "note": "Copied from CONTENT-RELEASE-1.7/AUDIT_OVERLAY.json. claim_audit_status is normalised to the canonical audit_status code; the full records remain in claim_audit_status_raw. No status is upgraded, merged or hidden."
 }

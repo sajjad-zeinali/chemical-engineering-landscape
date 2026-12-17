@@ -31,8 +31,8 @@
     },
     {
       "path": "CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
-      "bytes": 19644,
-      "sha256": "8db90342a284847d9d762e0ff3841acc0eb5c09eb93772f2c19cdcd235a743b3"
+      "bytes": 19210,
+      "sha256": "fd0412dc68e88b86e1c69efd5f7064012f570065319499e6de2bfd6609ca24bb"
     },
     {
       "path": "CORRECTION_HISTORY.jsonl",
@@ -61,8 +61,8 @@
     },
     {
       "path": "derived/profile_metadata.json",
-      "bytes": 143186,
-      "sha256": "3365618d21efbced664b3e29b9d0a3646503b3388c33da08328f651be7f1a0c7"
+      "bytes": 130783,
+      "sha256": "33bc69caba4407abdc1d044828c105197a00f9eb58d77c9b10e13a1548c17277"
     },
     {
       "path": "derived/profile_source_register.json",

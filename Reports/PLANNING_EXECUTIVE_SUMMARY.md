@@ -5,7 +5,7 @@
 
 ## 1. Confirmed environment
 
-- **Project root:** `D:\ChE_MSc_Selection\Chemical_Engineering_Research_Landscape`
+- **Project root:** `<parent-project>/Chemical_Engineering_Research_Landscape`
 - **Parent (read-only reference):** `D:\ChE_MSc_Selection`
 - New project contains eight directories and **no files**: `Global_Research_Taxonomy/`, `Faculty_Research_Mapping/`, `Research_Trends/`, `Research_Opportunities/`, `Personal_Research_Exploration/`, `Data/`, `Scripts/`, `Reports/`.
 - Runtime: Python 3.11.15 + openpyxl 3.1.5; Node v24.18.1; npm 11.16.0 via `cmd /c npm.cmd` (npm.ps1 blocked by execution policy).
@@ -14,14 +14,14 @@
 
 | Source (exact path) | Key content |
 |---|---|
-| `D:\ChE_MSc_Selection\Faculty_Master_Database.xlsx` | 101 unique faculty IDs (UT 42/SUT 31/AUT 28); 219 unique publications (96 with DOI); 234 unique links = 219 primary + 15 co-author; 348 group/facility rows; 1,060 claim-evidence rows resolving to 176 distinct sources |
-| `D:\ChE_MSc_Selection\professor_profiles\Professor_Profile_Metadata.xlsx` | 104 rows but 101 unique faculty IDs — UT-014/SUT-003/AUT-024 each have a pilot and a production row (production is canonical); all 104 file paths are stale (`C:\Users\AST\Desktop\...`) |
-| `D:\ChE_MSc_Selection\professor_profiles\sources\Professor_Profile_Source_Register.xlsx` | 218 `PP-SRC-###` source records with URL, tier, verification status |
-| `D:\ChE_MSc_Selection\professor_profiles\{UT,SUT,AUT}\*_profile.docx` / `.pdf` | ~101 structured narrative profiles with core areas, methods, applications, publications, traceability |
-| `D:\ChE_MSc_Selection\professor_profiles\quality_control\*` | QC checklist and UT/SUT/AUT/pilot QC reports |
-| `D:\ChE_MSc_Selection\01_Faculty_Overview_and_Screening.md`, `02_Source_Register.md` | Persian faculty tables and source URLs with verification statuses |
-| `D:\ChE_MSc_Selection\phase2\03–05_Faculty_Profiles_*.md`, `09_Phase2_Source_Register.md`, `10_Stage2_Quality_Audit.md` | Detailed profiles and audit cross-checks |
-| `D:\ChE_MSc_Selection\phase3\02_Research_Area_Taxonomy.md`, `Phase3_Decision_Analysis.xlsx` (`Candidate Pool` only) | 16 faculty clusters `C01–C16` as **seed crosswalk only**; all scores/relevance/shortlist excluded |
+| `<parent-project>/Faculty_Master_Database.xlsx` | 101 unique faculty IDs (UT 42/SUT 31/AUT 28); 219 unique publications (96 with DOI); 234 unique links = 219 primary + 15 co-author; 348 group/facility rows; 1,060 claim-evidence rows resolving to 176 distinct sources |
+| `<parent-project>/professor_profiles\Professor_Profile_Metadata.xlsx` | 104 rows but 101 unique faculty IDs — UT-014/SUT-003/AUT-024 each have a pilot and a production row (production is canonical); all 104 file paths are stale (`<project-root>/Desktop\...`) |
+| `<parent-project>/professor_profiles\sources\Professor_Profile_Source_Register.xlsx` | 218 `PP-SRC-###` source records with URL, tier, verification status |
+| `<parent-project>/professor_profiles\{UT,SUT,AUT}\*_profile.docx` / `.pdf` | ~101 structured narrative profiles with core areas, methods, applications, publications, traceability |
+| `<parent-project>/professor_profiles\quality_control\*` | QC checklist and UT/SUT/AUT/pilot QC reports |
+| `<parent-project>/01_Faculty_Overview_and_Screening.md`, `02_Source_Register.md` | Persian faculty tables and source URLs with verification statuses |
+| `<parent-project>/phase2\03–05_Faculty_Profiles_*.md`, `09_Phase2_Source_Register.md`, `10_Stage2_Quality_Audit.md` | Detailed profiles and audit cross-checks |
+| `<parent-project>/phase3\02_Research_Area_Taxonomy.md`, `Phase3_Decision_Analysis.xlsx` (`Candidate Pool` only) | 16 faculty clusters `C01–C16` as **seed crosswalk only**; all scores/relevance/shortlist excluded |
 
 ## 3. Proposed taxonomy
 
@@ -59,7 +59,7 @@ Key risks: personalization leakage (R1), fashion/recency bias (R2), source-acces
 
 ## 9. Files produced in this planning stage
 
-The eight deliverables were initially staged in `C:\Users\AST\.opencode\plan\Chemical_Engineering_Research_Landscape\` because Plan mode restricted writes. **They have now been transferred into the actual project** at `D:\ChE_MSc_Selection\Chemical_Engineering_Research_Landscape\`:
+The eight deliverables were initially staged in `<project-root>/.opencode\plan\Chemical_Engineering_Research_Landscape\` because Plan mode restricted writes. **They have now been transferred into the actual project** at `<project-root>/`:
 
 - `PROJECT_MASTER_PLAN.md`
 - `RESEARCH_METHODOLOGY.md`
