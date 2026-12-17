@@ -27,16 +27,29 @@ code) with around 2,960 pages generated from the current data release:
 - **Taxonomy browser** — the full domain → field → subfield structure with
   search and filters.
 - **Researchers** — 101 faculty profiles with tiered field mappings
-  (Primary / Secondary / Occasional), their publications, and source links.
+  (Primary / Secondary / Occasional), filterable by university, field,
+  confidence, attribution and publication coverage; recorded public
+  profile links (university, Scholar, ORCID) where present.
+- **Research Question Explorer** — all 406 registered research questions,
+  filterable by domain, field, status, and field methods/technologies,
+  each linked to its topic, sources and field-mapped researchers.
+  Registered questions are explicitly distinguished from validated gaps.
+- **Datasets & exports** — the underlying structured records as CSV, JSON
+  and BibTeX downloads (taxonomy, sources, claims, questions,
+  publications, faculty–field links, trends) with licence information.
 - **Institutions** — coverage across three universities, with definitions
   stated explicitly.
 - **Trends** — 22 qualitative trend signals, each with sources and stated
   limitations. No charts imply global growth rates that the data do not support.
 - **Evidence explorer** — sources, claims, topics, open questions, methods,
   technologies, relationships, and known contradictions/gaps, all browsable
-  and cross-linked.
-- **Search** — client-side search over ~2,960 records with type and status
-  filters.
+  and cross-linked in paginated sections that load records on demand.
+- **Search** — client-side search over ~2,960 records with type, domain and
+  status filters. The index is split into per-type shards behind a small
+  manifest and loads lazily, so the search page downloads almost nothing
+  until a query needs records.
+- **Guided exploration** — staged starting points (domain, field, topic,
+  researcher, trend, question) followed by validated connections only.
 
 ## How the taxonomy is organised
 
@@ -203,14 +216,22 @@ The site is built under the base path configured in `Site/astro.config.mjs`
   definitions and evidence/authority rules
 - `Reports/PRODUCT_IMPROVEMENT_ITERATION_11/` — GitHub-readiness,
   reproducibility, security, and licensing assessments for public release
+- `Reports/PRODUCT_IMPROVEMENT_ITERATION_14/` — Iteration 14 research-platform
+  report: performance measurements, new capabilities, validation results
+  and remaining limitations
 
 ## Contributing changes
 
 Website presentation changes and scientific-data changes follow different
-rules — see the architecture documentation. In short: presentation fixes can
-be made in `Site/` directly; scientific corrections must go through a new
-dated content release with a correction-history entry, never by editing a
-published release or the generated website data.
+rules — see [`CONTRIBUTING.md`](CONTRIBUTING.md) for the correction pathway
+(record-page “Report a correction” links prefill record ID, page URL and
+release), the review process, and the policies above. In short: presentation
+fixes can be made in `Site/` directly; scientific corrections must go
+through a new dated content release with a correction-history entry, never
+by editing a published release or the generated website data. Notable
+changes are listed in [`CHANGELOG.md`](CHANGELOG.md). No fixed update
+cadence is promised; releases are published when reviewed corrections
+accumulate into a validated set.
 
 ## Licence
 

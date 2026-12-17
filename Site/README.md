@@ -61,9 +61,12 @@ Upload the contents of `Site/dist/` to any static host. Keep the `base` value in
 | `/faculty/` · `/faculty/<ID>/` | 101 professors with tiered field mappings, publications and source links |
 | `/institutions/` | UT/SUT/AUT coverage with explicit reconciled definitions |
 | `/trends/` · `/trends/<TRD-ID>/` | 22 qualitative trend signals with sources and limitations |
-| `/evidence/` | Sources, claims, topics, questions, methods, technologies, relations, contradictions, sentinels |
-| `/sources/`, `/publications/`, `/topics/`, `/questions/`, `/methods/`, `/technologies/` | Entity detail pages |
-| `/search/` | Client-side search over 2,959 build-time records from release 1.7, with type and status filters |
+| `/evidence/` | Sources, claims, topics, questions, methods, technologies, relations, contradictions, sentinels (paginated; shards in `public/evidence-data/`) |
+| `/questions/` | Research Question Explorer: 406 registered questions filterable by domain/field/status/field method/technology |
+| `/datasets/` | CSV/JSON/BibTeX downloads generated into `public/downloads/` by the builder, with licence information |
+| `/sources/`, `/publications/`, `/topics/`, `/questions/<id>/`, `/methods/`, `/technologies/` | Entity detail pages (publications/sources offer copy-ready BibTeX/citations; record pages carry “Report a correction”) |
+| `/search/` | Client-side search over 2,959 build-time records from release 1.7 via a small manifest + lazily loaded per-type shards in `public/search-index/` |
+| `/sitemap.xml`, `/robots.txt` | Generated endpoints derived from `site` + base path (Iteration 14) |
 | `/about/` | Authority policy, freeze metadata and mandatory disclosures |
 
 ## Components and conventions
@@ -81,6 +84,7 @@ Update the authoritative dataset first, re-run the Phase 1–3 validation, creat
 ## Known limitations
 
 - A knowledge graph was intentionally omitted; a list-based related-records view is provided on every field page.
-- Evidence Explorer tables start with a fixed number of visible rows; each section states its count and has a working "Show all remaining" control. Full records are also reachable through search and detail pages.
+- Evidence Explorer tables are paginated: the HTML contains only the first page of each long section (~150 KB total, budget < 400 KB enforced by `validate_website.py`); further records load from compact JSON shards via "Show more" or filters. Full records are also reachable through search and detail pages.
+- Search downloads only a ~2.5 KB manifest on load; per-type record shards load lazily on first use. The Research Question Explorer server-renders all 406 question cards for filterability (~480 KB HTML).
 - Trend data is qualitative; no charts implying global growth or popularity are generated.
 - Stage 6 browser/responsive/accessibility results and remaining limitations are recorded in `Reports/WEBSITE_AUDIT_RELEASE_1_2/`.
