@@ -13,14 +13,19 @@
 - **topic pages:** 248 / 248
 - **method pages:** 56 / 56
 - **publication pages:** 219 / 219
-- **Internal links checked:** 116777
+- **Internal links checked:** 123322
 - **Search index entries (manifest total):** 2959
 - **Search record types:** {'domain': 9, 'field': 67, 'subfield': 301, 'topic': 248, 'question': 406, 'faculty': 101, 'publication': 219, 'trend': 22, 'claim': 1000, 'source': 516, 'method': 56, 'technology': 14}
 - **Search shard records verified:** 2959
-- **Evidence Explorer HTML bytes:** 149644
+- **Evidence Explorer HTML bytes:** 155146
 - **Search manifest bytes:** 2488
 - **Sitemap URLs:** 2961
 - **Client-side external URLs found:** 0
+- **TF-01 researcher links (guide vs link table):** 10 / 10
+- **EM-01 claims direct/subfield/linked:** 9/3/12
+- **TF-01 pathway xref links present:** True
+- **Unsupported trends separated and hidden by default:** True
+- **Iteration 15 spot checks run:** EM-01, TF-01, trends, PUB-0003, MTH-010, TEC-001, evidence
 
 ## Errors (1)
 

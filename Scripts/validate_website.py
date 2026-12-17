@@ -156,6 +156,63 @@ text_all = " ".join(open(p, encoding="utf-8", errors="ignore").read() for p in p
 for term in ["DOI_NOT_AVAILABLE","NO_CITABLE_DATA_FOUND","INDUSTRY_CLAIMED","qualitative","release"]:
     if term.lower() not in text_all.lower(): warnings.append("Disclosure term not found on landing pages: " + term)
 
+# 8. Iteration 15: count consistency, method/technology presentation, trend
+# separation, publication-date labelling, learning-pathway linkification.
+def _dist_text(rel):
+    p = os.path.join(DIST, rel)
+    if not os.path.exists(p): return ""
+    h = open(p, encoding="utf-8").read()
+    h = re.sub(r"<script.*?</script>", " ", h, flags=re.S)
+    h = re.sub(r"<style.*?</style>", " ", h, flags=re.S)
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h))
+
+def _dist_raw(rel):
+    p = os.path.join(DIST, rel)
+    return open(p, encoding="utf-8").read() if os.path.exists(p) else ""
+
+try:
+    guides = load("Site/src/data/field_guides.json")
+    glinks = load("Site/src/data/links.json")
+    for fid, g in guides.items():
+        if g.get("linked_claim_count") != (g.get("direct_claim_count") or 0) + (g.get("subfield_claim_count") or 0):
+            errors.append("Guide claim breakdown inconsistent for %s" % fid)
+    tf_people = sum(1 for l in glinks if l.get("field_id") == "FLD-TF-01")
+    checks.append(("TF-01 researcher links (guide vs link table)",
+                   "%s / %s" % (guides.get("FLD-TF-01", {}).get("faculty_count"), tf_people)))
+    if guides.get("FLD-TF-01", {}).get("faculty_count") != tf_people:
+        errors.append("TF-01 faculty_count disagrees with canonical link table")
+    em = guides.get("FLD-EM-01", {})
+    checks.append(("EM-01 claims direct/subfield/linked",
+                   "%s/%s/%s" % (em.get("direct_claim_count"), em.get("subfield_claim_count"), em.get("linked_claim_count"))))
+    em_html = _dist_raw("fields/FLD-EM-01/index.html")
+    for needle, label in [("Beginner summary", "EM-01 beginner summary"),
+                          ("Showing 5 of 25", "EM-01 truncation label"),
+                          ("document text", "EM-01 document-derived methods label")]:
+        if needle not in em_html: errors.append("%s missing on EM-01 page: %s" % (label, needle))
+    tf_raw = _dist_raw("fields/FLD-TF-01/index.html")
+    tf_text = _dist_text("fields/FLD-TF-01/index.html")
+    if " in /" in tf_text or " in ," in tf_text:
+        errors.append("TF-01 learning pathway still contains dangling citation remnants")
+    if "xref-id" not in tf_raw:
+        errors.append("TF-01 page has no linkified cross-references")
+    checks.append(("TF-01 pathway xref links present", str("xref-id" in tf_raw)))
+    tr_raw = _dist_raw("trends/index.html")
+    if 'id="show-unsupported"' not in tr_raw or 'id="unsupported-trends" hidden' not in tr_raw:
+        errors.append("Trends page: unsupported signals are not separated/hidden by default")
+    checks.append(("Unsupported trends separated and hidden by default",
+                   str('id="unsupported-trends" hidden' in tr_raw)))
+    if "Online-first" not in _dist_text("publications/PUB-0003/index.html"):
+        errors.append("PUB-0003 page does not show its recorded online-first status")
+    if "Also named in field documents" not in _dist_text("methods/MTH-010/index.html"):
+        errors.append("MTH-010 page lacks document-derived field section")
+    if "none of the 14" not in _dist_text("technologies/TEC-001/index.html"):
+        errors.append("TEC-001 page lacks vocabulary completeness note")
+    if "verification-depth" not in _dist_raw("evidence/index.html"):
+        errors.append("Evidence page lacks verification-depth legend")
+    checks.append(("Iteration 15 spot checks run", "EM-01, TF-01, trends, PUB-0003, MTH-010, TEC-001, evidence"))
+except Exception as exc:  # keep the report writable; surface as an error
+    errors.append("Iteration 15 checks could not run: %r" % (exc,))
+
 lines = ["# Phase 4 Website Validation Report", "",
   "**Generated:** %s" % datetime.date.today().isoformat(), "",
   "## Checks", ""]
