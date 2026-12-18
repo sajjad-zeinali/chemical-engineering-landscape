@@ -141,7 +141,7 @@ plant sensors -> historian/DCS -> pre-treatment -> [PCA/PLS | kernel | deep mode
 **Recent original research:** Jang et al. (2023), explainable AI fault diagnosis [SRC-PS0030]; Bhakte et al. (2023), alarm-based explanations [SRC-PS0031]; Downs & Vogel (1993), Tennessee Eastman benchmark [SRC-PS0038].
 **Industrial-data-science context:** Mowbray et al. (2022) review [SRC-PS0018]; Rawlings & Mayne (2009) for state estimation [SRC-PS0003].
 **Introductory path:** soft-sensor taxonomy (CLM-PS00079) → latent monitoring (CLM-PS00085) → benchmark testing (CLM-PS00092).
-**Advanced path:** kernel/deep inference (CLM-PS00083/82) → attribution and trust (CLM-PS00088/90) → drift and multi-mode questions (QST-PS-26/28). All records are in `Data/registry/sources_PS.json`.
+**Advanced path:** kernel/deep inference (CLM-PS00083/82) → attribution and trust (CLM-PS00088/90) → drift and multi-mode questions (QST-PS-26/28). All records are in `the collection's source records`.
 
 ## Cross-references and evidence
 

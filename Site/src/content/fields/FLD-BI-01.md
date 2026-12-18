@@ -90,7 +90,7 @@ Hydrodynamic stress and foaming are coupled to the same variables that improve o
 | `SUB-BI-01-03` | scale-up | covered | Which criterion should be held constant? |
 | `SUB-BI-01-04` | sterile operation | covered | How is a defined culture maintained? |
 
-Research topics (full records in `Data/taxonomy/topics_BI.json`): `TOP-BI-01` oxygen transfer and kLa, `TOP-BI-02` scale-up/scale-down, `TOP-BI-03` sterile operation, `TOP-BI-04` kinetics-coupled design.
+Research topics (full records in `this collection`): `TOP-BI-01` oxygen transfer and kLa, `TOP-BI-02` scale-up/scale-down, `TOP-BI-03` sterile operation, `TOP-BI-04` kinetics-coupled design.
 
 Representative open questions: `QST-BI-01` prediction of kLa across vessel geometries [CLM-BI00003]; `QST-BI-02` whether local oxygen heterogeneity, not bulk kLa, controls physiology at production scale [CLM-BI00011]; `QST-BI-03` choice of scale-up criterion [CLM-BI00005]; `QST-BI-07` heat-removal limits on cell density [CLM-BI00016].
 
@@ -172,7 +172,7 @@ Future directions, explicitly **interpretation/speculation**: model-based scale-
 
 **Introductory order:** A → B.1 → B.3 → E; then C. **Advanced order:** B.2 kinetics → B.1 transport coupling → G open questions → the scale-up paper.
 
-All entries have verified bibliographic metadata in `Data/registry/sources_BI.json` (SRC-BI0001–SRC-BI0007, SRC-BI0051–SRC-BI0054).
+All entries have verified bibliographic metadata in `the collection's source records` (SRC-BI0001–SRC-BI0007, SRC-BI0051–SRC-BI0054).
 
 ## Cross-references and evidence
 

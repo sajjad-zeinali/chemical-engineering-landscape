@@ -9,8 +9,6 @@ import faculty from '../../data/faculty.json';
 import fields from '../../data/fields.json';
 import pubs from '../../data/pubs.json';
 import publinks from '../../data/publinks.json';
-import sources from '../../data/sources.json';
-import crosswalk from '../../data/crosswalk.json';
 import meta from '../../data/meta.json';
 
 export function getStaticPaths() {
@@ -29,13 +27,15 @@ const coPubIds = new Set(activeLinks.filter(l => l.association_type !== 'Primary
 const myPubs = (pubs as any[]).filter(p => primaryPubIds.has(p.id));
 const activeCount = activeLinks.length;
 
-const psrc = { ...crosswalk.parent_evidence_sources, ...crosswalk.parent_profile_sources };
+// Iteration 44 (R-01): the recorded basis-source IDs for a faculty mapping
+// are parent-register IDs (PSRC-*), which have no standalone source pages
+// in the public release (the parent register itself is not published as
+// source records). They are therefore counted, never rendered as links or
+// as a bibliography table. Followable evidence on this page is the field
+// basis text and the linked publications.
 const allSourceIds = Array.from(new Set(person.primary_fields.concat(person.secondary_fields, person.occasional_fields).flatMap((a: any) => a.source_ids || [])));
-const sourceRows = allSourceIds.map((id: any) => {
-  const canonical = Object.keys(psrc).find(k => (psrc as any)[k] === id);
-  const s = (sources as any[]).find(x => x.id === id);
-  return { id, parent: canonical, source: s };
-});
+const basisSourceCount = allSourceIds.length;
+const pubsById = new Map((pubs as any[]).map((p: any) => [p.id, p]));
 
 const mappingKeys = ['primary_fields', 'secondary_fields', 'occasional_fields', 'unverified_claims'] as const;
 const mappingHeadings: Record<string,string> = {
@@ -112,7 +112,7 @@ const limitations = [
             <td><StatusBadge group="confidence" code={a.confidence} /></td>
             <td>{a.attribution_status ? <StatusBadge group="attribution" code={a.attribution_status} /> : <span class="small muted">No separate qualification</span>}</td>
             <td class="small">{a.evidence_strength}</td>
-            <td class="small mono">{(a.evidence || []).slice(0,4).join(', ') || '—'}</td>
+            <td class="small">{(a.evidence || []).length ? (a.evidence || []).slice(0,4).map((e: string) => { const m = String(e).match(/^(?:PUB:)?(PUB-\d+)$/); return m ? <span><a href={base + 'publications/' + m[1] + '/'}>{pubsById.get(m[1])?.title || m[1]}</a>{' '}</span> : <span>{String(e)}{' '}</span>; }) : '—'}</td>
             <td class="small muted">{a.signals ? <>Signals: {[
               a.signals.publication_title_hits != null ? `${a.signals.publication_title_hits} publication-title match${a.signals.publication_title_hits === 1 ? '' : 'es'} in the recorded publication list` : null,
               a.signals.core_area_hit === true ? 'core research area recorded' : a.signals.core_area_hit === false ? 'no core-area hit recorded' : null,
@@ -150,19 +150,10 @@ const limitations = [
   ) : <p class="muted">No publication is linked to this researcher in the available evidence.</p>}
   {coPubIds.size > 0 && <p class="small muted">A further {coPubIds.size} co-author link{coPubIds.size === 1 ? '' : 's'} indicate collaboration, not sole ownership of the work.</p>}
 
-  <h2>Supporting sources</h2>
-  {sourceRows.length ? (
-    <>
-    <table><thead><tr><th scope="col">Source ID</th><th scope="col">Original ID</th><th scope="col">Title</th><th scope="col">Tier / year</th></tr></thead><tbody>
-      {sourceRows.slice(0,40).map((r: any) => <tr>
-        <td class="mono">{r.id}</td><td class="mono small muted">{r.parent || '—'}</td>
-        <td>{r.source ? <a href={base + 'sources/' + r.id + '/'}>{r.source.title}</a> : <span class="muted">Registered in the source collection</span>}</td>
-        <td class="small">{r.source ? `${r.source.tier} · ${r.source.year ?? 'n.d.'}` : '—'}</td>
-      </tr>)}
-    </tbody></table>
-    {sourceRows.length > 40 && <p class="small muted">Showing the first 40 of {sourceRows.length} sources. <a href={base + 'search/?type=source&q=' + encodeURIComponent(person.id)}>Search all sources →</a></p>}
-    </>
-  ) : <p class="muted">No sources are linked to this profile.</p>}
+  <h2>Basis sources for these mappings</h2>
+  {basisSourceCount ? (
+    <p class="small">The field mappings above rest on <strong>{basisSourceCount} parent evidence/profile source{basisSourceCount === 1 ? '' : 's'}</strong> recorded in this collection (university profile and article pages and related records). Those parent sources are not published as standalone source pages in this release, so they are not listed as links here — nothing on this page points to a source that cannot be opened. The followable evidence is the basis stated in each field row above and the linked publications. <a href={base + 'methodology/#faculty-tiers'}>How researcher-mapping tiers are defined ▸</a></p>
+  ) : <p class="muted">No parent basis source is recorded for this profile’s mappings.</p>}
 
   <Related title="Continue exploring" items={[
     { label: 'Find this researcher across all record types', href: 'search/?q=' + encodeURIComponent(person.name), note: 'opens Search with the name as the query' },

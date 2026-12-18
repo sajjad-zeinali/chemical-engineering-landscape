@@ -40,7 +40,7 @@ const docOnlyFieldRows = Object.entries(fieldGuides as any)
     const d = (domains as any[]).find((x: any) => x.id === f?.domain_id);
     return f ? { field: f, domain: d } : null;
   }).filter(Boolean);
-const methodsWithDefinition = (vocab.methods as any[]).filter((m: any) => String(m.definition || '').trim()).length;
+const methodsWithDefinition = (vocab.methods as any[]).filter((m: any) => String(m.definition || '').trim().split(/\s+/).filter(Boolean).length >= 10).length;
 const eduEntry = ((eduPkg as any).entries || []).find((e: any) => e.id === item.id && e.kind === 'method');
 // Iteration 26 (I25-03): for these fragment drafts the inherited vocabulary
 // "definition" states a limitation, not what the method concerns. Lead with the
@@ -48,9 +48,19 @@ const eduEntry = ((eduPkg as any).entries || []).find((e: any) => e.id === item.
 // remain in the panel below).
 const FRAGMENT_SCOPE_LEDE_IDS = new Set(['MTH-051', 'MTH-052', 'MTH-053', 'MTH-055']);
 const firstSentence = (t: string) => { const m = String(t || '').match(/^[\s\S]*?[.!?](?=\s|$)/); return m ? m[0].trim() : String(t || ''); };
-const ledeText = (eduEntry && eduEntry.education_status === 'fragment_draft' && FRAGMENT_SCOPE_LEDE_IDS.has(item.id))
+const baseLede = (eduEntry && eduEntry.education_status === 'fragment_draft' && FRAGMENT_SCOPE_LEDE_IDS.has(item.id))
   ? firstSentence(eduEntry.educational_explanation)
   : (definition || 'No formal definition is recorded for this method in the vocabulary. Its role in this collection is established by the field relations listed below.');
+// Iteration 44 (R-02/R-06): a one-to-seven-word vocabulary string is a scope
+// phrase, not a definition. Frame it honestly instead of presenting it as
+// the method's definition (the 56/56 "carry a definition" reading retired).
+const defWords = definition.split(/\s+/).filter(Boolean).length;
+const isFragmentLede = !!(eduEntry && eduEntry.education_status === 'fragment_draft' && FRAGMENT_SCOPE_LEDE_IDS.has(item.id));
+const ledeText = (!isFragmentLede && defWords > 0 && defWords < 8)
+  ? `${item.name} — short vocabulary scope phrase: “${definition}”. No fuller definition is recorded for this method in the vocabulary; the fields, topics and sources below show how the collection uses the term.`
+  : baseLede;
+const cleanEduText = (t: any) => String(t || '').replace(/\[(?:CLM|SRC|QST)-[^\]]+\]/g, '').trim();
+const vocabEdu = !eduEntry && item.educational ? item.educational : null;
 ---
 <BaseLayout title={`${item.name} — Method`} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Methods',href:'evidence/#methods'},{label:item.id}]}>
   <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span><Badge kind={item.kind} text={item.kind || 'method'} /></div>
@@ -59,13 +69,25 @@ const ledeText = (eduEntry && eduEntry.education_status === 'fragment_draft' && 
 
   {eduEntry && <EducationalPanel entry={eduEntry} />}
 
+  {vocabEdu && (
+    <section class="panel info" aria-labelledby="vocab-explanation-heading">
+      <h2 id="vocab-explanation-heading">Vocabulary explanation</h2>
+      <p class="small muted">From the Release {meta.release_id} vocabulary entry for this method. This is educational synthesis traceable to the entry’s recorded sources; it is not part of Educational Layer 1.2. Methods with a Layer 1.2 explanation show that panel instead — see <a href={base + 'methodology/#methods'}>Methodology: methods &amp; technologies</a> for how the two are distinguished.</p>
+      {vocabEdu.operating_principle && <><h3>How it works in research use</h3><p>{cleanEduText(vocabEdu.operating_principle)}</p></>}
+      {vocabEdu.engineering_purpose && <p><strong>Purpose in research use:</strong> {cleanEduText(vocabEdu.engineering_purpose)}</p>}
+      {vocabEdu.applications && <><h3>Where it appears</h3><p>{cleanEduText(vocabEdu.applications)}</p></>}
+      {vocabEdu.limitations && <><h3>Limitations</h3><p>{cleanEduText(vocabEdu.limitations)}</p></>}
+      {vocabEdu.prerequisites && <p class="small"><strong>Background that helps:</strong> {cleanEduText(vocabEdu.prerequisites)}</p>}
+    </section>
+  )}
+
   <section class="panel info">
     <h2>What this method is in this collection</h2>
     <p>A method is a way of investigating or analysing a chemical system. This page records the vocabulary entry and the fields whose documents register it as a method they use. Using a method does not redefine a field, and no method-specific scientific claim is added here.</p>
     <table><tbody>
       <tr><th scope="row">Type</th><td>{item.kind || 'not recorded'}</td></tr>
       <tr><th scope="row">Also known as</th><td class="mono small">{(item.aliases || []).join(', ') || '—'}</td></tr>
-      <tr><th scope="row">Definition in {meta.release_id}</th><td>{definition ? 'Recorded in the vocabulary entry above.' : `Not recorded. Across the vocabulary, ${methodsWithDefinition} of ${(vocab.methods as any[]).length} methods carry a definition; the rest — including this one — are name, kind and (where present) aliases only. No definition has been invented for this page.`}</td></tr>
+      <tr><th scope="row">Definition in {meta.release_id}</th><td>{definition ? 'Recorded in the vocabulary entry above.' : `Not recorded. Across the vocabulary, ${methodsWithDefinition} of ${(vocab.methods as any[]).length} methods carry a definition of at least ten words; shorter entries are scope phrases, and the rest are name, kind and (where present) aliases only. No definition has been invented for this page.`}</td></tr>
       <tr><th scope="row">Sources in vocabulary</th><td>{(item.source_ids || []).length ? `${(item.source_ids || []).length} recorded (listed below)` : 'None attached to this vocabulary entry'}</td></tr>
     </tbody></table>
   </section>

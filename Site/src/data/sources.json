@@ -1869,7 +1869,7 @@
     "fields": [
       "FLD-EM-01"
     ],
-    "notes": "Primary KAN paper. Registered in CONTENT-RELEASE-1.9 to support the MTH-014 vocabulary definition only; no field document in the taxonomy uses KAN and no field application is asserted (FLD-EM-01 is the nearest domain tag). HTML sections abstract, 1 and 2 inspected; the paper was not read cover-to-cover and no claim depth was upgraded.",
+    "notes": "Primary KAN paper. Registered to support the MTH-014 vocabulary definition only; no field document in the taxonomy uses KAN and no field application is asserted (FLD-EM-01 is the nearest domain tag). HTML sections abstract, 1 and 2 inspected; the paper was not read cover-to-cover and no claim depth was upgraded.",
     "doi_status": "REAL_DOI",
     "doi_value": "10.48550/arXiv.2404.19756"
   },
@@ -3055,7 +3055,7 @@
       "FLD-EN-01",
       "FLD-EN-02"
     ],
-    "notes": "Registered in CONTENT-RELEASE-1.9 with CLM-EN00103 to provide direct fuel-cell principle evidence for TEC-008, replacing electrolyser/redox-flow-battery evidence previously mis-mapped to TEC-008.",
+    "notes": "Registered with CLM-EN00103 to provide direct fuel-cell principle evidence for TEC-008, replacing electrolyser/redox-flow-battery evidence previously mis-mapped to TEC-008.",
     "doi_status": "DOI_NOT_AVAILABLE",
     "doi_value": null,
     "doi_legacy_value": "DOI_NOT_AVAILABLE"
@@ -8163,7 +8163,7 @@
     "fields": [
       "FLD-RE-07"
     ],
-    "notes": "Crossref verified all core bibliographic fields. Full text was not retrieved in this batch; the claim is limited to the review's existence, topic and the regeneration-method scope stated in its title/abstract-level records.",
+    "notes": "Crossref verified all core bibliographic fields. Full text was not retrieved in the sources consulted for this collection; the claim is limited to the review's existence, topic and the regeneration-method scope stated in its title/abstract-level records.",
     "doi_status": "REAL_DOI",
     "doi_value": "10.1016/S1872-2067(20)63552-5"
   },
@@ -9731,7 +9731,7 @@
     "fields": [
       "FLD-EN-02"
     ],
-    "notes": "Registered in CONTENT-RELEASE-1.10 with corrected CLM-EN00062 to replace the superseded previous-ultimate 7.5 wt.% value cited via SRC-EN0049 with the current DOE system targets. System-level targets must not be read as material-only capacities.",
+    "notes": "Registered with corrected CLM-EN00062 to replace the superseded previous-ultimate 7.5 wt.% value cited via SRC-EN0049 with the current DOE system targets. System-level targets must not be read as material-only capacities.",
     "doi_status": "DOI_NOT_AVAILABLE",
     "doi_value": null,
     "doi_legacy_value": "DOI_NOT_AVAILABLE"

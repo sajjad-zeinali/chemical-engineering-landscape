@@ -45,7 +45,7 @@ const usedTechs = Array.from(new Set(Object.values(techsByField).flat())).sort()
 const fieldsWithNoRegisteredMethods = (fields as any[]).filter((f: any) => !(methodsByField[f.id] || []).length).length;
 const fieldIndex = Object.fromEntries((fields as any[]).map((f) => [f.id, { domain: f.domain_id, name: f.name }]));
 ---
-<BaseLayout title="Research Question Explorer" crumbs={[{label:'Research questions'}]} description="Browse and filter 406 registered chemical engineering research questions by domain, field, method and technology, with their topics, sources and mapped researchers.">
+<BaseLayout title="Research Question Explorer" crumbs={[{label:'Research questions'}]} description={`Browse and filter ${(questions as any[]).length} registered chemical engineering research questions by domain, field, method and technology, with their topics, sources and mapped researchers.`}>
   <section class="explorer-head">
     <p class="eyebrow">Thesis &amp; project discovery</p>
     <h1>Research Question Explorer</h1>

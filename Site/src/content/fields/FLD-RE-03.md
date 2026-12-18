@@ -50,7 +50,7 @@ However, the field contains a live disagreement. System-specific individual expe
 | `SUB-RE-03-02` electrocatalytic CO2 reduction | Cu catalysts, C-C coupling, flow cells | [CLM-RE00020] [CLM-RE00022] [CLM-RE00024] |
 | `SUB-RE-03-03` plasma-driven reactions | N2, CO2, CH4 activation; VOC abatement | [CLM-RE00025] [CLM-RE00026] [CLM-RE00029] |
 
-Topics/questions in `Data/taxonomy/topics_RE.json`: `TOP-RE-05` (`QST-RE-07`, `QST-RE-08`), `TOP-RE-06` (`QST-RE-09`, `QST-RE-10`, `QST-RE-11`), `TOP-RE-07` (`QST-RE-12`, `QST-RE-13`).
+Topics/questions in `this collection`: `TOP-RE-05` (`QST-RE-07`, `QST-RE-08`), `TOP-RE-06` (`QST-RE-09`, `QST-RE-10`, `QST-RE-11`), `TOP-RE-07` (`QST-RE-12`, `QST-RE-13`).
 
 **Open questions** include whether a single photocatalyst can combine a narrow gap with correct band edges (`QST-RE-07`) and whether plasma synergy is genuine (`QST-RE-12`). **Established limitations** include the reproducibility problem in photocatalysis [CLM-RE00018] and the contested attribution of plasma synergy [CLM-RE00029].
 

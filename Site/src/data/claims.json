@@ -1180,9 +1180,9 @@
     "source_ids": [
       "SRC-BI0063"
     ],
-    "locator": "Not directly verified in this batch",
+    "locator": "Not directly verified in the sources consulted for this collection",
     "confidence": "HIGH",
-    "notes": "Sourced in CONTENT-RELEASE-1.6 to SRC-BI0063 (Higuchi 1963, DOI 10.1002/jps.2600521210; Crossref metadata verified). Originally ASSUMPTION/LOW with no citable source. Cf. CLM-BI00179."
+    "notes": "Sourced to SRC-BI0063 (Higuchi 1963, DOI 10.1002/jps.2600521210; Crossref metadata verified). Originally ASSUMPTION/LOW with no citable source. Cf. CLM-BI00179."
   },
   {
     "id": "CLM-BI00098",
@@ -1967,7 +1967,7 @@
     "id": "CLM-BI00163",
     "target_id": "FLD-BI-02",
     "claim_type": "INTERPRETATION",
-    "statement": "Enzyme classes with directly retrieved industrial evidence in this batch are alpha-amylases, lipases, nitrile hydratases and halohydrin dehalogenase; no plant capacity or market share is asserted.",
+    "statement": "Enzyme classes with directly retrieved industrial evidence in the sources consulted for this collection are alpha-amylases, lipases, nitrile hydratases and halohydrin dehalogenase; no plant capacity or market share is asserted.",
     "source_ids": [
       "SRC-BI0055",
       "SRC-BI0056"
@@ -4553,7 +4553,7 @@
     "id": "CLM-MA00010",
     "target_id": "SUB-MA-01-03",
     "claim_type": "UNCERTAIN",
-    "statement": "Polymer blends form a distinct subfield concerned with phase behavior and property modification of polymer mixtures; a dedicated source for blend thermodynamics (e.g., Flory-Huggins interaction parameter) was not retrieved in this batch.",
+    "statement": "Polymer blends form a distinct subfield concerned with phase behavior and property modification of polymer mixtures; a dedicated source for blend thermodynamics (e.g., Flory-Huggins interaction parameter) was not retrieved in the sources consulted for this collection.",
     "source_ids": [
       "SRC-RE0024"
     ],
@@ -5473,7 +5473,7 @@
     "id": "CLM-MA00083",
     "target_id": "SUB-MA-07-02",
     "claim_type": "UNCERTAIN",
-    "statement": "Adhesives constitute a named subfield (SUB-MA-07-02) with the object of study of joining interfaces; no dedicated retrieved source on adhesion mechanisms or adhesive classes was available in this batch.",
+    "statement": "Adhesives constitute a named subfield (SUB-MA-07-02) with the object of study of joining interfaces; no dedicated retrieved source on adhesion mechanisms or adhesive classes was available in the sources consulted for this collection.",
     "source_ids": [],
     "locator": "NO_CITABLE_DATA_FOUND",
     "confidence": "LOW",
@@ -5493,7 +5493,7 @@
     "id": "CLM-MA00085",
     "target_id": "SUB-MA-07-04",
     "claim_type": "UNCERTAIN",
-    "statement": "Detergents and surfactant formulation are a named subfield (SUB-MA-07-04); no dedicated retrieved source on surfactant formulation science was available in this batch.",
+    "statement": "Detergents and surfactant formulation are a named subfield (SUB-MA-07-04); no dedicated retrieved source on surfactant formulation science was available in the sources consulted for this collection.",
     "source_ids": [],
     "locator": "NO_CITABLE_DATA_FOUND",
     "confidence": "LOW",
@@ -6501,7 +6501,7 @@
     "source_ids": [],
     "locator": "Not applicable",
     "confidence": "LOW",
-    "notes": "SUB-PI-03-04 is an indicative subfield in fields.json; no source retrieved that documents a TGA-FTIR method in this batch. Gap recorded honestly, not filled by plausibility."
+    "notes": "SUB-PI-03-04 is an indicative subfield in fields.json; no source retrieved that documents a TGA-FTIR method in the sources consulted for this collection. Gap recorded honestly, not filled by plausibility."
   },
   {
     "id": "CLM-PI00053",

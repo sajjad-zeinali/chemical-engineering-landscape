@@ -111,7 +111,7 @@ Source of the component list: [CLM-EM00027]; the ordering is an interpretive syn
 
 ## G. Current research and open problems
 
-Open questions: `QST-EM-13`–`QST-EM-18`. Known limitations: material constraints [CLM-EM00026], laminar mixing requiring engineered geometry [CLM-EM00022]. No source in this batch states that organ-on-chip results are validated replacements for animal testing; that would be a substantial claim requiring its own evidence and is therefore recorded as an open question [CLM-EM00018].
+Open questions: `QST-EM-13`–`QST-EM-18`. Known limitations: material constraints [CLM-EM00026], laminar mixing requiring engineered geometry [CLM-EM00022]. No consulted source states that organ-on-chip results are validated replacements for animal testing; that would be a substantial claim requiring its own evidence and is therefore recorded as an open question [CLM-EM00018].
 
 ## H. Recent developments and future directions
 

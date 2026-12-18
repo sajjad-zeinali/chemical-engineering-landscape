@@ -18,9 +18,9 @@ const classOf = (id: string) => (audit as any).trend_classification?.[id] || '';
 const supportedTrends = (trends as any[]).filter(t => classOf(t.id) !== 'UNSUPPORTED');
 const unsupportedTrends = (trends as any[]).filter(t => classOf(t.id) === 'UNSUPPORTED');
 ---
-<BaseLayout title="Research Trends — Qualitative Signals" crumbs={[{label:'Trends'}]} description="22 qualitative trend signals from a curated source registry. Signals are not bibliometric measurements, and the faculty dataset covers three Iranian universities.">
+<BaseLayout title="Research Trends — Qualitative Signals" crumbs={[{label:'Trends'}]} description={`${(trends as any[]).length} qualitative trend signals from a curated source registry. Signals are not bibliometric measurements, and the faculty dataset covers three Iranian universities.`}>
   <h1>Research trends — qualitative signals</h1>
-  <p class="lede">Twenty-two qualitative signals across all nine domains. Each signal names its dimension, maturity label, supporting sources and evidence limitations. No global growth rates, popularity rankings or market estimates are stored.</p>
+  <p class="lede">{(trends as any[]).length} qualitative signals across all nine domains. Each signal names its dimension, maturity label, supporting sources and evidence limitations. No global growth rates, popularity rankings or market estimates are stored.</p>
 
   <Limitations items={[
     'These signals are qualitative syntheses from a curated source registry, not a representative bibliometric sample and not publication-growth measurements.',

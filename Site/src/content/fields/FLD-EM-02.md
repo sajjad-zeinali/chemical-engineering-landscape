@@ -134,7 +134,7 @@ with an effective potential fitted to preserve selected structural or thermodyna
 | COSMO-RS / SAFT | New `MTH` needed | Predictive thermodynamics [CLM-EM00014][CLM-EM00015] | Model-form and reference-state dependence |
 | Coarse-graining | New `MTH` needed | Larger length/time scales [CLM-EM00017] | Loss of chemical specificity |
 
-**Taxonomy issue found:** `RESEARCH_METHODOLOGY.md` §2.1 and `GLOBAL_CHE_TAXONOMY_DESIGN.md` §5 list molecular dynamics, Monte Carlo, GCMC, DFT, COSMO-RS and SAFT as controlled methods, but `Data/config/vocabularies.json` does **not** contain IDs for them. This document therefore does not invent IDs; the gap is reported rather than silently filled (field instruction: register new methods in a batch vocabulary file — no such file was assigned in this batch).
+**Taxonomy issue found:** `RESEARCH_METHODOLOGY.md` §2.1 and `GLOBAL_CHE_TAXONOMY_DESIGN.md` §5 list molecular dynamics, Monte Carlo, GCMC, DFT, COSMO-RS and SAFT as controlled methods, but `Data/config/vocabularies.json` does **not** contain IDs for them. This document therefore does not invent IDs; the gap is reported rather than silently filled (field instruction: register new methods in a batch vocabulary file — no such file was assigned in the sources consulted for this collection).
 
 ## E. Technologies and engineering systems
 

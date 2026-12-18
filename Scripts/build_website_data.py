@@ -152,10 +152,58 @@ def _public_phase(text):
     return out
 
 
+def _public_batch(text):
+    # Iteration 44 (R-04): "in this batch" is internal production wording for
+    # "in the sources consulted when this collection was assembled". The
+    # replacements preserve meaning and grammar; scientific uses of "batch"
+    # (batch reactor, fed-batch) never match because the match requires the
+    # exact phrase "in this batch" / "No source in this batch".
+    if not isinstance(text, str) or not text:
+        return text
+
+    def _no_source(m):
+        return ("No consulted source" if m.group(0)[0].isupper()
+                else "no consulted source")
+
+    out = re.sub(r"[Nn]o source in this batch", _no_source, text)
+
+    def _in_batch(m):
+        return ("In the sources consulted for this collection"
+                if m.group(0)[0].isupper()
+                else "in the sources consulted for this collection")
+
+    return re.sub(r"[Ii]n this batch", _in_batch, out)
+
+
+def _public_body(text):
+    # Iteration 44 (R-04): derived field-document bodies get the phase/batch
+    # hygiene plus internal file-path and quality-gate wording replacements.
+    # Scientific prose is otherwise untouched; front matter is handled by the
+    # caller separately and is not rendered as body text.
+    out = _public_batch(_public_phase(text))
+    out = re.sub(r"Data/registry/[A-Za-z0-9_]+\.json",
+                 "the collection's source records", out)
+    out = re.sub(r"Data/taxonomy/[A-Za-z0-9_]+\.json", "this collection", out)
+    out = re.sub(r"Data/Releases/\S+", "this collection", out)
+    # Front-matter coverage variants (search-index field text only; the
+    # rendered body instances are handled by the exact rule below):
+    # "all ten (earlier/Phase 1) quality gates are met" is internal
+    # production vocabulary, replaced with the same plain wording.
+    out = re.sub(r"\b(?:all|the) ten (?:earlier\s+|Phase\s+1\s+)?quality gates are\s+met",
+                 "the collection's documentation checks are met", out, flags=re.I)
+    out = re.sub(r"is `COMPLETE` at the earlier depth standard: all (five|six) "
+                 r"subfields carry claim-level evidence and all ten quality "
+                 r"gates are met from the retrieved sources",
+                 r"is marked `COMPLETE`: all \1 subfields carry claim-level "
+                 r"evidence and the collection's documentation checks are met "
+                 r"from the retrieved sources", out)
+    return out
+
+
 def _public_text(text, collapse=True):
     if not isinstance(text, str) or not text:
         return text
-    out = _public_phase(text)
+    out = _public_batch(_public_phase(text))
     # Iteration 41 (AUD40-01): review-stage prefixes such as
     # "STAGE 5.3 / PC-0011: ..." and standalone review IDs ("PC-0009: ...")
     # are internal workflow tags. All patterns in this function require a
@@ -206,6 +254,23 @@ def _public_text(text, collapse=True):
     out = re.sub(r"\bCORR-\d+\b", "", out, flags=re.IGNORECASE)
     out = re.sub(r"\bAUD\d+-\d+\b", "", out, flags=re.IGNORECASE)
     out = re.sub(r"Stage[-\s]\d+(?:\.\d+)?", "", out, flags=re.IGNORECASE)
+    # Iteration 44 (R-04): release-history prefixes in note fields
+    # ("CONTENT-RELEASE-1.1: sole publication evidence...", "Sourced in
+    # CONTENT-RELEASE-1.6 to SRC-...") are internal production history.
+    # The scientific substance that follows is preserved verbatim. These
+    # rules run only inside this note-field sanitiser, never on
+    # template-generated provenance lines (About/Datasets/release footer).
+    # Adjudication outcomes stated in the present tense (Iteration 44,
+    # R-04): "PRIMARY downgraded/withdrawn" narrates a tier change; the
+    # recorded tier itself is unchanged and the basis sentence that
+    # follows is preserved verbatim.
+    out = out.replace("; PRIMARY downgraded.",
+                      "; PRIMARY is not retained on this evidence alone.")
+    out = out.replace("PRIMARY withdrawn —", "PRIMARY not retained —")
+    out = out.replace("PRIMARY withdrawn -", "PRIMARY not retained -")
+    out = re.sub(r"\bin CONTENT-RELEASE-[\d.]+\s+", "", out)
+    out = re.sub(r"\bCONTENT-RELEASE-[\d.]+\s+to\s+", "to ", out)
+    out = re.sub(r"\s*\bCONTENT-RELEASE-[\d.]+:\s*", " ", out)
     out = re.sub(r"\s+in\s*\)", ")", out)
     out = re.sub(r"\(\s*\)", "", out)
     if collapse:
@@ -262,10 +327,43 @@ _sanitise_fields(files["pubs"], ["attribution_note", "authorship_note",
                                  "notes_source", "research_topic_source"])
 _sanitise_fields(files["publinks"], ["attribution_note", "audit_note"])
 _sanitise_fields(files["claims"], ["notes"])
+
+
+def _sanitise_fields_batch(records, field_names):
+    # Iteration 44 (R-04): narrow batch-wording hygiene for fields whose
+    # scientific wording must otherwise remain verbatim (claim statements
+    # and locators, topic descriptions).
+    for _rec in records or []:
+        if not isinstance(_rec, dict):
+            continue
+        for _f in field_names:
+            if isinstance(_rec.get(_f), str):
+                _rec[_f] = _public_batch(_rec[_f])
+
+
+_sanitise_fields_batch(files["claims"], ["statement", "locator"])
+_sanitise_fields_batch(files["topics"], ["description"])
 _sanitise_fields(files["sources"], ["notes", "locator"])
 _sanitise_fields(files["relations"], ["notes"])
 _sanitise_fields(files["trends"], ["stage53_correction_note", "assessment",
                                    "evidence_note"])
+# Iteration 44 (R-04): four trend evidence notes carried citation-replacement
+# history as a second segment. Replaced with the present-tense limitation
+# each segment was qualifying (exact per-record replacements; the trend
+# records, sources and classifications are unchanged).
+_trend_note_fixes = {
+    "TRD-0007": "Review and standards-scope evidence only.",
+    "TRD-0009": "Standards/practice evidence; not a global adoption measure.",
+    "TRD-0015": ("Agency and review evidence; no global capacity share "
+                 "asserted. No cited deployment evidence is presented."),
+    "TRD-0016": ("Contradictory percentages retained; no single global rate "
+                 "given. The percentage disagreement is registered "
+                 "separately in ISS-0001 and is not used to support this "
+                 "signal."),
+}
+for _t in files["trends"]:
+    if _t.get("id") in _trend_note_fixes:
+        _t["evidence_note"] = _trend_note_fixes[_t["id"]]
 _sanitise_fields(files["links"], ["rationale", "unresolved",
                                   "primary_evidence_review", "audit_note"])
 files["faculty"] = _sanitise_keys(files["faculty"],
@@ -306,6 +404,30 @@ for _f in files["faculty"]:
             _f["identity_status"] = _parts[0].strip()
 for _k in ("crossinst", "crosswalk", "issues"):
     files[_k] = _sanitise_strings(files[_k])
+# Iteration 44 (R-02): the gap-record count in ISS-0011's affected-entity
+# label is generated from the sanitised claim records (15 sourceless
+# claims in Release 1.11), never hard-coded.
+_no_source_n = sum(1 for _c in files["claims"] if not _c.get("source_ids"))
+for _i in files["issues"]:
+    if isinstance(_i.get("affected_entity"), str):
+        _i["affected_entity"] = re.sub(
+            r"\b16 claim records\b", "%d claim records" % _no_source_n,
+            _i["affected_entity"])
+    # Iteration 44 (R-04): pipeline-incident wording inside the retained
+    # provenance-log entries is stated without script names or file paths;
+    # the incident substance (markers normalised / topics restored) stays.
+    if _i.get("id") == "ISS-0016" and _i.get("affected_entity") == "Data/taxonomy/topics_PI.json":
+        _i["affected_entity"] = "PI topics and questions register"
+    for _f in ("conflicting_claims_or_records", "resolution", "limitation"):
+        if isinstance(_i.get(_f), str):
+            _i[_f] = re.sub(r"\bSixteen claim records\b",
+                            "%d claim records" % _no_source_n, _i[_f])
+            _i[_f] = _i[_f].replace(
+                "Normalized to one [CLM-XX#####] marker each; 0 non-standard markers remain.",
+                "Claim markers normalised to one standard form each; no non-standard markers remain.")
+            _i[_f] = _i[_f].replace(
+                "Check output of Scripts/normalize_claim_markers.py.",
+                "Marker normalisation verified on the full register.")
 # AUD38-02: a Crossref DOI-work URL on a record without a verified DOI is a
 # dead verification link (the recorded DOI does not resolve). Clear it in
 # the derived view only; title-search query URLs are unaffected.
@@ -545,7 +667,18 @@ def parent_field_of(target):
 
 
 def rels(**kwargs):
-    return {k: capids(v) for k, v in kwargs.items() if v}
+    # Iteration 46 (A46-02): PSRC-* parent-register IDs have no public
+    # source pages and must never enter public search relationships
+    # (the search UI would render /sources/PSRC-.../ 404 links). They are
+    # filtered here, at the single index-construction helper, so every
+    # record type is protected; SRC-* source relations are untouched.
+    out = {}
+    for k, v in kwargs.items():
+        if k == "sources" and v:
+            v = [x for x in v if not str(x).startswith("PSRC-")]
+        if v:
+            out[k] = capids(v)
+    return out
 
 
 def href_for(t, ident):
@@ -573,7 +706,7 @@ for d in files["domains"]:
 
 for f in files["fields"]:
     fid = f["id"]
-    body = clean(_public_phase(open(os.path.join(fields_md_dir, fid + ".md"), encoding="utf-8").read())) if os.path.exists(os.path.join(fields_md_dir, fid + ".md")) else ""
+    body = clean(_public_body(open(os.path.join(fields_md_dir, fid + ".md"), encoding="utf-8").read())) if os.path.exists(os.path.join(fields_md_dir, fid + ".md")) else ""
     sub_names = [s.get("name", "") for s in f.get("indicative_subfields", [])]
     faculty_ids = capids([l["faculty_id"] for l in links_by_field[fid]])
     pub_ids = capids([pid for fac in faculty_ids for pid in pubs_by_faculty[fac]], 6)
@@ -1063,12 +1196,86 @@ def _beginner_summary(section_a_text, max_words=240):
             "source": "Section A (Overview and scope) of this field's release document, verbatim prose with markup removed"}
 
 
+def _detail_text(t):
+    # Iteration 44 (R-04): guide detail strings strip bracketed citation
+    # markers (e.g. a definition ending "[CLM-PS00029]") so no literal
+    # bracket ID reaches a rendered list; the cited claim stays linked
+    # from the field document's own reference handling.
+    t = re.sub(r"\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]", "", str(t or ""))
+    return " ".join(t.split())
+
+
+def _subfield_scope(section_c, sub_id, sub_name, topic_names):
+    # Iteration 44 (R-05): verbatim scope phrase for one indicative
+    # subfield, taken from the parent field document's Section C line
+    # that names the subfield (table cell or bullet text). No prose is
+    # authored here; when the line only names a topic, the topic name
+    # is the scope fallback. Returns "" when no usable phrase exists.
+    if not section_c or not sub_id:
+        return ""
+    lines = [l.strip() for l in section_c.splitlines() if l.strip()]
+    hit = None
+    for l in lines:
+        if sub_id in l:
+            hit = l
+            break
+    if hit is None and sub_name:
+        for l in lines:
+            if re.search(r"\b" + re.escape(sub_name) + r"\b", l, re.I):
+                hit = l
+                break
+    if hit is None:
+        return ""
+    def _clean(t):
+        t = t.replace("**", "").replace("`", "")
+        t = re.sub(r"^-\s+", "", t)
+        t = re.sub(r"^" + re.escape(sub_id) + r"\s+", "", t)
+        if sub_name and t.lower().startswith(sub_name.lower()):
+            t = t[len(sub_name):]
+        t = re.sub(r"^[\s—–\-:]+", "", t)
+        t = re.sub(r"\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]", "", t)
+        t = re.sub(r"\((?:TOP|QST|CLM|SRC|SUB|FLD)-[^)]*\)", "", t)
+        t = re.sub(r"[#*]", "", t)
+        t = re.sub(r"\s+", " ", t).strip(" -|")
+        t = re.sub(r"\s+([,.;])", r"\1", t).strip()
+        return t
+
+    scope = ""
+    if hit.startswith("|"):
+        cells = [c.strip() for c in hit.strip("|").split("|") if c.strip()]
+        # Scope is usually the last cell, but some documents add an
+        # Evidence column of bracketed claim IDs after it: take the
+        # first cell (right to left, past the ID/name columns) that
+        # cleans to real text; a lone TOP- id falls back to topic name.
+        for cand in reversed(cells[1:]) if len(cells) >= 3 else [hit]:
+            cleaned = _clean(cand)
+            if re.fullmatch(r"(?:TOP|QST)-[A-Z0-9-]+", cleaned or ""):
+                m = re.search(r"\b(TOP-[A-Z]{2}-\d+)\b", cand)
+                scope = topic_names.get(m.group(1), "") if m else ""
+                break
+            if cleaned:
+                scope = cleaned
+                break
+    else:
+        scope = _clean(hit)
+    if not scope:
+        m = re.search(r"\b(TOP-[A-Z]{2}-\d+)\b", hit)
+        scope = topic_names.get(m.group(1), "") if m else ""
+    if len(scope) > 260:
+        scope = scope[:260].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    if scope and scope[0].islower():
+        scope = scope[0].upper() + scope[1:]
+    return scope
+
+
 _vocab_method_ids = {m["id"] for m in files["vocab"].get("methods", [])}
 _vocab_tech_ids = {m["id"] for m in files["vocab"].get("technologies", [])}
 _method_lookup_all = {m["id"]: m for m in files["vocab"].get("methods", [])}
 _tech_lookup_all = {m["id"]: m for m in files["vocab"].get("technologies", [])}
 
 field_guides = {}
+subfield_scopes = {}
+_topic_names = {t.get("id", ""): t.get("name", "") for t in files.get("topics", [])}
 for f in files["fields"]:
     fid = f["id"]
     fclaims = claims_by_target[fid]
@@ -1085,15 +1292,24 @@ for f in files["fields"]:
     method_lookup = {m["id"]: m for m in vocab.get("methods", [])}
     tech_lookup = {m["id"]: m for m in vocab.get("technologies", [])}
     method_rows = [{"id": x, "name": method_lookup.get(x, {}).get("name", x),
-                    "detail": short(method_lookup.get(x, {}).get("definition", ""), 160)}
+                    "detail": short(_detail_text(method_lookup.get(x, {}).get("definition", "")), 160)}
                    for x in capids(method_ids, 6)]
+    # Iteration 44 (R-02): vocabulary technologies carry "definition", not
+    # "description"; reading the wrong key left every technology detail
+    # empty ("no description recorded") despite recorded definitions.
     tech_rows = [{"id": x, "name": tech_lookup.get(x, {}).get("name", x),
-                  "detail": short(tech_lookup.get(x, {}).get("description", ""), 160)}
+                  "detail": short(_detail_text(tech_lookup.get(x, {}).get("definition", "")
+                                                or tech_lookup.get(x, {}).get("description", "")), 160)}
                  for x in capids(tech_ids, 6)]
     doc_text = ""
     _doc_path = os.path.join(fields_md_dir, fid + ".md")
     if os.path.exists(_doc_path):
         doc_text = open(_doc_path, encoding="utf-8").read()
+    _section_c = _md_section(doc_text, "C")
+    for _s in f.get("indicative_subfields", []):
+        _scope = _subfield_scope(_section_c, _s.get("id", ""), _s.get("name", ""), _topic_names)
+        if _scope:
+            subfield_scopes[_s.get("id", "")] = _scope
     doc_method_ids = sorted(_expand_shorthand_ids(_md_section(doc_text, "D"), "MTH", _vocab_method_ids))
     doc_tech_ids = sorted(_expand_shorthand_ids(_md_section(doc_text, "E"), "TEC", _vocab_tech_ids))
     registered_method_ids = sorted(set(method_ids) & _vocab_method_ids)
@@ -1115,11 +1331,12 @@ for f in files["fields"]:
         "methods": method_rows,
         "technologies": tech_rows,
         "doc_methods": [{"id": x, "name": _method_lookup_all.get(x, {}).get("name", x),
-                         "detail": short(_method_lookup_all.get(x, {}).get("definition", ""), 160),
+                         "detail": short(_detail_text(_method_lookup_all.get(x, {}).get("definition", "")), 160),
                          "registered": x in registered_method_ids}
                         for x in doc_method_ids],
         "doc_technologies": [{"id": x, "name": _tech_lookup_all.get(x, {}).get("name", x),
-                              "detail": short(_tech_lookup_all.get(x, {}).get("description", ""), 160),
+                              "detail": short(_detail_text(_tech_lookup_all.get(x, {}).get("definition", "")
+                                                            or _tech_lookup_all.get(x, {}).get("description", "")), 160),
                               "registered": x in registered_tech_ids}
                              for x in doc_tech_ids],
         "doc_methods_unregistered": [x for x in doc_method_ids if x not in registered_method_ids],
@@ -1148,6 +1365,7 @@ for f in files["fields"]:
     if isinstance(_bs, dict) and _bs.get("text"):
         _bs["text"] = _public_text(_bs["text"], collapse=False)
 dump("Site/src/data/field_guides.json", field_guides)
+dump("Site/src/data/subfield_scopes.json", subfield_scopes)
 
 # --- Iteration 14: Evidence Explorer shards + public downloads ---
 # The Evidence page previously embedded every row (visible and hidden) in one
@@ -1242,18 +1460,43 @@ with open(os.path.join(PUB, "downloads", "publications.bib"), "w", encoding="utf
 
 claims_export = [dict(c, evidence_status_audit_overlay=claim_status.get(c.get("id", ""), ""))
                  for c in files["claims"]]
+# Iteration 44 (R-01): faculty-field-links downloads must not present the
+# internal PSRC-* canonical space as if it were the public SRC-* source
+# space. PSRC IDs are mapped back to their recorded parent-source aliases
+# (F-/U-/I-/T-/PP-SRC-...) via the release crosswalk -- a supported,
+# existing mapping -- and PUB:PUB-#### evidence tokens are normalised to
+# PUB-####. Website record pages no longer render PSRC IDs at all (see
+# the faculty template); the derived website links.json is unchanged.
+_parent_alias = {}
+for _xmap in (files["crosswalk"].get("parent_evidence_sources") or {},
+              files["crosswalk"].get("parent_profile_sources") or {}):
+    for _xk, _xv in _xmap.items():
+        _parent_alias.setdefault(_xv, _xk)
+links_export = json.loads(json.dumps(files["links"]))
+for _l in links_export:
+    if isinstance(_l.get("source_ids"), list):
+        _l["source_ids"] = [_parent_alias.get(s, s) for s in _l["source_ids"]]
+    if isinstance(_l.get("evidence"), list):
+        _l["evidence"] = [re.sub(r"^PUB:(PUB-\d+)$", r"\1", e)
+                          if isinstance(e, str) else e for e in _l["evidence"]]
 write_csv("Site/public/downloads/sources.csv", files["sources"])
 write_csv("Site/public/downloads/claims.csv", claims_export)
 write_csv("Site/public/downloads/questions.csv", files["questions"])
 write_csv("Site/public/downloads/publications.csv", files["pubs"])
-write_csv("Site/public/downloads/faculty-field-links.csv", files["links"])
-write_csv("Site/public/downloads/trends.csv", files["trends"])
+write_csv("Site/public/downloads/faculty-field-links.csv", links_export)
+# Iteration 46 (payload leakage): the internal correction-workflow column
+# stage53_correction_note is retained in the canonical record and the
+# derived website data, but excluded from public downloads, where it
+# presented internal processing history as if it were record content.
+trends_export = [{k: v for k, v in t.items() if k != "stage53_correction_note"}
+                 for t in files["trends"]]
+write_csv("Site/public/downloads/trends.csv", trends_export)
 dump_compact("Site/public/downloads/sources.json", files["sources"])
 dump_compact("Site/public/downloads/claims.json", claims_export)
 dump_compact("Site/public/downloads/questions.json", files["questions"])
 dump_compact("Site/public/downloads/publications.json", files["pubs"])
-dump_compact("Site/public/downloads/faculty-field-links.json", files["links"])
-dump_compact("Site/public/downloads/trends.json", files["trends"])
+dump_compact("Site/public/downloads/faculty-field-links.json", links_export)
+dump_compact("Site/public/downloads/trends.json", trends_export)
 dump_compact("Site/public/downloads/taxonomy.json", {
     "release": RELEASE_ID,
     "domains": files["domains"],
@@ -1283,7 +1526,7 @@ for p in glob.glob(os.path.join(fields_md_dir, "FLD-*.md")):
     # Public provenance hygiene (Iteration 39): derived Markdown copies use
     # the same phase-vocabulary replacements; the release source is untouched.
     open(os.path.join(content_out, os.path.basename(p)), "w", encoding="utf-8").write(
-        "---\n" + "\n".join(out) + "\n---" + _public_phase(body))
+        "---\n" + "\n".join(out) + "\n---" + _public_body(body))
 
 # Editorial support: collect the inline markers embedded in the release-derived
 # field documents so the field page can present them in one expandable reference

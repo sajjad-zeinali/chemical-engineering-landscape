@@ -56,5 +56,5 @@ const topicRows = (item.field_ids || []).slice(0, 4).flatMap((id: string) =>
     { label: 'Open this signal in Search', href: 'search/?type=trend&q=' + encodeURIComponent(item.title), note: 'with its qualitative support classification' },
     { label: 'Browse sources in this domain', href: 'search/?type=source&domain=' + encodeURIComponent(item.domain_id), note: 'sources registered for this domain' },
   ]} />
-  <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>. All 22 signals are qualitative; maturity and support labels are not statistical rankings.</p>
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>. All {(trends as any[]).length} signals are qualitative; maturity and support labels are not statistical rankings.</p>
 </BaseLayout>

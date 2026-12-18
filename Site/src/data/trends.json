@@ -135,7 +135,7 @@
     "source_ids": [
       "SRC-SE0042"
     ],
-    "evidence_note": "Review and standards-scope evidence only. | CONTENT-RELEASE-1.1: off-topic ASTM liposome AF4 standard SRC-BI0049 removed.",
+    "evidence_note": "Review and standards-scope evidence only.",
     "analysis_type": "QUALITATIVE_SYNTHESIS",
     "quantitative_claim": false,
     "status": "DOCUMENTED"
@@ -179,7 +179,7 @@
       "SRC-PS0055",
       "SRC-PS0056"
     ],
-    "evidence_note": "Standards/practice evidence; not a global adoption measure. | CONTENT-RELEASE-1.1: original off-topic citations SRC-PS0050 (debottlenecking) and SRC-PS0051 (compartmental modelling) replaced with CCPS relief-sizing guidance and its scope paper.",
+    "evidence_note": "Standards/practice evidence; not a global adoption measure.",
     "analysis_type": "QUALITATIVE_SYNTHESIS",
     "quantitative_claim": false,
     "status": "DOCUMENTED"
@@ -303,7 +303,7 @@
       "SRC-EN0049",
       "SRC-EN0019"
     ],
-    "evidence_note": "Agency and review evidence; no global capacity share asserted. | CONTENT-RELEASE-1.1: no cited deployment evidence; commercial/pilot label withdrawn.",
+    "evidence_note": "Agency and review evidence; no global capacity share asserted. No cited deployment evidence is presented.",
     "analysis_type": "QUALITATIVE_SYNTHESIS",
     "quantitative_claim": false,
     "status": "DOCUMENTED"
@@ -324,7 +324,7 @@
       "SRC-EN0036",
       "SRC-EN0034"
     ],
-    "evidence_note": "Contradictory percentages retained; no single global rate given. | CONTENT-RELEASE-1.1: off-topic green-hydrogen press release SRC-EN0045 replaced with UNEP SRC-EN0034; unsourced waste-to-energy percentage sub-claim removed in CONTENT-RELEASE-1.2; that percentage disagreement remains registered separately in ISS-0001 and is not used to support this signal.",
+    "evidence_note": "Contradictory percentages retained; no single global rate given. The percentage disagreement is registered separately in ISS-0001 and is not used to support this signal.",
     "analysis_type": "QUALITATIVE_SYNTHESIS",
     "quantitative_claim": false,
     "status": "DOCUMENTED",

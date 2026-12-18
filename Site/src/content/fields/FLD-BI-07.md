@@ -68,7 +68,7 @@ Hazards are classified as biological, chemical or physical agents with potential
 | `SUB-BI-07-04` | nutraceuticals | evidence-limited | Which unit operations preserve bioactive compounds? [CLM-BI00147] |
 | `SUB-BI-07-05` | safety | covered | How are hazards identified and controlled in a risk-based system? |
 
-Research topics (full records in `Data/taxonomy/topics_BI.json`): `TOP-BI-29` thermal and non-thermal preservation, `TOP-BI-30` food safety and HACCP, `TOP-BI-31` food packaging and labelling, `TOP-BI-32` dehydration and water activity, `TOP-BI-33` nutraceuticals and functional foods (evidence-limited).
+Research topics (full records in `this collection`): `TOP-BI-29` thermal and non-thermal preservation, `TOP-BI-30` food safety and HACCP, `TOP-BI-31` food packaging and labelling, `TOP-BI-32` dehydration and water activity, `TOP-BI-33` nutraceuticals and functional foods (evidence-limited).
 
 Representative questions: `QST-BI-47` minimising thermal severity while meeting a safety objective [CLM-BI00134]; `QST-BI-48` which foods/enzymes benefit from HPP [CLM-BI00135]; `QST-BI-49` distinguishing prerequisite-controllable hazards from CCPs [CLM-BI00137][CLM-BI00138]; `QST-BI-50` allocating risk-based inspection resources [CLM-BI00139]; `QST-BI-51` packaging atmosphere and labelling interaction with HACCP [CLM-BI00136]; `QST-BI-52` drying rate versus final water activity [CLM-BI00133]; `QST-BI-53` unit operations preserving bioactive compounds [CLM-BI00147].
 
@@ -151,7 +151,7 @@ Future directions, explicitly **interpretation/speculation**: combined non-therm
 
 **Reading order:** B.1 → B.2 (with the D/z/F₀ data gap noted) → B.3 → B.4 → E; then C → G. Advanced: food-process-engineering textbook → HPP chapters → Codex hygiene standard → FAO risk-analysis material.
 
-All entries have verified metadata in `Data/registry/sources_BI.json` (SRC-BI0032–SRC-BI0037).
+All entries have verified metadata in `the collection's source records` (SRC-BI0032–SRC-BI0037).
 
 ## Cross-references and evidence
 

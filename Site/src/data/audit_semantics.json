@@ -6824,7 +6824,7 @@
     "CLM-EN00103": {
       "audit_status": "PARTIALLY_SUPPORTED",
       "verification_depth": "REGISTRY_METADATA_ONLY",
-      "findings": "Registered in CONTENT-RELEASE-1.9 from DOE Fuel Cell Basics page text inspected in full; depth deliberately not upgraded pending claim-level audit."
+      "findings": "Registered from DOE Fuel Cell Basics page text inspected in full; depth deliberately not upgraded pending claim-level audit."
     }
   },
   "note": "Copied from CONTENT-RELEASE-1.11/AUDIT_OVERLAY.json. claim_audit_status is normalised to the canonical audit_status code; the full records remain in claim_audit_status_raw. No status is upgraded, merged or hidden.",

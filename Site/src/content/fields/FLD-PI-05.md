@@ -89,7 +89,7 @@ Regeneration duty is estimated at not less than 3.3 GJ per tonne of captured CO�
 
 ## E. Technologies and engineering systems
 
-Principal systems are atmospheric and vacuum distillation columns, riser–regenerator FCC units, hydrocrackers, amine absorbers and strippers with heat exchangers, de-ethanisers, mercaptan-removal units and Claus-type sulfur recovery (the latter is referenced here only as a conventional downstream sequence element; no dedicated source in this batch documents it, so no claim is made). Cross-cutting IDs: `TEC-004` packed column for absorber/stripper contact, `TEC-006` heat exchanger for regeneration/solvent heat recovery, and `TEC-014` digital-twin platforms for refinery optimisation.
+Principal systems are atmospheric and vacuum distillation columns, riser–regenerator FCC units, hydrocrackers, amine absorbers and strippers with heat exchangers, de-ethanisers, mercaptan-removal units and Claus-type sulfur recovery (the latter is referenced here only as a conventional downstream sequence element; no dedicated source in the sources consulted for this collection documents it, so no claim is made). Cross-cutting IDs: `TEC-004` packed column for absorber/stripper contact, `TEC-006` heat exchanger for regeneration/solvent heat recovery, and `TEC-014` digital-twin platforms for refinery optimisation.
 
 **Schematic synthesis of cited sources** (based on [CLM-PI00069][CLM-PI00071][CLM-PI00076][CLM-PI00083][CLM-PI00084]):
 
@@ -154,6 +154,6 @@ flowchart LR
 | `TEC-004`, `TEC-006`, `TEC-014` | `employs_technology` | Absorber/stripper contact, regeneration heat recovery, optimisation [CLM-PI00076][CLM-PI00078] |
 | `SUB-PI-05-01` … `SUB-PI-05-03` | `subset_of` | Each listed subfield is a subset_of this field. All three assigned subfields treated |
 
-**Claim IDs used:** CLM-PI00069, CLM-PI00070, CLM-PI00071, CLM-PI00072, CLM-PI00073, CLM-PI00074, CLM-PI00075, CLM-PI00076, CLM-PI00077, CLM-PI00078, CLM-PI00079, CLM-PI00080, CLM-PI00081, CLM-PI00082, CLM-PI00083, CLM-PI00084 (16 field claims; plus cross-field CLM-PI00085 where indicated). All resolve in `Data/registry/claims_PI.jsonl` to sources SRC-PI0035 – SRC-PI0040 and SRC-PI0042.
+**Claim IDs used:** CLM-PI00069, CLM-PI00070, CLM-PI00071, CLM-PI00072, CLM-PI00073, CLM-PI00074, CLM-PI00075, CLM-PI00076, CLM-PI00077, CLM-PI00078, CLM-PI00079, CLM-PI00080, CLM-PI00081, CLM-PI00082, CLM-PI00083, CLM-PI00084 (16 field claims; plus cross-field CLM-PI00085 where indicated). All resolve in `the collection's source recordsl` to sources SRC-PI0035 – SRC-PI0040 and SRC-PI0042.
 
 **Explicit uncertainty statement:** No dedicated catalytic-reforming source was retrieved, so `NO_CITABLE_DATA_FOUND` applies to reforming-specific operating data. The ~344 °C cut point, 500–600 °C FCC range and 40/90–120 °C sweetening temperatures are source-stated for the cited units, not universal design rules; the 3.3 GJ/t CO₂ figure is a source-estimated lower bound under optimal conditions. The 2026 CRC chapter was not read and supports no claim here.

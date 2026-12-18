@@ -22,7 +22,7 @@ function domainSummary(id: string) {
 ---
 <BaseLayout title="Fields" crumbs={[{label:'Fields'}]} description="Browse nine domains, 67 chemical engineering fields and their indicative subfields.">
   <h1>Research fields</h1>
-  <p class="lede">Nine domains, 67 fields and 301 indicative subfields. Field identifiers are stable at version 1.0. COMPLETE and PARTIAL describe how well a field is documented here, not its scientific importance.</p>
+  <p class="lede">{domains.length} domains, {fields.length} fields and {(fields as any[]).reduce((n: number, f: any) => n + (f.indicative_subfields || []).length, 0)} indicative subfields. Field identifiers are stable at version 1.0. COMPLETE and PARTIAL describe how well a field is documented here, not its scientific importance.</p>
 
   <section class="panel info" aria-labelledby="taxonomy-principle-heading">
     <h2 id="taxonomy-principle-heading">How this hierarchy works — and what it does not claim</h2>

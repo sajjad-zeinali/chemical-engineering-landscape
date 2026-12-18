@@ -66,14 +66,14 @@ The computational lineage of synthesis runs through SPEED-UP: Sargent and Wester
 
 ## C. Subfields and research topics
 
-Covered subfields (IDs from `Data/taxonomy/fields.json`):
+Covered subfields (IDs from `this collection`):
 
 - **SUB-PS-01-01 Conceptual design** — hierarchical flowsheet generation, input–output structure, separation sequencing [CLM-PS00001].
 - **SUB-PS-01-02 Heat/mass integration** — utility targeting embedded in early design; detailed HEN design in `FLD-PS-06` [CLM-PS00007].
 - **SUB-PS-01-03 Debottlenecking** — retrofit modification of existing plants; no longer inference-only: dedicated methods for incremental debottlenecking of batch plants and for modular-skid continuous retrofits are registered [CLM-PS00095], [CLM-PS00096], alongside the general design/pinch basis [CLM-PS00009].
 - **SUB-PS-01-04 Process simulation** — the use of steady-state simulation to screen and refine candidate flowsheets [CLM-PS00005], [CLM-PS00013].
 
-Research topics and questions (registered in `Data/taxonomy/topics_PS.json`):
+Research topics and questions (registered in `this collection`):
 
 - `TOP-PS-01` Hierarchical flowsheet synthesis → `QST-PS-01` (decision ordering), `QST-PS-02` (shortcut vs rigorous reconciliation).
 - `TOP-PS-02` Superstructure optimization and MINLP → `QST-PS-03` (global solution of industrial superstructures).
@@ -128,13 +128,13 @@ Feed specification
 
 ## H. Recent developments and future directions
 
-Over the last decade, the field has absorbed data-driven methods. Reviews document machine learning applied to process understanding, monitoring and optimization, while warning that ML without process knowledge produces obvious or misleading correlations [CLM-PS00024]. Multi-agent systems that generate or improve PFDs/P&IDs from natural-language descriptions appear in a 2025 review, but these are early studies with unresolved transparency and safety questions [CLM-PS00047]. Biegler's 2017 perspective on new NLP paradigms indicates continuing algorithmic development for process optimization [CLM-PS00044]. Recent reviews (2024-2025) explicitly trace the progression from conventional hierarchical and model-based conceptual design to AI-assisted methods and catalogue the computational toolkits available for model-based design and optimization [CLM-PS00093], [CLM-PS00094]. These sources establish methodological currency only; they do not demonstrate industrial deployment of automatically generated flowsheets, which remains `NO_CITABLE_DATA_FOUND` in this batch.
+Over the last decade, the field has absorbed data-driven methods. Reviews document machine learning applied to process understanding, monitoring and optimization, while warning that ML without process knowledge produces obvious or misleading correlations [CLM-PS00024]. Multi-agent systems that generate or improve PFDs/P&IDs from natural-language descriptions appear in a 2025 review, but these are early studies with unresolved transparency and safety questions [CLM-PS00047]. Biegler's 2017 perspective on new NLP paradigms indicates continuing algorithmic development for process optimization [CLM-PS00044]. Recent reviews (2024-2025) explicitly trace the progression from conventional hierarchical and model-based conceptual design to AI-assisted methods and catalogue the computational toolkits available for model-based design and optimization [CLM-PS00093], [CLM-PS00094]. These sources establish methodological currency only; they do not demonstrate industrial deployment of automatically generated flowsheets, which remains `NO_CITABLE_DATA_FOUND` in the sources consulted for this collection.
 
 **Speculation (explicitly labelled):** deeper integration of learned surrogates into superstructure optimization could shorten screening, but no retrieved source demonstrates this as established industrial practice. It is a plausible direction, not a verified capability.
 
 ## I. Learning and literature pathway
 
-**Introductory:** Douglas (1988), *Conceptual Design of Chemical Processes* — the canonical hierarchical procedure [CLM-PS00001]. **Foundational companion:** Biegler, Grossmann and Westerberg (1997), *Systematic Methods of Chemical Process Design* [CLM-PS00003]. **Landscape reviews:** Grossmann and Kravanja (1995, 1997) on MINLP in process systems engineering [CLM-PS00040], [CLM-PS00054]; Grossmann and Harjunkoski (2019) on academic/industrial perspectives [CLM-PS00055]. **Recent reviews:** Karagoz et al. (2025) on conventional-to-AI-assisted conceptual design [CLM-PS00093] and Agi et al. (2024) on computational design toolkits [CLM-PS00094]. **Debottlenecking:** Amaran et al. (2016) [CLM-PS00095] and Kirschneck & Drexler (2020) [CLM-PS00096]. **Historical:** Sargent and Westerberg (1964) SPEED-UP [CLM-PS00004] and Qian et al. (2019) retrospective [CLM-PS00012]. **Advanced:** pinch targeting via Linnhoff and Hindmarsh (1983) [CLM-PS00007] and the IChemE User Guide (1982) [CLM-PS00070]. All entries have verifiable metadata in `Data/registry/sources_PS.json`.
+**Introductory:** Douglas (1988), *Conceptual Design of Chemical Processes* — the canonical hierarchical procedure [CLM-PS00001]. **Foundational companion:** Biegler, Grossmann and Westerberg (1997), *Systematic Methods of Chemical Process Design* [CLM-PS00003]. **Landscape reviews:** Grossmann and Kravanja (1995, 1997) on MINLP in process systems engineering [CLM-PS00040], [CLM-PS00054]; Grossmann and Harjunkoski (2019) on academic/industrial perspectives [CLM-PS00055]. **Recent reviews:** Karagoz et al. (2025) on conventional-to-AI-assisted conceptual design [CLM-PS00093] and Agi et al. (2024) on computational design toolkits [CLM-PS00094]. **Debottlenecking:** Amaran et al. (2016) [CLM-PS00095] and Kirschneck & Drexler (2020) [CLM-PS00096]. **Historical:** Sargent and Westerberg (1964) SPEED-UP [CLM-PS00004] and Qian et al. (2019) retrospective [CLM-PS00012]. **Advanced:** pinch targeting via Linnhoff and Hindmarsh (1983) [CLM-PS00007] and the IChemE User Guide (1982) [CLM-PS00070]. All entries have verifiable metadata in `the collection's source records`.
 
 ## Cross-references and evidence
 

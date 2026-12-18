@@ -76,7 +76,7 @@ with the particle Reynolds number Re_p = rho*U_s*D_p/(mu*(1-eps)) and friction f
 | `SUB-RE-02-03` diffusion-reaction | Thiele modulus, effectiveness factor, transport-limited regimes | [CLM-RE00009] [CLM-RE00011] |
 | `SUB-RE-02-04` catalyst testing | Demonstrating kinetic control before fitting intrinsic parameters | [CLM-RE00015] |
 
-Topics registered in `Data/taxonomy/topics_RE.json`:
+Topics registered in `this collection`:
 - `TOP-RE-03` Diffusion-reaction coupling in porous catalyst pellets — `QST-RE-04`, `QST-RE-05`.
 - `TOP-RE-04` Catalytic fixed- and fluidized-bed reactor behaviour — `QST-RE-06`.
 

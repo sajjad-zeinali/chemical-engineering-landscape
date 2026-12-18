@@ -73,7 +73,7 @@ The causal chain is: channel geometry and flow rate set shear and concentration 
 | `SUB-BI-06-04` | microfluidic cell analysis | covered | Which organ functions must a chip reproduce to be predictive? |
 | `SUB-BI-06-05` | biosensors | covered | How are selectivity and drift maintained in real matrices? |
 
-Research topics (full records in `Data/taxonomy/topics_BI.json`): `TOP-BI-24` biocompatibility and regulatory evaluation, `TOP-BI-25` scaffolds and biomaterials, `TOP-BI-26` three-dimensional bioprinting, `TOP-BI-27` organs-on-chips and microfluidic cell analysis, `TOP-BI-28` biosensors.
+Research topics (full records in `this collection`): `TOP-BI-24` biocompatibility and regulatory evaluation, `TOP-BI-25` scaffolds and biomaterials, `TOP-BI-26` three-dimensional bioprinting, `TOP-BI-27` organs-on-chips and microfluidic cell analysis, `TOP-BI-28` biosensors.
 
 Representative questions: `QST-BI-38` using existing data to avoid unnecessary testing [CLM-BI00120]; `QST-BI-39` impact of the 2025 ISO 10993-1 revision [CLM-BI00121]; `QST-BI-40` matching degradation to tissue formation [CLM-BI00115][CLM-BI00126]; `QST-BI-41` joint effect of pore architecture and surface chemistry [CLM-BI00129]; `QST-BI-42` increasing resolution without losing viability [CLM-BI00125]; `QST-BI-43` fabricating perfusable vascular networks in thick constructs [CLM-BI00125]; `QST-BI-44` which organ functions must be reproduced [CLM-BI00122]; `QST-BI-45` scaling perfusion and mechanical cues [CLM-BI00123]; `QST-BI-46` maintaining biosensor selectivity and drift in complex matrices [CLM-BI00127].
 
@@ -160,7 +160,7 @@ Future directions, explicitly **interpretation/speculation**: vascularised print
 
 **Reading order:** B.1 → B.2 → B.3 → E; then C → G. Advanced: biocompatibility guidance → scaffold review → bioprinting chapter → organ-on-chip review.
 
-All entries have verified metadata in `Data/registry/sources_BI.json` (SRC-BI0038–SRC-BI0044, SRC-BI0050).
+All entries have verified metadata in `the collection's source records` (SRC-BI0038–SRC-BI0044, SRC-BI0050).
 
 ## Cross-references and evidence
 

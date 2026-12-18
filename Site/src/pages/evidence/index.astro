@@ -42,6 +42,20 @@ const doiLabels: Record<string,string> = {
 // Nothing is removed from the collection; initial HTML drops from ~2.39 MB
 // to the first pages plus the small static sections.
 const FIRST_PAGE: Record<string, number> = { sources: 30, claims: 30, topics: 40, questions: 40, relations: 25 };
+// Iteration 44 (R-02): every count on this page is generated from the
+// shipped data, never hard-coded. (The previous hard-coded technology
+// sentence and "sixteen claims" figure both contradicted the records.)
+const noSourceClaims = (claims as any[]).filter((c: any) => !(c.source_ids || []).length).length;
+const wordCount = (t: any) => String(t || '').trim().split(/\s+/).filter(Boolean).length;
+const methodDefCount = (vocab.methods as any[]).filter((m: any) => wordCount(m.definition) >= 10).length;
+const techDefCount = (vocab.technologies as any[]).filter((t: any) => wordCount(t.definition || t.description) >= 10).length;
+// Iteration 44 (R-04): registered issues split by kind. Scientific
+// disagreements and field limitations stay in the main list; pipeline /
+// provenance repairs move to a collapsed technical log on this same page.
+// No issue record is removed or altered in the register.
+const provenanceLogIds = new Set(['ISS-0011','ISS-0013','ISS-0014','ISS-0015','ISS-0016','ISS-0017','ISS-0018','ISS-0019','ISS-0020','ISS-0021','ISS-0022','ISS-0024','ISS-0025','ISS-0027']);
+const mainIssues = (issues as any[]).filter((i: any) => !provenanceLogIds.has(i.id));
+const logIssues = (issues as any[]).filter((i: any) => provenanceLogIds.has(i.id));
 ---
 <BaseLayout title="Evidence Explorer" crumbs={[{label:'Evidence'}]} description="Explore sources, claims, topics, questions, methods, technologies, relations and documented contradictions.">
   <h1>Evidence Explorer</h1>
@@ -54,7 +68,7 @@ const FIRST_PAGE: Record<string, number> = { sources: 30, claims: 30, topics: 40
       <li><strong>Evidence status</strong> is the assessment: Verified with qualifications, Partially supported, Unverifiable or Unsupported. Qualified and partial records are never shown as fully verified.</li>
       <li><strong>Confidence</strong> is a separate field recorded on the claim. It does not replace the evidence status.</li>
       <li><strong>DOI status</strong> applies to sources and publications. Placeholder or unverified DOI values are never presented as clickable identifiers.</li>
-      <li>Sixteen claims have no source by design; they document missing evidence, assumptions or uncertainty rather than unsupported factual findings.</li>
+      <li>{noSourceClaims} claims have no source by design; they document missing evidence, assumptions or uncertainty rather than unsupported factual findings. <a href={base + 'methodology/#claim-status'}>Full status definitions ▸</a></li>
     </ul>
     <p class="small muted">Open any claim identifier to see its statement and assessment on a dedicated page.</p>
   </details>
@@ -63,7 +77,7 @@ const FIRST_PAGE: Record<string, number> = { sources: 30, claims: 30, topics: 40
 
   <Limitations items={[
     `The ${meta.counts.sources} sources here form a curated collection, not a representative sample of the global literature.`,
-    'Sixteen claims have no source by design. They document missing evidence, assumptions or uncertainty; they are not unsupported factual findings.',
+    `${noSourceClaims} claims have no source by design. They document missing evidence, assumptions or uncertainty; they are not unsupported factual findings.`,
     'DOI_NOT_AVAILABLE, DOI_NOT_VERIFIED, NO_CITABLE_DATA_FOUND and INDUSTRY_CLAIMED are shown as explicit statuses, never as blanks or verified facts.',
     'Long tables are paginated: each section shows its first page in the HTML and loads further records on demand (“Show more”), stating the total throughout — nothing is silently hidden and no record is removed.',
   ]} />
@@ -118,9 +132,9 @@ const FIRST_PAGE: Record<string, number> = { sources: 30, claims: 30, topics: 40
 
   <section id="methods" class="grid cols-2">
     <div class="panel" data-section="methods"><h2>Methods ({(vocab.methods as any[]).length})</h2>
-      <ul class="clean">{(vocab.methods as any[]).map(m => <li class="frow" data-entity="methods" data-text={(m.id+' '+m.name).toLowerCase()}><a href={base + 'methods/' + m.id + '/'}>{m.id}</a> — {m.name} <span class="small muted">{m.kind}{m.definition ? '' : ' · no definition recorded'}</span></li>)}</ul><p class="small muted">{(vocab.methods as any[]).filter((m: any) => String(m.definition || '').trim()).length} of {(vocab.methods as any[]).length} methods carry a recorded definition in this release.</p></div>
+      <ul class="clean">{(vocab.methods as any[]).map(m => <li class="frow" data-entity="methods" data-text={(m.id+' '+m.name).toLowerCase()}><a href={base + 'methods/' + m.id + '/'}>{m.id}</a> — {m.name} <span class="small muted">{m.kind}{wordCount(m.definition) >= 10 ? '' : ' · short scope phrase'}</span></li>)}</ul><p class="small muted">{methodDefCount} of {(vocab.methods as any[]).length} methods carry a definition of at least ten words in this release; shorter entries are scope phrases (see the <a href={base + 'methodology/#methods'}>Methodology</a>).</p></div>
     <div class="panel" data-section="technologies"><h2>Technologies ({(vocab.technologies as any[]).length})</h2>
-      <ul class="clean">{(vocab.technologies as any[]).map(m => <li class="frow" data-entity="technologies" data-text={(m.id+' '+m.name).toLowerCase()}><a href={base + 'technologies/' + m.id + '/'}>{m.id}</a> — {m.name}</li>)}</ul><p class="small muted">No technology entry carries a recorded description in this release (name and ID only).</p></div>
+      <ul class="clean">{(vocab.technologies as any[]).map(m => <li class="frow" data-entity="technologies" data-text={(m.id+' '+m.name).toLowerCase()}><a href={base + 'technologies/' + m.id + '/'}>{m.id}</a> — {m.name}</li>)}</ul><p class="small muted">{techDefCount} of {(vocab.technologies as any[]).length} technology entries carry a definition of at least ten words in this release, shown on each technology page.</p></div>
   </section>
 
   <section id="relations" class="panel" data-section="relations">
@@ -133,14 +147,24 @@ const FIRST_PAGE: Record<string, number> = { sources: 30, claims: 30, topics: 40
   </section>
 
   <section id="issues" class="panel warn" data-section="issues">
-    <h2>Contradictions and evidence gaps <span class="mono small muted">{(issues as any[]).length} registered issues</span></h2>
-    <p class="small muted">Unresolved disagreements are presented with both sources. An ACCEPTED_EXCEPTION marks a documented limitation. Nothing has been averaged or silently removed.</p>
-    {(issues as any[]).map(i => <div class="issue frow" data-entity="issues" data-text={(i.id+' '+i.affected_entity+' '+i.resolution).toLowerCase()}>
+    <h2>Where sources disagree <span class="mono small muted">{mainIssues.length} issues</span></h2>
+    <p class="small muted">Scientific disagreements and accepted field limitations are presented with both positions retained. Nothing has been averaged or silently removed. Collection-maintenance repairs are kept separately in the provenance log below — they are not scientific disagreements.</p>
+    {mainIssues.map((i: any) => <div class="issue frow" data-entity="issues" data-text={(i.id+' '+i.affected_entity+' '+i.resolution).toLowerCase()}>
       <strong><span class="mono">{i.id}</span> — {i.affected_entity}</strong> <Badge kind={i.status === 'UNRESOLVED' ? 'partial' : ''} text={i.status} />
       <p class="small">{i.conflicting_claims_or_records}</p>
       <p class="small muted">Resolution: {i.resolution} · Limitation: {i.limitation}</p>
       {i.source_ids.length > 0 && <p class="small mono muted">Sources: {i.source_ids.join(', ')}</p>}
     </div>)}
+    <details>
+      <summary><strong>Provenance and corrections log (technical)</strong> — {logIssues.length} collection-maintenance records, retained in full</summary>
+      <p class="small muted">Repairs and adjudications from building this collection (identifier normalisation, register merges, coverage reconciliations, vocabulary registration). Kept for auditability; not presented as scientific disagreements.</p>
+      {logIssues.map((i: any) => <div class="issue frow" data-entity="issues" data-text={(i.id+' '+i.affected_entity+' '+i.resolution).toLowerCase()}>
+        <strong><span class="mono">{i.id}</span> — {i.affected_entity}</strong> <Badge kind={i.status === 'UNRESOLVED' ? 'partial' : ''} text={i.status} />
+        <p class="small">{i.conflicting_claims_or_records}</p>
+        <p class="small muted">Resolution: {i.resolution} · Limitation: {i.limitation}</p>
+        {i.source_ids.length > 0 && <p class="small mono muted">Sources: {i.source_ids.join(', ')}</p>}
+      </div>)}
+    </details>
   </section>
 
   <section id="sentinels" class="panel" data-section="sentinels">

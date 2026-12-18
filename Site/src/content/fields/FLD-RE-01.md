@@ -46,7 +46,7 @@ The field's central objects are the ideal reactors (batch, continuously stirred 
 | `SUB-RE-01-04` reactor networks | Interconnection of reactor zones | Established; design method [CLM-RE00003] |
 | `SUB-RE-01-05` residence and scale effects | Scale-dependent mixing and residence phenomena | PARTIALLY DOCUMENTED; see coverage note |
 
-Proposed topics and questions are registered in `Data/taxonomy/topics_RE.json`:
+Proposed topics and questions are registered in `this collection`:
 
 - `TOP-RE-01` Nonideal flow and RTD-based reactor diagnostics — `QST-RE-01`, `QST-RE-02`.
 - `TOP-RE-02` Reactor configuration selection and reactor networks — `QST-RE-03`.
@@ -93,7 +93,7 @@ Active questions: (i) tightening conversion bounds from a given RTD when kinetic
 
 ## H. Recent developments and future directions
 
-Recent work applies RTD concepts to continuous pharmaceutical manufacturing and traceability [CLM-RE00006], extending a method whose foundations date to 1953. A 2021 critical review synthesises RTD determination and use in pharmaceutical solid-dose manufacture, and a 2021 Chemical Engineering Science paper revisits RTD theory, tracer technology and age/mixing distribution functions [CLM-RE00069]. A 2023 open-access study combines literature survey, RTD function definitions, central moments and a worked photochemical-reactor diagnosis [CLM-RE00067] [CLM-RE00068]. The three time strata are: **foundations** (Danckwerts 1953; ideal-reactor theory), **recent research** (RTD in continuous pharma 2016; reviews and case study 2021-2023), **latest advances** — `NO_CITABLE_DATA_FOUND` for verified 2024-2026 reactor-diagnostic developments in this batch.
+Recent work applies RTD concepts to continuous pharmaceutical manufacturing and traceability [CLM-RE00006], extending a method whose foundations date to 1953. A 2021 critical review synthesises RTD determination and use in pharmaceutical solid-dose manufacture, and a 2021 Chemical Engineering Science paper revisits RTD theory, tracer technology and age/mixing distribution functions [CLM-RE00069]. A 2023 open-access study combines literature survey, RTD function definitions, central moments and a worked photochemical-reactor diagnosis [CLM-RE00067] [CLM-RE00068]. The three time strata are: **foundations** (Danckwerts 1953; ideal-reactor theory), **recent research** (RTD in continuous pharma 2016; reviews and case study 2021-2023), **latest advances** — `NO_CITABLE_DATA_FOUND` for verified 2024-2026 reactor-diagnostic developments in the sources consulted for this collection.
 
 Plausible future directions, explicitly **speculation**: coupling RTD measurements with spatially resolved imaging to make mixing-defect diagnosis unique; embedding RTD constraints in online model-predictive reactor control (`FLD-PS-03`). Neither is presented as established.
 

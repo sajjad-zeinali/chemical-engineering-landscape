@@ -76,7 +76,7 @@ Crystallization and precipitation are solid–liquid bioseparation operations th
 | `SUB-BI-03-03` | membrane bioseparations | covered | How are concentration, buffer exchange and viral clearance integrated? |
 | `SUB-BI-03-04` | formulation | covered | How is a stable drug substance produced at the required concentration? |
 
-Research topics (full records in `Data/taxonomy/topics_BI.json`): `TOP-BI-09` primary recovery and clarification, `TOP-BI-10` affinity capture and chromatographic polishing, `TOP-BI-11` viral clearance and sterile filtration, `TOP-BI-12` alternative and continuous bioseparation media, `TOP-BI-13` formulation and final drug-substance preparation.
+Research topics (full records in `this collection`): `TOP-BI-09` primary recovery and clarification, `TOP-BI-10` affinity capture and chromatographic polishing, `TOP-BI-11` viral clearance and sterile filtration, `TOP-BI-12` alternative and continuous bioseparation media, `TOP-BI-13` formulation and final drug-substance preparation.
 
 Representative questions: `QST-BI-14` minimising host-cell protein and DNA load during clarification without sacrificing recovery [CLM-BI00047]; `QST-BI-15` choosing a polishing sequence with fewest steps and lowest product loss [CLM-BI00049][CLM-BI00055]; `QST-BI-16` how ligand density and mass-transfer kinetics set binding capacity at process flow rates [CLM-BI00058]; `QST-BI-18` whether ordered 3D-printed phases can deliver resin-like capacity with membrane-like productivity [CLM-BI00056]; `QST-BI-19` applying lifecycle validation to integrated continuous downstream processes [CLM-BI00053].
 
@@ -93,7 +93,7 @@ Representative questions: `QST-BI-14` minimising host-cell protein and DNA load 
 | `MTH-006` | RSM/DoE | optimisation of load, wash and elution conditions | Empirical; valid only inside the design space |
 | `MTH-007` | ANOVA | significance of operating factors | Requires replicated data |
 | `MTH-039` | asymmetrical-flow field-flow fractionation | liposome/protein separation and sizing | Recognised for specific analytes only (ASTM E3409-24 context, `FLD-BI-05`) |
-| `MTH-040` | process-scale yield and log-reduction accounting | step recovery and viral/HCP clearance | No numerical values verified in this batch [CLM-BI00062] |
+| `MTH-040` | process-scale yield and log-reduction accounting | step recovery and viral/HCP clearance | No numerical values verified in the sources consulted for this collection [CLM-BI00062] |
 
 The platform-process descriptions support the step-level reasoning [CLM-BI00045][CLM-BI00046][CLM-BI00055]. MTH-039/MTH-040 are canonical vocabulary IDs; MTH-040 now has verified numerical step-recovery and log-reduction examples [CLM-BI00167][CLM-BI00170]. The membrane-adsorber and 3D-printed-phase interpretation is no longer preprint-only: a peer-reviewed 2024 journal version was verified [CLM-BI00166], though the original records [CLM-BI00056][CLM-BI00058] retain their historical caveat. FDA guidance supplies the CMC and validation framing [CLM-BI00054][CLM-BI00053][CLM-BI00061].
 
@@ -161,7 +161,7 @@ Future directions, explicitly **interpretation/speculation**: continuous counter
 
 **Reading order:** B.1 → B.2 → B.3 → E; then C (topics/questions) → G (open problems). Advanced: process-scale chapters → validation guidance → quantitative case studies → preprint with caveat.
 
-All entries have verified metadata in `Data/registry/sources_BI.json` (SRC-BI0003, SRC-BI0004, SRC-BI0029, SRC-BI0030, SRC-BI0045–SRC-BI0047, SRC-BI0057–SRC-BI0060).
+All entries have verified metadata in `the collection's source records` (SRC-BI0003, SRC-BI0004, SRC-BI0029, SRC-BI0030, SRC-BI0045–SRC-BI0047, SRC-BI0057–SRC-BI0060).
 
 ## Cross-references and evidence
 

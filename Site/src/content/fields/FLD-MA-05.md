@@ -96,7 +96,7 @@ M(II)/M(III) salts --coprecipitation/hydrothermal--> LDH --anion exchange/exfoli
 
 **Laboratory:** exfoliated-graphene field-effect devices [CLM-MA00054], ordered double MXenes [CLM-MA00058], delamination studies [CLM-MA00059], LDH anion-exchange/cation-composition screening and nanosheet applications in catalysts, nanocomposites and flame retardants [CLM-MA00107][CLM-MA00108][CLM-MA00109].
 
-NO_CITABLE_DATA_FOUND for LDH production tonnages, prices or named commercial products, and none for the wider 2D-material set in this batch. Barrier **documented**: toxic byproducts and residual ions in oxidative routes [CLM-MA00055] (evidence via cited reviews); HF handling in MXene synthesis [CLM-MA00056] (context).
+NO_CITABLE_DATA_FOUND for LDH production tonnages, prices or named commercial products, and none for the wider 2D-material set in the sources consulted for this collection. Barrier **documented**: toxic byproducts and residual ions in oxidative routes [CLM-MA00055] (evidence via cited reviews); HF handling in MXene synthesis [CLM-MA00056] (context).
 
 ## G. Current research and open problems
 

@@ -471,7 +471,7 @@
     "id": "TOP-BI-33",
     "field_id": "FLD-BI-07",
     "name": "Nutraceuticals and functional foods",
-    "description": "Objects of study: bioactive compound retention, functional-food formulation and stability. Evidence in this batch is insufficient for dedicated claims.",
+    "description": "Objects of study: bioactive compound retention, functional-food formulation and stability. Evidence in the sources consulted for this collection is insufficient for dedicated claims.",
     "question_ids": [
       "QST-BI-53"
     ],

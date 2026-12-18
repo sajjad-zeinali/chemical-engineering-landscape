@@ -73,7 +73,7 @@ In vitro release testing of nanosized complex products is challenged by the need
 | `SUB-BI-05-04` | controlled release | covered | Which release mechanism governs a given formulation? |
 | `SUB-BI-05-05` | process validation | covered | How are critical process parameters justified across the lifecycle? |
 
-Research topics (full records in `Data/taxonomy/topics_BI.json`): `TOP-BI-19` liposome formulation and manufacturing, `TOP-BI-20` polymeric micelles, `TOP-BI-21` controlled-release systems, `TOP-BI-22` pharmaceutical process validation and CMC, `TOP-BI-23` lipid nanoparticles for genetic drugs.
+Research topics (full records in `this collection`): `TOP-BI-19` liposome formulation and manufacturing, `TOP-BI-20` polymeric micelles, `TOP-BI-21` controlled-release systems, `TOP-BI-22` pharmaceutical process validation and CMC, `TOP-BI-23` lipid nanoparticles for genetic drugs.
 
 Representative questions: `QST-BI-29` which manufacturing variables control size and encapsulation when batch size changes [CLM-BI00099][CLM-BI00111]; `QST-BI-30` validating sterilising filtration without damaging the bilayer or clogging [CLM-BI00100]; `QST-BI-31` micelle stability after intravenous dilution [CLM-BI00094]; `QST-BI-33` dominant release mechanism in a given matrix [CLM-BI00110]; `QST-BI-34` predicting in vivo performance from in vitro release tests [CLM-BI00109]; `QST-BI-35` identifying critical process parameters across lifecycle stages [CLM-BI00103]; `QST-BI-37` which liposome-design principles transfer to lipid nanoparticles [CLM-BI00105].
 
@@ -155,7 +155,7 @@ Latest verifiable advance: FDA recognition of ASTM E3409-24, a multidetector asy
 
 **Reading order:** B.1 → B.2 (with the Higuchi assumption noted) → B.3 → E; then C → G. Advanced: liposome guidance → NanoDay slides → analytical-standard sheet.
 
-All entries have verified metadata in `Data/registry/sources_BI.json` (SRC-BI0025–SRC-BI0032, SRC-BI0048, SRC-BI0049, SRC-BI0063–SRC-BI0065).
+All entries have verified metadata in `the collection's source records` (SRC-BI0025–SRC-BI0032, SRC-BI0048, SRC-BI0049, SRC-BI0063–SRC-BI0065).
 
 ## Cross-references and evidence
 

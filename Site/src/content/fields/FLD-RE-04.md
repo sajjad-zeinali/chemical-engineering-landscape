@@ -47,7 +47,7 @@ A historical nuance matters: reanalysis of the original data showed Michaelis an
 | `SUB-RE-04-03` biocatalytic reactors | Column/flow configurations and cascade integration | [CLM-RE00033] [CLM-RE00037] |
 | `SUB-RE-04-04` cofactor systems | Regeneration, immobilization and retention | [CLM-RE00035] [CLM-RE00036] |
 
-Topics/questions in `Data/taxonomy/topics_RE.json`: `TOP-RE-08` (`QST-RE-14`, `QST-RE-15`), `TOP-RE-09` (`QST-RE-16`).
+Topics/questions in `this collection`: `TOP-RE-08` (`QST-RE-14`, `QST-RE-15`), `TOP-RE-09` (`QST-RE-16`).
 
 **Open question:** how to design immobilization so that *recovered* activity improves (`QST-RE-14`). **Established limitation:** poor experimental design in immobilization studies yields suboptimal biocatalysts [CLM-RE00038] — this is a known methodological limitation, not an open scientific question.
 

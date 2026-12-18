@@ -111,7 +111,7 @@ Solution -> [dissolve / clarify] -> [crystallizer: supersaturation + seeds + mix
 Mother liquor -> displaced by wash; recycle or purge (yield/purity trade-off; wash-solvent compatibility rule cited)
 ```
 
-The washing and mother-liquor blocks are located in the flowsheet by the cited wash-solvent criteria — impurity solubility, low product solubility, miscibility, matched viscosity, thermal stability and volatility [CLM-SE00093] — but a universal quantitative wash ratio or recycle/purge specification is still `NO_CITABLE_DATA_FOUND` in this batch.
+The washing and mother-liquor blocks are located in the flowsheet by the cited wash-solvent criteria — impurity solubility, low product solubility, miscibility, matched viscosity, thermal stability and volatility [CLM-SE00093] — but a universal quantitative wash ratio or recycle/purge specification is still `NO_CITABLE_DATA_FOUND` in the sources consulted for this collection.
 
 ## F. Industrial applications
 

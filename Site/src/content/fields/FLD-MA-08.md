@@ -143,7 +143,7 @@ ink: functional ink -> substrate -> transistor/sensor/display           CLM-MA00
 **Foundational/concept article:** Tibbits (2014), *4D Printing: Multi-Material Shape Change* [SRC-MA0040].
 **High-quality reviews:** Murphy & Atala (2014) bioprinting [SRC-MA0041]; Li et al. (2016) bioprinting advances [SRC-MA0042]; Bonnassieux et al. (2021) printed-electronics roadmap [SRC-MA0043]; Wiklund et al. (2021) printing technologies [SRC-MA0044]; Kwon et al. (2020) digital printing of electronic materials [SRC-MA0052].
 **Introductory path:** AM definition (CLM-MA00089) → process families (CLM-MA00090) → energy density (CLM-MA00092) → maturity split (CLM-MA00102).
-**Advanced path:** 4D kinematics (CLM-MA00093/94) → TFT mobility/stability (CLM-MA00095/96) → bioink/nozzle stress (CLM-MA00097/98) → qualification (CLM-MA00102). All records are in `Data/registry/sources_MA.json`.
+**Advanced path:** 4D kinematics (CLM-MA00093/94) → TFT mobility/stability (CLM-MA00095/96) → bioink/nozzle stress (CLM-MA00097/98) → qualification (CLM-MA00102). All records are in `the collection's source records`.
 
 ## Cross-references and evidence
 

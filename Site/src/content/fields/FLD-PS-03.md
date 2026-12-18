@@ -128,7 +128,7 @@ Recent work extends MPC toward robustness via tubes, distributed architectures a
 
 ## I. Learning and literature pathway
 
-**Introductory:** Seborg, Edgar, Mellichamp and Doyle (2016), *Process Dynamics and Control* [CLM-PS00034]. **Foundational control:** Åström and Hägglund (1995), *PID Controllers* [CLM-PS00025]. **MPC surveys:** García, Prett and Morari (1989) [CLM-PS00027] and Morari and Lee (1999) [CLM-PS00029]. **Advanced MPC:** Rawlings and Mayne (2009) [CLM-PS00030]. **Estimation:** Kalman (1960) original paper [CLM-PS00031]. **Benchmark and structure:** Downs and Vogel (1993) [CLM-PS00033]. **Distributed:** Tang and Daoutidis (2018) [CLM-PS00037]. **Recent review (adaptive/fuzzy and PID):** Mohindru (2024) [CLM-PS00100]. All bibliographic records are in `Data/registry/sources_PS.json`.
+**Introductory:** Seborg, Edgar, Mellichamp and Doyle (2016), *Process Dynamics and Control* [CLM-PS00034]. **Foundational control:** Åström and Hägglund (1995), *PID Controllers* [CLM-PS00025]. **MPC surveys:** García, Prett and Morari (1989) [CLM-PS00027] and Morari and Lee (1999) [CLM-PS00029]. **Advanced MPC:** Rawlings and Mayne (2009) [CLM-PS00030]. **Estimation:** Kalman (1960) original paper [CLM-PS00031]. **Benchmark and structure:** Downs and Vogel (1993) [CLM-PS00033]. **Distributed:** Tang and Daoutidis (2018) [CLM-PS00037]. **Recent review (adaptive/fuzzy and PID):** Mohindru (2024) [CLM-PS00100]. All bibliographic records are in `the collection's source records`.
 
 ## Cross-references and evidence
 

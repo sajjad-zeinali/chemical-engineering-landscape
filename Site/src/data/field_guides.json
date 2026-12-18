@@ -89,17 +89,17 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": ""
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       }
     ],
     "doc_methods": [
@@ -144,25 +144,25 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": false
       }
     ],
@@ -271,22 +271,22 @@
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": ""
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
       },
       {
         "id": "TEC-007",
         "name": "electrolyser",
-        "detail": ""
+        "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…"
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": ""
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       }
     ],
     "doc_methods": [
@@ -319,25 +319,25 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       },
       {
         "id": "TEC-007",
         "name": "electrolyser",
-        "detail": "",
+        "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…",
         "registered": true
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": true
       }
     ],
@@ -444,22 +444,22 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": ""
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-007",
         "name": "electrolyser",
-        "detail": ""
+        "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…"
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": ""
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
       }
     ],
     "doc_methods": [
@@ -492,25 +492,25 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": true
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       },
       {
         "id": "TEC-007",
         "name": "electrolyser",
-        "detail": "",
+        "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…",
         "registered": true
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": "",
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
         "registered": true
       }
     ],
@@ -618,22 +618,22 @@
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": ""
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…"
       },
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": ""
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
       }
     ],
     "doc_methods": [
@@ -678,25 +678,25 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       },
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": "",
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…",
         "registered": true
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": "",
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
         "registered": true
       }
     ],
@@ -780,22 +780,22 @@
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": ""
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…"
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": ""
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       },
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": ""
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       }
     ],
     "doc_methods": [
@@ -810,25 +810,25 @@
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": "",
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": true
       },
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": "",
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
         "registered": true
       }
     ],
@@ -931,17 +931,17 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": ""
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
       },
       {
         "id": "TEC-005",
         "name": "agitated extractor",
-        "detail": ""
+        "detail": "Agitated extractor: a liquid-liquid extraction contactor with mechanical agitation (mixer-settler units, stirred/pulsed columns, rotating-disc contactors) that…"
       }
     ],
     "doc_methods": [
@@ -968,19 +968,19 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       },
       {
         "id": "TEC-005",
         "name": "agitated extractor",
-        "detail": "",
+        "detail": "Agitated extractor: a liquid-liquid extraction contactor with mechanical agitation (mixer-settler units, stirred/pulsed columns, rotating-disc contactors) that…",
         "registered": true
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": "",
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
         "registered": true
       }
     ],
@@ -1079,12 +1079,12 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       },
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": ""
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…"
       }
     ],
     "doc_methods": [
@@ -1129,13 +1129,13 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       },
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": "",
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…",
         "registered": true
       }
     ],
@@ -1230,7 +1230,7 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       }
     ],
     "doc_methods": [
@@ -1263,7 +1263,7 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       }
     ],
@@ -1370,12 +1370,12 @@
       {
         "id": "TEC-010",
         "name": "photocatalytic reactor",
-        "detail": ""
+        "detail": "Photocatalytic reactor: a reactor in which a semiconductor photocatalyst absorbs photons to drive redox chemistry (e.g. water splitting, pollutant oxidation), e…"
       },
       {
         "id": "TEC-007",
         "name": "electrolyser",
-        "detail": ""
+        "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…"
       }
     ],
     "doc_methods": [
@@ -1426,13 +1426,13 @@
       {
         "id": "TEC-007",
         "name": "electrolyser",
-        "detail": "",
+        "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…",
         "registered": true
       },
       {
         "id": "TEC-010",
         "name": "photocatalytic reactor",
-        "detail": "",
+        "detail": "Photocatalytic reactor: a reactor in which a semiconductor photocatalyst absorbs photons to drive redox chemistry (e.g. water splitting, pollutant oxidation), e…",
         "registered": true
       }
     ],
@@ -1543,12 +1543,12 @@
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": ""
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…"
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": ""
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
       }
     ],
     "doc_methods": [
@@ -1593,13 +1593,13 @@
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": "",
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…",
         "registered": true
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": true
       }
     ],
@@ -1688,7 +1688,7 @@
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": ""
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…"
       }
     ],
     "doc_methods": [
@@ -1715,13 +1715,13 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": false
       },
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": "",
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…",
         "registered": true
       }
     ],
@@ -1835,7 +1835,7 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": false
       }
     ],
@@ -1949,7 +1949,7 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       }
     ],
     "doc_methods": [
@@ -2024,7 +2024,7 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       }
     ],
@@ -2123,12 +2123,12 @@
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       }
     ],
     "doc_methods": [
@@ -2161,19 +2161,19 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": false
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       }
     ],
@@ -2278,12 +2278,12 @@
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       }
     ],
     "doc_methods": [
@@ -2322,13 +2322,13 @@
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       }
     ],
@@ -2439,7 +2439,7 @@
       {
         "id": "TEC-005",
         "name": "agitated extractor",
-        "detail": ""
+        "detail": "Agitated extractor: a liquid-liquid extraction contactor with mechanical agitation (mixer-settler units, stirred/pulsed columns, rotating-disc contactors) that…"
       }
     ],
     "doc_methods": [
@@ -2478,7 +2478,7 @@
       {
         "id": "TEC-005",
         "name": "agitated extractor",
-        "detail": "",
+        "detail": "Agitated extractor: a liquid-liquid extraction contactor with mechanical agitation (mixer-settler units, stirred/pulsed columns, rotating-disc contactors) that…",
         "registered": true
       }
     ],
@@ -2594,7 +2594,7 @@
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": ""
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
       }
     ],
     "doc_methods": [
@@ -2639,7 +2639,7 @@
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": "",
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
         "registered": true
       }
     ],
@@ -2756,7 +2756,7 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": ""
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
       }
     ],
     "doc_methods": [
@@ -2801,7 +2801,7 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": true
       }
     ],
@@ -3051,12 +3051,12 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       }
     ],
     "doc_methods": [
@@ -3101,13 +3101,13 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       }
     ],
@@ -3330,12 +3330,12 @@
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": ""
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
       }
     ],
     "doc_methods": [
@@ -3362,13 +3362,13 @@
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": "",
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
         "registered": true
       }
     ],
@@ -3466,22 +3466,22 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": ""
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       }
     ],
     "doc_methods": [
@@ -3514,25 +3514,25 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": true
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       }
     ],
@@ -3633,7 +3633,7 @@
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": ""
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…"
       }
     ],
     "doc_methods": [
@@ -3654,7 +3654,7 @@
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": true
       }
     ],
@@ -3739,21 +3739,21 @@
       {
         "id": "MTH-053",
         "name": "model predictive control",
-        "detail": "Online computation and model fidelity [CLM-PS00029]"
+        "detail": "Online computation and model fidelity"
       }
     ],
     "technologies": [
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": ""
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…"
       }
     ],
     "doc_methods": [
       {
         "id": "MTH-053",
         "name": "model predictive control",
-        "detail": "Online computation and model fidelity [CLM-PS00029]",
+        "detail": "Online computation and model fidelity",
         "registered": true
       }
     ],
@@ -4048,22 +4048,22 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       },
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": ""
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…"
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       }
     ],
     "doc_methods": [
@@ -4084,31 +4084,31 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       },
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": "",
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…",
         "registered": true
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       },
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": "",
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
         "registered": false
       }
     ],
@@ -4231,7 +4231,7 @@
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": ""
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…"
       }
     ],
     "doc_methods": [
@@ -4282,7 +4282,7 @@
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": true
       }
     ],
@@ -4425,13 +4425,13 @@
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": "",
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…",
         "registered": false
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": false
       }
     ],
@@ -4560,7 +4560,7 @@
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": ""
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…"
       }
     ],
     "doc_methods": [
@@ -4605,7 +4605,7 @@
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": "",
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
         "registered": true
       }
     ],
@@ -4717,7 +4717,7 @@
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": ""
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       }
     ],
     "doc_methods": [
@@ -4744,13 +4744,13 @@
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": true
       },
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": "",
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
         "registered": false
       }
     ],
@@ -4865,7 +4865,7 @@
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": ""
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
       }
     ],
     "doc_methods": [
@@ -4910,7 +4910,7 @@
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": "",
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
         "registered": true
       }
     ],
@@ -5033,13 +5033,13 @@
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": "",
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
         "registered": false
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": false
       }
     ],
@@ -5205,13 +5205,13 @@
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": false
       },
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": "",
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
         "registered": false
       }
     ],
@@ -5474,7 +5474,7 @@
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": ""
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…"
       }
     ],
     "doc_methods": [
@@ -5495,7 +5495,7 @@
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": "",
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
         "registered": true
       }
     ],
@@ -5613,17 +5613,17 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": ""
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       }
     ],
     "doc_methods": [
@@ -5674,19 +5674,19 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": true
       }
     ],
@@ -5804,17 +5804,17 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": ""
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       }
     ],
     "doc_methods": [
@@ -5865,19 +5865,19 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": true
       }
     ],
@@ -5995,12 +5995,12 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": ""
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       }
     ],
     "doc_methods": [
@@ -6045,13 +6045,13 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": true
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       }
     ],
@@ -6177,12 +6177,12 @@
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": ""
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…"
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": ""
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       }
     ],
     "doc_methods": [
@@ -6233,13 +6233,13 @@
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": "",
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…",
         "registered": true
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": true
       }
     ],
@@ -6358,17 +6358,17 @@
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": ""
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…"
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": ""
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": ""
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       }
     ],
     "doc_methods": [
@@ -6425,19 +6425,19 @@
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": "",
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…",
         "registered": true
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": true
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": true
       }
     ],
@@ -6570,12 +6570,12 @@
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": ""
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       },
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": ""
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…"
       }
     ],
     "doc_methods": [
@@ -6632,19 +6632,19 @@
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": true
       },
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": "",
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
         "registered": true
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": false
       }
     ],
@@ -6721,7 +6721,7 @@
       {
         "id": "TOP-BI-33",
         "name": "Nutraceuticals and functional foods",
-        "description": "Objects of study: bioactive compound retention, functional-food formulation and stability. Evidence in this batch is insufficient for dedicated claims."
+        "description": "Objects of study: bioactive compound retention, functional-food formulation and stability. Evidence in the sources consulted for this collection is insufficient for dedicated claims."
       }
     ],
     "topic_count": 6,
@@ -6779,17 +6779,17 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": ""
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       }
     ],
     "doc_methods": [
@@ -6840,19 +6840,19 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       }
     ],
@@ -6964,22 +6964,22 @@
       {
         "id": "TEC-007",
         "name": "electrolyser",
-        "detail": ""
+        "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…"
       },
       {
         "id": "TEC-008",
         "name": "fuel cell",
-        "detail": ""
+        "detail": "Fuel cell: an electrochemical device that converts the chemical energy of a fuel (typically hydrogen) and an oxidant directly into electrical work and heat, run…"
       },
       {
         "id": "TEC-009",
         "name": "redox-flow battery",
-        "detail": ""
+        "detail": "Redox-flow battery (RFB): a rechargeable electrochemical storage system in which energy is stored in liquid electrolytes (catholyte/anolyte) held in external ta…"
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": ""
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
       }
     ],
     "doc_methods": [
@@ -7054,25 +7054,25 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": true
       },
       {
         "id": "TEC-007",
         "name": "electrolyser",
-        "detail": "",
+        "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…",
         "registered": true
       },
       {
         "id": "TEC-008",
         "name": "fuel cell",
-        "detail": "",
+        "detail": "Fuel cell: an electrochemical device that converts the chemical energy of a fuel (typically hydrogen) and an oxidant directly into electrical work and heat, run…",
         "registered": true
       },
       {
         "id": "TEC-009",
         "name": "redox-flow battery",
-        "detail": "",
+        "detail": "Redox-flow battery (RFB): a rechargeable electrochemical storage system in which energy is stored in liquid electrolytes (catholyte/anolyte) held in external ta…",
         "registered": true
       }
     ],
@@ -7189,17 +7189,17 @@
       {
         "id": "TEC-007",
         "name": "electrolyser",
-        "detail": ""
+        "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…"
       },
       {
         "id": "TEC-008",
         "name": "fuel cell",
-        "detail": ""
+        "detail": "Fuel cell: an electrochemical device that converts the chemical energy of a fuel (typically hydrogen) and an oxidant directly into electrical work and heat, run…"
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": ""
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
       }
     ],
     "doc_methods": [
@@ -7250,19 +7250,19 @@
       {
         "id": "TEC-007",
         "name": "electrolyser",
-        "detail": "",
+        "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…",
         "registered": true
       },
       {
         "id": "TEC-008",
         "name": "fuel cell",
-        "detail": "",
+        "detail": "Fuel cell: an electrochemical device that converts the chemical energy of a fuel (typically hydrogen) and an oxidant directly into electrical work and heat, run…",
         "registered": true
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": "",
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
         "registered": true
       }
     ],
@@ -7378,7 +7378,7 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       }
     ],
     "doc_methods": [
@@ -7441,7 +7441,7 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       }
     ],
@@ -7543,7 +7543,7 @@
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       }
     ],
     "doc_methods": [
@@ -7594,7 +7594,7 @@
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       }
     ],
@@ -7709,17 +7709,17 @@
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": ""
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
       },
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": ""
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
       }
     ],
     "doc_methods": [
@@ -7782,19 +7782,19 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": true
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": "",
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
         "registered": true
       }
     ],
@@ -7911,12 +7911,12 @@
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": ""
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
       }
     ],
     "doc_methods": [
@@ -8071,7 +8071,7 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": ""
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
       }
     ],
     "doc_methods": [
@@ -8128,7 +8128,7 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": true
       }
     ],
@@ -8550,7 +8550,7 @@
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": ""
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…"
       }
     ],
     "doc_methods": [
@@ -8613,13 +8613,13 @@
       {
         "id": "TEC-003",
         "name": "membrane module",
-        "detail": "",
+        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
         "registered": false
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": true
       }
     ],
@@ -8727,22 +8727,22 @@
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-005",
         "name": "agitated extractor",
-        "detail": ""
+        "detail": "Agitated extractor: a liquid-liquid extraction contactor with mechanical agitation (mixer-settler units, stirred/pulsed columns, rotating-disc contactors) that…"
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": ""
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       }
     ],
     "doc_methods": [
@@ -8799,25 +8799,25 @@
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       },
       {
         "id": "TEC-005",
         "name": "agitated extractor",
-        "detail": "",
+        "detail": "Agitated extractor: a liquid-liquid extraction contactor with mechanical agitation (mixer-settler units, stirred/pulsed columns, rotating-disc contactors) that…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": true
       }
     ],
@@ -8932,7 +8932,7 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       }
     ],
     "doc_methods": [
@@ -8965,7 +8965,7 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       }
     ],
@@ -9076,7 +9076,7 @@
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": ""
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…"
       }
     ],
     "doc_methods": [
@@ -9121,13 +9121,13 @@
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": false
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": true
       }
     ],
@@ -9238,17 +9238,17 @@
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": ""
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…"
       }
     ],
     "doc_methods": [
@@ -9299,19 +9299,19 @@
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": true
       }
     ],
@@ -9435,17 +9435,17 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": ""
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": ""
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       }
     ],
     "doc_methods": [
@@ -9496,19 +9496,19 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": true
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       },
       {
         "id": "TEC-006",
         "name": "heat exchanger",
-        "detail": "",
+        "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…",
         "registered": true
       }
     ],
@@ -9623,17 +9623,17 @@
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": ""
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": ""
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…"
       }
     ],
     "doc_methods": [
@@ -9690,19 +9690,19 @@
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": "",
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
         "registered": true
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": true
       }
     ],
@@ -9834,17 +9834,17 @@
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": ""
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
         "id": "TEC-005",
         "name": "agitated extractor",
-        "detail": ""
+        "detail": "Agitated extractor: a liquid-liquid extraction contactor with mechanical agitation (mixer-settler units, stirred/pulsed columns, rotating-disc contactors) that…"
       },
       {
         "id": "TEC-007",
         "name": "electrolyser",
-        "detail": ""
+        "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…"
       }
     ],
     "doc_methods": [
@@ -9913,25 +9913,25 @@
       {
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
-        "detail": "",
+        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
         "registered": false
       },
       {
         "id": "TEC-004",
         "name": "packed column",
-        "detail": "",
+        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
         "registered": true
       },
       {
         "id": "TEC-005",
         "name": "agitated extractor",
-        "detail": "",
+        "detail": "Agitated extractor: a liquid-liquid extraction contactor with mechanical agitation (mixer-settler units, stirred/pulsed columns, rotating-disc contactors) that…",
         "registered": true
       },
       {
         "id": "TEC-007",
         "name": "electrolyser",
-        "detail": "",
+        "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…",
         "registered": true
       }
     ],
@@ -10050,17 +10050,17 @@
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": ""
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…"
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": ""
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": ""
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…"
       }
     ],
     "doc_methods": [
@@ -10135,19 +10135,19 @@
       {
         "id": "TEC-002",
         "name": "microreactor",
-        "detail": "",
+        "detail": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass tran…",
         "registered": true
       },
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": true
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": true
       }
     ],
@@ -10244,12 +10244,12 @@
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": ""
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": ""
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
       }
     ],
     "doc_methods": [
@@ -10264,13 +10264,13 @@
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": true
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
-        "detail": "",
+        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
         "registered": true
       }
     ],
@@ -10360,7 +10360,7 @@
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": ""
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       }
     ],
     "doc_methods": [
@@ -10387,7 +10387,7 @@
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": true
       }
     ],
@@ -10517,19 +10517,19 @@
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": false
       },
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": "",
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
         "registered": false
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": false
       }
     ],
@@ -10698,13 +10698,13 @@
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": "",
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
         "registered": false
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": false
       }
     ],
@@ -10813,17 +10813,17 @@
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": ""
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       },
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": ""
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…"
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": ""
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…"
       }
     ],
     "doc_methods": [
@@ -10856,19 +10856,19 @@
       {
         "id": "TEC-011",
         "name": "microfluidic chip",
-        "detail": "",
+        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
         "registered": true
       },
       {
         "id": "TEC-012",
         "name": "3D printer",
-        "detail": "",
+        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
         "registered": true
       },
       {
         "id": "TEC-014",
         "name": "digital-twin platform",
-        "detail": "",
+        "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…",
         "registered": true
       }
     ],

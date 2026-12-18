@@ -27,7 +27,9 @@ const topicRows = fieldIds.slice(0, 4).flatMap((id: string) => (topics as any[])
 const related = fieldRows.slice(0, 3).map((r: any) => ({ label: `${r.field.id} — ${r.field.name}`, href: `fields/${r.field.id}/`, note: r.domain?.name || '' }));
 const eduEntry = ((eduPkg as any).entries || []).find((e: any) => e.id === item.id && e.kind === 'technology');
 const techDefinition = String(item.definition || item.description || '').replace(/\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]/g, '').trim();
-const techsWithDefinition = (vocab.technologies as any[]).filter((m: any) => String(m.definition || m.description || '').trim()).length;
+const techsWithDefinition = (vocab.technologies as any[]).filter((m: any) => String(m.definition || m.description || '').trim().split(/\s+/).filter(Boolean).length >= 10).length;
+const cleanEduText = (t: any) => String(t || '').replace(/\[(?:CLM|SRC|QST)-[^\]]+\]/g, '').trim();
+const vocabEdu = !eduEntry && item.educational ? item.educational : null;
 const registeredFieldIdSet = new Set(fieldIds as string[]);
 const docOnlyFieldRows = Object.entries(fieldGuides as any)
   .filter(([, g]: [string, any]) => (g.doc_technologies || []).some((m: any) => m.id === item.id))
@@ -45,10 +47,22 @@ const docOnlyFieldRows = Object.entries(fieldGuides as any)
 
   {eduEntry && <EducationalPanel entry={eduEntry} />}
 
+  {vocabEdu && (
+    <section class="panel info" aria-labelledby="vocab-explanation-heading">
+      <h2 id="vocab-explanation-heading">Vocabulary explanation</h2>
+      <p class="small muted">From the Release {meta.release_id} vocabulary entry for this technology. This is educational synthesis traceable to the entry’s recorded sources; it is not part of Educational Layer 1.2. Technologies with a Layer 1.2 explanation show that panel instead — see <a href={base + 'methodology/#technologies'}>Methodology: methods &amp; technologies</a> for how the two are distinguished.</p>
+      {vocabEdu.operating_principle && <><h3>How it works</h3><p>{cleanEduText(vocabEdu.operating_principle)}</p></>}
+      {vocabEdu.engineering_purpose && <p><strong>Purpose in research use:</strong> {cleanEduText(vocabEdu.engineering_purpose)}</p>}
+      {vocabEdu.applications && <><h3>Where it appears</h3><p>{cleanEduText(vocabEdu.applications)}</p></>}
+      {vocabEdu.limitations && <><h3>Limitations</h3><p>{cleanEduText(vocabEdu.limitations)}</p></>}
+      {vocabEdu.prerequisites && <p class="small"><strong>Background that helps:</strong> {cleanEduText(vocabEdu.prerequisites)}</p>}
+    </section>
+  )}
+
   <section class="panel info">
     <h2>What this technology is in this collection</h2>
     <p>A technology is an engineered system or piece of equipment used in a process. It is distinct from a scientific method (a way of investigating) and from an industrial application (a process or product). This entry records the technology name and the fields whose documents register it.</p>
-    <p class="small muted"><strong>Completeness in {meta.release_id}:</strong> {techsWithDefinition} of {(vocab.technologies as any[]).length} technology entries in the release vocabulary carry a definition{techDefinition ? ', shown above as recorded' : ''}. {eduEntry ? 'An educational explanation from Educational Layer 1.2 is shown above on this page; it is attributed to that layer, not to the release vocabulary.' : ''} The fields below establish how the collection uses the term.</p>
+    <p class="small muted"><strong>Completeness in {meta.release_id}:</strong> {techsWithDefinition} of {(vocab.technologies as any[]).length} technology entries in the release vocabulary carry a definition of at least ten words{techDefinition ? ', shown above as recorded' : ''}. {eduEntry ? 'An educational explanation from Educational Layer 1.2 is shown above on this page; it is attributed to that layer, not to the release vocabulary.' : vocabEdu ? 'A vocabulary explanation from the release vocabulary is shown above on this page; it is labelled as such and is not part of Educational Layer 1.2.' : ''} The fields below establish how the collection uses the term.</p>
   </section>
 
   <h2>Fields that employ this technology</h2>

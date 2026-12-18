@@ -14,6 +14,7 @@ import questions from '../../data/questions.json';
 import relations from '../../data/relations.json';
 import claims from '../../data/claims.json';
 import sources from '../../data/sources.json';
+import pubs from '../../data/pubs.json';
 import audit from '../../data/audit_semantics.json';
 import fieldCitations from '../../data/field_citations.json';
 import meta from '../../data/meta.json';
@@ -56,6 +57,7 @@ const evidenceRows = fieldClaims.map((c: any) => ({
 }));
 const statusCounts: Record<string,number> = {};
 for (const r of evidenceRows) if (r.status) statusCounts[r.status] = (statusCounts[r.status] || 0) + 1;
+const pubsById = new Map((pubs as any[]).map((p: any) => [p.id, p]));
 const fieldLinks = (links as any[]).filter((l) => l.field_id === field.id);
 const people = fieldLinks.map((l) => ({ l, p: (faculty as any[]).find((f) => f.id === l.faculty_id) })).filter((x) => x.p);
 const fieldTopics = (topics as any[]).filter((t) => t.field_id === field.id);
@@ -162,7 +164,7 @@ const limitations = [
     <p><button type="button" class="button no-print" onclick="window.print()">Print / save field summary</button></p>
     <p>A concise orientation to this field, drawn only from records registered for it — read this first, then continue into the full document below. Open any linked topic, method, question or researcher to follow it further.</p>
     <div class="guide-grid">
-      <div><h3>Subfields covered</h3><p class="small">{guide.subfields?.length ? guide.subfields.join(' · ') : 'No subfields are listed in the release.'}</p></div>
+      <div><h3>Subfields covered</h3><p class="small">{(field.indicative_subfields || []).length ? (field.indicative_subfields || []).map((s: any, i: number) => <span>{i > 0 ? ' · ' : ''}<a href={base + 'subfields/' + s.id + '/'}>{s.name}</a></span>) : 'No subfields are listed in the release.'}</p></div>
       <div><h3>Research topics</h3>{guide.topics?.length
         ? <><ul class="tight small">{guide.topics.map((t: any) => <li><a href={base + 'topics/' + t.id + '/'}>{t.name}</a>{t.description ? ` — ${t.description.length > 160 ? t.description.slice(0, 160).trimEnd() + '…' : t.description}` : ''}</li>)}</ul>{(guide.topic_count || 0) > guide.topics.length && <p class="small muted">Showing {guide.topics.length} of {guide.topic_count} topics — see Section C below and the taxonomy browser for the rest.</p>}</>
         : <p class="small">No topics are registered for this field.</p>}</div>
@@ -264,15 +266,15 @@ const limitations = [
         {people.map(({l,p}: any) => {
           const evBits: string[] = [];
           if (l.rationale) evBits.push(l.rationale);
-          if ((l.evidence || []).length) evBits.push((l.evidence || []).slice(0,3).join(', '));
           if (l.evidence_strength) evBits.push('strength ' + l.evidence_strength);
+          const evPubs = (l.evidence || []).slice(0,3).map((e: string) => String(e).match(/^(?:PUB:)?(PUB-\d+)$/)?.[1]).filter(Boolean);
           return <tr>
           <td><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span></td>
           <td>{p.university}</td>
           <td><Badge kind={l.tier} text={l.tier} /></td>
           <td><StatusBadge group="confidence" code={l.confidence} /></td>
           <td>{l.attribution_status ? <StatusBadge group="attribution" code={l.attribution_status} /> : <span class="small muted">No separate qualification</span>}</td>
-          <td class="small muted">{evBits.join(' · ') || 'See researcher page for the recorded basis'}{l.audit_note ? <span class="small"> · {l.audit_note}</span> : null}</td>
+          <td class="small muted">{evBits.join(' · ') || 'See researcher page for the recorded basis'}{evPubs.length ? <span>{evBits.length ? ' · ' : ''}{evPubs.map((pid: string, i: number) => <span>{i > 0 ? ', ' : ''}<a href={base + 'publications/' + pid + '/'}>{pubsById.get(pid)?.title || pid}</a></span>)}</span> : null}{l.audit_note ? <span class="small"> · {l.audit_note}</span> : null}</td>
         </tr>; })}
       </tbody>
     </table>
@@ -281,5 +283,5 @@ const limitations = [
 
   <Related items={related} title={`Related records (${related.length} unique)`} />
   <CorrectionLink recordId={field.id} />
-  <p class="small muted">Authoritative source: <span class="mono">{meta.release_id}</span> · field document: <span class="mono">Data/Releases/{meta.release_id}/fields/{field.id}.md</span> · immutable baseline {meta.freeze_id}. {status === 'PARTIAL' ? 'PARTIAL label and itemised evidence gaps are preserved.' : ''}</p>
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · <a href={base + 'methodology/'}>Methodology &amp; evidence definitions ▸</a> {status === 'PARTIAL' ? '· PARTIAL label and itemised evidence gaps are preserved.' : ''}</p>
 </BaseLayout>

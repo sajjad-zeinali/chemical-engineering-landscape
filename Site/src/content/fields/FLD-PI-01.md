@@ -162,4 +162,4 @@ Over roughly 2011–2026 the field moved from manual toward automatic history ma
 | `MTH-001`, `MTH-004`, `MTH-005`, `MTH-010`, `MTH-017` | `uses_method` | See Section D |
 | `TEC-014` | `employs_technology` | Digital-twin/simulation workflow platforms |
 
-**Claim IDs used:** CLM-PI00001 – CLM-PI00018 (18 claims; all resolve in `Data/registry/claims_PI.jsonl` to sources SRC-PI0001 – SRC-PI0008).
+**Claim IDs used:** CLM-PI00001 – CLM-PI00018 (18 claims; all resolve in `the collection's source recordsl` to sources SRC-PI0001 – SRC-PI0008).

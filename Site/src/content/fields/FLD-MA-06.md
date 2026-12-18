@@ -142,7 +142,7 @@ trigger (T / pH / light / field / strain)
 **High-quality reviews:** Zhao et al. (2019) responsive polymers [SRC-MA0028]; Wei et al. (2017) stimuli-responsive polymers [SRC-MA0029]; Wang & Urban (2020) self-healing polymers [SRC-MA0031]; Wang (2013) TENGs as energy technology/sensors [SRC-EM0016].
 **Original/device research:** Fan et al. (2012) flexible triboelectric generator [SRC-MA0032]; Wang et al. (2012) arch-shaped TENG [SRC-MA0033]; Zi et al. (2015) performance standards [SRC-MA0035]; Fu & Hosta-Rigau (2018) multi-stimuli systems [SRC-MA0049].
 **Introductory path:** response definition (CLM-MA00065) → ionization/LCST (CLM-MA00066/00067) → hydrogel swelling (CLM-MA00068/00069).
-**Advanced path:** dynamic-bond trade-off (CLM-MA00070/00071) → TENG V–Q–x and metrics (CLM-MA00072/00073/00074) → translation barriers (CLM-MA00077). All records are in `Data/registry/sources_MA.json`.
+**Advanced path:** dynamic-bond trade-off (CLM-MA00070/00071) → TENG V–Q–x and metrics (CLM-MA00072/00073/00074) → translation barriers (CLM-MA00077). All records are in `the collection's source records`.
 
 ## Cross-references and evidence
 

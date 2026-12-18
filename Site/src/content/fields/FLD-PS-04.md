@@ -135,7 +135,7 @@ The last decade has seen three clear developments. First, new NLP paradigms for 
 
 ## I. Learning and literature pathway
 
-**Foundations:** Biegler (2010), *Nonlinear Programming* [CLM-PS00041]; Grossmann and Kravanja (1995, 1997) MINLP surveys [CLM-PS00040], [CLM-PS00054]. **Optimization perspectives:** Biegler (2017) [CLM-PS00044]; Grossmann and Harjunkoski (2019) [CLM-PS00055]. **Scheduling:** Harjunkoski et al. (2014) [CLM-PS00043]. **Multi-agent:** Siirola, Hauan and Westerberg (2003) original framework [CLM-PS00045]; Tang and Daoutidis (2018) distributed review [CLM-PS00046]; Rupprecht et al. (2025) LLM-MAS review [CLM-PS00047]. **RL:** Nian, Liu and Huang (2020) [CLM-PS00048]; Yoo et al. (2021) [CLM-PS00052]; Faria et al. (2022) [CLM-PS00051]. **Data-science context:** Mowbray et al. (2022) [CLM-PS00024], [CLM-PS00049]. All metadata is in `Data/registry/sources_PS.json`.
+**Foundations:** Biegler (2010), *Nonlinear Programming* [CLM-PS00041]; Grossmann and Kravanja (1995, 1997) MINLP surveys [CLM-PS00040], [CLM-PS00054]. **Optimization perspectives:** Biegler (2017) [CLM-PS00044]; Grossmann and Harjunkoski (2019) [CLM-PS00055]. **Scheduling:** Harjunkoski et al. (2014) [CLM-PS00043]. **Multi-agent:** Siirola, Hauan and Westerberg (2003) original framework [CLM-PS00045]; Tang and Daoutidis (2018) distributed review [CLM-PS00046]; Rupprecht et al. (2025) LLM-MAS review [CLM-PS00047]. **RL:** Nian, Liu and Huang (2020) [CLM-PS00048]; Yoo et al. (2021) [CLM-PS00052]; Faria et al. (2022) [CLM-PS00051]. **Data-science context:** Mowbray et al. (2022) [CLM-PS00024], [CLM-PS00049]. All metadata is in `the collection's source records`.
 
 ## Cross-references and evidence
 

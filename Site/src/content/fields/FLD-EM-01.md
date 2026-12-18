@@ -108,7 +108,7 @@ Methods are recorded with `MTH-` IDs from `Data/config/vocabularies.json` where 
 | RSM/DoE, ANOVA, PCA/PLS | `MTH-006/007/008/009` (analytical) | Experimental design and dimensionality reduction | Linear or low-order structure assumed |
 | Reactor experimentation | `MTH-030` (experimental) | Generating the data that train and test models | Cost and measurement noise bound dataset size |
 
-No new `MTH-` IDs are proposed in this batch; all methods used are already in the controlled vocabulary.
+No new `MTH-` IDs are proposed in the sources consulted for this collection; all methods used are already in the controlled vocabulary.
 
 ## E. Technologies and engineering systems
 
@@ -131,10 +131,10 @@ The source of each box is the set [CLM-EM00001][CLM-EM00003][CLM-EM00005]; the d
 
 Status must be separated explicitly; the consulted sources do **not** establish market scale or TRL.
 
-- **Commercial/documented industrial use:** A review reports that first fault-detection tools are commercially available for the process industry [CLM-EM00008]. This is a review-level statement, not independently corroborated by a vendor document in this batch; treat as `INDUSTRY_REPORTED_VIA_REVIEW`.
+- **Commercial/documented industrial use:** A review reports that first fault-detection tools are commercially available for the process industry [CLM-EM00008]. This is a review-level statement, not independently corroborated by a vendor document in the sources consulted for this collection; treat as `INDUSTRY_REPORTED_VIA_REVIEW`.
 - **Pilot/demonstration:** Supervised models are reported for air separation units, injection moulding and reverse osmosis of seawater [CLM-EM00001]. The review does not state deployment scale for each case, so scale is left unassigned rather than guessed.
 - **Laboratory:** PINNs and hybrid models are predominantly demonstrated on benchmark PDEs and process case studies in the cited papers [CLM-EM00003][CLM-EM00004]. Generative inverse design is a research method in the cited review [CLM-EM00006].
-- **Barriers documented in sources:** data heterogeneity, knowledge representation, safety and trust, and creativity are named as challenges [CLM-EM00002]. No source in this batch gives a cost figure or a quantified deployment barrier; therefore `NO_CITABLE_DATA_FOUND` for cost and market data.
+- **Barriers documented in sources:** data heterogeneity, knowledge representation, safety and trust, and creativity are named as challenges [CLM-EM00002]. No consulted source gives a cost figure or a quantified deployment barrier; therefore `NO_CITABLE_DATA_FOUND` for cost and market data.
 
 ## G. Current research and open problems
 

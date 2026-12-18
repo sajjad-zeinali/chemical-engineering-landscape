@@ -89,7 +89,7 @@ The retrieved review organises turbulent dispersed flow around three coupled mec
 
 ## C. Subfields and research topics
 
-Using the assigned `SUB-` IDs and the topics/questions registered in `Data/taxonomy/topics_TF.json`:
+Using the assigned `SUB-` IDs and the topics/questions registered in `this collection`:
 
 | Subfield ID | Name | Representative topics / questions |
 |---|---|---|

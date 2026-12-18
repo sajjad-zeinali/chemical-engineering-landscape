@@ -5,6 +5,10 @@ import VerificationLegend from '../../components/VerificationLegend.astro';
 import meta from '../../data/meta.json';
 import audit from '../../data/audit_semantics.json';
 import doiStatus from '../../data/doi_status.json';
+import claims from '../../data/claims.json';
+import fieldStatus from '../../data/field_status.json';
+const partialFieldCount = Object.values(fieldStatus as any).filter((v: any) => v === 'PARTIAL').length;
+const noSourceClaimCount = (claims as any[]).filter((c: any) => !(c.source_ids || []).length).length;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 ---
 <BaseLayout title="About & Limitations" crumbs={[{label:'About'}]} description="Scope, evidence authority policy and limitations of the Chemical Engineering Research Landscape.">
@@ -15,7 +19,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   <div class="panel info">
     <table><tbody>
       <tr><th scope="row">Authoritative release</th><td class="mono">{meta.release_id}</td></tr>
-      <tr><th scope="row">Data source</th><td class="mono">{meta.data_source}</td></tr>
+      <tr><th scope="row">Data source</th><td>Public release copy of {meta.release_id} in this repository</td></tr>
       <tr><th scope="row">Immutable baseline</th><td class="mono">{meta.freeze_id}</td></tr>
       <tr><th scope="row">Baseline recorded</th><td>{meta.frozen_at}</td></tr>
       <tr><th scope="row">Taxonomy</th><td>v{meta.taxonomy_version} — {meta.counts.domains} domains / {meta.counts.fields} fields / {meta.counts.indicative_subfields} indicative subfields</td></tr>
@@ -39,8 +43,8 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   <p>Every count refers to this collection and has a defined scope. The {meta.counts.sources} sources are not a representative sample of the world's chemical engineering literature. The {meta.counts.publications} publications come from three universities and are not a global publication census. Trend signals are qualitative summaries; no growth rates or popularity scores are calculated.</p>
 
   <Limitations items={[
-    'Four fields are PARTIAL; their evidence gaps remain visible on the field pages.',
-    'Sixteen claims have no source by design: they record missing evidence, assumptions or unresolved uncertainty.',
+    `${partialFieldCount} fields are PARTIAL; their evidence gaps remain visible on the field pages.`,
+    `${noSourceClaimCount} claims have no source by design: they record missing evidence, assumptions or unresolved uncertainty.`,
     'OCCASIONAL and INFERRED researcher mappings are weak evidence, not established specialisation.',
     'INDUSTRY_CLAIMED, PREPRINT, DOI_NOT_AVAILABLE and NO_CITABLE_DATA_FOUND are explicit statuses, never blanks.',
     "A field with no mapped researcher reflects coverage in this collection, not the field's importance or local activity.",

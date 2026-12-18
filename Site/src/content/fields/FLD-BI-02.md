@@ -149,7 +149,7 @@ Future directions (**interpretation/speculation**): tighter coupling of strain d
 
 **Reading order:** B.1 → B.2 → B.3 → E; then C (topics) → G (open questions). Advanced: strain-engineering review → genome-scale reconstruction protocol.
 
-All entries have verified metadata in `Data/registry/sources_BI.json` (SRC-BI0002–SRC-BI0013, SRC-BI0055–SRC-BI0056).
+All entries have verified metadata in `the collection's source records` (SRC-BI0002–SRC-BI0013, SRC-BI0055–SRC-BI0056).
 
 ## Cross-references and evidence
 

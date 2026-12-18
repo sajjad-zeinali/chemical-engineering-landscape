@@ -158,7 +158,7 @@ molecular/network structure
 - **2023 (suspensions):** a review of carbon-black shear rheology established the Mason number as a quantitative organiser of agglomerate break-up, reversible thixotropy and weak-flow structuration, and identified direct measurement of shear-induced anisotropy as an open experimental need [CLM-TF00075] [CLM-TF00076] (SRC-TF0026).
 - **2023 (gels):** a review of gels and yielding liquids clarified the gel versus gel-like distinction, documented time-dependent yield behaviour and typical errors in extrapolating flow curves, and argued that yield stress is test- and history-dependent [CLM-TF00073] [CLM-TF00074] (SRC-TF0025).
 - **2024 (emulsions/microgels):** an original study measured shear and both normal stress differences on a Carbopol microgel, showing reproducible chaos in N1 and a von Mises yield criterion that differs from the shear-only criterion used in standard elasto-visco-plastic models [CLM-TF00077] [CLM-TF00078] (SRC-TF0027).
-- **Latest advances:** `NO_CITABLE_DATA_FOUND` for verified 2025-2026 rheology developments in this batch; the three registered recent sources are the current evidence frontier.
+- **Latest advances:** `NO_CITABLE_DATA_FOUND` for verified 2025-2026 rheology developments in the sources consulted for this collection; the three registered recent sources are the current evidence frontier.
 - **Future directions (labelled speculation):** data-driven constitutive discovery, multiscale linking of molecular simulation to rheometry, and integration of rheological models into process digital twins (method-homes `FLD-EM-01`, `FLD-EM-06`). These are plausible directions inferred from the open problems, not established research findings.
 
 ## I. Learning and literature pathway
@@ -171,7 +171,7 @@ molecular/network structure
 
 **Recent subfield-specific literature:** [SRC-TF0026] Richards, Ramos & Liu, *Frontiers in Physics* 11:1245847 (2023), shear rheology of carbon-black suspensions [CLM-TF00075] [CLM-TF00076]; [SRC-TF0025] Malkin, Derkach & Kulichikhin, *Gels* 9(9):715 (2023), gels and yielding liquids [CLM-TF00073] [CLM-TF00074]; [SRC-TF0027] Accetta & Venerus, *Rheologica Acta* 63:719-730 (2024), normal stresses and yielding in a model yield-stress fluid [CLM-TF00077] [CLM-TF00078].
 
-**Progression:** start with non-Newtonian phenomenology and rheometry in [SRC-TF0021], add continuum constitutive ideas from [SRC-TF0001], then the molecular theory in [SRC-TF0022] and its critique in [SRC-TF0023], and finish with the three recent subfield sources above. **Gap notice:** no verified 2025-2026 development is available in this batch; the reader is directed to current literature databases for that interval.
+**Progression:** start with non-Newtonian phenomenology and rheometry in [SRC-TF0021], add continuum constitutive ideas from [SRC-TF0001], then the molecular theory in [SRC-TF0022] and its critique in [SRC-TF0023], and finish with the three recent subfield sources above. **Gap notice:** no verified 2025-2026 development is available in the sources consulted for this collection; the reader is directed to current literature databases for that interval.
 
 ## Cross-references and evidence
 

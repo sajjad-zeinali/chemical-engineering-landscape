@@ -30,7 +30,7 @@ const jsonLd = [
     '@context': 'https://schema.org',
     '@type': 'Dataset',
     name: `Chemical Engineering Research Landscape (${meta.release_id})`,
-    description: 'Versioned, checksummed taxonomy of chemical engineering research (9 domains, 67 fields) with faculty mappings, publications, claims, sources and open research questions. Counts describe this collection only.',
+    description: `Versioned, checksummed taxonomy of chemical engineering research (${c.domains} domains, ${c.fields} fields) with faculty mappings, publications, claims, sources and open research questions. Counts describe this collection only.`,
     url: homeUrl,
     isAccessibleForFree: true,
     license: 'https://creativecommons.org/publicdomain/zero/1.0/',
@@ -59,19 +59,19 @@ const jsonLd = [
       <a class="card task-card" href={base + 'taxonomy/'}>
         <span class="task-step">01 · Discover</span>
         <h3>Discover a research field</h3>
-        <p>Browse nine domains and 67 fields. Each field page explains what it studies, its methods and technologies, its open questions and its mapped researchers.</p>
+        <p>Browse {c.domains} domains and {c.fields} fields. Each field page explains what it studies, its methods and technologies, its open questions and its mapped researchers.</p>
         <span class="task-link">Browse the fields →</span>
       </a>
       <a class="card task-card" href={base + 'faculty/'}>
         <span class="task-step">02 · Researchers</span>
         <h3>Find researchers in a field</h3>
-        <p>Search 101 mapped researchers (UT, SUT, AUT) by university, field and evidence tier, with their publications and public profiles where recorded.</p>
+        <p>Search {c.faculty} mapped researchers (UT, SUT, AUT) by university, field and evidence tier, with their publications and public profiles where recorded.</p>
         <span class="task-link">Find researchers →</span>
       </a>
       <a class="card task-card" href={base + 'questions/'}>
         <span class="task-step">03 · Thesis questions</span>
         <h3>Identify research questions</h3>
-        <p>Browse 406 registered research questions by domain, field, method or technology, and follow each to its sources and related researchers.</p>
+        <p>Browse {c.questions} registered research questions by domain, field, method or technology, and follow each to its sources and related researchers.</p>
         <span class="task-link">Explore research questions →</span>
       </a>
       <a class="card task-card" href={base + 'evidence/'}>

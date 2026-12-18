@@ -28,6 +28,7 @@ export const GET: APIRoute = ({ site }) => {
     'datasets/',
     'search/',
     'about/',
+    'methodology/',
     'guides/',
   ];
   for (const g of ((eduPkg as any).guides || [])) urls.push('guides/' + g.slug + '/');

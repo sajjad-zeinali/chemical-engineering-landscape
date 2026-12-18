@@ -83,7 +83,7 @@ OptKnock is a bilevel programming framework that identifies gene-knockout strate
 | `SUB-BI-04-03` | synthetic circuits | covered | How are switch/oscillator behaviours designed and measured? |
 | `SUB-BI-04-04` | systems biology | covered | How do multi-omics data constrain network models? |
 
-Research topics (full records in `Data/taxonomy/topics_BI.json`): `TOP-BI-14` genome-scale metabolic reconstruction, `TOP-BI-15` flux analysis and model validation, `TOP-BI-16` model-guided strain design, `TOP-BI-17` synthetic circuits and genome engineering, `TOP-BI-18` dynamic regulation and systems biology.
+Research topics (full records in `this collection`): `TOP-BI-14` genome-scale metabolic reconstruction, `TOP-BI-15` flux analysis and model validation, `TOP-BI-16` model-guided strain design, `TOP-BI-17` synthetic circuits and genome engineering, `TOP-BI-18` dynamic regulation and systems biology.
 
 Representative questions: `QST-BI-20` minimum evidence to assign a reaction to a gene [CLM-BI00088]; `QST-BI-21` standardisation of alternative reconstructions [CLM-BI00069]; `QST-BI-22` which objective/constraint set best predicts measured fluxes [CLM-BI00086]; `QST-BI-23` combining 13C data with FBA to resolve alternative optima [CLM-BI00072]; `QST-BI-24` evolutionary stability of growth-coupled designs [CLM-BI00073]; `QST-BI-26` circuit robustness to growth-rate and context changes [CLM-BI00074][CLM-BI00075]; `QST-BI-27` limits of multiplex editing in non-model hosts [CLM-BI00076]; `QST-BI-28` sensor-regulator design for dynamic flux redirection [CLM-BI00081].
 
@@ -166,7 +166,7 @@ Latest verifiable direction: dynamic sensor-regulator control that redirects flu
 
 **Reading order:** B.1 → B.2 → B.3 → E; then C (topics/questions) → G. Advanced: FBA primer → constraint-based review → 13C flux analysis → strain-design review.
 
-All entries have verified metadata in `Data/registry/sources_BI.json` (SRC-BI0013–SRC-BI0024, SRC-BI0061–SRC-BI0062).
+All entries have verified metadata in `the collection's source records` (SRC-BI0013–SRC-BI0024, SRC-BI0061–SRC-BI0062).
 
 ## Cross-references and evidence
 

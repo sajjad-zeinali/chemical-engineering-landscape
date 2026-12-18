@@ -1,0 +1,193 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import VerificationLegend from '../../components/VerificationLegend.astro';
+import StatusBadge from '../../components/StatusBadge.astro';
+import vocab from '../../data/vocab.json';
+import relations from '../../data/relations.json';
+import eduPkg from '../../data/educational-layer-1.2.json';
+import claims from '../../data/claims.json';
+import meta from '../../data/meta.json';
+
+// Iteration 44 (R-06): one Methodology landing page with two jobs —
+// (1) help students understand the methods and technologies available in
+// chemical engineering research, using the existing vocabulary records and
+// educational material (no parallel content source is introduced), and
+// (2) document, once, how claim evidence, verification depth, source tiers
+// and researcher-mapping tiers are defined, so record pages can link here
+// instead of repeating the apparatus. Explanation sources are labelled at
+// the point of use: Educational Layer 1.2 explanations (promoted or
+// fragment draft) where they exist, otherwise the Release 1.11 vocabulary
+// explanation attached to the same record.
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const cleanDef = (t: any) => String(t || '').replace(/\[(?:CLM|SRC|QST)-[^\]]+\]/g, '').replace(/\s+/g, ' ').trim();
+const wordCount = (t: any) => cleanDef(t).split(/\s+/).filter(Boolean).length;
+const eduById = new Map(((eduPkg as any).entries || []).map((e: any) => [e.id, e]));
+const eduGuides: any[] = (eduPkg as any).guides || [];
+function marker(id: string, rec: any) {
+  const e = eduById.get(id);
+  if (e) return e.education_status === 'fragment_draft' ? 'Explanation · Layer 1.2 draft' : 'Explanation · Layer 1.2';
+  // Iteration 46 (A46-01): only records whose vocabulary entry actually
+  // carries educational text may be labelled as having an explanation;
+  // entry-only records (no panel on their detail page) are labelled
+  // accurately as vocabulary entries.
+  return rec?.educational ? 'Vocabulary explanation' : 'Vocabulary entry only';
+}
+function fieldUseCount(id: string, relation: string) {
+  return new Set((relations as any[]).filter((r: any) => r.to_id === id && r.relation === relation).map((r: any) => r.from_id)).size;
+}
+const CFD_FAMILY = new Set(['MTH-001', 'MTH-002', 'MTH-003', 'MTH-004', 'MTH-005']);
+const methodGroups = [
+  {
+    id: 'computational', title: 'Computational & simulation',
+    note: 'Numerical modelling that predicts a system before (or instead of) building it — flow, reaction, structure and process optimisation computed from equations and data. The five CFD-family methods carry the vocabulary label “other”; they are grouped here because their recorded definitions are numerical-simulation methods.',
+    match: (m: any) => m.kind === 'computational' || CFD_FAMILY.has(m.id),
+  },
+  {
+    id: 'experimental', title: 'Experimental',
+    note: 'Measurements and laboratory/pilot work that establish properties, rates and mechanisms from observation — the evidence base that models are checked against.',
+    match: (m: any) => m.kind === 'experimental',
+  },
+  {
+    id: 'analytical', title: 'Analytical & calculation',
+    note: 'Theory-based calculation and structured analysis (balances, thermodynamics, kinetics, design heuristics) that turns measurements and models into design quantities.',
+    match: (m: any) => m.kind === 'analytical',
+  },
+  {
+    id: 'data-driven', title: 'Data-driven',
+    note: 'Statistical and machine-learning methods that learn patterns from data — surrogates, latent-variable and neural models — used alongside, not instead of, mechanistic understanding.',
+    match: (m: any) => m.kind === 'data-driven',
+  },
+];
+const claimTypeCounts = new Map<string, number>();
+for (const c of claims as any[]) claimTypeCounts.set(c.claim_type, (claimTypeCounts.get(c.claim_type) || 0) + 1);
+const claimTypeGloss: Record<string, string> = {
+  VERIFIED_FACT: 'A factual statement as entered in the registry. This is a statement-category label, not an audit outcome — always read it with the evidence status.',
+  QUANTITATIVE_EXTRACTED: 'A numerical value taken from a cited source. Check the evidence status and depth before reusing the number.',
+  INTERPRETATION: 'An interpretation recorded with a source, not a directly measured fact.',
+  UNCERTAIN: 'An explicitly uncertain statement, not an established finding.',
+  ASSUMPTION: 'An assumption recorded with a statement, not a verified result.',
+  DERIVED: 'A statement derived within the collection, not an independent measurement.',
+};
+const noSourceClaims = (claims as any[]).filter((c: any) => !(c.source_ids || []).length).length;
+const guideById = (id: string) => eduGuides.find((g: any) => g.id === id);
+const workedGuides = eduGuides.filter((g: any) => g.type === 'worked_example');
+---
+<BaseLayout title="Methodology — methods, technologies and evidence" description="How chemical engineering research methods and technologies are organised, how explanations are sourced, and how claim evidence, verification depth, source tiers and researcher mappings are defined." crumbs={[{label:'Methodology'}]}>
+  <p class="eyebrow">Methodology</p>
+  <h1>Methodology — research tools &amp; how evidence was checked</h1>
+  <p class="lede">Two things are often confused on a research map: the <strong>tools</strong> researchers use (methods and technologies), and the <strong>evidence</strong> behind statements made with them. This page explains both, once, in plain language. Record pages link here instead of repeating these definitions.</p>
+  <p class="small"><a href="#methods">Methods &amp; technologies</a> · <a href="#evidence">How evidence was checked</a> · <a href="#source-tiers">Source tiers</a> · <a href="#faculty-tiers">Researcher mappings</a> · <a href="#data-dictionary">Data dictionary</a></p>
+
+  <section id="methods" aria-labelledby="methods-heading">
+    <h2 id="methods-heading">Methods and technologies in chemical engineering research</h2>
+    <div class="grid cols-3">
+      <div class="panel"><h3>Method</h3><p class="small">A way of <strong>investigating or analysing</strong> a chemical system: simulating, measuring, calculating, optimising or learning from data. A method answers “how do we find out or decide?”</p></div>
+      <div class="panel"><h3>Technology</h3><p class="small">An <strong>engineered system or piece of equipment</strong> used in a process — a column, membrane module, electrolyser, reactor. A technology answers “what hardware does the work?”</p></div>
+      <div class="panel"><h3>Application</h3><p class="small">A <strong>process, product or sector where research is used</strong> — hydrogen production, desalination, drug manufacture. Applications appear inside field pages (Section F) rather than as standalone records.</p></div>
+    </div>
+    <p class="small muted">The same project can use a method (CFD simulation) <em>on</em> a technology (a packed column) <em>for</em> an application (solvent extraction). Keeping the three apart is what makes the field pages navigable: each field page lists the methods it uses, the technologies it employs, and the applications it serves — as three different kinds of relationship.</p>
+
+    {methodGroups.map((g) => (
+      <section aria-labelledby={`group-${g.id}`}>
+        <h3 id={`group-${g.id}`}>{g.title}</h3>
+        <p class="small muted">{g.note}</p>
+        <ul class="clean">
+          {(vocab.methods as any[]).filter(g.match).map((m: any) => (
+            <li>
+              <a href={base + 'methods/' + m.id + '/'}>{m.name}</a>
+              <span class="small muted"> · {m.kind} · used in {fieldUseCount(m.id, 'uses_method')} field{fieldUseCount(m.id, 'uses_method') === 1 ? '' : 's'} · {marker(m.id, m)}{wordCount(m.definition) < 10 ? ' · short scope phrase (see method page)' : ''}</span>
+              <div class="small">{cleanDef(m.definition)}</div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    <h3 id="technologies">Technologies — engineered systems and equipment</h3>
+    <p class="small muted">Technologies are the hardware in which methods are applied. Each entry below links to its technology page, where the operating principle, purpose, applications and limitations are explained.</p>
+    <ul class="clean">
+      {(vocab.technologies as any[]).map((t: any) => (
+        <li>
+          <a href={base + 'technologies/' + t.id + '/'}>{t.name}</a>
+          <span class="small muted"> · employed in {fieldUseCount(t.id, 'employs_technology')} field{fieldUseCount(t.id, 'employs_technology') === 1 ? '' : 's'} · {marker(t.id, t)}</span>
+          <div class="small">{cleanDef(t.definition || t.description)}</div>
+        </li>
+      ))}
+    </ul>
+
+    <h3>How methods relate to research problems</h3>
+    <ul class="tight small">
+      <li><strong>Simulation before building:</strong> computational methods predict flow, reaction and whole-process behaviour so designs can be screened cheaply — then checked against experiment. Compare scopes in <a href={base + 'guides/c-1/'}>{guideById('C-1')?.title || 'C-1 (flow-simulation comparison)'}</a> and <a href={base + 'guides/c-3/'}>{guideById('C-3')?.title || 'C-3 (mechanistic vs surrogate)'}</a>.</li>
+      <li><strong>Measurement to establish reality:</strong> experimental and characterisation methods produce the rates, properties and structures that models must reproduce.</li>
+      <li><strong>Calculation to design:</strong> analytical methods (balances, pinch targeting, kinetics) turn measurements into sized equipment and operating targets. See the appraisal trio in <a href={base + 'guides/c-8/'}>{guideById('C-8')?.title || 'C-8 (pinch vs TEA vs LCA)'}</a>.</li>
+      <li><strong>Learning from data:</strong> data-driven methods fit surrogates and patterns where mechanistic models are expensive or incomplete — their limits (extrapolation, data quality) are stated on each method page.</li>
+    </ul>
+
+    <h3>Where to learn more</h3>
+    <p class="small">Every method and technology page carries an explanation where one exists in the collection, labelled by source: <strong>Educational Layer 1.2</strong> explanations (promoted entries and scoped fragment drafts) are shown in their own panel; other entries show the <strong>Release {meta.release_id} vocabulary explanation</strong> attached to the same record, labelled as such. Worked examples with illustrative numbers — {workedGuides.map((g: any, i: number) => <span>{i > 0 ? ', ' : ''}<a href={base + 'guides/' + g.slug + '/'}>{g.title}</a></span>)} — and the <a href={base + 'guides/'}>full Guides collection</a> teach how individual methods are actually used and checked.</p>
+    <p class="small muted">Start a search from a problem (“membrane fouling”, “pinch analysis”, “CFD”) in <a href={base + 'search/?type=method'}>Search · Methods</a>, or from a field: each field page lists the methods it uses and the technologies it employs, with links.</p>
+  </section>
+
+  <section id="evidence" aria-labelledby="evidence-heading">
+    <h2 id="evidence-heading">How evidence was checked</h2>
+    <p class="small">A claim page separates three questions that are easy to conflate. Keeping them apart is what prevents a statement category (“verified fact”) from being misread as a verification result.</p>
+
+    <h3 id="claim-status">Claim type, evidence status, confidence and depth</h3>
+    <table>
+      <thead><tr><th scope="col">Axis</th><th scope="col">What it is</th><th scope="col">What it is not</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Claim type</th><td>How the statement was entered into the collection (categories below). The historical wording <span class="mono">VERIFIED_FACT</span> means only that the statement was entered as a factual claim.</td><td>An audit outcome. Never read it without the evidence status.</td></tr>
+        <tr><th scope="row">Evidence status</th><td>The collection’s assessment of the cited source record(s) for this specific statement, at the recorded verification depth. Qualified or partial statuses are never presented as fully verified.</td><td>A judgement by the page you are reading — statuses are carried unchanged from the release audit overlay.</td></tr>
+        <tr><th scope="row">Confidence</th><td>The confidence label recorded with the original claim (High / Medium / Low).</td><td>Verification depth. High confidence does not mean full text was checked — including on gap records with no source at all.</td></tr>
+        <tr><th scope="row">Verification depth</th><td>How thoroughly the source was actually checked for this claim, from registry-metadata-only to full-text recorded (table below).</td><td>A quality ranking of the science. A metadata-level check can support an existence/topic claim; it cannot support a number quoted from full text.</td></tr>
+      </tbody>
+    </table>
+
+    <h4>Claim types in this release</h4>
+    <ul class="tight small">
+      {Array.from(claimTypeCounts.entries()).sort((a, b) => b[1] - a[1]).map(([t, n]) => <li><span class="mono">{t}</span> ({n}) — {claimTypeGloss[t] || 'See claim pages.'}</li>)}
+    </ul>
+
+    <h4>Evidence statuses</h4>
+    <ul class="tight small">
+      <li><StatusBadge group="claim" code="VERIFIED_WITH_QUALIFICATIONS" /> Supported, but with qualifications; not fully verified. In this release most such claims rest on a bibliographic-metadata check (see depth table).</li>
+      <li><StatusBadge group="claim" code="PARTIALLY_SUPPORTED" /> Evidence is partial or weak; the claim is not fully verified.</li>
+      <li><StatusBadge group="claim" code="UNVERIFIABLE" /> Evidence could not be verified.</li>
+      <li><StatusBadge group="claim" code="UNSUPPORTED" /> The available sources did not support the finding; the record and its status are retained.</li>
+    </ul>
+    <p class="small"><strong>Gap records:</strong> {noSourceClaims} claims cite no source by design. They document that evidence was sought and not found (or that a statement is an assumption/interpretation), and are exempt from the usual “claim without source” expectation. Their evidence line says so plainly; a high recorded confidence on such a record describes the entered statement, not source verification.</p>
+
+    <VerificationLegend heading="Verification depth — what was actually checked" />
+
+    <h3 id="source-tiers">Source tiers (S1–S8)</h3>
+    <p class="small muted">Collection-specific source classes (full methodology in the repository’s <a href="https://github.com/sajjad-zeinali/chemical-engineering-landscape/blob/main/RESEARCH_METHODOLOGY.md" rel="noopener">research methodology document ↗</a>). A tier describes the kind of source, not a guarantee about any individual statement — the claim’s evidence status and depth govern reliance.</p>
+    <table>
+      <thead><tr><th scope="col">Tier</th><th scope="col">Kind of source</th><th scope="col">Typical use</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">S1</th><td>Primary peer-reviewed research</td><td>Default evidence for factual and quantitative claims</td></tr>
+        <tr><th scope="row">S2</th><td>High-quality reviews / meta-analyses</td><td>Mapping a landscape; verifying load-bearing claims against S1</td></tr>
+        <tr><th scope="row">S3</th><td>Books and established textbooks</td><td>Foundations, governing equations, terminology, history</td></tr>
+        <tr><th scope="row">S4</th><td>Official institutional / research organisations</td><td>Local facts, definitions, facilities, standards, official statistics</td></tr>
+        <tr><th scope="row">S5</th><td>Government / inter-governmental reports</td><td>Industrial demand, policy, scenarios, deployment data</td></tr>
+        <tr><th scope="row">S6</th><td>Industrial / company technical sources</td><td>Industrial technologies and cases; treat as industry-claimed unless corroborated</td></tr>
+        <tr><th scope="row">S7</th><td>Scientific databases and indices</td><td>Discovery, bibliometrics, DOI verification — counts alone are never evidence of importance</td></tr>
+        <tr><th scope="row">S8</th><td>Credible science communication / news (restricted)</td><td>Leads and context only; never sole support for a technical claim</td></tr>
+      </tbody>
+    </table>
+
+    <h3 id="faculty-tiers">Researcher mappings (tiers, confidence, attribution)</h3>
+    <p class="small">A researcher–field link is graded by the strength of the <em>recorded evidence for that mapping in this collection</em> (three universities only) — not by research quality, and not as a supervision recommendation. <strong>PRIMARY</strong> rests on a publication-title match in the recorded publication sample, usually with declared-area or core-area corroboration; many PRIMARY bases are a single title match, so open the researcher page to see the basis for each mapping. <strong>SECONDARY</strong> is a distinct supporting line; <strong>OCCASIONAL</strong> rests on declaration or limited evidence. Confidence (High/Medium/Low) and attribution status qualify the same mapping on separate axes and never upgrade its tier. Parent basis sources for mappings are recorded in the collection’s parent register and are not published as standalone source pages — researcher pages state this honestly instead of linking to them.</p>
+
+    <h3 id="data-dictionary">Data dictionary (downloads)</h3>
+    <ul class="tight small">
+      <li><span class="mono">claims.csv/json</span> — statements with target, claim type, confidence, locator, source IDs, plus <span class="mono">evidence_status_audit_overlay</span>: the evidence-status code defined above. Keep this column when reusing claims.</li>
+      <li><span class="mono">faculty-field-links.csv/json</span> — <span class="mono">evidence</span> lists supporting publication IDs (<span class="mono">PUB-####</span>); <span class="mono">source_ids</span> lists parent-register source IDs (the original F-/U-/I-/PP-SRC- aliases) for the mapping basis — unlike claim <span class="mono">SRC-####</span> IDs, these are not standalone source pages in this release.</li>
+      <li><span class="mono">sources.csv/json</span> — bibliographic records with tier (S1–S8 above), DOI status and recorded verification string.</li>
+      <li><span class="mono">publications.csv/json/.bib</span> — recorded metadata only; authorship/DOI status columns are part of the record (see each publication page before citing).</li>
+      <li><span class="mono">taxonomy.json</span> — domains, fields (with indicative subfields) and topics.</li>
+    </ul>
+    <p class="small muted">Files and licences: <a href={base + 'datasets/'}>Datasets &amp; exports ▸</a> · Scope and limits: <a href={base + 'about/'}>About ▸</a></p>
+  </section>
+
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span>. Definitions summarise the collection’s recorded semantics (release STATUS_SEMANTICS and research-methodology documents, repository <span class="mono">RESEARCH_METHODOLOGY.md</span>); no status, depth or tier in any record has been changed by this page.</p>
+</BaseLayout>
