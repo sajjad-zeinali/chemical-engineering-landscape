@@ -19,7 +19,8 @@ traced back to a versioned, checksummed data release.
 ## What you can explore
 
 The website is a fully static site (no accounts, no tracking, no server-side
-code) with around 2,960 pages generated from the current data release:
+code) with 2,989 pages generated from the current data release
+(`CONTENT-RELEASE-1.11`):
 
 - **Fields** — 67 field documents across 9 domains, each covering scope,
   key questions, methods, technologies, mapped researchers, and related
@@ -27,9 +28,11 @@ code) with around 2,960 pages generated from the current data release:
 - **Taxonomy browser** — the full domain → field → subfield structure with
   search and filters.
 - **Researchers** — 101 faculty profiles with tiered field mappings
-  (Primary / Secondary / Occasional), filterable by university, field,
-  confidence, attribution and publication coverage; recorded public
-  profile links (university, Scholar, ORCID) where present.
+  (Primary / Secondary / Occasional), filterable by university (University
+  of Tehran (UT), Sharif University of Technology (SUT) and Amirkabir
+  University of Technology (AUT)), field, confidence, attribution and
+  publication coverage; recorded public profile links (university, Scholar,
+  ORCID) where present.
 - **Research Question Explorer** — all 406 registered research questions,
   filterable by domain, field, status, and field methods/technologies,
   each linked to its topic, sources and field-mapped researchers.
@@ -44,10 +47,16 @@ code) with around 2,960 pages generated from the current data release:
 - **Evidence explorer** — sources, claims, topics, open questions, methods,
   technologies, relationships, and known contradictions/gaps, all browsable
   and cross-linked in paginated sections that load records on demand.
-- **Search** — client-side search over ~2,960 records with type, domain and
+- **Search** — client-side search over 2,985 records with type, domain and
   status filters. The index is split into per-type shards behind a small
   manifest and loads lazily, so the search page downloads almost nothing
   until a query needs records.
+- **Guides** — 22 short worked examples, comparisons and learning pathways
+  attached to the methods, technologies and fields they explain. Worked
+  examples use illustrative teaching values, clearly labelled as such; they
+  are not measurements. Educational explanations are labelled by evidence
+  basis (promoted entries rest on textbook synthesis; fragment drafts are
+  drafts), and six concepts deliberately carry no educational panel.
 - **Guided exploration** — staged starting points (domain, field, topic,
   researcher, trend, question) followed by validated connections only.
 
@@ -79,36 +88,43 @@ Each researcher–field link carries an evidence tier:
 - **SECONDARY** — a substantial, established part of their work
 - **OCCASIONAL** — occasional or emerging involvement
 
-There are 488 faculty–field links in total (150 Primary, 214 Secondary,
+There are 488 faculty–field links in total (149 Primary, 215 Secondary,
 124 Occasional). Tiers describe the *strength of recorded evidence for the
 link*, not a judgement of importance. PRIMARY rests on a recorded
 publication-title match, usually with declared-area or core-area
-corroboration — and the base can be thin: 108 of the 150 PRIMARY links rest
+corroboration — and the base can be thin: 107 of the 149 PRIMARY links rest
 on a single publication-title hit in their recorded signals. Each researcher
-page shows the signal counts behind every mapping so readers can judge the
-basis themselves. Fields with no mapped researchers are
-shown as such — gaps are displayed, never hidden. Research mappings are
-based on the cited sources and available public information. They do not
-imply endorsement, collaboration, supervision, or approval by the listed
-researchers or their institutions.
+page shows the signal counts, confidence and attribution status behind every
+mapping so readers can judge the basis themselves, including records whose
+attribution is explicitly unverified and excluded from publication counts.
+Fields with no mapped researchers are shown as such — gaps are displayed,
+never hidden. Research mappings are based on the cited sources and available
+public information. They do not imply endorsement, collaboration,
+supervision, or approval by the listed researchers or their institutions.
+
+The faculty/publication dataset covers three Iranian universities only
+(UT, SUT, AUT); the disciplinary taxonomy itself draws on international
+literature. Absence of a mapping means no evidence was recorded here, not
+that a researcher does not work in a field.
 
 ## Claims, sources, and verification
 
 The site distinguishes four things that are often blurred together:
 
 - a **claim** — a specific statement the project makes
-- a **source** — the publication or record behind it (516 sources, each with
-  bibliographic metadata and a DOI where one exists)
+- a **source** — the publication or record behind it (519 sources, each with
+  bibliographic metadata and a DOI where one exists: 376 with a recorded
+  DOI, 138 recorded as DOI_NOT_AVAILABLE and 5 as DOI_NOT_VERIFIED)
 - a **verification status** — how thoroughly the source was checked.
-  Depth matters and is shown per claim: 921 of 1,000 claims rest on
+  Depth matters and is shown per claim: 922 of 1,001 claims rest on
   registry (bibliographic) metadata only — checked metadata, not a full-text
-  re-read — and only 17 of 516 sources carry a verification string recording
+  re-read — and only 21 of 519 sources carry a verification string recording
   a full-text check. Metadata verification must not be read as full-text
   verification.
 - **limitations and contradictions** — known weaknesses, disagreements
   between sources, and evidence gaps, shown alongside the claims they affect
 
-Claim–source links (1,302 in the current release) make the chain auditable:
+Claim–source links (1,304 in the current release) make the chain auditable:
 from any statement, you can reach the source it rests on and see exactly how
 much verification stands behind it. Bibliographic metadata only is stored —
 no abstracts or full texts are reproduced.
@@ -117,10 +133,18 @@ no abstracts or full texts are reproduced.
 
 This distinction is the core design rule of the project:
 
-- **Authoritative records** live in `Data/Releases/CONTENT-RELEASE-1.7/`.
-  Releases are immutable and checksummed (SHA-256 manifest). Corrections are
-  never edited into a published release; they appear in a new release with a
-  documented correction history.
+- **Authoritative records** live in `Data/Releases/CONTENT-RELEASE-1.11/`
+  (the public copy of the current release; 125 files, SHA-256 manifest in
+  `RELEASE_MANIFEST.json`, with the transfer record in
+  `Data/Transfer/CONTENT-RELEASE-1.11_MANIFEST.json`). Releases are immutable
+  and checksummed. Corrections are never edited into a published release;
+  they appear in a new release with a documented correction history.
+- **Educational explanations** (the 44 labelled entries and 22 guides) are a
+  separate synthesis layer (`EDUCATIONAL-LAYER-1.2`), attached to — never
+  substituted for — the authoritative records. Their evidence basis is shown
+  next to each explanation, worked-example numbers are illustrative teaching
+  values, and no educational text upgrades a verification or attribution
+  status.
 - **The website** (`Site/`) is a *presentation layer*. Its data files are
   generated from the current release by `Scripts/build_website_data.py`,
   which verifies every release checksum before reading anything and aborts
@@ -130,6 +154,12 @@ This distinction is the core design rule of the project:
 
 If the website and the release ever disagree, the release is right and the
 website must be regenerated.
+
+> **Deployment note:** this repository describes the current local candidate
+> built from `CONTENT-RELEASE-1.11`. The live GitHub Pages deployment may
+> still serve an earlier release (`CONTENT-RELEASE-1.7`) until the owner
+> publishes this candidate; always check the release named in the site
+> footer before citing a page.
 
 ## Scope and limitations
 
@@ -176,7 +206,7 @@ From the repository root:
 # 1. Verify the frozen baseline inputs (optional but recommended)
 python Scripts/verify_freeze_checksums.py
 
-# 2. Generate website data from the current release (Release 1.7)
+# 2. Generate website data from the current release (Release 1.11)
 python Scripts/build_website_data.py
 
 # 3. Install dependencies and build
@@ -188,6 +218,11 @@ npm run build
 cd ..
 python Scripts/validate_website.py
 ```
+
+Step 4 currently reports one pre-existing mismatch in a frozen historical
+register file (drifted in an earlier snapshot, unrelated to the website data,
+which the builder verifies against the Release 1.11 manifest); see
+`Reports/WEBSITE_VALIDATION_REPORT.md` for the exact result.
 
 > **Windows note:** if PowerShell blocks the `npm.ps1` shim, run npm via
 > `cmd /c npm.cmd <command>` instead (e.g. `cmd /c npm.cmd run dev`).
@@ -209,7 +244,7 @@ The site is built under the base path configured in `Site/astro.config.mjs`
 
 | Path | Contents |
 |---|---|
-| `Data/Releases/` | Immutable, checksummed content releases (1.1–1.7). **1.7 is current.** |
+| `Data/Releases/` | Immutable, checksummed content releases (1.1–1.11). **1.11 is the website's current authoritative release** (public copy: `CONTENT-RELEASE-1.11/`). |
 | `Data/registry/`, `Data/taxonomy/`, `Data/faculty/`, `Data/publications/`, `Data/trends/` | Canonical Phase 3 records (provenance baseline) |
 | `Site/` | Astro static website source (`src/`, config, lockfile) |
 | `Site/src/data/`, `Site/src/content/` | Generated website inputs — regenerated by the builder, never hand-edited |

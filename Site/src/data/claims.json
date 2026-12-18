@@ -1182,7 +1182,7 @@
     ],
     "locator": "Not directly verified in this batch",
     "confidence": "HIGH",
-    "notes": "Sourced in CONTENT-RELEASE-1.6 (CORR-0024, Iteration 12) to SRC-BI0063 (Higuchi 1963, DOI 10.1002/jps.2600521210; Crossref metadata verified in Iteration 12). Originally ASSUMPTION/LOW with no citable source. Cf. CLM-BI00179."
+    "notes": "Sourced in CONTENT-RELEASE-1.6 to SRC-BI0063 (Higuchi 1963, DOI 10.1002/jps.2600521210; Crossref metadata verified). Originally ASSUMPTION/LOW with no citable source. Cf. CLM-BI00179."
   },
   {
     "id": "CLM-BI00098",
@@ -1352,7 +1352,7 @@
     ],
     "locator": "Section IV.B",
     "confidence": "HIGH",
-    "notes": " FDA explicitly notes sensitivity to changes in scale."
+    "notes": "FDA explicitly notes sensitivity to changes in scale."
   },
   {
     "id": "CLM-BI00112",
@@ -3938,13 +3938,14 @@
     "id": "CLM-EN00062",
     "target_id": "FLD-EN-02",
     "claim_type": "QUANTITATIVE_EXTRACTED",
-    "statement": "A 2026 review cites US DOE system-level hydrogen-storage targets of at least 7.5 wt.% hydrogen capacity, hydrogen release at 60-120 degrees C and normal operating pressure of 35 or 70 bar.",
+    "statement": "Current U.S. DOE onboard light-duty hydrogen-storage system targets (2025 / ultimate) are 5.5 / 6.5 wt.% usable gravimetric capacity, with minimum/maximum delivery temperatures of -40/85 degrees C and operating ambient temperature -40/60 degrees C in sun; these are complete-system targets including tank and balance of plant, not material-only capacities (SRC-EN0064, DOE primary table). A 2026 review (SRC-EN0049) cites the superseded previous-ultimate 7.5 wt.% value with a 60-120 degrees C release range and 35/70 bar vehicle pressures; those review-cited values must not be read as the current DOE system target.",
     "source_ids": [
+      "SRC-EN0064",
       "SRC-EN0049"
     ],
-    "locator": "Nanomaterials 16(17):1049, §1",
+    "locator": "SRC-EN0064 Technical System Targets table (full page inspected 2026-12-18); SRC-EN0049 Nanomaterials 16(17):1049, Section 1 for the superseded review framing",
     "confidence": "HIGH",
-    "notes": "Targets as quoted by the review, not measured system performance."
+    "notes": "Targets as quoted by the review, not measured system performance. Statement corrected from the review's superseded previous-ultimate values to the current DOE system targets; SRC-EN0064 added (full official page text inspected)."
   },
   {
     "id": "CLM-EN00063",
@@ -7592,13 +7593,13 @@
     "id": "CLM-PI00141",
     "target_id": "FLD-PI-08",
     "claim_type": "QUANTITATIVE_EXTRACTED",
-    "statement": "US facilities produce approximately 42 million megagrams (46.2 million tons) of H2SO4 annually, and almost 70% of sulfuric acid manufactured is used in phosphate-fertilizer production.",
+    "statement": "In 1995 (EPA AP-42 Section 8.10.1 snapshot), US facilities produced approximately 42 million megagrams (46.2 million tons) of H2SO4 annually, and almost 70% of sulfuric acid manufactured was used in phosphate-fertilizer production; this is a dated 1995 figure, not a current production statistic.",
     "source_ids": [
       "SRC-PI0080"
     ],
     "locator": "EPA AP-42 section 8.10.1",
     "confidence": "HIGH",
-    "notes": "1995 US data; explicitly a dated snapshot."
+    "notes": "1995 US data; explicitly a dated snapshot. 1995 snapshot date carried into the statement (previously only in notes/field text)."
   },
   {
     "id": "CLM-PI00142",
@@ -9128,13 +9129,13 @@
     "id": "CLM-RE00008",
     "target_id": "FLD-RE-02",
     "claim_type": "QUANTITATIVE_EXTRACTED",
-    "statement": "Of industrial catalytic processes, heterogeneous catalysts account for about 80%, homogeneous catalysts about 17% and enzymatic catalysts about 3%; over 90% of chemical processes in use are catalytic.",
+    "statement": "Of industrial catalytic processes, heterogeneous catalysts account for about 80%, homogeneous catalysts about 17% and enzymatic catalysts about 3%; over 90% of chemical processes in use are catalytic. These shares trace to Hegedus (1987) via US National Research Council (1992) and are repeated in later reviews and roadmaps without a modern primary census; the denominator (processes versus products) is undefined, so the figures are order-of-magnitude context, not a measured current statistic.",
     "source_ids": [
       "SRC-RE0039"
     ],
     "locator": "ACS Symposium Series chapter abstract",
-    "confidence": "HIGH",
-    "notes": "Percentages are estimates reported in the cited overview, not independently measured here."
+    "confidence": "MEDIUM",
+    "notes": "Percentages are estimates reported in the cited overview, not independently measured here. Provenance qualification added; confidence HIGH->MEDIUM (long-standing secondary estimate, no primary census)."
   },
   {
     "id": "CLM-RE00009",
@@ -10427,7 +10428,7 @@
     ],
     "locator": "Introduction, evaluation-metrics paragraph",
     "confidence": "HIGH",
-    "notes": " links molecular design to measured performance."
+    "notes": "Links molecular design to measured performance."
   },
   {
     "id": "CLM-SE00031",
@@ -11407,7 +11408,7 @@
     ],
     "locator": "Abstract (preferential concentration); mechanism elaborated in review",
     "confidence": "MEDIUM",
-    "notes": " Mechanistic reading; the review abstract names preferential concentration but a detailed causal account was not in the retrieved abstract. Marked INTERPRETATION rather than VERIFIED_FACT."
+    "notes": "Mechanistic reading; the review abstract names preferential concentration but a detailed causal account was not in the retrieved abstract. Marked INTERPRETATION rather than VERIFIED_FACT."
   },
   {
     "id": "CLM-TF00007",
@@ -12285,5 +12286,17 @@
     "locator": "Rheol. Acta 63:719-730, equations (1)-(4)",
     "confidence": "HIGH",
     "notes": "Equation forms and variable definitions read from the retrieved open-access article. Establishes a known modelling limitation rather than an open question."
+  },
+  {
+    "id": "CLM-EN00103",
+    "target_id": "FLD-EN-01",
+    "claim_type": "VERIFIED_FACT",
+    "statement": "A fuel cell consists of two electrodes (an anode and a cathode) sandwiching an electrolyte; a fuel such as hydrogen is fed to the anode and air to the cathode, oxidation occurs at the anode and reduction at the cathode, and the cell produces electricity and heat as long as fuel is supplied.",
+    "source_ids": [
+      "SRC-EN0063"
+    ],
+    "locator": "DOE Fuel Cell Basics: How Fuel Cells Work; Types of Fuel Cells",
+    "confidence": "HIGH",
+    "notes": "Full page text inspected in (2026-12-17); statement paraphrases the anode/cathode/electrolyte arrangement and continuous-supply behaviour stated there. Registered in CONTENT-RELEASE-1.9; overlay depth remains REGISTRY_METADATA_ONLY pending claim-level audit (no depth upgrade)."
   }
 ]

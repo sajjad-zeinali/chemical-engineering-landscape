@@ -9,7 +9,7 @@ last_reviewed: 2026-12-12
 source_count: 9
 claim_count: 18
 subfields_covered: 4
-coverage_notes: "Graphene/GO/rGO, MXenes and intercalation are strongly evidenced by foundational and review papers. The former layered-double-hydroxide gap is now addressed by three retrieved sources (anion-exchange mechanism, 2D-synthesis overview and nanosheet applications); CLM-MA00060 is retained as a provenance record. Remaining gaps: no verified LDH production tonnage, price or named commercial product, and no resolved rule for the conflicting layer-charge-versus-spacing trends. Status COMPLETE: all ten Phase 1 quality gates are met from the retrieved evidence; the items above are open research questions or unverifiable plant/commercial data, not missing scientific evidence."
+coverage_notes: "Graphene/GO/rGO, MXenes and intercalation are strongly evidenced by foundational and review papers. The former layered-double-hydroxide gap is now addressed by three retrieved sources (anion-exchange mechanism, 2D-synthesis overview and nanosheet applications); CLM-MA00060 records the earlier evidence gap for layered double hydroxides. Remaining gaps: no verified LDH production tonnage, price or named commercial product, and no resolved rule for the conflicting layer-charge-versus-spacing trends. Status COMPLETE: all ten Phase 1 quality gates are met from the retrieved evidence; the items above are open research questions or unverifiable plant/commercial data, not missing scientific evidence."
 ---
 
 # FLD-MA-05 — Carbon and Two-Dimensional Materials
@@ -48,7 +48,7 @@ MXenes are obtained by selective etching of the "A" element from MAX phases such
 
 Intercalation of ions/molecules between layers and delamination into single-layer sheets are central processing operations that tune properties [CLM-MA00059].
 
-**Layered double hydroxides (SUB-MA-05-03).** The earlier `NO_CITABLE_DATA_FOUND` record (CLM-MA00060) is retained for provenance but is now superseded. LDHs are anionic clays with general composition
+**Layered double hydroxides (SUB-MA-05-03).** This subfield was previously an evidence gap; three retrieved sources now support it. LDHs are anionic clays with general composition
 $$ [\mathrm{M^{II}_{1-x}M^{III}_{x}(OH)_2}]^{x+}\,[\mathrm{A^{n-}_{x/n}}]\cdot m\mathrm{H_2O} $$
 in which isomorphic substitution of divalent by trivalent cations gives the brucite-like layer a positive charge that is balanced by exchangeable interlayer anions [CLM-MA00107]. **Variables and assumptions:** $x$ is the trivalent-cation fraction and sets the layer charge density; $A^{n-}$ is the interlayer anion; anion exchange requires the guest anion's intercalation driving force (electrostatic, hydrogen-bonding and coordination interactions) to exceed that of the resident anion, and the exchange is usually reversible [CLM-MA00107]. **Engineering significance:** LDH charge density, interlayer spacing and anion affinity are design variables for selective adsorption, separation and controlled release; the metal cation species, valence, size and M(II)/M(III) ratio are the levers [CLM-MA00108]. **Contradiction preserved:** increasing layer charge density is reported to *narrow* the spacing in some systems (stronger anion–layer attraction) but to *expand* it in others (stronger layer–layer repulsion), with the outcome depending on the resident anion and solution pH; the sources do not converge on a single rule [CLM-MA00108]. Two-dimensional LDH nanosheets are obtained by top-down exfoliation and bottom-up routes (coprecipitation, hydrothermal synthesis) and are reviewed for catalysts, polymer/LDH nanocomposites, anion exchange, supercapacitors and flame retardants [CLM-MA00109]. Overall design principle for the whole field: surface termination chemistry and interlayer spacing are the distinguishing variables of 2D materials relative to their 3D precursors [CLM-MA00061]; layer count, defects and functionalization limit real-world performance [CLM-MA00063].
 
@@ -100,7 +100,7 @@ NO_CITABLE_DATA_FOUND for LDH production tonnages, prices or named commercial pr
 
 ## G. Current research and open problems
 
-Open questions: scalable high-quality CVD graphene (QST-MA-42), reduction chemistry that restores conductivity (QST-MA-44), ordered double-MXene synthesis control (QST-MA-46), intercalation/restacking predictability (QST-MA-50), and a predictive rule linking LDH cation composition, charge density and interlayer spacing to anion selectivity (QST-MA-47/48, now **PARTLY_ADDRESSED** [CLM-MA00107-00109]). Known limitations: mobility is device-specific [CLM-MA00054], terminations are heterogeneous [CLM-MA00057], and the LDH spacing-versus-charge trend is contradictory across systems [CLM-MA00108]. The earlier total absence of LDH evidence (CLM-MA00060) is a superseded provenance record, not a claim that LDHs are unimportant.
+Open questions: scalable high-quality CVD graphene (QST-MA-42), reduction chemistry that restores conductivity (QST-MA-44), ordered double-MXene synthesis control (QST-MA-46), intercalation/restacking predictability (QST-MA-50), and a predictive rule linking LDH cation composition, charge density and interlayer spacing to anion selectivity (QST-MA-47/48, now **PARTLY_ADDRESSED** [CLM-MA00107-00109]). Known limitations: mobility is device-specific [CLM-MA00054], terminations are heterogeneous [CLM-MA00057], and the LDH spacing-versus-charge trend is contradictory across systems [CLM-MA00108]. LDH evidence was earlier absent from the consulted sources; the sources listed in Section B now address LDH synthesis and anion-exchange behaviour.
 
 ## H. Recent developments and future directions
 
@@ -116,9 +116,9 @@ The 2004 graphene field-effect paper launched the field's modern era [CLM-MA0005
 |---|---|---|
 | FLD-MA-03 | related_to | Nanoparticles and general nanotechnology are distinct |
 | FLD-MA-04 | related_to | Designed 3D porosity vs 2D layering |
-| FLD-MA-07 | serves_application | Graphene/GO coating fillers |
-| FLD-EN-01 | serves_application | Electrode materials for energy conversion/storage |
+| FLD-MA-07 | related_to | Graphene/GO coating fillers |
+| FLD-EN-01 | related_to | Electrode materials for energy conversion/storage |
 | FLD-MA-08 | related_to | Printed electronics uses 2D conductive inks |
 | MTH-020, MTH-021 | uses_method | SEM/TEM and XRD characterization |
 
-**Claim IDs used:** CLM-MA00052, CLM-MA00053, CLM-MA00054, CLM-MA00055, CLM-MA00056, CLM-MA00057, CLM-MA00058, CLM-MA00059, CLM-MA00060, CLM-MA00061, CLM-MA00062, CLM-MA00063, CLM-MA00064, CLM-MA00107, CLM-MA00108, CLM-MA00109. (CLM-MA00060 is retained as the superseded gap record.)
+**Claim IDs used:** CLM-MA00052, CLM-MA00053, CLM-MA00054, CLM-MA00055, CLM-MA00056, CLM-MA00057, CLM-MA00058, CLM-MA00059, CLM-MA00060, CLM-MA00061, CLM-MA00062, CLM-MA00063, CLM-MA00064, CLM-MA00107, CLM-MA00108, CLM-MA00109. (CLM-MA00060 records the earlier evidence gap for this subfield.)

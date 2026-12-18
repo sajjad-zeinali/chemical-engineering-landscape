@@ -450,7 +450,7 @@
     "url": "https://doi.org/10.1517/17425247.3.1.139",
     "access_date": "2026-12-12",
     "publisher": "Informa UK Limited (Expert Opinion on Drug Delivery) 3(1):139-162",
-    "locator": "Crossref work record | BIBLIO-ADJUDICATED (CORR-0032): Retain all four records. Add distinguishing notes (authors/journal for BI0026 vs BI0027; edition/year/DOI for BI0005 vs BI0006) so future reviewers do not re-flag them.",
+    "locator": "Crossref work record | Retain all four records. Add distinguishing notes (authors/journal for BI0026 vs BI0027; edition/year/DOI for BI0005 vs BI0006) so future reviewers do not re-flag them.",
     "verification_status": "VERIFIED_CROSSREF_METADATA",
     "fields": [
       "FLD-BI-05"
@@ -1855,6 +1855,25 @@
     "doi_value": "10.1021/acs.chemrev.2c00155"
   },
   {
+    "id": "SRC-EM0032",
+    "tier": "S1",
+    "title": "KAN: Kolmogorov-Arnold Networks",
+    "authors_or_org": "Liu, Ziming; Wang, Yixuan; Vaidya, Sachin; Ruehle, Fabian; Halverson, James; Soljacic, Marin; Hou, Thomas Y.; Tegmark, Max",
+    "year": 2024,
+    "doi": "10.48550/arXiv.2404.19756",
+    "url": "https://arxiv.org/abs/2404.19756",
+    "access_date": "2026-12-17",
+    "publisher": "arXiv (Cornell University); conference version accepted at ICLR 2025",
+    "locator": "Abstract; Section 1 (Introduction); Section 2.1 (Kolmogorov-Arnold representation theorem); Section 2.2 (KAN architecture) — arXiv HTML v5 (9 Feb 2025) sections inspected",
+    "verification_status": "VERIFIED_PREPRINT_HTML_SECTIONS",
+    "fields": [
+      "FLD-EM-01"
+    ],
+    "notes": "Primary KAN paper. Registered in CONTENT-RELEASE-1.9 to support the MTH-014 vocabulary definition only; no field document in the taxonomy uses KAN and no field application is asserted (FLD-EM-01 is the nearest domain tag). HTML sections abstract, 1 and 2 inspected; the paper was not read cover-to-cover and no claim depth was upgraded.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.48550/arXiv.2404.19756"
+  },
+  {
     "id": "SRC-EN0001",
     "tier": "S5",
     "title": "Fuel Cell Handbook, Seventh Edition",
@@ -1939,8 +1958,8 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6332057/",
     "access_date": "2026-12-12",
     "publisher": "MDPI (Molecules)",
-    "locator": "Molecules 20(11): 20499-20517; Abstract and section 1",
-    "verification_status": "VERIFIED",
+    "locator": "Molecules 20(11): 20499-20517; Abstract and section 1 | (2026-12-17): full text inspected online (open-access PMC/MDPI); supports TEC-009 (redox-flow battery) definition and CLM-EN00004..CLM-EN00007/CLM-EN00010.",
+    "verification_status": "VERIFIED_FULL_TEXT",
     "fields": [
       "FLD-EN-01"
     ],
@@ -2791,8 +2810,8 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11101923/",
     "access_date": "2026-12-12",
     "publisher": "Open Research Europe (version 2)",
-    "locator": "Open Res Eur 4:17; Table 2 (TRL by underground storage option); 'State of the art' section",
-    "verification_status": "VERIFIED",
+    "locator": "Open Res Eur 4:17; Table 2 (TRL by underground storage option); 'State of the art' section | (2026-12-17): full text inspected online (open-access PMC/MDPI); supports MTH-032 (TEA) definition context and CLM-EN00068/CLM-EN00073.",
+    "verification_status": "VERIFIED_FULL_TEXT",
     "fields": [
       "FLD-EN-02"
     ],
@@ -2921,7 +2940,7 @@
     "url": "https://rsdjournal.org/rsd/article/view/48700",
     "access_date": "2026-12-12",
     "publisher": "Research, Society and Development",
-    "locator": "RSD 14(5):e2814548700, abstract: >90% removal of COD, turbidity and organic matter, Al or Al-Fe electrodes, pH/current/reactor dependencies, cost and sludge trade-offs | BIBLIO-ADJUDICATED (CORR-0029): For the 26 cosmetic cases add a note that CrossRef omits container/edition/qualifier text; no title change needed. For SRC-EN0057 store both titles with a language-of-record note (publisher English title as primary; CrossRef-deposited Spanish title as alias) and keep the similarity=0.5424 flag as 'language difference, not a different paper'.",
+    "locator": "RSD 14(5):e2814548700, abstract: >90% removal of COD, turbidity and organic matter, Al or Al-Fe electrodes, pH/current/reactor dependencies, cost and sludge trade-offs | For the 26 cosmetic cases add a note that CrossRef omits container/edition/qualifier text; no title change needed. For SRC-EN0057 store both titles with a language-of-record note (publisher English title as primary; CrossRef-deposited Spanish title as alias) and keep the similarity=0.5424 flag as 'language difference, not a different paper'.",
     "verification_status": "VERIFIED",
     "fields": [
       "FLD-EN-07"
@@ -3019,6 +3038,27 @@
     ],
     "doi_status": "REAL_DOI",
     "doi_value": "10.1007/s44371-025-00152-9"
+  },
+  {
+    "id": "SRC-EN0063",
+    "tier": "S5",
+    "title": "Fuel Cell Basics",
+    "authors_or_org": "U.S. Department of Energy, Alternative Fuels Data Center",
+    "year": 2013,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.energy.gov/eere/fuelcells/fuel-cell-basics",
+    "access_date": "2026-12-17",
+    "publisher": "U.S. Department of Energy",
+    "locator": "How Fuel Cells Work; Types of Fuel Cells (PEM, DMFC, alkaline, phosphoric acid, molten carbonate, solid oxide, combined heat and power); page dated 14 Aug 2013, footer 'last updated' 9 Oct 2026 as fetched 2026-12-17 — full page text inspected",
+    "verification_status": "VERIFIED_OFFICIAL_SOURCE_TEXT",
+    "fields": [
+      "FLD-EN-01",
+      "FLD-EN-02"
+    ],
+    "notes": "Registered in CONTENT-RELEASE-1.9 with CLM-EN00103 to provide direct fuel-cell principle evidence for TEC-008, replacing electrolyser/redox-flow-battery evidence previously mis-mapped to TEC-008.",
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
   },
   {
     "id": "SRC-MA0002",
@@ -4134,7 +4174,7 @@
     "url": "https://pccc.icrc.ac.ir/article_82040.html",
     "access_date": "2026-12-12",
     "publisher": "Institute for Color Science and Technology (Progress in Color, Colorants and Coatings)",
-    "locator": "Prog. Color Colorants Coat. 18(2), 177-188; Abstract; HLB, dispersant coverage, Newtonian/non-Newtonian rheology, particle size | BIBLIO-ADJUDICATED (CORR-0028): Retain the five sources with status 'publisher-resolved, CrossRef-unverified'; record final landing URLs; keep precise claims from these sources marked as corroborated only by publisher landing pages, not by CrossRef metadata. Do not treat as disproven.",
+    "locator": "Prog. Color Colorants Coat. 18(2), 177-188; Abstract; HLB, dispersant coverage, Newtonian/non-Newtonian rheology, particle size | Retain the five sources with status 'publisher-resolved, CrossRef-unverified'; record final landing URLs; keep precise claims from these sources marked as corroborated only by publisher landing pages, not by CrossRef metadata. Do not treat as disproven.",
     "verification_status": "VERIFIED_PUBLISHER_PAGE",
     "fields": [
       "FLD-MA-07"
@@ -6073,7 +6113,7 @@
     "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9780470935590",
     "access_date": "2026-12-12",
     "publisher": "John Wiley & Sons / AIChE",
-    "locator": "Ch. 2-8 (overview, consequence, initiating events, IPLs, scenario frequency, risk decisions) | BIBLIO-ADJUDICATED (CORR-0026): Document both manifestations (2001 CCPS print original; 2010 Wiley e-book DOI 10.1002/9780470935590), set authors to the organization 'Center for Chemical Process Safety (CCPS), AIChE', keep the full registered title (it matches the publisher), and remove the 'wrong author' implication. Only flag PARTIAL_BIBLIOGRAPHIC if a personal-author requirement is imposed by the schema. | BIBLIO-ADJUDICATED (CORR-0030): Keep the 40 as PARTIAL_BIBLIOGRAPHIC / flag-not-proof, but revise the rationale: restore author lists from CrossRef/publisher where a DOI resolves, represent organizations explicitly (no surname overlap expected), and correct the overlap normalizer for suffixes such as 'Jr'. Do not downgrade claim support solely because of a no-overlap flag when the underlying source is publisher-verified.",
+    "locator": "Ch. 2-8 (overview, consequence, initiating events, IPLs, scenario frequency, risk decisions) | Document both manifestations (2001 CCPS print original; 2010 Wiley e-book DOI 10.1002/9780470935590), set authors to the organization 'Center for Chemical Process Safety (CCPS), AIChE', keep the full registered title (it matches the publisher), and remove the 'wrong author' implication. Only flag PARTIAL_BIBLIOGRAPHIC if a personal-author requirement is imposed by the schema. | Keep the 40 as PARTIAL_BIBLIOGRAPHIC / flag-not-proof, but revise the rationale: restore author lists from CrossRef/publisher where a DOI resolves, represent organizations explicitly (no surname overlap expected), and correct the overlap normalizer for suffixes such as 'Jr'. Do not downgrade claim support solely because of a no-overlap flag when the underlying source is publisher-verified.",
     "verification_status": "VERIFIED",
     "fields": [
       "FLD-PS-05"
@@ -6456,8 +6496,8 @@
     "url": "https://www.mdpi.com/2227-9717/12/2/251",
     "access_date": "2026-12-12",
     "publisher": "MDPI (Processes)",
-    "locator": "Vol. 12, No. 2, article 251; sections on PCA/PLS/ANN, benchmarks, real-world implementations",
-    "verification_status": "VERIFIED",
+    "locator": "Vol. 12, No. 2, article 251; sections on PCA/PLS/ANN, benchmarks, real-world implementations | (2026-12-17): full text inspected online (open-access PMC/MDPI); supports MTH-008 (PCA, Sec.3.1) and MTH-009 (PLS, Sec.3.2) definitions and CLM-PS00085/CLM-PS00086.",
+    "verification_status": "VERIFIED_FULL_TEXT",
     "fields": [
       "FLD-PS-07"
     ],
@@ -6587,7 +6627,7 @@
     "url": "https://www.siemens.com/en-us/products/gproms/process/",
     "access_date": "2026-12-12",
     "publisher": "Siemens Digital Industries Software",
-    "locator": "Product pages and data sheet (2020-2024): equation-oriented modelling, simulation, optimization, state estimation (EKF), MINLP solver, gFLARE flare system analysis | BIBLIO-ADJUDICATED (CORR-0031): Retain the weak-status flags; do not treat these statuses as evidence of correctness. Corroborate with an accessible, DOI-resolvable or official source before using any of the 37 to support precise quantitative claims; otherwise downgrade the dependent claim confidence.",
+    "locator": "Product pages and data sheet (2020-2024): equation-oriented modelling, simulation, optimization, state estimation (EKF), MINLP solver, gFLARE flare system analysis | Retain the weak-status flags; do not treat these statuses as evidence of correctness. Corroborate with an accessible, DOI-resolvable or official source before using any of the 37 to support precise quantitative claims; otherwise downgrade the dependent claim confidence.",
     "verification_status": "VERIFIED_VENDOR_CLAIM",
     "fields": [
       "FLD-PS-02",
@@ -8321,7 +8361,7 @@
     "url": "https://www.sciencedirect.com/book/9780750637602/mixing-in-the-process-industries",
     "access_date": "2026-12-12",
     "publisher": "Butterworth-Heinemann (Elsevier)",
-    "locator": "Ch. 1 Introduction to mixing problems; Ch. 7 Review of liquid mixing equipment; Ch. 8 Mixing of liquids in stirred tanks; Ch. 12 Static mixers; Ch. 14 Gas–liquid dispersion; Ch. 15 Suspension of solid particles; ISBN 978-0-7506-3760-2 | BIBLIO-ADJUDICATED (CORR-0027): For each of the 7 year-mismatch sources, record the manifestation explicitly rather than overwriting a year: SE0010 -> '1992 second-edition original; 1997 paperback (registered manifestation)'; PS0025 -> '1995 first publication; 1999 print edition'. For CCPS monographs set authors to the organization and suppress the author-overlap flag. Retain the registered title qualifiers where publisher evidence supports them.",
+    "locator": "Ch. 1 Introduction to mixing problems; Ch. 7 Review of liquid mixing equipment; Ch. 8 Mixing of liquids in stirred tanks; Ch. 12 Static mixers; Ch. 14 Gas–liquid dispersion; Ch. 15 Suspension of solid particles; ISBN 978-0-7506-3760-2 | For each of the 7 year-mismatch sources, record the manifestation explicitly rather than overwriting a year: SE0010 -> '1992 second-edition original; 1997 paperback (registered manifestation)'; PS0025 -> '1995 first publication; 1999 print edition'. For CCPS monographs set authors to the organization and suppress the author-overlap flag. Retain the registered title qualifiers where publisher evidence supports them.",
     "verification_status": "VERIFIED",
     "fields": [
       "FLD-SE-08"
@@ -8474,8 +8514,8 @@
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9418345/",
     "access_date": "2026-12-12",
     "publisher": "Royal Society of Chemistry",
-    "locator": "Nanoscale Advances 4(9), 2077–2089; Introduction evaluation-metrics paragraph; §3 gas separation; §4 Conclusion and outlook; Table 2",
-    "verification_status": "VERIFIED",
+    "locator": "Nanoscale Advances 4(9), 2077–2089; Introduction evaluation-metrics paragraph; §3 gas separation; §4 Conclusion and outlook; Table 2 | (2026-12-17): full text inspected online (open-access PMC/MDPI); supports MTH-028/MTH-029/TEC-013 definitions and CLM-SE00030..CLM-SE00036.",
+    "verification_status": "VERIFIED_FULL_TEXT",
     "fields": [
       "FLD-SE-04",
       "FLD-SE-09"
@@ -9181,7 +9221,7 @@
     "url": "https://www.cambridge.org/core/books/an-introduction-to-fluid-dynamics/18AA1576B9C579CE25621E80F9266993",
     "access_date": "2026-12-12",
     "publisher": "Cambridge University Press",
-    "locator": "Chapters 1-3 (kinematics, conservation laws), Chapters 5-7 (viscous flow, boundary layers), Chapter 9 (turbulence) | BIBLIO-ADJUDICATED (CORR-0025): Retain year=1967 as the original print edition and add an explicit edition note: 'DOI 10.1017/CBO9780511800955 resolves to the Cambridge University Press 2000 e-book/reissue (ISBN 9780511800955); original print first published 1967.' Alternatively store both years in an editions array; do not silently overwrite.",
+    "locator": "Chapters 1-3 (kinematics, conservation laws), Chapters 5-7 (viscous flow, boundary layers), Chapter 9 (turbulence) | Retain year=1967 as the original print edition and add an explicit edition note: 'DOI 10.1017/CBO9780511800955 resolves to the Cambridge University Press 2000 e-book/reissue (ISBN 9780511800955); original print first published 1967.' Alternatively store both years in an editions array; do not silently overwrite.",
     "verification_status": "VERIFIED_PUBLISHER_METADATA",
     "notes": "First published 1967; Cambridge Mathematical Library reissue 2000, ISBN 9780521663960. DOI is for the Cambridge digital edition. Metadata and book description confirmed on Cambridge Core. Retained on foundational merit despite age.",
     "fields": [
@@ -9675,5 +9715,25 @@
     "notes": "Open-access original research retrieved 2026-12-12; title, authors, journal, volume, pages, publication date and DOI confirmed on the Springer page. Provides measured values for a Carbopol microgel and addresses emulsions/foams/microgels as yield-stress fluids.",
     "doi_status": "REAL_DOI",
     "doi_value": "10.1007/s00397-024-01468-6"
+  },
+  {
+    "id": "SRC-EN0064",
+    "tier": "S5",
+    "title": "DOE Technical Targets for Onboard Hydrogen Storage for Light-Duty Vehicles",
+    "authors_or_org": "U.S. Department of Energy (Hydrogen Program / Fuel Cell Technologies Office)",
+    "year": 2019,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.energy.gov/cmei/fuels/doe-technical-targets-onboard-hydrogen-storage-light-duty-vehicles",
+    "access_date": "2026-12-18",
+    "publisher": "U.S. Department of Energy",
+    "locator": "Technical System Targets table (2020 / 2025 / ultimate): system gravimetric capacity (usable) 4.5 / 5.5 / 6.5 wt.%, system volumetric capacity 3.0 / 4.0 / 5.0 wt.% equivalent (0.030 / 0.040 / 0.050 kg H2/L), min/max delivery temperature -40/85 degC, operating ambient -40/60 degC (sun); targets are for a complete system including tank, material, valves, regulators, piping, mounting brackets, insulation and added cooling (footnote a); page last updated 26 Dec 2019 — full page text inspected",
+    "verification_status": "VERIFIED_OFFICIAL_SOURCE_TEXT",
+    "fields": [
+      "FLD-EN-02"
+    ],
+    "notes": "Registered in CONTENT-RELEASE-1.10 with corrected CLM-EN00062 to replace the superseded previous-ultimate 7.5 wt.% value cited via SRC-EN0049 with the current DOE system targets. System-level targets must not be read as material-only capacities.",
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
   }
 ]

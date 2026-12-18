@@ -120,7 +120,7 @@ Recent work couples solvent screening with column dimensioning and solvent recov
 | `FLD-TF-03` | related_to | liquid–liquid equilibrium and activity models [CLM-SE00021] |
 | `FLD-TF-01` | related_to | drop and multiphase hydrodynamics [CLM-SE00024] |
 | `FLD-SE-01` | related_to | solvent recovery and azeotropic raffinate treatment [CLM-SE00022][CLM-SE00025] |
-| `FLD-PI-08` | serves_application | hydrometallurgical metal separation [CLM-SE00023] |
+| `FLD-PI-08` | related_to | hydrometallurgical metal separation [CLM-SE00023] |
 | `TEC-005` | employs_technology | agitated extractor [CLM-SE00026] |
 | `MTH-001` | uses_method | multiscale CFD of column hydrodynamics [CLM-SE00024] |
 | `MTH-032` | uses_method | total-cost solvent ranking [CLM-SE00022] |

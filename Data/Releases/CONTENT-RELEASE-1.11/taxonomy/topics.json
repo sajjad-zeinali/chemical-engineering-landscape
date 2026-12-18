@@ -1,0 +1,3656 @@
+[
+  {
+    "entity": "topic",
+    "id": "TOP-BI-01",
+    "field_id": "FLD-BI-01",
+    "name": "Oxygen transfer and kLa in bioreactors",
+    "description": "Objects of study: gas-liquid oxygen transfer, volumetric mass-transfer coefficient, dissolved-oxygen gradients, and the coupling of oxygen supply to microbial uptake.",
+    "question_ids": [
+      "QST-BI-01",
+      "QST-BI-02"
+    ],
+    "source_ids": [
+      "SRC-BI0001",
+      "SRC-BI0007"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-02",
+    "field_id": "FLD-BI-01",
+    "name": "Bioreactor scale-up and scale-down",
+    "description": "Objects of study: criteria for transferring a bioprocess across vessel sizes (constant kLa, P/V, vvm, mixing time, shear) and laboratory models that reproduce large-scale heterogeneity.",
+    "question_ids": [
+      "QST-BI-03",
+      "QST-BI-04"
+    ],
+    "source_ids": [
+      "SRC-BI0001",
+      "SRC-BI0007"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-03",
+    "field_id": "FLD-BI-01",
+    "name": "Sterile operation and contamination control",
+    "description": "Objects of study: sterilization kinetics, sterilisation-in-place/cleaning-in-place, and maintenance of defined cultures over production time.",
+    "question_ids": [
+      "QST-BI-05"
+    ],
+    "source_ids": [
+      "SRC-BI0005",
+      "SRC-BI0006"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-04",
+    "field_id": "FLD-BI-01",
+    "name": "Kinetics-coupled bioreactor design",
+    "description": "Objects of study: integration of growth and product-formation kinetics with mixing, heat removal and transport in reactor configuration selection.",
+    "question_ids": [
+      "QST-BI-06",
+      "QST-BI-07"
+    ],
+    "source_ids": [
+      "SRC-BI0002",
+      "SRC-BI0003"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-05",
+    "field_id": "FLD-BI-02",
+    "name": "Strain and process development",
+    "description": "Objects of study: classical strain improvement, systems metabolic engineering, feed profiles and performance metrics (titre, rate, yield).",
+    "question_ids": [
+      "QST-BI-08",
+      "QST-BI-09"
+    ],
+    "source_ids": [
+      "SRC-BI0013"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-06",
+    "field_id": "FLD-BI-02",
+    "name": "Enzyme stability and immobilisation",
+    "description": "Objects of study: operational enzyme stability, additive effects, immobilisation chemistry and reactor reuse of biocatalysts.",
+    "question_ids": [
+      "QST-BI-10",
+      "QST-BI-11"
+    ],
+    "source_ids": [
+      "SRC-BI0011",
+      "SRC-BI0012",
+      "SRC-RE0019"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-07",
+    "field_id": "FLD-BI-02",
+    "name": "Media design and sterilisation",
+    "description": "Objects of study: medium composition, sterilisation of medium and equipment, and effects on contamination and yield.",
+    "question_ids": [
+      "QST-BI-12"
+    ],
+    "source_ids": [
+      "SRC-BI0005",
+      "SRC-BI0003"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-08",
+    "field_id": "FLD-BI-02",
+    "name": "Fermentation modes and downstream integration",
+    "description": "Objects of study: batch/fed-batch/continuous operation and how broth composition determines recovery difficulty.",
+    "question_ids": [
+      "QST-BI-13"
+    ],
+    "source_ids": [
+      "SRC-BI0004",
+      "SRC-BI0009"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-09",
+    "field_id": "FLD-BI-03",
+    "name": "Primary recovery and clarification",
+    "description": "Objects of study: cell removal, depth filtration, harvest yield and impurity carryover into capture steps.",
+    "question_ids": [
+      "QST-BI-14"
+    ],
+    "source_ids": [
+      "SRC-BI0045"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-10",
+    "field_id": "FLD-BI-03",
+    "name": "Affinity capture and chromatographic polishing",
+    "description": "Objects of study: Protein A capture, ion-exchange and hydrophobic-interaction polishing, selectivity and resolution.",
+    "question_ids": [
+      "QST-BI-15",
+      "QST-BI-16"
+    ],
+    "source_ids": [
+      "SRC-BI0045",
+      "SRC-BI0046"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-11",
+    "field_id": "FLD-BI-03",
+    "name": "Viral clearance and sterile filtration",
+    "description": "Objects of study: low-pH inactivation, virus-removal filtration, sterilising-filter compatibility and validated log reduction.",
+    "question_ids": [
+      "QST-BI-17"
+    ],
+    "source_ids": [
+      "SRC-BI0045",
+      "SRC-BI0029"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-12",
+    "field_id": "FLD-BI-03",
+    "name": "Alternative and continuous bioseparation media",
+    "description": "Objects of study: membrane adsorbers, monoliths, ordered 3D-printed phases and continuous chromatographic operation.",
+    "question_ids": [
+      "QST-BI-18"
+    ],
+    "source_ids": [
+      "SRC-BI0047"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-13",
+    "field_id": "FLD-BI-03",
+    "name": "Formulation and final drug-substance preparation",
+    "description": "Objects of study: ultrafiltration/diafiltration, buffer exchange, concentration, and process validation of the complete purification train.",
+    "question_ids": [
+      "QST-BI-19"
+    ],
+    "source_ids": [
+      "SRC-BI0045",
+      "SRC-BI0030"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-14",
+    "field_id": "FLD-BI-04",
+    "name": "Genome-scale metabolic reconstruction",
+    "description": "Objects of study: draft reconstruction, gap filling, annotation quality and standards for a curated genome-scale model.",
+    "question_ids": [
+      "QST-BI-20",
+      "QST-BI-21"
+    ],
+    "source_ids": [
+      "SRC-BI0014",
+      "SRC-BI0024"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-15",
+    "field_id": "FLD-BI-04",
+    "name": "Flux analysis and model validation",
+    "description": "Objects of study: FBA, FVA, thermodynamic constraints, 13C flux analysis and the underdetermination of flux states.",
+    "question_ids": [
+      "QST-BI-22",
+      "QST-BI-23"
+    ],
+    "source_ids": [
+      "SRC-BI0016",
+      "SRC-BI0015",
+      "SRC-BI0022"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-16",
+    "field_id": "FLD-BI-04",
+    "name": "Model-guided strain design",
+    "description": "Objects of study: bilevel optimisation, growth coupling, knockout strategies and prediction of biological capabilities.",
+    "question_ids": [
+      "QST-BI-24",
+      "QST-BI-25"
+    ],
+    "source_ids": [
+      "SRC-BI0021",
+      "SRC-BI0023",
+      "SRC-BI0013"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-17",
+    "field_id": "FLD-BI-04",
+    "name": "Synthetic circuits and genome engineering",
+    "description": "Objects of study: bistable switches, oscillators, multiplex genome engineering and modular pathway assembly.",
+    "question_ids": [
+      "QST-BI-26",
+      "QST-BI-27"
+    ],
+    "source_ids": [
+      "SRC-BI0017",
+      "SRC-BI0018",
+      "SRC-BI0019"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-18",
+    "field_id": "FLD-BI-04",
+    "name": "Dynamic regulation and systems biology",
+    "description": "Objects of study: biosensor-regulator systems, multi-omics integration and context-specific network models.",
+    "question_ids": [
+      "QST-BI-28"
+    ],
+    "source_ids": [
+      "SRC-BI0013",
+      "SRC-BI0023"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-19",
+    "field_id": "FLD-BI-05",
+    "name": "Liposome formulation and manufacturing",
+    "description": "Objects of study: phospholipid vesicle classification, preparation methods, loading, purification, scale-up and sterilising filtration.",
+    "question_ids": [
+      "QST-BI-29",
+      "QST-BI-30"
+    ],
+    "source_ids": [
+      "SRC-BI0025",
+      "SRC-BI0029"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-20",
+    "field_id": "FLD-BI-05",
+    "name": "Polymeric micelles",
+    "description": "Objects of study: block-copolymer self-assembly, critical micelle concentration, hydrophobic drug solubilisation and micelle stability after dilution.",
+    "question_ids": [
+      "QST-BI-31",
+      "QST-BI-32"
+    ],
+    "source_ids": [
+      "SRC-BI0026",
+      "SRC-BI0027"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-21",
+    "field_id": "FLD-BI-05",
+    "name": "Controlled-release systems",
+    "description": "Objects of study: diffusion-, swelling- and degradation-controlled release, matrix and reservoir architectures, implantable systems.",
+    "question_ids": [
+      "QST-BI-33",
+      "QST-BI-34"
+    ],
+    "source_ids": [
+      "SRC-BI0028",
+      "SRC-BI0048"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-22",
+    "field_id": "FLD-BI-05",
+    "name": "Pharmaceutical process validation and CMC",
+    "description": "Objects of study: lifecycle process validation, critical process parameters, in vitro release testing and recognised analytical standards.",
+    "question_ids": [
+      "QST-BI-35",
+      "QST-BI-36"
+    ],
+    "source_ids": [
+      "SRC-BI0030",
+      "SRC-BI0049",
+      "SRC-BI0031"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-23",
+    "field_id": "FLD-BI-05",
+    "name": "Lipid nanoparticles for genetic drugs",
+    "description": "Objects of study: continuity between liposome and LNP design, particle size, encapsulation, circulation longevity and scalable manufacture.",
+    "question_ids": [
+      "QST-BI-37"
+    ],
+    "source_ids": [
+      "SRC-BI0031"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-24",
+    "field_id": "FLD-BI-06",
+    "name": "Biocompatibility and regulatory evaluation",
+    "description": "Objects of study: biological evaluation of devices, endpoint selection by contact type and duration, risk-based test justification, and standards transitions.",
+    "question_ids": [
+      "QST-BI-38",
+      "QST-BI-39"
+    ],
+    "source_ids": [
+      "SRC-BI0043",
+      "SRC-BI0050"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-25",
+    "field_id": "FLD-BI-06",
+    "name": "Scaffolds and biomaterials",
+    "description": "Objects of study: scaffold material chemistry, degradation, pore architecture, surface cues and mechanical compatibility.",
+    "question_ids": [
+      "QST-BI-40",
+      "QST-BI-41"
+    ],
+    "source_ids": [
+      "SRC-BI0038",
+      "SRC-BI0039",
+      "SRC-BI0042"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-26",
+    "field_id": "FLD-BI-06",
+    "name": "Three-dimensional bioprinting",
+    "description": "Objects of study: bioink formulation, layer-by-layer fabrication, cell viability and vascularisation of printed constructs.",
+    "question_ids": [
+      "QST-BI-42",
+      "QST-BI-43"
+    ],
+    "source_ids": [
+      "SRC-BI0041"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-27",
+    "field_id": "FLD-BI-06",
+    "name": "Organs-on-chips and microfluidic cell analysis",
+    "description": "Objects of study: microengineered cell culture, perfusion, gradients, tissue-interface models and their use in mechanistic studies.",
+    "question_ids": [
+      "QST-BI-44",
+      "QST-BI-45"
+    ],
+    "source_ids": [
+      "SRC-EM0013"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-28",
+    "field_id": "FLD-BI-06",
+    "name": "Biosensors",
+    "description": "Objects of study: recognition elements, transduction principles, selectivity, stability and calibration in biological matrices.",
+    "question_ids": [
+      "QST-BI-46"
+    ],
+    "source_ids": [
+      "SRC-BI0044"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-29",
+    "field_id": "FLD-BI-07",
+    "name": "Thermal and non-thermal preservation",
+    "description": "Objects of study: microbial inactivation kinetics, dehydration, high hydrostatic pressure and combined preservation hurdles.",
+    "question_ids": [
+      "QST-BI-47",
+      "QST-BI-48"
+    ],
+    "source_ids": [
+      "SRC-BI0033",
+      "SRC-BI0034",
+      "SRC-BI0035"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-30",
+    "field_id": "FLD-BI-07",
+    "name": "Food safety and HACCP",
+    "description": "Objects of study: hazard analysis, critical control points, prerequisite hygiene programmes and national risk-based control systems.",
+    "question_ids": [
+      "QST-BI-49",
+      "QST-BI-50"
+    ],
+    "source_ids": [
+      "SRC-BI0036",
+      "SRC-BI0037"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-31",
+    "field_id": "FLD-BI-07",
+    "name": "Food packaging and labelling",
+    "description": "Objects of study: containment, modified atmospheres, shelf-life extension and accurate labelling within regulatory control.",
+    "question_ids": [
+      "QST-BI-51"
+    ],
+    "source_ids": [
+      "SRC-BI0036",
+      "SRC-BI0037"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-32",
+    "field_id": "FLD-BI-07",
+    "name": "Dehydration and water activity",
+    "description": "Objects of study: water removal mechanisms, water activity, drying kinetics and product stability.",
+    "question_ids": [
+      "QST-BI-52"
+    ],
+    "source_ids": [
+      "SRC-BI0033"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-33",
+    "field_id": "FLD-BI-07",
+    "name": "Nutraceuticals and functional foods",
+    "description": "Objects of study: bioactive compound retention, functional-food formulation and stability. Evidence in this batch is insufficient for dedicated claims.",
+    "question_ids": [
+      "QST-BI-53"
+    ],
+    "source_ids": []
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-34",
+    "field_id": "FLD-BI-01",
+    "name": "Industrial-scale hydrodynamics and oxygen-transfer characterisation",
+    "description": "Objects of study: industrial-scale mixing times, local kL and OTR fields, kLa measurement methods, oxygen uptake demand and cell-line-specific hydrodynamic stress thresholds.",
+    "question_ids": [
+      "QST-BI-54"
+    ],
+    "source_ids": [
+      "SRC-BI0051",
+      "SRC-BI0052",
+      "SRC-BI0053",
+      "SRC-BI0054"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-35",
+    "field_id": "FLD-BI-02",
+    "name": "Enzyme operational stability and immobilisation chemistry",
+    "description": "Objects of study: enzyme half-life and inactivation constants, multipoint covalent attachment, cross-linked enzyme aggregates, recycle stability and continuous-flow operation.",
+    "question_ids": [
+      "QST-BI-55"
+    ],
+    "source_ids": [
+      "SRC-BI0055",
+      "SRC-BI0056"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-36",
+    "field_id": "FLD-BI-03",
+    "name": "Quantitative purification performance and alternative media",
+    "description": "Objects of study: host-cell-protein log reduction, step yield, resin and membrane binding capacity, 3D-printed ordered phases and continuous versus batch chromatography productivity.",
+    "question_ids": [
+      "QST-BI-56"
+    ],
+    "source_ids": [
+      "SRC-BI0057",
+      "SRC-BI0058",
+      "SRC-BI0059",
+      "SRC-BI0060"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-37",
+    "field_id": "FLD-BI-04",
+    "name": "Achieved production metrics of engineered strains",
+    "description": "Objects of study: reported fed-batch titer, yield and productivity for specifically engineered strains and heterologous natural-product pathways.",
+    "question_ids": [
+      "QST-BI-57"
+    ],
+    "source_ids": [
+      "SRC-BI0061",
+      "SRC-BI0062"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-38",
+    "field_id": "FLD-BI-05",
+    "name": "Nanocarrier circulation and release characterisation",
+    "description": "Objects of study: liposome size/lamellarity effects, PEGylation and accelerated blood clearance, formulation-specific half-life values and the assumptions of the Higuchi matrix-release equation.",
+    "question_ids": [
+      "QST-BI-58"
+    ],
+    "source_ids": [
+      "SRC-BI0063",
+      "SRC-BI0064",
+      "SRC-BI0065"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-39",
+    "field_id": "FLD-BI-06",
+    "name": "Printed scaffold structure-viability relationships",
+    "description": "Objects of study: pore size, porosity and pore shape versus cell proliferation; extrusion pressure, nozzle geometry, viscosity and temperature versus post-printing viability.",
+    "question_ids": [
+      "QST-BI-59"
+    ],
+    "source_ids": [
+      "SRC-BI0066",
+      "SRC-BI0067"
+    ]
+  },
+  {
+    "entity": "topic",
+    "id": "TOP-BI-40",
+    "field_id": "FLD-BI-07",
+    "name": "Thermal-process parameters and nutraceutical stability",
+    "description": "Objects of study: D, z and F0 values for low-acid canned foods, the 12D botulinum cook, and encapsulation of heat-labile bioactive compounds for functional foods.",
+    "question_ids": [
+      "QST-BI-60"
+    ],
+    "source_ids": [
+      "SRC-BI0068",
+      "SRC-BI0069",
+      "SRC-BI0070"
+    ]
+  },
+  {
+    "id": "TOP-EM-01",
+    "field_id": "FLD-EM-01",
+    "name": "Physics-constrained learning for chemical systems",
+    "description": "Development of learning architectures and training procedures whose loss or architecture enforces conservation laws, constitutive relations or thermodynamic consistency for chemical systems. The object of study is the learning method itself, not its use in a reactor or separation. Covers SUB-EM-01-01 (PINNs).",
+    "question_ids": [
+      "QST-EM-01",
+      "QST-EM-02"
+    ],
+    "source_ids": [
+      "SRC-EM0002",
+      "SRC-EM0003",
+      "SRC-EM0004"
+    ]
+  },
+  {
+    "id": "TOP-EM-02",
+    "field_id": "FLD-EM-01",
+    "name": "Hybrid and interpretable surrogate modelling",
+    "description": "Combining parametric process knowledge with nonparametric data-driven components, and making the resulting model's behaviour auditable. Covers SUB-EM-01-02 (surrogates) and SUB-EM-01-04 (interpretable ML).",
+    "question_ids": [
+      "QST-EM-03",
+      "QST-EM-04"
+    ],
+    "source_ids": [
+      "SRC-EM0001",
+      "SRC-EM0004"
+    ]
+  },
+  {
+    "id": "TOP-EM-03",
+    "field_id": "FLD-EM-01",
+    "name": "Generative and inverse molecular models",
+    "description": "Methods that generate candidate molecular or material structures conditional on target properties, including the training objectives and validity constraints that make generated structures chemically meaningful. Covers SUB-EM-01-03 (generative models) and SUB-EM-01-05 (ML screening).",
+    "question_ids": [
+      "QST-EM-05",
+      "QST-EM-06"
+    ],
+    "source_ids": [
+      "SRC-EM0005",
+      "SRC-EM0001"
+    ]
+  },
+  {
+    "id": "TOP-EM-04",
+    "field_id": "FLD-EM-02",
+    "name": "Ensemble sampling, free energy and rare events",
+    "description": "Development and validation of Monte Carlo, molecular dynamics, GCMC and enhanced-sampling algorithms for equilibrium properties, free energies and rare transitions, including coarse-grained representations. Covers SUB-EM-02-01 and SUB-EM-02-05.",
+    "question_ids": [
+      "QST-EM-07",
+      "QST-EM-08"
+    ],
+    "source_ids": [
+      "SRC-EM0006",
+      "SRC-EM0007"
+    ]
+  },
+  {
+    "id": "TOP-EM-05",
+    "field_id": "FLD-EM-02",
+    "name": "Electronic-structure methods and approximate functionals",
+    "description": "The development of quantum-chemical and density-functional methods, including the construction and limits of exchange-correlation approximations, as an object of study for chemical systems. Covers SUB-EM-02-02 and SUB-EM-02-04.",
+    "question_ids": [
+      "QST-EM-09",
+      "QST-EM-10"
+    ],
+    "source_ids": [
+      "SRC-EM0008"
+    ]
+  },
+  {
+    "id": "TOP-EM-06",
+    "field_id": "FLD-EM-02",
+    "name": "Predictive molecular thermodynamics from molecular structure",
+    "description": "Development of structure-based thermodynamic models such as COSMO-RS and SAFT that predict phase equilibria and mixture properties from molecular information. Covers SUB-EM-02-03.",
+    "question_ids": [
+      "QST-EM-11",
+      "QST-EM-12"
+    ],
+    "source_ids": [
+      "SRC-EM0009",
+      "SRC-EM0010"
+    ]
+  },
+  {
+    "id": "TOP-EM-07",
+    "field_id": "FLD-EM-03",
+    "name": "Low-Reynolds-number transport and mixing in microchannels",
+    "description": "Study of how laminar flow, diffusion-dominated mixing and surface-dominated forces determine transport and reaction in micrometre-scale conduits, and how channel geometry controls these effects. Covers SUB-EM-03-01 and SUB-EM-03-02.",
+    "question_ids": [
+      "QST-EM-13",
+      "QST-EM-14"
+    ],
+    "source_ids": [
+      "SRC-EM0011",
+      "SRC-EM0012"
+    ]
+  },
+  {
+    "id": "TOP-EM-08",
+    "field_id": "FLD-EM-03",
+    "name": "Integrated lab-on-chip analysis and sensing",
+    "description": "Study of how sample preparation, transport, reaction, separation and detection can be combined on a single chip, and how integration changes accuracy, throughput and contamination risk. Covers SUB-EM-03-04.",
+    "question_ids": [
+      "QST-EM-15",
+      "QST-EM-16"
+    ],
+    "source_ids": [
+      "SRC-EM0011",
+      "SRC-EM0013"
+    ]
+  },
+  {
+    "id": "TOP-EM-09",
+    "field_id": "FLD-EM-03",
+    "name": "Organ-on-chip as an engineered microphysiological system",
+    "description": "Study of whether microfluidic cell-culture devices can reproduce organ-level functions and how fluidic, mechanical and biochemical cues must be controlled to do so. Covers SUB-EM-03-03.",
+    "question_ids": [
+      "QST-EM-17",
+      "QST-EM-18"
+    ],
+    "source_ids": [
+      "SRC-EM0013"
+    ]
+  },
+  {
+    "id": "TOP-EM-10",
+    "field_id": "FLD-EM-04",
+    "name": "Skin-conformal epidermal sensing",
+    "description": "Study of the mechanics and electronics of sensors whose effective stiffness and thickness are matched to skin, including signal fidelity under deformation. Covers SUB-EM-04-01 and SUB-EM-04-04.",
+    "question_ids": [
+      "QST-EM-19",
+      "QST-EM-20"
+    ],
+    "source_ids": [
+      "SRC-EM0014",
+      "SRC-EM0017"
+    ]
+  },
+  {
+    "id": "TOP-EM-11",
+    "field_id": "FLD-EM-04",
+    "name": "Triboelectric self-powered sensing and harvesting",
+    "description": "Study of contact-electrification-based transducers as both energy harvesters and active sensors, including mode selection and charge-transfer limits. Covers SUB-EM-04-02.",
+    "question_ids": [
+      "QST-EM-21",
+      "QST-EM-22"
+    ],
+    "source_ids": [
+      "SRC-EM0015",
+      "SRC-EM0016"
+    ]
+  },
+  {
+    "id": "TOP-EM-12",
+    "field_id": "FLD-EM-04",
+    "name": "Printed and flexible electronics fabrication",
+    "description": "Study of ink formulation, substrate interaction and printing-process control for producing conformable electronic and sensing circuits. Covers SUB-EM-04-03.",
+    "question_ids": [
+      "QST-EM-23",
+      "QST-EM-24"
+    ],
+    "source_ids": [
+      "SRC-EM0018"
+    ]
+  },
+  {
+    "id": "TOP-EM-13",
+    "field_id": "FLD-EM-05",
+    "name": "Descriptors and representations for materials",
+    "description": "Study of which structural, compositional and process descriptors make material-property relationships learnable and transferable across chemistry spaces. Covers SUB-EM-05-02.",
+    "question_ids": [
+      "QST-EM-25",
+      "QST-EM-26"
+    ],
+    "source_ids": [
+      "SRC-EM0021",
+      "SRC-EM0019"
+    ]
+  },
+  {
+    "id": "TOP-EM-14",
+    "field_id": "FLD-EM-05",
+    "name": "High-throughput computation and open materials databases",
+    "description": "Study of how systematic calculation, FAIR data and persistent identifiers change the throughput and reproducibility of materials screening. Covers SUB-EM-05-01.",
+    "question_ids": [
+      "QST-EM-27",
+      "QST-EM-28"
+    ],
+    "source_ids": [
+      "SRC-EM0020"
+    ]
+  },
+  {
+    "id": "TOP-EM-15",
+    "field_id": "FLD-EM-05",
+    "name": "Uncertainty-guided search and generative inverse design",
+    "description": "Study of how uncertainty estimates and generative models can direct search toward target properties with fewer candidate evaluations. Covers SUB-EM-05-03 and SUB-EM-05-04.",
+    "question_ids": [
+      "QST-EM-29",
+      "QST-EM-30"
+    ],
+    "source_ids": [
+      "SRC-EM0019",
+      "SRC-EM0005"
+    ]
+  },
+  {
+    "id": "TOP-EM-16",
+    "field_id": "FLD-EM-06",
+    "name": "Closed-loop self-driving laboratory architectures",
+    "description": "Study of how hardware control, measurement and decision software are arranged into a loop that plans and executes its own next experiment. Covers SUB-EM-06-01 and SUB-EM-06-04.",
+    "question_ids": [
+      "QST-EM-31",
+      "QST-EM-32"
+    ],
+    "source_ids": [
+      "SRC-EM0023",
+      "SRC-EM0024"
+    ]
+  },
+  {
+    "id": "TOP-EM-17",
+    "field_id": "FLD-EM-06",
+    "name": "Bayesian optimisation and experimental planning",
+    "description": "Study of acquisition functions, batch strategies and constraints that determine which experiment is worth running next under uncertainty. Covers SUB-EM-06-02.",
+    "question_ids": [
+      "QST-EM-33",
+      "QST-EM-34"
+    ],
+    "source_ids": [
+      "SRC-EM0023",
+      "SRC-EM0019"
+    ]
+  },
+  {
+    "id": "TOP-EM-18",
+    "field_id": "FLD-EM-06",
+    "name": "Digital twins and online model updating (synchronisation and uncertainty)",
+    "description": "Study of how a dynamic virtual counterpart stays synchronized with a physical plant through data assimilation, model updating and uncertainty tracking. Covers SUB-EM-06-03.",
+    "question_ids": [
+      "QST-EM-35",
+      "QST-EM-36"
+    ],
+    "source_ids": [
+      "SRC-EM0025",
+      "SRC-EM0004"
+    ]
+  },
+  {
+    "id": "TOP-EM-19",
+    "field_id": "FLD-EM-02",
+    "name": "Machine-learned interatomic potentials and transferability",
+    "description": "Development of learned potential-energy surfaces that approach electronic-structure accuracy at molecular-dynamics scale, including data generation, descriptors, algorithm choice, transferability, generalization and accuracy-complexity trade-offs. The object of study is the potential model and its validation, not a specific materials application.",
+    "question_ids": [
+      "QST-EM-37",
+      "QST-EM-38"
+    ],
+    "source_ids": [
+      "SRC-EM0026",
+      "SRC-EM0027"
+    ]
+  },
+  {
+    "id": "TOP-EN-01",
+    "field_id": "FLD-EN-01",
+    "name": "Oxygen reduction and evolution electrocatalysis",
+    "description": "Object of study: the interfacial reaction kinetics of ORR/OER (and HOR/HER) on electrode surfaces in acidic and alkaline electrolytes, including catalyst active-site structure, support interactions and degradation. Uses subfields SUB-EN-01-01 (HER/ORR/OER) and SUB-EN-01-05 (membrane-electrode assemblies).",
+    "question_ids": [
+      "QST-EN-01",
+      "QST-EN-02"
+    ],
+    "source_ids": [
+      "SRC-EN0002",
+      "SRC-EN0003",
+      "SRC-EN0006"
+    ]
+  },
+  {
+    "id": "TOP-EN-02",
+    "field_id": "FLD-EN-01",
+    "name": "Redox-flow batteries for long-duration stationary storage",
+    "description": "Object of study: redox couples, electrolyte chemistry, membrane transport and stack scaling in flow batteries, including the all-vanadium system and alternatives. Uses subfield SUB-EN-01-03 (redox-flow batteries).",
+    "question_ids": [
+      "QST-EN-03",
+      "QST-EN-04"
+    ],
+    "source_ids": [
+      "SRC-EN0004",
+      "SRC-EN0005"
+    ]
+  },
+  {
+    "id": "TOP-EN-03",
+    "field_id": "FLD-EN-02",
+    "name": "Low-carbon hydrogen production routes",
+    "description": "Object of study: hydrogen production by reforming and by water electrolysis (alkaline, PEM, solid oxide, AEM), including coupling to variable renewable power. Uses subfields SUB-EN-02-01 and SUB-EN-02-02.",
+    "question_ids": [
+      "QST-EN-05",
+      "QST-EN-06"
+    ],
+    "source_ids": [
+      "SRC-EN0007",
+      "SRC-EN0008",
+      "SRC-EN0045"
+    ]
+  },
+  {
+    "id": "TOP-EN-04",
+    "field_id": "FLD-EN-02",
+    "name": "Hydrogen storage, safety and delivery economics",
+    "description": "Object of study: storage of hydrogen in compressed, liquefied and material-based forms, together with safety characteristics and delivered-cost drivers. Uses subfields SUB-EN-02-03 and SUB-EN-02-05.",
+    "question_ids": [
+      "QST-EN-07",
+      "QST-EN-08"
+    ],
+    "source_ids": [
+      "SRC-EN0007",
+      "SRC-EN0008",
+      "SRC-EN0049",
+      "SRC-EN0050",
+      "SRC-EN0051",
+      "SRC-EN0052",
+      "SRC-EN0053"
+    ]
+  },
+  {
+    "id": "TOP-EN-05",
+    "field_id": "FLD-EN-03",
+    "name": "Biomass pyrolysis and gasification mechanism and products",
+    "description": "Object of study: thermal decomposition of lignocellulosic feedstocks, product slates (bio-oil, biochar, syngas), kinetics and reactor configurations. Uses subfield SUB-EN-03-02 (pyrolysis/gasification).",
+    "question_ids": [
+      "QST-EN-09",
+      "QST-EN-10"
+    ],
+    "source_ids": [
+      "SRC-EN0011",
+      "SRC-EN0012",
+      "SRC-EN0013",
+      "SRC-EN0046"
+    ]
+  },
+  {
+    "id": "TOP-EN-06",
+    "field_id": "FLD-EN-03",
+    "name": "Bioenergy resource assessment and deployment",
+    "description": "Object of study: the contribution of solid biofuels, biogas and renewable municipal waste to energy supply, and the cost competitiveness of renewable conversion including geothermal. Uses subfields SUB-EN-03-03 and SUB-EN-03-04.",
+    "question_ids": [
+      "QST-EN-11",
+      "QST-EN-12"
+    ],
+    "source_ids": [
+      "SRC-EN0009",
+      "SRC-EN0010"
+    ]
+  },
+  {
+    "id": "TOP-EN-07",
+    "field_id": "FLD-EN-04",
+    "name": "Molten-salt and high-temperature latent thermal storage",
+    "description": "Object of study: sensible and latent heat storage media, temperature limits, freeze protection, tank design and coupling to concentrating solar power. Uses subfields SUB-EN-04-01 and SUB-EN-04-02.",
+    "question_ids": [
+      "QST-EN-13",
+      "QST-EN-14"
+    ],
+    "source_ids": [
+      "SRC-EN0014",
+      "SRC-EN0015",
+      "SRC-EN0016",
+      "SRC-EN0017",
+      "SRC-EN0047"
+    ]
+  },
+  {
+    "id": "TOP-EN-08",
+    "field_id": "FLD-EN-04",
+    "name": "Thermochemical storage for long-duration heat",
+    "description": "Object of study: reversible chemical reactions and sorption systems that store heat as chemical potential, aimed at near-lossless seasonal storage. Uses subfield SUB-EN-04-03.",
+    "question_ids": [
+      "QST-EN-15",
+      "QST-EN-16"
+    ],
+    "source_ids": [
+      "SRC-EN0014",
+      "SRC-EN0047"
+    ]
+  },
+  {
+    "id": "TOP-EN-09",
+    "field_id": "FLD-EN-05",
+    "name": "Post-combustion CO2 capture by reversible amine absorption",
+    "description": "Object of study: the capture half of the CCS chain — solvent chemistry, absorber/stripper performance, regeneration energy and degradation — located at the boundary with FLD-SE-02. Uses subfield SUB-EN-05-01.",
+    "question_ids": [
+      "QST-EN-17",
+      "QST-EN-18"
+    ],
+    "source_ids": [
+      "SRC-EN0018",
+      "SRC-EN0020"
+    ]
+  },
+  {
+    "id": "TOP-EN-10",
+    "field_id": "FLD-EN-05",
+    "name": "CO2 conversion to methanol and hydrocarbon fuels",
+    "description": "Object of study: catalytic and non-catalytic transformation of captured CO2 into energy carriers and chemicals, including Cu/ZnO-based hydrogenation and Fischer-Tropsch routes. Uses subfield SUB-EN-05-02.",
+    "question_ids": [
+      "QST-EN-19",
+      "QST-EN-20"
+    ],
+    "source_ids": [
+      "SRC-EN0021",
+      "SRC-EN0020",
+      "SRC-EN0019"
+    ]
+  },
+  {
+    "id": "TOP-EN-11",
+    "field_id": "FLD-EN-05",
+    "name": "Geological storage and long-term containment of CO2",
+    "description": "Object of study: supercritical CO2 injection, plume migration, trapping mechanisms, caprock integrity and monitoring. Uses subfield SUB-EN-05-03; boundary with FLD-PI-07 for underground storage.",
+    "question_ids": [
+      "QST-EN-21",
+      "QST-EN-22"
+    ],
+    "source_ids": [
+      "SRC-EN0018",
+      "SRC-EN0023"
+    ]
+  },
+  {
+    "id": "TOP-EN-12",
+    "field_id": "FLD-EN-06",
+    "name": "NOx control by selective catalytic and non-catalytic reduction",
+    "description": "Object of study: reaction pathways, reductant selection, temperature windows and catalyst deactivation in SCR/SNCR. Uses subfield SUB-EN-06-03.",
+    "question_ids": [
+      "QST-EN-23",
+      "QST-EN-24"
+    ],
+    "source_ids": [
+      "SRC-EN0024",
+      "SRC-EN0027"
+    ]
+  },
+  {
+    "id": "TOP-EN-13",
+    "field_id": "FLD-EN-06",
+    "name": "Particulate, acid-gas and VOC control",
+    "description": "Object of study: capture of PM by fabric filters/ESPs, acid-gas removal by scrubbing, and VOC abatement; includes monitoring of stack emissions. Uses subfields SUB-EN-06-01, SUB-EN-06-02, SUB-EN-06-04 and SUB-EN-06-05.",
+    "question_ids": [
+      "QST-EN-25",
+      "QST-EN-26"
+    ],
+    "source_ids": [
+      "SRC-EN0024",
+      "SRC-EN0025",
+      "SRC-EN0026",
+      "SRC-EN0027",
+      "SRC-EN0055",
+      "SRC-EN0056"
+    ]
+  },
+  {
+    "id": "TOP-EN-14",
+    "field_id": "FLD-EN-07",
+    "name": "Membrane bioreactors and membrane-based water reuse",
+    "description": "Object of study: integration of biological treatment with MF/UF/NF/RO separation for reuse, including fouling control and product-water quality. Uses subfield SUB-EN-07-01; boundary with FLD-SE-05 for membrane science.",
+    "question_ids": [
+      "QST-EN-27",
+      "QST-EN-28"
+    ],
+    "source_ids": [
+      "SRC-EN0028",
+      "SRC-EN0030",
+      "SRC-EN0029"
+    ]
+  },
+  {
+    "id": "TOP-EN-15",
+    "field_id": "FLD-EN-07",
+    "name": "Advanced oxidation of refractory micropollutants",
+    "description": "Object of study: hydroxyl- and sulfate-radical generation, contaminant transformation pathways and the toxicology of treated effluent. Uses subfield SUB-EN-07-02.",
+    "question_ids": [
+      "QST-EN-29",
+      "QST-EN-30"
+    ],
+    "source_ids": [
+      "SRC-EN0031",
+      "SRC-EN0032",
+      "SRC-EN0048"
+    ]
+  },
+  {
+    "id": "TOP-EN-16",
+    "field_id": "FLD-EN-08",
+    "name": "Plastics circularity: mechanical vs chemical recycling and upcycling",
+    "description": "Object of study: routes that return post-consumer plastics to material, monomer, fuel or higher-value product streams, and their environmental and economic boundaries. Uses subfield SUB-EN-08-03.",
+    "question_ids": [
+      "QST-EN-31",
+      "QST-EN-32"
+    ],
+    "source_ids": [
+      "SRC-EN0034",
+      "SRC-EN0037",
+      "SRC-EN0033"
+    ]
+  },
+  {
+    "id": "TOP-EN-17",
+    "field_id": "FLD-EN-08",
+    "name": "E-waste characterisation and metal recovery",
+    "description": "Object of study: generation statistics, informal processing, and recovery of metals using pyro/hydrometallurgical and bio-assisted routes such as bioleaching. Uses subfields SUB-EN-08-01 and SUB-EN-08-02.",
+    "question_ids": [
+      "QST-EN-33",
+      "QST-EN-34"
+    ],
+    "source_ids": [
+      "SRC-EN0035",
+      "SRC-EN0036"
+    ]
+  },
+  {
+    "id": "TOP-EN-18",
+    "field_id": "FLD-EN-09",
+    "name": "LCA methodology, standards and database quality",
+    "description": "Object of study: goal/scope definition, inventory modelling, impact assessment and interpretation under ISO 14040/14044, including data-quality guidance and allocation choices. Uses subfield SUB-EN-09-01.",
+    "question_ids": [
+      "QST-EN-35",
+      "QST-EN-36"
+    ],
+    "source_ids": [
+      "SRC-EN0041",
+      "SRC-EN0042",
+      "SRC-EN0033"
+    ]
+  },
+  {
+    "id": "TOP-EN-19",
+    "field_id": "FLD-EN-09",
+    "name": "Green-chemistry metrics and circular product design",
+    "description": "Object of study: waste prevention, atom economy, safer solvents and design-for-degradation metrics, and how these connect to circular-economy product design. Uses subfields SUB-EN-09-03 and SUB-EN-09-04.",
+    "question_ids": [
+      "QST-EN-37",
+      "QST-EN-38"
+    ],
+    "source_ids": [
+      "SRC-EN0039",
+      "SRC-EN0040",
+      "SRC-EN0044",
+      "SRC-EN0043",
+      "SRC-EN0061",
+      "SRC-EN0062"
+    ]
+  },
+  {
+    "id": "TOP-EN-20",
+    "field_id": "FLD-EN-02",
+    "name": "Underground and material-based hydrogen storage",
+    "description": "Object of study: reversible hydrogen binding in intermetallic, magnesium and complex hydrides and nanoporous carbons, and subsurface storage in salt caverns and porous media, including maturity, cycling and deliverability. Uses subfields SUB-EN-02-03 and SUB-EN-02-05.",
+    "question_ids": [
+      "QST-EN-39",
+      "QST-EN-40"
+    ],
+    "source_ids": [
+      "SRC-EN0049",
+      "SRC-EN0050",
+      "SRC-EN0051",
+      "SRC-EN0052",
+      "SRC-EN0053"
+    ]
+  },
+  {
+    "id": "TOP-EN-21",
+    "field_id": "FLD-EN-03",
+    "name": "Photobioreactor design and microalgal biomass productivity",
+    "description": "Object of study: closed photobioreactor configurations (stirred-tank, tubular, air-lift, flat-panel, membrane, biofilm) and their areal/volumetric productivity, light and mass-transfer limitations, and scale-up barriers. Uses subfield SUB-EN-03-01.",
+    "question_ids": [
+      "QST-EN-41",
+      "QST-EN-42"
+    ],
+    "source_ids": [
+      "SRC-EN0054"
+    ]
+  },
+  {
+    "id": "TOP-EN-22",
+    "field_id": "FLD-EN-06",
+    "name": "VOC abatement by regenerative oxidation and continuous emission monitoring",
+    "description": "Object of study: regenerative thermal and catalytic oxidation mechanisms, catalyst deactivation and VOC removal efficiency, together with the regulatory continuous-emission-monitoring framework. Uses subfields SUB-EN-06-04 and SUB-EN-06-05.",
+    "question_ids": [
+      "QST-EN-43",
+      "QST-EN-44"
+    ],
+    "source_ids": [
+      "SRC-EN0055",
+      "SRC-EN0056"
+    ]
+  },
+  {
+    "id": "TOP-EN-23",
+    "field_id": "FLD-EN-07",
+    "name": "Electrocoagulation and desalination energy",
+    "description": "Object of study: in-situ coagulant generation by sacrificial anodes and removal/energy performance, and the specific energy consumption of seawater reverse osmosis relative to its thermodynamic minimum. Uses subfields SUB-EN-07-03 and SUB-EN-07-04.",
+    "question_ids": [
+      "QST-EN-45",
+      "QST-EN-46"
+    ],
+    "source_ids": [
+      "SRC-EN0057",
+      "SRC-EN0058",
+      "SRC-EN0059"
+    ]
+  },
+  {
+    "id": "TOP-EN-24",
+    "field_id": "FLD-EN-08",
+    "name": "Waste-to-energy statistics and denominator consistency",
+    "description": "Object of study: how thermal-treatment shares are defined and reported across jurisdictions and measurement points, and why collected-waste and total-generated-waste denominators yield different rates. Uses subfield SUB-EN-08-04.",
+    "question_ids": [
+      "QST-EN-47"
+    ],
+    "source_ids": [
+      "SRC-EN0060",
+      "SRC-EN0038"
+    ]
+  },
+  {
+    "id": "TOP-EN-25",
+    "field_id": "FLD-EN-09",
+    "name": "Deep eutectic solvents as green extraction media",
+    "description": "Object of study: hydrogen-bond-donor/acceptor solvent design, viscosity and polarity control, extraction yields for biomolecules, and the verification of life-cycle benefit at process scale. Uses subfield SUB-EN-09-03.",
+    "question_ids": [
+      "QST-EN-48",
+      "QST-EN-49"
+    ],
+    "source_ids": [
+      "SRC-EN0061",
+      "SRC-EN0062"
+    ]
+  },
+  {
+    "id": "TOP-MA-01",
+    "field_id": "FLD-MA-01",
+    "name": "Chain-growth polymerization mechanisms and kinetics",
+    "description": "Initiation, propagation, termination and chain transfer in radical, ionic and coordination polymerization; how elementary rate constants control polymerization rate and chain length.",
+    "question_ids": [
+      "QST-MA-01",
+      "QST-MA-02"
+    ],
+    "source_ids": [
+      "SRC-MA0003",
+      "SRC-MA0004",
+      "SRC-RE0024"
+    ]
+  },
+  {
+    "id": "TOP-MA-02",
+    "field_id": "FLD-MA-01",
+    "name": "Step-growth polymerization and molecular-weight distribution control",
+    "description": "Extent of reaction, Carothers and Flory-Schulz statistics, gelation in multifunctional systems, and strategies for narrowing or deliberately broadening MWD.",
+    "question_ids": [
+      "QST-MA-03",
+      "QST-MA-04"
+    ],
+    "source_ids": [
+      "SRC-MA0003",
+      "SRC-RE0024"
+    ]
+  },
+  {
+    "id": "TOP-MA-03",
+    "field_id": "FLD-MA-01",
+    "name": "Copolymer composition and sequence control",
+    "description": "Terminal-model copolymerization, reactivity ratios, azeotropic composition, composition drift and limits of the Mayo-Lewis model.",
+    "question_ids": [
+      "QST-MA-05",
+      "QST-MA-06"
+    ],
+    "source_ids": [
+      "SRC-MA0002",
+      "SRC-RE0024"
+    ]
+  },
+  {
+    "id": "TOP-MA-04",
+    "field_id": "FLD-MA-01",
+    "name": "Controlled/living polymerization and macromolecular architecture",
+    "description": "ATRP and related reversible-deactivation methods; relation of DPn to monomer/initiator ratio; block, graft, star and brush architectures.",
+    "question_ids": [
+      "QST-MA-07",
+      "QST-MA-08"
+    ],
+    "source_ids": [
+      "SRC-MA0004",
+      "SRC-MA0005"
+    ]
+  },
+  {
+    "id": "TOP-MA-05",
+    "field_id": "FLD-MA-01",
+    "name": "Polymer blends and characterization",
+    "description": "Phase behavior of polymer mixtures (Flory-Huggins chi, miscibility criteria, matrix/droplet and co-continuous morphology, compatibilization) and experimental determination of molar-mass averages, distribution, structure and thermal transitions.",
+    "question_ids": [
+      "QST-MA-09",
+      "QST-MA-10"
+    ],
+    "source_ids": [
+      "SRC-MA0003",
+      "SRC-MA0053",
+      "SRC-MA0054",
+      "SRC-MA0055",
+      "SRC-MA0056",
+      "SRC-RE0024"
+    ]
+  },
+  {
+    "id": "TOP-MA-06",
+    "field_id": "FLD-MA-02",
+    "name": "Extrusion and screw-machine design",
+    "description": "Melting, solids conveying, pressurization and mixing in single- and twin-screw extruders; elementary-step decomposition of the process.",
+    "question_ids": [
+      "QST-MA-11",
+      "QST-MA-12"
+    ],
+    "source_ids": [
+      "SRC-MA0006",
+      "SRC-MA0007"
+    ]
+  },
+  {
+    "id": "TOP-MA-07",
+    "field_id": "FLD-MA-02",
+    "name": "Injection and compression molding",
+    "description": "Fill-pack-cool cycle, mold-flow effects on morphology, short-shot formation and process windows for complex parts.",
+    "question_ids": [
+      "QST-MA-13",
+      "QST-MA-14"
+    ],
+    "source_ids": [
+      "SRC-MA0007",
+      "SRC-MA0006"
+    ]
+  },
+  {
+    "id": "TOP-MA-08",
+    "field_id": "FLD-MA-02",
+    "name": "Rheology of polymer processing",
+    "description": "Non-Newtonian and viscoelastic melt behavior, die swell, wall slip and constitutive modeling for processing flows.",
+    "question_ids": [
+      "QST-MA-15",
+      "QST-MA-16"
+    ],
+    "source_ids": [
+      "SRC-MA0006",
+      "SRC-MA0007"
+    ]
+  },
+  {
+    "id": "TOP-MA-09",
+    "field_id": "FLD-MA-02",
+    "name": "Fiber-reinforced polymer composites",
+    "description": "Fiber/matrix selection, orientation and volume fraction, interfacial bonding, porosity control, and the link between manufacturing route and mechanical performance.",
+    "question_ids": [
+      "QST-MA-17",
+      "QST-MA-18"
+    ],
+    "source_ids": [
+      "SRC-MA0008",
+      "SRC-MA0050",
+      "SRC-MA0051"
+    ]
+  },
+  {
+    "id": "TOP-MA-10",
+    "field_id": "FLD-MA-02",
+    "name": "Reactive processing and compounding",
+    "description": "In-situ chemical modification, blending and devolatilization in high-viscosity processing equipment.",
+    "question_ids": [
+      "QST-MA-19",
+      "QST-MA-20"
+    ],
+    "source_ids": [
+      "SRC-MA0006"
+    ]
+  },
+  {
+    "id": "TOP-MA-11",
+    "field_id": "FLD-MA-03",
+    "name": "Nanoparticle synthesis and bio-interfaces",
+    "description": "Controlled synthesis of functional nanoparticles and the surface chemistry that governs dispersion, protein interaction and magnetic/catalytic function.",
+    "question_ids": [
+      "QST-MA-21",
+      "QST-MA-22"
+    ],
+    "source_ids": [
+      "SRC-MA0045",
+      "SRC-MA0009"
+    ]
+  },
+  {
+    "id": "TOP-MA-12",
+    "field_id": "FLD-MA-03",
+    "name": "Electrospun nanofibres",
+    "description": "Electrohydrodynamic jet formation, process-variable control of fiber morphology, scale-up and application as scaffolds, filters and functional mats.",
+    "question_ids": [
+      "QST-MA-23",
+      "QST-MA-24"
+    ],
+    "source_ids": [
+      "SRC-MA0046",
+      "SRC-MA0047",
+      "SRC-MA0048"
+    ]
+  },
+  {
+    "id": "TOP-MA-13",
+    "field_id": "FLD-MA-03",
+    "name": "Nanozymes and enzyme-mimetic catalysis",
+    "description": "Intrinsic enzyme-like activity of inorganic nanoparticles; kinetic descriptions, active-site structure and catalytic selectivity.",
+    "question_ids": [
+      "QST-MA-25",
+      "QST-MA-26"
+    ],
+    "source_ids": [
+      "SRC-MA0045"
+    ]
+  },
+  {
+    "id": "TOP-MA-14",
+    "field_id": "FLD-MA-03",
+    "name": "Nanocarriers for delivery",
+    "description": "Responsive micelles, vesicles and core-shell nanoparticles as carriers for controlled release and targeting.",
+    "question_ids": [
+      "QST-MA-27",
+      "QST-MA-28"
+    ],
+    "source_ids": [
+      "SRC-MA0049",
+      "SRC-MA0028"
+    ]
+  },
+  {
+    "id": "TOP-MA-15",
+    "field_id": "FLD-MA-03",
+    "name": "Nanotoxicology and safe handling",
+    "description": "Mechanisms of nanotoxicity, environmental fate, dose metrics, protein corona and the development of standardized risk assessment.",
+    "question_ids": [
+      "QST-MA-29",
+      "QST-MA-30"
+    ],
+    "source_ids": [
+      "SRC-MA0009",
+      "SRC-MA0010",
+      "SRC-MA0011"
+    ]
+  },
+  {
+    "id": "TOP-MA-16",
+    "field_id": "FLD-MA-04",
+    "name": "MOF design, porosity and gas storage",
+    "description": "Reticular synthesis, cluster/linker geometry, permanent porosity and gas uptake in metal-organic frameworks.",
+    "question_ids": [
+      "QST-MA-31",
+      "QST-MA-32"
+    ],
+    "source_ids": [
+      "SRC-MA0014",
+      "SRC-MA0015",
+      "SRC-MA0016"
+    ]
+  },
+  {
+    "id": "TOP-MA-17",
+    "field_id": "FLD-MA-04",
+    "name": "Zeolite structure and shape-selective catalysis",
+    "description": "Microporous framework topology, active-site acidity, diffusion constraints and industrial catalytic use of zeolites.",
+    "question_ids": [
+      "QST-MA-33",
+      "QST-MA-34"
+    ],
+    "source_ids": [
+      "SRC-MA0018",
+      "SRC-MA0020"
+    ]
+  },
+  {
+    "id": "TOP-MA-18",
+    "field_id": "FLD-MA-04",
+    "name": "Surface-area and pore-size characterization",
+    "description": "BET multilayer adsorption theory, monolayer capacity, linear-range selection and pore-structure analysis of porous solids.",
+    "question_ids": [
+      "QST-MA-35",
+      "QST-MA-36"
+    ],
+    "source_ids": [
+      "SRC-MA0012",
+      "SRC-MA0013"
+    ]
+  },
+  {
+    "id": "TOP-MA-19",
+    "field_id": "FLD-MA-04",
+    "name": "Hierarchical pore architectures",
+    "description": "Combining micro-, meso- and macroporosity by templating, desilication or dealumination to improve transport while retaining active-site density and selectivity.",
+    "question_ids": [
+      "QST-MA-37",
+      "QST-MA-38"
+    ],
+    "source_ids": [
+      "SRC-MA0018",
+      "SRC-MA0019",
+      "SRC-MA0020"
+    ]
+  },
+  {
+    "id": "TOP-MA-20",
+    "field_id": "FLD-MA-04",
+    "name": "Framework stability and deployment barriers",
+    "description": "Hydrothermal and chemical stability, cost, shaping and the gap between laboratory porosity and industrial application.",
+    "question_ids": [
+      "QST-MA-39",
+      "QST-MA-40"
+    ],
+    "source_ids": [
+      "SRC-MA0014",
+      "SRC-MA0015",
+      "SRC-MA0020"
+    ]
+  },
+  {
+    "id": "TOP-MA-21",
+    "field_id": "FLD-MA-05",
+    "name": "Graphene synthesis and electronic quality",
+    "description": "Mechanical exfoliation, CVD growth and solution processing; layer count, defects and their effect on transport properties.",
+    "question_ids": [
+      "QST-MA-41",
+      "QST-MA-42"
+    ],
+    "source_ids": [
+      "SRC-MA0021"
+    ]
+  },
+  {
+    "id": "TOP-MA-22",
+    "field_id": "FLD-MA-05",
+    "name": "Graphene oxide and reduced graphene oxide chemistry",
+    "description": "Oxidative functionalization, oxygen-group chemistry, dispersibility and reduction routes to restore conductivity.",
+    "question_ids": [
+      "QST-MA-43",
+      "QST-MA-44"
+    ],
+    "source_ids": [
+      "SRC-MA0022",
+      "SRC-MA0036"
+    ]
+  },
+  {
+    "id": "TOP-MA-23",
+    "field_id": "FLD-MA-05",
+    "name": "MXenes from MAX phases",
+    "description": "Selective etching, surface terminations, delamination, composition space and property tuning of 2D transition-metal carbides.",
+    "question_ids": [
+      "QST-MA-45",
+      "QST-MA-46"
+    ],
+    "source_ids": [
+      "SRC-MA0023",
+      "SRC-MA0024",
+      "SRC-MA0025",
+      "SRC-MA0026"
+    ]
+  },
+  {
+    "id": "TOP-MA-24",
+    "field_id": "FLD-MA-05",
+    "name": "Layered double hydroxides",
+    "description": "Anion-exchangeable layered inorganic materials with brucite-like positive layers; synthesis, layer-cation control of charge density and interlayer spacing, and intercalation behavior. Earlier evidence gap CLM-MA00060 is now addressed by retrieved sources.",
+    "question_ids": [
+      "QST-MA-47",
+      "QST-MA-48"
+    ],
+    "source_ids": [
+      "SRC-MA0057",
+      "SRC-MA0058",
+      "SRC-MA0059"
+    ]
+  },
+  {
+    "id": "TOP-MA-25",
+    "field_id": "FLD-MA-05",
+    "name": "Intercalation and layered-material processing",
+    "description": "Ion/molecule intercalation, staging, delamination and restacking as routes to tailor interlayer spacing and properties.",
+    "question_ids": [
+      "QST-MA-49",
+      "QST-MA-50"
+    ],
+    "source_ids": [
+      "SRC-MA0022",
+      "SRC-MA0025"
+    ]
+  },
+  {
+    "id": "TOP-MA-26",
+    "field_id": "FLD-MA-06",
+    "name": "Stimuli-responsive polymer mechanisms",
+    "description": "LCST/UCST transitions, ionization-driven swelling, photo- and field-responsive groups and multi-stimuli combinations.",
+    "question_ids": [
+      "QST-MA-51",
+      "QST-MA-52"
+    ],
+    "source_ids": [
+      "SRC-MA0028",
+      "SRC-MA0029",
+      "SRC-MA0030",
+      "SRC-MA0049"
+    ]
+  },
+  {
+    "id": "TOP-MA-27",
+    "field_id": "FLD-MA-06",
+    "name": "Hydrogel network design and swelling",
+    "description": "Crosslink chemistry, network heterogeneity, equilibrium swelling, mechanical properties and biocompatibility.",
+    "question_ids": [
+      "QST-MA-53",
+      "QST-MA-54"
+    ],
+    "source_ids": [
+      "SRC-MA0027",
+      "SRC-MA0049"
+    ]
+  },
+  {
+    "id": "TOP-MA-28",
+    "field_id": "FLD-MA-06",
+    "name": "Self-healing soft materials",
+    "description": "Extrinsic capsule/vascular systems and intrinsic dynamic-bond networks; healing efficiency versus modulus trade-off.",
+    "question_ids": [
+      "QST-MA-55",
+      "QST-MA-56"
+    ],
+    "source_ids": [
+      "SRC-MA0031"
+    ]
+  },
+  {
+    "id": "TOP-MA-29",
+    "field_id": "FLD-MA-06",
+    "name": "Conductive and triboelectric functional materials",
+    "description": "Contact electrification plus electrostatic induction in TENGs; material-pair selection, surface patterning, output metrics and standardization.",
+    "question_ids": [
+      "QST-MA-57",
+      "QST-MA-58"
+    ],
+    "source_ids": [
+      "SRC-MA0032",
+      "SRC-MA0033",
+      "SRC-MA0035",
+      "SRC-EM0016"
+    ]
+  },
+  {
+    "id": "TOP-MA-30",
+    "field_id": "FLD-MA-06",
+    "name": "Multifunctional soft systems and translation",
+    "description": "Combining responsiveness, conductivity and healing in one system; biocompatibility, scale-up and regulatory barriers.",
+    "question_ids": [
+      "QST-MA-59",
+      "QST-MA-60"
+    ],
+    "source_ids": [
+      "SRC-MA0028",
+      "SRC-MA0049",
+      "SRC-MA0031"
+    ]
+  },
+  {
+    "id": "TOP-MA-31",
+    "field_id": "FLD-MA-07",
+    "name": "Anticorrosion and barrier coatings",
+    "description": "Barrier, sacrificial and active-inhibition mechanisms; graphene/GO fillers, dispersion, functionalization and defect-mediated failure.",
+    "question_ids": [
+      "QST-MA-61",
+      "QST-MA-62"
+    ],
+    "source_ids": [
+      "SRC-MA0036",
+      "SRC-MA0037",
+      "SRC-MA0038"
+    ]
+  },
+  {
+    "id": "TOP-MA-32",
+    "field_id": "FLD-MA-07",
+    "name": "Adhesives and interface engineering",
+    "description": "Joining of dissimilar materials, adhesive classes, surface preparation, wetting and durable adhesion in structural and hybrid joints. Earlier evidence gap CLM-MA00083 is now addressed by a retrieved review.",
+    "question_ids": [
+      "QST-MA-63",
+      "QST-MA-64"
+    ],
+    "source_ids": [
+      "SRC-MA0060"
+    ]
+  },
+  {
+    "id": "TOP-MA-33",
+    "field_id": "FLD-MA-07",
+    "name": "Inks and detergent formulation",
+    "description": "Multicomponent formulation of pigment inks (surfactant/dispersant balance, rheology) and surfactant/builder-based cleaning products. Earlier evidence gaps CLM-MA00084/00085 are now addressed by retrieved sources; functional printing electronics remain cross-referenced to FLD-MA-08.",
+    "question_ids": [
+      "QST-MA-65",
+      "QST-MA-66"
+    ],
+    "source_ids": [
+      "SRC-MA0063",
+      "SRC-MA0064"
+    ]
+  },
+  {
+    "id": "TOP-MA-34",
+    "field_id": "FLD-MA-07",
+    "name": "Rheology modifiers and formulation stability",
+    "description": "Control of viscosity, yield stress and suspension stability in coatings and formulated products by associative thickeners and controlled-stress rheometry/test protocols. Earlier evidence gap CLM-MA00082 is now addressed by retrieved sources.",
+    "question_ids": [
+      "QST-MA-67",
+      "QST-MA-68"
+    ],
+    "source_ids": [
+      "SRC-MA0006",
+      "SRC-MA0061",
+      "SRC-MA0062"
+    ]
+  },
+  {
+    "id": "TOP-MA-35",
+    "field_id": "FLD-MA-08",
+    "name": "FFF and SLS process control",
+    "description": "Layer-wise deposition and powder-bed fusion parameters, defects, residual stress, surface finish and mechanical-property qualification.",
+    "question_ids": [
+      "QST-MA-69",
+      "QST-MA-70"
+    ],
+    "source_ids": [
+      "SRC-MA0039"
+    ]
+  },
+  {
+    "id": "TOP-MA-36",
+    "field_id": "FLD-MA-08",
+    "name": "4D printing and programmable matter",
+    "description": "Multi-material printing with post-print transformation driven by water, heat or light; design rules for programmed folding.",
+    "question_ids": [
+      "QST-MA-71",
+      "QST-MA-72"
+    ],
+    "source_ids": [
+      "SRC-MA0040"
+    ]
+  },
+  {
+    "id": "TOP-MA-37",
+    "field_id": "FLD-MA-08",
+    "name": "Printed and flexible electronics",
+    "description": "Functional inks, printing methods, substrates, device performance and manufacturability of printed transistors, sensors and displays.",
+    "question_ids": [
+      "QST-MA-73",
+      "QST-MA-74"
+    ],
+    "source_ids": [
+      "SRC-MA0043",
+      "SRC-MA0044",
+      "SRC-MA0052"
+    ]
+  },
+  {
+    "id": "TOP-MA-38",
+    "field_id": "FLD-MA-08",
+    "name": "Bioprinting of tissues and organs",
+    "description": "Bioinks, cell viability, printing modalities, vascularization and progression toward functional tissue constructs.",
+    "question_ids": [
+      "QST-MA-75",
+      "QST-MA-76"
+    ],
+    "source_ids": [
+      "SRC-MA0041",
+      "SRC-MA0042"
+    ]
+  },
+  {
+    "id": "TOP-MA-39",
+    "field_id": "FLD-MA-08",
+    "name": "AM qualification, certification and maturity",
+    "description": "Process repeatability, defect control, standards and the evidence required to move AM parts from prototype to certified end-use components.",
+    "question_ids": [
+      "QST-MA-77",
+      "QST-MA-78"
+    ],
+    "source_ids": [
+      "SRC-MA0039"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-01",
+    "field_id": "FLD-PI-01",
+    "name": "Reservoir simulation and automatic history matching",
+    "description": "Construction and calibration of dynamic reservoir models against production, pressure and seismic data; inverse-problem formulation, objective functions, parameterization, data assimilation and uncertainty quantification.",
+    "question_ids": [
+      "QST-PI-001",
+      "QST-PI-002"
+    ],
+    "source_ids": [
+      "SRC-PI0005",
+      "SRC-PI0006",
+      "SRC-PI0008"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-02",
+    "field_id": "FLD-PI-01",
+    "name": "Pore-scale flow, volume averaging and upscaling",
+    "description": "Derivation of Darcy-scale behaviour from pore-scale Stokes flow, representative elementary volume concepts, Brinkman corrections and closure problems in heterogeneous media.",
+    "question_ids": [
+      "QST-PI-003"
+    ],
+    "source_ids": [
+      "SRC-PI0001",
+      "SRC-PI0003",
+      "SRC-PI0004"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-03",
+    "field_id": "FLD-PI-01",
+    "name": "Digital rock physics and permeability prediction",
+    "description": "Image-based and computational estimation of porosity, absolute and relative permeability from micro-CT and other digital rock representations, including machine-learning approaches.",
+    "question_ids": [
+      "QST-PI-004"
+    ],
+    "source_ids": [
+      "SRC-PI0003",
+      "SRC-PI0007",
+      "SRC-PI0008"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-04",
+    "field_id": "FLD-PI-01",
+    "name": "Multiphase and non-Darcy flow in heterogeneous reservoirs",
+    "description": "Relative permeability, capillary pressure, wettability effects, non-Darcy high-velocity flow and coupled transport in fractured or layered formations.",
+    "question_ids": [
+      "QST-PI-005"
+    ],
+    "source_ids": [
+      "SRC-PI0001",
+      "SRC-PI0004",
+      "SRC-PI0007"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-05",
+    "field_id": "FLD-PI-02",
+    "name": "Water-alternating-gas and gas-injection EOR",
+    "description": "WAG injection and its variants (SAG, LS-WAG, NWAG, FWAG), gas mobility control, three-phase relative permeability and coupled CO2 storage.",
+    "question_ids": [
+      "QST-PI-006"
+    ],
+    "source_ids": [
+      "SRC-PI0009",
+      "SRC-PI0014",
+      "SRC-PI0015"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-06",
+    "field_id": "FLD-PI-02",
+    "name": "Low-salinity water injection mechanisms",
+    "description": "Wettability alteration, ion exchange and geochemical reactions during low-salinity flooding, including hybrid low-salinity surfactant and low-salinity WAG processes.",
+    "question_ids": [
+      "QST-PI-007"
+    ],
+    "source_ids": [
+      "SRC-PI0009",
+      "SRC-PI0015"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-07",
+    "field_id": "FLD-PI-02",
+    "name": "Surfactant-polymer and chemical EOR",
+    "description": "IFT reduction, microemulsion formation, emulsification, polymer mobility control, alkali-free SP flooding, retention and chemical degradation under reservoir salinity and temperature.",
+    "question_ids": [
+      "QST-PI-008",
+      "QST-PI-009"
+    ],
+    "source_ids": [
+      "SRC-PI0011",
+      "SRC-PI0012",
+      "SRC-PI0013",
+      "SRC-PI0017"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-08",
+    "field_id": "FLD-PI-02",
+    "name": "Foam EOR and mobility control",
+    "description": "Foam generation, lamella stability, surfactant/polymer/nanoparticle stabilization, foam-assisted WAG and flow diversion in heterogeneous reservoirs.",
+    "question_ids": [
+      "QST-PI-010"
+    ],
+    "source_ids": [
+      "SRC-PI0010",
+      "SRC-PI0011"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-09",
+    "field_id": "FLD-PI-02",
+    "name": "Thermal and in-situ improved recovery",
+    "description": "Steam and hot-water injection, in-situ combustion and solvent-based improved recovery for heavy oil, including interactions with formation damage.",
+    "question_ids": [
+      "QST-PI-011"
+    ],
+    "source_ids": [
+      "SRC-PI0044",
+      "SRC-PI0016"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-10",
+    "field_id": "FLD-PI-03",
+    "name": "Asphaltene molecular architecture and characterization",
+    "description": "Island versus archipelago structural models, molecular-weight determination, heteroatom content, and spectroscopic/spectrometric characterization methods, including recent island/archipelago-enriched fraction studies and synthetic model compounds.",
+    "question_ids": [
+      "QST-PI-012"
+    ],
+    "source_ids": [
+      "SRC-PI0018",
+      "SRC-PI0025",
+      "SRC-PI0087",
+      "SRC-PI0088"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-11",
+    "field_id": "FLD-PI-03",
+    "name": "Biomarkers, occluded hydrocarbons and oil-source correlation",
+    "description": "Sterane, terpane, hopane and other molecular fossils in maltenes and asphaltene-occluded fractions used for genetic affinity, age and depositional-environment reconstruction.",
+    "question_ids": [
+      "QST-PI-013"
+    ],
+    "source_ids": [
+      "SRC-PI0018",
+      "SRC-PI0020",
+      "SRC-PI0021"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-12",
+    "field_id": "FLD-PI-03",
+    "name": "Thermal maturity, kerogen typing and shale geochemistry",
+    "description": "Rock-Eval, vitrinite reflectance, isotope ratios, kerogen classification and maturity proxies for source-rock and shale-resource evaluation.",
+    "question_ids": [
+      "QST-PI-014"
+    ],
+    "source_ids": [
+      "SRC-PI0019",
+      "SRC-PI0024"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-13",
+    "field_id": "FLD-PI-03",
+    "name": "Oil shale conversion and retorting chemistry",
+    "description": "Kerogen pyrolysis and retorting, with temperature, residence time, particle size and heating rate controlling shale-oil yield and product distribution.",
+    "question_ids": [
+      "QST-PI-015"
+    ],
+    "source_ids": [
+      "SRC-PI0023"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-14",
+    "field_id": "FLD-PI-04",
+    "name": "Drilling-fluid design, filter cake and wellbore stability",
+    "description": "Water- and oil-based muds, drill-in fluids, bridging and filter-cake formation, mud-weight window and filtrate invasion control.",
+    "question_ids": [
+      "QST-PI-016"
+    ],
+    "source_ids": [
+      "SRC-PI0031",
+      "SRC-PI0030"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-15",
+    "field_id": "FLD-PI-04",
+    "name": "Cement slurries, placement and zonal isolation",
+    "description": "Cement slurry rheology, fluid loss, static gel strength, spacer-fluid design, drilling-fluid/cement contamination and long-term sheath integrity.",
+    "question_ids": [
+      "QST-PI-017"
+    ],
+    "source_ids": [
+      "SRC-PI0026",
+      "SRC-PI0033"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-16",
+    "field_id": "FLD-PI-04",
+    "name": "Formation damage and fines migration",
+    "description": "Solids plugging, clay swelling, fines detachment and migration, salinity/flow-rate sensitivity, and pore-scale characterization of permeability impairment.",
+    "question_ids": [
+      "QST-PI-018"
+    ],
+    "source_ids": [
+      "SRC-PI0027",
+      "SRC-PI0029",
+      "SRC-PI0032"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-17",
+    "field_id": "FLD-PI-04",
+    "name": "Stimulation and near-wellbore damage control",
+    "description": "Acidizing, hydraulic-fracturing fluid compatibility and damage removal, including induced damage during EOR and shale-gas stimulation.",
+    "question_ids": [
+      "QST-PI-019"
+    ],
+    "source_ids": [
+      "SRC-PI0028",
+      "SRC-PI0016",
+      "SRC-PI0058"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-18",
+    "field_id": "FLD-PI-05",
+    "name": "Fluid catalytic cracking and zeolite catalysts",
+    "description": "Riser-regenerator FCC, carbocation chemistry, zeolite accessibility, metal poisoning, steam deactivation, propylene selectivity and residuum processing.",
+    "question_ids": [
+      "QST-PI-020"
+    ],
+    "source_ids": [
+      "SRC-PI0035",
+      "SRC-PI0036",
+      "SRC-PI0037"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-19",
+    "field_id": "FLD-PI-05",
+    "name": "Distillation, hydrocracking and conversion balance",
+    "description": "Crude distillation, vacuum gas-oil conversion, hydrogen-addition versus carbon-rejection routes and middle-distillate production.",
+    "question_ids": [
+      "QST-PI-021"
+    ],
+    "source_ids": [
+      "SRC-PI0040",
+      "SRC-PI0042",
+      "SRC-PI0037"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-20",
+    "field_id": "FLD-PI-05",
+    "name": "Gas sweetening and acid-gas removal",
+    "description": "Alkanolamine absorption/stripping, selective H2S removal, solvent degradation, corrosion, regeneration energy and phase-change or hybrid solvent alternatives.",
+    "question_ids": [
+      "QST-PI-022"
+    ],
+    "source_ids": [
+      "SRC-PI0038",
+      "SRC-PI0039",
+      "SRC-PI0040"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-21",
+    "field_id": "FLD-PI-05",
+    "name": "Petrochemical intermediates from refining",
+    "description": "Light olefins, LPG and naphtha routed to polymer and chemical production; refinery-petrochemical integration.",
+    "question_ids": [
+      "QST-PI-023"
+    ],
+    "source_ids": [
+      "SRC-PI0035",
+      "SRC-PI0037",
+      "SRC-PI0040"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-22",
+    "field_id": "FLD-PI-06",
+    "name": "Carbon rejection versus hydrogen addition for residues",
+    "description": "Choice between visbreaking/coking/deasphalting and hydroprocessing routes based on feed quality, product slate and hydrogen cost.",
+    "question_ids": [
+      "QST-PI-024"
+    ],
+    "source_ids": [
+      "SRC-PI0042",
+      "SRC-PI0048",
+      "SRC-PI0045"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-23",
+    "field_id": "FLD-PI-06",
+    "name": "Solvent deasphalting and combined schemes",
+    "description": "Light-paraffin extraction of DAO and pitch, supercritical solvent variants, and integration of SDA upstream or downstream of hydroconversion, cracking or gasification.",
+    "question_ids": [
+      "QST-PI-025"
+    ],
+    "source_ids": [
+      "SRC-PI0045",
+      "SRC-PI0047",
+      "SRC-PI0049"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-24",
+    "field_id": "FLD-PI-06",
+    "name": "Residue hydrocracking, catalyst deactivation and slurry-phase systems",
+    "description": "Fixed/moving/ebullated/slurry-bed hydroconversion, bifunctional catalysts, asphaltene conversion, coke induction and H2 consumption.",
+    "question_ids": [
+      "QST-PI-026"
+    ],
+    "source_ids": [
+      "SRC-PI0043",
+      "SRC-PI0046",
+      "SRC-PI0042"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-25",
+    "field_id": "FLD-PI-06",
+    "name": "In-situ heavy-oil upgrading",
+    "description": "Solvent-based, in-situ combustion and catalytic upgrading conducted in the reservoir, with reaction-mechanism and economic constraints.",
+    "question_ids": [
+      "QST-PI-027"
+    ],
+    "source_ids": [
+      "SRC-PI0044"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-26",
+    "field_id": "FLD-PI-07",
+    "name": "Gas hydrate fundamentals and flow assurance",
+    "description": "Clathrate structure, phase equilibria, formation/dissociation kinetics, hydrate inhibitors and pipeline blockage prevention.",
+    "question_ids": [
+      "QST-PI-028"
+    ],
+    "source_ids": [
+      "SRC-PI0050",
+      "SRC-PI0051"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-27",
+    "field_id": "FLD-PI-07",
+    "name": "Natural gas hydrate production and CO2 exchange",
+    "description": "Depressurization, thermal stimulation, chemical methods and CH4-CO2 replacement, with field trials and simulation-based resource assessment.",
+    "question_ids": [
+      "QST-PI-029"
+    ],
+    "source_ids": [
+      "SRC-PI0052",
+      "SRC-PI0053",
+      "SRC-PI0061",
+      "SRC-PI0054"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-28",
+    "field_id": "FLD-PI-07",
+    "name": "Shale and coalbed methane transport and stimulation",
+    "description": "Multi-mechanism nanopore transport, adsorption/desorption, apparent permeability, horizontal wells and hydraulic-fracturing chemical interactions.",
+    "question_ids": [
+      "QST-PI-030"
+    ],
+    "source_ids": [
+      "SRC-PI0057",
+      "SRC-PI0059",
+      "SRC-PI0060",
+      "SRC-PI0058",
+      "SRC-PI0062"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-29",
+    "field_id": "FLD-PI-07",
+    "name": "Underground hydrogen, CO2 and natural-gas storage",
+    "description": "Storage in depleted reservoirs, aquifers and salt caverns; cushion gas, injectivity, purity, caprock and well integrity under cyclic operation.",
+    "question_ids": [
+      "QST-PI-031",
+      "QST-PI-032"
+    ],
+    "source_ids": [
+      "SRC-PI0055",
+      "SRC-PI0056",
+      "SRC-PI0014"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-30",
+    "field_id": "FLD-PI-08",
+    "name": "Froth flotation mechanisms and reagent chemistry",
+    "description": "Bubble-particle attachment, froth stability, collectors, frothers, froth washing and grade-recovery optimization.",
+    "question_ids": [
+      "QST-PI-033"
+    ],
+    "source_ids": [
+      "SRC-PI0063",
+      "SRC-PI0064",
+      "SRC-PI0065",
+      "SRC-PI0066"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-31",
+    "field_id": "FLD-PI-08",
+    "name": "Hydrometallurgical leaching and solvent extraction",
+    "description": "Leaching, SX extractant classes, coordination-chemistry selectivity, electrowinning, solvometallurgy and rare-earth/base-metal recovery.",
+    "question_ids": [
+      "QST-PI-034",
+      "QST-PI-035"
+    ],
+    "source_ids": [
+      "SRC-PI0068",
+      "SRC-PI0069",
+      "SRC-PI0070",
+      "SRC-SE0022"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-32",
+    "field_id": "FLD-PI-08",
+    "name": "Ammonia, fertilizers and bulk nitrogen chemicals",
+    "description": "Haber-Bosch synthesis, green ammonia integration, nitric acid/ammonium nitrate routes and fertilizer production.",
+    "question_ids": [
+      "QST-PI-036"
+    ],
+    "source_ids": [
+      "SRC-PI0071",
+      "SRC-PI0079"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-33",
+    "field_id": "FLD-PI-08",
+    "name": "Cement clinker production and decarbonisation",
+    "description": "Raw-meal preparation, calcination and clinkering, alternative clinkers, clinker substitution, alternative fuels and kiln electrification.",
+    "question_ids": [
+      "QST-PI-037"
+    ],
+    "source_ids": [
+      "SRC-PI0076",
+      "SRC-PI0077",
+      "SRC-PI0078",
+      "SRC-PI0082",
+      "SRC-PI0083"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-34",
+    "field_id": "FLD-PI-08",
+    "name": "Sulfuric acid, industrial bases and inorganic bulk chemicals",
+    "description": "Contact-process SO2 oxidation, vanadium catalyst operation, absorption, double-contact/double-absorption BAT and major use in phosphate fertilizers.",
+    "question_ids": [
+      "QST-PI-038"
+    ],
+    "source_ids": [
+      "SRC-PI0080",
+      "SRC-PI0081",
+      "SRC-PI0079"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-35",
+    "field_id": "FLD-PI-08",
+    "name": "Nuclear fuel-cycle solvent extraction and radioactive stream treatment",
+    "description": "Uranium leaching and purification, actinide/lanthanide separation flowsheets, centrifugal contactor intensification, and separation of U/Th/Ra from REE streams. Chemical processing is housed within this existing field with cross-references to FLD-SE-03 and FLD-EN-07/08; no standalone nuclear field is created.",
+    "question_ids": [
+      "QST-PI-039",
+      "QST-PI-040"
+    ],
+    "source_ids": [
+      "SRC-PI0072",
+      "SRC-PI0073",
+      "SRC-PI0074",
+      "SRC-PI0075",
+      "SRC-PI0084"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-36",
+    "field_id": "FLD-PI-03",
+    "name": "Coupled thermal analysis and evolved-gas FTIR of heavy petroleum fractions",
+    "description": "TGA/TG-FTIR (EGA-FTIR) protocols and results for asphaltenes and heavy petroleum fractions: mass loss, evolved-gas identification, ASTM D6560 separation, kinetics and links to coking and catalyst deactivation.",
+    "question_ids": [
+      "QST-PI-041"
+    ],
+    "source_ids": [
+      "SRC-PI0085",
+      "SRC-PI0086",
+      "SRC-PI0089",
+      "SRC-PI0090"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PI-37",
+    "field_id": "FLD-PI-08",
+    "name": "Pulp and paper: kraft pulping and delignification",
+    "description": "Kraft cooking with NaOH/Na2S at 145-170 C and 6-7 bar, delignification chemistry and phenomena-based process models, black-liquor recovery, and documented environmental and co-product constraints. Assigned SUB-PI-08-06 was previously an evidence gap.",
+    "question_ids": [
+      "QST-PI-042"
+    ],
+    "source_ids": [
+      "SRC-PI0091",
+      "SRC-PI0092"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-01",
+    "field_id": "FLD-PS-01",
+    "name": "Hierarchical flowsheet synthesis and conceptual design",
+    "description": "Generation and screening of process flowsheet alternatives through staged decisions on input-output structure, recycle, separation system and heat recovery before rigorous design.",
+    "question_ids": [
+      "QST-PS-01",
+      "QST-PS-02"
+    ],
+    "source_ids": [
+      "SRC-PS0006",
+      "SRC-PS0011",
+      "SRC-PS0043"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-02",
+    "field_id": "FLD-PS-01",
+    "name": "Superstructure optimization and MINLP process synthesis",
+    "description": "Representation of many alternative unit connections in a superstructure and simultaneous selection of structure and operating parameters via mixed-integer nonlinear programming.",
+    "question_ids": [
+      "QST-PS-03"
+    ],
+    "source_ids": [
+      "SRC-PS0004",
+      "SRC-PS0033",
+      "SRC-PS0045"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-03",
+    "field_id": "FLD-PS-01",
+    "name": "Retrofit, debottlenecking and capacity expansion design",
+    "description": "Identification of capacity- or energy-limiting units in an operating plant and synthesis of minimum-cost modifications.",
+    "question_ids": [
+      "QST-PS-04",
+      "QST-PS-32"
+    ],
+    "source_ids": [
+      "SRC-PS0001",
+      "SRC-PS0033",
+      "SRC-PS0049",
+      "SRC-PS0050"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-04",
+    "field_id": "FLD-PS-02",
+    "name": "Equation-oriented versus sequential-modular flowsheeting",
+    "description": "Competing architectures for organizing process model equations and solving steady-state and dynamic flowsheets, with consequences for recycle convergence and optimization.",
+    "question_ids": [
+      "QST-PS-05"
+    ],
+    "source_ids": [
+      "SRC-PS0007",
+      "SRC-PS0043",
+      "SRC-PS0039"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-05",
+    "field_id": "FLD-PS-02",
+    "name": "Digital twins and online model updating (plant-simulation coupling)",
+    "description": "Bidirectional coupling of a physical plant with an adaptive simulation environment for monitoring, prediction and optimization across the asset life cycle.",
+    "question_ids": [
+      "QST-PS-06",
+      "QST-PS-07"
+    ],
+    "source_ids": [
+      "SRC-PS0019",
+      "SRC-PS0020",
+      "SRC-PS0039"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-06",
+    "field_id": "FLD-PS-02",
+    "name": "Model validation and hybrid first-principles/data-driven modelling",
+    "description": "Calibration of mechanistic models against experimental or plant data and combination of physical equations with learned components where knowledge is incomplete.",
+    "question_ids": [
+      "QST-PS-08"
+    ],
+    "source_ids": [
+      "SRC-PS0018",
+      "SRC-PS0020",
+      "SRC-PS0039"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-07",
+    "field_id": "FLD-PS-03",
+    "name": "Constrained model predictive control",
+    "description": "Receding-horizon optimization with explicit process models, constraint handling, robustness and stability guarantees for multivariable plants.",
+    "question_ids": [
+      "QST-PS-09",
+      "QST-PS-10"
+    ],
+    "source_ids": [
+      "SRC-PS0003",
+      "SRC-PS0021",
+      "SRC-PS0022"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-08",
+    "field_id": "FLD-PS-03",
+    "name": "Control structure design and plant-wide control",
+    "description": "Selection of manipulated and measured variables, inventory management and decomposition of plant-wide control objectives evaluated on benchmark processes.",
+    "question_ids": [
+      "QST-PS-11"
+    ],
+    "source_ids": [
+      "SRC-PS0038",
+      "SRC-PS0008"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-09",
+    "field_id": "FLD-PS-03",
+    "name": "State estimation and adaptive/regulatory control",
+    "description": "Reconstruction of unmeasured states with Kalman or moving-horizon estimators and adaptation of controllers to changing process dynamics.",
+    "question_ids": [
+      "QST-PS-12"
+    ],
+    "source_ids": [
+      "SRC-PS0023",
+      "SRC-PS0003",
+      "SRC-PS0009",
+      "SRC-PS0038"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-10",
+    "field_id": "FLD-PS-04",
+    "name": "MINLP and large-scale nonlinear programming algorithms",
+    "description": "Algorithms for nonconvex continuous and discrete-continuous process optimization, including decomposition and structure exploitation.",
+    "question_ids": [
+      "QST-PS-13"
+    ],
+    "source_ids": [
+      "SRC-PS0004",
+      "SRC-PS0024",
+      "SRC-PS0045"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-11",
+    "field_id": "FLD-PS-04",
+    "name": "Production scheduling and supply/energy network optimization",
+    "description": "Short-term scheduling of production facilities and optimization of interconnected supply and utility networks under operational constraints.",
+    "question_ids": [
+      "QST-PS-14"
+    ],
+    "source_ids": [
+      "SRC-PS0044",
+      "SRC-PS0043"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-12",
+    "field_id": "FLD-PS-04",
+    "name": "Distributed control and multi-agent coordination",
+    "description": "Decomposition of large process networks into coordinating agents for distributed optimization, control and workflow automation.",
+    "question_ids": [
+      "QST-PS-15",
+      "QST-PS-16"
+    ],
+    "source_ids": [
+      "SRC-PS0034",
+      "SRC-PS0036",
+      "SRC-PS0035"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-13",
+    "field_id": "FLD-PS-04",
+    "name": "Reinforcement learning for process control and optimization",
+    "description": "Learning control policies from interaction or demonstration, including actor-critic methods, integration with MPC and safety/constraint challenges.",
+    "question_ids": [
+      "QST-PS-17",
+      "QST-PS-18"
+    ],
+    "source_ids": [
+      "SRC-PS0041",
+      "SRC-PS0040",
+      "SRC-PS0042",
+      "SRC-PS0018"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-14",
+    "field_id": "FLD-PS-05",
+    "name": "Hazard identification, HAZOP and layers of protection",
+    "description": "Systematic identification of deviations and hazardous scenarios and assessment of independent protection layers and safeguard adequacy.",
+    "question_ids": [
+      "QST-PS-19"
+    ],
+    "source_ids": [
+      "SRC-PS0010",
+      "SRC-PS0011",
+      "SRC-PS0012"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-15",
+    "field_id": "FLD-PS-05",
+    "name": "Consequence modelling and relief/flare systems",
+    "description": "Quantification of release, dispersion, fire and explosion effects and the design of pressure-relief and flare systems to manage them.",
+    "question_ids": [
+      "QST-PS-20"
+    ],
+    "source_ids": [
+      "SRC-PS0025",
+      "SRC-PS0039"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-16",
+    "field_id": "FLD-PS-05",
+    "name": "Inherently safer and systems-theoretic design",
+    "description": "Elimination or reduction of hazards at source and analysis of accidents as failures of safety constraints in sociotechnical systems.",
+    "question_ids": [
+      "QST-PS-21",
+      "QST-PS-22"
+    ],
+    "source_ids": [
+      "SRC-PS0026",
+      "SRC-PS0013"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-17",
+    "field_id": "FLD-PS-06",
+    "name": "Pinch analysis and heat-exchanger network synthesis",
+    "description": "Setting minimum-energy targets and designing heat-exchanger networks that approach those targets with minimum capital items.",
+    "question_ids": [
+      "QST-PS-23"
+    ],
+    "source_ids": [
+      "SRC-PS0001",
+      "SRC-PS0037"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-18",
+    "field_id": "FLD-PS-06",
+    "name": "Reactive and reverse-flow separation intensification",
+    "description": "Integration of reaction and separation or use of periodic flow reversal to overcome equilibrium and energy limitations.",
+    "question_ids": [
+      "QST-PS-24"
+    ],
+    "source_ids": [
+      "SRC-PS0027",
+      "SRC-PS0002"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-19",
+    "field_id": "FLD-PS-06",
+    "name": "Modularization and intensified equipment",
+    "description": "Use of compact, modular and multifunctional equipment to reduce plant size and improve energy and waste performance.",
+    "question_ids": [
+      "QST-PS-25"
+    ],
+    "source_ids": [
+      "SRC-PS0002"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-20",
+    "field_id": "FLD-PS-07",
+    "name": "Data-driven soft sensors and inferential measurement",
+    "description": "Inference of hard-to-measure quality variables from readily available process measurements using statistical, kernel and deep-learning models.",
+    "question_ids": [
+      "QST-PS-26",
+      "QST-PS-27"
+    ],
+    "source_ids": [
+      "SRC-PS0014",
+      "SRC-PS0015",
+      "SRC-PS0016",
+      "SRC-PS0017"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-21",
+    "field_id": "FLD-PS-07",
+    "name": "Fault detection, isolation and diagnosis",
+    "description": "Detection and attribution of abnormal process behaviour using multivariate statistical, analytical and knowledge-based methods.",
+    "question_ids": [
+      "QST-PS-28"
+    ],
+    "source_ids": [
+      "SRC-PS0028",
+      "SRC-PS0032",
+      "SRC-PS0038"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-22",
+    "field_id": "FLD-PS-07",
+    "name": "Deep learning for process monitoring",
+    "description": "Use of auto-encoders, convolutional and recurrent networks to model nonlinear and high-dimensional process time series for monitoring.",
+    "question_ids": [
+      "QST-PS-29"
+    ],
+    "source_ids": [
+      "SRC-PS0016",
+      "SRC-PS0030",
+      "SRC-PS0032"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-23",
+    "field_id": "FLD-PS-07",
+    "name": "Explainable monitoring and operator trust",
+    "description": "Post-hoc and inherently interpretable explanations of monitoring model decisions to support operator verification and trust.",
+    "question_ids": [
+      "QST-PS-30"
+    ],
+    "source_ids": [
+      "SRC-PS0029",
+      "SRC-PS0030",
+      "SRC-PS0031"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-24",
+    "field_id": "FLD-PS-02",
+    "name": "Reduced-order and compartmental process models",
+    "description": "Representation of distributed equipment as a small network of well-mixed zones or other reduced-order constructs, including CFD-derived zoning, and the validity limits of that reduction. The object of study is the reduced model form, not a particular plant application.",
+    "question_ids": [
+      "QST-PS-31"
+    ],
+    "source_ids": [
+      "SRC-PS0051",
+      "SRC-PS0052"
+    ]
+  },
+  {
+    "id": "TOP-RE-01",
+    "field_id": "FLD-RE-01",
+    "name": "Nonideal flow and RTD-based reactor diagnostics",
+    "description": "Use of tracer residence-time distributions to characterise mixing, dead zones and bypassing, and to bound conversion in real reactors via segregation, maximum-mixedness, tanks-in-series and dispersion models.",
+    "question_ids": [
+      "QST-RE-01",
+      "QST-RE-02"
+    ],
+    "source_ids": [
+      "SRC-RE0003",
+      "SRC-RE0004",
+      "SRC-RE0040",
+      "SRC-RE0051",
+      "SRC-RE0052",
+      "SRC-RE0053"
+    ]
+  },
+  {
+    "id": "TOP-RE-02",
+    "field_id": "FLD-RE-01",
+    "name": "Reactor configuration selection and reactor networks",
+    "description": "Choice among batch, CSTR, plug-flow and packed-bed configurations and their networks under kinetic, thermal, mixing and safety constraints.",
+    "question_ids": [
+      "QST-RE-03"
+    ],
+    "source_ids": [
+      "SRC-RE0001",
+      "SRC-RE0003",
+      "SRC-RE0054"
+    ]
+  },
+  {
+    "id": "TOP-RE-03",
+    "field_id": "FLD-RE-02",
+    "name": "Diffusion-reaction coupling in porous catalyst pellets",
+    "description": "Internal and external transport limitations, Thiele modulus and effectiveness factor, and their effect on measured kinetics and pellet design.",
+    "question_ids": [
+      "QST-RE-04",
+      "QST-RE-05"
+    ],
+    "source_ids": [
+      "SRC-RE0002",
+      "SRC-RE0044"
+    ]
+  },
+  {
+    "id": "TOP-RE-04",
+    "field_id": "FLD-RE-02",
+    "name": "Catalytic fixed- and fluidized-bed reactor behaviour",
+    "description": "Coupling of heterogeneous kinetics with heat/mass transfer and hydrodynamics in packed and fluidized catalytic reactors, including catalyst testing practice.",
+    "question_ids": [
+      "QST-RE-06",
+      "QST-RE-29"
+    ],
+    "source_ids": [
+      "SRC-RE0001",
+      "SRC-RE0002",
+      "SRC-RE0039",
+      "SRC-RE0054",
+      "SRC-RE0055",
+      "SRC-RE0058"
+    ]
+  },
+  {
+    "id": "TOP-RE-05",
+    "field_id": "FLD-RE-03",
+    "name": "Particulate semiconductor photocatalytic water splitting",
+    "description": "Band-structure requirements, charge separation, co-catalysts and scalable photoreactor configurations for solar hydrogen production.",
+    "question_ids": [
+      "QST-RE-07",
+      "QST-RE-08"
+    ],
+    "source_ids": [
+      "SRC-RE0007",
+      "SRC-RE0008",
+      "SRC-RE0009",
+      "SRC-RE0045"
+    ]
+  },
+  {
+    "id": "TOP-RE-06",
+    "field_id": "FLD-RE-03",
+    "name": "Copper-catalysed electrochemical CO2 reduction to multicarbon products",
+    "description": "Active-site structure, C-C coupling pathways, electrolyte and mass-transport effects, and cell configurations for ethylene and ethanol formation.",
+    "question_ids": [
+      "QST-RE-09",
+      "QST-RE-10",
+      "QST-RE-11"
+    ],
+    "source_ids": [
+      "SRC-RE0012",
+      "SRC-RE0013",
+      "SRC-RE0014",
+      "SRC-RE0015",
+      "SRC-RE0046",
+      "SRC-RE0047"
+    ]
+  },
+  {
+    "id": "TOP-RE-07",
+    "field_id": "FLD-RE-03",
+    "name": "Nonthermal plasma-driven catalysis of stable molecules",
+    "description": "Plasma activation of N2, CO2 and CH4, plasma-surface interactions, and the evidential basis for claimed synergy over thermal catalysis.",
+    "question_ids": [
+      "QST-RE-12",
+      "QST-RE-13"
+    ],
+    "source_ids": [
+      "SRC-RE0010",
+      "SRC-RE0011",
+      "SRC-RE0041",
+      "SRC-RE0042",
+      "SRC-RE0043"
+    ]
+  },
+  {
+    "id": "TOP-RE-08",
+    "field_id": "FLD-RE-04",
+    "name": "Enzyme kinetics and immobilization engineering",
+    "description": "Michaelis-Menten and progress-curve kinetics, immobilization methods, activity/stability trade-offs and reactor configurations for reusable biocatalysts.",
+    "question_ids": [
+      "QST-RE-14",
+      "QST-RE-15"
+    ],
+    "source_ids": [
+      "SRC-RE0016",
+      "SRC-RE0017",
+      "SRC-RE0019",
+      "SRC-RE0048",
+      "SRC-BI0056"
+    ]
+  },
+  {
+    "id": "TOP-RE-09",
+    "field_id": "FLD-RE-04",
+    "name": "Cofactor-dependent continuous-flow biocatalysis",
+    "description": "Regeneration and immobilization of nicotinamide and other cofactors, enzyme cascades and membrane or flow-reactor retention strategies.",
+    "question_ids": [
+      "QST-RE-16"
+    ],
+    "source_ids": [
+      "SRC-RE0021",
+      "SRC-RE0022",
+      "SRC-RE0023"
+    ]
+  },
+  {
+    "id": "TOP-RE-10",
+    "field_id": "FLD-RE-05",
+    "name": "Transport intensification in microstructured reactors",
+    "description": "Heat and mass transfer, pressure drop, residence-time control and external-field coupling in channels and structured contactors.",
+    "question_ids": [
+      "QST-RE-17"
+    ],
+    "source_ids": [
+      "SRC-RE0031",
+      "SRC-RE0032",
+      "SRC-RE0033",
+      "SRC-RE0056",
+      "SRC-RE0057"
+    ]
+  },
+  {
+    "id": "TOP-RE-11",
+    "field_id": "FLD-RE-05",
+    "name": "Scale-out and modular deployment of intensified reactors",
+    "description": "Numbering-up strategies, manufacturing cost, long-term stability and modular-plant integration for microreactor technology.",
+    "question_ids": [
+      "QST-RE-18",
+      "QST-RE-19"
+    ],
+    "source_ids": [
+      "SRC-RE0031",
+      "SRC-RE0032",
+      "SRC-RE0056"
+    ]
+  },
+  {
+    "id": "TOP-RE-12",
+    "field_id": "FLD-RE-06",
+    "name": "Molecular-weight and particle-size distribution control",
+    "description": "Prediction and control of MWD, copolymer composition and particle-size distribution using population balances, moment methods and compartmental models.",
+    "question_ids": [
+      "QST-RE-20",
+      "QST-RE-21"
+    ],
+    "source_ids": [
+      "SRC-RE0025",
+      "SRC-RE0028",
+      "SRC-RE0029",
+      "SRC-RE0050"
+    ]
+  },
+  {
+    "id": "TOP-RE-13",
+    "field_id": "FLD-RE-06",
+    "name": "Industrial polymerization reactor modelling and control",
+    "description": "First-principles models coupling kinetics, thermodynamics, transport and particle dynamics, with model-based optimization and control.",
+    "question_ids": [
+      "QST-RE-22",
+      "QST-RE-23"
+    ],
+    "source_ids": [
+      "SRC-RE0026",
+      "SRC-RE0027",
+      "SRC-RE0030",
+      "SRC-RE0049"
+    ]
+  },
+  {
+    "id": "TOP-RE-14",
+    "field_id": "FLD-RE-07",
+    "name": "Fundamental deactivation mechanisms of heterogeneous catalysts",
+    "description": "Poisoning, fouling/coking, thermal degradation and sintering, vapor formation, solid-state reactions and attrition, including rate expressions such as r_d = r_f - r_g.",
+    "question_ids": [
+      "QST-RE-24",
+      "QST-RE-25"
+    ],
+    "source_ids": [
+      "SRC-RE0005",
+      "SRC-RE0006",
+      "SRC-RE0058"
+    ]
+  },
+  {
+    "id": "TOP-RE-15",
+    "field_id": "FLD-RE-07",
+    "name": "Catalyst regeneration and life-cycle management",
+    "description": "Regeneration/rejuvenation versus replacement decisions, mechanism-specific treatments and documented commercial regeneration cases.",
+    "question_ids": [
+      "QST-RE-26",
+      "QST-RE-30"
+    ],
+    "source_ids": [
+      "SRC-RE0006",
+      "SRC-RE0058",
+      "SRC-RE0059",
+      "SRC-RE0060"
+    ]
+  },
+  {
+    "id": "TOP-RE-16",
+    "field_id": "FLD-RE-07",
+    "name": "Catalyst synthesis, design and in-situ characterization",
+    "description": "Preparation routes, discovery workflows and operando/in-situ characterization used to connect synthesis, structure and performance.",
+    "question_ids": [
+      "QST-RE-27",
+      "QST-RE-28"
+    ],
+    "source_ids": [
+      "SRC-RE0005",
+      "SRC-RE0039",
+      "SRC-RE0058"
+    ]
+  },
+  {
+    "id": "TOP-SE-01",
+    "field_id": "FLD-SE-01",
+    "name": "Equilibrium-stage design and the reflux–stage trade-off",
+    "description": "Object of study: how vapour–liquid equilibrium and column material/energy balances set the minimum number of stages and minimum reflux, and how practical designs choose an operating point between them.",
+    "question_ids": [
+      "QST-SE-01",
+      "QST-SE-02"
+    ],
+    "source_ids": [
+      "SRC-SE0001",
+      "SRC-SE0002",
+      "SRC-SE0003",
+      "SRC-SE0023"
+    ]
+  },
+  {
+    "id": "TOP-SE-02",
+    "field_id": "FLD-SE-01",
+    "name": "Intensified and thermally coupled column configurations",
+    "description": "Object of study: dividing-wall, Kaibel, reactive and double-dividing-wall columns that combine reaction and separation or suppress remixing within one shell.",
+    "question_ids": [
+      "QST-SE-03",
+      "QST-SE-04"
+    ],
+    "source_ids": [
+      "SRC-SE0014",
+      "SRC-SE0034"
+    ]
+  },
+  {
+    "id": "TOP-SE-03",
+    "field_id": "FLD-SE-01",
+    "name": "Batch and azeotropic/extractive distillation",
+    "description": "Object of study: time-dependent distillation and separations whose VLE contains azeotropes or is modified by a mass-separating agent.",
+    "question_ids": [
+      "QST-SE-05"
+    ],
+    "source_ids": [
+      "SRC-SE0002",
+      "SRC-SE0003",
+      "SRC-SE0021"
+    ]
+  },
+  {
+    "id": "TOP-SE-04",
+    "field_id": "FLD-SE-02",
+    "name": "Reactive absorption chemistry of acid gases",
+    "description": "Object of study: how amine structure (primary/secondary/tertiary, steric hindrance, polyamines) controls carbamate versus bicarbonate pathways, kinetics and equilibrium loading.",
+    "question_ids": [
+      "QST-SE-06",
+      "QST-SE-07"
+    ],
+    "source_ids": [
+      "SRC-SE0003",
+      "SRC-SE0031"
+    ]
+  },
+  {
+    "id": "TOP-SE-05",
+    "field_id": "FLD-SE-02",
+    "name": "Solvent regeneration energy and phase-change absorbents",
+    "description": "Object of study: decomposition of reboiler duty into reaction, sensible and vaporization heat, and how biphasic/lean-rich phase splitting changes each term.",
+    "question_ids": [
+      "QST-SE-08",
+      "QST-SE-09"
+    ],
+    "source_ids": [
+      "SRC-SE0031",
+      "SRC-SE0023"
+    ]
+  },
+  {
+    "id": "TOP-SE-06",
+    "field_id": "FLD-SE-02",
+    "name": "Gas–liquid contactor design and stripping",
+    "description": "Object of study: how packing/tray hydraulics, interfacial area and mass-transfer coefficients determine absorber and stripper size and operability.",
+    "question_ids": [
+      "QST-SE-10"
+    ],
+    "source_ids": [
+      "SRC-SE0003",
+      "SRC-SE0012",
+      "SRC-SE0023"
+    ]
+  },
+  {
+    "id": "TOP-SE-07",
+    "field_id": "FLD-SE-03",
+    "name": "Solvent selection beyond distribution coefficient",
+    "description": "Object of study: coupled screening of selectivity, capacity, mutual solubility, density, viscosity and downstream solvent recovery on total process cost.",
+    "question_ids": [
+      "QST-SE-11",
+      "QST-SE-12"
+    ],
+    "source_ids": [
+      "SRC-SE0021",
+      "SRC-SE0023",
+      "SRC-SE0003"
+    ]
+  },
+  {
+    "id": "TOP-SE-08",
+    "field_id": "FLD-SE-03",
+    "name": "Extraction-column hydrodynamics and multiscale modelling",
+    "description": "Object of study: drop breakage/coalescence, hold-up, flooding and mass transfer in agitated and pulsed columns and their representation by population-balance and CFD models.",
+    "question_ids": [
+      "QST-SE-13",
+      "QST-SE-14"
+    ],
+    "source_ids": [
+      "SRC-SE0020",
+      "SRC-SE0021",
+      "SRC-SE0012"
+    ]
+  },
+  {
+    "id": "TOP-SE-09",
+    "field_id": "FLD-SE-03",
+    "name": "Reactive and metallurgical solvent extraction",
+    "description": "Object of study: coordination-chemistry mechanisms that give extractants their strength and selectivity for metal cations, metalates and metal salts.",
+    "question_ids": [
+      "QST-SE-15"
+    ],
+    "source_ids": [
+      "SRC-SE0022",
+      "SRC-SE0020"
+    ]
+  },
+  {
+    "id": "TOP-SE-10",
+    "field_id": "FLD-SE-04",
+    "name": "Adsorbent structure and host–guest interactions",
+    "description": "Object of study: how pore size, open metal sites, framework flexibility and functional groups set capacity, selectivity and isosteric heat in zeolites, carbons and MOFs.",
+    "question_ids": [
+      "QST-SE-16",
+      "QST-SE-17"
+    ],
+    "source_ids": [
+      "SRC-SE0004",
+      "SRC-SE0018",
+      "SRC-SE0019"
+    ]
+  },
+  {
+    "id": "TOP-SE-11",
+    "field_id": "FLD-SE-04",
+    "name": "Cyclic swing processes and regeneration",
+    "description": "Object of study: PSA/VSA/TSA cycle design, equality of adsorption and regeneration steps, purge and pressure-equalization effects on recovery and productivity.",
+    "question_ids": [
+      "QST-SE-18",
+      "QST-SE-19"
+    ],
+    "source_ids": [
+      "SRC-SE0005",
+      "SRC-SE0004"
+    ]
+  },
+  {
+    "id": "TOP-SE-12",
+    "field_id": "FLD-SE-04",
+    "name": "Breakthrough behaviour and difficult gas splits",
+    "description": "Object of study: mass-transfer-zone dynamics and experimental validation for close-boiling or similarly sized molecules (light hydrocarbons, noble gases).",
+    "question_ids": [
+      "QST-SE-20"
+    ],
+    "source_ids": [
+      "SRC-SE0004",
+      "SRC-SE0018"
+    ]
+  },
+  {
+    "id": "TOP-SE-13",
+    "field_id": "FLD-SE-05",
+    "name": "Membrane transport theory and structure–performance relations",
+    "description": "Object of study: solution–diffusion versus pore-flow descriptions, permeability/selectivity trade-offs and the unification of gas separation, pervaporation and RO.",
+    "question_ids": [
+      "QST-SE-21",
+      "QST-SE-22"
+    ],
+    "source_ids": [
+      "SRC-SE0006",
+      "SRC-SE0007",
+      "SRC-SE0008",
+      "SRC-SE0032"
+    ]
+  },
+  {
+    "id": "TOP-SE-14",
+    "field_id": "FLD-SE-05",
+    "name": "Fouling mechanisms and antifouling membrane design",
+    "description": "Object of study: organic, inorganic, colloidal and biological fouling, concentration polarization, critical flux and surface/interface engineering.",
+    "question_ids": [
+      "QST-SE-23",
+      "QST-SE-24"
+    ],
+    "source_ids": [
+      "SRC-SE0017",
+      "SRC-SE0025",
+      "SRC-SE0024",
+      "SRC-SE0008"
+    ]
+  },
+  {
+    "id": "TOP-SE-15",
+    "field_id": "FLD-SE-05",
+    "name": "Low-energy desalination and emerging membrane processes",
+    "description": "Object of study: thermodynamic limits of SWRO, energy-recovery devices, osmotically driven processes and membrane contactors.",
+    "question_ids": [
+      "QST-SE-25"
+    ],
+    "source_ids": [
+      "SRC-SE0015",
+      "SRC-SE0006"
+    ]
+  },
+  {
+    "id": "TOP-SE-16",
+    "field_id": "FLD-SE-06",
+    "name": "Supersaturation, nucleation and growth kinetics",
+    "description": "Object of study: how thermodynamic driving force and the metastable zone control primary/secondary nucleation and crystal growth rate laws.",
+    "question_ids": [
+      "QST-SE-26",
+      "QST-SE-27"
+    ],
+    "source_ids": [
+      "SRC-SE0009",
+      "SRC-SE0033"
+    ]
+  },
+  {
+    "id": "TOP-SE-17",
+    "field_id": "FLD-SE-06",
+    "name": "Crystal size distribution control and process analytical technology",
+    "description": "Object of study: population-balance-based CSD prediction and feedback control using in-situ sensors, seeding and direct nucleation control.",
+    "question_ids": [
+      "QST-SE-28",
+      "QST-SE-29"
+    ],
+    "source_ids": [
+      "SRC-SE0009",
+      "SRC-SE0026",
+      "SRC-SE0033"
+    ]
+  },
+  {
+    "id": "TOP-SE-18",
+    "field_id": "FLD-SE-06",
+    "name": "Crystallizer scale-up and downstream integration",
+    "description": "Object of study: micromixing and CFD–CSD coupling, kinetic parameter identification and integration with filtration/drying and polymorph specification.",
+    "question_ids": [
+      "QST-SE-30"
+    ],
+    "source_ids": [
+      "SRC-SE0033",
+      "SRC-SE0009",
+      "SRC-SE0026"
+    ]
+  },
+  {
+    "id": "TOP-SE-19",
+    "field_id": "FLD-SE-07",
+    "name": "Cake filtration physics and filter selection",
+    "description": "Object of study: medium and cake resistance, cake compressibility, cake washing and cross-flow operation and the link between particle properties and filter choice.",
+    "question_ids": [
+      "QST-SE-31",
+      "QST-SE-32"
+    ],
+    "source_ids": [
+      "SRC-SE0012",
+      "SRC-SE0003"
+    ]
+  },
+  {
+    "id": "TOP-SE-20",
+    "field_id": "FLD-SE-07",
+    "name": "Drying rate periods and energy intensity",
+    "description": "Object of study: constant- and falling-rate drying, diffusion versus capillary mechanisms, critical moisture content and dryer selection/heat recovery.",
+    "question_ids": [
+      "QST-SE-33",
+      "QST-SE-34"
+    ],
+    "source_ids": [
+      "SRC-SE0012",
+      "SRC-SE0013"
+    ]
+  },
+  {
+    "id": "TOP-SE-21",
+    "field_id": "FLD-SE-07",
+    "name": "Integrated particulate solid–fluid separations",
+    "description": "Object of study: how sedimentation, centrifugation, cyclones, evaporation and agglomeration interact with crystallization and drying in a solids flowsheet.",
+    "question_ids": [
+      "QST-SE-35"
+    ],
+    "source_ids": [
+      "SRC-SE0012",
+      "SRC-SE0001",
+      "SRC-SE0013"
+    ]
+  },
+  {
+    "id": "TOP-SE-22",
+    "field_id": "FLD-SE-08",
+    "name": "Impeller hydrodynamics and power characteristics",
+    "description": "Object of study: power number and Reynolds-number regimes, radial versus axial flow, shear and pumping, and geometry effects on mixing efficiency.",
+    "question_ids": [
+      "QST-SE-36",
+      "QST-SE-37"
+    ],
+    "source_ids": [
+      "SRC-SE0029",
+      "SRC-SE0010",
+      "SRC-SE0028"
+    ]
+  },
+  {
+    "id": "TOP-SE-23",
+    "field_id": "FLD-SE-08",
+    "name": "Scale-up and multiphase mixing",
+    "description": "Object of study: conflicting scale-up criteria (power per volume, tip speed, Froude number), just-suspended speed and gas–liquid dispersion.",
+    "question_ids": [
+      "QST-SE-38",
+      "QST-SE-39"
+    ],
+    "source_ids": [
+      "SRC-SE0027",
+      "SRC-SE0028",
+      "SRC-SE0010"
+    ]
+  },
+  {
+    "id": "TOP-SE-24",
+    "field_id": "FLD-SE-08",
+    "name": "Mixing-sensitive operations and equipment diversity",
+    "description": "Object of study: local micromixing effects on reactions, static/jet mixing, powder mixing and low-shear alternatives for shear-sensitive products.",
+    "question_ids": [
+      "QST-SE-40"
+    ],
+    "source_ids": [
+      "SRC-SE0010",
+      "SRC-SE0029"
+    ]
+  },
+  {
+    "id": "TOP-SE-25",
+    "field_id": "FLD-SE-09",
+    "name": "Cryogenic air separation cycle design",
+    "description": "Object of study: double-column versus single-column rectification, condenser–reboiler integration, oxygen recovery/product purity trade-offs and startup flexibility.",
+    "question_ids": [
+      "QST-SE-41",
+      "QST-SE-42"
+    ],
+    "source_ids": [
+      "SRC-SE0016",
+      "SRC-SE0030",
+      "SRC-SE0011"
+    ]
+  },
+  {
+    "id": "TOP-SE-26",
+    "field_id": "FLD-SE-09",
+    "name": "Liquefaction, refrigeration and LNG cold integration",
+    "description": "Object of study: Joule–Thomson and expander cycles, main heat-exchanger design, and use of LNG regasification cold to reduce ASU work and capital.",
+    "question_ids": [
+      "QST-SE-43",
+      "QST-SE-44"
+    ],
+    "source_ids": [
+      "SRC-SE0011",
+      "SRC-SE0036",
+      "SRC-SE0030"
+    ]
+  },
+  {
+    "id": "TOP-SE-27",
+    "field_id": "FLD-SE-09",
+    "name": "Beyond ASU: helium, hydrogen and cryogenic energy storage",
+    "description": "Object of study: low-temperature separation of light gases and emerging cryogenic applications such as liquid air energy storage.",
+    "question_ids": [
+      "QST-SE-45"
+    ],
+    "source_ids": [
+      "SRC-SE0011",
+      "SRC-SE0035",
+      "SRC-SE0018"
+    ]
+  },
+  {
+    "id": "TOP-SE-28",
+    "field_id": "FLD-SE-06",
+    "name": "Reactive precipitation and solid–liquid isolation design rules",
+    "description": "Object of study: how reaction-generated or mixing-generated supersaturation sets particle size in precipitation, and how washing and mother-liquor removal can be designed without product dissolution or impurity re-precipitation.",
+    "question_ids": [
+      "QST-SE-46",
+      "QST-SE-47"
+    ],
+    "source_ids": [
+      "SRC-SE0009",
+      "SRC-SE0026",
+      "SRC-SE0042",
+      "SRC-SE0043",
+      "SRC-SE0044"
+    ]
+  },
+  {
+    "id": "TOP-SE-29",
+    "field_id": "FLD-SE-08",
+    "name": "Static-mixer and powder-blend performance",
+    "description": "Object of study: distributive/dispersive mixing quality versus pressure drop in in-line static mixers, and selection of mixing indices that predict blend uniformity in continuous powder blending.",
+    "question_ids": [
+      "QST-SE-48",
+      "QST-SE-49"
+    ],
+    "source_ids": [
+      "SRC-SE0010",
+      "SRC-SE0047",
+      "SRC-SE0048",
+      "SRC-SE0049"
+    ]
+  },
+  {
+    "id": "TOP-SE-30",
+    "field_id": "FLD-SE-09",
+    "name": "NGL fractionation and light-gas (helium/hydrogen) cryogenic recovery",
+    "description": "Object of study: cryogenic NGL recovery configurations and helium recovery from LNG/NRU streams, and the ortho–para conversion and heat-exchanger limits on hydrogen liquefaction scale-up.",
+    "question_ids": [
+      "QST-SE-50",
+      "QST-SE-51"
+    ],
+    "source_ids": [
+      "SRC-SE0011",
+      "SRC-SE0050",
+      "SRC-SE0051",
+      "SRC-SE0052",
+      "SRC-SE0053",
+      "SRC-SE0054"
+    ]
+  },
+  {
+    "id": "TOP-TF-01",
+    "field_id": "FLD-TF-01",
+    "name": "Turbulent dispersed multiphase flow",
+    "description": "Flow in which a turbulent continuous phase carries dispersed particles, droplets or bubbles; object of study is the stochastic coupling between phases, including preferential concentration, two-way momentum exchange and modulation of carrier turbulence.",
+    "question_ids": [
+      "QST-TF-01",
+      "QST-TF-02"
+    ],
+    "source_ids": [
+      "SRC-TF0003",
+      "SRC-TF0002"
+    ]
+  },
+  {
+    "id": "TOP-TF-02",
+    "field_id": "FLD-TF-01",
+    "name": "Gas-solid fluidization and granular flow regimes",
+    "description": "Behaviour of gas-fluidized powders and dense granular flows, organised by particle size and density difference; links macroscopic regime maps to particle-scale contact mechanics.",
+    "question_ids": [
+      "QST-TF-03",
+      "QST-TF-04"
+    ],
+    "source_ids": [
+      "SRC-TF0004",
+      "SRC-TF0005",
+      "SRC-TF0006"
+    ]
+  },
+  {
+    "id": "TOP-TF-03",
+    "field_id": "FLD-TF-01",
+    "name": "Porous-media and interphase flow",
+    "description": "Momentum transport in packed and porous media and at phase boundaries, where pore-scale geometry is replaced by macroscopic pressure-drop and interphase-exchange relations.",
+    "question_ids": [
+      "QST-TF-05"
+    ],
+    "source_ids": [
+      "SRC-TF0001",
+      "SRC-TF0002"
+    ]
+  },
+  {
+    "id": "TOP-TF-04",
+    "field_id": "FLD-TF-02",
+    "name": "Nucleate boiling and critical heat flux",
+    "description": "Phase-change heat transfer at heated surfaces: nucleation at cavities, bubble growth and departure, competing heat-transfer mechanisms, and the maximum-heat-flux limit that bounds safe operation.",
+    "question_ids": [
+      "QST-TF-06",
+      "QST-TF-07"
+    ],
+    "source_ids": [
+      "SRC-TF0008",
+      "SRC-TF0009",
+      "SRC-TF0007"
+    ]
+  },
+  {
+    "id": "TOP-TF-05",
+    "field_id": "FLD-TF-02",
+    "name": "Coupled heat and mass transfer with phase change",
+    "description": "Processes in which diffusive species transport and latent heat are coupled, including evaporation, condensation and boiling of mixtures; object of study is the coupled rate rather than either transport alone.",
+    "question_ids": [
+      "QST-TF-08"
+    ],
+    "source_ids": [
+      "SRC-TF0007",
+      "SRC-TF0009"
+    ]
+  },
+  {
+    "id": "TOP-TF-06",
+    "field_id": "FLD-TF-02",
+    "name": "Surface-engineered phase-change heat transfer",
+    "description": "How micro- and nanostructured surfaces and wettability alter nucleation, bubble departure and dropwise condensation; treated here as a research topic because the object is the phase-change mechanism on structured surfaces.",
+    "question_ids": [
+      "QST-TF-09"
+    ],
+    "source_ids": [
+      "SRC-TF0008",
+      "SRC-TF0009"
+    ]
+  },
+  {
+    "id": "TOP-TF-07",
+    "field_id": "FLD-TF-03",
+    "name": "Cubic and associating equations of state",
+    "description": "Equations of state that represent repulsion and attraction contributions to pressure, from van der Waals through cubic forms to perturbation-theory models for associating and chain fluids.",
+    "question_ids": [
+      "QST-TF-10",
+      "QST-TF-11"
+    ],
+    "source_ids": [
+      "SRC-TF0010",
+      "SRC-TF0012",
+      "SRC-TF0013"
+    ]
+  },
+  {
+    "id": "TOP-TF-08",
+    "field_id": "FLD-TF-03",
+    "name": "Predictive thermodynamics from molecular information",
+    "description": "Methods that predict activity coefficients, solubilities and phase equilibria from molecular structure or quantum-chemical information rather than from fitted mixture data; SAFT and COSMO-RS are principal examples.",
+    "question_ids": [
+      "QST-TF-12"
+    ],
+    "source_ids": [
+      "SRC-TF0013",
+      "SRC-TF0014",
+      "SRC-TF0015",
+      "SRC-TF0016"
+    ]
+  },
+  {
+    "id": "TOP-TF-09",
+    "field_id": "FLD-TF-03",
+    "name": "Statistical foundations of equilibrium properties",
+    "description": "Derivation of macroscopic equilibrium properties from ensemble averages over molecular states; object of study is the statistical link rather than a particular property correlation.",
+    "question_ids": [
+      "QST-TF-13"
+    ],
+    "source_ids": [
+      "SRC-TF0011",
+      "SRC-TF0013"
+    ]
+  },
+  {
+    "id": "TOP-TF-10",
+    "field_id": "FLD-TF-04",
+    "name": "Surface reaction mechanisms and descriptor relations",
+    "description": "Elementary steps on catalyst surfaces interpreted through adsorption energies, d-band descriptors, scaling relations and Brønsted-Evans-Polanyi relations, and assembled into volcano-type activity maps.",
+    "question_ids": [
+      "QST-TF-14",
+      "QST-TF-15"
+    ],
+    "source_ids": [
+      "SRC-TF0018",
+      "SRC-TF0019",
+      "SRC-TF0017"
+    ]
+  },
+  {
+    "id": "TOP-TF-11",
+    "field_id": "FLD-TF-04",
+    "name": "Active-site structure and structure sensitivity",
+    "description": "How the geometric and electronic structure of specific sites (terraces, steps, kinks) controls which bonds can be activated and which descriptor relations apply under reaction conditions.",
+    "question_ids": [
+      "QST-TF-16"
+    ],
+    "source_ids": [
+      "SRC-TF0020",
+      "SRC-TF0018"
+    ]
+  },
+  {
+    "id": "TOP-TF-12",
+    "field_id": "FLD-TF-04",
+    "name": "Transport-reaction coupling in porous catalysts",
+    "description": "Interaction of intraparticle diffusion with surface kinetics, expressed through effectiveness factors and observable rate/selectivity changes; conceptual boundary with reactor engineering is handled by cross-reference.",
+    "question_ids": [
+      "QST-TF-17"
+    ],
+    "source_ids": [
+      "SRC-TF0017",
+      "SRC-TF0001"
+    ]
+  },
+  {
+    "id": "TOP-TF-13",
+    "field_id": "FLD-TF-05",
+    "name": "Entangled polymer dynamics and tube theory",
+    "description": "Rouse and reptation dynamics, the tube/primitive-path picture, and modern refinements such as convective constraint release and dynamic dilution; object is the molecular mechanism of viscoelastic response.",
+    "question_ids": [
+      "QST-TF-18",
+      "QST-TF-19"
+    ],
+    "source_ids": [
+      "SRC-TF0022",
+      "SRC-TF0023",
+      "SRC-TF0021"
+    ]
+  },
+  {
+    "id": "TOP-TF-14",
+    "field_id": "FLD-TF-05",
+    "name": "Nonlinear rheology of structured fluids",
+    "description": "Response of gels, emulsions, suspensions and concentrated solutions to large and rapid deformations, including yielding, shear banding and non-quiescent relaxation.",
+    "question_ids": [
+      "QST-TF-20",
+      "QST-TF-26"
+    ],
+    "source_ids": [
+      "SRC-TF0021",
+      "SRC-TF0023",
+      "SRC-TF0025",
+      "SRC-TF0026",
+      "SRC-TF0027"
+    ]
+  },
+  {
+    "id": "TOP-TF-15",
+    "field_id": "FLD-TF-05",
+    "name": "Constitutive description of viscoelasticity",
+    "description": "Mathematical representation of history-dependent stress in complex fluids and the limits of single-mode and mean-field constitutive equations.",
+    "question_ids": [
+      "QST-TF-21"
+    ],
+    "source_ids": [
+      "SRC-TF0021",
+      "SRC-TF0001",
+      "SRC-TF0022",
+      "SRC-TF0025",
+      "SRC-TF0027"
+    ]
+  },
+  {
+    "id": "TOP-TF-16",
+    "field_id": "FLD-TF-06",
+    "name": "Fluidization regimes and Geldart classification",
+    "description": "Classification of powders by fluidization behaviour and the study of minimum fluidization, bubbling, dense-phase expansion and spouting; includes scrutiny of the classification's limits after fifty years of use.",
+    "question_ids": [
+      "QST-TF-22",
+      "QST-TF-23"
+    ],
+    "source_ids": [
+      "SRC-TF0004",
+      "SRC-TF0005",
+      "SRC-TF0024"
+    ]
+  },
+  {
+    "id": "TOP-TF-17",
+    "field_id": "FLD-TF-06",
+    "name": "Discrete-element modelling of granular assemblies",
+    "description": "Particle-resolved simulation of contact force networks, packing and flow, validated against photoelastic and other experimental observations.",
+    "question_ids": [
+      "QST-TF-24"
+    ],
+    "source_ids": [
+      "SRC-TF0006",
+      "SRC-TF0005"
+    ]
+  },
+  {
+    "id": "TOP-TF-18",
+    "field_id": "FLD-TF-06",
+    "name": "Powder handling and dust hazards",
+    "description": "Storage, flow, transport, classification and safety of fine powders, including hopper discharge, pneumatic conveying, cyclone separation and fire/explosion hazards.",
+    "question_ids": [
+      "QST-TF-25"
+    ],
+    "source_ids": [
+      "SRC-TF0024"
+    ]
+  }
+]

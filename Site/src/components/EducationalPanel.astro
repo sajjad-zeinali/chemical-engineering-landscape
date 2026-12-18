@@ -1,0 +1,120 @@
+---
+import Badge from './Badge.astro';
+import eduPkg from '../data/educational-layer-1.2.json';
+import meta from '../data/meta.json';
+interface Props { entry: any; }
+const { entry } = Astro.props as Props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const guideTitle: Record<string, string> = Object.fromEntries(((eduPkg as any).guides || []).map((g: any) => [g.id, g.title]));
+const isFragment = entry.education_status === 'fragment_draft';
+const caveated = entry.validation_status === 'VALIDATED_WITH_CAVEAT';
+
+type Seg = { text: string; href?: string };
+function linkify(text: string): Seg[] {
+  const re = /\b(FLD-[A-Z]{2}-\d{2}|MTH-\d{3}|TEC-\d{3})\b/g;
+  const out: Seg[] = [];
+  let last = 0, m: RegExpExecArray | null;
+  while ((m = re.exec(text)) !== null) {
+    if (m.index > last) out.push({ text: text.slice(last, m.index) });
+    const id = m[1];
+    const href = id.startsWith('FLD-') ? base + 'fields/' + id + '/'
+      : id.startsWith('MTH-') ? base + 'methods/' + id + '/'
+      : base + 'technologies/' + id + '/';
+    out.push({ text: id, href });
+    last = m.index + id.length;
+  }
+  if (last < text.length) out.push({ text: text.slice(last) });
+  return out.length ? out : [{ text }];
+}
+const preGroups: Array<[string, string]> = [
+  ['STRICT', 'Needed first (strict)'],
+  ['HELPFUL', 'Helpful background'],
+  ['FOLLOW_UP', 'Advanced follow-up'],
+];
+const listOrDash = (xs: any[]) => (xs && xs.length ? xs : null);
+---
+{entry && (
+<section class="panel info educational-panel" data-educational={entry.id} id="educational" aria-labelledby={`edu-heading-${entry.id}`}>
+  <h2 id={`edu-heading-${entry.id}`}>Educational explanation</h2>
+  <p class="small" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+    {isFragment
+      ? <Badge kind="partial" text="Fragment draft explanation" />
+      : <Badge kind="primary" text="Promoted educational entry" />}
+    {caveated && <a class="badge partial" href={`#edu-caveat-${entry.id}`}>With caveats — read the note below</a>}
+    <span class="small muted">Evidence basis: {entry.evidence_label}</span>
+  </p>
+
+  {isFragment ? <>
+    <h3>Explanation</h3>
+    <p>{entry.educational_explanation}</p>
+    {entry.endpoint_selection_only && <p class="status-note" role="note"><strong>Endpoint-selection logic only.</strong> No test protocols, acceptance limits or standard editions are asserted here.</p>}
+    {entry.intuitive_summary && <p><strong>In plain terms:</strong> {entry.intuitive_summary}</p>}
+    {entry.engineering_purpose && <p><strong>Purpose in research use:</strong> {entry.engineering_purpose}</p>}
+  </> : <>
+    <h3>What it is</h3>
+    <p>{linkify(entry.core_definition).map((s: Seg) => s.href ? <a href={s.href}>{s.text}</a> : <span>{s.text}</span>)}</p>
+    {entry.id === 'TEC-002' && entry.validation_caveat && (
+      <div class="caveat-box" id={`edu-caveat-${entry.id}`} role="note">
+        <strong>With caveats:</strong> {entry.validation_caveat}
+      </div>)}
+    {entry.intuitive_summary && <p><strong>In plain terms:</strong> {entry.intuitive_summary}</p>}
+    {entry.operating_principle && <>
+      <h3>How it works in research use</h3>
+      <p>{linkify(entry.operating_principle).map((s: Seg) => s.href ? <a href={s.href}>{s.text}</a> : <span>{s.text}</span>)}</p>
+    </>}
+    {entry.basis_label && (
+      <div class="caveat-box" role="note">
+        <strong>Basis for the numeric range above:</strong> {entry.basis_label} The range is a textbook-typical
+        educational value, not an independently established experimental fact in this collection.
+      </div>)}
+    {entry.id !== 'TEC-002' && entry.validation_caveat && (
+      <div class="caveat-box" id={`edu-caveat-${entry.id}`} role="note">
+        <strong>With caveats:</strong> {entry.validation_caveat}
+      </div>)}
+    {entry.engineering_purpose && <p><strong>Purpose in research use:</strong> {entry.engineering_purpose}</p>}
+  </>}
+
+  {(listOrDash(entry.typical_inputs) || listOrDash(entry.typical_outputs) || listOrDash(entry.key_assumptions)) && (
+    <div class="guide-grid">
+      {listOrDash(entry.typical_inputs) && <div><h3>Typical inputs</h3><ul class="tight small">{entry.typical_inputs.map((x: string) => <li>{x}</li>)}</ul></div>}
+      {listOrDash(entry.typical_outputs) && <div><h3>Typical outputs</h3><ul class="tight small">{entry.typical_outputs.map((x: string) => <li>{x}</li>)}</ul></div>}
+      {listOrDash(entry.key_assumptions) && <div><h3>Key assumptions</h3><ul class="tight small">{entry.key_assumptions.map((x: string) => <li>{linkify(x).map((s: Seg) => s.href ? <a href={s.href}>{s.text}</a> : <span>{s.text}</span>)}</li>)}</ul></div>}
+    </div>
+  )}
+
+  {!isFragment && entry.applications_display && (
+    <><h3>Where it appears in the landscape</h3>
+    <p class="small muted">Fields named here include both fields that register this {entry.kind} and fields whose documents name it; the field lists on this page distinguish the two.</p>
+    <p>{linkify(entry.applications_display).map((s: Seg) => s.href ? <a href={s.href}>{s.text}</a> : <span>{s.text}</span>)}</p></>
+  )}
+
+  {entry.disentangle_note && <p class="status-note" role="note"><strong>Not to be confused with:</strong> {entry.disentangle_note}</p>}
+
+  {entry.limitations && <>
+    <h3>Limitations</h3>
+    <p>{entry.limitations}</p>
+  </>}
+
+  {entry.prerequisites && (entry.prerequisites.STRICT?.length > 0 || entry.prerequisites.HELPFUL?.length > 0 || entry.prerequisites.FOLLOW_UP?.length > 0) && (
+    <><h3>Concepts around this {entry.kind}</h3>
+    <p class="small muted">Navigation aids for reading research — not a curriculum. Co-occurrence does not prove a dependency. <a href={base + 'guides/'}>How to read prerequisites →</a></p>
+    <div class="guide-grid">
+      {preGroups.map(([key, label]) => (entry.prerequisites[key]?.length > 0) && (
+        <div><h4>{label}</h4><ul class="tight small">{entry.prerequisites[key].map((x: string) => <li>{linkify(x).map((s: Seg) => s.href ? <a href={s.href}>{s.text}</a> : <span>{s.text}</span>)}</li>)}</ul></div>
+      ))}
+    </div></>
+  )}
+
+  {(entry.worked_example_refs?.length > 0 || entry.comparison_refs?.length > 0 || entry.pathway_refs?.length > 0) && (
+    <div class="guide-grid">
+      {entry.worked_example_refs?.length > 0 && <div><h3>Worked examples</h3><ul class="tight small">{entry.worked_example_refs.map((r: string) => <li><a href={base + 'guides/' + r.toLowerCase() + '/'}>{guideTitle[r] || r}</a> <span class="small muted">(illustrative values)</span></li>)}</ul></div>}
+      {entry.comparison_refs?.length > 0 && <div><h3>Method comparisons</h3><ul class="tight small">{entry.comparison_refs.map((r: string) => <li><a href={base + 'guides/' + r.toLowerCase() + '/'}>{guideTitle[r] || r}</a></li>)}</ul></div>}
+      {entry.pathway_refs?.length > 0 && <div><h3>Concept pathways</h3><ul class="tight small">{entry.pathway_refs.map((r: string) => <li><a href={base + 'guides/' + r.toLowerCase() + '/'}>{guideTitle[r] || r}</a></li>)}</ul></div>}
+    </div>
+  )}
+
+  <p class="small muted">Educational Layer 1.2 public package v{(eduPkg as any).package_version}. This explanation is an educational synthesis attached to the vocabulary entry
+  above; it is not a registered claim of data release <span class="mono">{meta.release_id}</span>, and no claim status is
+  upgraded by showing it. {isFragment && 'As a fragment draft, it is explanation-first and limited to the scope stated above.'}</p>
+</section>
+)}

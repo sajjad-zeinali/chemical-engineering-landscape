@@ -4,6 +4,45 @@ All notable changes to the public website and snapshot are recorded here.
 Scientific-data changes are released as immutable, checksummed content
 releases (see `Data/Releases/`); published releases are never edited.
 
+## CONTENT-RELEASE-1.11 integration — local publication candidate (2026-12-18, local only)
+
+The public candidate now integrates `CONTENT-RELEASE-1.11` (public copy:
+`Data/Releases/CONTENT-RELEASE-1.11/`, 125 files under the controlled transfer
+boundary; eight builder-unread provenance files remain excluded) with
+`EDUCATIONAL-LAYER-1.2` (44 labelled entries, 22 guides). Website data is
+generated from the 1.11 copy by the checksum-gated builder (2,989 pages;
+2,985 search records; 1,001 claims / 519 sources / 875 relations).
+Publication notes are presented without internal workflow tags while
+preserving scientific substance, dates and qualifications; dead
+verification links are suppressed; faculty coverage follows verified
+(publication-count) evidence, with unverified attributions retained only as
+labelled legacy provenance and never upgraded. This entry describes local
+preparation only: the candidate had not been committed, pushed or published
+when written, and the live deployment continues to serve
+`CONTENT-RELEASE-1.7` until the owner publishes it.
+
+## Iteration 24 — controlled integration of Educational Layer 1.1 (2026-12-17, local only)
+
+The independently audited EDUCATIONAL-LAYER-1.1 (Iteration 23:
+APPROVED_WITH_EXPLICIT_INTEGRATION_CONDITIONS) is integrated under its
+public integration contract, without changing any CONTENT-RELEASE-1.7
+record and without publishing. 28 promoted entries and 16 fragment drafts
+now appear as labelled educational explanations on their existing
+method/technology pages; 22 guides (7 worked examples shown as 8 units,
+8 comparisons, 6 pathways) are reachable from `/guides/`, from those pages,
+from field pages (57/67 fields gain an "educational explanations connected
+to this field" section), and through Search (new Guide record type plus
+educational text in method/technology records). The six deferred concepts
+receive no educational content. Caveats for TEC-002/TEC-008/TEC-010 render
+adjacent to their statements; synthetic example values stay labelled as
+teaching assumptions. Public package `EDUCATIONAL-LAYER-1.1-PUBLIC`
+v1.1.0 (`Site/src/data/educational-layer-1.1.json`) with fail-closed
+transfer/validation scripts (`Scripts/transfer_educational_layer_1_1.py`,
+`Scripts/validate_educational_layer.py`) and a transfer manifest under
+`Data/EducationalLayer/`. Full record:
+`Reports/ITERATION_24_CONTROLLED_INTEGRATION.md`. Nothing was committed,
+pushed or deployed.
+
 ## Iteration 15 — scientific content integrity and reader experience (2026-12-17)
 
 Presentation-layer fixes on top of the unchanged authoritative dataset

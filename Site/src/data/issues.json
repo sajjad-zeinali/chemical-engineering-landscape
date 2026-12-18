@@ -175,10 +175,10 @@
   {
     "id": "ISS-0012",
     "affected_entity": "FLD-BI-07, FLD-EN-08, FLD-RE-05, FLD-SE-07",
-    "conflicting_claims_or_records": "Four taxonomy fields remain PARTIAL after Phase 1.1 deepening.",
+    "conflicting_claims_or_records": "Four taxonomy fields remain PARTIAL after earlier deepening.",
     "source_ids": [],
     "nature": "Genuine absence of accessible evidence for named subfields or quantitative values",
-    "authority_note": "Gap notes in field front matter and Phase 1.1 report",
+    "authority_note": "Gap notes in field front matter and earlier report",
     "resolution": "Retained honestly; no promotion to COMPLETE to improve statistics.",
     "status": "ACCEPTED_EXCEPTION",
     "confidence": "High",
@@ -188,11 +188,11 @@
   {
     "id": "ISS-0013",
     "affected_entity": "Faculty coverage",
-    "conflicting_claims_or_records": "Phase 2 reported 63/67 represented fields alongside 7 unrepresented fields using two different tier bases.",
+    "conflicting_claims_or_records": "Source profile reported 63/67 represented fields alongside 7 unrepresented fields using two different tier bases.",
     "source_ids": [],
     "nature": "Definitional inconsistency, not a data error",
     "authority_note": "Canonical mapping records are authoritative",
-    "resolution": "Reconciled in Phase 3: any-tier 63/4; PRIMARY+SECONDARY 60/7. No mapping record changed.",
+    "resolution": "Reconciled: any-tier 63/4; PRIMARY+SECONDARY 60/7. No mapping record changed.",
     "status": "RESOLVED",
     "confidence": "High",
     "limitation": "Both views documented with explicit definitions.",
@@ -200,7 +200,7 @@
   },
   {
     "id": "ISS-0014",
-    "affected_entity": "Phase 1 registries",
+    "affected_entity": "Earlier registries",
     "conflicting_claims_or_records": "Five cross-domain duplicate sources and one later duplicate DOI (SRC-BI0056/SRC-RE0020) were registered under two IDs.",
     "source_ids": [
       "SRC-BI0056",
@@ -310,7 +310,7 @@
   {
     "id": "ISS-0022",
     "affected_entity": "Vendor-derived claims",
-    "conflicting_claims_or_records": "gPROMS, UOP residue-upgrading and ASU capacity statements are vendor/industry reports.",
+    "conflicting_claims_or_records": "GPROMS, UOP residue-upgrading and ASU capacity statements are vendor/industry reports.",
     "source_ids": [
       "SRC-PS0039",
       "SRC-PI0047"
@@ -380,7 +380,7 @@
   },
   {
     "id": "ISS-0027",
-    "affected_entity": "Phase 2 blacklist scan",
+    "affected_entity": "Source profile blacklist scan",
     "conflicting_claims_or_records": "Inherited text 'no supervision capacity claimed' triggered a personalization blacklist flag.",
     "source_ids": [],
     "nature": "Negation false positive",

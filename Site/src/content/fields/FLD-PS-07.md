@@ -150,7 +150,7 @@ plant sensors -> historian/DCS -> pre-treatment -> [PCA/PLS | kernel | deep mode
 | FLD-PS-03 | related_to | State estimation and control share filtering theory |
 | FLD-PS-02 | related_to | Digital twins and parameter estimation provide infrastructure |
 | FLD-PS-04 | related_to | Machine-learning and optimisation practice overlap |
-| FLD-PS-05 | serves_application | Early fault detection supports process safety |
+| FLD-PS-05 | related_to | Early fault detection supports process safety |
 | MTH-008, MTH-009 | uses_method | PCA and PLS monitoring |
 | MTH-011, MTH-012, MTH-016 | uses_method | Deep time-series models and SHAP attribution |
 | TEC-014 | employs_technology | Digital-twin platform integration |

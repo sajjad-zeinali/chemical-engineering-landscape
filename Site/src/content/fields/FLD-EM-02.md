@@ -184,8 +184,8 @@ Plausible directions, explicitly **interpretation/speculation**: tighter couplin
 | Related field | Relation type | Reason |
 |---|---|---|
 | `FLD-TF-03` | `related_to` | Molecular foundations of thermodynamics; EM-02 develops the method |
-| `FLD-MA-04` | `serves_application` | Porous/framework materials are a principal application of GCMC |
-| `FLD-SE-04` | `serves_application` | Adsorbent screening uses GCMC; home field remains separations |
+| `FLD-MA-04` | `related_to` | Porous/framework materials are a principal application of GCMC |
+| `FLD-SE-04` | `related_to` | Adsorbent screening uses GCMC; home field remains separations |
 | `FLD-EM-01` | `related_to` | Both develop methods; object differs (learning vs molecular/statistical) |
 | `FLD-EM-05` | `related_to` | Molecular descriptors feed materials informatics |
 | `FLD-PI-01` | `related_to` | Pore-scale flow in reservoirs is PI-01, not EM-02 |

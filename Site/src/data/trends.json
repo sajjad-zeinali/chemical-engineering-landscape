@@ -9,7 +9,7 @@
     "title": "Electrochemical and multiphase transport coupling",
     "dimension": "scientific activity",
     "maturity_label": "emerging",
-    "assessment": "Recent reviews keep multiphase hydrodynamics and phase-change transport coupled to energy and nuclear systems; closure of interphase exchange remains the central modelling bottleneck.",
+    "assessment": "Reviews (2010; 2020) keep multiphase hydrodynamics and phase-change transport coupled to energy and nuclear systems; closure of interphase exchange remains the central modelling bottleneck.",
     "source_ids": [
       "SRC-TF0003",
       "SRC-TF0009"
@@ -48,7 +48,7 @@
     ],
     "title": "Process intensification and microreactor design",
     "dimension": "technological development",
-    "maturity_label": "pilot/laboratory",
+    "maturity_label": "laboratory/pilot",
     "assessment": "Recent reviews address microreactor design, reverse-flow intensification and operando catalyst regeneration; quantitative transferable correlations and named commercial capacities remain unavailable in the curated sources.",
     "source_ids": [
       "SRC-RE0031",
@@ -296,7 +296,7 @@
     ],
     "title": "Hydrogen storage and safety research",
     "dimension": "industrial relevance",
-    "maturity_label": "research/laboratory",
+    "maturity_label": "laboratory/pilot",
     "assessment": "Agency hydrogen-safety and CCS outlooks plus reviews of solid-state hydrogen storage document technology families and deployment drivers; material-storage chemistry details remain thin in the curated set.",
     "source_ids": [
       "SRC-EN0052",
@@ -328,7 +328,7 @@
     "analysis_type": "QUALITATIVE_SYNTHESIS",
     "quantitative_claim": false,
     "status": "DOCUMENTED",
-    "stage53_correction_note": "CORR-0014 completed: stated sub-claim removal implemented; no source invented."
+    "stage53_correction_note": "Completed: stated sub-claim removal implemented; no source invented."
   },
   {
     "id": "TRD-0017",
@@ -360,7 +360,7 @@
     ],
     "title": "Residue upgrading and unconventional resources",
     "dimension": "industrial relevance",
-    "maturity_label": "commercial with research",
+    "maturity_label": "commercial with active research",
     "assessment": "Industry process descriptions, hydrate/CO2-storage reviews and recent characterization work show continuing attention to low-value feeds and non-conventional resources.",
     "source_ids": [
       "SRC-PI0047",

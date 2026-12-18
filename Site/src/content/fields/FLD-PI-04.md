@@ -164,7 +164,7 @@ flowchart LR
 | `FLD-MA-07` Coatings, Adhesives and Formulation | `related_to` | Materials durability and corrosion in the well environment |
 | `MTH-020`, `MTH-021`, `MTH-026`, `MTH-027`, `MTH-030` | `uses_method` | See Section D |
 | `TEC-014` | `employs_technology` | Monitoring/digital-twin workflows where used |
-| `SUB-PI-04-01` … `SUB-PI-04-05` | `subset_of` | All five assigned subfields treated |
+| `SUB-PI-04-01` … `SUB-PI-04-05` | `subset_of` | Each listed subfield is a subset_of this field. All five assigned subfields treated |
 
 **Claim IDs used:** CLM-PI00053, CLM-PI00054, CLM-PI00055, CLM-PI00056, CLM-PI00057, CLM-PI00058, CLM-PI00059, CLM-PI00060, CLM-PI00061, CLM-PI00062, CLM-PI00063, CLM-PI00064, CLM-PI00065, CLM-PI00066, CLM-PI00067, CLM-PI00068 (16 field claims; plus cross-field CLM-PI00001, CLM-PI00033 and CLM-PI00116 where indicated). All resolve in `Data/registry/claims_PI.jsonl` to sources SRC-PI0001, SRC-PI0016, SRC-PI0026 – SRC-PI0034 and SRC-PI0058.
 

@@ -186,9 +186,14 @@ try:
                    "%s/%s/%s" % (em.get("direct_claim_count"), em.get("subfield_claim_count"), em.get("linked_claim_count"))))
     em_html = _dist_raw("fields/FLD-EM-01/index.html")
     for needle, label in [("Beginner summary", "EM-01 beginner summary"),
-                          ("Showing 5 of 25", "EM-01 truncation label"),
-                          ("document text", "EM-01 document-derived methods label")]:
+                          ("Showing 5 of 25", "EM-01 truncation label")]:
         if needle not in em_html: errors.append("%s missing on EM-01 page: %s" % (label, needle))
+    # Iteration 37: in CONTENT-RELEASE-1.11 every EM-01 document-named method is
+    # registered, so the document-derived (unregistered) label legitimately does
+    # not render; assert it only when unregistered doc methods exist in the data.
+    _em_unreg = em.get("doc_methods_unregistered") or []
+    if _em_unreg and "document text" not in em_html:
+        errors.append("EM-01 document-derived methods label missing on EM-01 page: document text")
     tf_raw = _dist_raw("fields/FLD-TF-01/index.html")
     tf_text = _dist_text("fields/FLD-TF-01/index.html")
     if " in /" in tf_text or " in ," in tf_text:
@@ -203,9 +208,19 @@ try:
                    str('id="unsupported-trends" hidden' in tr_raw)))
     if "Online-first" not in _dist_text("publications/PUB-0003/index.html"):
         errors.append("PUB-0003 page does not show its recorded online-first status")
-    if "Also named in field documents" not in _dist_text("methods/MTH-010/index.html"):
-        errors.append("MTH-010 page lacks document-derived field section")
-    if "none of the 14" not in _dist_text("technologies/TEC-001/index.html"):
+    # Iteration 37: doc-derived (unregistered) sections render only when such
+    # mentions exist in the transferred data; with 1.11 relations MTH-010 is
+    # registered by every field that names it, so the registered section is expected.
+    def _unreg_has(g, mid):
+        return any((x == mid) or (isinstance(x, dict) and x.get("id") == mid)
+                   for x in (g.get("doc_methods_unregistered") or []))
+    if any(_unreg_has(g, "MTH-010") for g in guides.values()):
+        if "Also named in field documents" not in _dist_text("methods/MTH-010/index.html"):
+            errors.append("MTH-010 page lacks document-derived field section")
+    elif "Fields that register this method" not in _dist_text("methods/MTH-010/index.html"):
+        errors.append("MTH-010 page lacks registered-field section")
+    if "of 14 technology entries" not in _dist_text("technologies/TEC-001/index.html") \
+            or "carry a definition" not in _dist_text("technologies/TEC-001/index.html"):
         errors.append("TEC-001 page lacks vocabulary completeness note")
     if "verification-depth" not in _dist_raw("evidence/index.html"):
         errors.append("Evidence page lacks verification-depth legend")

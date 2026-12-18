@@ -121,8 +121,8 @@ Speculative directions, labelled: mechanism-specific regeneration protocols guid
 | `FLD-RE-02` Heterogeneous Catalysis and Catalytic Reactors | related_to | supplies catalyst behaviour in reactors [CLM-RE00055] |
 | `FLD-MA-04` Porous and Framework Materials | related_to | supports and framework materials [CLM-RE00062] |
 | `FLD-MA-03` Nanomaterials | related_to | supported metal crystallites and sintering [CLM-RE00058] |
-| `FLD-PI-05` Refining, Petrochemicals | serves_application | refining catalysts [CLM-RE00064] |
-| `FLD-EN-06` Air Pollution Control | serves_application | SCR NOx catalysts [CLM-RE00060] |
+| `FLD-PI-05` Refining, Petrochemicals | related_to | refining catalysts [CLM-RE00064] |
+| `FLD-EN-06` Air Pollution Control | related_to | SCR NOx catalysts [CLM-RE00060] |
 | `TEC-001` fluidized/spouted bed | employs_technology | attrition and regeneration in circulating systems [CLM-RE00061] |
 | `MTH-019`, `MTH-020`, `MTH-021`, `MTH-025` | uses_method | in-situ and ex-situ characterization [CLM-RE00062] |
 | `APP-001`, `APP-003` | serves_application | hydrogen and olefin catalytic routes [CLM-RE00064] |

@@ -11,7 +11,8 @@ researchers, publications, sources, claims, questions, topics), or open a
 yourself. Every report should contain:
 
 - the **record ID** (e.g. `FLD-SE-01`, `SRC-SE0123`, `CLM-…`, `PUB-…`) and the **page URL**;
-- the **data release** shown in the page footer (currently `CONTENT-RELEASE-1.7`);
+- the **data release** shown in the page footer (check it on the page you
+  are reporting — deployments may lag the repository candidate);
 - **what is wrong** and **what it should be**, with the evidence for the change
   (a DOI, publisher page, university profile, or other citable source);
 - if relevant, whether the issue affects a verification/attribution status.
@@ -42,6 +43,14 @@ when reviewed corrections have accumulated into a coherent, validated set.
 Pull requests against `Site/` (and the presentation parts of `Scripts/`)
 are welcome. Rules:
 
+- **Scientific content is governed outside this repository.** Canonical
+  scientific records are maintained in an internal authoritative repository
+  and enter this public repository only through a controlled,
+  checksum-verified transfer of a whole dated release (see `Data/Transfer/`
+  for the current transfer record). Do not edit canonical records in the
+  public release copy, and do not hand-edit generated website data to
+  simulate a scientific correction — report it instead (section 1) so the
+  correction passes through the release process with its history intact.
 - **Never hand-edit generated files**: `Site/src/data/*.json`,
   `Site/src/content/fields/*.md`, `Site/public/search-index*`,
   `Site/public/discovery-index.json`, `Site/public/evidence-data/`,

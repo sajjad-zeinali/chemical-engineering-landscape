@@ -187,6 +187,14 @@ button.status-toggle:hover { border-color: var(--accent); }
 main[tabindex="-1"]:focus { outline: none; }
 .status-line { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0; }
 .status-note { color: var(--muted); font-size: .82rem; }
+/* Iteration 24: educational caveats stay visually adjacent to their statement. */
+.caveat-box { border: 1px solid var(--border-strong); border-left: 3px solid var(--warn); background: var(--bg-elev-2); border-radius: 8px; padding: 10px 14px; margin: 12px 0; font-size: .92rem; }
+.caveat-box strong { color: var(--warn); }
+.educational-panel h3 { font-size: 1rem; color: var(--text-strong); margin: 18px 0 4px; }
+.educational-panel h3:first-of-type { margin-top: 6px; }
+.educational-panel h4 { font-size: .92rem; margin: 10px 0 2px; }
+.guide-body { margin: 16px 0; }
+.guide-body table { display: block; overflow-x: auto; }
 .status-list { max-height: 320px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px; }
 
 .panel { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; margin: 16px 0; }

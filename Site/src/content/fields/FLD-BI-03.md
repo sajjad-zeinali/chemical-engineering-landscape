@@ -82,7 +82,7 @@ Representative questions: `QST-BI-14` minimising host-cell protein and DNA load 
 
 **Established vs emerging.** Established: clarify–capture–polish–formulate platform [CLM-BI00045][CLM-BI00055], ultrafiltration/diafiltration [CLM-BI00063], viral-clearance validation [CLM-BI00059]. Emerging: membrane adsorbers, monoliths and ordered stationary phases [CLM-BI00056][CLM-BI00058]; continuous chromatography [QST-BI-19].
 
-**Open question vs known limitation.** Known limitation: numerical yields, HCP log reductions and capacities are now verified but are step- and medium-specific [CLM-BI00167][CLM-BI00168][CLM-BI00170][CLM-BI00171]; the blanket NO_CITABLE_DATA_FOUND record [CLM-BI00062] is superseded for those quantities. Open question: whether alternative media can combine resin-like capacity with membrane-like productivity at production scale [QST-BI-18][QST-BI-56] — unresolved, not a documented universal failure.
+**Open question vs known limitation.** Known limitation: numerical yields, HCP log reductions and capacities are now verified but are step- and medium-specific [CLM-BI00167][CLM-BI00168][CLM-BI00170][CLM-BI00171]; no blanket absence of data remains for those quantities. Open question: whether alternative media can combine resin-like capacity with membrane-like productivity at production scale [QST-BI-18][QST-BI-56] — unresolved, not a documented universal failure.
 
 ## D. Research methods
 

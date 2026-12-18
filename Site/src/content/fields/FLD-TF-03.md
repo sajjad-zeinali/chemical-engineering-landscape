@@ -45,7 +45,7 @@ Classical chemical-engineering thermodynamics relates heat, work and state funct
 
 $$dU = \delta Q + \delta W, \qquad dS \ge \frac{\delta Q}{T}$$
 
-- $U$ — internal energy (J); $Q$ — heat (J); $W$ — work (J); $S$ — entropy (J K⁻¹); $T$ — absolute temperature (K).
+- $U$ — internal energy (J); $Q$ — heat (J); $W$ — work done **on** the system (J); $S$ — entropy (J K⁻¹); $T$ — absolute temperature (K).
 - **Assumptions:** closed system for the displayed form; equality in the second law only for reversible paths.
 - **Significance:** the first law is an accounting identity; the second law supplies direction and the equilibrium criterion. Neither gives rates [CLM-TF00025].
 
@@ -196,7 +196,7 @@ molecular structure
 | `FLD-TF-04` | related_to | Reaction equilibrium is the thermodynamic limit on kinetics |
 | `FLD-TF-05` | related_to | SAFT chain/association terms for polymer and complex fluids |
 | `FLD-EM-02` | uses_method | MD/MC validation of molecular EOS terms |
-| `FLD-SE-01` / `FLD-SE-02` | serves_application | VLE and gas treating design consume equilibrium data |
+| `FLD-SE-01` / `FLD-SE-02` | related_to | VLE and gas treating design consume equilibrium data |
 | `FLD-PI-01`, `FLD-PI-03` | related_to | Hydrocarbon thermodynamics and reservoir context (Rule 5) |
 | `APP-002`, `APP-001` | serves_application | CO₂ utilization, green hydrogen |
 

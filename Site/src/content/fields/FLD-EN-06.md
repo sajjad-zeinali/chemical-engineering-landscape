@@ -124,6 +124,5 @@ EPA's 2019 emission-control chapter and fact sheets remain the authoritative eng
 | FLD-PS-07 | related_to | Monitoring, soft sensing and fault diagnosis |
 | MTH-029, MTH-027, MTH-001 (vocab) | uses_method | Breakthrough tests, chromatography, CFD |
 | TEC-004, TEC-013 (vocab) | employs_technology | Packed column, adsorbent contactor |
-| APP-005 (vocab) | serves_application | Wastewater treatment is a different domain; air cleaning here has no dedicated APP ID in v1 |
 
 **Claim IDs used:** CLM-EN00034, CLM-EN00035, CLM-EN00036, CLM-EN00037, CLM-EN00059, CLM-EN00080, CLM-EN00081, CLM-EN00082, CLM-EN00083, CLM-EN00084, CLM-EN00085, CLM-EN00086.

@@ -1,29 +1,29 @@
 {
-  "release_id": "CONTENT-RELEASE-1.7",
-  "release_manifest_sha256": "8fe1163399fff703f08a5dfafb5610b7ec2edde17f5243420d6435b65950a773",
+  "release_id": "CONTENT-RELEASE-1.11",
+  "release_manifest_sha256": "948c0e858febcba8983bd1151ffd3ea8567be451e908ba974751d6eb19d138f0",
   "freeze_id": "PHASE3-FREEZE-2026-12-12",
   "frozen_at": "2026-12-12T20:11:06",
   "taxonomy_version": "1.0",
   "vocabulary_version": "1.1",
-  "generated": "2026-12-17",
-  "data_source": "Data/Releases/CONTENT-RELEASE-1.7/",
+  "generated": "2026-12-18",
+  "data_source": "Data/Releases/CONTENT-RELEASE-1.11/",
   "counts": {
     "domains": 9,
     "fields": 67,
     "indicative_subfields": 301,
     "field_documents": 67,
     "faculty": 101,
-    "sources": 516,
-    "claims": 1000,
-    "claim_source_links": 1302,
+    "sources": 519,
+    "claims": 1001,
+    "claim_source_links": 1304,
     "topics": 248,
     "questions": 406,
-    "relations": 585,
+    "relations": 875,
     "faculty_field_links": 488,
     "tier_counts": {
-      "SECONDARY": 214,
+      "SECONDARY": 215,
       "OCCASIONAL": 124,
-      "PRIMARY": 150
+      "PRIMARY": 149
     },
     "publications": 219,
     "publication_links": 234,
@@ -32,5 +32,5 @@
     "methods": 56,
     "technologies": 14
   },
-  "note": "All counts are recomputed from CONTENT-RELEASE-1.7 canonical records; they are descriptive, not measures of scientific importance."
+  "note": "All counts are recomputed from CONTENT-RELEASE-1.11 canonical records; they are descriptive, not measures of scientific importance."
 }

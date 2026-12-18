@@ -1,0 +1,69 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import eduPkg from '../../data/educational-layer-1.2.json';
+import vocab from '../../data/vocab.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const pkg: any = eduPkg as any;
+const entries: any[] = pkg.entries || [];
+const guides: any[] = pkg.guides || [];
+const promoted = entries.filter((e: any) => e.education_status === 'promoted');
+const fragments = entries.filter((e: any) => e.education_status === 'fragment_draft');
+const byKind = (list: any[], kind: string) => list.filter((e: any) => e.kind === kind);
+const routeFor = (e: any) => base + (e.kind === 'method' ? 'methods/' : 'technologies/') + e.id + '/#educational';
+const guideGroup = (type: string) => guides.filter((g: any) => g.type === type);
+const typeLabel: Record<string, string> = { worked_example: 'Worked example', comparison: 'Method comparison', pathway: 'Concept pathway' };
+---
+<BaseLayout title="Guides — worked examples, comparisons and pathways" description="Worked examples, scoped method comparisons and concept pathways that explain how methods and technologies in this landscape are used in research. Illustrative values are labelled; comparisons are not universal rankings." crumbs={[{label:'Guides'}]}>
+  <p class="eyebrow">Guides attached to the landscape</p>
+  <h1>Guides</h1>
+  <p class="lede">Short explanations, worked examples, comparisons and pathways that help you read the research landscape — which methods appear in which fields, what problems they address, and where they are applied. This is not a course or textbook: each guide is attached to the methods, technologies and fields it explains, and the same explanations appear on those pages.</p>
+  <p class="small muted">Worked-example numbers are <strong>illustrative teaching values, not experimental measurements</strong>. Comparisons are scoped to a stated question and criteria; they are not universal rankings. Prerequisite labels are navigation aids — co-occurrence does not prove a dependency.</p>
+
+  <section class="panel info" aria-labelledby="how-to-read-heading">
+    <h2 id="how-to-read-heading">How to read prerequisites</h2>
+    <ul class="tight">
+      {(pkg.prerequisite_rules || []).map((r: string) => <li>{r}</li>)}
+    </ul>
+    <p class="small muted">Concepts are grouped as <strong>needed first</strong>, <strong>helpful background</strong> and <strong>advanced follow-up</strong> on each method/technology page. Nothing here is a complete curriculum for chemical engineering.</p>
+  </section>
+
+  <h2>Promoted educational explanations ({promoted.length})</h2>
+  <p class="small muted">Full educational entries, shown on their method/technology pages: {byKind(promoted, 'method').length} methods and {byKind(promoted, 'technology').length} technologies. Entries marked “with caveats” carry their qualification next to the statement it qualifies.</p>
+  <div class="guide-grid">
+    <div><h3>Methods</h3><ul class="tight small">{byKind(promoted, 'method').map((e: any) => <li><a href={routeFor(e)}>{e.name}</a> <span class="mono small muted">{e.id}</span>{e.validation_status === 'VALIDATED_WITH_CAVEAT' && <span class="small"> — with caveats</span>}</li>)}</ul></div>
+    <div><h3>Technologies</h3><ul class="tight small">{byKind(promoted, 'technology').map((e: any) => <li><a href={routeFor(e)}>{e.name}</a> <span class="mono small muted">{e.id}</span>{e.validation_status === 'VALIDATED_WITH_CAVEAT' && <span class="small"> — with caveats</span>}</li>)}</ul></div>
+  </div>
+
+  <h2>Fragment draft explanations ({fragments.length})</h2>
+  <p class="small muted">Explanation-first drafts for methods whose educational entry is still a fragment. They are labelled as drafts on their pages, limited to the stated scope, and never back-filled with invented applications. MTH-047, for example, covers endpoint-selection logic only — no test protocols.</p>
+  <ul class="tight small">
+    {fragments.map((e: any) => <li><a href={routeFor(e)}>{e.name}</a> <span class="mono small muted">{e.id}</span> — <span class="small muted">fragment draft</span></li>)}
+  </ul>
+
+  {(['worked_example', 'comparison', 'pathway'] as const).map((t) => (
+    <section aria-labelledby={`guides-${t}`}>
+      <h2 id={`guides-${t}`}>{t === 'worked_example' ? 'Worked examples' : t === 'comparison' ? 'Method comparisons' : 'Concept pathways'} ({guideGroup(t).length})</h2>
+      {t === 'worked_example' && <p class="small muted">Seven approved examples (WE-4 is shown as its two parts, WE-4a and WE-4b). Every number is an illustrative teaching assumption — the point is how the method is used and checked, not a measured result.</p>}
+      {t === 'comparison' && <p class="small muted">Each comparison answers one comparable question on stated criteria. Where methods are stages of one chain rather than alternatives, the guide says so instead of ranking them.</p>}
+      {t === 'pathway' && <p class="small muted">Concept orderings that help you move between fields, methods and technologies. They are reading aids, not registered prerequisite relations.</p>}
+      <ul class="clean">
+        {guideGroup(t).map((g: any) => <li><a href={base + 'guides/' + g.slug + '/'}>{g.title}</a> <span class="small muted">— {typeLabel[g.type]}</span>{g.correction_note && <div class="small status-note">Correction/clarification applied in this package — see the guide page.</div>}</li>)}
+      </ul>
+    </section>
+  ))}
+
+  <section class="panel" aria-labelledby="not-made-heading">
+    <h2 id="not-made-heading">Comparisons deliberately not made</h2>
+    <p class="small muted">The landscape does not publish league tables where the underlying evidence does not support one. Examples of refused comparisons:</p>
+    <ul class="tight small">
+      {(pkg.comparisons_deliberately_not_made || []).map((r: string) => <li>{r}</li>)}
+    </ul>
+  </section>
+
+  <p class="small muted">Source: Educational Layer 1.2 public package v{pkg.package_version} (28 promoted entries,
+  {fragments.length} fragment drafts, {guides.length} guides), transferred from the audited Educational-Layer-1.2
+  under the public integration contract as amended at transfer. Explanations are attributed to that educational
+  layer; the canonical data release behind the rest of this site is CONTENT-RELEASE-1.11. Vocabulary methods and
+  technologies without an entry in this package are shown with their vocabulary definition from that release
+  rather than filled in.</p>
+</BaseLayout>

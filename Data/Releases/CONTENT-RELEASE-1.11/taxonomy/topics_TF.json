@@ -1,0 +1,335 @@
+{
+  "taxonomy_version": "1.0",
+  "generated": "2026-12-12",
+  "note": "Topics are objects of study, not methods or technologies. Questions are precise unanswered or partly answered questions. All source_ids resolve in Data/registry/sources_TF.json.",
+  "topics": [
+    {
+      "id": "TOP-TF-01",
+      "field_id": "FLD-TF-01",
+      "name": "Turbulent dispersed multiphase flow",
+      "description": "Flow in which a turbulent continuous phase carries dispersed particles, droplets or bubbles; object of study is the stochastic coupling between phases, including preferential concentration, two-way momentum exchange and modulation of carrier turbulence.",
+      "question_ids": ["QST-TF-01", "QST-TF-02"],
+      "source_ids": ["SRC-TF0003", "SRC-TF0002"]
+    },
+    {
+      "id": "TOP-TF-02",
+      "field_id": "FLD-TF-01",
+      "name": "Gas-solid fluidization and granular flow regimes",
+      "description": "Behaviour of gas-fluidized powders and dense granular flows, organised by particle size and density difference; links macroscopic regime maps to particle-scale contact mechanics.",
+      "question_ids": ["QST-TF-03", "QST-TF-04"],
+      "source_ids": ["SRC-TF0004", "SRC-TF0005", "SRC-TF0006"]
+    },
+    {
+      "id": "TOP-TF-03",
+      "field_id": "FLD-TF-01",
+      "name": "Porous-media and interphase flow",
+      "description": "Momentum transport in packed and porous media and at phase boundaries, where pore-scale geometry is replaced by macroscopic pressure-drop and interphase-exchange relations.",
+      "question_ids": ["QST-TF-05"],
+      "source_ids": ["SRC-TF0001", "SRC-TF0002"]
+    },
+    {
+      "id": "TOP-TF-04",
+      "field_id": "FLD-TF-02",
+      "name": "Nucleate boiling and critical heat flux",
+      "description": "Phase-change heat transfer at heated surfaces: nucleation at cavities, bubble growth and departure, competing heat-transfer mechanisms, and the maximum-heat-flux limit that bounds safe operation.",
+      "question_ids": ["QST-TF-06", "QST-TF-07"],
+      "source_ids": ["SRC-TF0008", "SRC-TF0009", "SRC-TF0007"]
+    },
+    {
+      "id": "TOP-TF-05",
+      "field_id": "FLD-TF-02",
+      "name": "Coupled heat and mass transfer with phase change",
+      "description": "Processes in which diffusive species transport and latent heat are coupled, including evaporation, condensation and boiling of mixtures; object of study is the coupled rate rather than either transport alone.",
+      "question_ids": ["QST-TF-08"],
+      "source_ids": ["SRC-TF0007", "SRC-TF0009"]
+    },
+    {
+      "id": "TOP-TF-06",
+      "field_id": "FLD-TF-02",
+      "name": "Surface-engineered phase-change heat transfer",
+      "description": "How micro- and nanostructured surfaces and wettability alter nucleation, bubble departure and dropwise condensation; treated here as a research topic because the object is the phase-change mechanism on structured surfaces.",
+      "question_ids": ["QST-TF-09"],
+      "source_ids": ["SRC-TF0008", "SRC-TF0009"]
+    },
+    {
+      "id": "TOP-TF-07",
+      "field_id": "FLD-TF-03",
+      "name": "Cubic and associating equations of state",
+      "description": "Equations of state that represent repulsion and attraction contributions to pressure, from van der Waals through cubic forms to perturbation-theory models for associating and chain fluids.",
+      "question_ids": ["QST-TF-10", "QST-TF-11"],
+      "source_ids": ["SRC-TF0010", "SRC-TF0012", "SRC-TF0013"]
+    },
+    {
+      "id": "TOP-TF-08",
+      "field_id": "FLD-TF-03",
+      "name": "Predictive thermodynamics from molecular information",
+      "description": "Methods that predict activity coefficients, solubilities and phase equilibria from molecular structure or quantum-chemical information rather than from fitted mixture data; SAFT and COSMO-RS are principal examples.",
+      "question_ids": ["QST-TF-12"],
+      "source_ids": ["SRC-TF0013", "SRC-TF0014", "SRC-TF0015", "SRC-TF0016"]
+    },
+    {
+      "id": "TOP-TF-09",
+      "field_id": "FLD-TF-03",
+      "name": "Statistical foundations of equilibrium properties",
+      "description": "Derivation of macroscopic equilibrium properties from ensemble averages over molecular states; object of study is the statistical link rather than a particular property correlation.",
+      "question_ids": ["QST-TF-13"],
+      "source_ids": ["SRC-TF0011", "SRC-TF0013"]
+    },
+    {
+      "id": "TOP-TF-10",
+      "field_id": "FLD-TF-04",
+      "name": "Surface reaction mechanisms and descriptor relations",
+      "description": "Elementary steps on catalyst surfaces interpreted through adsorption energies, d-band descriptors, scaling relations and Brønsted-Evans-Polanyi relations, and assembled into volcano-type activity maps.",
+      "question_ids": ["QST-TF-14", "QST-TF-15"],
+      "source_ids": ["SRC-TF0018", "SRC-TF0019", "SRC-TF0017"]
+    },
+    {
+      "id": "TOP-TF-11",
+      "field_id": "FLD-TF-04",
+      "name": "Active-site structure and structure sensitivity",
+      "description": "How the geometric and electronic structure of specific sites (terraces, steps, kinks) controls which bonds can be activated and which descriptor relations apply under reaction conditions.",
+      "question_ids": ["QST-TF-16"],
+      "source_ids": ["SRC-TF0020", "SRC-TF0018"]
+    },
+    {
+      "id": "TOP-TF-12",
+      "field_id": "FLD-TF-04",
+      "name": "Transport-reaction coupling in porous catalysts",
+      "description": "Interaction of intraparticle diffusion with surface kinetics, expressed through effectiveness factors and observable rate/selectivity changes; conceptual boundary with reactor engineering is handled by cross-reference.",
+      "question_ids": ["QST-TF-17"],
+      "source_ids": ["SRC-TF0017", "SRC-TF0001"]
+    },
+    {
+      "id": "TOP-TF-13",
+      "field_id": "FLD-TF-05",
+      "name": "Entangled polymer dynamics and tube theory",
+      "description": "Rouse and reptation dynamics, the tube/primitive-path picture, and modern refinements such as convective constraint release and dynamic dilution; object is the molecular mechanism of viscoelastic response.",
+      "question_ids": ["QST-TF-18", "QST-TF-19"],
+      "source_ids": ["SRC-TF0022", "SRC-TF0023", "SRC-TF0021"]
+    },
+    {
+      "id": "TOP-TF-14",
+      "field_id": "FLD-TF-05",
+      "name": "Nonlinear rheology of structured fluids",
+      "description": "Response of gels, emulsions, suspensions and concentrated solutions to large and rapid deformations, including yielding, shear banding and non-quiescent relaxation.",
+      "question_ids": ["QST-TF-20", "QST-TF-26"],
+      "source_ids": ["SRC-TF0021", "SRC-TF0023", "SRC-TF0025", "SRC-TF0026", "SRC-TF0027"]
+    },
+    {
+      "id": "TOP-TF-15",
+      "field_id": "FLD-TF-05",
+      "name": "Constitutive description of viscoelasticity",
+      "description": "Mathematical representation of history-dependent stress in complex fluids and the limits of single-mode and mean-field constitutive equations.",
+      "question_ids": ["QST-TF-21"],
+      "source_ids": ["SRC-TF0021", "SRC-TF0001", "SRC-TF0022", "SRC-TF0025", "SRC-TF0027"]
+    },
+    {
+      "id": "TOP-TF-16",
+      "field_id": "FLD-TF-06",
+      "name": "Fluidization regimes and Geldart classification",
+      "description": "Classification of powders by fluidization behaviour and the study of minimum fluidization, bubbling, dense-phase expansion and spouting; includes scrutiny of the classification's limits after fifty years of use.",
+      "question_ids": ["QST-TF-22", "QST-TF-23"],
+      "source_ids": ["SRC-TF0004", "SRC-TF0005", "SRC-TF0024"]
+    },
+    {
+      "id": "TOP-TF-17",
+      "field_id": "FLD-TF-06",
+      "name": "Discrete-element modelling of granular assemblies",
+      "description": "Particle-resolved simulation of contact force networks, packing and flow, validated against photoelastic and other experimental observations.",
+      "question_ids": ["QST-TF-24"],
+      "source_ids": ["SRC-TF0006", "SRC-TF0005"]
+    },
+    {
+      "id": "TOP-TF-18",
+      "field_id": "FLD-TF-06",
+      "name": "Powder handling and dust hazards",
+      "description": "Storage, flow, transport, classification and safety of fine powders, including hopper discharge, pneumatic conveying, cyclone separation and fire/explosion hazards.",
+      "question_ids": ["QST-TF-25"],
+      "source_ids": ["SRC-TF0024"]
+    }
+  ],
+  "questions": [
+    {
+      "id": "QST-TF-01",
+      "topic_id": "TOP-TF-01",
+      "statement": "How does preferential concentration of inertial particles alter collision, settling and mixing rates in statistically stationary turbulent flow across particle Stokes numbers?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0003"]
+    },
+    {
+      "id": "QST-TF-02",
+      "topic_id": "TOP-TF-01",
+      "statement": "Which closure relations for two-way momentum coupling remain valid when the dispersed phase modifies the carrier-phase turbulence rather than merely responding to it?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0003"]
+    },
+    {
+      "id": "QST-TF-03",
+      "topic_id": "TOP-TF-02",
+      "statement": "Can a single set of particle-scale contact parameters predict transitions between bubbling, spouting and dense-phase expansion across Geldart groups?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0004", "SRC-TF0005", "SRC-TF0006"]
+    },
+    {
+      "id": "QST-TF-04",
+      "topic_id": "TOP-TF-02",
+      "statement": "Why do correlations calibrated within one Geldart group fail when applied to powders in another group?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0004", "SRC-TF0005"]
+    },
+    {
+      "id": "QST-TF-05",
+      "topic_id": "TOP-TF-03",
+      "statement": "Under what conditions is a macroscopic pressure-drop description of porous-media flow adequate, and when must pore-scale resolution be retained?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0001", "SRC-TF0002"]
+    },
+    {
+      "id": "QST-TF-06",
+      "topic_id": "TOP-TF-04",
+      "statement": "What relative contributions do microlayer evaporation, transient conduction and thermocapillary flow make to nucleate boiling heat flux on engineered surfaces?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0008", "SRC-TF0007"]
+    },
+    {
+      "id": "QST-TF-07",
+      "topic_id": "TOP-TF-04",
+      "statement": "Can critical heat flux be predicted from first principles for complex flow geometries without empirical correction factors?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0008", "SRC-TF0009"]
+    },
+    {
+      "id": "QST-TF-08",
+      "topic_id": "TOP-TF-05",
+      "statement": "How should heat and mass transfer analogies be modified when boiling or condensation occurs in multicomponent mixtures with composition-dependent properties?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0007", "SRC-TF0009"]
+    },
+    {
+      "id": "QST-TF-09",
+      "topic_id": "TOP-TF-06",
+      "statement": "Which surface morphological and chemical features produce durable enhancement of boiling and dropwise condensation at high heat flux?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0008", "SRC-TF0009"]
+    },
+    {
+      "id": "QST-TF-10",
+      "topic_id": "TOP-TF-07",
+      "statement": "Can a cubic equation of state represent both vapour and liquid densities of associating mixtures without separate volume-translation corrections?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0010", "SRC-TF0012", "SRC-TF0013"]
+    },
+    {
+      "id": "QST-TF-11",
+      "topic_id": "TOP-TF-07",
+      "statement": "How do association-site definitions and perturbation order affect the accuracy of SAFT for hydrogen-bonding chain fluids?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0013"]
+    },
+    {
+      "id": "QST-TF-12",
+      "topic_id": "TOP-TF-08",
+      "statement": "How transferable are COSMO-RS parameters fitted to one property set when predicting solubilities and partition coefficients for chemically diverse compounds?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0014", "SRC-TF0015", "SRC-TF0016"]
+    },
+    {
+      "id": "QST-TF-13",
+      "topic_id": "TOP-TF-09",
+      "statement": "Which molecular-level approximations in ensemble calculations dominate the uncertainty of predicted phase-equilibrium properties for complex fluids?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0011", "SRC-TF0013"]
+    },
+    {
+      "id": "QST-TF-14",
+      "topic_id": "TOP-TF-10",
+      "statement": "Do Brønsted-Evans-Polanyi relations remain linear when the transition-state character changes across metals and surface facets?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0018", "SRC-TF0019"]
+    },
+    {
+      "id": "QST-TF-15",
+      "topic_id": "TOP-TF-10",
+      "statement": "How does uncertainty in DFT-derived adsorption energies propagate through scaling relations into microkinetic rate and selectivity predictions?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0018"]
+    },
+    {
+      "id": "QST-TF-16",
+      "topic_id": "TOP-TF-11",
+      "statement": "Which sites are actually present under working conditions, and how does their distribution change the descriptor-activity relation for a given reaction?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0020", "SRC-TF0018"]
+    },
+    {
+      "id": "QST-TF-17",
+      "topic_id": "TOP-TF-12",
+      "statement": "How does diffusional transport inside a porous catalyst alter selectivity when multiple reactions compete with differing effective diffusivities?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0017"]
+    },
+    {
+      "id": "QST-TF-18",
+      "topic_id": "TOP-TF-13",
+      "statement": "How well does the tube/primitive-path picture predict nonlinear stress relaxation for branched and long-chain branched polymer melts?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0022", "SRC-TF0023", "SRC-TF0021"]
+    },
+    {
+      "id": "QST-TF-19",
+      "topic_id": "TOP-TF-13",
+      "statement": "Can the unknown numerical parameters of tube theory be measured independently rather than assumed to be unity?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0023"]
+    },
+    {
+      "id": "QST-TF-20",
+      "topic_id": "TOP-TF-14",
+      "statement": "What mechanism produces shear banding and non-quiescent relaxation in entangled polymers and other structured fluids after large rapid deformations?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0021", "SRC-TF0023"]
+    },
+    {
+      "id": "QST-TF-21",
+      "topic_id": "TOP-TF-15",
+      "statement": "Which constitutive forms capture both linear viscoelastic spectra and nonlinear history dependence without an unmanageable number of fitted parameters?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0021", "SRC-TF0022", "SRC-TF0001"]
+    },
+    {
+      "id": "QST-TF-22",
+      "topic_id": "TOP-TF-16",
+      "statement": "How should the Geldart classification be extended or qualified for powders whose size and density place them near group boundaries?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0004", "SRC-TF0005"]
+    },
+    {
+      "id": "QST-TF-23",
+      "topic_id": "TOP-TF-16",
+      "statement": "Can minimum fluidization velocity and dense-phase expansion be predicted reliably from particle size, density and shape alone?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0004", "SRC-TF0024"]
+    },
+    {
+      "id": "QST-TF-24",
+      "topic_id": "TOP-TF-17",
+      "statement": "How sensitive are predicted force-network and mixing behaviour to the contact-law parameters used in discrete-element simulations?",
+      "status": "OPEN",
+      "source_ids": ["SRC-TF0006"]
+    },
+    {
+      "id": "QST-TF-25",
+      "topic_id": "TOP-TF-18",
+      "statement": "Which powder properties control dust cloud ignition and explosion severity sufficiently to support inherently safer handling guidelines?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0024"]
+    },
+    {
+      "id": "QST-TF-26",
+      "topic_id": "TOP-TF-14",
+      "statement": "Is yield stress a material property or a test- and history-dependent threshold in thixotropic gels, emulsions and concentrated suspensions, and which normal-stress contributions must a constitutive model retain at yielding?",
+      "status": "PARTLY_ADDRESSED",
+      "source_ids": ["SRC-TF0025", "SRC-TF0026", "SRC-TF0027"]
+    }
+  ]
+}

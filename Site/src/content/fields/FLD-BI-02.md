@@ -77,7 +77,7 @@ Questions: `QST-BI-08` minimising design-build-test-learn cycles [CLM-BI00027]; 
 
 **Established vs emerging.** Established: microbial fermentation for organic acids [CLM-BI00024][CLM-BI00025], immobilised-enzyme reactors [CLM-BI00028], thermal sterilisation [CLM-BI00032]. Emerging: systems metabolic engineering and adaptive laboratory evolution [CLM-BI00027][CLM-BI00040].
 
-**Open vs known limitation.** Open: whether enzyme-stability improvements translate to process economics [CLM-BI00043]; which support chemistry maximises half-life for a given industrial enzyme [QST-BI-55]. Known limitation: one specific half-life and a set of recycle counts are now verified [CLM-BI00157][CLM-BI00160][CLM-BI00161], but no plant capacity, market share or generic half-life is asserted; the earlier blanket NO_CITABLE_DATA_FOUND record [CLM-BI00044] is superseded for those quantities.
+**Open vs known limitation.** Open: whether enzyme-stability improvements translate to process economics [CLM-BI00043]; which support chemistry maximises half-life for a given industrial enzyme [QST-BI-55]. Known limitation: one specific half-life and a set of recycle counts are now verified [CLM-BI00157][CLM-BI00160][CLM-BI00161], but no plant capacity, market share or generic half-life is asserted.
 
 ## D. Research methods
 
@@ -156,7 +156,7 @@ All entries have verified metadata in `Data/registry/sources_BI.json` (SRC-BI000
 | Related ID | Relation type | Basis |
 |---|---|---|
 | `FLD-BI-01` | related_to | Fermentation is executed in the bioreactor system |
-| `FLD-BI-03` | implemented_as | Broth is passed to recovery/purification |
+| `FLD-BI-03` | related_to | Broth is passed to recovery/purification |
 | `FLD-RE-04` | related_to | Enzyme kinetics/biocatalyst reactor boundary |
 | `FLD-BI-04` | related_to | Strain design supplies the production organism |
 | `FLD-EN-07` | related_to | Biological wastewater treatment cross-link |

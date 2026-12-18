@@ -14,7 +14,7 @@
       "PSRC-1079",
       "PSRC-1080"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -30,7 +30,7 @@
       "PSRC-1079",
       "PSRC-1080"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -46,7 +46,7 @@
       "PSRC-1079",
       "PSRC-1080"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -63,7 +63,7 @@
       "PSRC-1079",
       "PSRC-1080"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -81,7 +81,7 @@
       "PSRC-1079",
       "PSRC-1080"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -99,7 +99,7 @@
       "PSRC-1079",
       "PSRC-1080"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -117,7 +117,7 @@
       "PSRC-1079",
       "PSRC-1080"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -133,7 +133,7 @@
       "PSRC-1079",
       "PSRC-1080"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -151,7 +151,7 @@
       "PSRC-1079",
       "PSRC-1080"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -170,7 +170,7 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -189,12 +189,12 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0005:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-002",
@@ -212,12 +212,12 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0005:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-002",
@@ -236,7 +236,7 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -252,7 +252,7 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -270,7 +270,7 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -286,7 +286,7 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -302,7 +302,7 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -318,7 +318,7 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -336,7 +336,7 @@
       "PSRC-1083",
       "PSRC-1084"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -354,7 +354,7 @@
       "PSRC-1083",
       "PSRC-1084"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -370,7 +370,7 @@
       "PSRC-1083",
       "PSRC-1084"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -388,7 +388,7 @@
       "PSRC-1083",
       "PSRC-1084"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -405,7 +405,7 @@
       "PSRC-1083",
       "PSRC-1084"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -425,7 +425,7 @@
       "PSRC-1085",
       "PSRC-1086"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -447,7 +447,7 @@
       "PSRC-1085",
       "PSRC-1086"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -466,12 +466,12 @@
       "PSRC-1085",
       "PSRC-1086"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0008:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-004",
@@ -488,7 +488,7 @@
       "PSRC-1085",
       "PSRC-1086"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -504,7 +504,7 @@
       "PSRC-1085",
       "PSRC-1086"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -525,12 +525,12 @@
       "PSRC-1087",
       "PSRC-1088"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0009:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-005",
@@ -548,12 +548,12 @@
       "PSRC-1087",
       "PSRC-1088"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0010:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-005",
@@ -570,7 +570,7 @@
       "PSRC-1087",
       "PSRC-1088"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -586,7 +586,7 @@
       "PSRC-1087",
       "PSRC-1088"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -604,7 +604,7 @@
       "PSRC-1087",
       "PSRC-1088"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -620,7 +620,7 @@
       "PSRC-1087",
       "PSRC-1088"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -636,7 +636,7 @@
       "PSRC-1087",
       "PSRC-1088"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -657,12 +657,12 @@
       "PSRC-1089",
       "PSRC-1090"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0012:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-006",
@@ -680,7 +680,7 @@
       "PSRC-1089",
       "PSRC-1090"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -698,7 +698,7 @@
       "PSRC-1089",
       "PSRC-1090"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -716,7 +716,7 @@
       "PSRC-1089",
       "PSRC-1090"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -736,12 +736,12 @@
       "PSRC-1091",
       "PSRC-1092"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0013:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-007",
@@ -758,12 +758,12 @@
       "PSRC-1091",
       "PSRC-1092"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
-    "audit_note": "STAGE 5.3 / PC-0011: PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
+    "audit_note": "PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0014:AUTHORSHIP_AMBIGUOUS/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+    "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
     "faculty_id": "UT-007",
@@ -778,7 +778,7 @@
       "PSRC-1091",
       "PSRC-1092"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -794,7 +794,7 @@
       "PSRC-1091",
       "PSRC-1092"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -811,7 +811,7 @@
       "PSRC-1091",
       "PSRC-1092"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -832,12 +832,12 @@
       "PSRC-1093",
       "PSRC-1094"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0016:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-008",
@@ -852,7 +852,7 @@
       "PSRC-1093",
       "PSRC-1094"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -870,7 +870,7 @@
       "PSRC-1093",
       "PSRC-1094"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -886,7 +886,7 @@
       "PSRC-1093",
       "PSRC-1094"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -902,7 +902,7 @@
       "PSRC-1093",
       "PSRC-1094"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -920,7 +920,7 @@
       "PSRC-1093",
       "PSRC-1094"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -936,7 +936,7 @@
       "PSRC-1093",
       "PSRC-1094"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -952,7 +952,7 @@
       "PSRC-1093",
       "PSRC-1094"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -968,7 +968,7 @@
       "PSRC-1095",
       "PSRC-1096"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -985,7 +985,7 @@
       "PSRC-1095",
       "PSRC-1096"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1001,7 +1001,7 @@
       "PSRC-1095",
       "PSRC-1096"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1018,7 +1018,7 @@
       "PSRC-1095",
       "PSRC-1096"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1034,7 +1034,7 @@
       "PSRC-1095",
       "PSRC-1096"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1049,7 +1049,7 @@
       "PSRC-1095",
       "PSRC-1096"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1066,7 +1066,7 @@
       "PSRC-1097",
       "PSRC-1098"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1083,7 +1083,7 @@
       "PSRC-1097",
       "PSRC-1098"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -1100,7 +1100,7 @@
       "PSRC-1097",
       "PSRC-1098"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1117,7 +1117,7 @@
       "PSRC-1097",
       "PSRC-1098"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1132,7 +1132,7 @@
       "PSRC-1097",
       "PSRC-1098"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1150,7 +1150,7 @@
       "PSRC-1099",
       "PSRC-1100"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -1166,7 +1166,7 @@
       "PSRC-1099",
       "PSRC-1100"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1182,7 +1182,7 @@
       "PSRC-1099",
       "PSRC-1100"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1200,7 +1200,7 @@
       "PSRC-1099",
       "PSRC-1100"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -1216,7 +1216,7 @@
       "PSRC-1099",
       "PSRC-1100"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1232,7 +1232,7 @@
       "PSRC-1099",
       "PSRC-1100"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1252,12 +1252,12 @@
       "PSRC-1101",
       "PSRC-1102"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0024:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-012",
@@ -1273,7 +1273,7 @@
       "PSRC-1101",
       "PSRC-1102"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1290,7 +1290,7 @@
       "PSRC-1101",
       "PSRC-1102"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -1307,7 +1307,7 @@
       "PSRC-1101",
       "PSRC-1102"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -1322,7 +1322,7 @@
       "PSRC-1101",
       "PSRC-1102"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1343,11 +1343,11 @@
       "PSRC-1103",
       "PSRC-1104"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0025:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0026:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-013",
@@ -1366,12 +1366,12 @@
       "PSRC-1103",
       "PSRC-1104"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0025:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-013",
@@ -1386,7 +1386,7 @@
       "PSRC-1103",
       "PSRC-1104"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1404,7 +1404,7 @@
       "PSRC-1103",
       "PSRC-1104"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1420,7 +1420,7 @@
       "PSRC-1103",
       "PSRC-1104"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1435,7 +1435,7 @@
       "PSRC-1103",
       "PSRC-1104"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1453,12 +1453,12 @@
       "PSRC-1105",
       "PSRC-1106"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0027:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-014",
@@ -1477,12 +1477,12 @@
       "PSRC-1105",
       "PSRC-1106"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0028:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-014",
@@ -1499,12 +1499,12 @@
       "PSRC-1105",
       "PSRC-1106"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0028:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-014",
@@ -1521,12 +1521,12 @@
       "PSRC-1105",
       "PSRC-1106"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0027:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-014",
@@ -1543,7 +1543,7 @@
       "PSRC-1105",
       "PSRC-1106"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1560,7 +1560,7 @@
       "PSRC-1105",
       "PSRC-1106"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -1579,7 +1579,7 @@
       "PSRC-1105",
       "PSRC-1106"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -1594,7 +1594,7 @@
       "PSRC-1105",
       "PSRC-1106"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1610,7 +1610,7 @@
       "PSRC-1105",
       "PSRC-1106"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1628,12 +1628,12 @@
       "PSRC-1107",
       "PSRC-1108"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0030:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-015",
@@ -1652,12 +1652,12 @@
       "PSRC-1107",
       "PSRC-1108"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0030:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-015",
@@ -1674,12 +1674,12 @@
       "PSRC-1107",
       "PSRC-1108"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0029:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-015",
@@ -1694,7 +1694,7 @@
       "PSRC-1107",
       "PSRC-1108"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1709,7 +1709,7 @@
       "PSRC-1107",
       "PSRC-1108"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1728,12 +1728,12 @@
       "PSRC-1109",
       "PSRC-1110"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0031:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-016",
@@ -1748,7 +1748,7 @@
       "PSRC-1109",
       "PSRC-1110"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1765,7 +1765,7 @@
       "PSRC-1109",
       "PSRC-1110"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1779,7 +1779,7 @@
       "PSRC-1109",
       "PSRC-1110"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -1793,7 +1793,7 @@
       "PSRC-1109",
       "PSRC-1110"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -1808,7 +1808,7 @@
       "PSRC-1109",
       "PSRC-1110"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -1827,11 +1827,11 @@
       "PSRC-1111",
       "PSRC-1112"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0032:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0033:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-017",
@@ -1848,12 +1848,12 @@
       "PSRC-1111",
       "PSRC-1112"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0033:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-017",
@@ -1871,7 +1871,7 @@
       "PSRC-1111",
       "PSRC-1112"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -1887,7 +1887,7 @@
       "PSRC-1111",
       "PSRC-1112"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1907,12 +1907,12 @@
       "PSRC-1113",
       "PSRC-1114"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0034:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-018",
@@ -1929,12 +1929,12 @@
       "PSRC-1113",
       "PSRC-1114"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0035:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-018",
@@ -1949,7 +1949,7 @@
       "PSRC-1113",
       "PSRC-1114"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1966,7 +1966,7 @@
       "PSRC-1113",
       "PSRC-1114"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -1981,7 +1981,7 @@
       "PSRC-1113",
       "PSRC-1114"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -1995,7 +1995,7 @@
       "PSRC-1113",
       "PSRC-1114"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -2012,7 +2012,7 @@
       "PSRC-1115",
       "PSRC-1116"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY downgraded."
   },
@@ -2031,12 +2031,12 @@
       "PSRC-1115",
       "PSRC-1116"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0036:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-019",
@@ -2056,12 +2056,12 @@
       "PSRC-1115",
       "PSRC-1116"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
-    "audit_note": "STAGE 5.3 / PC-0011: PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
+    "audit_note": "PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0037:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+    "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
     "faculty_id": "UT-019",
@@ -2080,12 +2080,12 @@
       "PSRC-1115",
       "PSRC-1116"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0036:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-019",
@@ -2101,7 +2101,7 @@
       "PSRC-1115",
       "PSRC-1116"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -2116,7 +2116,7 @@
       "PSRC-1115",
       "PSRC-1116"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2132,7 +2132,7 @@
       "PSRC-1115",
       "PSRC-1116"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2151,12 +2151,12 @@
       "PSRC-1117",
       "PSRC-1118"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0039:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-020",
@@ -2172,7 +2172,7 @@
       "PSRC-1117",
       "PSRC-1118"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -2189,7 +2189,7 @@
       "PSRC-1117",
       "PSRC-1118"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -2206,7 +2206,7 @@
       "PSRC-1117",
       "PSRC-1118"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2227,11 +2227,11 @@
       "PSRC-1119",
       "PSRC-1120"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0040:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0041:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-021",
@@ -2251,11 +2251,11 @@
       "PSRC-1119",
       "PSRC-1120"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0040:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0041:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-021",
@@ -2271,7 +2271,7 @@
       "PSRC-1119",
       "PSRC-1120"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -2287,7 +2287,7 @@
       "PSRC-1119",
       "PSRC-1120"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2306,12 +2306,12 @@
       "PSRC-1121",
       "PSRC-1122"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0043:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-022",
@@ -2330,12 +2330,12 @@
       "PSRC-1121",
       "PSRC-1122"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0042:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-022",
@@ -2350,7 +2350,7 @@
       "PSRC-1121",
       "PSRC-1122"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2369,11 +2369,11 @@
       "PSRC-1123",
       "PSRC-1124"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0044:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0045:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-023",
@@ -2389,7 +2389,7 @@
       "PSRC-1123",
       "PSRC-1124"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2409,12 +2409,12 @@
       "PSRC-1125",
       "PSRC-1126"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0046:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-024",
@@ -2430,7 +2430,7 @@
       "PSRC-1125",
       "PSRC-1126"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2445,7 +2445,7 @@
       "PSRC-1125",
       "PSRC-1126"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2463,12 +2463,12 @@
       "PSRC-1127",
       "PSRC-1128"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "INSUFFICIENT_EVIDENCE_TO_ASSESS",
     "evidence_basis": "PUB-0047:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0048:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: DOWNGRADE_TO_SECONDARY — No declared/core-area corroboration or fewer than two evidence rows; PRIMARY not defensible.",
-    "audit_note": "STAGE 5.3 / PC-0011: PRIMARY withdrawn — No declared/core-area corroboration or fewer than two evidence rows; PRIMARY not defensible. Declared/core-area corroboration retained as SECONDARY."
+    "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No declared/core-area corroboration or fewer than two evidence rows; PRIMARY not defensible.",
+    "audit_note": "PRIMARY withdrawn — No declared/core-area corroboration or fewer than two evidence rows; PRIMARY not defensible. Declared/core-area corroboration retained as SECONDARY."
   },
   {
     "faculty_id": "UT-025",
@@ -2486,12 +2486,12 @@
       "PSRC-1127",
       "PSRC-1128"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0048:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-025",
@@ -2507,7 +2507,7 @@
       "PSRC-1127",
       "PSRC-1128"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -2522,7 +2522,7 @@
       "PSRC-1127",
       "PSRC-1128"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2539,7 +2539,7 @@
       "PSRC-1129",
       "PSRC-1130"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -2556,7 +2556,7 @@
       "PSRC-1129",
       "PSRC-1130"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2575,12 +2575,12 @@
       "PSRC-1131",
       "PSRC-1132"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
-    "audit_note": "STAGE 5.3 / PC-0011: PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
+    "audit_note": "PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0051:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+    "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
     "faculty_id": "UT-027",
@@ -2597,7 +2597,7 @@
       "PSRC-1131",
       "PSRC-1132"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2617,7 +2617,7 @@
       "PSRC-1131",
       "PSRC-1132"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2634,7 +2634,7 @@
       "PSRC-1131",
       "PSRC-1132"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2650,7 +2650,7 @@
       "PSRC-1131",
       "PSRC-1132"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2669,12 +2669,12 @@
       "PSRC-1133",
       "PSRC-1134"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0053:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-028",
@@ -2693,12 +2693,12 @@
       "PSRC-1133",
       "PSRC-1134"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0053:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-028",
@@ -2716,12 +2716,12 @@
       "PSRC-1133",
       "PSRC-1134"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0054:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-028",
@@ -2739,12 +2739,12 @@
       "PSRC-1133",
       "PSRC-1134"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0053:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-028",
@@ -2761,7 +2761,7 @@
       "PSRC-1133",
       "PSRC-1134"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -2777,7 +2777,7 @@
       "PSRC-1133",
       "PSRC-1134"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2795,7 +2795,7 @@
       "PSRC-1133",
       "PSRC-1134"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -2814,12 +2814,12 @@
       "PSRC-1135",
       "PSRC-1136"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0055:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-029",
@@ -2837,12 +2837,12 @@
       "PSRC-1135",
       "PSRC-1136"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0055:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-029",
@@ -2857,7 +2857,7 @@
       "PSRC-1135",
       "PSRC-1136"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2871,7 +2871,7 @@
       "PSRC-1135",
       "PSRC-1136"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -2886,7 +2886,7 @@
       "PSRC-1135",
       "PSRC-1136"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -2904,12 +2904,12 @@
       "PSRC-1137",
       "PSRC-1138"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0057:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-030",
@@ -2928,12 +2928,12 @@
       "PSRC-1137",
       "PSRC-1138"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0058:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-030",
@@ -2949,7 +2949,7 @@
       "PSRC-1137",
       "PSRC-1138"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -2963,7 +2963,7 @@
       "PSRC-1137",
       "PSRC-1138"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -2977,7 +2977,7 @@
       "PSRC-1137",
       "PSRC-1138"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -2995,7 +2995,7 @@
       "PSRC-1139",
       "PSRC-1140"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -3014,12 +3014,12 @@
       "PSRC-1139",
       "PSRC-1140"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0060:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-031",
@@ -3040,7 +3040,7 @@
       "PSRC-1139",
       "PSRC-1140"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -3059,7 +3059,7 @@
       "PSRC-1139",
       "PSRC-1140"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -3077,12 +3077,12 @@
       "PSRC-1139",
       "PSRC-1140"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0060:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-031",
@@ -3097,7 +3097,7 @@
       "PSRC-1139",
       "PSRC-1140"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3112,7 +3112,7 @@
       "PSRC-1139",
       "PSRC-1140"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3130,12 +3130,12 @@
       "PSRC-1141",
       "PSRC-1142"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0061:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-032",
@@ -3154,12 +3154,12 @@
       "PSRC-1141",
       "PSRC-1142"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0061:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-032",
@@ -3175,7 +3175,7 @@
       "PSRC-1141",
       "PSRC-1142"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -3194,7 +3194,7 @@
       "PSRC-1141",
       "PSRC-1142"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3211,7 +3211,7 @@
       "PSRC-1141",
       "PSRC-1142"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3227,7 +3227,7 @@
       "PSRC-1141",
       "PSRC-1142"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3242,7 +3242,7 @@
       "PSRC-1141",
       "PSRC-1142"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3259,7 +3259,7 @@
       "PSRC-1143",
       "PSRC-1144"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -3275,7 +3275,7 @@
       "PSRC-1143",
       "PSRC-1144"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3291,7 +3291,7 @@
       "PSRC-1143",
       "PSRC-1144"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3305,7 +3305,7 @@
       "PSRC-1143",
       "PSRC-1144"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -3321,7 +3321,7 @@
       "PSRC-1143",
       "PSRC-1144"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3335,7 +3335,7 @@
       "PSRC-1143",
       "PSRC-1144"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -3353,12 +3353,12 @@
       "PSRC-1145",
       "PSRC-1146"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0065:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-034",
@@ -3374,7 +3374,7 @@
       "PSRC-1145",
       "PSRC-1146"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY downgraded."
   },
@@ -3391,7 +3391,7 @@
       "PSRC-1145",
       "PSRC-1146"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3407,7 +3407,7 @@
       "PSRC-1145",
       "PSRC-1146"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3423,7 +3423,7 @@
       "PSRC-1147",
       "PSRC-1148"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3443,12 +3443,12 @@
       "PSRC-1149",
       "PSRC-1150"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0067:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-036",
@@ -3464,7 +3464,7 @@
       "PSRC-1149",
       "PSRC-1150"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -3481,7 +3481,7 @@
       "PSRC-1149",
       "PSRC-1150"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -3497,7 +3497,7 @@
       "PSRC-1149",
       "PSRC-1150"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3513,7 +3513,7 @@
       "PSRC-1149",
       "PSRC-1150"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3527,7 +3527,7 @@
       "PSRC-1149",
       "PSRC-1150"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -3544,7 +3544,7 @@
       "PSRC-1149",
       "PSRC-1150"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3558,7 +3558,7 @@
       "PSRC-1149",
       "PSRC-1150"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -3577,12 +3577,12 @@
       "PSRC-1151",
       "PSRC-1152"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0069:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-037",
@@ -3597,7 +3597,7 @@
       "PSRC-1151",
       "PSRC-1152"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3611,7 +3611,7 @@
       "PSRC-1151",
       "PSRC-1152"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -3625,7 +3625,7 @@
       "PSRC-1151",
       "PSRC-1152"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -3644,12 +3644,12 @@
       "PSRC-1153",
       "PSRC-1154"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0071:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-038",
@@ -3668,11 +3668,11 @@
       "PSRC-1153",
       "PSRC-1154"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0070:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0071:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-038",
@@ -3687,7 +3687,7 @@
       "PSRC-1153",
       "PSRC-1154"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3705,12 +3705,12 @@
       "PSRC-1155",
       "PSRC-1156"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0072:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+    "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
     "faculty_id": "UT-039",
@@ -3726,7 +3726,7 @@
       "PSRC-1155",
       "PSRC-1156"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -3744,12 +3744,12 @@
       "PSRC-1157",
       "PSRC-1158"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0075:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "UT-040",
@@ -3767,12 +3767,12 @@
       "PSRC-1157",
       "PSRC-1158"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0075:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "UT-040",
@@ -3789,12 +3789,12 @@
       "PSRC-1157",
       "PSRC-1158"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0074:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "UT-040",
@@ -3810,7 +3810,7 @@
       "PSRC-1157",
       "PSRC-1158"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -3826,7 +3826,7 @@
       "PSRC-1157",
       "PSRC-1158"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3843,7 +3843,7 @@
       "PSRC-1157",
       "PSRC-1158"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -3860,7 +3860,7 @@
       "PSRC-1157",
       "PSRC-1158"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -3879,12 +3879,12 @@
       "PSRC-1159",
       "PSRC-1160"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0077:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "UT-041",
@@ -3899,7 +3899,7 @@
       "PSRC-1159",
       "PSRC-1160"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3915,7 +3915,7 @@
       "PSRC-1159",
       "PSRC-1160"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3936,12 +3936,12 @@
       "PSRC-1161",
       "PSRC-1162"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0079:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "UT-042",
@@ -3958,7 +3958,7 @@
       "PSRC-1161",
       "PSRC-1162"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -3976,7 +3976,7 @@
       "PSRC-1161",
       "PSRC-1162"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -3994,7 +3994,7 @@
       "PSRC-1161",
       "PSRC-1162"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4010,7 +4010,7 @@
       "PSRC-1161",
       "PSRC-1162"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4026,7 +4026,7 @@
       "PSRC-1079",
       "PSRC-1080"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4046,7 +4046,7 @@
       "PSRC-1079",
       "PSRC-1080"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4065,7 +4065,7 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4080,7 +4080,7 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4096,7 +4096,7 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4110,7 +4110,7 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4124,7 +4124,7 @@
       "PSRC-1081",
       "PSRC-1082"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4148,7 +4148,7 @@
       "PSRC-0118",
       "PSRC-1002"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4169,7 +4169,7 @@
       "PSRC-1005",
       "PSRC-1013"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4188,7 +4188,7 @@
       "PSRC-1005",
       "PSRC-1013"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4209,7 +4209,7 @@
       "PSRC-1005",
       "PSRC-1013"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4226,7 +4226,7 @@
       "PSRC-1005",
       "PSRC-1013"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4243,7 +4243,7 @@
       "PSRC-1005",
       "PSRC-1013"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4264,7 +4264,7 @@
       "PSRC-1084",
       "PSRC-1085"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4285,7 +4285,7 @@
       "PSRC-1084",
       "PSRC-1085"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4302,7 +4302,7 @@
       "PSRC-1084",
       "PSRC-1085"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4319,7 +4319,7 @@
       "PSRC-1084",
       "PSRC-1085"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4336,7 +4336,7 @@
       "PSRC-1087",
       "PSRC-1088"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4356,7 +4356,7 @@
       "PSRC-1087",
       "PSRC-1088"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4375,7 +4375,7 @@
       "PSRC-1087",
       "PSRC-1088"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4390,7 +4390,7 @@
       "PSRC-1087",
       "PSRC-1088"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4405,7 +4405,7 @@
       "PSRC-1087",
       "PSRC-1088"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4422,7 +4422,7 @@
       "PSRC-0128",
       "PSRC-1089"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4437,7 +4437,7 @@
       "PSRC-0025",
       "PSRC-1089"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4454,7 +4454,7 @@
       "PSRC-0128",
       "PSRC-1089"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4467,7 +4467,7 @@
     "source_ids": [
       "PSRC-1089"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4481,7 +4481,7 @@
       "PSRC-1090",
       "PSRC-1091"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4495,7 +4495,7 @@
       "PSRC-1090",
       "PSRC-1091"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4514,12 +4514,12 @@
       "PSRC-1092",
       "PSRC-1093"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0091:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "SUT-008",
@@ -4533,7 +4533,7 @@
       "PSRC-1092",
       "PSRC-1093"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4549,7 +4549,7 @@
       "PSRC-1092",
       "PSRC-1093"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4568,11 +4568,11 @@
       "PSRC-1095",
       "PSRC-1096"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0092:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0093:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "SUT-009",
@@ -4590,11 +4590,11 @@
       "PSRC-1095",
       "PSRC-1096"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0092:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0093:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "SUT-009",
@@ -4608,7 +4608,7 @@
       "PSRC-1095",
       "PSRC-1096"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4624,14 +4624,14 @@
       "PSRC-1095",
       "PSRC-1096"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
     "faculty_id": "SUT-010",
     "field_id": "FLD-PI-02",
     "tier": "PRIMARY",
-    "confidence": "High",
+    "confidence": "Medium",
     "evidence_strength": "DIRECT_PRIMARY",
     "evidence": [
       "PUB:PUB-0097"
@@ -4643,8 +4643,10 @@
       "PSRC-1097",
       "PSRC-1098"
     ],
-    "rationale": "publication-title match",
-    "unresolved": []
+    "rationale": "Publication-title match",
+    "unresolved": [
+      "Sole supporting publication PUB-0097 identity unverified: recorded DOI does not resolve (Crossref/doi.org 404 on 2026-12-18; removed from active DOI fields). Title-topic fit retained pending bibliographic resolution — confidence reduced High->Medium."
+    ]
   },
   {
     "faculty_id": "SUT-010",
@@ -4660,7 +4662,7 @@
       "PSRC-1097",
       "PSRC-1098"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4679,7 +4681,7 @@
       "PSRC-1100",
       "PSRC-1101"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4698,7 +4700,7 @@
       "PSRC-1100",
       "PSRC-1101"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4714,7 +4716,7 @@
       "PSRC-1100",
       "PSRC-1101"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4730,7 +4732,7 @@
       "PSRC-1100",
       "PSRC-1101"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4745,7 +4747,7 @@
       "PSRC-1103",
       "PSRC-1104"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4760,7 +4762,7 @@
       "PSRC-1103",
       "PSRC-1104"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4780,12 +4782,12 @@
       "PSRC-1106",
       "PSRC-1107"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
-    "audit_note": "STAGE 5.3 / PC-0011: PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
+    "audit_note": "PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0100:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+    "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
     "faculty_id": "SUT-013",
@@ -4800,7 +4802,7 @@
       "PSRC-1106",
       "PSRC-1107"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -4815,7 +4817,7 @@
       "PSRC-1106",
       "PSRC-1107"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4834,7 +4836,7 @@
       "PSRC-1108",
       "PSRC-1109"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4853,7 +4855,7 @@
       "PSRC-1108",
       "PSRC-1109"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4872,7 +4874,7 @@
       "PSRC-1108",
       "PSRC-1109"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4886,7 +4888,7 @@
       "PSRC-1108",
       "PSRC-1109"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4900,7 +4902,7 @@
       "PSRC-1108",
       "PSRC-1109"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -4919,12 +4921,12 @@
       "PSRC-1110",
       "PSRC-1111"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
-    "audit_note": "STAGE 5.3 / PC-0011: PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
+    "audit_note": "PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0104:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+    "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
     "faculty_id": "SUT-015",
@@ -4942,7 +4944,7 @@
       "PSRC-1110",
       "PSRC-1111"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -4956,14 +4958,14 @@
       "PSRC-1110",
       "PSRC-1111"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
     "faculty_id": "SUT-016",
     "field_id": "FLD-PI-01",
     "tier": "PRIMARY",
-    "confidence": "High",
+    "confidence": "Medium",
     "evidence_strength": "DIRECT_PRIMARY",
     "evidence": [
       "PUB:PUB-0106",
@@ -4977,15 +4979,17 @@
       "PSRC-1112",
       "PSRC-1113"
     ],
-    "rationale": "publication-title match",
-    "unresolved": []
+    "rationale": "Publication-title match",
+    "unresolved": [
+      "Supporting publications weak: PUB-0106 Crossref author list excludes linked faculty; PUB-0107 has placeholder DOI and no recorded author list. PRIMARY retained on declared/core-area corroboration (reservoir simulation) — confidence reduced High->Medium."
+    ]
   },
   {
     "faculty_id": "SUT-016",
     "field_id": "FLD-EM-01",
-    "tier": "PRIMARY",
+    "tier": "SECONDARY",
     "confidence": "Medium",
-    "evidence_strength": "DIRECT_PRIMARY",
+    "evidence_strength": "SINGLE_SECONDARY",
     "evidence": [
       "PUB:PUB-0106"
     ],
@@ -4994,8 +4998,10 @@
       "PSRC-1112",
       "PSRC-1113"
     ],
-    "rationale": "publication-title match",
-    "unresolved": []
+    "rationale": "Publication-title match: demoted from PRIMARY.",
+    "unresolved": [
+      "Sole supporting publication PUB-0106: Crossref author list (Masroor; Emami Niri; Nosrati) does not contain Saeid Jamshidi (SUT-016); attribution unverified — demoted PRIMARY->SECONDARY."
+    ]
   },
   {
     "faculty_id": "SUT-017",
@@ -5013,7 +5019,7 @@
       "PSRC-1114",
       "PSRC-1115"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5032,7 +5038,7 @@
       "PSRC-1114",
       "PSRC-1115"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5050,7 +5056,7 @@
       "PSRC-1114",
       "PSRC-1115"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5067,7 +5073,7 @@
       "PSRC-1114",
       "PSRC-1115"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5085,7 +5091,7 @@
       "PSRC-1114",
       "PSRC-1115"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5101,7 +5107,7 @@
       "PSRC-1114",
       "PSRC-1115"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5115,7 +5121,7 @@
       "PSRC-1114",
       "PSRC-1115"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -5133,7 +5139,7 @@
       "PSRC-1116",
       "PSRC-1117"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5151,7 +5157,7 @@
       "PSRC-1116",
       "PSRC-1117"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5171,7 +5177,7 @@
       "PSRC-1116",
       "PSRC-1117"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5185,7 +5191,7 @@
       "PSRC-1116",
       "PSRC-1117"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -5199,7 +5205,7 @@
       "PSRC-1116",
       "PSRC-1117"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -5217,9 +5223,9 @@
       "PSRC-1118",
       "PSRC-1119"
     ],
-    "rationale": "declared/core research area with claim-level corroboration (publication-title evidence withdrawn: unverified attribution)",
+    "rationale": "Declared/core research area with claim-level corroboration (publication-title evidence withdrawn: unverified attribution)",
     "unresolved": [],
-    "audit_note": "STAGE 5.3 / PC-0009: Crossref author list for DOI 10.1007/s11242-025-02193-1 contains neither 'Hassan' nor 'Mahani'. Attribution to SUT-019 is UNVERIFIED; excluded from active statistics. Original attribution retained only as legacy provenance; no replacement faculty guessed."
+    "audit_note": "Crossref author list for DOI 10.1007/s11242-025-02193-1 contains neither 'Hassan' nor 'Mahani'. Attribution to SUT-019 is UNVERIFIED; excluded from active statistics. Original attribution retained only as legacy provenance; no replacement faculty guessed."
   },
   {
     "faculty_id": "SUT-019",
@@ -5234,7 +5240,7 @@
       "PSRC-1118",
       "PSRC-1119"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5250,7 +5256,7 @@
       "PSRC-1118",
       "PSRC-1119"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5268,7 +5274,7 @@
       "PSRC-1120",
       "PSRC-1121"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5286,7 +5292,7 @@
       "PSRC-1120",
       "PSRC-1121"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5300,7 +5306,7 @@
       "PSRC-1120",
       "PSRC-1121"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -5319,7 +5325,7 @@
       "PSRC-1122",
       "PSRC-1123"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5341,7 +5347,7 @@
       "PSRC-1122",
       "PSRC-1123"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5357,7 +5363,7 @@
       "PSRC-1122",
       "PSRC-1123"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5373,12 +5379,12 @@
       "PSRC-0111",
       "PSRC-1124"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
-    "audit_note": "STAGE 5.3 / PC-0011: PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
+    "audit_note": "PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0119:AUTHORSHIP_AMBIGUOUS/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+    "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
     "faculty_id": "SUT-022",
@@ -5393,12 +5399,12 @@
       "PSRC-0111",
       "PSRC-1124"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
-    "audit_note": "STAGE 5.3 / PC-0011: PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
+    "audit_note": "PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0119:AUTHORSHIP_AMBIGUOUS/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+    "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
     "faculty_id": "SUT-022",
@@ -5411,7 +5417,7 @@
       "PSRC-0111",
       "PSRC-1124"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5429,7 +5435,7 @@
       "PSRC-1125",
       "PSRC-1126"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5449,7 +5455,7 @@
       "PSRC-1125",
       "PSRC-1126"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5467,12 +5473,12 @@
       "PSRC-1125",
       "PSRC-1126"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0122:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "SUT-023",
@@ -5486,7 +5492,7 @@
       "PSRC-1125",
       "PSRC-1126"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5504,7 +5510,7 @@
       "PSRC-1125",
       "PSRC-1126"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5520,7 +5526,7 @@
       "PSRC-1125",
       "PSRC-1126"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5539,7 +5545,7 @@
       "PSRC-1127",
       "PSRC-1128"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5556,7 +5562,7 @@
       "PSRC-1127",
       "PSRC-1128"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5573,7 +5579,7 @@
       "PSRC-1127",
       "PSRC-1128"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5590,7 +5596,7 @@
       "PSRC-1127",
       "PSRC-1128"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5607,7 +5613,7 @@
       "PSRC-1129",
       "PSRC-1130"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5622,7 +5628,7 @@
       "PSRC-1129",
       "PSRC-1130"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5637,7 +5643,7 @@
       "PSRC-1129",
       "PSRC-1130"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5653,7 +5659,7 @@
       "PSRC-1129",
       "PSRC-1130"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -5667,7 +5673,7 @@
       "PSRC-1129",
       "PSRC-1130"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -5683,7 +5689,7 @@
       "PSRC-1129",
       "PSRC-1130"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -5701,12 +5707,12 @@
       "PSRC-1131",
       "PSRC-1132"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
-    "audit_note": "STAGE 5.3 / PC-0011: PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
+    "audit_note": "PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0126:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+    "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
     "faculty_id": "SUT-026",
@@ -5722,7 +5728,7 @@
       "PSRC-1131",
       "PSRC-1132"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5736,7 +5742,7 @@
       "PSRC-1131",
       "PSRC-1132"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -5750,7 +5756,7 @@
       "PSRC-0003",
       "PSRC-1133"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5769,7 +5775,7 @@
       "PSRC-1134",
       "PSRC-1135"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5787,12 +5793,12 @@
       "PSRC-1134",
       "PSRC-1135"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0129:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "SUT-028",
@@ -5809,7 +5815,7 @@
       "PSRC-1134",
       "PSRC-1135"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5826,7 +5832,7 @@
       "PSRC-1134",
       "PSRC-1135"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5841,7 +5847,7 @@
       "PSRC-1134",
       "PSRC-1135"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5857,7 +5863,7 @@
       "PSRC-0111",
       "PSRC-1136"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -5873,7 +5879,7 @@
       "PSRC-0111",
       "PSRC-1136"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5890,7 +5896,7 @@
       "PSRC-1137",
       "PSRC-1138"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5907,12 +5913,12 @@
       "PSRC-1139",
       "PSRC-1140"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
-    "audit_note": "STAGE 5.3 / PC-0011: PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
+    "audit_note": "PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0134:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+    "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
     "faculty_id": "SUT-031",
@@ -5926,7 +5932,7 @@
       "PSRC-1139",
       "PSRC-1140"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5941,7 +5947,7 @@
       "PSRC-1139",
       "PSRC-1140"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5956,7 +5962,7 @@
       "PSRC-1139",
       "PSRC-1140"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5971,7 +5977,7 @@
       "PSRC-1139",
       "PSRC-1140"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -5991,7 +5997,7 @@
       "PSRC-1163",
       "PSRC-1164"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6011,7 +6017,7 @@
       "PSRC-1163",
       "PSRC-1164"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6025,7 +6031,7 @@
       "PSRC-1163",
       "PSRC-1164"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -6045,7 +6051,7 @@
       "PSRC-1165",
       "PSRC-1166"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6066,7 +6072,7 @@
       "PSRC-1165",
       "PSRC-1166"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6082,7 +6088,7 @@
       "PSRC-1165",
       "PSRC-1166"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6099,7 +6105,7 @@
       "PSRC-1165",
       "PSRC-1166"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6116,7 +6122,7 @@
       "PSRC-1165",
       "PSRC-1166"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6131,7 +6137,7 @@
       "PSRC-1165",
       "PSRC-1166"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6149,7 +6155,7 @@
       "PSRC-1167",
       "PSRC-1168"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6172,7 +6178,7 @@
       "PSRC-1167",
       "PSRC-1168"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6191,7 +6197,7 @@
       "PSRC-1167",
       "PSRC-1168"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6207,7 +6213,7 @@
       "PSRC-1167",
       "PSRC-1168"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6221,7 +6227,7 @@
       "PSRC-1167",
       "PSRC-1168"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -6237,7 +6243,7 @@
       "PSRC-1167",
       "PSRC-1168"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6258,7 +6264,7 @@
       "PSRC-1169",
       "PSRC-1170"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6280,7 +6286,7 @@
       "PSRC-0108",
       "PSRC-1169"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6301,7 +6307,7 @@
       "PSRC-1169",
       "PSRC-1170"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6319,7 +6325,7 @@
       "PSRC-1169",
       "PSRC-1170"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY downgraded."
   },
@@ -6338,7 +6344,7 @@
       "PSRC-1169",
       "PSRC-1170"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6356,7 +6362,7 @@
       "PSRC-1169",
       "PSRC-1170"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6371,7 +6377,7 @@
       "PSRC-1169",
       "PSRC-1170"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6386,7 +6392,7 @@
       "PSRC-1169",
       "PSRC-1170"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6401,7 +6407,7 @@
       "PSRC-1169",
       "PSRC-1170"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6416,7 +6422,7 @@
       "PSRC-1169",
       "PSRC-1170"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6436,7 +6442,7 @@
       "PSRC-1171",
       "PSRC-1172"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6456,7 +6462,7 @@
       "PSRC-1171",
       "PSRC-1172"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6479,7 +6485,7 @@
       "PSRC-0103",
       "PSRC-0105"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6498,7 +6504,7 @@
       "PSRC-1171",
       "PSRC-1172"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6515,7 +6521,7 @@
       "PSRC-1171",
       "PSRC-1172"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6532,7 +6538,7 @@
       "PSRC-1171",
       "PSRC-1172"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6547,7 +6553,7 @@
       "PSRC-1171",
       "PSRC-1172"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6562,7 +6568,7 @@
       "PSRC-1171",
       "PSRC-1172"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6580,7 +6586,7 @@
       "PSRC-1173",
       "PSRC-1174"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY downgraded."
   },
@@ -6600,7 +6606,7 @@
       "PSRC-1173",
       "PSRC-1174"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6619,7 +6625,7 @@
       "PSRC-1173",
       "PSRC-1174"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6637,7 +6643,7 @@
       "PSRC-1173",
       "PSRC-1174"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6652,7 +6658,7 @@
       "PSRC-1173",
       "PSRC-1174"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6672,7 +6678,7 @@
       "PSRC-1175",
       "PSRC-1176"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6695,7 +6701,7 @@
       "PSRC-1175",
       "PSRC-1176"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6714,12 +6720,12 @@
       "PSRC-1175",
       "PSRC-1176"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
-    "audit_note": "STAGE 5.3 / PC-0011: PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
+    "audit_note": "PRIMARY withdrawn — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
     "evidence_basis": "PUB-0159:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+    "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
     "faculty_id": "AUT-007",
@@ -6735,7 +6741,7 @@
       "PSRC-1175",
       "PSRC-1176"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6752,7 +6758,7 @@
       "PSRC-1175",
       "PSRC-1176"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6766,7 +6772,7 @@
       "PSRC-1175",
       "PSRC-1176"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -6781,7 +6787,7 @@
       "PSRC-1175",
       "PSRC-1176"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6801,12 +6807,12 @@
       "PSRC-1177",
       "PSRC-1178"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0163:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "AUT-008",
@@ -6825,7 +6831,7 @@
       "PSRC-1177",
       "PSRC-1178"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6847,7 +6853,7 @@
       "PSRC-1177",
       "PSRC-1178"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6865,7 +6871,7 @@
       "PSRC-1177",
       "PSRC-1178"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6884,7 +6890,7 @@
       "PSRC-1177",
       "PSRC-1178"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6899,7 +6905,7 @@
       "PSRC-1177",
       "PSRC-1178"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6914,7 +6920,7 @@
       "PSRC-1177",
       "PSRC-1178"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6936,7 +6942,7 @@
       "PSRC-1179",
       "PSRC-1180"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6953,7 +6959,7 @@
       "PSRC-1179",
       "PSRC-1180"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -6972,7 +6978,7 @@
       "PSRC-1179",
       "PSRC-1180"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -6991,7 +6997,7 @@
       "PSRC-1179",
       "PSRC-1180"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7009,7 +7015,7 @@
       "PSRC-1179",
       "PSRC-1180"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7024,7 +7030,7 @@
       "PSRC-1179",
       "PSRC-1180"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7042,7 +7048,7 @@
       "PSRC-1179",
       "PSRC-1180"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7061,12 +7067,12 @@
       "PSRC-1181",
       "PSRC-1182"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0168:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "AUT-010",
@@ -7082,7 +7088,7 @@
       "PSRC-1181",
       "PSRC-1182"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7099,7 +7105,7 @@
       "PSRC-1181",
       "PSRC-1182"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7115,7 +7121,7 @@
       "PSRC-1181",
       "PSRC-1182"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7131,7 +7137,7 @@
       "PSRC-1181",
       "PSRC-1182"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7147,7 +7153,7 @@
       "PSRC-1181",
       "PSRC-1182"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7165,7 +7171,7 @@
       "PSRC-1183",
       "PSRC-1184"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7188,7 +7194,7 @@
       "PSRC-1183",
       "PSRC-1184"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7208,7 +7214,7 @@
       "PSRC-1183",
       "PSRC-1184"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7223,7 +7229,7 @@
       "PSRC-1183",
       "PSRC-1184"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7238,7 +7244,7 @@
       "PSRC-1183",
       "PSRC-1184"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7258,7 +7264,7 @@
       "PSRC-1185",
       "PSRC-1186"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7281,11 +7287,11 @@
       "PSRC-1185",
       "PSRC-1186"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0172:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED; PUB-0173:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0174:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "AUT-012",
@@ -7303,7 +7309,7 @@
       "PSRC-1185",
       "PSRC-1186"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7320,7 +7326,7 @@
       "PSRC-1185",
       "PSRC-1186"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7335,7 +7341,7 @@
       "PSRC-1185",
       "PSRC-1186"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7354,7 +7360,7 @@
       "PSRC-1187",
       "PSRC-1188"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7372,7 +7378,7 @@
       "PSRC-1187",
       "PSRC-1188"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7390,7 +7396,7 @@
       "PSRC-1187",
       "PSRC-1188"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7404,7 +7410,7 @@
       "PSRC-1187",
       "PSRC-1188"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -7419,7 +7425,7 @@
       "PSRC-1187",
       "PSRC-1188"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7434,7 +7440,7 @@
       "PSRC-1187",
       "PSRC-1188"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7452,7 +7458,7 @@
       "PSRC-1189",
       "PSRC-1190"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7470,7 +7476,7 @@
       "PSRC-1189",
       "PSRC-1190"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7488,7 +7494,7 @@
       "PSRC-1189",
       "PSRC-1190"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7506,7 +7512,7 @@
       "PSRC-1189",
       "PSRC-1190"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7521,7 +7527,7 @@
       "PSRC-1189",
       "PSRC-1190"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7541,7 +7547,7 @@
       "PSRC-1191",
       "PSRC-1192"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7561,12 +7567,12 @@
       "PSRC-1191",
       "PSRC-1192"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0184:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "AUT-015",
@@ -7583,7 +7589,7 @@
       "PSRC-1191",
       "PSRC-1192"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7601,7 +7607,7 @@
       "PSRC-1191",
       "PSRC-1192"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7619,7 +7625,7 @@
       "PSRC-1191",
       "PSRC-1192"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7637,7 +7643,7 @@
       "PSRC-1191",
       "PSRC-1192"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7652,7 +7658,7 @@
       "PSRC-1191",
       "PSRC-1192"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7667,7 +7673,7 @@
       "PSRC-1191",
       "PSRC-1192"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7687,7 +7693,7 @@
       "PSRC-1193",
       "PSRC-1194"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7707,7 +7713,7 @@
       "PSRC-0105",
       "PSRC-1193"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7726,7 +7732,7 @@
       "PSRC-1193",
       "PSRC-1194"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7745,7 +7751,7 @@
       "PSRC-1193",
       "PSRC-1194"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7759,7 +7765,7 @@
       "PSRC-1193",
       "PSRC-1194"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -7775,7 +7781,7 @@
       "PSRC-1193",
       "PSRC-1194"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7789,7 +7795,7 @@
       "PSRC-1193",
       "PSRC-1194"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -7811,12 +7817,12 @@
       "PSRC-1195",
       "PSRC-1196"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0186:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "AUT-017",
@@ -7831,7 +7837,7 @@
       "PSRC-1195",
       "PSRC-1196"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7849,7 +7855,7 @@
       "PSRC-1195",
       "PSRC-1196"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7864,7 +7870,7 @@
       "PSRC-1195",
       "PSRC-1196"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7879,7 +7885,7 @@
       "PSRC-1195",
       "PSRC-1196"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -7902,7 +7908,7 @@
       "PSRC-1197",
       "PSRC-1198"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7920,7 +7926,7 @@
       "PSRC-1197",
       "PSRC-1198"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7940,11 +7946,11 @@
       "PSRC-1197",
       "PSRC-1198"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0189:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0190:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "AUT-019",
@@ -7963,7 +7969,7 @@
       "PSRC-1199",
       "PSRC-1200"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7981,7 +7987,7 @@
       "PSRC-1199",
       "PSRC-1200"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -7999,7 +8005,7 @@
       "PSRC-1199",
       "PSRC-1200"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8016,7 +8022,7 @@
       "PSRC-1199",
       "PSRC-1200"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8034,7 +8040,7 @@
       "PSRC-1199",
       "PSRC-1200"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8049,7 +8055,7 @@
       "PSRC-1199",
       "PSRC-1200"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8064,7 +8070,7 @@
       "PSRC-1199",
       "PSRC-1200"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8079,7 +8085,7 @@
       "PSRC-1199",
       "PSRC-1200"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8093,7 +8099,7 @@
       "PSRC-1199",
       "PSRC-1200"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   },
   {
@@ -8116,7 +8122,7 @@
       "PSRC-0106",
       "PSRC-1201"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8139,7 +8145,7 @@
       "PSRC-0106",
       "PSRC-1201"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8156,7 +8162,7 @@
       "PSRC-1203",
       "PSRC-1204"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8171,7 +8177,7 @@
       "PSRC-1203",
       "PSRC-1204"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8186,7 +8192,7 @@
       "PSRC-1203",
       "PSRC-1204"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8205,7 +8211,7 @@
       "PSRC-1205",
       "PSRC-1206"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8225,7 +8231,7 @@
       "PSRC-1205",
       "PSRC-1206"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8245,12 +8251,12 @@
       "PSRC-1205",
       "PSRC-1206"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
     "evidence_basis": "PUB-0199:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
-    "primary_evidence_review": "STAGE 5.3 / PC-0011: RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+    "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
     "faculty_id": "AUT-022",
@@ -8267,7 +8273,7 @@
       "PSRC-1205",
       "PSRC-1206"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY downgraded."
   },
@@ -8288,7 +8294,7 @@
       "PSRC-1205",
       "PSRC-1206"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8307,7 +8313,7 @@
       "PSRC-1205",
       "PSRC-1206"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8324,7 +8330,7 @@
       "PSRC-1205",
       "PSRC-1206"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8340,7 +8346,7 @@
       "PSRC-1205",
       "PSRC-1206"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8355,7 +8361,7 @@
       "PSRC-1205",
       "PSRC-1206"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8377,7 +8383,7 @@
       "PSRC-1207",
       "PSRC-1208"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8399,7 +8405,7 @@
       "PSRC-1207",
       "PSRC-1208"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8417,7 +8423,7 @@
       "PSRC-1207",
       "PSRC-1208"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8434,7 +8440,7 @@
       "PSRC-1209",
       "PSRC-1210"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8452,7 +8458,7 @@
       "PSRC-1209",
       "PSRC-1210"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8470,7 +8476,7 @@
       "PSRC-1209",
       "PSRC-1210"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8487,7 +8493,7 @@
       "PSRC-1209",
       "PSRC-1210"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8505,7 +8511,7 @@
       "PSRC-1211",
       "PSRC-1212"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": [],
     "audit_note": "CONTENT-RELEASE-1.1: sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY downgraded."
   },
@@ -8524,7 +8530,7 @@
       "PSRC-1211",
       "PSRC-1212"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8545,7 +8551,7 @@
       "PSRC-1211",
       "PSRC-1212"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8568,7 +8574,7 @@
       "PSRC-1211",
       "PSRC-1212"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8585,7 +8591,7 @@
       "PSRC-1211",
       "PSRC-1212"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8603,7 +8609,7 @@
       "PSRC-1211",
       "PSRC-1212"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8620,7 +8626,7 @@
       "PSRC-1211",
       "PSRC-1212"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8639,7 +8645,7 @@
       "PSRC-1213",
       "PSRC-1214"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8658,7 +8664,7 @@
       "PSRC-1213",
       "PSRC-1214"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8678,7 +8684,7 @@
       "PSRC-1213",
       "PSRC-1214"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8693,7 +8699,7 @@
       "PSRC-1215",
       "PSRC-1216"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8710,7 +8716,7 @@
       "PSRC-1215",
       "PSRC-1216"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8730,7 +8736,7 @@
       "PSRC-1217",
       "PSRC-1218"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8748,7 +8754,7 @@
       "PSRC-1217",
       "PSRC-1218"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8765,7 +8771,7 @@
       "PSRC-1217",
       "PSRC-1218"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8782,7 +8788,7 @@
       "PSRC-1217",
       "PSRC-1218"
     ],
-    "rationale": "declared/core research area with claim-level corroboration",
+    "rationale": "Declared/core research area with claim-level corroboration",
     "unresolved": []
   },
   {
@@ -8802,7 +8808,7 @@
       "PSRC-1217",
       "PSRC-1218"
     ],
-    "rationale": "publication-title match",
+    "rationale": "Publication-title match",
     "unresolved": []
   },
   {
@@ -8816,7 +8822,7 @@
       "PSRC-1217",
       "PSRC-1218"
     ],
-    "rationale": "declared/core research area",
+    "rationale": "Declared/core research area",
     "unresolved": []
   }
 ]

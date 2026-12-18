@@ -120,7 +120,7 @@ A 2026 open-access review systematizes aqueous versus non-aqueous biphasic absor
 | `FLD-TF-04` | related_to | reactive absorption kinetics [CLM-SE00012] |
 | `FLD-SE-01` | related_to | solvent recovery by distillation [CLM-SE00016] |
 | `FLD-SE-05` | related_to | alternative gas-separating membranes [CLM-SE00017] |
-| `FLD-EN-05` | serves_application | CO2 capture application tag; scientific field remains `FLD-SE-02` |
+| `FLD-EN-05` | related_to | CO2 capture application tag; scientific field remains `FLD-SE-02` |
 | `TEC-004` | employs_technology | packed absorber/stripper [CLM-SE00011] |
 | `MTH-023` | uses_method | product speciation by FTIR [CLM-SE00012] |
 

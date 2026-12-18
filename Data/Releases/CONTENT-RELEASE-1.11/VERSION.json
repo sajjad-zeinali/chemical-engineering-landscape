@@ -1,0 +1,28 @@
+{
+  "release_id": "CONTENT-RELEASE-1.11",
+  "version": "1.11",
+  "previous_release": "CONTENT-RELEASE-1.10",
+  "baseline": "PHASE3-FREEZE-2026-12-12 (unchanged)",
+  "generated": "2026-12-18",
+  "integration_stage": "ITERATION_35_SYNCHRONISATION_AND_ADJUDICATION_RELEASE",
+  "source_audit": "PRODUCT_IMPROVEMENT_ITERATION_34 independent audit of CONTENT-RELEASE-1.10 + EDUCATIONAL-LAYER-1.2 (PASS_WITH_QUALIFICATIONS; AUD34-01..07)",
+  "corrections_integrated": [
+    "CORR-0046 (AUD34-01: vocabularies.json TEC-007 limitations + TEC-008 operating_principle synced to Layer 1.2 corrected texts)",
+    "CORR-0047 (AUD34-02: taxonomy/topics_EN.json QST-EN-39 synced to canonical questions.json DOE 6.5 wt.% system target)",
+    "CORR-0048 (AUD34-03: MTH-052/MTH-054/MTH-056 definitions completed from field-document rows + claims CLM-PS00004/22/40/54/70)",
+    "CORR-0049 (AUD34-04: meta-language remnants rewritten in FLD-BI-01/02/04, FLD-MA-05/07)",
+    "CORR-0050 (AUD34-05: PUB-0132 attribution adjudicated UNVERIFIED_ATTRIBUTION on Crossref/Wiley author-list evidence; PUB-0133 parallel treatment on identical evidence pattern; SUT-030 publication_count 2->0; aggregates synced)",
+    "CORR-0051 (AUD34-06: FLD-PS-04 -> FLD-EN-02/FLD-EN-03 registered as related_to with CLM-PS00055 evidence; doc row relabelled)",
+    "CORR-0052 (AUD34-07: FLD-EN-06 -> APP-005 serves_application removed (no supporting claim; doc rationale records different domain); doc row removed)"
+  ],
+  "no_change_required": [
+    "EDUCATIONAL-LAYER-1.2 unchanged (no successor layer required: all education-layer texts already correct; synchronisation direction is layer -> vocabularies)",
+    "All other 1.10 records unchanged; no claim/source/faculty-tier values changed except CORR-0050 attribution fields and counts registering that change"
+  ],
+  "needs_human_decision": [
+    "PUB-0097 bibliographic identity (still unresolved, carried from 1.10; DOI stripped, association retained)",
+    "Guide-body language replacements (AUD32-14/19/25) remain specified for the transfer iteration (public repository untouched)"
+  ],
+  "change_count": 7,
+  "note": "Synchronisation/adjudication successor to CONTENT-RELEASE-1.10 (left immutable). Relations 874 -> 875 (2 registered, 1 removed). No new sources or claims. Line-ending policy: record-level preservation, LF JSONL."
+}

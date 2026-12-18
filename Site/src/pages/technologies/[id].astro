@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import Related from '../../components/Related.astro';
+import EducationalPanel from '../../components/EducationalPanel.astro';
+import eduPkg from '../../data/educational-layer-1.2.json';
 import vocab from '../../data/vocab.json';
 import relations from '../../data/relations.json';
 import fields from '../../data/fields.json';
@@ -23,6 +25,9 @@ const fieldRows = fieldIds.map((id: string) => {
 }).filter(Boolean);
 const topicRows = fieldIds.slice(0, 4).flatMap((id: string) => (topics as any[]).filter(t => t.field_id === id).slice(0, 2).map(t => ({ topic: t, fieldId: id })));
 const related = fieldRows.slice(0, 3).map((r: any) => ({ label: `${r.field.id} — ${r.field.name}`, href: `fields/${r.field.id}/`, note: r.domain?.name || '' }));
+const eduEntry = ((eduPkg as any).entries || []).find((e: any) => e.id === item.id && e.kind === 'technology');
+const techDefinition = String(item.definition || item.description || '').replace(/\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]/g, '').trim();
+const techsWithDefinition = (vocab.technologies as any[]).filter((m: any) => String(m.definition || m.description || '').trim()).length;
 const registeredFieldIdSet = new Set(fieldIds as string[]);
 const docOnlyFieldRows = Object.entries(fieldGuides as any)
   .filter(([, g]: [string, any]) => (g.doc_technologies || []).some((m: any) => m.id === item.id))
@@ -36,12 +41,14 @@ const docOnlyFieldRows = Object.entries(fieldGuides as any)
 <BaseLayout title={`${item.name} — Technology`} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Technologies',href:'evidence/#technologies'},{label:item.id}]}>
   <span class="mono muted">{item.id}</span>
   <h1>{item.name}</h1>
-  <p class="lede">{item.description || 'No dedicated description is recorded for this technology in the vocabulary. Its engineering role here is established by the fields that register it as an employed technology.'}</p>
+  <p class="lede">{techDefinition || 'No dedicated description is recorded for this technology in the vocabulary. Its engineering role here is established by the fields that register it as an employed technology.'}</p>
+
+  {eduEntry && <EducationalPanel entry={eduEntry} />}
 
   <section class="panel info">
     <h2>What this technology is in this collection</h2>
     <p>A technology is an engineered system or piece of equipment used in a process. It is distinct from a scientific method (a way of investigating) and from an industrial application (a process or product). This entry records the technology name and the fields whose documents register it.</p>
-    <p class="small muted"><strong>Completeness in {meta.release_id}:</strong> none of the {(vocab.technologies as any[]).length} technology entries in the release vocabulary carries a description — each is an ID and a name only. This page therefore has no recorded description to show, and none has been invented. The fields below establish how the collection uses the term.</p>
+    <p class="small muted"><strong>Completeness in {meta.release_id}:</strong> {techsWithDefinition} of {(vocab.technologies as any[]).length} technology entries in the release vocabulary carry a definition{techDefinition ? ', shown above as recorded' : ''}. {eduEntry ? 'An educational explanation from Educational Layer 1.2 is shown above on this page; it is attributed to that layer, not to the release vocabulary.' : ''} The fields below establish how the collection uses the term.</p>
   </section>
 
   <h2>Fields that employ this technology</h2>

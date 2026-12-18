@@ -70,7 +70,7 @@ where $\Delta[M]$ is consumed monomer and $[RX]_0$ the initial initiator (alkyl 
 
 Molar-mass averages ($M_n$, $M_w$, $M_z$) and their ratio are the standard descriptors of a polymer sample; they are measured by size-exclusion chromatography (SEC/GPC; no registered MTH ID — candidate vocabulary addition), light/neutron scattering, sedimentation, and supplemented by NMR (MTH-022), FTIR (MTH-023) and thermal methods [CLM-MA00009].
 
-**Blend thermodynamics (SUB-MA-01-03).** The earlier `NO_CITABLE_DATA_FOUND` record (CLM-MA00010) is retained for provenance but is now superseded by retrieved sources. Flory–Huggins theory writes the mixing free energy of a binary blend as
+**Blend thermodynamics (SUB-MA-01-03).** Retrieved sources now support this subfield (CLM-MA00103–CLM-MA00106), which was previously an evidence gap. Flory–Huggins theory writes the mixing free energy of a binary blend as
 
 $$ \frac{\beta\Delta F}{N} = \frac{\phi_A}{N_A}\ln\phi_A + \frac{\phi_B}{N_B}\ln\phi_B + \chi\,\phi_A\phi_B $$
 
@@ -82,7 +82,7 @@ where $\phi_A,\phi_B$ are volume fractions, $N_A,N_B$ the segment counts per cha
 |---|---|---|
 | SUB-MA-01-01 | Polymerization mechanisms | Established; strongly evidenced (CLM-MA00001, 00002, 00005, 00006, 00013) |
 | SUB-MA-01-02 | Molecular weight/distribution | Established; quantitative foundations (CLM-MA00003, 00004, 00008) |
-| SUB-MA-01-03 | Blends | Now evidenced: Flory-Huggins equation, chi measurement caveats, morphology and compatibilization (CLM-MA00103-00106; earlier gap CLM-MA00010 retained for provenance) |
+| SUB-MA-01-03 | Blends | Now evidenced: Flory-Huggins equation, chi measurement caveats, morphology and compatibilization (CLM-MA00103–CLM-MA00106) |
 | SUB-MA-01-04 | Characterization | Textbook-level evidence (CLM-MA00009) |
 
 **Research topics (proposed TOP IDs):**
@@ -137,7 +137,7 @@ Over the last two decades, controlled/living radical polymerization transformed 
 
 ## I. Learning and literature pathway
 
-**Foundational textbooks:** Odian, *Principles of Polymerization*, 4th ed. (2004) [SRC-RE0024]; Flory, *Principles of Polymer Chemistry* (1953) [SRC-MA0003]. **Foundary research:** Mayo & Lewis (1944) [SRC-MA0002] — the copolymer equation; Wang & Matyjaszewski (1995) [SRC-MA0004] — ATRP. **High-quality reviews:** Matyjaszewski (2012) [SRC-MA0005]; Tambasco, Lipson & Higgins (2006) on the Flory–Huggins $\chi$ parameter [SRC-MA0053]; Raj et al. (2024) on immiscible-blend morphology and compatibilization [SRC-MA0056]. **Recent original research:** Kozuch, Zhang & Milner (2016) on molecular-dynamics prediction of $\chi$ [SRC-MA0054]; Gilani et al. (2025) on $\chi$-anchored miscibility prediction [SRC-MA0055]. **Introductory path:** mechanism classification (CLM-MA00001/00002) → Carothers relation (CLM-MA00003) → MWD (CLM-MA00004) → copolymer composition (CLM-MA00005). **Advanced path:** ATRP kinetics (CLM-MA00007/00008), characterization limits (CLM-MA00009), blend thermodynamics (CLM-MA00103/00104) and compatibilization (CLM-MA00105/00106); the earlier gap CLM-MA00010 remains as a provenance record.
+**Foundational textbooks:** Odian, *Principles of Polymerization*, 4th ed. (2004) [SRC-RE0024]; Flory, *Principles of Polymer Chemistry* (1953) [SRC-MA0003]. **Foundational research:** Mayo & Lewis (1944) [SRC-MA0002] — the copolymer equation; Wang & Matyjaszewski (1995) [SRC-MA0004] — ATRP. **High-quality reviews:** Matyjaszewski (2012) [SRC-MA0005]; Tambasco, Lipson & Higgins (2006) on the Flory–Huggins $\chi$ parameter [SRC-MA0053]; Raj et al. (2024) on immiscible-blend morphology and compatibilization [SRC-MA0056]. **Recent original research:** Kozuch, Zhang & Milner (2016) on molecular-dynamics prediction of $\chi$ [SRC-MA0054]; Gilani et al. (2025) on $\chi$-anchored miscibility prediction [SRC-MA0055]. **Introductory path:** mechanism classification (CLM-MA00001/00002) → Carothers relation (CLM-MA00003) → MWD (CLM-MA00004) → copolymer composition (CLM-MA00005). **Advanced path:** ATRP kinetics (CLM-MA00007/00008), characterization limits (CLM-MA00009), blend thermodynamics (CLM-MA00103/00104) and compatibilization (CLM-MA00105/00106); the earlier gap CLM-MA00010 remains as a provenance record.
 
 ## Cross-references and evidence
 
@@ -151,4 +151,4 @@ Over the last two decades, controlled/living radical polymerization transformed 
 | MTH-022, MTH-023, MTH-030 | uses_method | Spectroscopy and reactor experimentation |
 | PRC-010 | implemented_as | Injection moulding of synthesized polymers (primary home FLD-MA-02) |
 
-**Claim IDs used:** CLM-MA00001, CLM-MA00002, CLM-MA00003, CLM-MA00004, CLM-MA00005, CLM-MA00006, CLM-MA00007, CLM-MA00008, CLM-MA00009, CLM-MA00010, CLM-MA00011, CLM-MA00012, CLM-MA00013, CLM-MA00103, CLM-MA00104, CLM-MA00105, CLM-MA00106. (CLM-MA00010 is retained as the superseded gap record.)
+**Claim IDs used:** CLM-MA00001, CLM-MA00002, CLM-MA00003, CLM-MA00004, CLM-MA00005, CLM-MA00006, CLM-MA00007, CLM-MA00008, CLM-MA00009, CLM-MA00010, CLM-MA00011, CLM-MA00012, CLM-MA00013, CLM-MA00103, CLM-MA00104, CLM-MA00105, CLM-MA00106. 

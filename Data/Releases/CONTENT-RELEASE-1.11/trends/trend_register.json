@@ -1,0 +1,23 @@
+{
+  "generated": "2026-12-12",
+  "signals": 22,
+  "by_domain": {
+    "DOM-TF": 2,
+    "DOM-RE": 2,
+    "DOM-SE": 3,
+    "DOM-PS": 2,
+    "DOM-MA": 2,
+    "DOM-BI": 3,
+    "DOM-EN": 3,
+    "DOM-PI": 2,
+    "DOM-EM": 3
+  },
+  "by_dimension": {
+    "scientific activity": 5,
+    "technological development": 6,
+    "industrial relevance": 6,
+    "unresolved challenge": 2,
+    "enabling method": 3
+  },
+  "method": "Qualitative synthesis from a curated source registry; no bibliometric counts."
+}

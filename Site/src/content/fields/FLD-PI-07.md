@@ -146,13 +146,13 @@ flowchart LR
 | `FLD-PI-01` Reservoir Engineering | `related_to` | Darcy baseline extended by slip/Knudsen/desorption [CLM-PI00001][CLM-PI00114] |
 | `FLD-PI-04` Drilling, Completion and Well Integrity | `related_to` | Shared stimulation-fluid damage chemistry [CLM-PI00116] |
 | `FLD-PI-02` Enhanced Oil Recovery | `related_to` | CO₂-WAG couples recovery and retention [CLM-PI00021][CLM-PI00019] |
-| `FLD-EN-05` Carbon Capture, Utilization and Storage | `serves_application` | Hydrate CO₂ storage and geological containment [CLM-PI00108][CLM-PI00110] |
+| `FLD-EN-05` Carbon Capture, Utilization and Storage | `related_to` | Hydrate CO₂ storage and geological containment [CLM-PI00108][CLM-PI00110] |
 | `FLD-EN-02` Hydrogen Technologies | `related_to` | H₂ supply side of underground storage [CLM-PI00109] |
 | `FLD-EM-02` Molecular/Multiscale Simulation | `uses_method` | MD/LBM/pore-network as methods, not a reclassification [CLM-PI00115] |
 | `APP-007` energy storage | `serves_application` | Underground H₂ storage [CLM-PI00109] |
 | `MTH-004`, `MTH-028`, `MTH-029`, `MTH-030` | `uses_method` | See Section D |
 | `TEC-004`, `TEC-013`, `TEC-014` | `employs_technology` | Gas contact, adsorption contactors, monitoring platforms |
-| `SUB-PI-07-01` … `SUB-PI-07-03` | `subset_of` | All three assigned subfields treated |
+| `SUB-PI-07-01` … `SUB-PI-07-03` | `subset_of` | Each listed subfield is a subset_of this field. All three assigned subfields treated |
 
 **Claim IDs used:** CLM-PI00099, CLM-PI00100, CLM-PI00101, CLM-PI00102, CLM-PI00103, CLM-PI00104, CLM-PI00105, CLM-PI00106, CLM-PI00107, CLM-PI00108, CLM-PI00109, CLM-PI00110, CLM-PI00111, CLM-PI00112, CLM-PI00113, CLM-PI00114, CLM-PI00115, CLM-PI00116, CLM-PI00117, CLM-PI00118 (20 field claims; plus cross-field CLM-PI00001, CLM-PI00019 and CLM-PI00021 where indicated). All resolve in `Data/registry/claims_PI.jsonl` to sources SRC-PI0050 – SRC-PI0062 and SRC-PI0001, SRC-PI0009, SRC-PI0014.
 

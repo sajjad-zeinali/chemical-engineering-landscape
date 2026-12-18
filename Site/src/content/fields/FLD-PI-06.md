@@ -148,7 +148,7 @@ flowchart LR
 | `FLD-PI-02` Enhanced Oil Recovery | `related_to` | In-situ upgrading overlaps thermal/chemical recovery [CLM-PI00036] |
 | `PRC-002` hydrocracking | `implemented_as` | Assigned process ID [CLM-PI00087] |
 | `TEC-001`, `TEC-004`, `TEC-006` | `employs_technology` | Ebullated/slurry contacting, extraction contact, heat recovery |
-| `SUB-PI-06-01` … `SUB-PI-06-04` | `subset_of` | All four assigned subfields treated |
+| `SUB-PI-06-01` … `SUB-PI-06-04` | `subset_of` | Each listed subfield is a subset_of this field. All four assigned subfields treated |
 
 **Claim IDs used:** CLM-PI00085, CLM-PI00086, CLM-PI00087, CLM-PI00088, CLM-PI00089, CLM-PI00090, CLM-PI00091, CLM-PI00092, CLM-PI00093, CLM-PI00094, CLM-PI00095, CLM-PI00096, CLM-PI00097, CLM-PI00098 (14 field claims; plus cross-field CLM-PI00036, CLM-PI00051, CLM-PI00074 where indicated). All resolve in `Data/registry/claims_PI.jsonl` to sources SRC-PI0042 – SRC-PI0049 and cross-field sources SRC-PI0025 and SRC-PI0044.
 

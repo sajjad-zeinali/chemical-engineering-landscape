@@ -1,0 +1,264 @@
+{
+ "iteration": 37,
+ "package_id": "EDUCATIONAL-LAYER-1.2-PUBLIC",
+ "package_version": "1.2.0",
+ "source_verified": {
+  "manifest_files_verified": 1,
+  "manifest": [
+   "educational_layer_1_2.json"
+  ],
+  "predecessor_sha256": "0dd0380891679c7be02482296f46d038db575de8a682b2bb7d644ae0e213a1f9",
+  "predecessor_ok": true,
+  "audit_verdict": "Iteration 36 independent audit: PASS_WITH_QUALIFICATIONS",
+  "contract": "G_public_integration_contract.md (Iteration 23) applied as amended by Iteration 37 guide-body replacements (I37 rules)"
+ },
+ "source_sha256": "c5c9971915d6474f9889a979f66dbf46bcd123e53b0f979b7f1b451c320a6990",
+ "counts": {
+  "promoted": 28,
+  "fragment_drafts": 16,
+  "deferred_excluded": 6,
+  "worked_examples": 7,
+  "worked_example_display_units": 8,
+  "comparisons": 8,
+  "pathways": 6
+ },
+ "excluded_deferred_ids": [
+  "MTH-038",
+  "MTH-045",
+  "MTH-046",
+  "MTH-048",
+  "MTH-054",
+  "MTH-056"
+ ],
+ "outputs": [
+  {
+   "path": "Site/src/data/educational-layer-1.2.json",
+   "sha256": "92e805e575c2f5b9ddd51115fc736078ffe5cabe9a4b41d4b4c1de24e8899680"
+  },
+  {
+   "path": "Site/src/content/guides/c-1.md",
+   "sha256": "2a2ad63380a44958834f2b676804f2dec9cceec10fba95ef8bdd9d1a78d77f16"
+  },
+  {
+   "path": "Site/src/content/guides/c-2.md",
+   "sha256": "4107a943bef1f83eaff6c6ab9bef127bc4f640fc1ce5ef259f3e2783068a0c63"
+  },
+  {
+   "path": "Site/src/content/guides/c-3.md",
+   "sha256": "3f4569f1ed2d9e6d5c21cf46a2559c1c0d3d76001c2be4fb8072bc861bb59984"
+  },
+  {
+   "path": "Site/src/content/guides/c-4.md",
+   "sha256": "dcc7212af5a76cc8f61a68b71d4337292abfc4959968d3acc57abfc7e5286fad"
+  },
+  {
+   "path": "Site/src/content/guides/c-5.md",
+   "sha256": "5e417e9be73040602813c2acf8224ebb81ec4c71d15d3e9a15be481eafc14b14"
+  },
+  {
+   "path": "Site/src/content/guides/c-6.md",
+   "sha256": "81c5a6203782436bfbb401120790297d616b54efeb0c470a91427a395531e3e8"
+  },
+  {
+   "path": "Site/src/content/guides/c-7.md",
+   "sha256": "a599eb94a0e461bb701552afbabb7ddf7c70b1429a2142721c0ee54ad32323e3"
+  },
+  {
+   "path": "Site/src/content/guides/c-8.md",
+   "sha256": "1357b112ba230ae7153262c44093fed91629773d06d8c997ac8ec1fef4fb3d4d"
+  },
+  {
+   "path": "Site/src/content/guides/lp-1.md",
+   "sha256": "f3953c8dd91ef724288d465eacfe7cd9dd4e78c66872aed3b1f33990a0b3879e"
+  },
+  {
+   "path": "Site/src/content/guides/lp-2.md",
+   "sha256": "d037b611a954e1f897ed3a4e806e5903a304a67cc5b75ad447275e35d8eefe7f"
+  },
+  {
+   "path": "Site/src/content/guides/lp-3.md",
+   "sha256": "1d4b4bb7bb45b33b7ae770fcb4080d34c8b498b1428ae1e7d87eb0f935d5d941"
+  },
+  {
+   "path": "Site/src/content/guides/lp-4.md",
+   "sha256": "1bd1162801b1c67eafd82d0a22dcb5105c66ca13cc78a0bacff982b13bdada00"
+  },
+  {
+   "path": "Site/src/content/guides/lp-5.md",
+   "sha256": "259256baaa998bf2669ea57a2c22a43c2894008cf809e4e13a4d2b6d58b5f907"
+  },
+  {
+   "path": "Site/src/content/guides/lp-6.md",
+   "sha256": "0dd22249a230ed6c79dd8f5edfc386e65c5344db6bb04403ceb3078a2cfd6aa4"
+  },
+  {
+   "path": "Site/src/content/guides/we-1.md",
+   "sha256": "39935a85e358ebd8236557f7a38b76ec736b66ecf61267d3a81a1d6a7338e646"
+  },
+  {
+   "path": "Site/src/content/guides/we-2.md",
+   "sha256": "8a2a8be0bf942c3045f5b98de0d451d29f73b4547fc8732f51f2351d7e3a8053"
+  },
+  {
+   "path": "Site/src/content/guides/we-3.md",
+   "sha256": "4dff7e5e0bf126604c8837a45272b3c3b55f29d0d4e01c914173d1e778c0b4f5"
+  },
+  {
+   "path": "Site/src/content/guides/we-4a.md",
+   "sha256": "b694ee2fc32e93f89e2f94f0d68b52c4947e9429813aa0b2164ac464c88b7a19"
+  },
+  {
+   "path": "Site/src/content/guides/we-4b.md",
+   "sha256": "6ab7a7359ef37f7bbc08c3020c49920fa51958b8810840ece8e1911bf75160d8"
+  },
+  {
+   "path": "Site/src/content/guides/we-5.md",
+   "sha256": "c70b411d43d9dc78066627e2e15513cb27c692039e2edff6211754186e9115ac"
+  },
+  {
+   "path": "Site/src/content/guides/we-6.md",
+   "sha256": "e8e111830e309b6eb973c67dc7a6e0d3f5a3e325067e9efad66dc06ec4b1b511"
+  },
+  {
+   "path": "Site/src/content/guides/we-7.md",
+   "sha256": "17df463c90779edfd375d3c6b471ef0d373d3d13a0aab41cb31fed474a2d5949"
+  }
+ ],
+ "sanitisations": [
+  "MTH-004: '(high-Re/high-density-ratio limits in R1.9)' -> '(high-Reynolds-number and high-density-ratio limits apply)'",
+  "MTH-004: evidence_label set to 'Textbook synthesis'",
+  "MTH-005 prerequisites.HELPFUL: dropped placeholder-only item '—'",
+  "MTH-005: evidence_label set to 'Textbook synthesis'",
+  "MTH-006: evidence_label set to 'Textbook synthesis'",
+  "MTH-008: evidence_label set to 'Textbook synthesis'",
+  "MTH-011: evidence_label set to 'Textbook synthesis'",
+  "MTH-012 prerequisites.HELPFUL: dropped placeholder-only item '—'",
+  "MTH-012: evidence_label set to 'Textbook synthesis'",
+  "MTH-013: removed 1 internal section reference(s) (§)",
+  "MTH-013: evidence_label set to 'Textbook synthesis'",
+  "MTH-015: evidence_label set to 'Textbook synthesis'",
+  "MTH-017: '",
+  "MTH-017: '(written Omega(theta) in Release 1.9)' -> '(written Omega(theta))'",
+  "MTH-017: evidence_label set to 'Textbook synthesis'",
+  "MTH-018: evidence_label set to 'Textbook synthesis'",
+  "MTH-019: evidence_label set to 'Textbook synthesis'",
+  "MTH-020 prerequisites.FOLLOW_UP: '(follow-up techniques, no registry IDs — label as such)' -> '(follow-up techniques)'",
+  "MTH-020: evidence_label set to 'Textbook synthesis'",
+  "MTH-022: evidence_label set to 'Textbook synthesis'",
+  "MTH-023: evidence_label set to 'Textbook synthesis'",
+  "MTH-025: '(micropore caution in R1.9)' -> '(with caution for microporous solids)'",
+  "MTH-025: evidence_label set to 'Textbook synthesis'",
+  "MTH-028: evidence_label set to 'Textbook synthesis'",
+  "MTH-029: '(scale/channeling limits in R1.9)' -> '(with scale and channeling limits stated)'",
+  "MTH-029 prerequisites.HELPFUL: dropped placeholder-only item '—'",
+  "MTH-029: evidence_label set to 'Textbook synthesis'",
+  "MTH-030: evidence_label set to 'Textbook synthesis'",
+  "MTH-030: 'Presentation-layer 3-step guide (definition text unchanged):' -> 'A practical three-step check:'",
+  "MTH-032: '(R1.9 limitations)' -> '(see Limitations)'",
+  "MTH-032: evidence_label set to 'Textbook synthesis'",
+  "MTH-033: '(R1.9 limitations)' -> '(see Limitations)'",
+  "MTH-033 prerequisites.FOLLOW_UP: 'LOPA (MTH-055 — UNAUTHORED fragment in 1.9, see A)' -> 'LOPA (MTH-055)'",
+  "MTH-033: evidence_label set to 'Textbook synthesis'",
+  "MTH-033: 'Tutorial micro-row (INVENTED teaching scenario, not plant da' -> 'Illustrative teaching scenario (not plant data):'",
+  "MTH-033: 'Forward link to LOPA (MTH-055) currently lands on an unautho' -> 'LOPA (MTH-055) provides the quantitative follow-up for such '",
+  "TEC-001: 'Pressure drop",
+  "TEC-001: '(R1.9 limitations)' -> '(see Limitations)'",
+  "TEC-001 prerequisites.HELPFUL: dropped placeholder-only item '—'",
+  "TEC-001: evidence_label set to 'Textbook synthesis'",
+  "TEC-002 prerequisites.HELPFUL: dropped placeholder-only item '—'",
+  "TEC-002: evidence_label set to 'Textbook synthesis'",
+  "TEC-003: '(R1.9)' -> ''",
+  "TEC-003: '(FLD-BI-03/05)' -> '(FLD-BI-03, FLD-BI-05)'",
+  "TEC-003: evidence_label set to 'Textbook synthesis'",
+  "TEC-005 prerequisites.FOLLOW_UP: '(advanced follow-up, no registry ID)' -> '(advanced follow-up)'",
+  "TEC-005: evidence_label set to 'Textbook synthesis'",
+  "TEC-007: evidence_label set to 'Textbook synthesis'",
+  "TEC-008: '(see numeric_basis provenance)' -> '' (internal field-name pointer)",
+  "TEC-008: 'no linked registry claim states this range.' -> 'no claim in the underlying content release states this range'",
+  "TEC-008: evidence_label set to 'Textbook synthesis'",
+  "TEC-008: 'Per-cell voltage range has no linked-claim basis; disp' -> 'No claim in the underlying content release states this per-c'",
+  "TEC-010: 'Registry support for the principle remains abstract-level",
+  "TEC-010: '(R1.9)' -> ''",
+  "TEC-010: removed 1 internal section reference(s) (§)",
+  "TEC-010: evidence_label set to 'Textbook synthesis'",
+  "TEC-010: 'Registry principle support remains abstract-level; cav' -> 'Support for the principle in the underlying content release '",
+  "MTH-027: evidence_label set to 'Textbook synthesis'",
+  "MTH-035: evidence_label set to 'Educational draft explanation'",
+  "MTH-035: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-036: evidence_label set to 'Educational draft explanation'",
+  "MTH-036: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-037: evidence_label set to 'Educational draft explanation'",
+  "MTH-037: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-039: evidence_label set to 'Educational draft explanation'",
+  "MTH-039: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-040: evidence_label set to 'Educational draft explanation'",
+  "MTH-040: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-041: evidence_label set to 'Educational draft explanation'",
+  "MTH-041: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-042: evidence_label set to 'Educational draft explanation'",
+  "MTH-042: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-043: evidence_label set to 'Educational draft explanation'",
+  "MTH-043: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-044: evidence_label set to 'Educational draft explanation'",
+  "MTH-044: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-047: 'before registry or regulatory use.' -> 'before regulatory use.'",
+  "MTH-047: evidence_label set to 'Educational draft explanation (source-claim detail not shown)'",
+  "MTH-047: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-049: evidence_label set to 'Educational draft explanation'",
+  "MTH-049: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-050: 'must be sourced before registry applications are asserted.' -> 'must be sourced for each application.'",
+  "MTH-050: evidence_label set to 'Educational draft explanation (web-consulted synthesis)'",
+  "MTH-050: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-051: \"The 1.9 fragment ('relies on correlations valid only near ca\" -> 'Shortcut estimates (b) are valid only near their calibration'",
+  "MTH-051: evidence_label set to 'Educational draft explanation'",
+  "MTH-051: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-052: \"- the 1.9 fragment states this caveat correctly but as a 'de\" -> ''",
+  "MTH-052: evidence_label set to 'Educational draft explanation'",
+  "MTH-052: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-053: 'The 1.9 fragment (online computation and model fidelity) is ' -> 'Online computation burden and model fidelity are practical l'",
+  "MTH-053: evidence_label set to 'Educational draft explanation'",
+  "MTH-053: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "MTH-055: 'The 1.9 fragment states the key limitations correctly",
+  "MTH-055: evidence_label set to 'Educational draft explanation'",
+  "MTH-055: core_definition dropped from public package (fragment scope-phrase duplication, contract G §6)",
+  "guide:WE-1: '`ILLUSTRATIVE_SYNTHETIC`' -> 'illustrative synthetic values' x1",
+  "guide:WE-1: Release\\s+1\\.9\\s+(?=(?:MTH|TEC|FLD)-) -> '' x2",
+  "guide:WE-2: '`ILLUSTRATIVE_SYNTHETIC`' -> 'illustrative synthetic values' x1",
+  "guide:WE-2: '`TEXTBOOK_SYNTHESIS`' -> 'textbook synthesis' x1",
+  "guide:WE-2: WE-2 version meta-reference",
+  "guide:WE-2: Release\\s+1\\.9\\s+(?=(?:MTH|TEC|FLD)-) -> '' x3",
+  "guide:WE-3: '`ILLUSTRATIVE_SYNTHETIC`' -> 'illustrative synthetic values' x1",
+  "guide:WE-3: Release\\s+1\\.9\\s+(?=(?:MTH|TEC|FLD)-) -> '' x3",
+  "guide:WE-5: '(TEC-009, the best-sourced Release 1.9 entry)' -> '(TEC-009)' x1",
+  "guide:WE-5: (22\\.414 L/mol\\s*≈\\s*4\\.18 m³/h) -> '\\\\1",
+  "guide:WE-5: '`ILLUSTRATIVE_SYNTHETIC`' -> 'illustrative synthetic values' x1",
+  "guide:WE-5: Release\\s+1\\.9\\s+(?=(?:MTH|TEC|FLD)-) -> '' x1",
+  "guide:WE-6: '`ILLUSTRATIVE_SYNTHETIC`' -> 'illustrative synthetic values' x1",
+  "guide:WE-6: Release\\s+1\\.9\\s+(?=(?:MTH|TEC|FLD)-) -> '' x2",
+  "guide:WE-7: '`ILLUSTRATIVE_SYNTHETIC` yields' -> 'illustrative synthetic yields' x1",
+  "guide:WE-7: Release\\s+1\\.9\\s+(?=(?:MTH|TEC|FLD)-) -> '' x2",
+  "guide:WE-4a: '`ILLUSTRATIVE_SYNTHETIC` peak position' -> 'peak position from illustrative synthetic values' x1",
+  "guide:WE-4a: the\\s+further\\s+information\\s+Release\\s+1\\.9\\s+lists -> 'the further information MTH-021 lists' x1",
+  "guide:WE-4a: Release\\s+1\\.9\\s+(?=(?:MTH|TEC|FLD)-) -> '' x1",
+  "guide:WE-4b: '`ILLUSTRATIVE_SYNTHETIC`' -> 'illustrative synthetic values' x1",
+  "guide:WE-4b: \\s*[—-]\\s*see `[^`]*\\.(?:csv|py)` -> '' x1",
+  "guide:WE-4b: Release\\s+1\\.9\\s+(?=(?:MTH|TEC|FLD)-) -> '' x4",
+  "guide:C-2: SHAP sentence corrected per review (SHAP audits a PLS predictor; PCA diagnosis uses scores/loadings and T²/Q contributions)",
+  "guide:C-4: BET placement clarified per review (independent comparator, not a prerequisite gate)",
+  "guide:C-1: \\s+in §\\S+\\.csv -> '' x1",
+  "guide:C-1: C-1 version meta-reference",
+  "guide:C-1: Release\\s+1\\.9\\s+(?=(?:MTH|TEC|FLD)-) -> '' x1",
+  "guide:C-2: 'Release 1.9 text overstates the operating assumption as \"ste' -> 'PCA monitoring assumes representative normal-operation data ' x1",
+  "guide:C-2: 'No numeric PCA/PLS worked example is given in B:' -> 'No numeric PCA/PLS worked example is given here:' x1",
+  "guide:C-2: \\s*Recommended\\s+future presentation is an interactive data -> '' x1",
+  "guide:C-5: 'Key limitation (R1.9)' -> 'Key limitation'",
+  "guide:C-5: which\\s+Release\\s+1\\.9\\s+does\\s+not\\s+assert -> 'which is not asserted here' x1",
+  "guide:C-6: This matrix is the highest-value comparison table for future -> 'All six techniques already carry compatible limitations text' x1",
+  "guide:C-6: 'Headline limitation (R1.9)' -> 'Headline limitation'",
+  "guide:C-7: 'distinction in A for TEC-003' -> 'distinction detailed under TEC-003'",
+  "guide:LP-1: the candidate chain\\s+\"transport → fluid mechanics → CFD\"\\s+ -> 'read the chain in the order above",
+  "guide:LP-2: LP-2 internal shorthand",
+  "guide:not-made: Release\\s+1\\.9\\s+contains\\s+no\\s+benchmark\\s+evidence\\s+comp -> 'No benchmark evidence comparing them on a chemical-engineeri' x1"
+ ],
+ "excluded_fields_note": "All source fields not in the display whitelist were excluded, including core_definition_1_9, operating_principle_superseded_1_9, limitations_superseded_1_9, definition_field_1_9, source_links_claims_moved_from_prose, source_ids_1_9, evidence_basis, change summaries, sources_consulted, registry_action_required_before_registration, operating_principle_corrected and raw numeric_basis (kept only as non-displayed traceability)."
+}

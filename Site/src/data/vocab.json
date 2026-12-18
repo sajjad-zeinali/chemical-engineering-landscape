@@ -5,172 +5,821 @@
     {
       "id": "MTH-001",
       "name": "CFD",
-      "kind": "other"
+      "kind": "other",
+      "definition": "Computational fluid dynamics (CFD): numerical solution of the governing conservation equations for mass, momentum, energy and species on a discretised domain to predict velocity, pressure, temperature and concentration fields in equipment or processes.",
+      "educational": {
+        "operating_principle": "The continuous equations (e.g. continuity and Navier-Stokes for the fluid phase) are approximated on a mesh of cells; convective and diffusive fluxes are discretised and the resulting algebraic system is solved iteratively. Turbulence, interphase exchange and reaction are normally represented by closure models rather than resolved directly.",
+        "engineering_purpose": "To predict flow patterns, mixing, heat and mass transfer and regime transitions (e.g. laminar/turbulent, bubbling/fluidised) before building equipment, and to compare geometries and operating conditions without repeated experiments.",
+        "applications": "Reactor and column hydrodynamics, fluidization (coupled with DEM, MTH-002), heat exchangers, membrane modules, stirred tanks and pollutant dispersion — used across FLD-TF, FLD-SE, FLD-EN, FLD-PI and FLD-BI.",
+        "limitations": "Results depend strongly on mesh resolution and on closure models for turbulence, drag and break-up/coalescence; predictions need experimental validation; cost grows steeply with the fidelity demanded (see DNS/LES, MTH-005).",
+        "related_concepts": [
+          "MTH-002",
+          "MTH-003",
+          "MTH-005",
+          "FLD-TF-01",
+          "FLD-TF-06"
+        ],
+        "prerequisites": "Fluid mechanics (continuity and Navier-Stokes equations), transport phenomena, and elementary numerical methods."
+      },
+      "source_ids": [
+        "SRC-TF0003",
+        "SRC-PI0003",
+        "SRC-PI0007"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-002",
       "name": "CFD-DEM",
-      "kind": "other"
+      "kind": "other",
+      "definition": "CFD-DEM: a coupled simulation in which computational fluid dynamics resolves the gas/liquid flow field while the discrete element method tracks individual particles, with two-way exchange of momentum (and heat/mass) between the phases.",
+      "educational": {
+        "operating_principle": "On the CFD mesh, fluid equations are solved with a particle-volume-fraction source term; each particle's motion follows Newton's laws under contact and fluid forces (drag, buoyancy, pressure gradient). Particle positions are mapped onto fluid cells and fluid forces back onto particles at each step.",
+        "engineering_purpose": "To resolve both the continuum flow and the particle-scale behaviour (mixing, segregation, clustering, force networks) that a purely continuum model must average away.",
+        "applications": "Fluidized and spouted beds, particle mixing and segregation, screw/extruder flows and pneumatic conveying in FLD-TF-01, FLD-TF-06 and FLD-MA-02.",
+        "limitations": "Much more expensive than either method alone; contact and drag parameters must be calibrated; industrial particle counts remain prohibitively large.",
+        "related_concepts": [
+          "MTH-001",
+          "MTH-003",
+          "TEC-001",
+          "FLD-TF-06"
+        ],
+        "prerequisites": "CFD and DEM separately, plus fluid-particle interaction (drag laws)."
+      },
+      "source_ids": [
+        "SRC-TF0006"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-003",
       "name": "DEM",
-      "kind": "other"
+      "kind": "other",
+      "definition": "Discrete element method (DEM): tracking of individual particles (each treated as a discrete element with position, velocity and contacts) to simulate granular and particulate systems from the particle scale up.",
+      "educational": {
+        "operating_principle": "Each particle obeys Newton's second law; overlaps between particles generate contact forces through a contact law (e.g. spring-dashpot with friction). The original formulation is Cundall & Strack (1979) on discrete numerical models for granular assemblies. Force networks, mixing and segregation emerge from summing these interactions.",
+        "engineering_purpose": "To understand particle-scale mechanisms — contact force networks, jamming, segregation, attrition — that continuum models cannot resolve, and to supply closures for larger-scale models.",
+        "applications": "Fluidization and mixing (FLD-TF-01/06), granular-flow particle-scale mechanisms.",
+        "limitations": "Contact-law parameters (stiffness, friction, restitution) are uncertain and case-specific; validation is usually limited to laboratory analogues; cost scales with particle number.",
+        "related_concepts": [
+          "MTH-002",
+          "MTH-001",
+          "FLD-TF-06"
+        ],
+        "prerequisites": "Classical mechanics and particulate/fluidization fundamentals."
+      },
+      "source_ids": [
+        "SRC-TF0006",
+        "SRC-PI0060"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-004",
       "name": "LBM",
-      "kind": "other"
+      "kind": "other",
+      "definition": "Lattice Boltzmann method (LBM): a mesoscopic simulation that evolves particle distribution functions on a lattice to recover macroscopic fluid behaviour, suited to complex geometries such as pore spaces.",
+      "educational": {
+        "operating_principle": "Instead of discretising the Navier-Stokes equations directly, LBM tracks fictitious particle populations moving between lattice nodes and relaxing toward equilibrium (streaming + collision steps). Density and momentum are moments of the distributions, so the macroscopic equations emerge from the kinetic rules.",
+        "engineering_purpose": "To simulate flow and transport in geometrically complex domains — porous media, microchannels, interfaces — where body-fitted CFD meshes are difficult to build.",
+        "applications": "Pore-scale flow and multiphase displacement in digital rocks (FLD-PI-01), microfluidic analogues (FLD-EM-03) and thermal/microchannel flows (FLD-TF-02).",
+        "limitations": "Stability and accuracy degrade at high Reynolds number and high density ratio; complex boundary conditions (wettability, reacting walls) need care; upscaling pore-scale results to field scale is unresolved.",
+        "related_concepts": [
+          "MTH-001",
+          "MTH-003",
+          "FLD-TF-01",
+          "FLD-PI-01"
+        ],
+        "prerequisites": "Fluid mechanics and kinetic theory basics; helpful: CFD (MTH-001)."
+      },
+      "source_ids": [
+        "SRC-PI0003",
+        "SRC-PI0007",
+        "SRC-PI0027"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-005",
       "name": "DNS/LES",
-      "kind": "other"
+      "kind": "other",
+      "definition": "Direct numerical simulation / large-eddy simulation (DNS/LES): high-fidelity CFD approaches in which DNS resolves all turbulent scales, while LES resolves the large energetic eddies and models only the smaller sub-grid scales.",
+      "educational": {
+        "operating_principle": "Turbulence contains eddies across a wide range of sizes. DNS computes every scale down to the smallest dissipative eddies (no turbulence model, but enormous grids); LES computes the energy-containing large eddies explicitly and parameterises the net effect of the unresolved small scales with a sub-grid model.",
+        "engineering_purpose": "To generate reference-quality data on turbulence — e.g. turbulence-particle interaction, mixing, plasma inhomogeneity — against which cheaper closing models (RANS CFD) can be calibrated and validated.",
+        "applications": "Resolved turbulence-particle interaction (FLD-TF-01), plasma diagnostics modelling (FLD-RE-03), pore-scale direct simulation (FLD-PI-01).",
+        "limitations": "Cost scales steeply with Reynolds number; DNS cannot reach industrial scales; LES still needs sub-grid modelling and very fine meshes near walls.",
+        "related_concepts": [
+          "MTH-001",
+          "FLD-TF-01"
+        ],
+        "prerequisites": "Turbulence fundamentals and CFD; statistical description of turbulence."
+      },
+      "source_ids": [
+        "SRC-RE0041",
+        "SRC-PI0003",
+        "SRC-PI0007"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-006",
       "name": "RSM/DoE",
-      "kind": "analytical"
+      "kind": "analytical",
+      "definition": "Response surface methodology / design of experiments (RSM/DoE): the planned variation of process factors according to a statistical design, and fitting of a response-surface (usually polynomial) model that maps factors to outcomes.",
+      "educational": {
+        "operating_principle": "Rather than changing one factor at a time, DoE chooses runs (e.g. factorial, central-composite designs) so that factor effects and interactions are estimable with few experiments. RSM then fits a low-order polynomial relating inputs to the measured response and locates optima or robust operating regions on that surface.",
+        "engineering_purpose": "To screen important variables, quantify interactions, and optimise processes (yield, purity, energy) with a limited experimental budget — and to know where the fitted model is valid.",
+        "applications": "Separation design (FLD-SE-01/03), fermentation and bioprocess optimisation (FLD-BI), polymerisation and formulation (FLD-MA), green-process optimisation (FLD-EN-09).",
+        "limitations": "Empirical: valid only inside the sampled design space; assumes low-order (smooth) response; optima can be artefacts of the fitted surface if pushed outside the data.",
+        "related_concepts": [
+          "MTH-007",
+          "MTH-017",
+          "FLD-BI-01"
+        ],
+        "prerequisites": "Basic statistics and regression; significance assessment uses ANOVA (MTH-007)."
+      },
+      "source_ids": [
+        "SRC-SE0033",
+        "SRC-SE0009",
+        "SRC-MA0038",
+        "SRC-MA0037"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-007",
       "name": "ANOVA",
-      "kind": "analytical"
+      "kind": "analytical",
+      "definition": "Analysis of variance (ANOVA): a statistical method that partitions the total variation in a response among factors and error, testing whether factor effects are larger than expected from random variation alone.",
+      "educational": {
+        "operating_principle": "The total sum of squares is decomposed into contributions from each factor (and interactions) plus residual error. F-ratios compare factor variance to error variance; p-values (or confidence intervals) indicate which factors matter. Replication is essential because error must be estimated independently.",
+        "engineering_purpose": "To decide which operating variables genuinely affect a process outcome (and which apparent effects are noise) in designed experiments and comparative tests.",
+        "applications": "Factor-significance screening in bioprocesses (FLD-BI-01/02/03), enzyme kinetics (FLD-RE-04), formulation screening (FLD-MA-06/07).",
+        "limitations": "Requires replicated data and roughly normal, equal-variance errors; it detects statistical significance, not mechanistic importance or effect size in engineering terms.",
+        "related_concepts": [
+          "MTH-006",
+          "FLD-BI-01"
+        ],
+        "prerequisites": "Descriptive statistics and the logic of designed experiments (MTH-006)."
+      },
+      "source_ids": [
+        "SRC-RE0016",
+        "SRC-RE0017",
+        "SRC-MA0038",
+        "SRC-MA0037"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-008",
       "name": "PCA",
-      "kind": "analytical"
+      "kind": "analytical",
+      "definition": "Principal component analysis (PCA): a linear latent-variable method that re-expresses correlated measured variables as a smaller set of uncorrelated principal components ordered by explained variance.",
+      "educational": {
+        "operating_principle": "PCA finds orthogonal directions (eigenvectors of the covariance matrix, equivalently the SVD basis) along which the data variance is maximal; projections onto the leading components (scores) summarise the data, and the complementary directions define the residual subspace. In monitoring, Hotelling's T2 measures deviation within the principal subspace and Q/SPE measures deviation from it.",
+        "engineering_purpose": "Dimensionality reduction, data compression and — in process monitoring — fault detection: new observations that break the normal correlation structure (large Q) or move abnormally within it (large T2) trigger alarms.",
+        "applications": "Plant-wide process monitoring and fault detection (FLD-PS-07; Tennessee Eastman benchmark), descriptor reduction in discovery (FLD-EM-05), inventory-data interpretation (FLD-EN-09).",
+        "limitations": "Linear: assumes the underlying structure is linear and (for monitoring) the process is at steady state with approximately normal latent variables. It explains correlation structure, not causation, and contribution-based diagnosis can smear across variables.",
+        "related_concepts": [
+          "MTH-009",
+          "MTH-016",
+          "FLD-PS-07"
+        ],
+        "prerequisites": "Linear algebra (eigen-decomposition/SVD) and multivariate statistics."
+      },
+      "source_ids": [
+        "SRC-PS0028",
+        "SRC-PS0032"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-009",
       "name": "PLS",
-      "kind": "analytical"
+      "kind": "analytical",
+      "definition": "Partial least squares (PLS): a latent-variable regression that constructs components maximising covariance between predictor (X) and response (Y) blocks, enabling prediction when variables are collinear and samples are few.",
+      "educational": {
+        "operating_principle": "Unlike PCA, which summarises X alone, PLS extracts latent variables sequentially chosen to explain variation in both X and Y; Y is then regressed on these components. Because X and Y need not be full rank, PLS handles collinear, wide data (many sensors, few batches) that defeat ordinary least squares.",
+        "engineering_purpose": "Soft sensors (predicting quality variables from process measurements), calibration spectroscopy, and combined monitoring/prediction in plants and laboratories.",
+        "applications": "Process monitoring and quality prediction (FLD-PS-07), descriptor modelling alongside PCA (FLD-EM-05), spectroscopic calibration in characterisation workflows.",
+        "limitations": "Linear in the latent space; number of components must be chosen carefully (cross-validation) to avoid overfitting; components need not have direct physical meaning.",
+        "related_concepts": [
+          "MTH-008",
+          "MTH-017",
+          "FLD-PS-07"
+        ],
+        "prerequisites": "Multivariate regression and latent-variable ideas (contrast MTH-008)."
+      },
+      "source_ids": [
+        "SRC-PS0028",
+        "SRC-PS0032"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-010",
       "name": "PINN",
-      "kind": "data-driven"
+      "kind": "data-driven",
+      "definition": "Physics-informed neural network (PINN): a neural network trained to satisfy both observed data and the residual of a governing partial differential equation, so the network itself becomes a mesh-free solver/identifier of the physical field (Raissi, Perdikaris & Karniadakis, 2019).",
+      "educational": {
+        "operating_principle": "A network u_theta(z) approximates the unknown field u(z) (z = space/time coordinates); automatic differentiation evaluates the PDE residual, i.e. the governing operator applied to the network output minus the known forcing, r(z) = F[u_theta; gamma] - f(z) in general form (for a time-dependent problem F may be written du/dt + N[u], with N the spatial operator and gamma known or inferred parameters). The residual is penalised at collocation points inside the domain, together with boundary/initial-condition residuals and any data misfit, each with its own weight — the equation form must be known and the solution smooth.",
+        "engineering_purpose": "Forward solution and inverse discovery (inferring parameters or hidden fields from sparse data) for reaction-diffusion, fluid and transport PDEs in chemical systems, without a computational mesh.",
+        "applications": "Physics-constrained learning (FLD-EM-01), autonomous-laboratory planning models (FLD-EM-06); conceptually related to hybrid modelling (MTH-017).",
+        "limitations": "Loss weighting between data and residual terms is delicate; stiffness, multiscale behaviour and non-smooth solutions degrade training; satisfying the residual at collocation points does not guarantee accuracy between them.",
+        "related_concepts": [
+          "MTH-017",
+          "MTH-011",
+          "FLD-EM-01"
+        ],
+        "prerequisites": "PDEs of transport/reaction engineering, neural-network basics and automatic differentiation."
+      },
+      "source_ids": [
+        "SRC-EM0002",
+        "SRC-EM0003"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-011",
       "name": "CNN/Transformer",
-      "kind": "data-driven"
+      "kind": "data-driven",
+      "definition": "Convolutional neural networks (CNNs) and Transformers: deep-learning architectures for high-dimensional structured data — CNNs exploit local spatial/temporal patterns through shared convolutional filters; Transformers model sequences/images through self-attention over all positions.",
+      "educational": {
+        "operating_principle": "A CNN applies learnable local filters hierarchically (edges/textures -> structures) with weight sharing across positions, giving translation robustness for images and signals. A Transformer instead relates every token/patch to every other via attention weights, capturing long-range dependencies at the cost of large data and compute.",
+        "engineering_purpose": "Learning structure in spectra, images (froth/microscopy), sensor time-series and molecular representations where hand-crafted features fail.",
+        "applications": "High-dimensional process data (FLD-EM-01), deep-learning process monitoring (FLD-PS-07), froth imaging (FLD-PI-08), materials discovery representations (FLD-EM-05).",
+        "limitations": "Data-hungry: need large, representative datasets; opaque decisions (interpretability tools such as SHAP, MTH-016, mitigate but do not remove this); extrapolation beyond the training distribution is unreliable.",
+        "related_concepts": [
+          "MTH-010",
+          "MTH-012",
+          "MTH-017",
+          "FLD-EM-01"
+        ],
+        "prerequisites": "Neural-network fundamentals, linear algebra; familiarity with sequence/image data."
+      },
+      "source_ids": [
+        "SRC-EM0001",
+        "SRC-PS0016"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-012",
       "name": "LSTM",
-      "kind": "data-driven"
+      "kind": "data-driven",
+      "definition": "Long short-term memory (LSTM): a recurrent neural network whose gated memory cells retain information over long time sequences, mitigating the vanishing-gradient failure of plain recurrent networks.",
+      "educational": {
+        "operating_principle": "At each time step, input/forget/output gates regulate a cell state that carries information forward; the network output depends on recent inputs and on this carried state. This lets the model represent slow dynamics, delays and trends in time series.",
+        "engineering_purpose": "Modelling and monitoring processes with memory — sensor trajectories, batch profiles, fault precursors — where instantaneous measurements are insufficient.",
+        "applications": "Deep-learning process monitoring on high-dimensional time series (FLD-PS-07, with CLM-PS00082/CLM-PS00088).",
+        "limitations": "Needs labelled fault/normal sequences that plants rarely possess in balance; training is sequential and slower than feed-forward models; learned dynamics may not extrapolate to new operating regimes.",
+        "related_concepts": [
+          "MTH-011",
+          "MTH-017",
+          "FLD-PS-07"
+        ],
+        "prerequisites": "Recurrent networks, time-series basics; gate mechanisms are the key idea to learn first."
+      },
+      "source_ids": [
+        "SRC-PS0016",
+        "SRC-PS0030"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-013",
       "name": "GAN",
-      "kind": "data-driven"
+      "kind": "data-driven",
+      "definition": "Generative adversarial network (GAN): a generative model in which a generator proposes candidate objects (e.g. molecules/structures) and a discriminator learns to distinguish generated from real examples; training drives the generator toward realistic, novel candidates.",
+      "educational": {
+        "operating_principle": "Generator and discriminator are trained in opposition: the discriminator maximises classification accuracy between real data and generated samples, the generator minimises the discriminator's success. At equilibrium the generator's distribution approximates the data distribution, enabling sampling of new candidates rather than ranking of a fixed library.",
+        "engineering_purpose": "Inverse/generative design: proposing molecular or material candidates conditioned on desired properties, shifting search from screening to generation (FLD-EM-05).",
+        "applications": "Generative candidate proposals in materials/molecular discovery (FLD-EM-05 §D, citing CLM-EM00006).",
+        "limitations": "Validity and synthesizability are not guaranteed by realism alone; mode collapse (generating a narrow set) and unstable training are common; property labels for conditioning must exist.",
+        "related_concepts": [
+          "MTH-017",
+          "MTH-018",
+          "FLD-EM-05"
+        ],
+        "prerequisites": "Probability distributions and neural-network training; chemical validity constraints for molecular representations."
+      },
+      "source_ids": [
+        "SRC-EM0005"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-014",
       "name": "KAN",
-      "kind": "data-driven"
+      "kind": "data-driven",
+      "definition": "Kolmogorov-Arnold Network (KAN): a neural-network architecture inspired by the Kolmogorov-Arnold representation theorem, in which learnable univariate functions on the connections (edges) between nodes replace the fixed node activations and linear weights of a multi-layer perceptron.",
+      "educational": {
+        "operating_principle": "Where a multi-layer perceptron (MLP) applies a fixed activation function at each node after a linear weighting, a KAN places a learnable univariate function on each edge and lets nodes simply sum incoming signals. In the implementation of Liu et al. (2024/2025) each edge function is parametrised as a B-spline (a linear combination of B-spline basis functions with trainable coefficients), so a KAN layer is a matrix of univariate spline functions composed in layers. The authors report that small KANs can match larger MLPs on their function-fitting and PDE examples, and that the learned univariate functions can be visualised and interacted with.",
+        "engineering_purpose": "Data-driven function approximation and surrogate modelling as an alternative to MLPs, of potential interest for identification and PDE-solving tasks in chemical systems. As of CONTENT-RELEASE-1.9 no field document in this taxonomy registers KAN use; the entry records the method for vocabulary completeness and must not be read as evidence of field application in this taxonomy.",
+        "applications": "None registered in this taxonomy as of CONTENT-RELEASE-1.9 (no field document, topic, question or relation uses MTH-014). The primary paper demonstrates function fitting and PDE solving outside this taxonomy's field evidence.",
+        "limitations": "Spline edge functions add grid/hyperparameter choices (grid size and extension) and training cost per parameter; the authors' evidence is concentrated on small-scale AI-for-science tasks, and approximation behaviour depends on the target admitting a smooth Kolmogorov-Arnold representation. Interpretability claims require the authors' sparsification/pruning/symbolification workflow, not raw training alone.",
+        "related_concepts": [
+          "MTH-010",
+          "MTH-011",
+          "MTH-017"
+        ],
+        "prerequisites": "Multi-layer perceptrons and back-propagation; univariate spline approximation basics."
+      },
+      "source_ids": [
+        "SRC-EM0032"
+      ],
+      "verification_status": "REGISTERED_FROM_PRIMARY_SOURCE"
     },
     {
       "id": "MTH-015",
       "name": "XGBoost/RF",
-      "kind": "data-driven"
+      "kind": "data-driven",
+      "definition": "XGBoost/random forest (RF): tree-ensemble learners — RF averages many independently grown decision trees (bagging), while XGBoost builds trees sequentially (boosting) to correct residual errors, typically with regularisation.",
+      "educational": {
+        "operating_principle": "Each tree partitions the input space by threshold splits on variables; ensembles average (RF) or sequentially refine (boosting) many such partitions. The result is a flexible non-parametric map well suited to tabular data with mixed variable types and interactions, but piecewise-constant and not smoothly differentiable.",
+        "engineering_purpose": "Tabular property prediction, classification (e.g. fault classes) and screening where data are structured tables rather than images/sequences.",
+        "applications": "Property and fault classification in AI-driven chemical engineering (FLD-EM-01); tree ensembles in monitoring (FLD-PS-07).",
+        "limitations": "No smooth extrapolation beyond the training range (predictions flatten outside observed splits); sharp discontinuities are handled but gradients are not meaningful; interpretability requires post-hoc tools (MTH-016).",
+        "related_concepts": [
+          "MTH-016",
+          "MTH-017",
+          "FLD-EM-01"
+        ],
+        "prerequisites": "Supervised learning basics (training/validation split); decision trees before ensembles."
+      },
+      "source_ids": [
+        "SRC-EM0001"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-016",
       "name": "SHAP",
-      "kind": "data-driven"
+      "kind": "data-driven",
+      "definition": "SHAP (SHapley Additive exPlanations): a post-hoc attribution method that assigns each input feature a contribution to a model's prediction, computed from Shapley values of cooperative game theory averaged over all feature subsets.",
+      "educational": {
+        "operating_principle": "For a given prediction, SHAP treats features as players in a coalition game whose payout is the model output minus its baseline; each feature's Shapley value is its average marginal contribution over all orderings/subsets. The attributions sum exactly to the prediction deviation, giving consistent local explanations.",
+        "engineering_purpose": "Auditing learned models: which measurements/ingredients drive a prediction, whether the drivers are physically plausible, and how to explain alarms or designs to engineers.",
+        "applications": "Model-decision attribution in ML for chemical engineering (FLD-EM-01), fault/alarm explanation in monitoring (FLD-PS-07), feature attribution in property models (FLD-EM-05).",
+        "limitations": "Explains the model, not the underlying process: attributions reflect correlation learned by the model and must not be read as causal effects; correlated features share credit in ways that need care.",
+        "related_concepts": [
+          "MTH-011",
+          "MTH-015",
+          "FLD-PS-07"
+        ],
+        "prerequisites": "A trained predictive model to explain; basic probability/cooperative-game intuition helps."
+      },
+      "source_ids": [
+        "SRC-PS0030",
+        "SRC-PS0031",
+        "SRC-EM0001"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-017",
       "name": "surrogate models",
-      "kind": "data-driven"
+      "kind": "data-driven",
+      "definition": "Surrogate model: a fast, data-derived approximation of an expensive input-output map (simulation or experiment), used in place of the original whenever repeated evaluation is needed.",
+      "educational": {
+        "operating_principle": "A learned function f_theta is fitted to sampled pairs (x_i, y_i) from the expensive source, often yhat = f_theta(x) minimising squared error plus a regulariser Omega(theta). Hybrid variants add the learned correction to a parametric first-principles model: ydot = g_phi(x) + h_theta(x) (g = known model, h = learned residual).",
+        "engineering_purpose": "Cheap repeated evaluation inside optimisation, control, uncertainty quantification and history matching, where the underlying simulator/experiment is too slow or costly to call thousands of times.",
+        "applications": "Hybrid process modelling (FLD-EM-01), reservoir emulation and history matching (FLD-PI-01), flowsheet evaluation (FLD-PS-02), discovery screening (FLD-EM-05).",
+        "limitations": "Valid only near the training distribution: extrapolation on scale-up or to new regimes is the central failure mode (the motivation for physics-constrained/hybrid variants); identifiability of hybrid parts must be ensured.",
+        "related_concepts": [
+          "MTH-010",
+          "MTH-006",
+          "FLD-EM-01"
+        ],
+        "prerequisites": "Regression/function approximation and the distinction between interpolating and extrapolating (FLD-EM-01 §B.1)."
+      },
+      "source_ids": [
+        "SRC-EM0004",
+        "SRC-PI0004"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-018",
       "name": "active learning",
-      "kind": "data-driven"
+      "kind": "data-driven",
+      "definition": "Active learning: a data-acquisition strategy in which the model itself selects the most informative next experiments/samples (typically by uncertainty or expected improvement), iteratively improving the model with few labels.",
+      "educational": {
+        "operating_principle": "A loop: fit a model with uncertainty estimates, query the candidate point of maximum uncertainty (or acquisition value), measure it, refit. Because each expensive experiment is chosen where the model is weakest, far fewer samples are needed than random sampling for the same accuracy.",
+        "engineering_purpose": "Efficient discovery and process development — candidate materials, operating points, autonomous-laboratory experiments — where each measurement is costly.",
+        "applications": "Informative candidate selection (FLD-EM-05), autonomous/self-driving laboratories (FLD-EM-06), history-matching parameter estimation (FLD-PI-01).",
+        "limitations": "Requires a reliable uncertainty estimate; a miscalibrated model queries the wrong points; oracle (measurement) cost assumptions can dominate the claimed savings.",
+        "related_concepts": [
+          "MTH-017",
+          "MTH-013",
+          "FLD-EM-06"
+        ],
+        "prerequisites": "Surrogate modelling (MTH-017) and uncertainty quantification basics."
+      },
+      "source_ids": [
+        "SRC-EM0019",
+        "SRC-EM0023",
+        "SRC-EM0001"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-019",
       "name": "XPS",
-      "kind": "experimental"
+      "kind": "experimental",
+      "definition": "X-ray photoelectron spectroscopy (XPS): a surface-analysis technique that irradiates a sample with X-rays and measures the kinetic energies of emitted photoelectrons, yielding elemental composition and chemical (oxidation) states of the outermost nanometres.",
+      "educational": {
+        "operating_principle": "Photoelectric effect: binding energy = photon energy minus measured kinetic energy (with spectrometer work-function correction). Each element's core-level peaks sit at characteristic energies, shifted by oxidation state and chemical environment; peak areas (with sensitivity factors) quantify surface composition.",
+        "engineering_purpose": "Identifying surface chemistry that controls catalysis, corrosion, fouling and adhesion — oxidation states, functional groups, contaminant overlayers — on real catalyst and material surfaces.",
+        "applications": "Catalyst surface characterisation (FLD-RE-07, FLD-TF-04), biomaterial surface chemistry (FLD-BI-06), printing/coating surfaces (FLD-MA-07, FLD-EM-04).",
+        "limitations": "Surface-only (top few nm) and ex situ under ultra-high vacuum: the measured state may differ from the working state; charging on insulators and beam damage complicate quantification.",
+        "related_concepts": [
+          "MTH-020",
+          "MTH-021",
+          "FLD-RE-07"
+        ],
+        "prerequisites": "Atomic structure and the photoelectric effect; dust/contamination control in vacuum systems."
+      },
+      "source_ids": [
+        "SRC-MA0036",
+        "SRC-MA0037",
+        "SRC-MA0038",
+        "SRC-PI0042",
+        "SRC-RE0014"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-020",
       "name": "SEM/TEM",
-      "kind": "experimental"
+      "kind": "experimental",
+      "definition": "Scanning/transmission electron microscopy (SEM/TEM): electron-beam imaging techniques — SEM scans a focused beam over a surface to image morphology and composition; TEM transmits electrons through an ultrathin specimen to image internal structure at atomic resolution.",
+      "educational": {
+        "operating_principle": "Electrons accelerated to tens/hundreds of keV are focused by electromagnetic lenses. In SEM, beam-specimen interactions (secondary/backscattered electrons, X-rays) are detected pixel-by-pixel during scanning; in TEM the transmitted/ scattered electrons form a projection image of the thin foil. Resolution reaches nanometres (SEM) to ångströms (TEM).",
+        "engineering_purpose": "Direct visualisation of particle size/shape, pore networks, layers, defects and dispersion — the microstructural evidence behind performance claims in materials, catalysts and formulations.",
+        "applications": "Catalyst morphology (FLD-RE-07), scaffold/printed-structure imaging (FLD-BI-06, FLD-MA-08), cake microstructure in separations (FLD-SE-07), printed-film morphology (FLD-EM-04).",
+        "limitations": "Ex situ and sampling-limited: images are local, dried/vacuum states may differ from working states, and preparation (sectioning, coating) can introduce artefacts; chemical specificity needs coupled spectroscopy (EDS/EELS).",
+        "related_concepts": [
+          "MTH-019",
+          "MTH-021",
+          "FLD-RE-07"
+        ],
+        "prerequisites": "Electromagnetic lenses/electron optics basics; specimen-preparation awareness."
+      },
+      "source_ids": [
+        "SRC-MA0039",
+        "SRC-MA0036",
+        "SRC-MA0037",
+        "SRC-MA0006",
+        "SRC-MA0007"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-021",
       "name": "XRD",
-      "kind": "experimental"
+      "kind": "experimental",
+      "definition": "X-ray diffraction (XRD): measurement of X-rays scattered by a crystalline sample; peak positions give lattice spacings/phases via Bragg's law and peak intensities carry structural information.",
+      "educational": {
+        "operating_principle": "Constructive interference occurs when 2d sin(theta) = n*lambda (d = lattice-plane spacing, theta = Bragg angle, lambda = wavelength, n = order): periodic planes diffract coherently only at characteristic angles. The pattern fingerprints the crystal phases present; broadening/ shifts encode crystallite size and strain.",
+        "engineering_purpose": "Phase identification, crystallinity and framework/structure determination for catalysts, adsorbents, minerals and formulated solids — typically paired with microscopy (MTH-020) and spectroscopy.",
+        "applications": "Zeolite/MOF framework verification (FLD-MA-04), catalyst phase analysis (FLD-RE-07, FLD-EN-01), solid-form identification in crystallisation (FLD-SE-06), scale/mineralogy (FLD-PI-04).",
+        "limitations": "Reports the average crystalline structure: amorphous content and minority active sites can be invisible; preferred orientation distorts intensities; ex situ states may miss transient working phases.",
+        "related_concepts": [
+          "MTH-020",
+          "MTH-025",
+          "FLD-MA-04"
+        ],
+        "prerequisites": "Crystal lattices and diffraction basics (Bragg's law)."
+      },
+      "source_ids": [
+        "SRC-MA0014",
+        "SRC-MA0015",
+        "SRC-PI0035",
+        "SRC-PI0071"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-022",
       "name": "NMR",
-      "kind": "experimental"
+      "kind": "experimental",
+      "definition": "Nuclear magnetic resonance (NMR): spectroscopy of atomic nuclei in a magnetic field; resonant radiofrequency absorption reveals nuclei (e.g. 1H, 13C) in distinct chemical environments, giving molecular structure and quantification.",
+      "educational": {
+        "operating_principle": "Nuclear spins align in a strong field B0; RF pulses at the Larmor frequency tip the magnetisation, which then relaxes and induces a signal. Chemical shift (local electronic environment), spin-spin splitting (neighbour couplings) and relaxation times encode bonding, composition and dynamics.",
+        "engineering_purpose": "Molecular identification and quantification in reaction mixtures, polymers (tacticity, end groups), catalysts (solid-state NMR of local environments) and formulations.",
+        "applications": "Reaction-product analysis (FLD-SE-02, FLD-RE-03), polymer architecture (FLD-MA-01), adsorbent local environments (FLD-SE-04), homogeneous catalysis speciation (FLD-TF-04).",
+        "limitations": "Low sensitivity for dilute species/intermediates; needs comparatively large samples and long acquisitions; spectra of complex mixtures overlap and need careful assignment.",
+        "related_concepts": [
+          "MTH-023",
+          "MTH-027",
+          "FLD-MA-01"
+        ],
+        "prerequisites": "Magnetic moments/spin and basic quantum-transition ideas; Fourier transform of the free-induction decay."
+      },
+      "source_ids": [
+        "SRC-SE0031",
+        "SRC-RE0014",
+        "SRC-RE0024",
+        "SRC-MA0003"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-023",
       "name": "FTIR",
-      "kind": "experimental"
+      "kind": "experimental",
+      "definition": "Fourier-transform infrared (FTIR) spectroscopy: measurement of infrared absorption bands of molecular vibrations, fingerprinted by an interferogram that is Fourier-transformed into a spectrum of functional groups present.",
+      "educational": {
+        "operating_principle": "Bonds absorb IR at characteristic wavenumbers (stretching/bending modes). A Michelson interferometer encodes the spectrum into an interferogram as a function of path difference; FFT recovers absorbance vs wavenumber. Band positions identify groups (e.g. carbonyl, O-H, carbamate); intensities, after calibration, quantify them.",
+        "engineering_purpose": "Functional-group and phase-state analysis in liquids, solids and gases — reaction speciation, hydrogen bonding, polymer identity/degradation, operando surface intermediates.",
+        "applications": "Absorbent chemistry (FLD-SE-02), catalyst operando studies (FLD-RE-07), polymer/biomaterial groups (FLD-MA-06, FLD-BI-06), evolved-gas detection in TGA-FTIR (MTH-024).",
+        "limitations": "Mostly qualitative without calibration; bulk spectra average over heterogeneous samples; water vapour/CO2 interference and weak surface sensitivity (without ATR/selection geometry) limit some uses.",
+        "related_concepts": [
+          "MTH-022",
+          "MTH-024",
+          "FLD-SE-02"
+        ],
+        "prerequisites": "Molecular vibrations and Beer-Lambert absorbance; interferometry concept helpful."
+      },
+      "source_ids": [
+        "SRC-MA0036",
+        "SRC-MA0037",
+        "SRC-MA0038",
+        "SRC-PI0085",
+        "SRC-PI0089",
+        "SRC-PI0090",
+        "SRC-RE0024",
+        "SRC-MA0003"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-024",
       "name": "TGA-FTIR",
-      "kind": "experimental"
+      "kind": "experimental",
+      "definition": "Thermogravimetric analysis coupled to FTIR (TGA-FTIR): simultaneous measurement of mass loss on programmed heating and identification of the evolved gases by FTIR, linking thermal events to gas-evolution chemistry.",
+      "educational": {
+        "operating_principle": "A thermobalance records sample mass m(T) during a controlled temperature ramp or hold; evolved gases are swept through a heated transfer line into an FTIR gas cell. The review literature (Gullifa et al. 2022) describes the standard arrangement: heater/thermoanalyser coupled by a heated line to the IR detector, with mass-loss events aligned to species-specific IR bands. The mass-loss rate is the time derivative of mass, dm/dt (in a programmed-temperature ramp at constant heating rate equivalently expressed against temperature as dm/dT; the resulting TG-derivative signal is the DTG curve), where m is sample mass, t is time and T is temperature.",
+        "engineering_purpose": "Decomposition mechanism elucidation: which gases leave at which temperature step — for coke on catalysts, polymer degradation, biomass/salt decomposition and heavy petroleum fractions.",
+        "applications": "Catalyst coking analysis (FLD-RE-07), thermal-storage salt/PCM screening (FLD-EN-04), plastic-waste thermal behaviour (FLD-EN-08), oil-shale/heavy-fraction evolved gases (FLD-PI-03).",
+        "limitations": "Bulk, not site-resolved; kinetic parameters extracted from TGA are apparatus- and heating-rate-dependent; transfer-line condensation/reactions can bias gas identities.",
+        "related_concepts": [
+          "MTH-023",
+          "FLD-RE-07",
+          "FLD-EN-04"
+        ],
+        "prerequisites": "Thermal analysis basics (what a TG curve means) and FTIR (MTH-023)."
+      },
+      "source_ids": [
+        "SRC-PI0086",
+        "SRC-PI0085",
+        "SRC-PI0089",
+        "SRC-PI0090",
+        "SRC-RE0058"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-025",
       "name": "BET",
-      "kind": "experimental"
+      "kind": "experimental",
+      "definition": "BET analysis: determination of specific surface area (and, with pore models, pore-size information) from a gas adsorption isotherm using the Brunauer-Emmett-Teller multilayer adsorption model (1938).",
+      "educational": {
+        "operating_principle": "N2 (77 K) uptake vs relative pressure p/p0 is fitted in the linear BET range to extract the monolayer capacity Vm; area = Vm * (Avogadro number) * (cross-sectional area per molecule) / molar volume. The model extends Langmuir's monolayer picture to multilayer stacking on a surface.",
+        "engineering_purpose": "The standard measure of how much surface an adsorbent/catalyst support offers per gram — the denominator that makes capacities and activities comparable across materials.",
+        "applications": "Adsorbent qualification (FLD-SE-04), catalyst supports and zeolites (FLD-MA-04, FLD-PI-05), pore characterisation feeding diffusion models (FLD-RE-02).",
+        "limitations": "Model-dependent: adsorbate choice and the linear-range selection change the number; micropore filling violates the flat-surface picture (interpret with care); it gives area, not a full pore geometry.",
+        "related_concepts": [
+          "MTH-028",
+          "MTH-021",
+          "FLD-SE-04"
+        ],
+        "prerequisites": "Adsorption isotherms (MTH-028) and the Langmuir model before BET."
+      },
+      "source_ids": [
+        "SRC-MA0012",
+        "SRC-MA0013",
+        "SRC-MA0015"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-026",
       "name": "rheometry",
-      "kind": "experimental"
+      "kind": "experimental",
+      "definition": "Rheometry: controlled measurement of flow and deformation — viscosity, viscoelastic moduli, yield stress and relaxation spectra — as a function of shear rate/stress, frequency, temperature and time.",
+      "educational": {
+        "operating_principle": "A rheometer imposes a known deformation (rotation, oscillation) or stress on a sample in a defined geometry and measures the response. Newtonian fluids give constant viscosity; shear-thinning/yield-stress and viscoelastic (storage/loss modulus G', G'') behaviours reveal microstructure through macroscopic flow curves.",
+        "engineering_purpose": "Constitutive characterisation for processing design: pumping, mixing, coating, printing and fermentation-broth mixing all need the viscosity/function that the equipment will experience.",
+        "applications": "Complex-fluid foundations (FLD-TF-05), bioink/printability (FLD-BI-06, FLD-MA-08), muds and cements (FLD-PI-04), polymer processing (FLD-MA-02), broth rheology for kLa (FLD-BI-01).",
+        "limitations": "Geometry and wall-slip artefacts; measured windows (rates/frequencies) may not span process conditions; single-point viscosity is uninformative for non-Newtonian fluids.",
+        "related_concepts": [
+          "MTH-001",
+          "FLD-TF-05",
+          "FLD-MA-02"
+        ],
+        "prerequisites": "Continuum mechanics (stress/strain) and non-Newtonian flow basics (FLD-TF-05)."
+      },
+      "source_ids": [
+        "SRC-MA0006",
+        "SRC-MA0062",
+        "SRC-TF0021",
+        "SRC-TF0001"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-027",
       "name": "chromatography",
-      "kind": "experimental"
+      "kind": "experimental",
+      "definition": "Chromatography: separation of mixture components by differential partitioning between a moving mobile phase and a stationary phase, producing retention-separated peaks that identify and quantify analytes (GC, LC, SEC variants).",
+      "educational": {
+        "operating_principle": "Components distribute differently between phases (adsorption/partition/ion-exchange/size exclusion), so they travel at different velocities and elute at different retention times. Detector response vs time gives peak identity (retention) and amount (area, calibrated); plate/retention theory links column efficiency to resolution.",
+        "engineering_purpose": "The workhorse assay of chemical engineering: compositions of feeds/products, impurities, degradation products and tracer analyses across almost every field.",
+        "applications": "Bioprocess purification analytics (FLD-BI-03), gas/bio-oil analysis (FLD-EN-03), micropollutant measurement (FLD-EN-07), retention studies (FLD-PI-02).",
+        "limitations": "Method development is required per analyte/matrix; sampling and preparation can disturb equilibrium or miss unknown transformation products (no standard, no peak assignment).",
+        "related_concepts": [
+          "MTH-023",
+          "FLD-BI-03",
+          "FLD-RE-01"
+        ],
+        "prerequisites": "Phase equilibria/partitioning; calibration and quantification basics."
+      },
+      "source_ids": [
+        "SRC-BI0045",
+        "SRC-BI0046"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-028",
       "name": "adsorption isotherms",
-      "kind": "experimental"
+      "kind": "experimental",
+      "definition": "Adsorption isotherms: equilibrium relations q(p) or q(c) between the amount adsorbed per unit adsorbent (q) and the fluid-phase pressure/concentration at fixed temperature, e.g. the Langmuir q = qsat*K*p/(1+K*p).",
+      "educational": {
+        "operating_principle": "At equilibrium, adsorption and desorption rates balance on surface sites. Langmuir's model (identical sites, one molecule per site, no interactions) gives a saturating hyperbola with capacity qsat and affinity K; heterogeneous/multilayer variants (Freundlich, BET, Sips, IAST for mixtures) generalise it. The 2022 MOF review (SRC-SE0018, §1) stresses that capacity, isosteric enthalpy Qst and IAST selectivity are the standard evaluation quantities derived from isotherms.",
+        "engineering_purpose": "To measure thermodynamic capacity/affinity/selectivity of adsorbents and to supply the equilibrium inputs without which columns (TEC-013) and breakthrough behaviour (MTH-029) cannot be designed.",
+        "applications": "Gas separation adsorbents and MOFs (FLD-SE-04, FLD-MA-04), CO2 sorbents (FLD-EN-05), H2-storage materials (FLD-EN-02), poison-uptake diagnosis (FLD-RE-07).",
+        "limitations": "Equilibrium only: no kinetics, no breakthrough dynamics; pure-component isotherms need not predict mixtures (IAST/model needed); measured in the lab, but real feeds (humidity, contaminants) shift equilibria.",
+        "related_concepts": [
+          "MTH-025",
+          "MTH-029",
+          "TEC-013",
+          "FLD-SE-04"
+        ],
+        "prerequisites": "Phase/separation thermodynamics and surface adsorption concepts."
+      },
+      "source_ids": [
+        "SRC-SE0018",
+        "SRC-SE0004",
+        "SRC-SE0001",
+        "SRC-RE0044"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-029",
       "name": "breakthrough tests",
-      "kind": "experimental"
+      "kind": "experimental",
+      "definition": "Breakthrough tests: dynamic column experiments in which feed is passed through a packed adsorbent bed and the outlet concentration history (breakthrough curve) is recorded to obtain usable capacity, mass-transfer-zone length and cyclic behaviour.",
+      "educational": {
+        "operating_principle": "Feed flows until the bed saturates; the effluent stays near-zero during the adsorption stage, then rises in an S-curve as the mass-transfer zone exits the bed. Integrating the curve (with the isotherm, MTH-028) yields dynamic capacity and utilisation; the same review literature treats breakthrough curves as the demonstration of actual mixture separation (SRC-SE0018 §1).",
+        "engineering_purpose": "The bridge from equilibrium data to a working separation: proves a bed, cycle or solvent actually captures/releases under flowing, cyclic conditions at laboratory scale.",
+        "applications": "Adsorbent screening and cycle design (FLD-SE-04), amine/sorbent CO2 capture (FLD-SE-02, FLD-EN-05), gas-storage cycling (FLD-EN-02), leaching/ion-exchange dynamics (FLD-PI-08).",
+        "limitations": "Scale- and condition-specific: small columns exaggerate wall/channeling effects and miss plant hydrodynamics; results do not transfer across feeds without re-measurement.",
+        "related_concepts": [
+          "MTH-028",
+          "TEC-013",
+          "FLD-SE-04"
+        ],
+        "prerequisites": "Adsorption isotherms (MTH-028) and fixed-bed contacting concepts."
+      },
+      "source_ids": [
+        "SRC-SE0004",
+        "SRC-SE0018",
+        "SRC-SE0022"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-030",
       "name": "reactor experimentation",
-      "kind": "experimental"
+      "kind": "experimental",
+      "definition": "Reactor experimentation: controlled experiments in laboratory reactors, electrochemical cells or pilot test rigs in which conversion, reaction rates, selectivity and transport are measured while operating variables are deliberately varied, designed so that intrinsic kinetics can be separated from heat- and mass-transfer limitations.",
+      "educational": {
+        "operating_principle": "Two limiting designs are distinguished. In a differential reactor the conversion per pass is kept low, so concentrations and rate are approximately uniform through the reactor and the measured rate is read directly from the balance. In an integral reactor conversion is substantial, concentrations vary along the reactor, and a kinetic model must be integrated and fitted to the outlet data. Either design is only interpretable if transport disguise is tested: particle size, flow rate and agitation are varied to check for internal and external mass-transfer control, using diagnostics such as the effectiveness factor η (observed rate divided by the rate that would occur at surface conditions without pore-diffusion limitation) and, for a first-order reaction in a spherical pellet, the Thiele modulus φ₁ = R√(k/D_eff) with η = (3/φ₁²)(φ₁ coth φ₁ − 1), where R is pellet radius, k the rate constant and D_eff the effective diffusivity. Responses (conversion, product distribution, pressure drop) are measured with calibrated analytics (MTH-027, MTH-023).",
+        "engineering_purpose": "Generating the rate and performance data that every model, design correlation and scale-up decision ultimately rests on — the empirical anchor of reaction and bioprocess engineering. The method is bounded to experiments whose measured object is reaction in a reactor or cell; porous-media displacement tests (for example core flooding) are a different measurement object and are not reactor experimentation, however similar the bench-scale apparatus.",
+        "applications": "Pellet-scale kinetics with transport-disguise tests (FLD-RE-02), electrochemical half-cell tests isolating intrinsic kinetics (FLD-EN-01), bench/pilot fermentation characterisation (FLD-BI-01), batch-autoclave conversion tests (FLD-PI-06).",
+        "limitations": "Facility- and scale-specific: bench results embed the rig's own transfer characteristics; transport artefacts can masquerade as kinetics if the diagnostics above are skipped; extrapolation to plant scale is non-trivial. The catch-all use of this label for any bench experiment (including displacement/core-flood tests, which measure porous-media flow rather than reaction in a reactor) is not supported by this bounded definition.",
+        "related_concepts": [
+          "MTH-006",
+          "MTH-027",
+          "FLD-RE-01"
+        ],
+        "prerequisites": "Reaction engineering (balances, kinetics, effectiveness-factor diagnostics) and experimental design (MTH-006)."
+      },
+      "source_ids": [
+        "SRC-EN0021",
+        "SRC-EN0024",
+        "SRC-RE0002",
+        "SRC-RE0044"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-031",
       "name": "LCA",
-      "kind": "analytical"
+      "kind": "analytical",
+      "definition": "Life cycle assessment (LCA): a standardised accounting (ISO 14040/14044 family) of the environmental burdens of a product/process over its whole life — raw materials, manufacture, use and end-of-life — per declared functional unit.",
+      "educational": {
+        "operating_principle": "Four phases: goal/scope (functional unit, system boundary), life-cycle inventory (all measured/modelled flows), impact assessment (characterisation factors converting flows to impact categories, e.g. kg CO2-eq), and interpretation. Allocation rules decide how shared processes' burdens are split among co-products.",
+        "engineering_purpose": "Like-for-like environmental comparison of alternatives (e.g. waste scenarios, hydrogen routes, recycling options) and identification of life-cycle hotspots to redesign.",
+        "applications": "Central method of FLD-EN-09; waste-route comparison (FLD-EN-08), hydrogen-route comparison (FLD-EN-02/09), composite recycling (FLD-MA-02), cement decarbonisation (FLD-PI-08).",
+        "limitations": "Boundary-, allocation- and database-dependent: results can flip with defensible choices; inventory data are often sparse or site-unspecific; it quantifies modelled burdens, not measured plant impacts.",
+        "related_concepts": [
+          "MTH-032",
+          "FLD-EN-09"
+        ],
+        "prerequisites": "Mass/energy balances and systems thinking; basic environmental-impact categories."
+      },
+      "source_ids": [
+        "SRC-EN0033",
+        "SRC-MA0050",
+        "SRC-PI0076"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-032",
       "name": "TEA",
-      "kind": "analytical"
+      "kind": "analytical",
+      "definition": "Techno-economic analysis (TEA): structured estimation of capital and operating costs and economic metrics (e.g. levelised cost, NPV) for a technology/process, used to compare alternatives on cost under stated assumptions.",
+      "educational": {
+        "operating_principle": "Process simulation/design supplies equipment sizes; cost correlations scale them to capital cost; discounted cash-flow converts investment and operating costs (energy, feedstock, replacement, labour) into a unit cost or profitability metric. The underground-hydrogen TEA literature (SRC-EN0050) exemplifies the pattern: techno-economic appraisal throughout, with capital cost driven by site/technology requirements and sensitivity to market prices.",
+        "engineering_purpose": "To decide whether a route is worth pursuing and which design choices (intensified vs conventional, energy recovery, membrane replacement) dominate cost — before detailed engineering.",
+        "applications": "Hydrogen production/storage economics (FLD-EN-02), separation-sequence comparison (FLD-SE-01/03/05), process synthesis (FLD-PS-01), circular-economy routes (FLD-EN-09 alongside LCA).",
+        "limitations": "Extremely assumption-sensitive: full-load hours, discount rate, energy prices, adsorbent/membrane lifetime and cost correlations can dominate the ranking; externalities are usually excluded.",
+        "related_concepts": [
+          "MTH-031",
+          "MTH-034",
+          "FLD-PS-01"
+        ],
+        "prerequisites": "Process design economics (capital vs operating cost, discounting) and flowsheet simulation basics."
+      },
+      "source_ids": [
+        "SRC-SE0031",
+        "SRC-SE0021",
+        "SRC-PS0033",
+        "SRC-EN0050"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-033",
       "name": "HAZOP",
-      "kind": "analytical"
+      "kind": "analytical",
+      "definition": "Hazard and operability study (HAZOP): a structured, team-based qualitative hazard-identification method that applies guidewords to design intent at each node of a process, generating deviation-cause-consequence-safeguard tables.",
+      "educational": {
+        "operating_principle": "For each line/vessel/step a multidisciplinary team asks what happens if the design intent deviates (No/None, More, Less, Reverse, Other than... applied to flow, temperature, pressure, composition...). Credible causes are traced to consequences; existing safeguards are credited or new recommendations raised.",
+        "engineering_purpose": "Systematic identification of operability problems and hazards early enough to redesign — especially for hydrogen, CO2 and reactive processes where deviations escalate quickly.",
+        "applications": "Home field FLD-PS-05 (process safety); hydrogen plants (FLD-EN-02), capture/CO2 pipelines (FLD-EN-05), reactor safety cases (FLD-RE-01), cryogenic air separation (FLD-SE-09).",
+        "limitations": "Qualitative and team/scope-dependent: it identifies scenarios, not frequencies or consequences quantitatively; quality depends entirely on the team, drawings and preparation.",
+        "related_concepts": [
+          "MTH-055",
+          "FLD-PS-05"
+        ],
+        "prerequisites": "P&ID reading and process fundamentals; companion quantitative methods: LOPA (MTH-055)."
+      },
+      "source_ids": [
+        "SRC-PS0010",
+        "SRC-RE0001"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-034",
       "name": "pinch analysis",
-      "kind": "analytical"
+      "kind": "analytical",
+      "definition": "Pinch analysis: a targeting method for heat-recovery networks that finds the minimum utility demand and the pinch point (where hot and cold composite curves touch at the chosen minimum temperature approach) before designing exchangers.",
+      "educational": {
+        "operating_principle": "Hot and cold streams are composited into heat-capacity flowrate vs temperature curves, shifted by Delta-Tmin/2; the closest approach defines the pinch. Above/below the pinch, heat cannot be transferred across (the 'no heat across pinch' rules follow), giving targets for hot/cold utility and guiding network design and retrofit.",
+        "engineering_purpose": "To know the thermodynamic minimum energy cost of a process and design heat-exchanger networks (and total sites) that approach it — before sizing any equipment.",
+        "applications": "Process synthesis and plant integration (FLD-PS-01, FLD-PS-06), separation energy targeting (FLD-SE-01/05), utility systems (FLD-SE-09), thermal storage integration (FLD-EN-04).",
+        "limitations": "Assumes fixed Delta-Tmin and steady state; does not itself solve controllability, area costing trade-offs or dynamic (time-shifting) value; needs accurate stream data.",
+        "related_concepts": [
+          "TEC-006",
+          "MTH-032",
+          "FLD-PS-06"
+        ],
+        "prerequisites": "Heat-exchanger fundamentals and composite-curve construction (FLD-PS-06 §B)."
+      },
+      "source_ids": [
+        "SRC-PS0001",
+        "SRC-RE0001"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "MTH-035",
@@ -430,7 +1079,7 @@
         "decomposition",
         "MTH-PS-02"
       ],
-      "definition": "Minimal tear sets need not converge fastest",
+      "definition": "Flowsheet decomposition and tearing: a sequential-modular simulation technique that breaks flowsheet recycle loops by selecting tear streams, guessing their values, solving the resulting blocks in sequence, and iterating the guesses until the tear values reproduce themselves through the flowsheet calculation.",
       "source_ids": [
         "SRC-PS0007"
       ],
@@ -460,7 +1109,7 @@
         "GBD",
         "MTH-PS-04"
       ],
-      "definition": "Convexity assumptions often violated",
+      "definition": "Mixed-integer nonlinear programming (MINLP) by outer approximation / generalised Benders decomposition: decomposition algorithms for MINLP problems that alternate between a master problem handling discrete structural decisions and continuous subproblems, using linearisations of the nonlinear functions; their validity rests on convexity assumptions that process models frequently violate.",
       "source_ids": [
         "SRC-PS0004"
       ],
@@ -489,7 +1138,7 @@
         "site-wide composite curves",
         "MTH-PS-06"
       ],
-      "definition": "Not separately sourced in this batch",
+      "definition": "Composite and total site profiles: pinch-analysis constructs that aggregate the heat sources and sinks of several processes or plants on a site into composite curves and total-site profiles over multiple utility levels, targeting minimum external utility use and maximum site-wide heat recovery.",
       "source_ids": [
         "SRC-PS0037"
       ],
@@ -499,59 +1148,324 @@
   "technologies": [
     {
       "id": "TEC-001",
-      "name": "fluidized/spouted bed"
+      "name": "fluidized/spouted bed",
+      "definition": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and uniform temperature; a spouted bed uses a high-velocity central jet for coarse particles.",
+      "educational": {
+        "operating_principle": "Above the minimum fluidization velocity the drag balances particle weight and the pressure drop equals bed weight per area; bubbling/turbulent/fast regimes follow with increasing velocity. Particles circulate rapidly, homogenising temperature and composition, at the cost of attrition and entrainment.",
+        "engineering_purpose": "Excellent heat/mass transfer with solids handling — catalytic reaction, drying, gasification/pyrolysis, coating — where fixed beds would plug or overheat.",
+        "applications": "Catalytic reactors (FLD-RE-02), oxidative coupling/polyolefin contexts (FLD-RE-06), gasifiers (FLD-EN-03), drying (FLD-SE-07, FLD-BI-07).",
+        "limitations": "Bubble bypassing reduces gas-solid contact efficiency; attrition/elutriation of catalyst and fines; hydrodynamic correlations are scale- and powder-specific.",
+        "related_concepts": [
+          "MTH-002",
+          "MTH-003",
+          "FLD-TF-06",
+          "FLD-RE-02"
+        ],
+        "prerequisites": "Particulate flow and fluidization fundamentals (FLD-TF-06): minimum fluidization, regimes, pressure drop."
+      },
+      "source_ids": [
+        "SRC-RE0058",
+        "SRC-TF0004",
+        "SRC-EN0054"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-002",
-      "name": "microreactor"
+      "name": "microreactor",
+      "definition": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass transfer, precise residence-time control and safe handling of hazardous chemistry at small throughput.",
+      "educational": {
+        "operating_principle": "Millimetre/sub-millimetre channels make diffusion distances tiny and laminar flow the norm (high surface/volume, narrow residence-time distribution). Heat removal through walls is rapid, suppressing hot spots; numbering-up (many parallel channels) replaces classical scale-up.",
+        "engineering_purpose": "Fast, safe, selective chemistry (exothermic, hazardous, photochemical), precise kinetic screening, and distributed/intensified manufacture.",
+        "applications": "Process-intensified reaction (FLD-RE-05), kinetic measurement (FLD-TF-04), high-throughput data generation (FLD-EM-01), formulation screening (FLD-BI-05).",
+        "limitations": "Tiny throughput per unit (numbering-up complexity, fouling/clogging sensitivity); laminar mixing must be engineered (not automatic); solids handling is restricted.",
+        "related_concepts": [
+          "TEC-011",
+          "FLD-RE-05",
+          "FLD-EM-03"
+        ],
+        "prerequisites": "Transport phenomena at small scales (diffusion vs convection, laminar flow) and reactor basics."
+      },
+      "source_ids": [
+        "SRC-RE0031",
+        "SRC-RE0032",
+        "SRC-BI0025"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-003",
-      "name": "membrane module"
+      "name": "membrane module",
+      "definition": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled feed/permeate flow path for pressure- or concentration-driven separation.",
+      "educational": {
+        "operating_principle": "A transmembrane driving force (pressure, concentration, electrical potential) drives permeation through a selective barrier; module geometry sets packing density, crossflow velocity and concentration polarisation. Flux follows the membrane's permeability/selectivity relation for the pair of phases separated.",
+        "engineering_purpose": "Continuous, phase-change-free separation — purification, concentration, desalination, virus removal, gas separation — with modular scale-up by adding area.",
+        "applications": "Ultrafiltration/diafiltration and sterile filtration (FLD-BI-03/05), RO/NF trains (FLD-SE-05, FLD-EN-07), membrane contactors (FLD-EN-05), boundary-aware flow studies (FLD-TF-01).",
+        "limitations": "Fouling and concentration polarisation degrade flux; compaction, chemical/thermal limits and replacement cost constrain operation; pretreatment is usually mandatory.",
+        "related_concepts": [
+          "TEC-004",
+          "FLD-SE-05",
+          "FLD-BI-03"
+        ],
+        "prerequisites": "Membrane transport (solution-diffusion/pore flow) and the module geometries in use."
+      },
+      "source_ids": [
+        "SRC-BI0045",
+        "SRC-BI0029",
+        "SRC-EN0018"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-004",
-      "name": "packed column"
+      "name": "packed column",
+      "definition": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large interfacial area for counter-current mass transfer (distillation, absorption, stripping, chromatography).",
+      "educational": {
+        "operating_principle": "Packing presents a large specific surface; liquid wets it and trickles down while gas rises, so solute transfers between phases along the height according to equilibrium (stage/height-of-transfer concepts). Pressure drop, flooding and liquid distribution limit capacity.",
+        "engineering_purpose": "The standard continuous counter-current contactor for separation sequences and chromatographic capture — robust, scalable from bench columns to plant towers.",
+        "applications": "Distillation/absorption trains (FLD-SE-01/02, FLD-PS-01), bioprocess capture/polishing columns (FLD-BI-03), absorber/stripper contact in refining and capture (FLD-PI-05, FLD-EN-05).",
+        "limitations": "Flooding and maldistribution at high loads; packing fouling; scale-up needs careful liquid distribution; not suitable where solids precipitate heavily.",
+        "related_concepts": [
+          "TEC-003",
+          "TEC-006",
+          "FLD-SE-01"
+        ],
+        "prerequisites": "VLE/equilibrium-stage concepts and counter-current contacting."
+      },
+      "source_ids": [
+        "SRC-BI0045",
+        "SRC-BI0046",
+        "SRC-PI0038"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-005",
-      "name": "agitated extractor"
+      "name": "agitated extractor",
+      "definition": "Agitated extractor: a liquid-liquid extraction contactor with mechanical agitation (mixer-settler units, stirred/pulsed columns, rotating-disc contactors) that disperses one liquid phase in another to accelerate interphase mass transfer.",
+      "educational": {
+        "operating_principle": "Impellers (or pulsation/rotation) break the dispersed phase into droplets, multiplying interfacial area and internal circulation; droplets rise/settle relative to the continuous phase. A settler (or in-column disengagement zone) then separates the phases — mixer-settlers repeat the pair in stages.",
+        "engineering_purpose": "High-throughput liquid-liquid extraction with controlled dispersion/coalescence — solvent extraction of organics and metals where gravity columns are too slow or stages too many.",
+        "applications": "Extraction columns and mixer-settlers (FLD-SE-03), solvent extraction in hydrometallurgy/mineral processing (FLD-PI-08), surfactant formulation contacting (context FLD-PI-02).",
+        "limitations": "Emulsification/crud at interfaces; phase-disengagement and entrainment limit throughput; mechanical complexity (seals, drives) and scale-up of dispersion quality need pilot data.",
+        "related_concepts": [
+          "TEC-004",
+          "FLD-SE-03"
+        ],
+        "prerequisites": "Liquid-liquid equilibria (distribution ratios) and dispersion/coalescence basics."
+      },
+      "source_ids": [
+        "SRC-SE0020",
+        "SRC-SE0021",
+        "SRC-SE0022"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-006",
-      "name": "heat exchanger"
+      "name": "heat exchanger",
+      "definition": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-Tlm (overall coefficient U, area A, log-mean temperature difference).",
+      "educational": {
+        "operating_principle": "Hot and cold streams exchange heat through the wall; the rate is governed by the film coefficients on both sides and wall conduction combined into U. Flow arrangement (counter- vs co-current), fouling resistances and phase change (condensing/boiling) shape the attainable approach temperatures.",
+        "engineering_purpose": "The basic element of every heat-recovery network (pinch analysis, MTH-034): moving heat from where it is surplus to where it is needed with minimum utility consumption.",
+        "applications": "Heat-exchanger networks and total sites (FLD-PS-06), separation reboilers/condensers (FLD-SE-01/02), thermal processing (FLD-BI-07), thermal storage (FLD-EN-04), cryogenic ASU exchangers (FLD-SE-09).",
+        "limitations": "Fouling steadily adds resistance; temperature approach is bounded by the second law (pinch); pressure-drop and materials/cost trade-offs limit intensification.",
+        "related_concepts": [
+          "MTH-034",
+          "FLD-PS-06"
+        ],
+        "prerequisites": "Conduction/convection heat transfer and LMTD sizing."
+      },
+      "source_ids": [
+        "SRC-PS0001",
+        "SRC-SE0011",
+        "SRC-SE0030"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-007",
-      "name": "electrolyser"
+      "name": "electrolyser",
+      "definition": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxygen — across electrodes separated by an electrolyte/membrane (alkaline, PEM, solid-oxide, AEM types).",
+      "educational": {
+        "operating_principle": "Current drives oxidation at the anode and reduction at the cathode; for water: 2H2O -> 2H2 + O2 (overall). Cell voltage = reversible potential + activation/ohmic/concentration overpotentials; the membrane conducts ions (H+/OH-/O2-) while keeping product gases apart. Efficiency is charge and voltage efficiency combined.",
+        "engineering_purpose": "Carbon-free hydrogen production (green H2) and, more broadly, electrosynthesis where electrons replace chemical reductants — with instant load following suited to renewable power.",
+        "applications": "Green-hydrogen production (FLD-EN-02, FLD-EN-01), photoelectrochemical systems (FLD-RE-03 H-cell/flow-cell formats), coupled conversion chains (FLD-PI-08 green H2 context).",
+        "limitations": "Electricity cost dominates economics (see TEA, MTH-032); noble-metal catalysts (PEM), degradation and gas crossover constrain durability; at stack level, cell voltage (and hence voltage efficiency) typically improves at part load, whereas system efficiency can fall at part load because balance-of-plant loads do not scale down proportionally.",
+        "related_concepts": [
+          "TEC-008",
+          "PRC-001",
+          "FLD-EN-01",
+          "FLD-EN-02"
+        ],
+        "prerequisites": "Electrochemistry (half-reactions, overpotential) and membrane ion conduction."
+      },
+      "source_ids": [
+        "SRC-EN0008",
+        "SRC-EN0007"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-008",
-      "name": "fuel cell"
+      "name": "fuel cell",
+      "definition": "Fuel cell: an electrochemical device that converts the chemical energy of a fuel (typically hydrogen) and an oxidant directly into electrical work and heat, running continuously as long as reactants are fed.",
+      "educational": {
+        "operating_principle": "The reverse of electrolysis: H2 is oxidised at the anode, O2 (air) reduced at the cathode, ions crossing the electrolyte between them (2H2 + O2 -> 2H2O overall for PEM). Usable voltage per cell under load is typically ~0.6-0.8 V (open-circuit voltage is higher, ~0.9-1.0 V) and is stacked in series; efficiency is limited by reversible potential, activation losses and fuel utilisation.",
+        "engineering_purpose": "Quiet, high-efficiency electricity (and cogenerated heat) from hydrogen or reformed fuels without combustion — the conversion endpoint of hydrogen value chains.",
+        "applications": "Hydrogen conversion endpoint in the taxonomy (FLD-EN-02, referencing FLD-EN-01 fuel-cell systems), stationary and mobility power contexts in FLD-EN-01.",
+        "limitations": "Catalyst cost/durability (Pt in PEM), fuel purity sensitivity, water/thermal management; system efficiency depends strongly on load profile and fuel supply chain.",
+        "related_concepts": [
+          "TEC-007",
+          "FLD-EN-01"
+        ],
+        "prerequisites": "Electrochemistry basics; contrast with batteries (stored vs fed reactants) and with TEC-009."
+      },
+      "source_ids": [
+        "SRC-EN0063",
+        "SRC-EN0001",
+        "SRC-EN0006",
+        "SRC-EN0003"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-009",
-      "name": "redox-flow battery"
+      "name": "redox-flow battery",
+      "definition": "Redox-flow battery (RFB): a rechargeable electrochemical storage system in which energy is stored in liquid electrolytes (catholyte/anolyte) held in external tanks and converted to electricity as the liquids are pumped through a cell stack.",
+      "educational": {
+        "operating_principle": "Per Pan & Wang (2015, SRC-EN0005 §1, Figure 1): an RFB consists of three parts — stack cell, energy-storage tanks and flow system. Active species are dissolved in the electrolytes, stored in tanks separated from the electrodes; on operation the pumped fluids circulate through the half-cells and chemical-electrical conversion occurs at the electrodes. Energy (tank volume/concentration) and power (stack size) are therefore independently scaled — the defining RFB feature. Cell voltage follows the redox couples' equilibrium potentials; capacity follows solubility x electrons transferred.",
+        "engineering_purpose": "Long-duration stationary storage coupled to intermittent renewables, where decoupled energy/power sizing and long cycle life outweigh volumetric density.",
+        "applications": "Grid-scale energy storage technology in FLD-EN-01; redox-species research reviewed in SRC-EN0005 (vanadium, Fe/Cr, organic and hybrid systems).",
+        "limitations": "Low energy density (state-of-the-art vanadium systems ~20-30 Wh/L, SRC-EN0005 §1) raises cost per stored kWh; crossover/self-discharge, pumping losses and species cost/stability constrain designs.",
+        "related_concepts": [
+          "TEC-007",
+          "TEC-008",
+          "FLD-EN-01"
+        ],
+        "prerequisites": "Electrochemistry (redox couples, electrolytes); contrast stored-vs-fed reactants with fuel cells (TEC-008)."
+      },
+      "source_ids": [
+        "SRC-EN0004",
+        "SRC-EN0005"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-010",
-      "name": "photocatalytic reactor"
+      "name": "photocatalytic reactor",
+      "definition": "Photocatalytic reactor: a reactor in which a semiconductor photocatalyst absorbs photons to drive redox chemistry (e.g. water splitting, pollutant oxidation), engineered so light reaches the catalyst with useful intensity throughout the reaction volume.",
+      "educational": {
+        "operating_principle": "Photons with energy above the semiconductor band gap create electron-hole pairs; electrons reduce and holes oxidise adsorbed species at the catalyst surface. Reactor design (slurry, immobilised panel/film, panel array; cf. FLD-RE-03 §E listing slurry/immobilised-panel/panel-array formats) must balance illuminated area against mass transfer and photon attenuation with depth.",
+        "engineering_purpose": "Solar-chemical conversion (H2 production, environmental remediation) where photons are the reagent — provided charge recombination and false-positive controls are handled.",
+        "applications": "Photocatalytic activity measurement and solar fuels (FLD-RE-03: slurry, immobilised panel and panel-array configurations).",
+        "limitations": "Photon delivery is the scale-up bottleneck (attenuation, shadowing); quantum efficiency is usually low; activity claims are prone to false positives without rigorous controls (FLD-RE-03 §D).",
+        "related_concepts": [
+          "TEC-007",
+          "FLD-RE-03"
+        ],
+        "prerequisites": "Semiconductor band basics and photoreactor photon balances; careful controls per FLD-RE-03."
+      },
+      "source_ids": [
+        "SRC-RE0008",
+        "SRC-RE0009"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-011",
-      "name": "microfluidic chip"
+      "name": "microfluidic chip",
+      "definition": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar flow, used as an experimental/analytical platform.",
+      "educational": {
+        "operating_principle": "At these scales flow is laminar (low Reynolds number) and surface forces dominate: mixing is diffusive unless geometrically engineered, droplets/compartments can be generated on demand, and residence times are precisely set by channel volume/flow rate. It is the platform, not merely a small reactor (contrast microreactor, TEC-002, where reaction intensification is the aim).",
+        "engineering_purpose": "High-throughput screening, cell/biological assays (organs-on-chips), kinetic measurements and data generation for models — hundreds of controlled microlitre experiments per chip/run.",
+        "applications": "Strain/circuit screening (FLD-BI-04), organs-on-chips (FLD-BI-06), central artefact of lab-on-chip research (FLD-EM-03), high-throughput platforms in FLD-EM-01/06 and formulation screening (FLD-BI-05).",
+        "limitations": "Fabrication variability and surface-chemistry sensitivity; evaporation/absorption artefacts with PDMS; results at microlitre scale need demonstrated transfer to larger volumes.",
+        "related_concepts": [
+          "TEC-002",
+          "FLD-EM-03",
+          "FLD-BI-06"
+        ],
+        "prerequisites": "Low-Reynolds-number hydrodynamics and diffusion-dominated transport."
+      },
+      "source_ids": [
+        "SRC-EM0013",
+        "SRC-EM0001"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-012",
-      "name": "3D printer"
+      "name": "3D printer",
+      "definition": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jetting), depositing or solidifying material only where the cross-section requires it.",
+      "educational": {
+        "operating_principle": "A CAD/sliced model is executed path-by-path: printheads/lasers deposit melt, resin or powder and fuse/solidify each layer. Part properties are therefore set by the deposition physics (melt rheology, curing, sintering) — FLD-TF-05 notes melt rheology controls printability — rather than by bulk moulding.",
+        "engineering_purpose": "Rapid fabrication of custom geometry — prototypes, functional parts, scaffolds, printed electronics — with design freedom impossible by subtraction/moulding.",
+        "applications": "Home field FLD-MA-08 (vat polymerisation, FFF, SLS/SLM, jetting); bioprinting (FLD-BI-06); custom laboratory hardware (FLD-EM-06); printed-film devices (FLD-EM-04).",
+        "limitations": "Anisotropic, layer-dependent properties; build volume/rate limits; material palette and qualification data are narrower than conventional manufacturing.",
+        "related_concepts": [
+          "MTH-026",
+          "FLD-MA-08",
+          "FLD-BI-06"
+        ],
+        "prerequisites": "Polymer/materials processing basics; rheology (MTH-026) governs extrusion-based printing."
+      },
+      "source_ids": [
+        "SRC-BI0041",
+        "SRC-MA0039",
+        "SRC-MA0006",
+        "SRC-MA0007"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-013",
-      "name": "adsorbent contactor"
+      "name": "adsorbent contactor",
+      "definition": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or temperature-swing cycles (PSA/VSA/TSA), or slurry contactors followed by solid-liquid separation.",
+      "educational": {
+        "operating_principle": "The adsorbent's isotherm (MTH-028) sets capacity/selectivity; a feed step loads the bed, then pressure reduction, purge or heating regenerates it. Column breakthrough behaviour (MTH-029) governs usable capacity and cycle design; multi-bed arrangements (pressure equalisation, purge) approach continuous operation.",
+        "engineering_purpose": "Energy-efficient gas separation/purification and solvent/vapour recovery without phase change — the industrial workhorse that isotherm data (MTH-028) exist to design.",
+        "applications": "PSA/VSA/TSA trains (FLD-SE-04), H2 purification/storage beds (FLD-EN-02), CO2 solid-sorbent contactors (FLD-EN-05), shaped MOF/zeolite contactors (FLD-MA-04).",
+        "limitations": "Cyclic operation and adsorbent ageing (humidity, contaminants) limit capacity over time; heat of adsorption management in TSA; scale-up must match breakthrough dynamics, not just equilibrium.",
+        "related_concepts": [
+          "MTH-028",
+          "MTH-029",
+          "TEC-004",
+          "FLD-SE-04"
+        ],
+        "prerequisites": "Adsorption isotherms (MTH-028) and fixed-bed contacting."
+      },
+      "source_ids": [
+        "SRC-SE0005",
+        "SRC-SE0004",
+        "SRC-SE0018",
+        "SRC-EN0018"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
     {
       "id": "TEC-014",
-      "name": "digital-twin platform."
+      "name": "digital-twin platform",
+      "definition": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by calibrated models (including surrogates) — used for monitoring, prediction and optimisation.",
+      "educational": {
+        "operating_principle": "Sensors stream measurements into a historian/model layer; state estimation (MTH-017 surrogates, MTH-010 PINNs where applicable) keeps the virtual model synchronised with the plant; what-if simulation on the twin then supports decisions before anything is changed on the real asset. The process-control literature treats the twin as the integration target for learned surrogates (FLD-EM-01 §E; FLD-PS-02 §E 'central engineered artefact').",
+        "engineering_purpose": "To test operating changes, predict faults and optimise in silico instead of on the plant — the integration point where modelling (FLD-PS-02), monitoring (FLD-PS-07) and ML (FLD-EM-01) meet operations.",
+        "applications": "Flowsheet/process twins (FLD-PS-02), monitoring twins (FLD-PS-07), surrogate integration target (FLD-EM-01), autonomous-laboratory twins (FLD-EM-06), refinery optimisation context (FLD-PI-05).",
+        "limitations": "A twin is only as good as its models and data pipelines: model drift, sensor faults and stale data silently degrade it; interpretive/extended uses (e.g. FLD-BI-06 chip-to-organ translation) are not established practice.",
+        "related_concepts": [
+          "MTH-017",
+          "MTH-010",
+          "FLD-PS-02",
+          "FLD-PS-07"
+        ],
+        "prerequisites": "Process modelling and monitoring fundamentals (FLD-PS-02/07); surrogates (MTH-017) for the fast model layer."
+      },
+      "source_ids": [
+        "SRC-PS0020",
+        "SRC-EM0001",
+        "SRC-EM0003"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     }
   ],
   "processes": [
@@ -593,7 +1507,7 @@
     },
     {
       "id": "PRC-010",
-      "name": "injection moulding."
+      "name": "injection moulding"
     }
   ],
   "applications": [
@@ -631,7 +1545,7 @@
     },
     {
       "id": "APP-009",
-      "name": "soil remediation."
+      "name": "soil remediation"
     }
   ],
   "scales": [

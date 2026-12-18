@@ -145,7 +145,7 @@ The last decade has seen three clear developments. First, new NLP paradigms for 
 | `FLD-PS-03` Process Control and Dynamics | related_to (MPC optimization; RL control) | [CLM-PS00027], [CLM-PS00048] |
 | `FLD-PS-02` Process Modelling and Simulation | uses_method (models for optimization) | [CLM-PS00041], [CLM-PS00016] |
 | `FLD-EM-01` AI-Driven Chemical Engineering | related_to (RL/ML methods developed there) | [CLM-PS00048], [CLM-PS00047] |
-| `FLD-EN-02`, `FLD-EN-03` | serves_application (energy-system optimization) | [CLM-PS00055] |
+| `FLD-EN-02`, `FLD-EN-03` | related_to (energy-system optimization) | [CLM-PS00055] |
 | `MTH-017` surrogate models; `TEC-014` digital-twin platform | uses_method; employs_technology | [CLM-PS00016] |
 
 **Claim IDs used:** CLM-PS00006, CLM-PS00016, CLM-PS00024, CLM-PS00025, CLM-PS00027, CLM-PS00040, CLM-PS00041, CLM-PS00042, CLM-PS00043, CLM-PS00044, CLM-PS00045, CLM-PS00046, CLM-PS00047, CLM-PS00048, CLM-PS00049, CLM-PS00050, CLM-PS00051, CLM-PS00052, CLM-PS00054, CLM-PS00055.

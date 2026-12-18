@@ -8,6 +8,7 @@ import claims from '../data/claims.json';
 import sources from '../data/sources.json';
 import trends from '../data/trends.json';
 import vocab from '../data/vocab.json';
+import eduPkg from '../data/educational-layer-1.2.json';
 
 // Iteration 14: dependency-free sitemap generated at build time from the
 // same release-derived data as the pages themselves, so it cannot drift
@@ -27,7 +28,9 @@ export const GET: APIRoute = ({ site }) => {
     'datasets/',
     'search/',
     'about/',
+    'guides/',
   ];
+  for (const g of ((eduPkg as any).guides || [])) urls.push('guides/' + g.slug + '/');
   const push = (prefix: string, rows: any[]) => rows.forEach((r) => urls.push(`${prefix}${r.id}/`));
   push('fields/', fields as any[]);
   for (const f of fields as any[]) {

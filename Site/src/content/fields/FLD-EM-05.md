@@ -136,7 +136,7 @@ Plausible future directions, **explicitly interpretation**: standardised uncerta
 | `FLD-EM-01` | `related_to` | Shared learning algorithms; different object of study |
 | `FLD-EM-06` | `uses_method` / `related_to` | Autonomous search implements the loop [CLM-EM00042] |
 | `FLD-EM-02` | `related_to` | Molecular descriptors feed structure–property models |
-| `FLD-MA-04` | `serves_application` | Framework materials are a common discovery target |
+| `FLD-MA-04` | `related_to` | Framework materials are a common discovery target |
 | `FLD-PS-04` | `related_to` | Optimisation methods share objective/allocation logic |
 | `FLD-EN-09` | `related_to` | Sustainable materials design is an application context |
 

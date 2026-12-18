@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import Related from '../../components/Related.astro';
+import EducationalPanel from '../../components/EducationalPanel.astro';
+import eduPkg from '../../data/educational-layer-1.2.json';
 import vocab from '../../data/vocab.json';
 import relations from '../../data/relations.json';
 import fields from '../../data/fields.json';
@@ -39,11 +41,23 @@ const docOnlyFieldRows = Object.entries(fieldGuides as any)
     return f ? { field: f, domain: d } : null;
   }).filter(Boolean);
 const methodsWithDefinition = (vocab.methods as any[]).filter((m: any) => String(m.definition || '').trim()).length;
+const eduEntry = ((eduPkg as any).entries || []).find((e: any) => e.id === item.id && e.kind === 'method');
+// Iteration 26 (I25-03): for these fragment drafts the inherited vocabulary
+// "definition" states a limitation, not what the method concerns. Lead with the
+// explanation's own scope sentence instead (no wording invented; limitations
+// remain in the panel below).
+const FRAGMENT_SCOPE_LEDE_IDS = new Set(['MTH-051', 'MTH-052', 'MTH-053', 'MTH-055']);
+const firstSentence = (t: string) => { const m = String(t || '').match(/^[\s\S]*?[.!?](?=\s|$)/); return m ? m[0].trim() : String(t || ''); };
+const ledeText = (eduEntry && eduEntry.education_status === 'fragment_draft' && FRAGMENT_SCOPE_LEDE_IDS.has(item.id))
+  ? firstSentence(eduEntry.educational_explanation)
+  : (definition || 'No formal definition is recorded for this method in the vocabulary. Its role in this collection is established by the field relations listed below.');
 ---
 <BaseLayout title={`${item.name} — Method`} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Methods',href:'evidence/#methods'},{label:item.id}]}>
   <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span><Badge kind={item.kind} text={item.kind || 'method'} /></div>
   <h1>{item.name}</h1>
-  <p class="lede">{definition || 'No formal definition is recorded for this method in the vocabulary. Its role in this collection is established by the field relations listed below.'}</p>
+  <p class="lede">{ledeText}</p>
+
+  {eduEntry && <EducationalPanel entry={eduEntry} />}
 
   <section class="panel info">
     <h2>What this method is in this collection</h2>

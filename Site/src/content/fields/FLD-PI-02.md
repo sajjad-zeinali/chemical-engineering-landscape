@@ -139,7 +139,7 @@ Reviews from 2020–2025 document a shift toward hybrid systems: polymer-stabili
 | `FLD-PI-01` Reservoir Engineering | `related_to` | Provides displacement/sweep and simulation framework [CLM-PI00019] |
 | `FLD-PI-04` Drilling, Completion and Well Integrity | `related_to` | EOR-induced formation damage [CLM-PI00033] |
 | `FLD-PI-06` Heavy Oil and Residue Upgrading | `related_to` | In-situ upgrading overlaps thermal EOR [CLM-PI00036] |
-| `FLD-EN-05` Carbon Capture, Utilization and Storage | `serves_application` | CO₂ WAG couples recovery to storage [CLM-PI00021] |
+| `FLD-EN-05` Carbon Capture, Utilization and Storage | `related_to` | CO₂ WAG couples recovery to storage [CLM-PI00021] |
 | `FLD-MA-01`, `FLD-MA-07` | `related_to` | Polymer/surfactant materials, not their primary home here [CLM-PI00031] |
 | `FLD-TF-03` Thermodynamics | `uses_method` | IFT/wettability foundations [CLM-PI00024] |
 | `PRC-007` WAG injection | `implemented_as` | Assigned industrial-process ID [CLM-PI00020] |

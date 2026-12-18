@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17",
-  "release": "CONTENT-RELEASE-1.6",
+  "generated": "2026-12-18",
+  "release": "CONTENT-RELEASE-1.10",
   "baseline": "PHASE3-FREEZE-2026-12-12",
   "definitions": {
     "valid_mapping": "any faculty_field_links record with tier PRIMARY, SECONDARY or OCCASIONAL",
@@ -28,12 +28,12 @@
     "FLD-SE-07"
   ],
   "tier_counts": {
-    "SECONDARY": 214,
+    "SECONDARY": 215,
     "OCCASIONAL": 124,
-    "PRIMARY": 150
+    "PRIMARY": 149
   },
   "unverified_attribution_links": 1,
-  "note": "Recomputed from canonical faculty_field_links.json in Stage 5.3; no mapping record changed.",
+  "note": "Recomputed from canonical faculty_field_links.json; no mapping record changed. SUT-016/FLD-EM-01 demoted PRIMARY->SECONDARY (sole support PUB-0106 author mismatch); counts recomputed from faculty_field_links.json.",
   "fields_with_no_valid_mapping": [
     "FLD-EM-05",
     "FLD-PI-06",

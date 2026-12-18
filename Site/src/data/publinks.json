@@ -740,7 +740,7 @@
     "verified_attribution": false,
     "exclude_from_active_statistics": true,
     "legacy_faculty_id": "SUT-019",
-    "attribution_note": "STAGE 5.3 / PC-0009: Crossref author list for DOI 10.1007/s11242-025-02193-1 contains neither 'Hassan' nor 'Mahani'. Attribution to SUT-019 is UNVERIFIED; excluded from active statistics. Original attribution retained only as legacy provenance; no replacement faculty guessed."
+    "attribution_note": "Crossref author list for DOI 10.1007/s11242-025-02193-1 contains neither 'Hassan' nor 'Mahani'. Attribution to SUT-019 is UNVERIFIED; excluded from active statistics. Original attribution retained only as legacy provenance; no replacement faculty guessed."
   },
   {
     "publication_id": "PUB-0114",
@@ -853,14 +853,24 @@
   {
     "publication_id": "PUB-0132",
     "faculty_id": "SUT-030",
-    "association_type": "Primary",
-    "title": "A Process Systems Engineering Approach to Decision‐Making in the Chemical Industry"
+    "association_type": "UNVERIFIED_ATTRIBUTION",
+    "title": "A Process Systems Engineering Approach to Decision‐Making in the Chemical Industry",
+    "verified_attribution": false,
+    "exclude_from_active_statistics": true,
+    "legacy_faculty_id": "SUT-030",
+    "audit_note": "Crossref author list for 10.1002/cite.202400118 contains no match to Ehsan Vafa (SUT-030); attribution excluded from active statistics.",
+    "attribution_note": "Attribution to SUT-030 UNVERIFIED (publisher/Crossref author list excludes linked faculty); excluded from active statistics. Original attribution retained only as legacy provenance."
   },
   {
     "publication_id": "PUB-0133",
     "faculty_id": "SUT-030",
-    "association_type": "Primary",
-    "title": "Simple Method for Incorporating Prior Parameter Information during Model-Based D-Optimal Design of Experiments…"
+    "association_type": "UNVERIFIED_ATTRIBUTION",
+    "title": "Simple Method for Incorporating Prior Parameter Information during Model-Based D-Optimal Design of Experiments…",
+    "verified_attribution": false,
+    "exclude_from_active_statistics": true,
+    "legacy_faculty_id": "SUT-030",
+    "audit_note": "Crossref author list for 10.1021/acs.iecr.3c04058 contains no match to Ehsan Vafa (SUT-030); attribution excluded from active statistics.",
+    "attribution_note": "Attribution to SUT-030 UNVERIFIED (publisher/Crossref author list excludes linked faculty); excluded from active statistics. Original attribution retained only as legacy provenance."
   },
   {
     "publication_id": "PUB-0134",

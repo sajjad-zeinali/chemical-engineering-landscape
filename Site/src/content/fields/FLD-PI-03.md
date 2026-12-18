@@ -61,7 +61,7 @@ defines $M$ as the remaining convertible organic mass, $k$ the rate constant [s�
 | SUB-PI-03-01 | Asphaltenes | Genesis, occluded biomarkers, island/archipelago models [CLM-PI00037][CLM-PI00039][CLM-PI00051] |
 | SUB-PI-03-02 | Oil shale | Retorting/pyrolysis variables and resource context [CLM-PI00048][CLM-PI00049] |
 | SUB-PI-03-03 | Biomarkers | Molecular fossils, inheritance, depositional reconstruction [CLM-PI00040][CLM-PI00042] |
-| SUB-PI-03-04 | TGA-FTIR | EGA-FTIR methods review and thermoanalytical studies [CLM-PI00146][CLM-PI00147]; earlier gap record CLM-PI00052 retained for provenance |
+| SUB-PI-03-04 | TGA-FTIR | EGA-FTIR methods review and thermoanalytical studies [CLM-PI00146][CLM-PI00147] |
 | SUB-PI-03-05 | Molecular characterization | Comparative analytical techniques and structural models [CLM-PI00039][CLM-PI00051] |
 
 **Research topics.** `TOP-PI-10` Asphaltene molecular architecture and characterization [CLM-PI00039][CLM-PI00051]; `TOP-PI-11` Biomarkers, occluded hydrocarbons and oil–source correlation [CLM-PI00038][CLM-PI00042]; `TOP-PI-12` Thermal maturity, kerogen typing and shale geochemistry [CLM-PI00043][CLM-PI00045]; `TOP-PI-13` Oil-shale conversion and retorting chemistry [CLM-PI00048].
@@ -80,7 +80,7 @@ defines $M$ as the remaining convertible organic mass, $k$ the rate constant [s�
 | Vitrinite reflectance microscopy + Rock-Eval (positional; `MTH-020`-adjacent) | Thermal maturity, TOC, $T_{max}$ | $R_o$ can disagree with biomarker maturity proxies [CLM-PI00044][CLM-PI00045] |
 | Stable-isotope ratio MS (positional) | C2–C3 isotope rollover as maturity diagnostic | Mixing and migration can overprint the signal [CLM-PI00046] |
 | Retorting/pyrolysis reactors (`MTH-030`) | Shale-oil yield versus temperature and heating rate | Yield is system-specific; spent-shale burden not solved by yield alone [CLM-PI00048] |
-| TGA-FTIR (`MTH-024`) | Evolved-gas identity with mass loss for heavy petroleum fractions (§E) [CLM-PI00146][CLM-PI00147] | Protocol and results are study-specific; earlier gap record [CLM-PI00052] retained for provenance |
+| TGA-FTIR (`MTH-024`) | Evolved-gas identity with mass loss for heavy petroleum fractions (§E) [CLM-PI00146][CLM-PI00147] | Protocol and results are study-specific |
 
 ## E. Technologies and engineering systems
 
@@ -148,8 +148,8 @@ flowchart LR
 | `FLD-SE-03` Liquid–Liquid Extraction | `uses_method` | Solvent-based fractionation concepts, not this field's primary object |
 | `MTH-023`, `MTH-024`, `MTH-027`, `MTH-030` | `uses_method` | See Section D; `MTH-024` field-specific evidence in §E [CLM-PI00146][CLM-PI00147] |
 | `TEC-001` | `employs_technology` | Contacting analogue only where a source specifies it (none here) |
-| `SUB-PI-03-01` … `SUB-PI-03-05` | `subset_of` | All five assigned subfields treated; TGA-FTIR formerly evidence-limited, now evidenced [CLM-PI00146][CLM-PI00147] |
+| `SUB-PI-03-01` … `SUB-PI-03-05` | `subset_of` | Each listed subfield is a subset_of this field. All five assigned subfields treated; TGA-FTIR formerly evidence-limited, now evidenced [CLM-PI00146][CLM-PI00147] |
 
 **Claim IDs used:** CLM-PI00037, CLM-PI00038, CLM-PI00039, CLM-PI00040, CLM-PI00041, CLM-PI00042, CLM-PI00043, CLM-PI00044, CLM-PI00045, CLM-PI00046, CLM-PI00047, CLM-PI00048, CLM-PI00049, CLM-PI00050, CLM-PI00051, CLM-PI00052 (16 field claims); plus cross-field and subfield-targeted CLM-PI00085, CLM-PI00146, CLM-PI00147, CLM-PI00148, CLM-PI00149 where indicated. All resolve in `Data/registry/claims_PI.jsonl`; newer claims cite SRC-PI0085 – SRC-PI0090.
 
-**Explicit uncertainty statement:** This document is `COMPLETE` at the Phase 1 depth standard: all five subfields carry claim-level evidence and all ten quality gates are met from the retrieved sources. The asphaltene structural models and the maturity-proxy conflict are recorded as *open research questions* and preserved contradictions, not as missing evidence; no consensus is asserted. The Arrhenius expression in Section B.5 is a standard modelling form, not a value extracted from a cited source; resource figures are source-reported and are not reserve classifications. No claim of universal applicability is made where sources disagree.
+**Explicit uncertainty statement:** This document is `COMPLETE` at the earlier depth standard: all five subfields carry claim-level evidence and all ten quality gates are met from the retrieved sources. The asphaltene structural models and the maturity-proxy conflict are recorded as *open research questions* and preserved contradictions, not as missing evidence; no consensus is asserted. The Arrhenius expression in Section B.5 is a standard modelling form, not a value extracted from a cited source; resource figures are source-reported and are not reserve classifications. No claim of universal applicability is made where sources disagree.

@@ -79,7 +79,7 @@ Representative questions: `QST-BI-38` using existing data to avoid unnecessary t
 
 **Established vs emerging.** Established: scaffold-based tissue engineering [CLM-BI00113][CLM-BI00114], biodegradable polymer scaffolds [CLM-BI00115], endpoint-based biocompatibility evaluation [CLM-BI00119], biosensors in clinical and environmental analysis [CLM-BI00128]. Emerging: organs-on-chips [CLM-BI00122], 3D bioprinting [CLM-BI00124], risk-based non-testing approaches [CLM-BI00120].
 
-**Open question vs known limitation.** Known limitation: bioprinting faces unresolved challenges in viability, resolution and vascularisation of thick constructs [CLM-BI00125], and the new pore-size/viability numbers are setting-specific [CLM-BI00187][CLM-BI00188][CLM-BI00192]. Open questions: which organ functions make a chip predictive [QST-BI-44], and which pore/printing settings preserve viability while retaining mechanical integrity [QST-BI-59] — unresolved, not proven impossible. The blanket gap record [CLM-BI00130] is superseded for the cited settings but retained for a universal threshold claim.
+**Open question vs known limitation.** Known limitation: bioprinting faces unresolved challenges in viability, resolution and vascularisation of thick constructs [CLM-BI00125], and the new pore-size/viability numbers are setting-specific [CLM-BI00187][CLM-BI00188][CLM-BI00192]. Open questions: which organ functions make a chip predictive [QST-BI-44], and which pore/printing settings preserve viability while retaining mechanical integrity [QST-BI-59] — unresolved, not proven impossible. No universal pore-size or viability threshold is asserted.
 
 ## D. Research methods
 
@@ -120,7 +120,7 @@ The causal chain is: cell source and scaffold set construct formation [CLM-BI001
 
 Separation by maturity (evidence-limited):
 
-- **Established commercial:** biosensors in clinical analysis, environmental monitoring and process measurement [CLM-BI00128]; biocompatibility evaluation of finished medical devices under FDA/ISO 10993-1 guidance [CLM-BI00117][CLM-BI00118][CLM-BI00121]. Device market figures: NO_CITABLE_DATA_FOUND.
+- **Established commercial:** biosensors in clinical analysis, environmental monitoring and process measurement [CLM-BI00128]; biocompatibility evaluation of finished medical devices under FDA/ISO 10993-1 guidance [CLM-BI00117][CLM-BI00118][CLM-BI00121]. Device market figures are not documented in the consulted sources.
 - **Pilot/demonstration:** scaffold-based tissue-engineered constructs, including biodegradable-polymer scaffolds [CLM-BI00113][CLM-BI00115][CLM-BI00126]; no specific product with a verified commercial status was found.
 - **Laboratory:** organs-on-chips [CLM-BI00122], 3D bioprinting studies [CLM-BI00124], biosensor development [CLM-BI00127].
 

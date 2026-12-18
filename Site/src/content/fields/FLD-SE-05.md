@@ -140,7 +140,7 @@ The causal link in RO is that pretreatment controls fouling, fouling controls re
 |---|---|---|
 | `FLD-TF-02` | related_to | diffusion and boundary-layer transport underpin flux [CLM-SE00041] |
 | `FLD-TF-03` | related_to | osmotic pressure and sorption thermodynamics [CLM-SE00037] |
-| `FLD-EN-07` | serves_application | water and wastewater treatment application tag |
+| `FLD-EN-07` | related_to | water and wastewater treatment application tag |
 | `FLD-SE-07` | related_to | cross-flow filtration and cake control overlap [CLM-SE00063] |
 | `FLD-SE-02` | related_to | alternative gas-treating route outside this field's scope |
 | `FLD-MA-04` | related_to | membrane material and surface engineering [CLM-SE00044] |

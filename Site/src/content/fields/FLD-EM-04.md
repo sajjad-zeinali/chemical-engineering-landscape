@@ -146,7 +146,7 @@ Plausible future directions, **explicitly interpretation**: multimodal sensor fu
 | `FLD-EM-03` | `related_to` | Sensing integration and chip-based sampling |
 | `FLD-MA-06` | `related_to` | Conductive, triboelectric and hydrogel materials |
 | `FLD-MA-08` | `employs_technology` | Printed electronics is a cross-listed subfield there |
-| `FLD-BI-06` | `serves_application` | Biosensors and medical devices are application contexts |
+| `FLD-BI-06` | `related_to` | Biosensors and medical devices are application contexts |
 | `FLD-EN-01` | `related_to` | Self-powered systems and energy conversion |
 | `FLD-PS-07` | `related_to` | Soft sensing is a different (data-driven) activity |
 

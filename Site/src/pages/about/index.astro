@@ -4,6 +4,7 @@ import Limitations from '../../components/Limitations.astro';
 import VerificationLegend from '../../components/VerificationLegend.astro';
 import meta from '../../data/meta.json';
 import audit from '../../data/audit_semantics.json';
+import doiStatus from '../../data/doi_status.json';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 ---
 <BaseLayout title="About & Limitations" crumbs={[{label:'About'}]} description="Scope, evidence authority policy and limitations of the Chemical Engineering Research Landscape.">
@@ -22,7 +23,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       <tr><th scope="row">Sources / claims</th><td>{meta.counts.sources} sources · {meta.counts.claims} claims · {meta.counts.claim_source_links} claim–source links</td></tr>
       <tr><th scope="row">Faculty / links</th><td>{meta.counts.faculty} faculty · {meta.counts.faculty_field_links} field links ({meta.counts.tier_counts.PRIMARY} PRIMARY / {meta.counts.tier_counts.SECONDARY} SECONDARY / {meta.counts.tier_counts.OCCASIONAL} OCCASIONAL) · {meta.counts.publications} publications · {meta.counts.publication_links} publication links</td></tr>
       <tr><th scope="row">Topics / questions / relations</th><td>{meta.counts.topics} · {meta.counts.questions} · {meta.counts.relations}</td></tr>
-      <tr><th scope="row">DOI status</th><td>{meta.counts.sources} sources carry structured DOI status; 136 DOI_NOT_AVAILABLE and 5 DOI_NOT_VERIFIED are preserved by the release.</td></tr>
+      <tr><th scope="row">DOI status</th><td>{meta.counts.sources} sources carry structured DOI status; {(doiStatus as any).source_doi_status_counts.DOI_NOT_AVAILABLE} are recorded as DOI_NOT_AVAILABLE (no DOI is recorded for the source, though the source record itself is retained in full) and {(doiStatus as any).source_doi_status_counts.DOI_NOT_VERIFIED} as DOI_NOT_VERIFIED.</td></tr>
     </tbody></table>
     <p class="small muted">Each content file is checked against its SHA-256 manifest before the site is generated. The website only reads the release; it never changes the release or the baseline.</p>
   </div>
@@ -62,7 +63,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   <p class="small">Machine-readable records behind this site are downloadable from the <a href={base + 'datasets/'}>Datasets &amp; exports</a> page (CSV, JSON, BibTeX) under the licences stated there.</p>
 
   <h2>Language</h2>
-  <p>The interface is currently in English. Persian researcher names and any Persian annotations are retained exactly as recorded in the sources and are not mechanically translated; scientific terminology likewise follows the release vocabulary. A future bilingual (English/Persian) interface would need locale-specific routing and terminology review rather than word-for-word translation, and is documented as future work in the Iteration 14 report rather than shipped half-translated.</p>
+  <p>The interface is currently in English. Persian researcher names and any Persian annotations are retained exactly as recorded in the sources and are not mechanically translated; scientific terminology likewise follows the release vocabulary. A future bilingual (English/Persian) interface would need locale-specific routing and terminology review rather than word-for-word translation, and is documented as future work rather than shipped half-translated.</p>
 
   <h2>Navigation and accessibility</h2>
   <p>The site is static HTML with client-side search and filters. It uses a dark theme, semantic landmarks, a skip link, keyboard-operable controls and responsive layouts. A list-based alternative is provided for all relationships; no graph is required to understand the content.</p>

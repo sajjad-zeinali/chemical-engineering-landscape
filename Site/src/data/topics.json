@@ -819,7 +819,7 @@
   {
     "id": "TOP-EM-18",
     "field_id": "FLD-EM-06",
-    "name": "Digital twins and online model updating",
+    "name": "Digital twins and online model updating (synchronisation and uncertainty)",
     "description": "Study of how a dynamic virtual counterpart stays synchronized with a physical plant through data assimilation, model updating and uncertainty tracking. Covers SUB-EM-06-03.",
     "question_ids": [
       "QST-EM-35",
@@ -2407,7 +2407,7 @@
     "kind": "topic",
     "id": "TOP-PS-05",
     "field_id": "FLD-PS-02",
-    "name": "Digital twins and online model updating",
+    "name": "Digital twins and online model updating (plant-simulation coupling)",
     "description": "Bidirectional coupling of a physical plant with an adaptive simulation environment for monitoring, prediction and optimization across the asset life cycle.",
     "question_ids": [
       "QST-PS-06",

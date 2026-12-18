@@ -110,7 +110,7 @@ Representative open questions: `QST-BI-01` prediction of kLa across vessel geome
 | `MTH-035` | dynamic reoxygenation / sulfite kLa determination | measurement of kLa | Sulfite method can overestimate kLa relative to real broth |
 | `MTH-036` | scale-down simulation of large-scale gradients | physiological response to heterogeneity | No validated universal protocol |
 
-The sulfite-versus-dynamic distinction and the non-universality of kLa correlations are reflected in the reviewed literature [CLM-BI00003]. MTH-035 and MTH-036 are now canonical vocabulary IDs. A recent methods review states that theoretical kLa equations are satisfactory mainly for common impeller geometries and vessels up to about 3000 L, while unusual rotors or real fermentation broths require dynamic gassing-out or oxygen-balance measurement [CLM-BI00154]. Numerical kLa ranges are given in B.1 with their model dependence [CLM-BI00150][CLM-BI00151]; the former blanket NO_CITABLE_DATA_FOUND record [CLM-BI00022] applied only to the earlier batch and is superseded for the quantities listed there.
+The sulfite-versus-dynamic distinction and the non-universality of kLa correlations are reflected in the reviewed literature [CLM-BI00003]. MTH-035 and MTH-036 are now canonical vocabulary IDs. A recent methods review states that theoretical kLa equations are satisfactory mainly for common impeller geometries and vessels up to about 3000 L, while unusual rotors or real fermentation broths require dynamic gassing-out or oxygen-balance measurement [CLM-BI00154]. Numerical kLa ranges are given in B.1 with their model dependence [CLM-BI00150][CLM-BI00151]; no blanket absence of data remains for the quantities listed there.
 
 ## E. Technologies and engineering systems
 
@@ -184,7 +184,7 @@ All entries have verified bibliographic metadata in `Data/registry/sources_BI.js
 | `FLD-SE-08` | related_to | Mixing and agitation power input |
 | `FLD-PS-03` | related_to | Dissolved-oxygen and feed control |
 | `FLD-BI-02` | related_to | Kinetics and strain performance feed the reactor model |
-| `FLD-BI-03` | implemented_as | Harvest stream is the feed to downstream processing |
+| `FLD-BI-03` | related_to | Harvest stream is the feed to downstream processing |
 | `FLD-EN-07` | related_to | Membrane bioreactor cross-link; treatment is the primary object there |
 | `APP-006` | serves_application | Pharmaceutical manufacturing upstream |
 | `TOP-BI-34` | related_to | New topic: industrial hydrodynamics and oxygen-transfer characterisation |

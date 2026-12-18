@@ -115,8 +115,8 @@ Future directions, labelled as reasoned extrapolation: tandem/Z-scheme absorbers
 |---|---|---|
 | `FLD-RE-02` Heterogeneous Catalysis | related_to | surface steps are shared; activation mode differs [CLM-RE00028] |
 | `FLD-EN-01` Electrochemical Energy Conversion | related_to | electrolyser device and MEA engineering [CLM-RE00024] |
-| `FLD-EN-05` Carbon Capture, Utilization and Storage | serves_application | CO2 conversion to fuels/chemicals [CLM-RE00020] |
-| `FLD-EN-02` Hydrogen Technologies | serves_application | solar hydrogen [CLM-RE00019] |
+| `FLD-EN-05` Carbon Capture, Utilization and Storage | related_to | CO2 conversion to fuels/chemicals [CLM-RE00020] |
+| `FLD-EN-02` Hydrogen Technologies | related_to | solar hydrogen [CLM-RE00019] |
 | `FLD-MA-04` Porous and Framework Materials | related_to | MOF-supported plasma catalysts cited in review [CLM-RE00027] |
 | `TEC-010`, `TEC-007` | employs_technology | photocatalytic reactor, electrolyser [CLM-RE00019] [CLM-RE00024] |
 | `MTH-019`, `MTH-023`, `MTH-022` | uses_method | operando and isotopic characterization [CLM-RE00022] |

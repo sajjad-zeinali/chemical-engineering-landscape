@@ -157,7 +157,7 @@ Over roughly 2011–2026 the field moved from manual toward automatic history ma
 | `FLD-PI-02` Enhanced Oil Recovery | `related_to` | Displacement physics modified by injected chemicals [CLM-PI00005] |
 | `FLD-PI-04` Drilling, Completion and Well Integrity | `related_to` | Near-wellbore skin links well operations to inflow [CLM-PI00016] |
 | `FLD-PI-07` Hydrates, Unconventional Resources and Underground Storage | `related_to` | Non-Darcy nanopore transport and storage forecasts [CLM-PI00005] |
-| `FLD-EN-05` Carbon Capture, Utilization and Storage | `serves_application` | Geological storage forecasting uses reservoir models [CLM-PI00015] |
+| `FLD-EN-05` Carbon Capture, Utilization and Storage | `related_to` | Geological storage forecasting uses reservoir models [CLM-PI00015] |
 | `FLD-EM-01/02` AI-driven and Molecular/Multiscale Simulation | `uses_method` | Surrogates, ML, pore-scale modelling do not reclassify the field [CLM-PI00014][CLM-PI00006] |
 | `MTH-001`, `MTH-004`, `MTH-005`, `MTH-010`, `MTH-017` | `uses_method` | See Section D |
 | `TEC-014` | `employs_technology` | Digital-twin/simulation workflow platforms |

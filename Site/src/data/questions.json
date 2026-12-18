@@ -1354,9 +1354,10 @@
   {
     "id": "QST-EN-39",
     "topic_id": "TOP-EN-20",
-    "statement": "Can material-based hydrogen storage meet the >=7.5 wt.% system-level target while releasing hydrogen at 60-120 degrees C and moderate pressure?",
+    "statement": "Can material-based hydrogen storage meet the DOE ultimate onboard system target (6.5 wt.% usable, complete system including tank and balance of plant) while delivering hydrogen within the target delivery-temperature envelope (-40/85 degrees C)?",
     "status": "OPEN",
     "source_ids": [
+      "SRC-EN0064",
       "SRC-EN0049"
     ]
   },

@@ -79,7 +79,7 @@ Representative questions: `QST-BI-29` which manufacturing variables control size
 
 **Established vs emerging.** Established: liposome classification and preparation [CLM-BI00092][CLM-BI00093], micelle solubilisation [CLM-BI00095], implantable controlled release [CLM-BI00096], lifecycle process validation [CLM-BI00103], FDA-recognised analytical standard ASTM E3409-24 [CLM-BI00107]. Emerging: lipid nanoparticles for genetic drugs [CLM-BI00106][CLM-BI00105].
 
-**Open question vs known limitation.** Known limitation: sterilising-filter clogging and scale sensitivity are documented constraints [CLM-BI00100][CLM-BI00111]. Open question: translating liposome design rules to genetic-drug lipid nanoparticles [QST-BI-37], and identifying which design variables set circulation half-life for a given formulation [QST-BI-58] — unresolved, not proven impossible. Specific half-lives are verified [CLM-BI00182][CLM-BI00183][CLM-BI00186], but no universal value exists [CLM-BI00185]; the blanket NO_CITABLE_DATA_FOUND record [CLM-BI00112] is superseded for the cited formulations.
+**Open question vs known limitation.** Known limitation: sterilising-filter clogging and scale sensitivity are documented constraints [CLM-BI00100][CLM-BI00111]. Open question: translating liposome design rules to genetic-drug lipid nanoparticles [QST-BI-37], and identifying which design variables set circulation half-life for a given formulation [QST-BI-58] — unresolved, not proven impossible. Specific half-lives are verified [CLM-BI00182][CLM-BI00183][CLM-BI00186], but no universal value exists [CLM-BI00185]; the cited formulations are now evidenced; no universal value is asserted.
 
 ## D. Research methods
 
@@ -127,7 +127,7 @@ Vocabulary IDs: `APP-006` pharmaceutical manufacturing is the primary applicatio
 
 **Case study (documented, official source).** FDA reports that manufacturing process changes can alter the aggregation state of amphotericin B in liposomes and affect toxicity [CLM-BI00108]. This is an agency observation, not an industry marketing claim, and it directly demonstrates the process–structure–safety link.
 
-**Barriers documented:** filter clogging and product-specific sterilisation [CLM-BI00100]; batch-size sensitivity of shear, hold times and filtration [CLM-BI00111]; difficulty of in vitro release testing for nanosized products [CLM-BI00109]. Monetary cost and market-share figures: NO_CITABLE_DATA_FOUND.
+**Barriers documented:** filter clogging and product-specific sterilisation [CLM-BI00100]; batch-size sensitivity of shear, hold times and filtration [CLM-BI00111]; difficulty of in vitro release testing for nanosized products [CLM-BI00109]. Monetary cost and market-share figures are not documented in the consulted sources.
 
 ## G. Current research and open problems
 
@@ -171,4 +171,4 @@ All entries have verified metadata in `Data/registry/sources_BI.json` (SRC-BI002
 
 **Claim IDs used:** CLM-BI00091–CLM-BI00112 (all 22) and CLM-BI00179–CLM-BI00186 (all 8 new).
 
-**Uncertainty statement:** Approval dates, the CDER submission proportion and the recognised analytical standard are reported as recorded in FDA sources; no additional market figure is inferred. The Higuchi equation is now traceable to a verified original paper [CLM-BI00179] with assumptions confirmed by a methods review [CLM-BI00180]; the earlier ASSUMPTION-only record [CLM-BI00097] is superseded for that equation form, but no diffusivity or numerical release rate is asserted. Liposome half-lives are verified only for the specific formulations, doses and species cited in the retrieved review [CLM-BI00182][CLM-BI00183][CLM-BI00186]; no universal half-life or generic encapsulation-efficiency value exists, and the blanket gap record [CLM-BI00112] is retained only for that narrower universal claim. The controlled-release editorial remains context only, and clinical efficacy is outside the scope of this Chemical Engineering document.
+**Uncertainty statement:** Approval dates, the CDER submission proportion and the recognised analytical standard are reported as recorded in FDA sources; no additional market figure is inferred. The Higuchi equation is now traceable to a verified original paper [CLM-BI00179] with assumptions confirmed by a methods review [CLM-BI00180]; no diffusivity or numerical release rate is asserted. Liposome half-lives are verified only for the specific formulations, doses and species cited in the retrieved review [CLM-BI00182][CLM-BI00183][CLM-BI00186]; no universal half-life or generic encapsulation-efficiency value exists, and no universal claim is made. The controlled-release editorial remains context only, and clinical efficacy is outside the scope of this Chemical Engineering document.

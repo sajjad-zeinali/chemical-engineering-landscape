@@ -113,7 +113,7 @@ The causal chain is: unit operations and hurdles set the microbial environment [
 
 Separation by maturity (evidence-limited):
 
-- **Established commercial:** thermal processing and dehydration as standard preservation operations [CLM-BI00132][CLM-BI00134]; HACCP-based food-safety control under Codex guidance, recognised internationally [CLM-BI00137][CLM-BI00141]; packaging and labelling within national control systems [CLM-BI00142]. Plant capacities and market values: NO_CITABLE_DATA_FOUND.
+- **Established commercial:** thermal processing and dehydration as standard preservation operations [CLM-BI00132][CLM-BI00134]; HACCP-based food-safety control under Codex guidance, recognised internationally [CLM-BI00137][CLM-BI00141]; packaging and labelling within national control systems [CLM-BI00142]. Plant capacities and market values are not documented in the consulted sources.
 - **Pilot/demonstration:** high hydrostatic pressure processing [CLM-BI00135] and modified-atmosphere packaging [CLM-BI00136] — established as technologies in guidance/reviews but not asserted as universal practice.
 - **Laboratory:** hurdle-combination studies and thermal/pressure kinetic measurements [CLM-BI00145][CLM-BI00134].
 

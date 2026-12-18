@@ -135,7 +135,7 @@ question,QST-BI-60,TOP-BI-40,"How should D, z and F0 be reported for a named low
 ,QST-EN-36,TOP-EN-18,How do background database choices change the ranking of circular versus linear waste scenarios?,PARTLY_ADDRESSED,SRC-EN0033; SRC-EN0042,
 ,QST-EN-37,TOP-EN-19,Which green-chemistry metric best predicts life-cycle impact reduction at process scale?,OPEN,SRC-EN0039; SRC-EN0040; SRC-EN0044,
 ,QST-EN-38,TOP-EN-19,How can product design for disassembly and material circulation be reconciled with current manufacturing and cost constraints?,OPEN,SRC-EN0043; SRC-EN0039,
-,QST-EN-39,TOP-EN-20,Can material-based hydrogen storage meet the >=7.5 wt.% system-level target while releasing hydrogen at 60-120 degrees C and moderate pressure?,OPEN,SRC-EN0049,
+,QST-EN-39,TOP-EN-20,"Can material-based hydrogen storage meet the DOE ultimate onboard system target (6.5 wt.% usable, complete system including tank and balance of plant) while delivering hydrogen within the target delivery-temperature envelope (-40/85 degrees C)?",OPEN,SRC-EN0064; SRC-EN0049,
 ,QST-EN-40,TOP-EN-20,Which underground geological option delivers required cycling and deliverability at acceptable cost in a given region?,PARTLY_ADDRESSED,SRC-EN0050; SRC-EN0051,
 ,QST-EN-41,TOP-EN-21,"How can closed-photobioreactor volumetric and areal productivity be raised without severe shading, dead zones or contamination at scale?",PARTLY_ADDRESSED,SRC-EN0054,
 ,QST-EN-42,TOP-EN-21,Which photobioreactor configuration is most scalable for a given product under CAPEX/OPEX and light-management constraints?,OPEN,SRC-EN0054,

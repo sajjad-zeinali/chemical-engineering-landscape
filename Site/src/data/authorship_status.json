@@ -1,20 +1,21 @@
 {
   "source": "canonical publications.json -> derived/publications.json",
-  "generated": "2026-12-12",
+  "generated": "2026-12-18",
   "authorship_status_counts": {
-    "AUTHORSHIP_VERIFIED": 144,
+    "AUTHORSHIP_VERIFIED": 146,
     "AUTHORSHIP_AMBIGUOUS": 7,
-    "PUBLICATION_IDENTITY_UNVERIFIED": 3,
     "PLACEHOLDER_DOI_CONFIRMED": 20,
     "AUTHORSHIP_PARTIALLY_VERIFIED": 40,
+    "PUBLICATION_IDENTITY_UNVERIFIED": 1,
     "AUTHORSHIP_UNVERIFIABLE": 5
   },
   "doi_status_counts": {
-    "REAL_DOI": 96,
-    "PLACEHOLDER_DOI_CONFIRMED": 123
+    "REAL_DOI": 95,
+    "PLACEHOLDER_DOI_CONFIRMED": 123,
+    "DOI_NOT_AVAILABLE": 1
   },
   "records": 219,
-  "with_authors": 184,
-  "without_authors": 35,
+  "with_authors": 193,
+  "without_authors": 26,
   "note": "Counts are not forced; they were recomputed from the canonical records. Verified means CrossRef name-token overlap, not full-text proof."
 }

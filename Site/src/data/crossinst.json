@@ -1,6 +1,6 @@
 {
   "any_valid_tier": {
-    "basis": "field has >=1 link of tier OCCASIONAL+PRIMARY+SECONDARY",
+    "basis": "Field has >=1 link of tier OCCASIONAL+PRIMARY+SECONDARY",
     "represented_fields": 63,
     "unrepresented_fields": 4,
     "all_three": [
@@ -448,7 +448,7 @@
     }
   },
   "primary_and_secondary_only": {
-    "basis": "field has >=1 link of tier PRIMARY+SECONDARY",
+    "basis": "Field has >=1 link of tier PRIMARY+SECONDARY",
     "represented_fields": 60,
     "unrepresented_fields": 7,
     "all_three": [
@@ -878,5 +878,5 @@
       }
     }
   },
-  "reconciliation_note": "The Phase 2 report's '63 represented' used all tiers; its '7 unrepresented' and 24/25/11 overlap used PRIMARY+SECONDARY only. Both are correct on their own bases but were presented without definitions. Canonical basis for 'represented' is any valid tier: 63 represented / 4 unrepresented. The primary+secondary view is retained as a stricter view: 60 represented / 7 unrepresented, where 3 of those 7 have OCCASIONAL-only mappings."
+  "reconciliation_note": "The source profile report's '63 represented' used all tiers; its '7 unrepresented' and 24/25/11 overlap used PRIMARY+SECONDARY only. Both are correct on their own bases but were presented without definitions. Canonical basis for 'represented' is any valid tier: 63 represented / 4 unrepresented. The primary+secondary view is retained as a stricter view: 60 represented / 7 unrepresented, where 3 of those 7 have OCCASIONAL-only mappings."
 }

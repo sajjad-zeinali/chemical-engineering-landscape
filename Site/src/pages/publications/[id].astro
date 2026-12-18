@@ -31,6 +31,10 @@ const linkRows = links.map((l: any) => {
   };
 });
 const hasRealDoi = item.doi_status_normalized === 'REAL_DOI' && !!item.doi_value;
+// A Crossref DOI-work URL on a record without a verified DOI points at a
+// non-resolving work record; never present it as a verification record.
+const showVerificationRecord = !!item.authorship_source_url
+  && !(item.doi_status_normalized !== 'REAL_DOI' && /api\.crossref\.org\/works\/10\./.test(item.authorship_source_url));
 const authorshipCode = String(item.authorship_status || 'UNVERIFIABLE');
 const fieldNames: Record<string,string> = Object.fromEntries((fields as any[]).map(f => [f.id, f.name]));
 const activeFacultyIds = Array.from(new Set((publinks as any[]).filter(l => l.publication_id === item.id && !l.exclude_from_active_statistics && l.association_type !== 'UNVERIFIED_ATTRIBUTION').map(l => l.faculty_id)));
@@ -70,7 +74,7 @@ const bibtex = bibLines.join('\n');
     <h2>Attribution and uncertainty</h2>
     <p class="status-line"><strong>Authorship status:</strong> <StatusBadge group="authorship" code={authorshipCode} /></p>
     <p class="status-note">This status records how the author list was checked against bibliographic sources; it is not proof of full-text authorship. {authorshipCode === 'AUTHORSHIP_VERIFIED' ? 'Here, verified means that author names matched an external bibliographic record.' : 'Do not treat this author list as fully verified.'}</p>
-    {item.authorship_source_url && <p class="small"><a href={item.authorship_source_url} rel="noopener">Authorship verification record ↗</a></p>}
+    {showVerificationRecord && <p class="small"><a href={item.authorship_source_url} rel="noopener">Authorship verification record ↗</a></p>}
     {item.attribution_status && <p class="status-line"><strong>Researcher attribution:</strong> <StatusBadge group="attribution" code={item.attribution_status} /></p>}
     {item.attribution_note && <p class="small status-note">{item.attribution_note}</p>}
   </div>

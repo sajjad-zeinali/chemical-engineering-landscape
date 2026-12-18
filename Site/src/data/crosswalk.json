@@ -397,5 +397,5 @@
     "PP-SRC-217": "PSRC-1217",
     "PP-SRC-218": "PSRC-1218"
   },
-  "note": "Parent source IDs retained as aliases; PSRC-#### is a separate canonical space from Phase 1 SRC-####."
+  "note": "Parent source IDs retained as aliases; PSRC-#### is a separate canonical space from earlier SRC-####."
 }

@@ -116,7 +116,7 @@ MOF-5 (1999) proved robust permanent porosity with record surface area for its t
 |---|---|---|
 | FLD-SE-04 | related_to | Adsorption processes own the cyclic contactor design |
 | FLD-RE-02 | related_to | Heterogeneous catalytic reactors consume these solids |
-| FLD-EN-05 | serves_application | CO₂ capture/utilization is a downstream use |
+| FLD-EN-05 | related_to | CO₂ capture/utilization is a downstream use |
 | FLD-MA-05 | related_to | 2D materials are distinct from designed 3D porosity |
 | MTH-025, MTH-021, MTH-020, MTH-028 | uses_method | BET, XRD, SEM/TEM, isotherms |
 | TEC-013 | employs_technology | Adsorbent contactor |

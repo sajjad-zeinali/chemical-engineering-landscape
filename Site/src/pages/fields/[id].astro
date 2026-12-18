@@ -18,6 +18,7 @@ import audit from '../../data/audit_semantics.json';
 import fieldCitations from '../../data/field_citations.json';
 import meta from '../../data/meta.json';
 import fieldGuides from '../../data/field_guides.json';
+import eduPkg from '../../data/educational-layer-1.2.json';
 import { slugify } from '../../plugins/heading-ids.mjs';
 
 const modules = import.meta.glob('../../content/fields/*.md', { eager: true }) as any;
@@ -94,6 +95,26 @@ const refHref = (id: string) => id.startsWith('CLM-')
   ? (allClaimIds.has(id) ? base + 'claims/' + id + '/' : base + 'search/?type=claim&q=' + encodeURIComponent(id))
   : id.startsWith('SRC-') ? base + 'sources/' + id + '/'
   : base + 'questions/' + id + '/';
+
+// Iteration 24: educational explanations connected to this field, derived only
+// from (a) methods/technologies registered for this field in the relation
+// register that carry an educational entry, and (b) educational entries whose
+// application notes explicitly name this field ID. No new relation is asserted.
+const eduEntries: any[] = (eduPkg as any).entries || [];
+const eduById = new Map(eduEntries.map((e: any) => [e.id, e]));
+const eduForField = new Map<string, { entry: any; via: string }>();
+for (const row of [...(guide.methods || []), ...(guide.technologies || [])]) {
+  const e = eduById.get(row.id);
+  if (e) eduForField.set(e.id, { entry: e, via: 'registered for this field' });
+}
+for (const e of eduEntries) {
+  if (e.applications_display && new RegExp(`\\b${field.id}\\b`).test(e.applications_display) && !eduForField.has(e.id)) {
+    eduForField.set(e.id, { entry: e, via: 'named in its educational application notes' });
+  }
+}
+const eduForFieldList = [...eduForField.values()].sort((a, b) =>
+  (a.entry.education_status === b.entry.education_status ? a.entry.id.localeCompare(b.entry.id)
+    : a.entry.education_status === 'promoted' ? -1 : 1));
 
 const limitations = [
   status === 'PARTIAL'
@@ -174,6 +195,21 @@ const limitations = [
     </div>
     <p class="small muted">Counts used on this page: {guide.direct_claim_count || 0} direct claims + {guide.subfield_claim_count || 0} subfield claims = {guide.linked_claim_count || claimIds.size} linked claims, citing {guide.linked_source_count || sourceIds.size} distinct sources ({guide.direct_source_count || 0} direct). People: {guide.faculty_count || 0} researcher–field links; {guide.publication_count || 0} publication links derived through those researchers (not a direct field–publication relationship). Method and technology lists above distinguish registered relations from document-named mentions; the Research Question Explorer filters use registered relations only.</p>
   </section>
+
+  {eduForFieldList.length > 0 && (
+    <section class="panel info" aria-labelledby="educational-connections-heading">
+      <h2 id="educational-connections-heading">Educational explanations connected to this field</h2>
+      <p class="small muted">Methods and technologies with an Educational Layer 1.2 explanation that are either registered
+      for this field or explicitly named for this field in their educational application notes. This is a reading aid
+      linking to their explanations — it does not add a new registered relation. <a href={base + 'guides/'}>All guides →</a></p>
+      <ul class="clean">
+        {eduForFieldList.map(({ entry, via }: any) => (
+          <li><a href={base + (entry.kind === 'method' ? 'methods/' : 'technologies/') + entry.id + '/#educational'}>{entry.name}</a>
+          <span class="mono small muted">{entry.id}</span> <span class="small muted">— {via} · {entry.education_status === 'fragment_draft' ? 'fragment draft' : 'promoted entry'}{entry.validation_status === 'VALIDATED_WITH_CAVEAT' ? ' · with caveats' : ''}</span></li>
+        ))}
+      </ul>
+    </section>
+  )}
 
   <section class="field-doc">
     {Content ? <Content /> : <p class="empty">This document could not be displayed.</p>}

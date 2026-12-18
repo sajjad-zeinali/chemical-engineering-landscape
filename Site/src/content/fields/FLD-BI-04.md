@@ -16,7 +16,7 @@ coverage_notes: >-
   method-topic separation, technologies and industrial applications, open problems,
   literature, traceable claims, explicit uncertainty and valid IDs/relations. Verified
   fed-batch titers, yields and productivities for a named engineered strain [CLM-BI00173]
-  [CLM-BI00174] replace the earlier blanket NO_CITABLE_DATA_FOUND record (CLM-BI00089).
+  [CLM-BI00174] address the earlier evidence gap for that strain (CLM-BI00089).
   The FBA primer bibliographic record and publisher page were checked [CLM-BI00176]; its
   full text is subscription-only, so the FBA/FVA equations remain standard formulations
   with stated assumptions. A recent synthetic-biology review and its reported titres were
@@ -128,7 +128,7 @@ The causal chain is: annotation quality determines reconstruction completeness [
 
 Separation by maturity (evidence-limited):
 
-- **Established commercial:** no specific engineered-strain product with a verified commercial deployment number was found; NO_CITABLE_DATA_FOUND [CLM-BI00089] is retained for that commercial claim. Laboratory/fed-batch performance is now verified for a named strain: *Corynebacterium glutamicum* produced 110.4 g/L 1,3-propanediol at 0.42 g/g glucose and 2.30 g/L/h [CLM-BI00173], and 98.2 g/L at 0.38 g/g sugars from glucose plus xylose [CLM-BI00174], built by glycerol-module optimisation, re-consumption and toxicity reduction, and NADPH/anaplerotic engineering [CLM-BI00175]. The general capability of genome-scale models to predict biological behaviour is documented, but specific commercial deployment numbers are not asserted [CLM-BI00083].
+- **Established commercial:** no specific engineered-strain product with a verified commercial deployment number was found; no verified commercial-deployment figure is asserted in the consulted sources [CLM-BI00089]. Laboratory/fed-batch performance is now verified for a named strain: *Corynebacterium glutamicum* produced 110.4 g/L 1,3-propanediol at 0.42 g/g glucose and 2.30 g/L/h [CLM-BI00173], and 98.2 g/L at 0.38 g/g sugars from glucose plus xylose [CLM-BI00174], built by glycerol-module optimisation, re-consumption and toxicity reduction, and NADPH/anaplerotic engineering [CLM-BI00175]. The general capability of genome-scale models to predict biological behaviour is documented, but specific commercial deployment numbers are not asserted [CLM-BI00083].
 - **Pilot/demonstration:** model-guided design where predictions precede experimental implementation [CLM-BI00083]; synthetic toggle switch and repressilator as laboratory demonstrations of circuit behaviour [CLM-BI00074][CLM-BI00075].
 - **Laboratory:** MAGE multiplex editing [CLM-BI00076], modular pathway engineering [CLM-BI00077], scaffold-guided enzyme organisation [CLM-BI00079], transporter and cofactor engineering [CLM-BI00080][CLM-BI00078], dynamic pathway regulation [CLM-BI00081].
 
@@ -144,7 +144,7 @@ Open questions: minimum evidence for gene–reaction assignment without overfitt
 
 Known limitations (not open questions): steady-state FBA cannot represent transient dynamics without extensions [CLM-BI00066]; multiple flux distributions reproduce the same growth phenotype [CLM-BI00067]; conclusions depend on the chosen objective [CLM-BI00086]; no verified commercial-deployment titer/yield for an engineered strain was retrieved — the laboratory/fed-batch values in §F are not commercial deployment figures [CLM-BI00089].
 
-Economic and operational constraints: design-build-test-learn cycles are the practical cost driver [CLM-BI00087]; quantitative cost or cycle-time figures: NO_CITABLE_DATA_FOUND. Safety and ethical constraints: not documented in consulted sources.
+Economic and operational constraints: design-build-test-learn cycles are the practical cost driver [CLM-BI00087]; quantitative cost or cycle-time figures are not documented in the consulted sources. Safety and ethical constraints: not documented in consulted sources.
 
 ## H. Recent developments and future directions
 
@@ -175,7 +175,7 @@ All entries have verified metadata in `Data/registry/sources_BI.json` (SRC-BI001
 | `FLD-BI-02` | related_to | Engineered strains feed fermentation and titre/rate/yield evaluation |
 | `FLD-BI-01` | related_to | Designed strains are cultivated in the bioreactor system |
 | `FLD-RE-04` | related_to | Enzyme/cofactor and scaffold engineering shared boundary |
-| `FLD-BI-05` | serves_application | Engineered biological systems supply biopharmaceutical production |
+| `FLD-BI-05` | related_to | Engineered biological systems supply biopharmaceutical production |
 | `FLD-EM-01` | uses_method | Data-driven surrogate and active-learning methods are shared |
 | `APP-006` | serves_application | Pharmaceutical manufacturing via engineered production strains |
 | `TOP-BI-37` | related_to | New topic: achieved production metrics of engineered strains |

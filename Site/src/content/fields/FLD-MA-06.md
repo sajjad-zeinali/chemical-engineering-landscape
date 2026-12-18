@@ -18,7 +18,7 @@ coverage_notes: "All four indicative subfields are evidenced by primary papers a
 
 Functional Materials and Hydrogels studies **soft matter whose useful property is a controllable response**: the field's object is the *small-input → large-property-change* transduction chain, in which a modest change in temperature, pH, light, field or mechanical contact is converted into swelling, stiffening, healing or charge separation [CLM-MA00075]. The material is the object of study; the devices and dosage forms that consume it belong elsewhere (taxonomy Rule 1). Four indicative subfields are recognised: stimuli-responsive polymers, hydrogels, self-healing materials and conductive/triboelectric materials.
 
-**Role within Chemical Engineering.** This field supplies the *responsive element* to drug-delivery systems (FLD-BI-05), the active layer of 4D prints (FLD-MA-08), sensor/energy-harvesting skins (FLD-EM frontiers) and functionalink additives (FLD-MA-08). It owns the structure–response relationship; downstream fields own the specific application. Responsive polymers self-assemble into micelles, vesicles and core–shell nanoparticles that serve as nanocarriers [CLM-MA00031] (in FLD-MA-03), illustrating the shared chemistry with FLD-MA-03.
+**Role within Chemical Engineering.** This field supplies the *responsive element* to drug-delivery systems (FLD-BI-05), the active layer of 4D prints (FLD-MA-08), sensor/energy-harvesting skins (FLD-EM frontiers) and functional-ink additives (FLD-MA-08). It owns the structure–response relationship; downstream fields own the specific application. Responsive polymers self-assemble into micelles, vesicles and core–shell nanoparticles that serve as nanocarriers [CLM-MA00031] (in FLD-MA-03), illustrating the shared chemistry with FLD-MA-03.
 
 **Explicitly out of scope:** dosage-form and pharmacokinetic engineering (FLD-BI-05); the printing process itself (FLD-MA-08); carbon/2D conductive fillers as such (FLD-MA-05); bulk polymerisation chemistry and melt processing (FLD-MA-01/02); method development whose object is the method (FLD-EM).
 
@@ -150,9 +150,9 @@ trigger (T / pH / light / field / strain)
 |---|---|---|
 | FLD-MA-01 | related_to | Responsive polymers rest on polymer-solution thermodynamics |
 | FLD-MA-03 | related_to | Responsive nanocarriers share the same chemistry |
-| FLD-BI-05 | serves_application | Drug delivery is the downstream home of responsive gels |
+| FLD-BI-05 | related_to | Drug delivery is the downstream home of responsive gels |
 | FLD-MA-08 | related_to | 4D printing uses responsive materials as active layers |
-| FLD-EN-01 | serves_application | Triboelectric harvesting supplies self-powered devices |
+| FLD-EN-01 | related_to | Triboelectric harvesting supplies self-powered devices |
 | MTH-026, MTH-020, MTH-023 | uses_method | Rheometry, microscopy and spectroscopy characterize response |
 | TEC-012 | employs_technology | 3D printing links to 4D/printed soft systems |
 

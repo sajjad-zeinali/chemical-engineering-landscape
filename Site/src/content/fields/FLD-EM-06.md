@@ -147,6 +147,6 @@ Plausible future directions, **labelled interpretation**: larger language models
 | `FLD-PS-02` | `related_to` | Digital twins extend process modelling; boundary is online updating |
 | `FLD-PS-03` | `related_to` | State estimation and control are neighbouring activities, not reclassified |
 | `FLD-PS-07` | `related_to` | Data-driven monitoring supplies twin inputs |
-| `FLD-RE-05` | `serves_application` | Small-scale reactors are common physical loop platforms |
+| `FLD-RE-05` | `related_to` | Small-scale reactors are common physical loop platforms |
 
 **Claim IDs used:** CLM-EM00044, CLM-EM00045, CLM-EM00046, CLM-EM00047, CLM-EM00048, CLM-EM00049, CLM-EM00050, CLM-EM00051, CLM-EM00052, CLM-EM00053, CLM-EM00054.

@@ -152,7 +152,7 @@ flowchart LR
 | `PRC-002`, `PRC-003` | `implemented_as` | Assigned hydrocracking and distillation process IDs [CLM-PI00074][CLM-PI00069] |
 | `APP-003` light olefins | `serves_application` | FCC propylene/butylene supply [CLM-PI00084] |
 | `TEC-004`, `TEC-006`, `TEC-014` | `employs_technology` | Absorber/stripper contact, regeneration heat recovery, optimisation [CLM-PI00076][CLM-PI00078] |
-| `SUB-PI-05-01` … `SUB-PI-05-03` | `subset_of` | All three assigned subfields treated |
+| `SUB-PI-05-01` … `SUB-PI-05-03` | `subset_of` | Each listed subfield is a subset_of this field. All three assigned subfields treated |
 
 **Claim IDs used:** CLM-PI00069, CLM-PI00070, CLM-PI00071, CLM-PI00072, CLM-PI00073, CLM-PI00074, CLM-PI00075, CLM-PI00076, CLM-PI00077, CLM-PI00078, CLM-PI00079, CLM-PI00080, CLM-PI00081, CLM-PI00082, CLM-PI00083, CLM-PI00084 (16 field claims; plus cross-field CLM-PI00085 where indicated). All resolve in `Data/registry/claims_PI.jsonl` to sources SRC-PI0035 – SRC-PI0040 and SRC-PI0042.
 

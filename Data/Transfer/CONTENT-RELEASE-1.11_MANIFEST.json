@@ -1,0 +1,955 @@
+{
+  "transfer_package_version": "1.11.0",
+  "transfer_date": "2026-12-18",
+  "source_release": "CONTENT-RELEASE-1.11",
+  "source_manifest_sha256": "7c19042e31e353d1e7edfbb29850c1ed4259ec0977de6727aaf400a65703af9a",
+  "public_manifest_sha256": "948c0e858febcba8983bd1151ffd3ea8567be451e908ba974751d6eb19d138f0",
+  "educational_layer": {
+    "layer_id": "EDUCATIONAL-LAYER-1.2",
+    "source_sha256": "c5c9971915d6474f9889a979f66dbf46bcd123e53b0f979b7f1b451c320a6990",
+    "public_package": "Site/src/data/educational-layer-1.2.json (separate educational transfer manifest in Data/EducationalLayer/)"
+  },
+  "source_to_destination": [
+    {
+      "source": "AUDIT_OVERLAY.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/AUDIT_OVERLAY.json",
+      "source_sha256": "1cbf48c236a00f7e77b54b9f27b9255f38e3bd83458b3baa8bbabf5b1bb9ad1b",
+      "destination_sha256": "1cbf48c236a00f7e77b54b9f27b9255f38e3bd83458b3baa8bbabf5b1bb9ad1b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "COMPATIBILITY.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/COMPATIBILITY.md",
+      "source_sha256": "5878460be776564d32da650e334542eafdafcf25568b4fddcf8c1951960bb672",
+      "destination_sha256": "5878460be776564d32da650e334542eafdafcf25568b4fddcf8c1951960bb672",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+      "source_sha256": "fd0412dc68e88b86e1c69efd5f7064012f570065319499e6de2bfd6609ca24bb",
+      "destination_sha256": "fd0412dc68e88b86e1c69efd5f7064012f570065319499e6de2bfd6609ca24bb",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "CORRECTION_HISTORY.jsonl",
+      "destination": null,
+      "source_sha256": "c9509a99fd9f50b7d011cbbf5513c1074365522e60e59a4f48ff0675bb36fa3a",
+      "destination_sha256": null,
+      "transformation": "excluded: release correction history (internal provenance; not transferred)"
+    },
+    {
+      "source": "PHASE3_DATA_FREEZE_MANIFEST.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/PHASE3_DATA_FREEZE_MANIFEST.json",
+      "source_sha256": "a7ac879cd833c64327836b65786caaf14ac0718df57c404e5c911c8ce3e065ba",
+      "destination_sha256": "a7ac879cd833c64327836b65786caaf14ac0718df57c404e5c911c8ce3e065ba",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "README.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/README.md",
+      "source_sha256": "fa34efee3dc4f3d09a6676f93ce910c271f56e7b81d85dababd3055bcb8082b6",
+      "destination_sha256": "3f3a1afa72ecba0dc940102ad508dc4c6be512031b88d05788cff3bce55a3fbb",
+      "transformation": "sanitised: internal report path replaced with generic transfer-record reference"
+    },
+    {
+      "source": "STATUS_SEMANTICS.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/STATUS_SEMANTICS.md",
+      "source_sha256": "f7e404bfeba8c942d2400e0ca6f04d4ee93c7c73aa7874f23068ab64ab67c15b",
+      "destination_sha256": "f7e404bfeba8c942d2400e0ca6f04d4ee93c7c73aa7874f23068ab64ab67c15b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "VERSION.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/VERSION.json",
+      "source_sha256": "98d14072637b5208c954377a46d312411d543f5f0a530e429e9a5fb4716432a1",
+      "destination_sha256": "98d14072637b5208c954377a46d312411d543f5f0a530e429e9a5fb4716432a1",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "config/vocabularies.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/config/vocabularies.json",
+      "source_sha256": "54f86d251b8a2cb0356ea3ca6209deba32867193631bc860fad92ecc0740d7c4",
+      "destination_sha256": "54f86d251b8a2cb0356ea3ca6209deba32867193631bc860fad92ecc0740d7c4",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "derived/doi_status_summary.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/derived/doi_status_summary.json",
+      "source_sha256": "9125da6816927b8d426c60e6500cd70113be15cc0a063c00b8c2374952655aca",
+      "destination_sha256": "9125da6816927b8d426c60e6500cd70113be15cc0a063c00b8c2374952655aca",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "derived/evidence_links.json",
+      "destination": null,
+      "source_sha256": "4126f24836225154e86cfc9ad5e40b9ef9b89d6800e275929f6073e06a93a134",
+      "destination_sha256": null,
+      "transformation": "excluded: builder-unread derived provenance (not transferred)"
+    },
+    {
+      "source": "derived/evidence_sources_parent.json",
+      "destination": null,
+      "source_sha256": "c4799b3b6ed926e82b5b9554de6c65b3e2e610d2f2806b4aebab58bae5d07205",
+      "destination_sha256": null,
+      "transformation": "excluded: builder-unread derived provenance (not transferred)"
+    },
+    {
+      "source": "derived/faculty_identity.json",
+      "destination": null,
+      "source_sha256": "6acc88c8253e4f8674c4b39929c9d84ef8ed1229efeb02a6660ac8be77b6d059",
+      "destination_sha256": null,
+      "transformation": "excluded: builder-unread derived provenance (not transferred)"
+    },
+    {
+      "source": "derived/profile_metadata.json",
+      "destination": null,
+      "source_sha256": "1f850d194d964aac4f128f85bc2389bdba6849589a558202ab750cd40bb7090d",
+      "destination_sha256": null,
+      "transformation": "excluded: builder-unread derived provenance (not transferred)"
+    },
+    {
+      "source": "derived/profile_source_register.json",
+      "destination": null,
+      "source_sha256": "b9eeb92aa3d5966d402e9d7a4fdc72c9e999c0ef104bb95a040db15c74c8a996",
+      "destination_sha256": null,
+      "transformation": "excluded: builder-unread derived provenance (not transferred)"
+    },
+    {
+      "source": "derived/publication_authorship_summary.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/derived/publication_authorship_summary.json",
+      "source_sha256": "41a8470f2b3c8c5660616751e8f2f21c0717ff1e07bedfc9a868998e7b696c5e",
+      "destination_sha256": "41a8470f2b3c8c5660616751e8f2f21c0717ff1e07bedfc9a868998e7b696c5e",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "derived/publication_links.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/derived/publication_links.json",
+      "source_sha256": "bd43783716de889ae1f99d82e113f09e70f49c9d3bad8d1cc9bea5e5e7c772d7",
+      "destination_sha256": "bd43783716de889ae1f99d82e113f09e70f49c9d3bad8d1cc9bea5e5e7c772d7",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "derived/publications.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/derived/publications.json",
+      "source_sha256": "2ea8174f9fc3d165e0e8a4781ef85929d618c45534330402c344c1dc120ab2de",
+      "destination_sha256": "2ea8174f9fc3d165e0e8a4781ef85929d618c45534330402c344c1dc120ab2de",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "derived/research_profiles.json",
+      "destination": null,
+      "source_sha256": "a880a8ccbc96658cf36e70f211f1a0d5d07466a3893105a945bc89e0f99f742b",
+      "destination_sha256": null,
+      "transformation": "excluded: derived profile source texts incl. superseded SUT-030 narrative (builder-unread; not transferred)"
+    },
+    {
+      "source": "derived/run_manifest.json",
+      "destination": null,
+      "source_sha256": "7ccf56b433f692c68c4b4c3aaea9cb02ca8d0ee0c12012bff15757d84959d675",
+      "destination_sha256": null,
+      "transformation": "excluded: build-run provenance (not transferred)"
+    },
+    {
+      "source": "faculty/cross_institution_comparison.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/faculty/cross_institution_comparison.json",
+      "source_sha256": "5d323783c8eeb390cfc1cb6e7f2f375a118710125df18aa1a7af360d66114d8e",
+      "destination_sha256": "5d323783c8eeb390cfc1cb6e7f2f375a118710125df18aa1a7af360d66114d8e",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "faculty/faculty.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/faculty/faculty.json",
+      "source_sha256": "4bd3d0654f7dbdc7c0eafaa6b2bb1a6c937c72e87c6893fb7f175bcd90b9176f",
+      "destination_sha256": "4bd3d0654f7dbdc7c0eafaa6b2bb1a6c937c72e87c6893fb7f175bcd90b9176f",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "faculty/faculty_field_links.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/faculty/faculty_field_links.json",
+      "source_sha256": "35431a247f83f2e1f656c8e06f12f6ee5a5921af895f17f3875b0646bd5a4518",
+      "destination_sha256": "35431a247f83f2e1f656c8e06f12f6ee5a5921af895f17f3875b0646bd5a4518",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "faculty/field_coverage.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/faculty/field_coverage.json",
+      "source_sha256": "14e892b35ffbb71a72d6825d6eb0df260d2e7e9aeeaa7fdd2e3c709acf7f9e11",
+      "destination_sha256": "14e892b35ffbb71a72d6825d6eb0df260d2e7e9aeeaa7fdd2e3c709acf7f9e11",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "faculty/institution_coverage.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/faculty/institution_coverage.json",
+      "source_sha256": "c18d0e3c6736925df3e1bd9798aec1dfde6a54554bb87f2834e10fc6e7ea8853",
+      "destination_sha256": "c18d0e3c6736925df3e1bd9798aec1dfde6a54554bb87f2834e10fc6e7ea8853",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "faculty/mapping_summary.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/faculty/mapping_summary.json",
+      "source_sha256": "71f8d119e9de2a68dd4e182e53f07fcb6843eac07015bd42afeb5b41b0309724",
+      "destination_sha256": "71f8d119e9de2a68dd4e182e53f07fcb6843eac07015bd42afeb5b41b0309724",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-BI-01.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-BI-01.md",
+      "source_sha256": "25998c39c12cfd352434a22a7f9c033bba30ab5dac8a4ec7023db6a0ec884373",
+      "destination_sha256": "25998c39c12cfd352434a22a7f9c033bba30ab5dac8a4ec7023db6a0ec884373",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-BI-02.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-BI-02.md",
+      "source_sha256": "41a222f61a33d84a926893ab5c49ec4cf42bb364fa9a57aabd6f3fe44eb5e311",
+      "destination_sha256": "41a222f61a33d84a926893ab5c49ec4cf42bb364fa9a57aabd6f3fe44eb5e311",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-BI-03.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-BI-03.md",
+      "source_sha256": "951848a77259415a41e46f8820e42a4434a0b043420a3f57eb79aea50d40f361",
+      "destination_sha256": "951848a77259415a41e46f8820e42a4434a0b043420a3f57eb79aea50d40f361",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-BI-04.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-BI-04.md",
+      "source_sha256": "6df83d1abc6bde921be5766211be4cfcddfb15e4beb077f36efc4f39980758db",
+      "destination_sha256": "6df83d1abc6bde921be5766211be4cfcddfb15e4beb077f36efc4f39980758db",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-BI-05.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-BI-05.md",
+      "source_sha256": "e2cb0e851eacd719a69c2be2a253ef06d8d8b5a47873e95d541d60f28d211958",
+      "destination_sha256": "e2cb0e851eacd719a69c2be2a253ef06d8d8b5a47873e95d541d60f28d211958",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-BI-06.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-BI-06.md",
+      "source_sha256": "cb99377b737d5ee5fe891b8152387ba73339ef63f6b9b2d2c6966fc2737d721d",
+      "destination_sha256": "cb99377b737d5ee5fe891b8152387ba73339ef63f6b9b2d2c6966fc2737d721d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-BI-07.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-BI-07.md",
+      "source_sha256": "c74968e4eb0e7283255b5dfd03fa981bd65daa835064761c387d5ae67fe585d0",
+      "destination_sha256": "c74968e4eb0e7283255b5dfd03fa981bd65daa835064761c387d5ae67fe585d0",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EM-01.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EM-01.md",
+      "source_sha256": "4bf9714cc9fd6f0607b001f7539a0b0b655be40d445d93e726987f3cf0b0cb65",
+      "destination_sha256": "4bf9714cc9fd6f0607b001f7539a0b0b655be40d445d93e726987f3cf0b0cb65",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EM-02.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EM-02.md",
+      "source_sha256": "67f1ee7ba804ba7225c4d82eba2c3fecc9d5f24fdaa7c399ddb05bf8b456abd2",
+      "destination_sha256": "67f1ee7ba804ba7225c4d82eba2c3fecc9d5f24fdaa7c399ddb05bf8b456abd2",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EM-03.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EM-03.md",
+      "source_sha256": "b7a08e63909a8939a8d3dfeb45a07a94efebdb51b3a71442d3e150fbb71a0194",
+      "destination_sha256": "b7a08e63909a8939a8d3dfeb45a07a94efebdb51b3a71442d3e150fbb71a0194",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EM-04.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EM-04.md",
+      "source_sha256": "ab2500cfc094b84907e5fde529ba88e3e735f648d579b4631e34b21fae6b195b",
+      "destination_sha256": "ab2500cfc094b84907e5fde529ba88e3e735f648d579b4631e34b21fae6b195b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EM-05.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EM-05.md",
+      "source_sha256": "91daf79b2204c67508d20e03560053ac827c0582f5532c78bdae0b08af9f9d23",
+      "destination_sha256": "91daf79b2204c67508d20e03560053ac827c0582f5532c78bdae0b08af9f9d23",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EM-06.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EM-06.md",
+      "source_sha256": "25c484a26b0b8cccc9e16c88718ac61ec6cdf244e0a818e741dd8694feadd2ab",
+      "destination_sha256": "25c484a26b0b8cccc9e16c88718ac61ec6cdf244e0a818e741dd8694feadd2ab",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EN-01.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EN-01.md",
+      "source_sha256": "ca729f9947e189f9ee211d84f7760316ad58e3db5c96ac091c1acc6639ab5682",
+      "destination_sha256": "ca729f9947e189f9ee211d84f7760316ad58e3db5c96ac091c1acc6639ab5682",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EN-02.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EN-02.md",
+      "source_sha256": "8b1947ce7169742a8c0aa0927d9b91a7da912f0f6a22c2f38a797ece0ce3b90e",
+      "destination_sha256": "8b1947ce7169742a8c0aa0927d9b91a7da912f0f6a22c2f38a797ece0ce3b90e",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EN-03.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EN-03.md",
+      "source_sha256": "0f474306a63d45878f5eba020517b4bc1467eb507f8d337ea141c30637d5ae1b",
+      "destination_sha256": "0f474306a63d45878f5eba020517b4bc1467eb507f8d337ea141c30637d5ae1b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EN-04.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EN-04.md",
+      "source_sha256": "bd9c465995547afaff29de9686d0d8d3fbf1a2d750988cd95461aec670fbc15b",
+      "destination_sha256": "bd9c465995547afaff29de9686d0d8d3fbf1a2d750988cd95461aec670fbc15b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EN-05.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EN-05.md",
+      "source_sha256": "281c5d661861eb71452a32a65abb9deb6a2f13d06b8d4739f3b71d1e50e7da6d",
+      "destination_sha256": "281c5d661861eb71452a32a65abb9deb6a2f13d06b8d4739f3b71d1e50e7da6d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EN-06.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EN-06.md",
+      "source_sha256": "026164f5ae01e5729a9b56e3abe44bd727bbdd8fdc38fa34f29220de07563769",
+      "destination_sha256": "026164f5ae01e5729a9b56e3abe44bd727bbdd8fdc38fa34f29220de07563769",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EN-07.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EN-07.md",
+      "source_sha256": "55b6c98e9311a9167f76022a8df62e01a4ac1b8fc37748f25d4a004314158d6c",
+      "destination_sha256": "55b6c98e9311a9167f76022a8df62e01a4ac1b8fc37748f25d4a004314158d6c",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EN-08.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EN-08.md",
+      "source_sha256": "f63f50412e6e9ca27ac89ae016a896ac6b241567a75549fcbf22ca128b06b47c",
+      "destination_sha256": "f63f50412e6e9ca27ac89ae016a896ac6b241567a75549fcbf22ca128b06b47c",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-EN-09.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-EN-09.md",
+      "source_sha256": "b259ac089af89e37092b06285f7f181c525705f6e0054d070a098120412bf35e",
+      "destination_sha256": "b259ac089af89e37092b06285f7f181c525705f6e0054d070a098120412bf35e",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-MA-01.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-MA-01.md",
+      "source_sha256": "b04252d11bddbcbab78aff7c9572e23ed922c65fbdc9f374fd2fc1f5502995b4",
+      "destination_sha256": "b04252d11bddbcbab78aff7c9572e23ed922c65fbdc9f374fd2fc1f5502995b4",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-MA-02.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-MA-02.md",
+      "source_sha256": "a780a87110f75ad7477fae4e9eebed36db90b800b8db8694f66c22ae16892903",
+      "destination_sha256": "a780a87110f75ad7477fae4e9eebed36db90b800b8db8694f66c22ae16892903",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-MA-03.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-MA-03.md",
+      "source_sha256": "fc849fdf084b28afd13dc2f84f0c2589e35f3b63c54fee2882c79ae495f5a34b",
+      "destination_sha256": "fc849fdf084b28afd13dc2f84f0c2589e35f3b63c54fee2882c79ae495f5a34b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-MA-04.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-MA-04.md",
+      "source_sha256": "46c1f02f3d19e8942ea438715d3b5beb43a202a800d36e94681aed8a98aa3297",
+      "destination_sha256": "46c1f02f3d19e8942ea438715d3b5beb43a202a800d36e94681aed8a98aa3297",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-MA-05.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-MA-05.md",
+      "source_sha256": "29a1b7db659110bdb9fad07a7246a8692e643fdeb894ac3bca45ca5199ec70ac",
+      "destination_sha256": "29a1b7db659110bdb9fad07a7246a8692e643fdeb894ac3bca45ca5199ec70ac",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-MA-06.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-MA-06.md",
+      "source_sha256": "455435e4addec5b158a1a70c2a55e802bbe38a105bc33634d1ca67a6bbe87f6f",
+      "destination_sha256": "455435e4addec5b158a1a70c2a55e802bbe38a105bc33634d1ca67a6bbe87f6f",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-MA-07.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-MA-07.md",
+      "source_sha256": "ad2815c40b7785ed2c07698425f5ed9f3abbf454140a3d72c7b4ed165928e40f",
+      "destination_sha256": "ad2815c40b7785ed2c07698425f5ed9f3abbf454140a3d72c7b4ed165928e40f",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-MA-08.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-MA-08.md",
+      "source_sha256": "ad712eda704a23bc2d72e786a469df6146de95dd9ba7caaca718d8a7ab1fccef",
+      "destination_sha256": "ad712eda704a23bc2d72e786a469df6146de95dd9ba7caaca718d8a7ab1fccef",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PI-01.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PI-01.md",
+      "source_sha256": "faad3a2340ba9031f19590a67f21cc5650a5ccc9bc9e787955b1adc7f58499d3",
+      "destination_sha256": "faad3a2340ba9031f19590a67f21cc5650a5ccc9bc9e787955b1adc7f58499d3",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PI-02.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PI-02.md",
+      "source_sha256": "2e72b74eda1f3a439428eb8265b5fc2a1b4d0dd5e67e02dfb2768e72187d4291",
+      "destination_sha256": "2e72b74eda1f3a439428eb8265b5fc2a1b4d0dd5e67e02dfb2768e72187d4291",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PI-03.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PI-03.md",
+      "source_sha256": "05f926580a3983b8739610f81cfdd727662600dec2eac2f8b5a11779f1b70718",
+      "destination_sha256": "05f926580a3983b8739610f81cfdd727662600dec2eac2f8b5a11779f1b70718",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PI-04.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PI-04.md",
+      "source_sha256": "44e0129eaeff985b9a3eecc3878d430b59bb4677a48b7638c09e6929b50f8710",
+      "destination_sha256": "44e0129eaeff985b9a3eecc3878d430b59bb4677a48b7638c09e6929b50f8710",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PI-05.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PI-05.md",
+      "source_sha256": "95edb3c478c5053f664df8d4ac16dd078d5fd63981540f845b8a28e34faa711b",
+      "destination_sha256": "95edb3c478c5053f664df8d4ac16dd078d5fd63981540f845b8a28e34faa711b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PI-06.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PI-06.md",
+      "source_sha256": "5d9969e3d4a4fd7b87e0678ed6ed64839016c91f82fd0688c5b10eacd56831ab",
+      "destination_sha256": "5d9969e3d4a4fd7b87e0678ed6ed64839016c91f82fd0688c5b10eacd56831ab",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PI-07.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PI-07.md",
+      "source_sha256": "9449934d125cbe74446db3e407f30e33839fe4ed68e5da7768f33f29ecfb22b3",
+      "destination_sha256": "9449934d125cbe74446db3e407f30e33839fe4ed68e5da7768f33f29ecfb22b3",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PI-08.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PI-08.md",
+      "source_sha256": "421f1ffbcdadd4aec1749bbd13eac01ca34c7451df685279d75c9216f0858e36",
+      "destination_sha256": "421f1ffbcdadd4aec1749bbd13eac01ca34c7451df685279d75c9216f0858e36",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PS-01.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PS-01.md",
+      "source_sha256": "4b4b150f883f1de650fe6c27bee7702e206e03f3440f8c49ce8f23adbbddf598",
+      "destination_sha256": "4b4b150f883f1de650fe6c27bee7702e206e03f3440f8c49ce8f23adbbddf598",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PS-02.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PS-02.md",
+      "source_sha256": "7de3fa2309a36257ccc2a2c9f82299a32dd8be769cb0ea98aee2a0fcd897d9ac",
+      "destination_sha256": "7de3fa2309a36257ccc2a2c9f82299a32dd8be769cb0ea98aee2a0fcd897d9ac",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PS-03.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PS-03.md",
+      "source_sha256": "8f2c071be2a48c581c2183dcc8ba2ad6e960010b8fbfdab29363bfec06ce6d15",
+      "destination_sha256": "8f2c071be2a48c581c2183dcc8ba2ad6e960010b8fbfdab29363bfec06ce6d15",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PS-04.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PS-04.md",
+      "source_sha256": "0a197ea3a3db554a25dd5224645535d8b91c15b3db30247a2e2bf7976df13c37",
+      "destination_sha256": "0a197ea3a3db554a25dd5224645535d8b91c15b3db30247a2e2bf7976df13c37",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PS-05.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PS-05.md",
+      "source_sha256": "f3b31708aaa513b028d799b0b5663492976931150c1153bb6878795c9f98db3d",
+      "destination_sha256": "f3b31708aaa513b028d799b0b5663492976931150c1153bb6878795c9f98db3d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PS-06.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PS-06.md",
+      "source_sha256": "5c83c7133b0a4db6fdf9ae2a572521ebc2971f4e1899589716d0c5536cf4a422",
+      "destination_sha256": "5c83c7133b0a4db6fdf9ae2a572521ebc2971f4e1899589716d0c5536cf4a422",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-PS-07.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-PS-07.md",
+      "source_sha256": "9f77be39b7c66853845775c93eee38a98fb771b5236739faac8b322ec23c5df3",
+      "destination_sha256": "9f77be39b7c66853845775c93eee38a98fb771b5236739faac8b322ec23c5df3",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-RE-01.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-RE-01.md",
+      "source_sha256": "31cf6a552dec18d34fc92855c39365825613d5c7f0d746755673464677b4d361",
+      "destination_sha256": "31cf6a552dec18d34fc92855c39365825613d5c7f0d746755673464677b4d361",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-RE-02.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-RE-02.md",
+      "source_sha256": "3f9db7c26259c83f42438a112bbb031679e30af477a0d7e195e1bdb36e2a8b53",
+      "destination_sha256": "3f9db7c26259c83f42438a112bbb031679e30af477a0d7e195e1bdb36e2a8b53",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-RE-03.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-RE-03.md",
+      "source_sha256": "e9985f96f07708cfb0e695fd4a357dab5ca400ebbece25f4db4fc86ebcab8376",
+      "destination_sha256": "e9985f96f07708cfb0e695fd4a357dab5ca400ebbece25f4db4fc86ebcab8376",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-RE-04.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-RE-04.md",
+      "source_sha256": "2d3c7d51ee86adac6c676442b9cc88f0d3513d5cf8910ad48f1b6681e24ab5df",
+      "destination_sha256": "2d3c7d51ee86adac6c676442b9cc88f0d3513d5cf8910ad48f1b6681e24ab5df",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-RE-05.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-RE-05.md",
+      "source_sha256": "dac07cff1aacb0de5a90165c7f9ddcdc8577ba1fbd213f2bf2b59fc5e19e0b37",
+      "destination_sha256": "dac07cff1aacb0de5a90165c7f9ddcdc8577ba1fbd213f2bf2b59fc5e19e0b37",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-RE-06.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-RE-06.md",
+      "source_sha256": "8f7be48f36156faf70ead50777f6b830f7dec70e0c59a654e674b30fe14d2559",
+      "destination_sha256": "8f7be48f36156faf70ead50777f6b830f7dec70e0c59a654e674b30fe14d2559",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-RE-07.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-RE-07.md",
+      "source_sha256": "7c326d5a5564665ecb94642d5bd1fa99b1e65d1c6e4557fb8b04288c09a7e087",
+      "destination_sha256": "7c326d5a5564665ecb94642d5bd1fa99b1e65d1c6e4557fb8b04288c09a7e087",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-SE-01.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-SE-01.md",
+      "source_sha256": "6d7055805bdde995bf0b4fd560bef3bc97addebfe16f9cf3fc788da9ea3de2f9",
+      "destination_sha256": "6d7055805bdde995bf0b4fd560bef3bc97addebfe16f9cf3fc788da9ea3de2f9",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-SE-02.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-SE-02.md",
+      "source_sha256": "71cfa54c60e364edaaa9ba42872bd47f77d9dc52644ff089b082dac0cbfa5044",
+      "destination_sha256": "71cfa54c60e364edaaa9ba42872bd47f77d9dc52644ff089b082dac0cbfa5044",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-SE-03.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-SE-03.md",
+      "source_sha256": "95a5bc332569e66c62088ba4e6caa082bb3fa3c58c4136ccb4d775f015b553c4",
+      "destination_sha256": "95a5bc332569e66c62088ba4e6caa082bb3fa3c58c4136ccb4d775f015b553c4",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-SE-04.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-SE-04.md",
+      "source_sha256": "390c8a5e471fc1aae16e53daac2e921854c963c2682d74cb84b6425b2728d66d",
+      "destination_sha256": "390c8a5e471fc1aae16e53daac2e921854c963c2682d74cb84b6425b2728d66d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-SE-05.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-SE-05.md",
+      "source_sha256": "f62dc9a534b75007914070fdaeebe9e2755f6ce67447ed393f80ed5f98d0527e",
+      "destination_sha256": "f62dc9a534b75007914070fdaeebe9e2755f6ce67447ed393f80ed5f98d0527e",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-SE-06.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-SE-06.md",
+      "source_sha256": "ac154927c33265d3df8a63ef8f984e6a24336bf1c3f55da76765e699322a0080",
+      "destination_sha256": "ac154927c33265d3df8a63ef8f984e6a24336bf1c3f55da76765e699322a0080",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-SE-07.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-SE-07.md",
+      "source_sha256": "47002cf72d16c2c7fb0b88292b2bceb76a0ebe76274265ad9d5534aaedf21bf8",
+      "destination_sha256": "47002cf72d16c2c7fb0b88292b2bceb76a0ebe76274265ad9d5534aaedf21bf8",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-SE-08.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-SE-08.md",
+      "source_sha256": "08d8fa6e7a845de695461f1626dd2e835ca447e197a373f1a2d3c94e20d07282",
+      "destination_sha256": "08d8fa6e7a845de695461f1626dd2e835ca447e197a373f1a2d3c94e20d07282",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-SE-09.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-SE-09.md",
+      "source_sha256": "09fab94a37837031cb0b3f255973958a15ad9efa7e13a1b91734392be51c591d",
+      "destination_sha256": "09fab94a37837031cb0b3f255973958a15ad9efa7e13a1b91734392be51c591d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-TF-01.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-TF-01.md",
+      "source_sha256": "6019cec7403650bb8a81d5238e3d62888ccc683614b9f53a1e5e571fdbe51f6f",
+      "destination_sha256": "6019cec7403650bb8a81d5238e3d62888ccc683614b9f53a1e5e571fdbe51f6f",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-TF-02.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-TF-02.md",
+      "source_sha256": "cc12d643bde2076de0f488fb57bdc8ff6c44823b97af0a34a587e8fb612c96a5",
+      "destination_sha256": "cc12d643bde2076de0f488fb57bdc8ff6c44823b97af0a34a587e8fb612c96a5",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-TF-03.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-TF-03.md",
+      "source_sha256": "6978a3627a196c3664a0dad7c05413e99e6f83413e82504babbbb02bed00385e",
+      "destination_sha256": "6978a3627a196c3664a0dad7c05413e99e6f83413e82504babbbb02bed00385e",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-TF-04.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-TF-04.md",
+      "source_sha256": "52fbc8072655d329f4a5558a107389927101dcefb9f582aba77de6f067d6781e",
+      "destination_sha256": "52fbc8072655d329f4a5558a107389927101dcefb9f582aba77de6f067d6781e",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-TF-05.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-TF-05.md",
+      "source_sha256": "88cc8228fd19110c3439688bf5774dd44909088e1bb94fd69c823b55fdc8d120",
+      "destination_sha256": "88cc8228fd19110c3439688bf5774dd44909088e1bb94fd69c823b55fdc8d120",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "fields/FLD-TF-06.md",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/fields/FLD-TF-06.md",
+      "source_sha256": "9873e9be2472584377302ea61abd1533b627fecf996b05d8daf5d8f18d89ae33",
+      "destination_sha256": "9873e9be2472584377302ea61abd1533b627fecf996b05d8daf5d8f18d89ae33",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "publications/publication_links.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/publications/publication_links.json",
+      "source_sha256": "6c9fafc6a9906748cce6e6c903cda95cb2c576226ffdcb96dca060f1155fc12e",
+      "destination_sha256": "6c9fafc6a9906748cce6e6c903cda95cb2c576226ffdcb96dca060f1155fc12e",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "publications/publications.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/publications/publications.json",
+      "source_sha256": "579ae2d968ad0d83c99c1d5a6c6c08517a88c3fa78b388611d3aae6ad3a0dfb0",
+      "destination_sha256": "579ae2d968ad0d83c99c1d5a6c6c08517a88c3fa78b388611d3aae6ad3a0dfb0",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/claims.jsonl",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/claims.jsonl",
+      "source_sha256": "95b6de1a79fa8361d6325da64a2c9df497ec6d8a115cc690ada99c0d1fe9fd65",
+      "destination_sha256": "95b6de1a79fa8361d6325da64a2c9df497ec6d8a115cc690ada99c0d1fe9fd65",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/claims_BI.jsonl",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/claims_BI.jsonl",
+      "source_sha256": "dde9ca4aab053030a33442f7905b609779afee04952033a4befaffedc9aad9f4",
+      "destination_sha256": "dde9ca4aab053030a33442f7905b609779afee04952033a4befaffedc9aad9f4",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/claims_EM.jsonl",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/claims_EM.jsonl",
+      "source_sha256": "f9f902d1dc1323ad82e5519d076958b2ade680ffe9cd3e00a087f147ee7e3f8b",
+      "destination_sha256": "f9f902d1dc1323ad82e5519d076958b2ade680ffe9cd3e00a087f147ee7e3f8b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/claims_EN.jsonl",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/claims_EN.jsonl",
+      "source_sha256": "674681c7d0856cbac9e804429d4fcb012d7cde7df7437a7f7349126d490cdf49",
+      "destination_sha256": "674681c7d0856cbac9e804429d4fcb012d7cde7df7437a7f7349126d490cdf49",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/claims_MA.jsonl",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/claims_MA.jsonl",
+      "source_sha256": "a64c487704a714ed1a726b7caae3138df3b7a287dc69a2fe45ae2f0bde6e54c9",
+      "destination_sha256": "a64c487704a714ed1a726b7caae3138df3b7a287dc69a2fe45ae2f0bde6e54c9",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/claims_PI.jsonl",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/claims_PI.jsonl",
+      "source_sha256": "11d43fe85c93be11052bd1b53c03ad452c73a5bcee7488c44ee3c02f7267de31",
+      "destination_sha256": "11d43fe85c93be11052bd1b53c03ad452c73a5bcee7488c44ee3c02f7267de31",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/claims_PS.jsonl",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/claims_PS.jsonl",
+      "source_sha256": "d546c3633444edc0b8d16bc5689af5f210c10860b22d852fc53e44131c2d83fa",
+      "destination_sha256": "d546c3633444edc0b8d16bc5689af5f210c10860b22d852fc53e44131c2d83fa",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/claims_RE.jsonl",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/claims_RE.jsonl",
+      "source_sha256": "bba463468cfbc7ded6c1a434293ea2a5832d105bad22532dde98c1210da9f639",
+      "destination_sha256": "bba463468cfbc7ded6c1a434293ea2a5832d105bad22532dde98c1210da9f639",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/claims_SE.jsonl",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/claims_SE.jsonl",
+      "source_sha256": "c2fc27da6285a9abc6de0d65de0147166faaa5fab15c22c9e8efb40c6ae5d814",
+      "destination_sha256": "c2fc27da6285a9abc6de0d65de0147166faaa5fab15c22c9e8efb40c6ae5d814",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/claims_TF.jsonl",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/claims_TF.jsonl",
+      "source_sha256": "55fa948fb138fef8781973cb8b478e269f51bc8ecb2949130f5df86aa5555d77",
+      "destination_sha256": "55fa948fb138fef8781973cb8b478e269f51bc8ecb2949130f5df86aa5555d77",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/relations.jsonl",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/relations.jsonl",
+      "source_sha256": "24a6ed03e8b39f7f8ec333cccffab3d4ddf980402397b1b2974a981c8e310487",
+      "destination_sha256": "24a6ed03e8b39f7f8ec333cccffab3d4ddf980402397b1b2974a981c8e310487",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/source_crosswalk.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/source_crosswalk.json",
+      "source_sha256": "4144da5c595fb3a3d2a7dc760fd8df3b1a881d7b893ec6ffca05ab11e050a59a",
+      "destination_sha256": "4144da5c595fb3a3d2a7dc760fd8df3b1a881d7b893ec6ffca05ab11e050a59a",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/sources.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/sources.json",
+      "source_sha256": "56cef73f35cea0efb08f25248652a9647102215145409a7a6c65b647f38ce0aa",
+      "destination_sha256": "56cef73f35cea0efb08f25248652a9647102215145409a7a6c65b647f38ce0aa",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/sources_BI.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/sources_BI.json",
+      "source_sha256": "c9fca1ddebe02c2bbef5afc8bf80bb4a471e7a64eea5fb54d4be5a9ea2d62ff2",
+      "destination_sha256": "c9fca1ddebe02c2bbef5afc8bf80bb4a471e7a64eea5fb54d4be5a9ea2d62ff2",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/sources_EM.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/sources_EM.json",
+      "source_sha256": "ae43d11d499ffcd1451a7bb4adafb2274d062558bae518f437d82675480ea307",
+      "destination_sha256": "ae43d11d499ffcd1451a7bb4adafb2274d062558bae518f437d82675480ea307",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/sources_EN.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/sources_EN.json",
+      "source_sha256": "b6cf2977040485b7d3c7f2b3ae83d755c8abd6e8998a0e1d243758a3560aca21",
+      "destination_sha256": "b6cf2977040485b7d3c7f2b3ae83d755c8abd6e8998a0e1d243758a3560aca21",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/sources_MA.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/sources_MA.json",
+      "source_sha256": "57a81726e476460e1b01c4e9e910a3984be172c83c669f85639151a0b0b6d67b",
+      "destination_sha256": "57a81726e476460e1b01c4e9e910a3984be172c83c669f85639151a0b0b6d67b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/sources_PI.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/sources_PI.json",
+      "source_sha256": "93c02f4e4302fe465a110cad4d7750298e5486069850d5db96a75034f427563b",
+      "destination_sha256": "93c02f4e4302fe465a110cad4d7750298e5486069850d5db96a75034f427563b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/sources_PS.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/sources_PS.json",
+      "source_sha256": "30cce3f712ae2def78be71d7f16dba15e33d19298aabe9db30640058ebdf8f1d",
+      "destination_sha256": "30cce3f712ae2def78be71d7f16dba15e33d19298aabe9db30640058ebdf8f1d",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/sources_RE.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/sources_RE.json",
+      "source_sha256": "646f44d9843ff44c1eef46a7466f2c8c1a46b61de8f0fad922b4907767f83ba1",
+      "destination_sha256": "646f44d9843ff44c1eef46a7466f2c8c1a46b61de8f0fad922b4907767f83ba1",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/sources_SE.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/sources_SE.json",
+      "source_sha256": "6b9cb985a27b12e950a2ba1d558b0b9fbfcc84c8e12b72edc9a6d008b1807f63",
+      "destination_sha256": "6b9cb985a27b12e950a2ba1d558b0b9fbfcc84c8e12b72edc9a6d008b1807f63",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "registry/sources_TF.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/registry/sources_TF.json",
+      "source_sha256": "a0a31bab67eb946984f9a48ca35850fabd729cfc03dbe59f34baab44e8fd4633",
+      "destination_sha256": "a0a31bab67eb946984f9a48ca35850fabd729cfc03dbe59f34baab44e8fd4633",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/domains.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/domains.json",
+      "source_sha256": "463eda75bdb3516a8c50282d61fa39c35285792d1252ec920db0b1c193a48d2b",
+      "destination_sha256": "463eda75bdb3516a8c50282d61fa39c35285792d1252ec920db0b1c193a48d2b",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/fields.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/fields.json",
+      "source_sha256": "919a7c3306a654acbf2d910e52ed09ca13a1dac471f18cedfc4e3bbb7669c475",
+      "destination_sha256": "919a7c3306a654acbf2d910e52ed09ca13a1dac471f18cedfc4e3bbb7669c475",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/questions.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/questions.json",
+      "source_sha256": "d5a4d6baa80078ef3ce8223a25a03e44787da2437aa7810bd333bf6b6d9ff672",
+      "destination_sha256": "d5a4d6baa80078ef3ce8223a25a03e44787da2437aa7810bd333bf6b6d9ff672",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/topics.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/topics.json",
+      "source_sha256": "eb2407cc8720e0f791c68c304c48c3e7eaa951faa7ee90a21a674b8e76e2c042",
+      "destination_sha256": "eb2407cc8720e0f791c68c304c48c3e7eaa951faa7ee90a21a674b8e76e2c042",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/topics_BI.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/topics_BI.json",
+      "source_sha256": "9c355bdab483befb77f8eb0bfa3fcf042159bf00552efcaff8e319c8290d5816",
+      "destination_sha256": "9c355bdab483befb77f8eb0bfa3fcf042159bf00552efcaff8e319c8290d5816",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/topics_EM.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/topics_EM.json",
+      "source_sha256": "31b335b0ef447ce25760dbdd9cfd98cd3ce79e3db39632a5ccbba2142278a3be",
+      "destination_sha256": "31b335b0ef447ce25760dbdd9cfd98cd3ce79e3db39632a5ccbba2142278a3be",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/topics_EN.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/topics_EN.json",
+      "source_sha256": "f3a70819a023f6d55fc91de5887358afb83358cef2ffed98dcd85b73a05a1561",
+      "destination_sha256": "f3a70819a023f6d55fc91de5887358afb83358cef2ffed98dcd85b73a05a1561",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/topics_MA.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/topics_MA.json",
+      "source_sha256": "8b141b306affdfff6fa32346b5db65d8b1400ff29a6e3ae30b380f8db5442f77",
+      "destination_sha256": "8b141b306affdfff6fa32346b5db65d8b1400ff29a6e3ae30b380f8db5442f77",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/topics_PI.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/topics_PI.json",
+      "source_sha256": "2986516cedf64947049d0c4c7eddc26a651c7a3275d49d1eb2d99520b7fd9c5a",
+      "destination_sha256": "2986516cedf64947049d0c4c7eddc26a651c7a3275d49d1eb2d99520b7fd9c5a",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/topics_PS.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/topics_PS.json",
+      "source_sha256": "653ab1757ee26b3270ffc0090987b725c04bd354194ab1fbba8e50b28cba5b70",
+      "destination_sha256": "653ab1757ee26b3270ffc0090987b725c04bd354194ab1fbba8e50b28cba5b70",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/topics_RE.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/topics_RE.json",
+      "source_sha256": "56ba56984913b90b97da983320b82ee661b3389a878bc71d0fee432c0d3c808a",
+      "destination_sha256": "56ba56984913b90b97da983320b82ee661b3389a878bc71d0fee432c0d3c808a",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/topics_SE.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/topics_SE.json",
+      "source_sha256": "c526360ff93400b7fc97a6b8d6b465409b1e299382fc72a205c1515c15c6f1d0",
+      "destination_sha256": "c526360ff93400b7fc97a6b8d6b465409b1e299382fc72a205c1515c15c6f1d0",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/topics_TF.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/topics_TF.json",
+      "source_sha256": "c49cfd143213470d4ac2807be3471f0b154cffa131593c6aca6fb53245598da5",
+      "destination_sha256": "c49cfd143213470d4ac2807be3471f0b154cffa131593c6aca6fb53245598da5",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "taxonomy/version.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/taxonomy/version.json",
+      "source_sha256": "a357e982834f470ba45e0f747c252300149b8184edba697b3fc0ed0c5e5d8a25",
+      "destination_sha256": "a357e982834f470ba45e0f747c252300149b8184edba697b3fc0ed0c5e5d8a25",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "trends/trend_register.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/trends/trend_register.json",
+      "source_sha256": "673be15480abb4fccc8f6b11933ba29472f705c18169f636cd7afe1b4209611e",
+      "destination_sha256": "673be15480abb4fccc8f6b11933ba29472f705c18169f636cd7afe1b4209611e",
+      "transformation": "byte-identical copy"
+    },
+    {
+      "source": "trends/trend_signals.json",
+      "destination": "Data/Releases/CONTENT-RELEASE-1.11/trends/trend_signals.json",
+      "source_sha256": "d6c380c4017e8f433b0022a041a27e7566476236dd7eb45c7d4eda22713b34b5",
+      "destination_sha256": "d6c380c4017e8f433b0022a041a27e7566476236dd7eb45c7d4eda22713b34b5",
+      "transformation": "byte-identical copy"
+    }
+  ],
+  "qualifications": {
+    "unverified_attribution": "PUB-0132/PUB-0133 retained as bibliographic records with UNVERIFIED_ATTRIBUTION; builder sanitises their research_topic_source display text; links excluded from active statistics by existing builder/template handling.",
+    "unresolved_identity": "PUB-0097 retained with DOI_NOT_AVAILABLE active fields (internal release state preserved; no live DOI link rendered).",
+    "guide_sanitisations": "Applied by Scripts/transfer_educational_layer_1_2.py (public-safe guide rules); logged in Data/EducationalLayer/TRANSFER_MANIFEST.json sanitisations.",
+    "overlay_semantics": "Badge/depth explanations ride with the data (audit_semantics semantics carried into Site/src/data/audit_semantics.json by the builder)."
+  },
+  "validation": {
+    "transfer_postflight": "PASS (script-verified): 125 files copied under the explicit allowlist; every destination re-hashed against the public manifest; counts verified",
+    "builder_and_site_validation": "run after transfer by the site builder and validators; results recorded in Reports/WEBSITE_VALIDATION_REPORT.md"
+  }
+}

@@ -12,4 +12,14 @@ const fields = defineCollection({
   }).passthrough(),
 });
 
-export const collections = { fields };
+const guides = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/guides' }),
+  schema: z.object({
+    id: z.string(),
+    title: z.string(),
+    type: z.enum(['worked_example', 'comparison', 'pathway']),
+    related_ids: z.string().optional(),
+  }).passthrough(),
+});
+
+export const collections = { fields, guides };

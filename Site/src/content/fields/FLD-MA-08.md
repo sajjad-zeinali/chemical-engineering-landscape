@@ -152,7 +152,7 @@ ink: functional ink -> substrate -> transistor/sensor/display           CLM-MA00
 | FLD-MA-01 | related_to | Polymer feedstocks and their properties determine printability |
 | FLD-MA-02 | uses_method | Melt processing/rheology underpins extrusion and feedstock flow |
 | FLD-MA-06 | related_to | Responsive materials are the active layers in 4D printing |
-| FLD-BI-05 | serves_application | Bioprinted constructs target regenerative medicine/tissue models |
+| FLD-BI-05 | related_to | Bioprinted constructs target regenerative medicine/tissue models |
 | FLD-PS-07 | related_to | In-situ monitoring and fault diagnosis support build qualification |
 | TEC-012 | employs_technology | 3D printer is the central enabling technology |
 | MTH-026, MTH-020 | uses_method | Rheometry and microscopy assess inks/bioinks and defects |

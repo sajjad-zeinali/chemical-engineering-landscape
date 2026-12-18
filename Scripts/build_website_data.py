@@ -1,11 +1,11 @@
-"""Generate Site/src/data and Site/public/search-index.json from CONTENT-RELEASE-1.7.
+"""Generate Site/src/data and Site/public/search-index.json from CONTENT-RELEASE-1.11.
 
 Stage 6 / Build Mode. This is the ONLY website data generator.
 
 Authority policy
 ----------------
 The sole authoritative current-data source is:
-    Data/Releases/CONTENT-RELEASE-1.7/
+    Data/Releases/CONTENT-RELEASE-1.11/
 The uncorrected Phase 3 freeze under Data/ and the field documents under
 Global_Research_Taxonomy/ are NOT read by this script. They remain untouched.
 
@@ -21,8 +21,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "Site")
 OUT = os.path.join(SITE, "src", "data")
 PUB = os.path.join(SITE, "public")
-RELEASE = os.path.join(ROOT, "Data", "Releases", "CONTENT-RELEASE-1.7")
-RELEASE_ID = "CONTENT-RELEASE-1.7"
+RELEASE = os.path.join(ROOT, "Data", "Releases", "CONTENT-RELEASE-1.11")
+RELEASE_ID = "CONTENT-RELEASE-1.11"
 
 
 def sha256(path):
@@ -42,13 +42,13 @@ def verify_release():
         if not os.path.exists(p) or sha256(p) != entry["sha256"]:
             bad.append(entry["path"])
     if bad:
-        raise SystemExit("CONTENT-RELEASE-1.7 checksum mismatch; aborting: " + ", ".join(bad[:10]))
+        raise SystemExit("CONTENT-RELEASE-1.11 checksum mismatch; aborting: " + ", ".join(bad[:10]))
     self_hash_file = os.path.join(RELEASE, "MANIFEST_SELF_SHA256.txt")
     if os.path.exists(self_hash_file):
         declared = open(self_hash_file, encoding="utf-8").read().strip().split()[0]
         actual = sha256(os.path.join(RELEASE, "RELEASE_MANIFEST.json"))
         if declared != actual:
-            raise SystemExit("CONTENT-RELEASE-1.7 manifest self-checksum mismatch; aborting")
+            raise SystemExit("CONTENT-RELEASE-1.11 manifest self-checksum mismatch; aborting")
     return manifest
 
 
@@ -112,6 +112,209 @@ files = {
     "doi_status": load("derived/doi_status_summary.json"),
     "authorship_status": load("derived/publication_authorship_summary.json"),
 }
+# Iteration 37 transfer qualification (AUD34-05): publications whose faculty
+# attribution is UNVERIFIED_ATTRIBUTION carry a sanitised public research-topic
+# note in the derived website view, so displayed/downloaded data never implies
+# confirmed involvement. The release record itself is unchanged.
+for _p in files["pubs"]:
+    if _p.get("attribution_status") == "UNVERIFIED_ATTRIBUTION":
+        _p["research_topic_source"] = ("Attribution unverified: the publisher author list does not include "
+            "the recorded faculty member; retained for bibliographic completeness and not counted as a "
+            "publication of that faculty member. See the attribution status on the publication page.")
+
+# --- Public provenance hygiene (Iteration 39, AUD38-01/AUD38-02) ---
+# The release copy above is byte-identical to the authoritative internal
+# release and is never modified. Note text shown on the public site and in
+# downloads is derived here: internal workflow tags (iteration numbers,
+# correction-registry IDs such as CORR-####, audit-finding IDs, project
+# phase labels, internal stage labels) are removed or replaced with concise
+# user-facing wording, while the scientific substance -- what was checked,
+# what was corrected, dates, statuses and limitations -- is preserved. No
+# status, count, ID used for linking, or DOI field is altered by this block,
+# except that a Crossref DOI-work URL attached to a publication without a
+# verified DOI (a dead verification link) is cleared in this derived view.
+def _public_phase(text):
+    out = text
+    out = out.replace("listed in Phase 2 Research Activity dimension",
+                      "listed in the source faculty profile's research-activity record")
+    out = out.replace("from Phase 1 faculty table", "from the source faculty table")
+    out = out.replace("title not stated in the Phase 2 profile",
+                      "title not stated in the source faculty profile")
+    out = out.replace("Reconciled in Phase 3:", "Reconciled:")
+    out = out.replace("publication-title match Iteration", "publication-title match: Iteration")
+    # Case-insensitive with the digit anchor kept: ordinary scientific uses
+    # of "phase" without a following project number are untouched (census:
+    # no phase+digit in claim statements or beginner summaries).
+    out = re.sub(r"Phase 1\.1", "earlier", out, flags=re.IGNORECASE)
+    out = re.sub(r"Phase 2", "source profile", out, flags=re.IGNORECASE)
+    out = re.sub(r"Phase 1", "earlier", out, flags=re.IGNORECASE)
+    out = re.sub(r"Phase 3", "final synthesis", out, flags=re.IGNORECASE)
+    return out
+
+
+def _public_text(text, collapse=True):
+    if not isinstance(text, str) or not text:
+        return text
+    out = _public_phase(text)
+    # Iteration 41 (AUD40-01): review-stage prefixes such as
+    # "STAGE 5.3 / PC-0011: ..." and standalone review IDs ("PC-0009: ...")
+    # are internal workflow tags. All patterns in this function require a
+    # digit/ID anchor, so ordinary scientific uses of stage/phase/iteration
+    # (e.g. "liquid phase", "first stage") are never touched; a census of
+    # claim statements and beginner summaries found zero digit-anchored
+    # scientific uses. Sentence-initial removals capitalise the exposed word.
+    out = re.sub(r"(^|\.\s+)STAGE\s*[\d.]+\s*/\s*PC-\d{3,4}\s*:\s*([a-z])",
+                 lambda m: m.group(1) + m.group(2).upper(), out, flags=re.IGNORECASE)
+    out = re.sub(r"\bSTAGE\s*[\d.]+\s*/\s*PC-\d{3,4}\s*:\s*", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"(^|\.\s+)PC-\d{3,4}\s*:\s*([a-z])",
+                 lambda m: m.group(1) + m.group(2).upper(), out, flags=re.IGNORECASE)
+    out = re.sub(r"\bPC-\d{3,4}\s*:\s*", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"\s*\bPC-\d{3,4}\b", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"cross-reference table Iteration \d+ \([^)]*\):\s*",
+                 "cross-reference table: ", out, flags=re.IGNORECASE)
+    out = re.sub(r"BIBLIO-ADJUDICATED \(CORR-\d+\):\s*", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"Iteration \d+ \((CONTENT-RELEASE-[^)]+)\)", r"\1", out, flags=re.IGNORECASE)
+    # Date-anchored inspection stamps ("ITERATION 16 (2026-12-17): ...") keep
+    # their date; only the workflow token is removed.
+    out = re.sub(r"\bIteration\s+\d+\s*\((\d{4}-\d{2}-\d{2})\)\s*:\s*",
+                 r"(\1): ", out, flags=re.IGNORECASE)
+    # Sentence-initial removals capitalise the exposed word; mid-sentence
+    # removals (below) leave following case untouched, so abbreviations in
+    # locator fragments (pp., Fig., e.g.) are never altered.
+    out = re.sub(r"^Iteration \d+\s*\([^)]*\)\s*:\s*([a-z])",
+                 lambda m: m.group(1).upper(), out, flags=re.IGNORECASE)
+    out = re.sub(r"(\.\s+)Iteration \d+\s*\([^)]*\)\s*:\s*([a-z])",
+                 lambda m: m.group(1) + m.group(2).upper(), out, flags=re.IGNORECASE)
+    out = re.sub(r"^Iteration \d+\s*:\s*([a-z])",
+                 lambda m: m.group(1).upper(), out, flags=re.IGNORECASE)
+    out = re.sub(r"(\.\s+)Iteration \d+\s*:\s*([a-z])",
+                 lambda m: m.group(1) + m.group(2).upper(), out, flags=re.IGNORECASE)
+    out = re.sub(r"Iteration \d+\s*\([^)]*\)\s*:\s*", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"Iteration \d+\s*:\s*", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"\s*\(Iteration \d+[^)]*\)", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"\s*\(CORR-\d+(?:,\s*Iteration \d+)?\)", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"\s*\(AUD\d+-\d+\)", "", out, flags=re.IGNORECASE)
+    # Bare digit-anchored forms ("in Iteration 33", "Stage 1") also occur
+    # in the note corpus and are workflow tags there. A census of the
+    # scientific corpora this function touches (claim statements, beginner
+    # summaries, field documents) found zero digit-anchored scientific uses
+    # of stage/phase/iteration, while every digit-anchored occurrence in
+    # the note fields was a workflow tag; the digit anchor is therefore the
+    # contextual discriminator, and undigitised scientific wording
+    # ("liquid phase", "first stage", "two-stage") is never affected.
+    out = re.sub(r"\bIteration \d+\b", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"\bCORR-\d+\b", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"\bAUD\d+-\d+\b", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"Stage[-\s]\d+(?:\.\d+)?", "", out, flags=re.IGNORECASE)
+    out = re.sub(r"\s+in\s*\)", ")", out)
+    out = re.sub(r"\(\s*\)", "", out)
+    if collapse:
+        out = re.sub(r"[ \t]+", " ", out)
+    out = re.sub(r"\s+in\s*([.;,:])", r"\1", out)
+    out = re.sub(r"\s+in\s*$", "", out.strip())
+    out = re.sub(r" ([.,;:])", r"\1", out)
+    out = out.strip()
+    out = re.sub(r"^[:;,\s]+", "", out)
+    # Capitalise a string-initial lowercase word of sentence length only:
+    # short leading tokens are abbreviations/fragments (npj, pp.) and keep
+    # their recorded casing.
+    _first_word = re.match(r"[A-Za-z]+", out)
+    if out and out[0].islower() and _first_word and len(_first_word.group(0)) >= 4:
+        out = out[0].upper() + out[1:]
+    return out
+
+
+def _sanitise_fields(records, field_names):
+    for _rec in records or []:
+        if not isinstance(_rec, dict):
+            continue
+        for _f in field_names:
+            _v = _rec.get(_f)
+            if isinstance(_v, str):
+                _rec[_f] = _public_text(_v)
+            elif isinstance(_v, list):
+                _rec[_f] = [_public_text(x) if isinstance(x, str) else x for x in _v]
+
+
+def _sanitise_strings(obj):
+    if isinstance(obj, str):
+        return _public_text(obj)
+    if isinstance(obj, dict):
+        return {k: _sanitise_strings(v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [_sanitise_strings(v) for v in obj]
+    return obj
+
+
+def _sanitise_keys(obj, key_names):
+    if isinstance(obj, dict):
+        return {k: (_public_text(v) if k in key_names and isinstance(v, str)
+                    else [_public_text(x) if isinstance(x, str) else x for x in v]
+                    if k in key_names and isinstance(v, list)
+                    else _sanitise_keys(v, key_names))
+                for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [_sanitise_keys(v, key_names) for v in obj]
+    return obj
+
+
+_sanitise_fields(files["pubs"], ["attribution_note", "authorship_note",
+                                 "notes_source", "research_topic_source"])
+_sanitise_fields(files["publinks"], ["attribution_note", "audit_note"])
+_sanitise_fields(files["claims"], ["notes"])
+_sanitise_fields(files["sources"], ["notes", "locator"])
+_sanitise_fields(files["relations"], ["notes"])
+_sanitise_fields(files["trends"], ["stage53_correction_note", "assessment",
+                                   "evidence_note"])
+_sanitise_fields(files["links"], ["rationale", "unresolved",
+                                  "primary_evidence_review", "audit_note"])
+files["faculty"] = _sanitise_keys(files["faculty"],
+                                  {"rationale", "unresolved", "identity_status",
+                                   "evidence_limitations_source", "status",
+                                   "primary_evidence_review", "audit_note"})
+for _f in files["faculty"]:
+    _f["parent_profile_reference"] = ""
+# Iteration 41 (AUD40-02): derive publication coverage from the verified
+# (active) publication links -- the same basis publication_count already
+# uses -- so a faculty member whose candidate publications are all
+# unverified is not classified as publication-backed. This is a general
+# derivation rule, not a per-record exception; it changes no count that
+# was already consistent (verified against the release records).
+_verified_pubs = collections.defaultdict(set)
+_unverified_link_faculty = set()
+for _l in files["publinks"]:
+    if (_l.get("exclude_from_active_statistics")
+            or _l.get("association_type") == "UNVERIFIED_ATTRIBUTION"
+            or _l.get("verified_attribution") is False):
+        _unverified_link_faculty.add(_l.get("faculty_id"))
+    else:
+        _verified_pubs[_l.get("faculty_id")].add(_l.get("publication_id"))
+for _f in files["faculty"]:
+    _count = len(_verified_pubs.get(_f.get("id"), ()))
+    _f["publication_count"] = _count
+    _f["coverage_status"] = ("PUBLICATION_BACKED" if _count
+                             else "NO_PUBLICATION_RECORD")
+    if _count == 0 and _f.get("id") in _unverified_link_faculty:
+        # identity_status is identity-verification provenance and is not
+        # rendered; drop only a trailing paper-match clause when every
+        # candidate link was adjudicated unverified, so the derived record
+        # cannot contradict that adjudication. The identity verification
+        # itself (institution/e-mail check) is preserved.
+        _ident = str(_f.get("identity_status") or "")
+        _parts = _ident.rsplit(";", 1)
+        if len(_parts) == 2 and "match source profile" in _parts[1]:
+            _f["identity_status"] = _parts[0].strip()
+for _k in ("crossinst", "crosswalk", "issues"):
+    files[_k] = _sanitise_strings(files[_k])
+# AUD38-02: a Crossref DOI-work URL on a record without a verified DOI is a
+# dead verification link (the recorded DOI does not resolve). Clear it in
+# the derived view only; title-search query URLs are unaffected.
+for _p in files["pubs"]:
+    if (_p.get("doi_status_normalized") != "REAL_DOI"
+            and re.match(r"https://api\.crossref\.org/works/10\.",
+                         _p.get("authorship_source_url") or "")):
+        _p["authorship_source_url"] = ""
+
 # Release 1.2's institution_coverage.json intentionally carries only the four
 # reconciled counts per university; the website's coverage bars additionally need
 # a per-institution field-link map. Derive it deterministically from the canonical
@@ -125,7 +328,7 @@ for u in institution_view:
             counts[link["field_id"]] += 1
     institution_view[u]["fields"] = dict(sorted(counts.items()))
     institution_view[u]["fields_basis"] = (
-        "Derived website view: count of canonical CONTENT-RELEASE-1.7 faculty_field_links "
+        "Derived website view: count of canonical CONTENT-RELEASE-1.11 faculty_field_links "
         "records of any tier whose faculty belongs to this institution."
     )
 files["institution"] = institution_view
@@ -136,6 +339,8 @@ files["institution"] = institution_view
 summary_view = json.loads(json.dumps(files["summary"]))
 summary_view["fields_with_no_valid_mapping"] = summary_view.get(
     "fields_without_any_mapping", [])
+if isinstance(summary_view.get("note"), str):
+    summary_view["note"] = _public_text(summary_view["note"])
 files["summary"] = summary_view
 
 for k, v in files.items():
@@ -163,7 +368,7 @@ semantics["claim_audit_status"] = {
     k: (v.get("audit_status") if isinstance(v, dict) else v)
     for k, v in (semantics.get("claim_audit_status") or {}).items()
 }
-semantics["note"] = ("Copied from CONTENT-RELEASE-1.7/AUDIT_OVERLAY.json. claim_audit_status is "
+semantics["note"] = ("Copied from CONTENT-RELEASE-1.11/AUDIT_OVERLAY.json. claim_audit_status is "
                      "normalised to the canonical audit_status code; the full records remain in "
                      "claim_audit_status_raw. No status is upgraded, merged or hidden.")
 # Iteration 15: verification-depth counts, recomputed (not asserted). These let
@@ -183,11 +388,19 @@ semantics["source_verification_summary"] = {
     "full_text_mentioned": sum(1 for v in _src_vs if "FULL" in v),
     "abstract_mentioned": sum(1 for v in _src_vs if "ABSTRACT" in v),
     "note": ("Counted literally from each source's recorded verification_status string in "
-             "CONTENT-RELEASE-1.7. Most source checks are metadata-level (publisher page, "
+             "CONTENT-RELEASE-1.11. Most source checks are metadata-level (publisher page, "
              "Crossref, index); only a small minority record full-text or abstract checks."),
 }
 semantics["trend_classification_counts"] = dict(collections.Counter(
     (semantics.get("trend_classification") or {}).values()))
+# Public provenance hygiene (Iteration 39): status-meaning explanations and
+# audit findings are displayed on claim/evidence pages; apply the same
+# note sanitisation as the record fields above. Status codes and counts
+# (computed from the raw values just above) are unchanged.
+semantics["status_semantics"] = {
+    _k: _public_text(_v) for _k, _v in (semantics.get("status_semantics") or {}).items()
+}
+semantics["claim_audit_status_raw"] = _sanitise_strings(semantics.get("claim_audit_status_raw"))
 dump("Site/src/data/audit_semantics.json", semantics)
 
 # Freeze provenance comes from the release copy (byte-identical to the Phase 3 freeze).
@@ -202,7 +415,7 @@ meta = {
     "taxonomy_version": load("taxonomy/version.json").get("version", "1.0"),
     "vocabulary_version": freeze["vocabulary"]["version"],
     "generated": datetime.date.today().isoformat(),
-    "data_source": "Data/Releases/CONTENT-RELEASE-1.7/",
+    "data_source": "Data/Releases/CONTENT-RELEASE-1.11/",
     "counts": {
         "domains": len(files["domains"]),
         "fields": len(files["fields"]),
@@ -224,7 +437,7 @@ meta = {
         "methods": len(files["vocab"].get("methods", [])),
         "technologies": len(files["vocab"].get("technologies", [])),
     },
-    "note": ("All counts are recomputed from CONTENT-RELEASE-1.7 canonical records; they are "
+    "note": ("All counts are recomputed from CONTENT-RELEASE-1.11 canonical records; they are "
              "descriptive, not measures of scientific importance."),
 }
 dump("Site/src/data/meta.json", meta)
@@ -360,7 +573,7 @@ for d in files["domains"]:
 
 for f in files["fields"]:
     fid = f["id"]
-    body = clean(open(os.path.join(fields_md_dir, fid + ".md"), encoding="utf-8").read()) if os.path.exists(os.path.join(fields_md_dir, fid + ".md")) else ""
+    body = clean(_public_phase(open(os.path.join(fields_md_dir, fid + ".md"), encoding="utf-8").read())) if os.path.exists(os.path.join(fields_md_dir, fid + ".md")) else ""
     sub_names = [s.get("name", "") for s in f.get("indicative_subfields", [])]
     faculty_ids = capids([l["faculty_id"] for l in links_by_field[fid]])
     pub_ids = capids([pid for fac in faculty_ids for pid in pubs_by_faculty[fac]], 6)
@@ -439,21 +652,73 @@ for p in files["pubs"]:
                   "doi": p.get("doi_status_normalized", ""),
                   "rels": rels(faculty=facs, fields=fids)})
 
+# Iteration 37: Educational Layer 1.2 public package (display fields only).
+# When present, its explanation text enriches the existing method/technology
+# search records (no new record types for entries, no definition invented);
+# guide bodies become searchable 'guide' records. Absent package = old index.
+_edu_path = os.path.join(OUT, "educational-layer-1.2.json")
+try:
+    edu_pkg = json.load(open(_edu_path, encoding="utf-8"))
+except Exception:
+    edu_pkg = None
+edu_by_id = {e["id"]: e for e in (edu_pkg or {}).get("entries", [])}
+
+
+def _edu_search_text(entry):
+    if not entry:
+        return ""
+    parts = [entry.get("intuitive_summary", ""), entry.get("educational_explanation", ""),
+             entry.get("operating_principle", ""), entry.get("engineering_purpose", "")]
+    return clean(" ".join(p for p in parts if p), 1200)
+
+
 for m in files["vocab"].get("methods", []):
     fid_list = capids(fields_by_related[m["id"]])
+    edu = edu_by_id.get(m["id"]) if edu_by_id else None
+    sub = "Research method · " + str(m.get("kind", ""))
+    if edu:
+        sub += " · Educational explanation (Layer 1.2" + (" draft" if edu.get("education_status") == "fragment_draft" else "") + ")"
+    base_text = clean(m.get("definition", "") or m.get("name", ""))
     index.append({"id": m["id"], "type": "method", "title": m.get("name", m["id"]),
-                  "sub": "Research method · " + str(m.get("kind", "")),
-                  "text": clean(m.get("definition", "") or m.get("name", "")),
+                  "sub": sub,
+                  "text": clean(base_text + " " + _edu_search_text(edu), 1400),
                   "href": href_for("method", m["id"]), "domains": domains_of(fid_list),
                   "rels": rels(fields=fid_list)})
 
 for m in files["vocab"].get("technologies", []):
     fid_list = capids(fields_by_related[m["id"]])
+    edu = edu_by_id.get(m["id"]) if edu_by_id else None
+    sub = "Engineering technology"
+    if edu:
+        sub += " · Educational explanation (Layer 1.2)"
+    base_text = clean(m.get("description", "") or m.get("name", ""))
     index.append({"id": m["id"], "type": "technology", "title": m.get("name", m["id"]),
-                  "sub": "Engineering technology",
-                  "text": clean(m.get("description", "") or m.get("name", "")),
+                  "sub": sub,
+                  "text": clean(base_text + " " + _edu_search_text(edu), 1400),
                   "href": href_for("technology", m["id"]), "domains": domains_of(fid_list),
                   "rels": rels(fields=fid_list)})
+
+if edu_pkg:
+    _guide_type_label = {"worked_example": "Worked example (illustrative values)",
+                         "comparison": "Method comparison", "pathway": "Concept pathway"}
+    _guides_dir = os.path.join(SITE, "src", "content", "guides")
+    for g in edu_pkg.get("guides", []):
+        gpath = os.path.join(_guides_dir, g["slug"] + ".md")
+        body = ""
+        if os.path.exists(gpath):
+            raw = open(gpath, encoding="utf-8").read()
+            body = raw[raw.find("\n---", 3) + 4:] if raw.startswith("---") else raw
+        gfids = []
+        for rid in g.get("related_ids", []):
+            if rid.startswith("FLD-"):
+                gfids.append(rid)
+            else:
+                gfids.extend(fields_by_related.get(rid, []))
+        index.append({"id": g["slug"], "type": "guide", "title": g.get("title", g["slug"]),
+                      "sub": _guide_type_label.get(g.get("type"), "Guide"),
+                      "text": clean((g.get("correction_note") or "") + " " + body, 1400),
+                      "href": href_for("guide", g["slug"]), "domains": domains_of(capids(gfids)),
+                      "rels": rels(fields=capids(gfids))})
 
 for t in files["trends"]:
     tid = t["id"]
@@ -518,7 +783,7 @@ for entry in index:
     entry.pop("href", None)
 
 SEARCH_TYPE_ORDER = ["domain", "field", "subfield", "topic", "question", "faculty",
-                     "publication", "trend", "claim", "source", "method", "technology"]
+                     "publication", "trend", "claim", "source", "method", "technology", "guide"]
 shards = {}
 for t in SEARCH_TYPE_ORDER:
     rows = [x for x in index if x["type"] == t]
@@ -564,6 +829,8 @@ dump_compact("Site/public/search-index.json", search_manifest)
 # and counted so the validation report can disclose it.
 discovery_nodes = {}
 for x in index:
+    if x["type"] == "guide":
+        continue  # Iteration 24 guides are searchable pages, not discovery-graph nodes
     discovery_nodes[x["id"]] = {
         "id": x["id"], "type": x["type"], "title": x.get("title", ""),
         "sub": x.get("sub", ""), "href": href_for(x["type"], x["id"]),
@@ -877,6 +1144,9 @@ for f in files["fields"]:
         "linked_source_count": len({sid for c in fclaims for sid in c.get("source_ids") or []}
                                    | {sid for c in sub_claims for sid in c.get("source_ids") or []}),
     }
+    _bs = field_guides[fid].get("beginner_summary") or {}
+    if isinstance(_bs, dict) and _bs.get("text"):
+        _bs["text"] = _public_text(_bs["text"], collapse=False)
 dump("Site/src/data/field_guides.json", field_guides)
 
 # --- Iteration 14: Evidence Explorer shards + public downloads ---
@@ -1010,8 +1280,10 @@ for p in glob.glob(os.path.join(fields_md_dir, "FLD-*.md")):
             fixed += 1
         else:
             out.append(line)
+    # Public provenance hygiene (Iteration 39): derived Markdown copies use
+    # the same phase-vocabulary replacements; the release source is untouched.
     open(os.path.join(content_out, os.path.basename(p)), "w", encoding="utf-8").write(
-        "---\n" + "\n".join(out) + "\n---" + body)
+        "---\n" + "\n".join(out) + "\n---" + _public_phase(body))
 
 # Editorial support: collect the inline markers embedded in the release-derived
 # field documents so the field page can present them in one expandable reference

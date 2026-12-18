@@ -39,6 +39,10 @@ const statusCounts: Record<string, number> = {};
 for (const q of questions as any[]) statusCounts[q.status] = (statusCounts[q.status] || 0) + 1;
 const usedMethods = Array.from(new Set(Object.values(methodsByField).flat())).sort();
 const usedTechs = Array.from(new Set(Object.values(techsByField).flat())).sort();
+// Data-driven count (Iteration 41, AUD40-04): fields with no method in the
+// release relation register. Recomputed from the same register the filters
+// above use, so it cannot drift from the underlying records.
+const fieldsWithNoRegisteredMethods = (fields as any[]).filter((f: any) => !(methodsByField[f.id] || []).length).length;
 const fieldIndex = Object.fromEntries((fields as any[]).map((f) => [f.id, { domain: f.domain_id, name: f.name }]));
 ---
 <BaseLayout title="Research Question Explorer" crumbs={[{label:'Research questions'}]} description="Browse and filter 406 registered chemical engineering research questions by domain, field, method and technology, with their topics, sources and mapped researchers.">
@@ -53,7 +57,7 @@ const fieldIndex = Object.fromEntries((fields as any[]).map((f) => [f.id, { doma
     <ul class="tight small">
       <li><strong>Registered question</strong> means the collection records this wording against a research topic. It is <strong>not</strong> proof that the question is novel, unexplored or a validated research gap.</li>
       <li><strong>Status</strong> describes how far this collection documents an answer: <span class="mono">OPEN</span> ({statusCounts['OPEN'] || 0} questions) or <span class="mono">PARTLY_ADDRESSED</span> ({statusCounts['PARTLY_ADDRESSED'] || 0}). Always check the linked sources before treating a question as an open problem.</li>
-      <li><strong>Methods and technologies</strong> shown on a card belong to the parent <em>field</em> (release relation register), not to the individual question. The filters here use <strong>registered relations only</strong>; 27 fields have no registered method relations although their documents name methods in prose — those document-named methods are listed separately on the field page and are deliberately excluded from this filter.</li>
+      <li><strong>Methods and technologies</strong> shown on a card belong to the parent <em>field</em> (release relation register), not to the individual question. The filters here use <strong>registered relations only</strong>; {fieldsWithNoRegisteredMethods === 0 ? 'every field has at least one registered method relation' : fieldsWithNoRegisteredMethods === 1 ? '1 field has no registered method relations although its document names methods in prose' : `${fieldsWithNoRegisteredMethods} fields have no registered method relations although their documents name methods in prose`} — those document-named methods are listed separately on the field page and are deliberately excluded from this filter. Absence of a registered relation is a collection-coverage fact, not a judgement that a method is irrelevant to the field.</li>
       <li><strong>Researchers</strong> are those mapped to the parent field at any evidence tier. A mapping is not a supervision recommendation; see each researcher page for tier, confidence and attribution.</li>
     </ul>
   </details>

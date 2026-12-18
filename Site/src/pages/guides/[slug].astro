@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Related from '../../components/Related.astro';
+import { getCollection, render } from 'astro:content';
+import eduPkg from '../../data/educational-layer-1.2.json';
+import vocab from '../../data/vocab.json';
+import fields from '../../data/fields.json';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  return guides.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props as any;
+const { Content } = await render(entry);
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const pkg: any = eduPkg as any;
+const fm = entry.data;
+const meta = ((pkg.guides || []) as any[]).find((g: any) => g.id === fm.id) || {};
+const typeLabel: Record<string, string> = { worked_example: 'Worked example', comparison: 'Method comparison', pathway: 'Concept pathway' };
+const vocabName = new Map<string, { name: string; route: string }>();
+for (const m of (vocab as any).methods || []) vocabName.set(m.id, { name: m.name, route: 'methods/' + m.id + '/' });
+for (const t of (vocab as any).technologies || []) vocabName.set(t.id, { name: t.name, route: 'technologies/' + t.id + '/' });
+for (const f of fields as any[]) vocabName.set(f.id, { name: f.name, route: 'fields/' + f.id + '/' });
+const relatedIds: string[] = (meta.related_ids || []).filter((id: string) => vocabName.has(id));
+const related = relatedIds.map((id: string) => {
+  const v = vocabName.get(id)!;
+  const edu = ((pkg.entries || []) as any[]).find((e: any) => e.id === id);
+  return { label: `${v.name} (${id})`, href: v.route + (edu ? '#educational' : ''), note: edu ? (edu.education_status === 'fragment_draft' ? 'fragment draft explanation' : 'educational explanation') : 'vocabulary entry' };
+});
+const citing = ((pkg.entries || []) as any[]).filter((e: any) =>
+  (e.worked_example_refs || []).includes(fm.id) || (e.comparison_refs || []).includes(fm.id) || (e.pathway_refs || []).includes(fm.id));
+const citingRelated = citing.map((e: any) => ({
+  label: `${e.name} (${e.id})`,
+  href: (e.kind === 'method' ? 'methods/' : 'technologies/') + e.id + '/#educational',
+  note: e.education_status === 'fragment_draft' ? 'fragment draft' : 'promoted entry',
+}));
+const crumbType = fm.type === 'worked_example' ? 'Worked examples' : fm.type === 'comparison' ? 'Method comparisons' : 'Concept pathways';
+---
+<BaseLayout title={fm.title} description={`${typeLabel[fm.type]} in the Chemical Engineering Research Landscape guides.`} crumbs={[{label:'Guides',href:'guides/'},{label:crumbType,href:'guides/'},{label:fm.id}]}>
+  <p class="small muted"><span class="mono">{fm.id}</span> · {typeLabel[fm.type]}</p>
+  <h1>{fm.title}</h1>
+
+  {fm.type === 'worked_example' && (
+    <div class="caveat-box" role="note">
+      <strong>Illustrative/synthetic example.</strong> All numerical inputs are teaching assumptions chosen so the
+      calculation can be checked exactly — they are <strong>not experimental measurements</strong> and must not be cited as data.
+      The governing relation is the standard textbook treatment; read the assumptions and limitations with the numbers.
+    </div>
+  )}
+  {fm.type === 'comparison' && (
+    <div class="caveat-box" role="note">
+      <strong>Scoped comparison.</strong> This guide compares approaches only on the stated question and criteria. It is
+      not a universal ranking, and “better” depends on the decision, inputs and limits in the table — read the limitations column with every row.
+    </div>
+  )}
+  {fm.type === 'pathway' && (
+    <div class="caveat-box" role="note">
+      <strong>Reading pathway, not a curriculum.</strong> The order below reflects conceptual dependencies used in these
+      explanations. It is not a registered prerequisite relation, and appearing together here does not by itself prove a dependency.
+    </div>
+  )}
+  {meta.correction_note && (
+    <div class="status-note" role="note" style="margin:12px 0"><strong>Correction / clarification:</strong> {meta.correction_note}</div>
+  )}
+
+  <article class="field-doc guide-body">
+    <Content />
+  </article>
+
+  {(related.length > 0 || citingRelated.length > 0) && (
+    <div class="guide-grid">
+      {related.length > 0 && <Related items={related} title="Methods, technologies and fields in this guide" />}
+      {citingRelated.length > 0 && <Related items={citingRelated} title="Educational entries that use this guide" />}
+    </div>
+  )}
+
+  <p class="small muted">Educational Layer 1.2 public package v{pkg.package_version}. Guide boundaries and corrections
+  are stated with each guide; synthetic values remain labelled as such.</p>
+  <p class="small"><a href={base + 'guides/'}>← All guides</a></p>
+</BaseLayout>
