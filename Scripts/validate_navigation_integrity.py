@@ -24,10 +24,20 @@ errors = []
 href_re = re.compile(r'href="([^"]+)"')
 checked = 0
 broken = []
+# Iteration 84: dist existence set built once (set lookup instead of up
+# to three filesystem stats per href); the 'technologys/' page scan is
+# collected during this same pass instead of re-reading every page.
+dist_files = set()
+for _p in DIST.rglob("*"):
+    if _p.is_file() or _p.is_dir():
+        dist_files.add(_p.relative_to(DIST).as_posix())
+bad_segment = []
 for page in sorted(DIST.rglob("index.html")):
     rel = page.relative_to(DIST).as_posix()
     base_dir = pathlib.PurePosixPath(rel).parent
     text = page.read_text(encoding="utf-8", errors="ignore")
+    if "technologys/" in text:
+        bad_segment.append(str(page.relative_to(DIST)))
     for href in href_re.findall(text):
         if href.startswith(("http://", "https://", "mailto:", "tel:", "javascript:", "#")):
             continue
@@ -50,12 +60,21 @@ for page in sorted(DIST.rglob("index.html")):
                 elif seg not in (".", ""):
                     parts.append(seg)
             rel_target = "/".join(parts)
-        if rel_target in ("", "."):
-            ok = (DIST / "index.html").exists()
+        rt = rel_target.replace("\\", "/")
+        if rt in ("", "."):
+            ok = "index.html" in dist_files
         else:
-            ok = ((DIST / rel_target).exists()
-                  or (DIST / rel_target / "index.html").exists()
-                  or (DIST / (rel_target + ".html")).exists())
+            # Directory hrefs keep their trailing slash ("explore/"):
+            # the set holds slash-free dir paths, so strip it for the
+            # dir/index candidates; the ".html" candidate keeps the
+            # original literal concatenation semantics.
+            key1 = rt.rstrip("/")
+            if key1 in ("", "."):
+                ok = True  # DIST/./ style target: the directory itself exists
+            else:
+                ok = (key1 in dist_files
+                      or (key1 + "/index.html") in dist_files
+                      or (rt + ".html") in dist_files)
         if not ok:
             broken.append((rel, href))
 if broken:
@@ -99,8 +118,7 @@ if shard_dir.is_dir():
         if rtype == "domain":
             for row in rows:
                 search_records += 1
-                dest = DIST / "domains" / str(row["id"]) / "index.html"
-                if not dest.exists():
+                if ("domains/%s/index.html" % row["id"]) not in dist_files:
                     search_broken.append((rtype, row["id"]))
             continue
         if rtype == "application":
@@ -121,8 +139,7 @@ if shard_dir.is_dir():
             continue
         for row in rows:
             search_records += 1
-            dest = DIST / route / str(row["id"]) / "index.html"
-            if not dest.exists():
+            if ("%s%s/index.html" % (route, row["id"])) not in dist_files:
                 search_broken.append((rtype, row["id"]))
 if search_broken:
     errors.append(f"{len(search_broken)} search records do not resolve via the route map")
@@ -131,10 +148,8 @@ if search_broken:
 print(f"search records resolved: {search_records}, broken: {len(search_broken)}")
 
 # --- 3. Known misspelled segment ----------------------------------------------
-bad_segment = []
-for page in sorted(DIST.rglob("index.html")):
-    if "technologys/" in page.read_text(encoding="utf-8", errors="ignore"):
-        bad_segment.append(str(page.relative_to(DIST)))
+# Page hits were collected during the section-1 pass (same sorted order,
+# same str(page.relative_to(DIST)) values); only JS bundles remain here.
 for js in sorted(DIST.rglob("*.js")):
     if "technologys/" in js.read_text(encoding="utf-8", errors="ignore"):
         bad_segment.append(str(js.relative_to(DIST)))

@@ -3,13 +3,10 @@
 // in data attributes (and in downloads / expandable details where a
 // template shows it) but is never displayed fused to the label.
 // Mapping lives in src/lib/publicLabels.ts so every template shares it.
-import { STATUS_LABELS, humanizeCode } from '../lib/publicLabels';
+import { statusInfoFor } from '../lib/publicLabels';
 interface Props { code?: string; group?: string; }
 const { code = '', group = '' } = Astro.props;
-const entry = STATUS_LABELS[code];
-const cls = entry ? entry.cls : '';
-const label = entry ? entry.label : humanizeCode(code);
-const hint = entry ? entry.hint : '';
+const { label, cls, hint } = statusInfoFor(code);
 // Iteration 66: deterministic hint ids. The previous Math.random()
 // suffix made otherwise identical builds differ byte-for-byte, which
 // broke reproducible-build comparison. Ids are now derived from the

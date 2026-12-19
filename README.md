@@ -19,7 +19,7 @@ traced back to a versioned, checksummed data release.
 ## What you can explore
 
 The website is a fully static site (no accounts, no tracking, no server-side
-code) with 2,989 pages generated from the current data release
+code) with 3,006 pages generated from the current data release
 (`CONTENT-RELEASE-1.11`):
 
 - **Fields** — 67 field documents across 9 domains, each covering scope,
@@ -156,9 +156,12 @@ If the website and the release ever disagree, the release is right and the
 website must be regenerated.
 
 > **Deployment note:** this repository describes the current local candidate
-> built from `CONTENT-RELEASE-1.11`. The live GitHub Pages deployment may
-> still serve an earlier release (`CONTENT-RELEASE-1.7`) until the owner
-> publishes this candidate; always check the release named in the site
+> built from `CONTENT-RELEASE-1.11` (3,006 pages). It is **not yet
+> published**: the live GitHub Pages deployment still serves an earlier
+> build of the same release line (it predates the I75 topic updates, the
+> `/processes/` index, and later label/search refinements). Publishing is
+> the owner's act of pushing `main`, which rebuilds and deploys via
+> GitHub Actions; always check the release and content named in the site
 > footer before citing a page.
 
 ## Scope and limitations

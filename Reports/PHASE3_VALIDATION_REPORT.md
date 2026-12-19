@@ -9,9 +9,9 @@
 - Faculty 101, field links 488, publications 219, pub links 234
 - Trend signals 22, contradiction/gap records 30
 
-## Errors (1)
+## Errors (0)
 
-- Freeze checksum mismatch Reports/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json
+- None
 
 ## Warnings (0)
 
@@ -29,6 +29,6 @@
 
 ## Verdict
 
-FAIL — resolve errors before freeze
+PASS — integrated data structurally validated
 
 Structural validation does not prove scientific completeness; see the contradiction register and completion report.

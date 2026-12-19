@@ -15,7 +15,7 @@ mixed-release data can enter the website.
 
 Run: python Scripts/build_website_data.py
 """
-import json, os, re, glob, datetime, hashlib, collections, csv, io
+import json, os, re, glob, datetime, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "Site")
@@ -34,7 +34,7 @@ sha256, load, loadl, dump, dump_compact = _io.sha256, _io.load, _io.loadl, _io.d
 
 # Iteration 62: pure text helpers extracted to builder_text (verbatim segments).
 from builder_text import (
-    _public_phase, _public_batch, _public_body, _public_text, _sanitise_fields, _sanitise_strings, _sanitise_keys, _sanitise_fields_batch, _basis_words, clean, capids, short, _norm_simple, _def_expansions, _vocab_aliases, _edu_search_text, _md_section, _expand_shorthand_ids, _prose_from_markdown, _beginner_summary, _detail_text, _subfield_scope, _csv_cell, write_csv, bib_escape, _gloss_text, _BASIS_WORDS,
+    _public_body, _public_text, _sanitise_fields, _sanitise_strings, _sanitise_keys, _sanitise_fields_batch, _basis_words, clean, capids, short, _vocab_aliases, _edu_search_text, _md_section, _expand_shorthand_ids, _beginner_summary, _detail_text, _subfield_scope, write_csv, bib_escape, _gloss_text,
 )
 
 release_manifest = _io.verify_release(RELEASE_ID)
@@ -91,69 +91,15 @@ _sanitise_fields(files["pubs"], ["attribution_note", "authorship_note",
                                  "notes_source", "research_topic_source"])
 _sanitise_fields(files["publinks"], ["attribution_note", "audit_note"])
 _sanitise_fields(files["claims"], ["notes"])
-# Iteration 71 (AUTH-DEDUP-A): release publications carrying superseded_by
-# are confirmed duplicates retained in the release for provenance; the
-# derived website view (counts, search index, pages, downloads) uses only
-# non-superseded records. Their links are excluded from active statistics
-# via exclude_from_active_statistics in the release link register.
-_SUPERSEDED_PUB_IDS = {p["id"] for p in files["pubs"] if p.get("superseded_by")}
-files["pubs"] = [p for p in files["pubs"] if not p.get("superseded_by")]
-# Derived faculty evidence lists must not cite superseded records (their
-# pages no longer exist); the survivor record remains cited on its own.
-for _l in files["links"]:
-    if isinstance(_l.get("evidence"), list):
-        _l["evidence"] = [e for e in _l["evidence"]
-                          if not (isinstance(e, str) and re.search(r"PUB-\d+", e)
-                                  and re.search(r"PUB-\d+", e).group(0) in _SUPERSEDED_PUB_IDS)]
-for _f in files["faculty"]:
-    for _k in ("primary_fields", "secondary_fields", "occasional_fields", "unverified_claims"):
-        for _a in _f.get(_k) or []:
-            if isinstance(_a.get("evidence"), list):
-                _a["evidence"] = [e for e in _a["evidence"]
-                                  if not (isinstance(e, str) and re.search(r"PUB-\d+", e)
-                                          and re.search(r"PUB-\d+", e).group(0) in _SUPERSEDED_PUB_IDS)]
+# Iteration 71 (AUTH-DEDUP-A) superseded-publication exclusion:
+# extracted to builder_derived (Iteration 81 prototype, behaviour-identical).
+from builder_derived import exclude_superseded_publications
+_SUPERSEDED_PUB_IDS = exclude_superseded_publications(files)
 
-# Iteration 73 (FAC-C1): derived display confidence for faculty-field links.
-# Canonical confidence/evidence_strength/rationale/signals in the release are
-# unchanged and remain in the payloads and downloads. The derived website
-# view caps DISPLAYED High confidence for PRIMARY links whose recorded
-# derivation is publication-title matching with thin signals: displayed High
-# requires >=2 title hits with at least one corroboration flag (core-area or
-# declared-area), or exactly 1 title hit with both flags. Thin title-match
-# primaries display at most Medium; the recorded signals remain rendered
-# alongside, so no evidence is hidden or upgraded. See
-# Reports/ITERATION_73_EVIDENCE_TRANSPARENCY_AND_LABEL_HONESTY/.
-def _display_confidence(_link):
-    _conf = _link.get("confidence")
-    if _link.get("tier") != "PRIMARY" or str(_link.get("rationale") or "").strip().lower() != "publication-title match":
-        return _conf
-    _s = _link.get("signals") or {}
-    _hits = _s.get("publication_title_hits") or 0
-    _core = bool(_s.get("core_area_hit"))
-    _decl = bool(_s.get("declared_area_hit"))
-    if _conf == "High" and not ((_hits >= 2 and (_core or _decl))
-                                or (_hits == 1 and _core and _decl)):
-        return "Medium"
-    return _conf
-
-# Link-table records carry no signals; join them from the embedded faculty
-# arrays (same release records) so both derived views apply the identical rule.
-_signals_by_link = {}
-for _f in files["faculty"]:
-    for _k in ("primary_fields", "secondary_fields", "occasional_fields"):
-        for _a in _f.get(_k) or []:
-            _signals_by_link[(_f.get("id"), _a.get("field_id"))] = _a.get("signals")
-for _l in files["links"]:
-    _src = _l
-    if not _src.get("signals"):
-        _sig = _signals_by_link.get((_src.get("faculty_id"), _src.get("field_id")))
-        if _sig:
-            _src = dict(_src, signals=_sig)
-    _l["display_confidence"] = _display_confidence(_src)
-for _f in files["faculty"]:
-    for _k in ("primary_fields", "secondary_fields", "occasional_fields"):
-        for _a in _f.get(_k) or []:
-            _a["display_confidence"] = _display_confidence(_a)
+# Iteration 73 (FAC-C1) derived display confidence: extracted to
+# builder_derived (Iteration 81 prototype, behaviour-identical).
+from builder_derived import apply_display_confidence
+apply_display_confidence(files)
 
 # Iteration 79 (I78-F02): derived process->field navigation for the
 # /processes/ index. Two recorded bases only: relation-table edges
@@ -648,8 +594,12 @@ for p in files["pubs"]:
 # guide bodies become searchable 'guide' records. Absent package = old index.
 _edu_path = os.path.join(OUT, "educational-layer-1.2.json")
 try:
-    edu_pkg = json.load(open(_edu_path, encoding="utf-8"))
-except Exception:
+    with open(_edu_path, encoding="utf-8") as _fh:
+        edu_pkg = json.load(_fh)
+except FileNotFoundError:
+    # Absent package = old index without educational enrichment
+    # (documented behaviour). A present-but-corrupt file must fail
+    # loudly instead of silently degrading the search index (I84).
     edu_pkg = None
 edu_by_id = {e["id"]: e for e in (edu_pkg or {}).get("entries", [])}
 
@@ -1076,9 +1026,10 @@ for f in files["fields"]:
                                "status": q.get("status", "")})
     method_ids = [x for x in relations_by_from[fid] if x.startswith("MTH-")]
     tech_ids = [x for x in relations_by_from[fid] if x.startswith("TEC-")]
-    vocab = files["vocab"]
-    method_lookup = {m["id"]: m for m in vocab.get("methods", [])}
-    tech_lookup = {m["id"]: m for m in vocab.get("technologies", [])}
+    # Iteration 84: reuse the module-level lookups built above instead
+    # of rebuilding identical dicts on every field iteration.
+    method_lookup = _method_lookup_all
+    tech_lookup = _tech_lookup_all
     method_rows = [{"id": x, "name": method_lookup.get(x, {}).get("name", x),
                     "detail": short(_detail_text(method_lookup.get(x, {}).get("definition", "")), 160)}
                    for x in capids(method_ids, 6)]

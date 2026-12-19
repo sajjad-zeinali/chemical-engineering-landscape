@@ -177,6 +177,42 @@ check("R10 evidence explorer has per-section show-more controls",
 check("R10b evidence explorer has DOI-status filter", 'id="doi"' in ev)
 check("R10c evidence explorer has evidence-status filter", 'id="evidence"' in ev)
 
+# --- Label/badge canonical contract (Iteration 86) ---------------------------
+# All client surfaces resolve status labels/classes/hints through the
+# canonical src/lib/publicLabels.ts (statusInfoFor); *_WITH_QUALIFICATIONS
+# codes are 'qualified' by explicit mapping, never by substring regex
+# (the former Explore /QUALIFIED/ branch could never match them), and
+# unknown codes never fall back to a 'complete' class.
+def _src(rel):
+    p = os.path.join(SITE, "src", rel.replace("/", os.sep))
+    return open(p, encoding="utf-8").read() if os.path.exists(p) else ""
+
+
+_pub = _src("lib/publicLabels.ts")
+check("R11a canonical *_WITH_QUALIFICATIONS codes map to qualified class",
+      bool(re.search(r"VERIFIED_WITH_QUALIFICATIONS:\s*\{[^}]*cls: 'qualified'", _pub))
+      and bool(re.search(r"SUPPORTED_WITH_QUALIFICATIONS:\s*\{[^}]*cls: 'qualified'", _pub))
+      and "statusInfoFor" in _pub)
+_explore_src = _src("pages/explore/index.astro")
+check("R11b explore page has no dead /QUALIFIED/ badge regex",
+      "/QUALIFIED/.test" not in _explore_src)
+_consumers = {name: _src("pages/%s/index.astro" % name)
+              for name in ("search", "explore", "compare", "evidence")}
+check("R11c client pages import canonical labels and keep no local status maps",
+      all("lib/publicLabels" in s for s in _consumers.values())
+      and not any(bad in s for s in _consumers.values()
+                  for bad in ("const STATUS_LABELS", "const STATUS_HINTS", "const STATUS_INFO",
+                              "const CLAIM_LABELS", "const DOC_LABELS", "const Q_LABELS",
+                              "const TREND_LABELS", "function badgeClass")))
+check("R11d unknown-status contract is plain badge (empty class), never complete",
+      "statusInfoFor" in _pub and "cls: ''" in _pub)
+_client_js = "".join(open(p, encoding="utf-8", errors="ignore").read()
+                     for p in glob.glob(os.path.join(DIST, "_astro", "*.js")))
+check("R11e former drifted client label strings absent from shipped bundles",
+      not any(bad in _client_js for bad in
+              ("Documentation COMPLETE", "Documentation PARTIAL", "Authorship unverifiable",
+               "DOI unavailable", "Publication identity unverified")))
+
 print("regression_current (%s): %d checks, %d passed, %d failed" %
       (meta.get("release_id"), len(checks), sum(1 for _, ok, _ in checks if ok),
        sum(1 for _, ok, _ in checks if not ok)))

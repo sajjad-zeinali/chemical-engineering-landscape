@@ -85,6 +85,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   </dialog>
 
   <script>
+    import { statusInfoFor, tierLabel, humanizeCode as humanize } from '../../lib/publicLabels';
     const basePath = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     const api = () => (window as any).CERLShortlist as any;
     const noticesEl = document.getElementById('compare-notices')!;
@@ -145,49 +146,16 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       field: 'Research field', subfield: 'Subfield', method: 'Method',
       technology: 'Technology', topic: 'Research topic', question: 'Research question',
     };
-    const DOC_LABELS: Record<string, { label: string; hint: string }> = {
-      COMPLETE: { label: 'Documentation complete', hint: 'This field is fully documented in this collection. It does not mean the science is complete or more important.' },
-      PARTIAL: { label: 'Documentation partial', hint: 'The scientific core is documented, but some parts are unavailable in this collection. It does not mean the field is less important.' },
-    };
-    const Q_LABELS: Record<string, { label: string; hint: string }> = {
-      OPEN: { label: 'Open', hint: 'This collection documents no answer yet. Check the linked sources before treating the question as an open problem.' },
-      PARTLY_ADDRESSED: { label: 'Partly addressed', hint: 'The collected sources document part of an answer; the question is not fully resolved in this collection.' },
-    };
-    const CLAIM_LABELS: Record<string, { label: string; hint: string }> = {
-      VERIFIED_WITH_QUALIFICATIONS: { label: 'Verified with qualifications', hint: 'Supported, but with stated qualifications; not presented as fully verified.' },
-      PARTIALLY_SUPPORTED: { label: 'Partially supported', hint: 'Evidence is partial or weak; the claim is not fully verified.' },
-      NOT_APPLICABLE: { label: 'Not applicable (gap record)', hint: 'This record documents missing evidence rather than a scientific finding.' },
-      UNVERIFIABLE: { label: 'Unverifiable', hint: 'Evidence could not be verified.' },
-      UNSUPPORTED: { label: 'Unsupported', hint: 'The available sources did not support this finding; it is retained with its status.' },
-      CONTRADICTED: { label: 'Contradicted', hint: 'A documented contradiction applies.' },
-    };
-    const TREND_LABELS: Record<string, { label: string; hint: string }> = {
-      SUPPORTED: { label: 'Supported', hint: 'Qualitative support in the collected sources.' },
-      SUPPORTED_WITH_QUALIFICATIONS: { label: 'Supported with qualifications', hint: 'Qualitative support with stated limitations.' },
-      WEAKLY_SUPPORTED: { label: 'Weakly supported', hint: 'Limited qualitative support; no statistical strength is implied.' },
-      UNSUPPORTED: { label: 'Unsupported', hint: 'The available sources did not support this finding; it is retained with its status.' },
-    };
-    const TIER_LABELS: Record<string, string> = {
-      PRIMARY: 'Primary research connection', SECONDARY: 'Secondary research connection', OCCASIONAL: 'Occasional research connection',
-    };
-
+    // Iteration 86: status labels/classes/hints and tier labels resolve
+    // via the canonical src/lib/publicLabels.ts (statusInfoFor /
+    // tierLabel); the former page-local DOC/Q/CLAIM/TREND/TIER maps and
+    // regex badge classifier are removed.
     function esc(s: any) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c] || c)); }
-    function humanize(code: string) {
+    function badgeFor(code: string | null | undefined) {
       if (!code) return '';
-      const w = code.replace(/_/g, ' ').trim().toLowerCase();
-      return w ? w.charAt(0).toUpperCase() + w.slice(1) : code;
-    }
-    function badgeFor(map: Record<string, { label: string; hint: string }>, code: string | null | undefined) {
-      if (!code) return '';
-      const info = map[code];
-      const label = info?.label ?? humanize(code);
-      const hint = info?.hint ? `<span class="sr-only"> — ${esc(info.hint)}</span>` : '';
-      let cls = '';
-      if (/(VERIFIED_WITH_QUALIFICATIONS|SUPPORTED_WITH_QUALIFICATIONS|PARTLY_ADDRESSED)/.test(code)) cls = 'qualified';
-      else if (/(UNVERIFIED|UNSUPPORTED|UNVERIFIABLE|CONTRADICTED)/.test(code)) cls = 'unverified';
-      else if (/(PARTIAL|WEAKLY)/.test(code)) cls = 'partial';
-      else if (code === 'COMPLETE' || code === 'SUPPORTED' || code === 'OPEN') cls = code === 'OPEN' ? 'partial' : 'complete';
-      return `<span class="badge ${cls}">${esc(label)}${hint}</span>`;
+      const info = statusInfoFor(code);
+      const hint = info.hint ? `<span class="sr-only"> — ${esc(info.hint)}</span>` : '';
+      return `<span class="badge ${info.cls}">${esc(info.label)}${hint}</span>`;
     }
     function href(recHref: string) { return basePath + recHref; }
     function linkItem(it: any, note?: string) {
@@ -419,8 +387,8 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     }
 
     function statusCell(rec: any) {
-      if (rec.type === 'field') return rec.docStatusCode ? badgeFor(DOC_LABELS, rec.docStatusCode) : NOT_REC;
-      if (rec.type === 'question') return rec.questionStatusCode ? `${badgeFor(Q_LABELS, rec.questionStatusCode)} <span class="small muted">— check the linked sources below before treating this as an open problem.</span>` : NOT_REC;
+      if (rec.type === 'field') return rec.docStatusCode ? badgeFor(rec.docStatusCode) : NOT_REC;
+      if (rec.type === 'question') return rec.questionStatusCode ? `${badgeFor(rec.questionStatusCode)} <span class="small muted">— check the linked sources below before treating this as an open problem.</span>` : NOT_REC;
       return NA;
     }
 
@@ -483,7 +451,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       const prefix = q.mode === 'parent'
         ? `<p class="small muted" style="margin:2px 0">Parent-field questions (context only)</p>`
         : q.mode === 'siblings' ? `<p class="small muted" style="margin:2px 0">Other questions in this topic</p>` : '';
-      const items = q.items.map((it: any) => `<li><a href="${esc(href(it.href))}">${esc(it.title)}</a> ${badgeFor(Q_LABELS, it.statusCode)}</li>`).join('');
+      const items = q.items.map((it: any) => `<li><a href="${esc(href(it.href))}">${esc(it.title)}</a> ${badgeFor(it.statusCode)}</li>`).join('');
       rememberSig(ctx, rec, qsig);
       return `${prefix}<ul>${items}</ul>${moreLine(q.total || 0, q.items.length, rec.href)}`;
     }
@@ -521,8 +489,8 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       if (!r) return NA;
       if (r.mode === 'direct') {
         if (!r.total) return '<p style="margin:0">No researcher is mapped to this field in the current evidence — a coverage fact, not a judgement.</p>';
-        const counts = Object.entries(r.byTier || {}).map(([code, n]) => `${esc(TIER_LABELS[code] || humanize(code))} ×${n}`).join(' · ');
-        const items = (r.items || []).map((it: any) => `<li><a href="${esc(href(it.href))}">${esc(it.title)}</a> <span class="small muted">(${esc(TIER_LABELS[it.tierCode] || humanize(it.tierCode || ''))})</span></li>`).join('');
+        const counts = Object.entries(r.byTier || {}).map(([code, n]) => `${esc(tierLabel(code))} ×${n}`).join(' · ');
+        const items = (r.items || []).map((it: any) => `<li><a href="${esc(href(it.href))}">${esc(it.title)}</a> <span class="small muted">(${esc(tierLabel(it.tierCode || ''))})</span></li>`).join('');
         return `<p class="small muted" style="margin:2px 0">${r.total} researcher–field link${r.total === 1 ? '' : 's'}${counts ? ` — ${counts}` : ''}. Tiers state recorded evidence strength, not supervision or endorsement.</p><ul>${items}</ul>${moreLine(r.total, (r.items || []).length, rec.href)}`;
       }
       if (r.mode === 'parent') {
@@ -535,12 +503,12 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     }
 
     function statusCountsText(counts: Record<string, number>) {
-      const parts = Object.entries(counts || {}).map(([code, n]) => `${esc(CLAIM_LABELS[code]?.label ?? humanize(code))} ×${n}`);
+      const parts = Object.entries(counts || {}).map(([code, n]) => `${esc(statusInfoFor(code).label)} ×${n}`);
       return parts.length ? ` Statuses: ${parts.join(' · ')}.` : ' No evidence assessment is recorded for these claims.';
     }
     function claimsSampleHtml(rec: any) {
       if (!rec.claimsSample?.length) return '';
-      const items = rec.claimsSample.map((c: any) => `<li><a href="${esc(href(c.href))}">${esc(c.title)}</a> ${badgeFor(CLAIM_LABELS, c.statusCode)}</li>`).join('');
+      const items = rec.claimsSample.map((c: any) => `<li><a href="${esc(href(c.href))}">${esc(c.title)}</a> ${badgeFor(c.statusCode)}</li>`).join('');
       const label = rec.type === 'question' ? 'Example claims for its topic:' : 'Example linked claims:';
       return `<p class="small muted" style="margin:6px 0 2px">${label}</p><ul>${items}</ul>`;
     }
@@ -582,7 +550,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       if (rec.type !== 'field') return NA;
       const t = rec.trends;
       if (!t?.items?.length) return NOT_REC;
-      const items = t.items.map((it: any) => `<li><a href="${esc(href(it.href))}">${esc(it.title)}</a> ${badgeFor(TREND_LABELS, it.statusCode)}</li>`).join('');
+      const items = t.items.map((it: any) => `<li><a href="${esc(href(it.href))}">${esc(it.title)}</a> ${badgeFor(it.statusCode)}</li>`).join('');
       return `<ul>${items}</ul>${moreLine(t.total || 0, t.items.length, rec.href)}`;
     }
 

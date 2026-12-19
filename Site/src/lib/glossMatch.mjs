@@ -38,9 +38,13 @@ function isBoundaryChar(ch) {
 
 function findNext(text, keys, state) {
   let best = null;
+  // Iteration 84: lowercase the haystack once per call instead of once
+  // per insensitive candidate (125 keys x every text node). The lazy
+  // ??= keeps the all-sensitive case allocation-free.
+  let lowerText = null;
   for (const cand of keys) {
     if (state.seen.has(cand.entry.id)) continue;
-    const hay = cand.sensitive ? text : text.toLowerCase();
+    const hay = cand.sensitive ? text : (lowerText ??= text.toLowerCase());
     const needle = cand.sensitive ? cand.key : cand.lower;
     let idx = hay.indexOf(needle);
     while (idx >= 0) {

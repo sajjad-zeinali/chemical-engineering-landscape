@@ -90,7 +90,10 @@ def build_compare_index(out_dir, dump_compact, release_id, fields_md_dir):
     _cedu = {}
     try:
         _cedu = {e["id"]: e for e in _cmp_load("educational-layer-1.2.json").get("entries", [])}
-    except Exception:
+    except FileNotFoundError:
+        # Absent package = no educational enrichment (documented builder
+        # behaviour). A present-but-corrupt file must fail loudly instead
+        # of silently degrading the compare index (Iteration 84).
         _cedu = {}
     _cclaims_by_target = collections.defaultdict(list)
     for _c in _cclaims:
@@ -171,7 +174,17 @@ def build_compare_index(out_dir, dump_compact, release_id, fields_md_dir):
         return out
 
 
+    # Iteration 84: _cmp_apps_for is a pure function of _crels/_capps but
+    # was re-scanning all relations on every call (855 calls for 67 field
+    # ids, incl. twice per field record). Cache per frozenset of fids;
+    # callers only slice/len() the result, and a list copy is returned.
+    _cmp_apps_cache = {}
+
     def _cmp_apps_for(fids):
+        key = frozenset(fids)
+        hit = _cmp_apps_cache.get(key)
+        if hit is not None:
+            return list(hit)
         out, seen = [], set()
         for r in _crels:
             if r.get("relation") == "serves_application" and r.get("from_id") in fids:
@@ -179,7 +192,8 @@ def build_compare_index(out_dir, dump_compact, release_id, fields_md_dir):
                 if aid and aid not in seen:
                     seen.add(aid)
                     out.append(_cmp_item(aid, _capps.get(aid, aid), "applications/#" + aid))
-        return out
+        _cmp_apps_cache[key] = out
+        return list(out)
 
 
     def _cmp_researchers_direct(fid, cap=8):
@@ -207,11 +221,21 @@ def build_compare_index(out_dir, dump_compact, release_id, fields_md_dir):
                 "parent": [], "parentTotal": 0}
 
 
+    # Iteration 84: same pure-per-field result was rebuilt for every
+    # topic/question record (721 calls for 67 fields). Cache per fid;
+    # records already share one such dict across sibling subfields, and
+    # no caller mutates the returned dict.
+    _cmp_parent_rel_cache = {}
+
     def _cmp_parent_rel(fid):
+        hit = _cmp_parent_rel_cache.get(fid)
+        if hit is not None:
+            return hit
         g = _cguides.get(fid) or {}
         rel = _cmp_empty_rel()
         rel["parent"] = _cmp_guide_items(g.get("methods"), "method", 6)
         rel["parentTotal"] = int(g.get("registered_method_count") or len(g.get("methods") or []))
+        _cmp_parent_rel_cache[fid] = rel
         return rel
 
 
@@ -394,6 +418,7 @@ def build_compare_index(out_dir, dump_compact, release_id, fields_md_dir):
                                         "href": "fields/" + _fid3 + "/",
                                         "note": _cdom.get(_ff.get("domain_id", ""), "") or None})
         _doc_fields.sort(key=lambda x: x["title"].lower())
+        _purpose_text = _cmp_text(_purpose_src, 360) if _purpose_src else ""
         return {
             "id": _rec["id"], "type": _kind, "title": _rec.get("name", _rec["id"]),
             "href": _route + _rec["id"] + "/",
@@ -401,7 +426,7 @@ def build_compare_index(out_dir, dump_compact, release_id, fields_md_dir):
             "kindCode": _rec.get("kind") or None,
             "docStatusCode": None, "questionStatusCode": None,
             "covers": _covers,
-            "purpose": {"kind": _purpose_kind, "text": _cmp_text(_purpose_src, 360)} if _purpose_src and _cmp_text(_purpose_src, 360) else None,
+            "purpose": {"kind": _purpose_kind, "text": _purpose_text} if _purpose_text else None,
             "limitationsText": _cmp_text(_lim_src, 360) or None,
             "explanationKind": _expl,
             "applicationsText": _cmp_text(_app_src, 360) or None,
@@ -441,14 +466,15 @@ def build_compare_index(out_dir, dump_compact, release_id, fields_md_dir):
         _parent_techs["parent"] = _cmp_guide_items(_g.get("technologies"), "technology", 6)
         _parent_techs["parentTotal"] = int(_g.get("registered_technology_count") or len(_g.get("technologies") or []))
         _parent_apps = _cmp_apps_for({_fid}) if _fid else []
+        _desc_text = _cmp_text(_t.get("description", ""), 600)
         _cmp_records[_tid] = {
             "id": _tid, "type": "topic", "title": _t.get("name") or _tid, "href": "topics/" + _tid + "/",
             "domain": {"id": _dom_id, "name": _cdom.get(_dom_id, _dom_id)} if _dom_id else None,
             "parentField": {"id": _fid, "title": _ff.get("name", _fid), "href": "fields/" + _fid + "/"} if _fid in _cfield else None,
             "parentTopic": None, "kindCode": None,
             "docStatusCode": None, "questionStatusCode": None,
-            "covers": {"kind": "description" if _cmp_text(_t.get("description", ""), 600) else "none",
-                       "text": _cmp_text(_t.get("description", ""), 600), "note": None},
+            "covers": {"kind": "description" if _desc_text else "none",
+                       "text": _desc_text, "note": None},
             "purpose": None, "limitationsText": None, "explanationKind": None, "applicationsText": None,
             "evidence": {"questions": len(_tqs), "directClaims": len(_tclaims),
                          "sources": len(_t.get("source_ids") or []),
@@ -481,6 +507,7 @@ def build_compare_index(out_dir, dump_compact, release_id, fields_md_dir):
         _parent_techs["parent"] = _cmp_guide_items(_g.get("technologies"), "technology", 6)
         _parent_techs["parentTotal"] = int(_g.get("registered_technology_count") or len(_g.get("technologies") or []))
         _parent_apps = _cmp_apps_for({_fid}) if _fid else []
+        _stmt_text = _cmp_text(_q.get("statement", ""), 600)
         _cmp_records[_qid] = {
             "id": _qid, "type": "question", "title": _q.get("statement", _qid), "href": "questions/" + _qid + "/",
             "domain": {"id": _dom_id, "name": _cdom.get(_dom_id, _dom_id)} if _dom_id else None,
@@ -489,7 +516,7 @@ def build_compare_index(out_dir, dump_compact, release_id, fields_md_dir):
                             "href": "topics/" + _topic.get("id", "") + "/"} if _topic.get("id") else None,
             "kindCode": None,
             "docStatusCode": None, "questionStatusCode": _q.get("status") or None,
-            "covers": {"kind": "statement", "text": _cmp_text(_q.get("statement", ""), 600), "note": None},
+            "covers": {"kind": "statement", "text": _stmt_text, "note": None},
             "purpose": None, "limitationsText": None, "explanationKind": None, "applicationsText": None,
             "evidence": {"sources": len(_q.get("source_ids") or []), "topicClaims": len(_topic_claims)},
             "researchers": _cmp_researchers_parent(_fid) if _fid else {"mode": "parent", "total": 0, "byTier": {}, "items": []},

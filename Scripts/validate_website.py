@@ -3,7 +3,7 @@
 Run: python Scripts/validate_website.py
 Writes Reports/WEBSITE_VALIDATION_REPORT.md. Read-only except the report.
 """
-import os, sys, json, re, glob, hashlib, datetime, collections
+import os, sys, json, re, glob, hashlib, datetime, posixpath
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "Site")
@@ -92,6 +92,24 @@ for p in ["index.html","taxonomy/index.html","faculty/index.html","institutions/
 # 4. internal link integrity (HTML only; skip external and anchors)
 base = "/chemical-engineering-landscape"
 broken, checked = [], 0
+# Iteration 84: build the dist existence set once and resolve link
+# targets by set lookup instead of two filesystem stats per href
+# (~164k hrefs). Paths that escape DIST after normalisation fall back
+# to the original filesystem checks, preserving semantics exactly.
+_dist_rel = set()
+for _root, _dirs, _files in os.walk(DIST):
+    for _name in _dirs + _files:
+        _dist_rel.add(os.path.relpath(os.path.join(_root, _name), DIST).replace("\\", "/"))
+
+def _dist_exists(rel):
+    n = posixpath.normpath(rel) if rel else "."
+    if n == ".." or n.startswith("../") or n.startswith("/"):
+        t = os.path.join(DIST, rel)
+        return os.path.exists(t) or os.path.exists(os.path.join(DIST, rel, "index.html"))
+    if n == ".":
+        return True  # DIST itself exists (its pages are being iterated)
+    return n in _dist_rel or (n + "/index.html") in _dist_rel
+
 for p in pages:
     text = open(p, encoding="utf-8").read()
     for m in re.finditer(r'href="([^"]+)"', text):
@@ -104,8 +122,7 @@ for p in pages:
             rel = os.path.relpath(os.path.normpath(os.path.join(os.path.dirname(p), href)), DIST).replace("\\","/")
         rel = rel.split("#")[0].split("?")[0]
         checked += 1
-        target = os.path.join(DIST, rel)
-        if not (os.path.exists(target) or os.path.exists(os.path.join(DIST, rel, "index.html"))):
+        if not _dist_exists(rel):
             if len(broken) < 40: broken.append((os.path.relpath(p,DIST), href))
 if broken:
     errors.append("Broken internal links: %d (first: %s)" % (len(broken), broken[:5]))

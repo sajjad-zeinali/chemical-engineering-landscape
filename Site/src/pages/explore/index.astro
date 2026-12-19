@@ -85,6 +85,7 @@ const appChips = [...(vocab.applications as any[])]
   <p class="small muted">Discovery uses a prebuilt local relationship index. It adds no new scientific relationship; unavailable connections are shown as empty states.</p>
 
   <script>
+    import { statusInfoFor } from '../../lib/publicLabels';
     const basePath = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     const entry = document.getElementById('entry') as HTMLSelectElement;
     const notice = document.getElementById('explore-notice')!;
@@ -131,53 +132,15 @@ const appChips = [...(vocab.applications as any[])]
       trend: 'Research trend', claim: 'Scientific claim', source: 'Source / reference',
       method: 'Method', technology: 'Technology',
     };
-    const STATUS_LABELS: Record<string,string> = {
-      VERIFIED_WITH_QUALIFICATIONS: 'Verified with qualifications',
-      PARTIALLY_SUPPORTED: 'Partially supported', UNVERIFIABLE: 'Unverifiable',
-      UNSUPPORTED: 'Unsupported', SUPPORTED: 'Supported',
-      SUPPORTED_WITH_QUALIFICATIONS: 'Supported with qualifications',
-      WEAKLY_SUPPORTED: 'Weakly supported',
-      AUTHORSHIP_VERIFIED: 'Verified authorship',
-      AUTHORSHIP_PARTIALLY_VERIFIED: 'Partially verified authorship',
-      AUTHORSHIP_UNVERIFIABLE: 'Authorship unverifiable',
-      AUTHORSHIP_AMBIGUOUS: 'Ambiguous authorship',
-      PLACEHOLDER_DOI_CONFIRMED: 'Placeholder DOI confirmed',
-      PUBLICATION_IDENTITY_UNVERIFIED: 'Publication identity unverified',
-      REAL_DOI: 'Verified DOI', DOI_NOT_AVAILABLE: 'DOI unavailable', DOI_NOT_VERIFIED: 'DOI not verified',
-      COMPLETE: 'Documentation COMPLETE', PARTIAL: 'Documentation PARTIAL',
-      HIGH: 'High', MEDIUM: 'Medium', LOW: 'Low',
-    };
+    // Iteration 86: status labels/classes/hints resolve via the canonical
+    // src/lib/publicLabels.ts statusInfoFor(); the former page-local
+    // copies (including the dead /QUALIFIED/ regex branch that never
+    // matched *_WITH_QUALIFICATIONS codes) are removed.
     function esc(s: any) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c] || c)); }
-    function badgeClass(code: string) {
-      if (/QUALIFIED/.test(code)) return 'qualified';
-      if (/(UNVERIFIED|UNSUPPORTED|UNVERIFIABLE|AMBIGUOUS|NOT_VERIFIED)/.test(code)) return 'unverified';
-      if (/(PARTIAL|WEAKLY|MEDIUM|NOT_AVAILABLE|PLACEHOLDER)/.test(code)) return 'partial';
-      if (code === 'LOW') return 'low';
-      return 'complete';
-    }
-    const STATUS_HINTS: Record<string,string> = {
-      VERIFIED_WITH_QUALIFICATIONS: 'Supported, but with stated qualifications; not presented as fully verified.',
-      PARTIALLY_SUPPORTED: 'Evidence is partial or weak; the claim is not fully verified.',
-      UNVERIFIABLE: 'Evidence could not be verified.',
-      UNSUPPORTED: 'The available sources did not support this finding; it is retained with its status.',
-      SUPPORTED: 'Qualitative support in the collected sources.',
-      SUPPORTED_WITH_QUALIFICATIONS: 'Qualitative support with stated limitations.',
-      WEAKLY_SUPPORTED: 'Limited qualitative support; no statistical strength is implied.',
-      AUTHORSHIP_VERIFIED: 'Author names matched an external bibliographic record; not proof of full-text authorship.',
-      AUTHORSHIP_PARTIALLY_VERIFIED: 'Only part of the author list could be matched; the list is incomplete or ambiguous.',
-      PLACEHOLDER_DOI_CONFIRMED: 'The record is confirmed but has no DOI; no identifier was invented.',
-      AUTHORSHIP_AMBIGUOUS: 'Author identity could not be resolved with confidence.',
-      AUTHORSHIP_UNVERIFIABLE: 'Author list could not be verified against an external record.',
-      PUBLICATION_IDENTITY_UNVERIFIED: 'The publication identity itself is not verified.',
-      REAL_DOI: 'A DOI is recorded for this source.',
-      DOI_NOT_AVAILABLE: 'No DOI exists for this record; any original placeholder is kept in the data and never displayed as an identifier.',
-      DOI_NOT_VERIFIED: 'A DOI was recorded but external verification did not confirm it.',
-      COMPLETE: 'Documentation is complete for this collection.',
-      PARTIAL: 'Documentation is partial; gaps remain visible on the record page.',
-    };
     function badgeSpan(code: string) {
-      const hint = STATUS_HINTS[code] ? `<span class="sr-only"> — ${esc(STATUS_HINTS[code])}</span>` : '';
-      return `<span class="badge ${badgeClass(code)}">${esc(STATUS_LABELS[code] || code)} <span class="mono status-code">${esc(code)}</span>${hint}</span>`;
+      const info = statusInfoFor(code);
+      const hint = info.hint ? `<span class="sr-only"> — ${esc(info.hint)}</span>` : '';
+      return `<span class="badge ${info.cls}">${esc(info.label)} <span class="mono status-code">${esc(code)}</span>${hint}</span>`;
     }
     function badges(n: any) {
       const out: string[] = [];

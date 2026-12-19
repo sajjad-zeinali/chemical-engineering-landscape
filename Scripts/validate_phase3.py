@@ -160,6 +160,17 @@ for inp in derived.get("inputs",[]):
         if h.hexdigest()!=inp["sha256"]: errors.append("Parent modified: %s"%inp["path"])
 
 # --- freeze manifest (if present) ---
+# Iteration 62 governance (I81): a frozen-report entry covered by a valid
+# hash-refreshed amendment in Scripts/freeze_amendments.json (same rule as
+# verify_freeze_checksums.py: latest amendment, category match, recorded
+# current_sha256 must equal the file's actual hash) is not an error.
+# Canonical-data entries are never excused; any other mismatch errors.
+_amd={}
+try:
+    for _a in json.load(open(os.path.join(ROOT,"Scripts","freeze_amendments.json"),encoding="utf-8")).get("amendments",[]):
+        _amd[_a.get("path","")]=_a
+except Exception:
+    _amd={}
 if freeze:
     for f in freeze.get("files",[]):
         p=f.get("path")
@@ -167,7 +178,14 @@ if freeze:
         h=hashlib.sha256()
         with open(p,"rb") as fh:
             for ch in iter(lambda:fh.read(1<<20),b""): h.update(ch)
-        if h.hexdigest()!=f.get("sha256"): errors.append("Freeze checksum mismatch %s"%p)
+        _actual=h.hexdigest()
+        if _actual==f.get("sha256"): continue
+        _a=_amd.get(p)
+        _cat="frozen-report" if p.startswith("Reports/") else "canonical-data"
+        if (_cat=="frozen-report" and _a and _a.get("category")=="frozen-report"
+                and _a.get("action")=="hash-refreshed" and _a.get("current_sha256")==_actual):
+            continue
+        errors.append("Freeze checksum mismatch %s"%p)
 
 exceptions=["16 source-less evidence-gap claims (ISS-0011)","4 PARTIAL fields (ISS-0012)",
             "OCCASIONAL/INFERRED faculty links (ISS-0019)","DOI_NOT_AVAILABLE records (ISS-0021)",

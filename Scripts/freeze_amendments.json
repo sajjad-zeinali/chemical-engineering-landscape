@@ -176,6 +176,16 @@
       "manifest_sha256": "8c183363759432819db8636fe57f648ac59f4b5a7e80461f0152ea098dd0ffb9",
       "current_sha256": "8c183363759432819db8636fe57f648ac59f4b5a7e80461f0152ea098dd0ffb9",
       "new_location": "Scripts/archive/register_proposed_methods.py"
+    },
+    {
+      "path": "Scripts/validate_phase3.py",
+      "category": "build-tooling",
+      "action": "hash-refreshed",
+      "date": "2026-12-19",
+      "authority": "Iteration 83 governed application of validated Iteration 81 prototype: amendment-aware freeze check mirroring verify_freeze_checksums.py frozen-report rule; canonical-data never excused; negative test reproduced in main tree",
+      "reason": "validate_phase3 freeze block now honours a valid frozen-report hash-refreshed amendment instead of reporting it as a mismatch; all other mismatches still error. Script hash refreshed here because the file is freeze-checksummed; frozen manifest itself intentionally left unedited.",
+      "manifest_sha256": "0e033610df912690a12a1fae0b922fa95e5b3c9d38d3f11c5f3b2edcae9637e6",
+      "current_sha256": "3bf567ea35c84ab17c32a45a7b7e1a36e41d40ab3207699e7eeaf6b5a6543bc3"
     }
   ]
 }

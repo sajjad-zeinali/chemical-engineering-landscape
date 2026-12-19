@@ -15,6 +15,65 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
+# Iteration 84: hot sanitiser patterns precompiled once at module load
+# (identical pattern strings and flags; avoids per-call re-cache lookups
+# in _public_text/_public_phase/_public_batch/_public_body/clean, which
+# together run ~400k regex substitutions per builder run).
+_RE_PHASE_11 = re.compile(r"Phase 1\.1", re.IGNORECASE)
+_RE_PHASE_2 = re.compile(r"Phase 2", re.IGNORECASE)
+_RE_PHASE_1 = re.compile(r"Phase 1", re.IGNORECASE)
+_RE_PHASE_3 = re.compile(r"Phase 3", re.IGNORECASE)
+_RE_NO_SOURCE_BATCH = re.compile(r"[Nn]o source in this batch")
+_RE_IN_BATCH = re.compile(r"[Ii]n this batch")
+_RE_REGISTRY_JSON = re.compile(r"Data/registry/[A-Za-z0-9_]+\.json")
+_RE_TAXONOMY_JSON = re.compile(r"Data/taxonomy/[A-Za-z0-9_]+\.json")
+_RE_RELEASES_PATH = re.compile(r"Data/Releases/\S+")
+_RE_TEN_GATES_SEARCH = re.compile(r"\b(?:all|the) ten (?:earlier\s+|Phase\s+1\s+)?quality gates are\s+met", re.I)
+_RE_TEN_GATES_BODY = re.compile(r"is `COMPLETE` at the earlier depth standard: all (five|six) "
+                                r"subfields carry claim-level evidence and all ten quality "
+                                r"gates are met from the retrieved sources")
+_RE_PARTLY_ADDRESSED = re.compile(r"\bPARTLY_ADDRESSED\b")
+_RE_OPEN_PAREN = re.compile(r"([,—]\s*)OPEN(?=\s*\))")
+_RE_STAGE_PC_PREFIX = re.compile(r"(^|\.\s+)STAGE\s*[\d.]+\s*/\s*PC-\d{3,4}\s*:\s*([a-z])", re.IGNORECASE)
+_RE_STAGE_PC = re.compile(r"\bSTAGE\s*[\d.]+\s*/\s*PC-\d{3,4}\s*:\s*", re.IGNORECASE)
+_RE_PC_PREFIX = re.compile(r"(^|\.\s+)PC-\d{3,4}\s*:\s*([a-z])", re.IGNORECASE)
+_RE_PC_COLON = re.compile(r"\bPC-\d{3,4}\s*:\s*", re.IGNORECASE)
+_RE_PC_BARE = re.compile(r"\s*\bPC-\d{3,4}\b", re.IGNORECASE)
+_RE_XREF_TABLE = re.compile(r"cross-reference table Iteration \d+ \([^)]*\):\s*", re.IGNORECASE)
+_RE_BIBLIO_CORR = re.compile(r"BIBLIO-ADJUDICATED \(CORR-\d+\):\s*", re.IGNORECASE)
+_RE_ITER_RELEASE = re.compile(r"Iteration \d+ \((CONTENT-RELEASE-[^)]+)\)", re.IGNORECASE)
+_RE_ITER_DATE = re.compile(r"\bIteration\s+\d+\s*\((\d{4}-\d{2}-\d{2})\)\s*:\s*", re.IGNORECASE)
+_RE_ITER_PAREN_START = re.compile(r"^Iteration \d+\s*\([^)]*\)\s*:\s*([a-z])", re.IGNORECASE)
+_RE_ITER_PAREN_SENT = re.compile(r"(\.\s+)Iteration \d+\s*\([^)]*\)\s*:\s*([a-z])", re.IGNORECASE)
+_RE_ITER_START = re.compile(r"^Iteration \d+\s*:\s*([a-z])", re.IGNORECASE)
+_RE_ITER_SENT = re.compile(r"(\.\s+)Iteration \d+\s*:\s*([a-z])", re.IGNORECASE)
+_RE_ITER_PAREN = re.compile(r"Iteration \d+\s*\([^)]*\)\s*:\s*", re.IGNORECASE)
+_RE_ITER_COLON = re.compile(r"Iteration \d+\s*:\s*", re.IGNORECASE)
+_RE_ITER_PAREN_TAIL = re.compile(r"\s*\(Iteration \d+[^)]*\)", re.IGNORECASE)
+_RE_CORR_PAREN = re.compile(r"\s*\(CORR-\d+(?:,\s*Iteration \d+)?\)", re.IGNORECASE)
+_RE_AUD_PAREN = re.compile(r"\s*\(AUD\d+-\d+\)", re.IGNORECASE)
+_RE_ITER_BARE = re.compile(r"\bIteration \d+\b", re.IGNORECASE)
+_RE_CORR_BARE = re.compile(r"\bCORR-\d+\b", re.IGNORECASE)
+_RE_AUD_BARE = re.compile(r"\bAUD\d+-\d+\b", re.IGNORECASE)
+_RE_STAGE_BARE = re.compile(r"Stage[-\s]\d+(?:\.\d+)?", re.IGNORECASE)
+_RE_IN_RELEASE = re.compile(r"\bin CONTENT-RELEASE-[\d.]+\s+")
+_RE_RELEASE_TO = re.compile(r"\bCONTENT-RELEASE-[\d.]+\s+to\s+")
+_RE_RELEASE_COLON = re.compile(r"\s*\bCONTENT-RELEASE-[\d.]+:\s*")
+_RE_IN_CLOSE_PAREN = re.compile(r"\s+in\s*\)")
+_RE_EMPTY_PAREN = re.compile(r"\(\s*\)")
+_RE_SPACES_TABS = re.compile(r"[ \t]+")
+_RE_IN_PUNCT = re.compile(r"\s+in\s*([.;,:])")
+_RE_IN_END = re.compile(r"\s+in\s*$")
+_RE_SPACE_PUNCT = re.compile(r" ([.,;:])")
+_RE_LEAD_PUNCT = re.compile(r"^[:;,\s]+")
+_RE_FIRST_WORD = re.compile(r"[A-Za-z]+")
+_RE_CLEAN_MATH_BLOCK = re.compile(r"\$\$.*?\$\$", re.S)
+_RE_CLEAN_MATH_INLINE = re.compile(r"\$([^$]{0,400})\$")
+_RE_CLEAN_MARKER = re.compile(r"\[(?:CLM|SRC|QST|SUB|FLD|TOP|MTH|TEC|PRC|APP)-[A-Za-z0-9_-]+\]")
+_RE_CLEAN_MD_CHARS = re.compile(r"[#*`>\[\]|_]")
+_RE_CLEAN_DASHES = re.compile(r"[\u2010-\u2015\u2212]")
+_RE_CLEAN_SLASHES = re.compile(r"[-/]+")
+
 
 def _public_phase(text):
     out = text
@@ -28,10 +87,10 @@ def _public_phase(text):
     # Case-insensitive with the digit anchor kept: ordinary scientific uses
     # of "phase" without a following project number are untouched (census:
     # no phase+digit in claim statements or beginner summaries).
-    out = re.sub(r"Phase 1\.1", "earlier", out, flags=re.IGNORECASE)
-    out = re.sub(r"Phase 2", "source profile", out, flags=re.IGNORECASE)
-    out = re.sub(r"Phase 1", "earlier", out, flags=re.IGNORECASE)
-    out = re.sub(r"Phase 3", "final synthesis", out, flags=re.IGNORECASE)
+    out = _RE_PHASE_11.sub("earlier", out)
+    out = _RE_PHASE_2.sub("source profile", out)
+    out = _RE_PHASE_1.sub("earlier", out)
+    out = _RE_PHASE_3.sub("final synthesis", out)
     return out
 
 
@@ -48,14 +107,14 @@ def _public_batch(text):
         return ("No consulted source" if m.group(0)[0].isupper()
                 else "no consulted source")
 
-    out = re.sub(r"[Nn]o source in this batch", _no_source, text)
+    out = _RE_NO_SOURCE_BATCH.sub(_no_source, text)
 
     def _in_batch(m):
         return ("In the sources consulted for this collection"
                 if m.group(0)[0].isupper()
                 else "in the sources consulted for this collection")
 
-    return re.sub(r"[Ii]n this batch", _in_batch, out)
+    return _RE_IN_BATCH.sub(_in_batch, out)
 
 
 def _public_body(text):
@@ -64,19 +123,15 @@ def _public_body(text):
     # Scientific prose is otherwise untouched; front matter is handled by the
     # caller separately and is not rendered as body text.
     out = _public_batch(_public_phase(text))
-    out = re.sub(r"Data/registry/[A-Za-z0-9_]+\.json",
-                 "the collection's source records", out)
-    out = re.sub(r"Data/taxonomy/[A-Za-z0-9_]+\.json", "this collection", out)
-    out = re.sub(r"Data/Releases/\S+", "this collection", out)
+    out = _RE_REGISTRY_JSON.sub("the collection's source records", out)
+    out = _RE_TAXONOMY_JSON.sub("this collection", out)
+    out = _RE_RELEASES_PATH.sub("this collection", out)
     # Front-matter coverage variants (search-index field text only; the
     # rendered body instances are handled by the exact rule below):
     # "all ten (earlier/Phase 1) quality gates are met" is internal
     # production vocabulary, replaced with the same plain wording.
-    out = re.sub(r"\b(?:all|the) ten (?:earlier\s+|Phase\s+1\s+)?quality gates are\s+met",
-                 "the collection's documentation checks are met", out, flags=re.I)
-    out = re.sub(r"is `COMPLETE` at the earlier depth standard: all (five|six) "
-                 r"subfields carry claim-level evidence and all ten quality "
-                 r"gates are met from the retrieved sources",
+    out = _RE_TEN_GATES_SEARCH.sub("the collection's documentation checks are met", out)
+    out = _RE_TEN_GATES_BODY.sub(
                  r"is marked `COMPLETE`: all \1 subfields carry claim-level "
                  r"evidence and the collection's documentation checks are met "
                  r"from the retrieved sources", out)
@@ -87,8 +142,8 @@ def _public_body(text):
     # Canonical release documents are untouched; this derived copy only.
     out = out.replace("NO_CITABLE_DATA_FOUND",
                       "no citable data in the consulted sources")
-    out = re.sub(r"\bPARTLY_ADDRESSED\b", "partly addressed", out)
-    out = re.sub(r"([,—]\s*)OPEN(?=\s*\))", r"\1open", out)
+    out = _RE_PARTLY_ADDRESSED.sub("partly addressed", out)
+    out = _RE_OPEN_PAREN.sub(r"\1open", out)
     return out
 
 
@@ -103,37 +158,35 @@ def _public_text(text, collapse=True):
     # (e.g. "liquid phase", "first stage") are never touched; a census of
     # claim statements and beginner summaries found zero digit-anchored
     # scientific uses. Sentence-initial removals capitalise the exposed word.
-    out = re.sub(r"(^|\.\s+)STAGE\s*[\d.]+\s*/\s*PC-\d{3,4}\s*:\s*([a-z])",
-                 lambda m: m.group(1) + m.group(2).upper(), out, flags=re.IGNORECASE)
-    out = re.sub(r"\bSTAGE\s*[\d.]+\s*/\s*PC-\d{3,4}\s*:\s*", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"(^|\.\s+)PC-\d{3,4}\s*:\s*([a-z])",
-                 lambda m: m.group(1) + m.group(2).upper(), out, flags=re.IGNORECASE)
-    out = re.sub(r"\bPC-\d{3,4}\s*:\s*", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"\s*\bPC-\d{3,4}\b", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"cross-reference table Iteration \d+ \([^)]*\):\s*",
-                 "cross-reference table: ", out, flags=re.IGNORECASE)
-    out = re.sub(r"BIBLIO-ADJUDICATED \(CORR-\d+\):\s*", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"Iteration \d+ \((CONTENT-RELEASE-[^)]+)\)", r"\1", out, flags=re.IGNORECASE)
+    out = _RE_STAGE_PC_PREFIX.sub(
+                 lambda m: m.group(1) + m.group(2).upper(), out)
+    out = _RE_STAGE_PC.sub("", out)
+    out = _RE_PC_PREFIX.sub(
+                 lambda m: m.group(1) + m.group(2).upper(), out)
+    out = _RE_PC_COLON.sub("", out)
+    out = _RE_PC_BARE.sub("", out)
+    out = _RE_XREF_TABLE.sub("cross-reference table: ", out)
+    out = _RE_BIBLIO_CORR.sub("", out)
+    out = _RE_ITER_RELEASE.sub(r"\1", out)
     # Date-anchored inspection stamps ("ITERATION 16 (2026-12-17): ...") keep
     # their date; only the workflow token is removed.
-    out = re.sub(r"\bIteration\s+\d+\s*\((\d{4}-\d{2}-\d{2})\)\s*:\s*",
-                 r"(\1): ", out, flags=re.IGNORECASE)
+    out = _RE_ITER_DATE.sub(r"(\1): ", out)
     # Sentence-initial removals capitalise the exposed word; mid-sentence
     # removals (below) leave following case untouched, so abbreviations in
     # locator fragments (pp., Fig., e.g.) are never altered.
-    out = re.sub(r"^Iteration \d+\s*\([^)]*\)\s*:\s*([a-z])",
-                 lambda m: m.group(1).upper(), out, flags=re.IGNORECASE)
-    out = re.sub(r"(\.\s+)Iteration \d+\s*\([^)]*\)\s*:\s*([a-z])",
-                 lambda m: m.group(1) + m.group(2).upper(), out, flags=re.IGNORECASE)
-    out = re.sub(r"^Iteration \d+\s*:\s*([a-z])",
-                 lambda m: m.group(1).upper(), out, flags=re.IGNORECASE)
-    out = re.sub(r"(\.\s+)Iteration \d+\s*:\s*([a-z])",
-                 lambda m: m.group(1) + m.group(2).upper(), out, flags=re.IGNORECASE)
-    out = re.sub(r"Iteration \d+\s*\([^)]*\)\s*:\s*", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"Iteration \d+\s*:\s*", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"\s*\(Iteration \d+[^)]*\)", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"\s*\(CORR-\d+(?:,\s*Iteration \d+)?\)", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"\s*\(AUD\d+-\d+\)", "", out, flags=re.IGNORECASE)
+    out = _RE_ITER_PAREN_START.sub(
+                 lambda m: m.group(1).upper(), out)
+    out = _RE_ITER_PAREN_SENT.sub(
+                 lambda m: m.group(1) + m.group(2).upper(), out)
+    out = _RE_ITER_START.sub(
+                 lambda m: m.group(1).upper(), out)
+    out = _RE_ITER_SENT.sub(
+                 lambda m: m.group(1) + m.group(2).upper(), out)
+    out = _RE_ITER_PAREN.sub("", out)
+    out = _RE_ITER_COLON.sub("", out)
+    out = _RE_ITER_PAREN_TAIL.sub("", out)
+    out = _RE_CORR_PAREN.sub("", out)
+    out = _RE_AUD_PAREN.sub("", out)
     # Bare digit-anchored forms ("in Iteration 33", "Stage 1") also occur
     # in the note corpus and are workflow tags there. A census of the
     # scientific corpora this function touches (claim statements, beginner
@@ -142,10 +195,10 @@ def _public_text(text, collapse=True):
     # the note fields was a workflow tag; the digit anchor is therefore the
     # contextual discriminator, and undigitised scientific wording
     # ("liquid phase", "first stage", "two-stage") is never affected.
-    out = re.sub(r"\bIteration \d+\b", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"\bCORR-\d+\b", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"\bAUD\d+-\d+\b", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"Stage[-\s]\d+(?:\.\d+)?", "", out, flags=re.IGNORECASE)
+    out = _RE_ITER_BARE.sub("", out)
+    out = _RE_CORR_BARE.sub("", out)
+    out = _RE_AUD_BARE.sub("", out)
+    out = _RE_STAGE_BARE.sub("", out)
     # Iteration 44 (R-04): release-history prefixes in note fields
     # ("CONTENT-RELEASE-1.1: sole publication evidence...", "Sourced in
     # CONTENT-RELEASE-1.6 to SRC-...") are internal production history.
@@ -160,22 +213,22 @@ def _public_text(text, collapse=True):
                       "; PRIMARY is not retained on this evidence alone.")
     out = out.replace("PRIMARY withdrawn —", "PRIMARY not retained —")
     out = out.replace("PRIMARY withdrawn -", "PRIMARY not retained -")
-    out = re.sub(r"\bin CONTENT-RELEASE-[\d.]+\s+", "", out)
-    out = re.sub(r"\bCONTENT-RELEASE-[\d.]+\s+to\s+", "to ", out)
-    out = re.sub(r"\s*\bCONTENT-RELEASE-[\d.]+:\s*", " ", out)
-    out = re.sub(r"\s+in\s*\)", ")", out)
-    out = re.sub(r"\(\s*\)", "", out)
+    out = _RE_IN_RELEASE.sub("", out)
+    out = _RE_RELEASE_TO.sub("to ", out)
+    out = _RE_RELEASE_COLON.sub(" ", out)
+    out = _RE_IN_CLOSE_PAREN.sub(")", out)
+    out = _RE_EMPTY_PAREN.sub("", out)
     if collapse:
-        out = re.sub(r"[ \t]+", " ", out)
-    out = re.sub(r"\s+in\s*([.;,:])", r"\1", out)
-    out = re.sub(r"\s+in\s*$", "", out.strip())
-    out = re.sub(r" ([.,;:])", r"\1", out)
+        out = _RE_SPACES_TABS.sub(" ", out)
+    out = _RE_IN_PUNCT.sub(r"\1", out)
+    out = _RE_IN_END.sub("", out.strip())
+    out = _RE_SPACE_PUNCT.sub(r"\1", out)
     out = out.strip()
-    out = re.sub(r"^[:;,\s]+", "", out)
+    out = _RE_LEAD_PUNCT.sub("", out)
     # Capitalise a string-initial lowercase word of sentence length only:
     # short leading tokens are abbreviations/fragments (npj, pp.) and keep
     # their recorded casing.
-    _first_word = re.match(r"[A-Za-z]+", out)
+    _first_word = _RE_FIRST_WORD.match(out)
     if out and out[0].islower() and _first_word and len(_first_word.group(0)) >= 4:
         out = out[0].upper() + out[1:]
     return out
@@ -245,12 +298,12 @@ def _basis_words(_b):
 
 def clean(t, limit=1200):
     t = str(t or "")
-    t = re.sub(r"\$\$.*?\$\$", " ", t, flags=re.S)
-    t = re.sub(r"\$([^$]{0,400})\$", r" \1 ", t)
-    t = re.sub(r"\[(?:CLM|SRC|QST|SUB|FLD|TOP|MTH|TEC|PRC|APP)-[A-Za-z0-9_-]+\]", " ", t)
-    t = re.sub(r"[#*`>\[\]|_]", " ", t)
-    t = re.sub(r"[\u2010-\u2015\u2212]", "-", t)
-    t = re.sub(r"[-/]+", " ", t)
+    t = _RE_CLEAN_MATH_BLOCK.sub(" ", t)
+    t = _RE_CLEAN_MATH_INLINE.sub(r" \1 ", t)
+    t = _RE_CLEAN_MARKER.sub(" ", t)
+    t = _RE_CLEAN_MD_CHARS.sub(" ", t)
+    t = _RE_CLEAN_DASHES.sub("-", t)
+    t = _RE_CLEAN_SLASHES.sub(" ", t)
     return " ".join(t.split())[:limit]
 
 

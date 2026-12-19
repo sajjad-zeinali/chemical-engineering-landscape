@@ -176,6 +176,7 @@ const logIssues = (issues as any[]).filter((i: any) => provenanceLogIds.has(i.id
   </section>
 
   <script>
+    import { STATUS_LABELS, claimTypeLabel, humanizeCode as humanize } from '../../lib/publicLabels';
     const basePath = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     const q = document.getElementById('q') as HTMLInputElement;
     const entity = document.getElementById('entity') as HTMLSelectElement;
@@ -200,25 +201,12 @@ const logIssues = (issues as any[]).filter((i: any) => provenanceLogIds.has(i.id
         : /unverified|bad/i.test(kind) ? 'unverified' : '';
       return `<span class="badge ${cls}">${esc(text)}</span>`;
     }
-    const STATUS_INFO: Record<string, { label: string; cls: string; hint: string }> = {
-      REAL_DOI: { label: 'Verified DOI', cls: 'complete', hint: 'A DOI is recorded for this source.' },
-      DOI_NOT_AVAILABLE: { label: 'No DOI recorded', cls: 'partial', hint: 'No DOI is recorded for this record; any original placeholder is kept in the data and never displayed as an identifier.' },
-      DOI_NOT_VERIFIED: { label: 'DOI not verified', cls: 'partial', hint: 'A DOI was recorded but external verification did not confirm it.' },
-      VERIFIED_WITH_QUALIFICATIONS: { label: 'Verified with qualifications', cls: 'qualified', hint: 'Supported, but with stated qualifications; not presented as fully verified.' },
-      PARTIALLY_SUPPORTED: { label: 'Partially supported', cls: 'partial', hint: 'Evidence is partial or weak; the claim is not fully verified.' },
-      UNVERIFIABLE: { label: 'Unverifiable', cls: 'unverified', hint: 'Evidence could not be verified.' },
-      UNSUPPORTED: { label: 'Unsupported', cls: 'unverified', hint: 'The available sources did not support this finding; it is retained with its status.' },
-      NOT_APPLICABLE: { label: 'Not applicable (gap record)', cls: 'gap', hint: 'This record documents missing evidence rather than a scientific finding.' },
-      CONTRADICTED: { label: 'Contradicted', cls: 'unverified', hint: 'A documented contradiction applies.' },
-      SUPPORTED: { label: 'Supported', cls: 'complete', hint: 'Qualitative support in the collected sources.' },
-      SUPPORTED_WITH_QUALIFICATIONS: { label: 'Supported with qualifications', cls: 'qualified', hint: 'Qualitative support with stated limitations.' },
-      WEAKLY_SUPPORTED: { label: 'Weakly supported', cls: 'partial', hint: 'Limited qualitative support; no statistical strength is implied.' },
-    };
-    function humanize(code: string) { const w = String(code || '').replace(/_/g, ' ').trim().toLowerCase(); return w ? w.charAt(0).toUpperCase() + w.slice(1) : code; }
-    const CLAIM_TYPE_LABELS: Record<string, string> = { VERIFIED_FACT: 'Factual statement (as recorded)', QUANTITATIVE_EXTRACTED: 'Value from a source (as recorded)', INTERPRETATION: 'Interpretation (as recorded)', UNCERTAIN: 'Uncertain statement (as recorded)', ASSUMPTION: 'Assumption (as recorded)', DERIVED: 'Derived statement (as recorded)' };
+    // Iteration 86: status info and claim-type labels resolve via the
+    // canonical src/lib/publicLabels.ts; the former page-local
+    // STATUS_INFO / CLAIM_TYPE_LABELS / humanize copies are removed.
     function statusBadge(code: string, group: string) {
       if (!code) return '<span class="small muted">No evidence assessment recorded</span>';
-      const info = STATUS_INFO[code];
+      const info = STATUS_LABELS[code];
       const label = info ? info.label : humanize(code);
       const inner = `${esc(label)}`;
       if (info) {
@@ -229,7 +217,7 @@ const logIssues = (issues as any[]).filter((i: any) => provenanceLogIds.has(i.id
     }
     function rowHtml(name: string, x: any): string {
       if (name === 'sources') return `<tr><td class="mono"><a href="${basePath}sources/${esc(x.id)}/">${esc(x.id)}</a></td><td>${esc(x.title)}</td><td>${badge(x.tier, x.tier)}</td><td>${esc(x.year ?? '')}</td><td>${statusBadge(x.doi_status || 'DOI_NOT_AVAILABLE', 'doi')}</td></tr>`;
-      if (name === 'claims') return `<tr><td class="mono"><a href="${basePath}claims/${esc(x.id)}/">${esc(x.id)}</a></td><td>${badge(CLAIM_TYPE_LABELS[x.claim_type] || humanize(x.claim_type), x.claim_type)}</td><td class="mono small">${esc(x.target_id)}</td><td class="small">${esc(x.statement)}</td><td class="mono small">${esc((x.source_ids || []).join(', ') || 'none — evidence-gap record')}</td><td>${x.evidence ? statusBadge(x.evidence, 'claim') : '<span class="small muted">No evidence assessment recorded</span>'}</td></tr>`;
+      if (name === 'claims') return `<tr><td class="mono"><a href="${basePath}claims/${esc(x.id)}/">${esc(x.id)}</a></td><td>${badge(claimTypeLabel(x.claim_type), x.claim_type)}</td><td class="mono small">${esc(x.target_id)}</td><td class="small">${esc(x.statement)}</td><td class="mono small">${esc((x.source_ids || []).join(', ') || 'none — evidence-gap record')}</td><td>${x.evidence ? statusBadge(x.evidence, 'claim') : '<span class="small muted">No evidence assessment recorded</span>'}</td></tr>`;
       if (name === 'topics') return `<li><a href="${basePath}topics/${esc(x.id)}/">${esc(x.id)}</a> — ${esc(x.name)} <span class="small muted">(${esc(x.field_id)})</span></li>`;
       if (name === 'questions') return `<li><a href="${basePath}questions/${esc(x.id)}/">${esc(x.id)}</a> — ${esc(x.statement)} ${badge(x.status === 'PARTLY_ADDRESSED' ? 'Partly addressed' : x.status === 'OPEN' ? 'Open' : humanize(x.status), x.status === 'OPEN' ? 'partial' : '')}</li>`;
       return `<tr><td class="mono">${esc(x.from_id)}</td><td>${esc(humanize(x.relation))}</td><td class="mono">${esc(x.to_id)}</td></tr>`;

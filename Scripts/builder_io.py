@@ -25,7 +25,8 @@ class ReleaseIO:
 
     def verify_release(self, release_id):
         """Integrity gate: verify the immutable release before reading it."""
-        manifest = json.load(open(os.path.join(self.release_dir, "RELEASE_MANIFEST.json"), encoding="utf-8"))
+        with open(os.path.join(self.release_dir, "RELEASE_MANIFEST.json"), encoding="utf-8") as fh:
+            manifest = json.load(fh)
         bad = []
         for entry in manifest.get("files", []):
             p = os.path.join(self.release_dir, entry["path"].replace("/", os.sep))
@@ -35,17 +36,20 @@ class ReleaseIO:
             raise SystemExit("%s checksum mismatch; aborting: %s" % (release_id, ", ".join(bad[:10])))
         self_hash_file = os.path.join(self.release_dir, "MANIFEST_SELF_SHA256.txt")
         if os.path.exists(self_hash_file):
-            declared = open(self_hash_file, encoding="utf-8").read().strip().split()[0]
+            with open(self_hash_file, encoding="utf-8") as fh:
+                declared = fh.read().strip().split()[0]
             actual = self.sha256(os.path.join(self.release_dir, "RELEASE_MANIFEST.json"))
             if declared != actual:
                 raise SystemExit("%s manifest self-checksum mismatch; aborting" % release_id)
         return manifest
 
     def load(self, p):
-        return json.load(open(os.path.join(self.release_dir, p.replace("/", os.sep)), encoding="utf-8"))
+        with open(os.path.join(self.release_dir, p.replace("/", os.sep)), encoding="utf-8") as fh:
+            return json.load(fh)
 
     def loadl(self, p):
-        return [json.loads(line) for line in open(os.path.join(self.release_dir, p.replace("/", os.sep)), encoding="utf-8") if line.strip()]
+        with open(os.path.join(self.release_dir, p.replace("/", os.sep)), encoding="utf-8") as fh:
+            return [json.loads(line) for line in fh if line.strip()]
 
     def dump(self, path, obj):
         p = os.path.join(self.root, path)

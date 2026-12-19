@@ -62,6 +62,19 @@ export function statusLabel(code: string): string {
   return STATUS_LABELS[code]?.label ?? humanizeCode(code);
 }
 
+// Iteration 86 canonical badge contract (shared by StatusBadge and the
+// client Search/Explore/Compare/Evidence surfaces): a known code
+// resolves to its mapped label/cls/hint above; an unknown or future
+// code resolves to the humanised label with an empty class (plain
+// badge, no colour claim — never a false 'complete') and no hint.
+// Classification is the explicit per-code mapping above, never
+// substring/regex guessing over code spellings.
+export function statusInfoFor(code: string): StatusInfo {
+  const info = STATUS_LABELS[code];
+  if (info) return info;
+  return { label: humanizeCode(code), cls: '', hint: '' };
+}
+
 // Claim type: how a statement was entered (plain form used in lists;
 // the fuller gloss lives on the claim page itself).
 const CLAIM_TYPE_LABELS: Record<string, string> = {
