@@ -31,6 +31,12 @@ const unsupportedTrends = (trends as any[]).filter(t => classOf(t.id) === 'UNSUP
     unsupportedTrends.length ? `${unsupportedTrends.length} signal(s) are classified as unsupported in the evidence assessment for this release (no supporting qualitative evidence was found in the collected sources). They are preserved below, hidden by default, and must not be cited as established trends.` : 'All signals are qualitative; none is a quantitative growth measurement.',
   ]} />
 
+  <section class="panel info" aria-labelledby="trends-labels-heading">
+    <h2 id="trends-labels-heading">How to read the labels</h2>
+    <p class="small"><strong>Support level</strong> (the badge on each signal): <em>Supported</em> — qualitative support in the collected sources. <em>Supported with qualifications</em> — qualitative support with stated limitations. <em>Weakly supported</em> — limited qualitative support; no statistical strength is implied. <em>Unsupported</em> — the available sources did not support this finding; it is retained with its status and hidden by default above.</p>
+    <p class="small"><strong>Maturity label</strong> (emerging, established research, commercial with active research, laboratory/pilot, pilot/demonstration, established practice, and mixes) is a qualitative assessment recorded per signal together with its evidence note — open a signal to read that note. It describes the signal's recorded stage in this collection; it is not a growth measurement, a ranking, or a market estimate.</p>
+  </section>
+
   <div data-filterbar>
     <div class="controls">
       <input type="search" id="q" placeholder="Search trend signals…" aria-label="Search trends" />

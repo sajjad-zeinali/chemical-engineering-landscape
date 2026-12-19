@@ -7,13 +7,37 @@ import faculty from '../../data/faculty.json';
 import trends from '../../data/trends.json';
 import questions from '../../data/questions.json';
 import meta from '../../data/meta.json';
+import vocab from '../../data/vocab.json';
+import relations from '../../data/relations.json';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+// Iteration 63 (AUD60-03): problem-first entry. Application chips use only
+// recorded serves_application relations (same edges as /applications/);
+// counts are recorded relation counts, not relevance rankings.
+const servingCounts = new Map<string, Set<string>>();
+for (const r of relations as any[]) {
+  if (r.relation !== 'serves_application') continue;
+  if (!servingCounts.has(r.to_id)) servingCounts.set(r.to_id, new Set());
+  servingCounts.get(r.to_id)!.add(r.from_id);
+}
+const appChips = [...(vocab.applications as any[])]
+  .map((a: any) => ({ id: a.id, name: a.name, count: servingCounts.get(a.id)?.size || 0 }))
+  .filter((a: any) => a.count > 0)
+  .sort((x: any, y: any) => String(x.name).localeCompare(String(y.name)));
 ---
 <BaseLayout title="Guided Research Discovery" crumbs={[{label:'Explore'}]} description="Follow validated connections between research domains, fields, subfields, topics, researchers, publications, claims and sources.">
   <section class="explorer-head">
     <p class="eyebrow">Guided discovery</p>
     <h1>Explore research connections</h1>
     <p class="lede">Start with a research interest and follow the connections that actually exist in the collection: domains, fields, subfields, topics, researchers, publications, claims and their sources. Each step tells you why it is linked.</p>
+  </section>
+
+  <section class="panel info" aria-labelledby="problem-start-heading">
+    <h2 id="problem-start-heading">Start from a problem you care about</h2>
+    <p class="small muted">No record type needed. Pick an application area — each chip shows how many research fields are recorded as serving it in this release — then follow those fields to their questions, methods and researchers. Or describe the problem in your own words in <a href={base + 'search/'}>Search</a> (try “clean water”, “better batteries”, or “reduce carbon emissions”).</p>
+    <p>
+      {appChips.map((a: any, i: number) => <span>{i > 0 ? ' · ' : ''}<a href={base + 'applications/#' + a.id}>{a.name}</a> <span class="small muted">({a.count} field{a.count === 1 ? '' : 's'})</span></span>)}
+    </p>
+    <p class="small muted">Prefer the structured path? Use the record-type explorer below.</p>
   </section>
 
   <section class="panel explore-entry" aria-labelledby="start-heading">

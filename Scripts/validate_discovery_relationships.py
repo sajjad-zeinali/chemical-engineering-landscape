@@ -91,9 +91,28 @@ def main():
     checks.append(("Excluded unverified attribution present", 0))
 
     type_counts = collections.Counter(n["type"] for n in nodes.values())
-    if type_counts.get("subfield") != 301 or type_counts.get("claim") != 1000:
-        errors.append("Canonical node counts wrong: %d subfields, %d claims" %
-                      (type_counts.get("subfield", 0), type_counts.get("claim", 0)))
+    # Iteration 62: expected canonical counts are DERIVED from the
+    # authoritative release named by the graph itself
+    # (Data/Releases/<release>/), not hardcoded. The previous constants
+    # (301 subfields / 1000 claims) described the PHASE3 freeze baseline;
+    # CONTENT-RELEASE-1.11 canonically contains 1001 claims (the freeze
+    # baseline's 1000 plus the controlled overlay), so the stale constant
+    # failed against correct data. Deriving from the release keeps this
+    # check exact for every future release without editing the validator.
+    _rel_id = str(graph.get("release") or "")
+    _rel_dir = os.path.join(ROOT, "Data", "Releases", _rel_id)
+    _claims_file = os.path.join(_rel_dir, "registry", "claims.jsonl")
+    _fields_file = os.path.join(_rel_dir, "taxonomy", "fields.json")
+    if not _rel_id or not os.path.exists(_claims_file) or not os.path.exists(_fields_file):
+        errors.append("Cannot derive canonical counts: release files missing for %r" % _rel_id)
+    else:
+        _expected_claims = sum(1 for _line in open(_claims_file, encoding="utf-8") if _line.strip())
+        _rel_fields = load(_fields_file)
+        _expected_subfields = sum(len(_f.get("indicative_subfields") or []) for _f in _rel_fields)
+        if type_counts.get("subfield") != _expected_subfields or type_counts.get("claim") != _expected_claims:
+            errors.append("Canonical node counts wrong: %d subfields (expected %d), %d claims (expected %d)" %
+                          (type_counts.get("subfield", 0), _expected_subfields,
+                           type_counts.get("claim", 0), _expected_claims))
     checks.append(("Subfield / claim canonical nodes", "%d / %d" %
                    (type_counts.get("subfield", 0), type_counts.get("claim", 0))))
 

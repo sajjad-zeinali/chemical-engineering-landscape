@@ -9,6 +9,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <h1>Your research shortlist</h1>
     <p class="lede">Collect candidate research directions as you browse — fields, subfields, methods, technologies, research topics and research questions — then compare what this collection actually records about each one, side by side. Your shortlist is saved only in this browser (no account), and a comparison can be shared with a link that contains record IDs only.</p>
     <p class="small muted">Comparison shows recorded scope, registered connections, mapped researchers and evidence coverage. Counts describe this collection only — they do not measure importance or quality, and a missing record means the collection does not record it, not that it does not exist. There is no ranking or recommendation here.</p>
+    <p class="small muted">Scope of this comparison (Iteration 61): it covers research content and mapped researchers in this collection. It does not cover admissions, funding, vacancies, supervision availability or career outcomes — no such information is recorded here, and none should be inferred from these counts.</p>
   </section>
 
   <noscript>
@@ -52,6 +53,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <p class="panel warn small" id="cmp-prompt" hidden>Add one more shortlisted record to compare side by side — the preview below shows what the collection records for your current selection.</p>
     <div id="cmp-wrap" hidden>
       <p class="small muted cmp-scroll-hint" id="cmp-scroll-hint" hidden>Scroll sideways to see all comparison columns.</p>
+      <p class="small muted cmp-scroll-hint">How to read empty cells: <strong>—</strong> = not applicable to this record type · “Not recorded in this collection” = applies, but this collection holds no recorded value (a coverage fact, not a negative finding) · “Parent field” material is context only, never direct evidence for the record itself.</p>
       <div class="compare-table-wrap" tabindex="0" role="region" aria-label="Comparison table. Scroll sideways to see all columns.">
         <table class="compare-table" id="cmp-table">
           <caption class="sr-only">Side-by-side comparison of shortlisted research records. Each column is one record; each row is one recorded dimension. Parent-field rows are labelled as context, not direct evidence. Missing entries mean the collection records nothing for that dimension, which is not a judgement that it does not exist.</caption>
@@ -109,6 +111,29 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     const confirmNo = document.getElementById('confirm-no') as HTMLButtonElement;
 
     let records: Record<string, any> | null = null;
+    // Iteration 62: per-type shard loading. The manifest
+    // (compare-index.json) carries idTypes + shard files; only shards
+    // holding currently-viewed records are fetched (measured: a fields
+    // comparison downloads ~0.5 MB instead of the full 4.4 MB index).
+    let idTypes: Record<string, string> = {};
+    let shardIndex: Record<string, string> = {};
+    const loadedTypes = new Set<string>();
+    let loadSeq = 0;
+    async function ensureTypesFor(ids: string[]): Promise<void> {
+      if (!records) records = {};
+      const needed = [...new Set(ids.map(id => idTypes[id]).filter(Boolean))]
+        .filter(t => !loadedTypes.has(t) && shardIndex[t]);
+      if (!needed.length) return;
+      const shards = await Promise.all(needed.map(async t => {
+        const res = await fetch(basePath + shardIndex[t]);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      }));
+      shards.forEach((d: any, i: number) => {
+        Object.assign(records as Record<string, any>, d.records || {});
+        loadedTypes.add(needed[i]);
+      });
+    }
     let maxItems = 6;
     let viewedIds: string[] = [];
     let mode: 'personal' | 'shared' = 'personal';
@@ -172,8 +197,8 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       if (total <= shown) return '';
       return `<p class="small muted">Showing ${shown} of ${total} — <a href="${esc(href(recHref))}">full list on the record page →</a></p>`;
     }
-    const NA = '<span class="cell-na" aria-label="Not applicable to this record type">—</span>';
-    const NOT_REC = '<span class="cell-na">Not recorded in this collection</span>';
+    const NA = '<span class="cell-na" role="img" aria-label="Not applicable to this record type">—</span>';
+    const NOT_REC = '<span class="cell-na" role="img" aria-label="Not recorded in this collection">Not recorded in this collection</span>';
 
     function parseUrlIds(): string[] | null {
       const p = new URLSearchParams(location.search);
@@ -370,7 +395,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       if (rec.domain) lines.push(`Domain: <a href="${esc(href('domains/' + rec.domain.id + '/'))}">${esc(rec.domain.name)}</a>`);
       if (rec.parentField) lines.push(`Parent field: ${linkItem(rec.parentField)}`);
       if (rec.parentTopic) lines.push(`Topic: ${linkItem(rec.parentTopic)}`);
-      if (rec.kindCode) lines.push(`<span class="small muted">Vocabulary kind: ${esc(humanize(rec.kindCode))}</span>`);
+      if (rec.kindCode && rec.kindCode !== 'other') lines.push(`<span class="small muted">Vocabulary kind: ${esc(humanize(rec.kindCode))}</span>`);
       if (rec.type === 'field') lines.push(`<span class="small muted">A field is a documented area of chemical engineering research in this collection.</span>`);
       return lines.join('<br />');
     }
@@ -470,7 +495,12 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       }
       const a = rec.applications;
       if (!a?.mode) return NA;
-      if (!a.items?.length) return NOT_REC;
+      // Iteration 61 (AUD60-02): §F excerpt from the field document sits
+      // below the registered application areas when present.
+      const fText = rec.type === 'field' && rec.applicationsText
+        ? `<p class="small" style="margin:6px 0 0"><span class="small muted">From §F of the field document:</span> ${esc(rec.applicationsText)}</p>`
+        : '';
+      if (!a.items?.length) return fText || NOT_REC;
       if (a.mode === 'parent' && ctx) {
         const pref = parentColRef(ctx, rec, 'application areas');
         if (pref) return pref;
@@ -483,7 +513,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       const prefix = a.mode === 'parent'
         ? `<p class="small muted" style="margin:2px 0">Application areas named for the parent field</p>` : '';
       rememberSig(ctx, rec, asig);
-      return `${prefix}<ul>${a.items.map((it: any) => `<li><a href="${esc(href(it.href))}">${esc(it.title)}</a></li>`).join('')}</ul>${moreLine(a.total || 0, a.items.length, rec.href)}`;
+      return `${prefix}<ul>${a.items.map((it: any) => `<li><a href="${esc(href(it.href))}">${esc(it.title)}</a></li>`).join('')}</ul>${moreLine(a.total || 0, a.items.length, rec.href)}${fText}`;
     }
 
     function researchersCell(rec: any) {
@@ -569,9 +599,15 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       }
       const page = `<a href="${esc(href(rec.href))}">record page</a>`;
       if (rec.type === 'field') {
+        // Iteration 61 (AUD60-02): headline limitations excerpted verbatim
+        // from §G of the field document at build time. Absent only when the
+        // document section yields no usable prose.
+        if (rec.limitationsText) {
+          return `<p style="margin:0">${esc(rec.limitationsText)}</p><span class="cell-kind">Headline limitations from §G of the field document (excerpt) — <a href="${esc(href(rec.href))}">record page →</a></span>`;
+        }
         return rec.docStatusCode === 'PARTIAL'
           ? `<p style="margin:0">Documentation partial: the scientific core is documented, but some subfields, industrial-scale data or recent sources are still unavailable in this collection. See the scope notes on the ${page}.</p>`
-          : `<p style="margin:0">No limitation text is recorded as structured comparison data for this field — see the scope and evidence notes on the ${page}.</p>`;
+          : `<p style="margin:0">No limitation text could be excerpted from this field's document (§G) — see the scope and evidence notes on the ${page}.</p>`;
       }
       if (rec.type === 'subfield' && !(rec.evidence?.directClaims)) {
         return `<p style="margin:0">Direct-evidence gap: no claim is registered for this subfield in this collection (coverage fact). Parent-field context in this table is not direct evidence.</p>`;
@@ -748,7 +784,14 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
     window.addEventListener('cerl:shortlist-change', () => {
       if (mode === 'personal' && records) {
-        viewedIds = validate(api()?.getIds?.() ?? []);
+        const seq = ++loadSeq;
+        const cand = api()?.getIds?.() ?? [];
+        void ensureTypesFor(cand).then(() => {
+          if (seq !== loadSeq) return;
+          viewedIds = validate(cand);
+          renderAll();
+        }).catch(() => { if (seq === loadSeq) renderAll(); });
+        return;
       }
       renderAll();
     });
@@ -757,15 +800,15 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     });
     window.addEventListener('popstate', () => {
       if (!records) return;
+      const seq = ++loadSeq;
       const fromUrl = parseUrlIds();
-      if (fromUrl !== null) {
-        mode = 'shared';
-        viewedIds = validate(fromUrl);
-      } else {
-        mode = 'personal';
-        viewedIds = validate(api()?.getIds?.() ?? []);
-      }
-      renderAll();
+      const cand = fromUrl !== null ? fromUrl : (api()?.getIds?.() ?? []);
+      void ensureTypesFor(cand).then(() => {
+        if (seq !== loadSeq) return;
+        mode = fromUrl !== null ? 'shared' : 'personal';
+        viewedIds = validate(cand);
+        renderAll();
+      }).catch(() => { if (seq === loadSeq) renderAll(); });
     });
 
     async function loadIndex() {
@@ -775,8 +818,19 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
         const res = await fetch(basePath + 'compare-index.json');
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const data = await res.json();
-        records = data.records || {};
         if (typeof data.max === 'number' && data.max > 0) maxItems = data.max;
+        records = {};
+        loadedTypes.clear();
+        if (data.records && !data.shards) {
+          // Legacy single-file manifest fallback (pre-shard index).
+          records = data.records;
+        } else {
+          idTypes = data.idTypes || {};
+          shardIndex = data.shards || {};
+          const fromUrl0 = parseUrlIds();
+          const initial = fromUrl0 !== null ? fromUrl0 : (api()?.getIds?.() ?? []);
+          await ensureTypesFor(initial);
+        }
         const fromUrl = parseUrlIds();
         if (fromUrl !== null) {
           mode = 'shared';

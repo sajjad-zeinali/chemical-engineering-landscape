@@ -495,17 +495,47 @@
     },
     {
       "path": "Site/public/discovery-index.json",
-      "sha256": "20c43ebf4fa274f8fe40d121cb6ab2f1af0ee90524b5843a4374ef06d10a0eeb",
+      "sha256": "01499f540b6fb695d29ae16d5d3e368089ae356414116081253b25633c091a96",
       "records": 2972
     },
     {
       "path": "Site/public/compare-index.json",
-      "sha256": "652ee0ae768aa61e355b55609e74eaff04c54ebf2a41b15b1e2ff3283a3d35bf",
+      "sha256": "07b542c344957c5385e9f9da25bbac7284352f546d8d7da0b56d13c4ab319144",
       "records": null
     },
     {
       "path": "Site/public/tier3-contexts.json",
       "sha256": "343889b03f5ceeb1f3c695811974b7d559c1124f7f9ecf6211159299553fc60a",
+      "records": null
+    },
+    {
+      "path": "Site/public/compare-index/field.json",
+      "sha256": "12cf6b25cf044b59df776d8e139fd5b3afc017011989bf8f8b90c05fdf12d09f",
+      "records": null
+    },
+    {
+      "path": "Site/public/compare-index/method.json",
+      "sha256": "f60d78e6aadc446b9208b4d643156db84df5f4bdd39d040050b1f9eee909724e",
+      "records": null
+    },
+    {
+      "path": "Site/public/compare-index/question.json",
+      "sha256": "5550646ef6f6e95c0de3435dcf3782ce3e69a0acd0256f606e3916a61d146e8f",
+      "records": null
+    },
+    {
+      "path": "Site/public/compare-index/subfield.json",
+      "sha256": "c3568cc84c2b842252969de9d14ce98a42b7cf60b525223fbdbd7a5e26e39fb8",
+      "records": null
+    },
+    {
+      "path": "Site/public/compare-index/technology.json",
+      "sha256": "6d92ca9641cfcafa6b6c21a3061972ef8548f6f228888000c4fe6ed3ebed7867",
+      "records": null
+    },
+    {
+      "path": "Site/public/compare-index/topic.json",
+      "sha256": "a680456b183d2df22a18d97280549662a2e0795dfcbbc7f572dcd4578f8462d5",
       "records": null
     },
     {
@@ -540,7 +570,7 @@
     },
     {
       "path": "Site/public/search-index/method.json",
-      "sha256": "923fa6a8e5f8b45548952225463d7d670c9eb0f32d3574da1da1adfba37beb9a",
+      "sha256": "94b0b4f2f398a0b65a8f14cab9beac5f1fe0670a6bd5bbb86cade82429617c13",
       "records": null
     },
     {
@@ -565,7 +595,7 @@
     },
     {
       "path": "Site/public/search-index/technology.json",
-      "sha256": "2b481fbc61e4a2a37542112fa863ba558676057baa24089b3329c83abf0b32f7",
+      "sha256": "ea793e973202343948fd42f9289278a19a7a7b944f213588c6d72de36199e3c7",
       "records": null
     },
     {

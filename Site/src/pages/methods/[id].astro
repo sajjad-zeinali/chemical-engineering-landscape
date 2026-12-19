@@ -65,7 +65,7 @@ const cleanEduText = (t: any) => String(t || '').replace(/\[(?:CLM|SRC|QST)-[^\]
 const vocabEdu = !eduEntry && item.educational ? item.educational : null;
 ---
 <BaseLayout title={`${item.name} — Method`} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Methods',href:'evidence/#methods'},{label:item.id}]}>
-  <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span><Badge kind={item.kind} text={item.kind || 'method'} /></div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span>{item.kind && item.kind !== 'other' && <Badge kind={item.kind} text={item.kind} />}</div>
   <h1>{item.name}</h1>
   <p class="lede">{ledeText}</p>
   <ShortlistToggle id={item.id} type="method" title={item.name} />
@@ -80,7 +80,11 @@ const vocabEdu = !eduEntry && item.educational ? item.educational : null;
       {vocabEdu.engineering_purpose && <p><strong>Purpose in research use:</strong>{' '}<TermGlossText text={cleanEduText(vocabEdu.engineering_purpose)} uid="vocab-purpose" /></p>}
       {vocabEdu.applications && <><h3>Where it appears</h3><p><TermGlossText text={cleanEduText(vocabEdu.applications)} uid="vocab-app" /></p></>}
       {vocabEdu.limitations && <><h3>Limitations</h3><p><TermGlossText text={cleanEduText(vocabEdu.limitations)} uid="vocab-limit" /></p></>}
-      {vocabEdu.prerequisites && <p class="small"><strong>Background that helps:</strong>{' '}{cleanEduText(vocabEdu.prerequisites)}</p>}
+      {vocabEdu.prerequisites && <>
+        <h3>Prerequisite background recorded for this method</h3>
+        <p>{cleanEduText(vocabEdu.prerequisites)}</p>
+        <p class="small muted">As recorded in the vocabulary explanation for this method. This names background knowledge associated with using the method; it is not a structured learning sequence, and no prerequisite relationship has been inferred beyond what is recorded here.</p>
+      </>}
     </section>
   )}
 
@@ -88,7 +92,7 @@ const vocabEdu = !eduEntry && item.educational ? item.educational : null;
     <h2>What this method is in this collection</h2>
     <p>A method is a way of investigating or analysing a chemical system. This page records the vocabulary entry and the fields whose documents register it as a method they use. Using a method does not redefine a field, and no method-specific scientific claim is added here.</p>
     <table><tbody>
-      <tr><th scope="row">Type</th><td>{item.kind || 'not recorded'}</td></tr>
+      <tr><th scope="row">Type</th><td>{item.kind === 'other' ? 'Not classified in the vocabulary' : (item.kind || 'not recorded')}</td></tr>
       <tr><th scope="row">Also known as</th><td class="mono small">{(item.aliases || []).join(', ') || '—'}</td></tr>
       <tr><th scope="row">Definition in {meta.release_id}</th><td>{definition ? 'Recorded in the vocabulary entry above.' : `Not recorded. Across the vocabulary, ${methodsWithDefinition} of ${(vocab.methods as any[]).length} methods carry a definition of at least ten words; shorter entries are scope phrases, and the rest are name, kind and (where present) aliases only. No definition has been invented for this page.`}</td></tr>
       <tr><th scope="row">Sources in vocabulary</th><td>{(item.source_ids || []).length ? `${(item.source_ids || []).length} recorded (listed below)` : 'None attached to this vocabulary entry'}</td></tr>

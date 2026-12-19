@@ -17,8 +17,7 @@ const body = encodeURIComponent([
 ].join('\n'));
 const href = `https://github.com/sajjad-zeinali/chemical-engineering-landscape/issues/new?title=${title}&body=${body}`;
 ---
-<p class="correction-link no-print">
-  <span>Spotted an error in record <span class="mono">{recordId}</span>?</span>
-  <a href={href} rel="noopener" target="_blank">Report a correction ↗</a>
-  <span>Corrections are checked against sources and, if accepted, published in a new content release — published releases are never edited. See the <a href="https://github.com/sajjad-zeinali/chemical-engineering-landscape/blob/main/CONTRIBUTING.md" rel="noopener" target="_blank">contribution guide ↗</a>.</span>
+<p class="correction-link no-print small muted">
+  <span>Spotted an error in record <span class="mono">{recordId}</span>? <a href={href} rel="noopener" target="_blank">Report a correction ↗</a></span>
+  <span> · How corrections are <a href="https://github.com/sajjad-zeinali/chemical-engineering-landscape/blob/main/CONTRIBUTING.md" rel="noopener" target="_blank">reviewed ↗</a></span>
 </p>

@@ -462,6 +462,10 @@ dialog.confirm-dialog {
 dialog.confirm-dialog::backdrop { background: rgba(3,6,10,.7); }
 dialog.confirm-dialog .dialog-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
 @media (max-width: 640px) {
+  /* Iteration 63 (AUD60-13): primary nav wraps instead of hiding items
+     behind an invisible sideways scroll (scrollbar was suppressed). */
+  .header-inner { flex-wrap: wrap; padding: 8px 0; }
+  nav.mainnav { flex-wrap: wrap; overflow-x: visible; flex-basis: 100%; }
   .shortlist-link { min-height: 44px; }
   .shortlist-toggle.compact { min-height: 36px; }
   .compare-table th.row-label { min-width: 130px; max-width: 130px; }

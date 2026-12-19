@@ -38,6 +38,44 @@ const allSourceIds = Array.from(new Set(person.primary_fields.concat(person.seco
 const basisSourceCount = allSourceIds.length;
 const pubsById = new Map((pubs as any[]).map((p: any) => [p.id, p]));
 
+// Iteration 61 (AUD60-01): plain-language basis per mapping, derived only
+// from the recorded signals + linked publications' DOI status. The full
+// recorded audit note remains available in a collapsed "Audit detail"
+// disclosure in each row; nothing is removed or upgraded.
+const plainBasis = (a: any): string | null => {
+  const s = a?.signals;
+  if (!s) return null;
+  const parts: string[] = [];
+  if (s.publication_title_hits != null) parts.push(`based on ${s.publication_title_hits} publication-title match${s.publication_title_hits === 1 ? '' : 'es'} in the recorded publication list`);
+  if (s.core_area_hit === true) parts.push('core research area recorded');
+  else if (s.core_area_hit === false) parts.push('no core-area hit recorded');
+  if (s.declared_area_hit === true) parts.push('declared research area also records this field');
+  else if (s.declared_area_hit === false) parts.push('declared area does not record this field');
+  const pubIds = (a.evidence || []).map((e: string) => String(e).match(/^(?:PUB:)?(PUB-\d+)$/)?.[1]).filter(Boolean) as string[];
+  const pubs = pubIds.map(id => pubsById.get(id)).filter(Boolean) as any[];
+  if (pubs.length) parts.push(pubs.some(p => p.doi_status_normalized === 'REAL_DOI' && p.doi_value)
+    ? 'at least one linked publication has a recorded DOI'
+    : 'no linked publication has a verified DOI recorded (see the publication page)');
+  return parts.length ? parts.join('; ') : null;
+};
+// Iteration 61 (AUD60-01): how many of THIS researcher's fields each linked
+// publication grounds — one paper can support mappings in several fields,
+// which the tier headings alone do not show.
+const pubFieldGrounding = new Map<string, string[]>();
+for (const key of ['primary_fields', 'secondary_fields', 'occasional_fields'] as const) {
+  for (const a of (person[key] || []) as any[]) {
+    for (const e of (a.evidence || []) as string[]) {
+      const m = String(e).match(/^(?:PUB:)?(PUB-\d+)$/);
+      if (m) {
+        const arr = pubFieldGrounding.get(m[1]) || [];
+        const fname = fieldName[a.field_id] || a.field_id;
+        if (!arr.includes(fname)) arr.push(fname);
+        pubFieldGrounding.set(m[1], arr);
+      }
+    }
+  }
+}
+
 const mappingKeys = ['primary_fields', 'secondary_fields', 'occasional_fields', 'unverified_claims'] as const;
 const mappingHeadings: Record<string,string> = {
   primary_fields: 'Primary fields',
@@ -112,12 +150,12 @@ const limitations = [
             <td>{a.attribution_status ? <StatusBadge group="attribution" code={a.attribution_status} /> : <span class="small muted">No separate qualification</span>}</td>
             <td class="small">{a.evidence_strength ? evidenceStrengthLabel(a.evidence_strength) : '—'}</td>
             <td class="small">{(a.evidence || []).length ? (a.evidence || []).slice(0,4).map((e: string) => { const m = String(e).match(/^(?:PUB:)?(PUB-\d+)$/); return m ? <span><a href={base + 'publications/' + m[1] + '/'}>{pubsById.get(m[1])?.title || m[1]}</a>{' '}</span> : <span>{String(e)}{' '}</span>; }) : '—'}</td>
-            <td class="small muted">{a.signals ? <>Signals: {[
+            <td class="small muted">{plainBasis(a) && <><strong>In plain terms:</strong> {plainBasis(a)}. </>}<details><summary class="small">Audit detail (recorded notes)</summary><span>{a.signals ? <>Signals: {[
               a.signals.publication_title_hits != null ? `${a.signals.publication_title_hits} publication-title match${a.signals.publication_title_hits === 1 ? '' : 'es'} in the recorded publication list` : null,
               a.signals.core_area_hit === true ? 'core research area recorded' : a.signals.core_area_hit === false ? 'no core-area hit recorded' : null,
               a.signals.declared_area_hit === true ? 'declared research area also records this field' : a.signals.declared_area_hit === false ? 'declared area does not record this field' : null,
               a.signals.evidence_rows != null ? `${a.signals.evidence_rows} evidence row${a.signals.evidence_rows === 1 ? '' : 's'}` : null,
-            ].filter(Boolean).join('; ')}. </> : null}{a.rationale}{(a.unresolved || []).length ? ' · ' + a.unresolved.join('; ') : ''}{a.audit_note ? ' · ' + a.audit_note : ''}{a.evidence_basis ? ' · basis: ' + a.evidence_basis : ''}{a.primary_evidence_review ? ' · ' + a.primary_evidence_review : ''}</td>
+            ].filter(Boolean).join('; ')}. </> : null}{a.rationale}{(a.unresolved || []).length ? ' · ' + a.unresolved.join('; ') : ''}{a.audit_note ? ' · ' + a.audit_note : ''}{a.evidence_basis ? ' · basis: ' + a.evidence_basis : ''}{a.primary_evidence_review ? ' · ' + a.primary_evidence_review : ''}</span></details></td>
           </tr>)}
         </tbody>
       </table>
@@ -143,7 +181,7 @@ const limitations = [
           ? <a href={'https://doi.org/' + p.doi_value} rel="noopener">{p.doi_value}</a>
           : <StatusBadge group="doi" code={p.doi_status_normalized || 'DOI_NOT_AVAILABLE'} />}</span><br />
         <span class="small"><StatusBadge group="authorship" code={p.authorship_status} /> <span class="status-note">{p.authorship_status === 'AUTHORSHIP_VERIFIED' ? 'Checked against bibliographic records, not full-text proof.' : 'The author list is qualified; see the publication page.'}</span></span><br />
-        <span class="small muted">Source identifiers: {(p.source_ids_parent || []).join(', ') || 'not recorded'}</span>
+        <span class="small muted">Source identifiers: {(p.source_ids_parent || []).join(', ') || 'not recorded'}{(pubFieldGrounding.get(p.id) || []).length > 1 && <> · This publication also grounds this researcher's mapping in: {(pubFieldGrounding.get(p.id) || []).join('; ')}</>}</span>
       </li>)}
     </ul>
   ) : <p class="muted">No publication is linked to this researcher in the available evidence.</p>}

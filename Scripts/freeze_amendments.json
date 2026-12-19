@@ -1,0 +1,181 @@
+{
+  "freeze_id": "PHASE3-FREEZE-2026-12-12",
+  "policy": "Append-only governance amendments. Canonical scientific data (Data/** and Global_Research_Taxonomy/**) can NEVER be amended: any mismatch there remains a hard failure. Only frozen-report and build-tooling entries may be amended, each with category, action, reason, date, authority, and before/after hashes. The frozen manifest itself is never edited.",
+  "amendments": [
+    {
+      "path": "Reports/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json",
+      "category": "frozen-report",
+      "action": "hash-refreshed",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 freeze governance; git commit 858d0a9 (CONTENT-RELEASE-1.7 path-privacy normalization, 2026-12-17) post-dates the 2026-12-12 freeze",
+      "reason": "Legitimate post-freeze normalization recorded in git history; frozen manifest intentionally left unedited, refresh recorded here with before/after hashes instead",
+      "manifest_sha256": "8db90342a284847d9d762e0ff3841acc0eb5c09eb93772f2c19cdcd235a743b3",
+      "current_sha256": "fd0412dc68e88b86e1c69efd5f7064012f570065319499e6de2bfd6609ca24bb"
+    },
+    {
+      "path": "Scripts/_phase1_1_bi_registry_append.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion. Note: current file hash already differed from the freeze hash before archival (snapshot line-ending/content drift; git shows only the 2026-12-17 initial-snapshot commit for this file).",
+      "manifest_sha256": "67a37ead212ffe22bc841e35ab0ad8d8feac976bcf4855aee87835d220ba5719",
+      "current_sha256": "e0646e4a58c5fa9fec2372efc30e4d27de2c7761823dda2db620c97a8da7643b",
+      "new_location": "Scripts/archive/_phase1_1_bi_registry_append.py"
+    },
+    {
+      "path": "Scripts/audit_phase1_1_integrity.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "1d27af226519bc2bb1391616ef14854ad570c366298de66e355324b7ccfe67b9",
+      "current_sha256": "1d27af226519bc2bb1391616ef14854ad570c366298de66e355324b7ccfe67b9",
+      "new_location": "Scripts/archive/audit_phase1_1_integrity.py"
+    },
+    {
+      "path": "Scripts/build_gap_matrix.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "d29b38e6baec7586e511ed117d55a647590d26fe5911efdbc7d63ef59f0ec206",
+      "current_sha256": "d29b38e6baec7586e511ed117d55a647590d26fe5911efdbc7d63ef59f0ec206",
+      "new_location": "Scripts/archive/build_gap_matrix.py"
+    },
+    {
+      "path": "Scripts/build_phase1_progress.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "4170662b216fbd285a5727ff779f3ec39a36191d107407e7cb46f2bb4e316920",
+      "current_sha256": "4170662b216fbd285a5727ff779f3ec39a36191d107407e7cb46f2bb4e316920",
+      "new_location": "Scripts/archive/build_phase1_progress.py"
+    },
+    {
+      "path": "Scripts/build_phase2_derived.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion. Note: current file hash already differed from the freeze hash before archival (snapshot line-ending/content drift; git shows only the 2026-12-17 initial-snapshot commit for this file).",
+      "manifest_sha256": "32a09fd1a5d96d9a243cdeafbc5c5d844ba8e2e7b89189ae76335d1f7ae970f9",
+      "current_sha256": "ee5f2588cd4292b36be319c9c59096aa2c6a67b1897bfb1e884ce913a88d79eb",
+      "new_location": "Scripts/archive/build_phase2_derived.py"
+    },
+    {
+      "path": "Scripts/build_phase2_mapping.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "b898ea0d509c5b8bee0cd3779d5b254b2572e22e39244eb0aa0e4f72bb95616e",
+      "current_sha256": "b898ea0d509c5b8bee0cd3779d5b254b2572e22e39244eb0aa0e4f72bb95616e",
+      "new_location": "Scripts/archive/build_phase2_mapping.py"
+    },
+    {
+      "path": "Scripts/build_phase2_trends.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "8af9a60c85b7fe782bbfe7fecbde561860b780d02368633b127ce3f78048a724",
+      "current_sha256": "8af9a60c85b7fe782bbfe7fecbde561860b780d02368633b127ce3f78048a724",
+      "new_location": "Scripts/archive/build_phase2_trends.py"
+    },
+    {
+      "path": "Scripts/build_phase3_freeze_manifest.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "31adc33645b2cdb77ae50e2bf6962b8207c6e1931d8406e4bffe252d9c2721f8",
+      "current_sha256": "31adc33645b2cdb77ae50e2bf6962b8207c6e1931d8406e4bffe252d9c2721f8",
+      "new_location": "Scripts/archive/build_phase3_freeze_manifest.py"
+    },
+    {
+      "path": "Scripts/build_phase3_registers.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "443eecd3bf6a0d6d20caf0229ad58f19474ebb06c234374877837cdcb24c513b",
+      "current_sha256": "443eecd3bf6a0d6d20caf0229ad58f19474ebb06c234374877837cdcb24c513b",
+      "new_location": "Scripts/archive/build_phase3_registers.py"
+    },
+    {
+      "path": "Scripts/build_taxonomy_baseline.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "e455a2321f38a5ccde8757ed82039489e7702f52d8b34716b2cb030acbccef6d",
+      "current_sha256": "e455a2321f38a5ccde8757ed82039489e7702f52d8b34716b2cb030acbccef6d",
+      "new_location": "Scripts/archive/build_taxonomy_baseline.py"
+    },
+    {
+      "path": "Scripts/finalize_phase1_1_status.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "81c40ef9bfb5263980fe88db6a3780caf6b99d132f37bb6ca86c8e8018cf8201",
+      "current_sha256": "81c40ef9bfb5263980fe88db6a3780caf6b99d132f37bb6ca86c8e8018cf8201",
+      "new_location": "Scripts/archive/finalize_phase1_1_status.py"
+    },
+    {
+      "path": "Scripts/fix_generated_report_encoding.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "51ec0adb835f4600780cc522bb04e6088c807f28ab8bbfb7de018163f4324428",
+      "current_sha256": "51ec0adb835f4600780cc522bb04e6088c807f28ab8bbfb7de018163f4324428",
+      "new_location": "Scripts/archive/fix_generated_report_encoding.py"
+    },
+    {
+      "path": "Scripts/merge_phase1_registries.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "8e135dd7dcbf0b90e489631efbbd75ae1a832c0c6d041aeb5cfed20eed15a006",
+      "current_sha256": "8e135dd7dcbf0b90e489631efbbd75ae1a832c0c6d041aeb5cfed20eed15a006",
+      "new_location": "Scripts/archive/merge_phase1_registries.py"
+    },
+    {
+      "path": "Scripts/reconcile_phase3_coverage.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "efab9b303abd610f60e5de79ca34d8ee4511676128814f25a6f9e83148427b74",
+      "current_sha256": "efab9b303abd610f60e5de79ca34d8ee4511676128814f25a6f9e83148427b74",
+      "new_location": "Scripts/archive/reconcile_phase3_coverage.py"
+    },
+    {
+      "path": "Scripts/register_proposed_methods.py",
+      "category": "build-tooling",
+      "action": "archived",
+      "date": "2026-12-19",
+      "authority": "Iteration 62 legacy-script disposition (zero live references in CI, docs, scripts, or Site/src; Phase-3 programme outputs frozen in Data/)",
+      "reason": "Operationally obsolete one-off Phase-1/2/3 builder; archived to Scripts/archive/ for reproducibility history. Path remains protected by this amendment entry, not by silent deletion.",
+      "manifest_sha256": "8c183363759432819db8636fe57f648ac59f4b5a7e80461f0152ea098dd0ffb9",
+      "current_sha256": "8c183363759432819db8636fe57f648ac59f4b5a7e80461f0152ea098dd0ffb9",
+      "new_location": "Scripts/archive/register_proposed_methods.py"
+    }
+  ]
+}

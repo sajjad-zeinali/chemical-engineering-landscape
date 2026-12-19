@@ -235,13 +235,36 @@ import meta from '../../data/meta.json';
     }
     function stemToks(v: any): string[] { return norm(v).split(' ').filter(Boolean).map(stemToken); }
     function filtToks(ts: string[]): string[] { return ts.filter(t => !STOPWORDS.has(t)); }
+    // Iteration 61 (AUD60-03): small vocabulary-grounded expansion.
+    // Every alternate is a term that occurs in the collection's own
+    // vocabulary (application names e.g. APP-002 "CO₂ utilization", field
+    // names e.g. FLD-EN-05 "Carbon Capture…", FLD-EN-06 "Air Pollution
+    // Control", APP-006 "pharmaceutical manufacturing"). Expansion only
+    // widens coverage — original stems still score highest — and the
+    // applied expansions are shown to the user above the results.
+    const EXPANSIONS: Record<string, string[]> = {
+      emission: ['capture', 'co2'],
+      carbon: ['co2'],
+      climate: ['carbon', 'capture'],
+      pollution: ['emission', 'capture'],
+      medicine: ['pharmaceutical'],
+      drug: ['pharmaceutical'],
+      plastic: ['polymer'],
+    };
+    const EXPANSION_DISPLAY: Record<string, string> = { co2: 'CO₂' };
     function prepQuery(raw: string) {
       const phraseRaw = norm(raw);
       let stems = phraseRaw.split(' ').filter(Boolean).map(stemToken);
       if (stems.length >= 3) { const f = filtToks(stems); if (f.length) stems = f; }
       const core = [...stems];
       while (core.length > 1 && GENERIC_SUFFIX.has(core[core.length - 1])) core.pop();
-      return { phraseRaw, stems, core };
+      const alts = new Map<string, string[]>();
+      const applied: { from: string; to: string[] }[] = [];
+      for (const t of new Set(stems)) {
+        const ex = EXPANSIONS[t];
+        if (ex?.length) { alts.set(t, ex); applied.push({ from: t, to: ex }); }
+      }
+      return { phraseRaw, stems, core, alts, applied };
     }
     function isSubseq(needle: string[], hay: string[]): boolean {
       if (!needle.length) return true;
@@ -253,7 +276,7 @@ import meta from '../../data/meta.json';
       return (' ' + hayToks.join(' ') + ' ').includes(' ' + phrase + ' ');
     }
     type Scored = { s: number; why: string[] };
-    function scoreRecord(x: any, pq: { phraseRaw: string; stems: string[]; core: string[] }): Scored {
+    function scoreRecord(x: any, pq: { phraseRaw: string; stems: string[]; core: string[]; alts?: Map<string, string[]> }): Scored {
       const qstems = pq.stems, core = pq.core, phraseRaw = pq.phraseRaw;
       const n = qstems.length, qset = new Set(qstems), coreSet = new Set(core);
       const titleTAll = stemToks(x.title), titleT = filtToks(titleTAll), titleSet = new Set(titleTAll);
@@ -266,9 +289,12 @@ import meta from '../../data/meta.json';
       const idSet = new Set(stemToks(x.id));
       const titleAlias = new Set([...titleSet, ...aliasSet]);
       const allSet = new Set([...titleAlias, ...ctxSet, ...textSet, ...idSet]);
+      // Iteration 61: a stem counts as covered by its own token or by one
+      // of its vocabulary-grounded alternates (see EXPANSIONS above).
+      const altHit = (set: Set<string>, t: string) => set.has(t) || (pq.alts?.get(t) || []).some(a => set.has(a));
       const covTitle = n ? [...qset].filter(t => titleAlias.has(t)).length / n : 0;
-      const covCoreTitle = coreSet.size ? [...coreSet].filter(t => titleAlias.has(t)).length / coreSet.size : 0;
-      const covAll = n ? [...qset].filter(t => allSet.has(t)).length / n : 0;
+      const covCoreTitle = coreSet.size ? [...coreSet].filter(t => altHit(titleAlias, t)).length / coreSet.size : 0;
+      const covAll = n ? [...qset].filter(t => altHit(allSet, t)).length / n : 0;
       const sPhrase = qstems.join(' ');
       const phraseInTitle = containsPhrase(titleT, sPhrase);
       const phraseInAlias = aliasStrs.some(a => containsPhrase(filtToks(stemToks(a)), sPhrase));
@@ -290,9 +316,13 @@ import meta from '../../data/meta.json';
       const ef = tw <= 8 ? 1.25 : (tw <= 16 ? 1.0 : 0.6);
       let s = 0;
       for (const t of qstems) {
+        const alts = pq.alts?.get(t) || [];
         if (titleAlias.has(t)) s += 50;
+        else if (alts.some(a => titleAlias.has(a))) { s += 30; if (!why.includes('related collection term')) why.push('related collection term'); }
         else if (ctxSet.has(t)) s += 25;
+        else if (alts.some(a => ctxSet.has(a))) s += 15;
         else if (textSet.has(t)) s += 8;
+        else if (alts.some(a => textSet.has(a))) s += 5;
       }
       if (n > 1) {
         const seq = (ef >= 1.0 && isSubseq(qstems, titleT)) ? (titleT[0] === qstems[0] ? 300 : 200) : 0;
@@ -452,7 +482,7 @@ import meta from '../../data/meta.json';
       </article>`;
     }
 
-    function render(matches: Entry[], shown: Entry[], terms: string[]) {
+    function render(matches: Entry[], shown: Entry[], terms: string[], notice?: string) {
       if (!shown.length) {
         const hasQuery = terms.length > 0;
         const filtered = ids.some(k => controls[k].value);
@@ -484,7 +514,12 @@ import meta from '../../data/meta.json';
         for (const e of matches) counts.set(e.x.type, (counts.get(e.x.type) || 0) + 1);
         const summary = TYPE_ORDER.filter(t => counts.has(t))
           .map(t => `${esc(TYPE_LABELS[t] || t)} ${counts.get(t)}`).join(' · ');
-        resultsEl.innerHTML = `<p class="small muted">${summary}</p><div class="result-grid">` +
+        // Iteration 61 (AUD60-03): no silent dead ends — expansion is
+        // disclosed, and a very small result set says so with next steps.
+        const fewNote = matches.length > 0 && matches.length <= 4
+          ? `<p class="small muted">Few matches in this collection (${matches.length}). The collection may use different wording for this idea — try a single broader term, or browse <a href="${esc(basePath + 'applications/')}">Applications</a> and <a href="${esc(basePath + 'taxonomy/')}">Fields</a>.</p>`
+          : '';
+        resultsEl.innerHTML = `${notice ? `<p class="small muted">${esc(notice)}</p>` : ''}${fewNote}<p class="small muted">${summary}</p><div class="result-grid">` +
           shown.map(e => resultCard(e.x, e.why)).join('') + '</div>';
       } else {
         const groups = new Map<string, any[]>();
@@ -534,12 +569,17 @@ import meta from '../../data/meta.json';
       }
       if (seq !== runSeq) return;
       let matched: Entry[] = [];
+      let searchNotice = '';
       if (terms.length === 0 || tooShort) {
         // Empty query with a type/domain filter is ordinary browsing; a
         // lone 1-character query reaching here also has another filter.
         matched = index.filter(matchFilters).map(x => ({ x, s: 0, why: [] as string[] }));
       } else {
         const pq = prepQuery(raw);
+        if (pq.applied.length) {
+          const fmt = (t: string) => EXPANSION_DISPLAY[t] || t;
+          searchNotice = 'Including results for related collection terms — ' + pq.applied.map(a => `${fmt(a.to[0])}${a.to.length > 1 ? ' / ' + a.to.slice(1).map(fmt).join(', ') : ''} (matched from your “${a.from}”)`).join('; ') + '. Your own terms still score highest.';
+        }
         const hitDomain = domainPrefixHit(pq.core);
         const tord = (t: string) => { const i = TYPE_ORDER.indexOf(t); return i < 0 ? 99 : i; };
         matched = index.map((x, i) => {
@@ -560,7 +600,7 @@ import meta from '../../data/meta.json';
         : (tooShort && !hasOtherFilter)
           ? 'Keep typing — at least two characters'
           : shown.length < matched.length ? `${shown.length} shown of ${matched.length}` : label;
-      render(matched, shown, terms);
+      render(matched, shown, terms, searchNotice);
     }
 
     function writeUrl(push: boolean) {

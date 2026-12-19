@@ -22,11 +22,25 @@ errors, warnings, checks = [], [], []
 freeze = load("Data/PHASE3_DATA_FREEZE_MANIFEST.json")
 checks.append(("Freeze ID recorded", freeze["freeze_id"]))
 
-# 1. frozen inputs
+# 1. frozen inputs (Iteration 62 governance: an entry may be excused only
+# by a hash-refreshed amendment for the frozen-report category whose
+# recorded current hash matches the file; canonical-data entries are
+# never excused here -- see Scripts/verify_freeze_checksums.py)
+_amended_frozen = []
+try:
+    _amendments = {a["path"]: a for a in load("Scripts/freeze_amendments.json").get("amendments", [])}
+except Exception:
+    _amendments = {}
 bad = []
 for f in freeze.get("files", []):
     p = os.path.join(ROOT, f["path"])
-    if not os.path.exists(p) or sha(p) != f["sha256"]: bad.append(f["path"])
+    if os.path.exists(p) and sha(p) == f["sha256"]: continue
+    _a = _amendments.get(f["path"])
+    if (_a and _a.get("category") == "frozen-report" and _a.get("action") == "hash-refreshed"
+            and os.path.exists(p) and sha(p) == _a.get("current_sha256")):
+        _amended_frozen.append(f["path"]); continue
+    bad.append(f["path"])
+if _amended_frozen: checks.append(("Frozen files covered by governance amendments", "%d (Scripts/freeze_amendments.json)" % len(_amended_frozen)))
 if bad: errors.append("Frozen files changed/missing: " + ", ".join(bad[:10]))
 checks.append(("Frozen authoritative files verified", "%d / %d" % (len(freeze["files"]) - len(bad), len(freeze["files"]))))
 

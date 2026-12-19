@@ -10,12 +10,17 @@ const apps = [...(vocab.applications as any[])].sort((a: any, b: any) => String(
 // (serves_application edges only — nothing is inferred beyond the
 // recorded relation). Areas with no recorded field say so plainly.
 const fieldName: Record<string, string> = Object.fromEntries((fields as any[]).map((f: any) => [f.id, f.name]));
+// Iteration 63 (AUD60-11): each serving field carries its recorded short
+// scope phrase so a flat list can be scanned without opening every field.
+// Order stays alphabetical (no relevance ranking is recorded).
+const fieldScope: Record<string, string> = Object.fromEntries((fields as any[]).map((f: any) => [f.id, f.scope_design || '']));
 const fieldsByApp: Record<string, { id: string; name: string }[]> = {};
 for (const r of relations as any[]) {
   if (r.relation !== 'serves_application') continue;
   const name = fieldName[r.from_id];
   if (!name) continue;
-  (fieldsByApp[r.to_id] ||= []).push({ id: r.from_id, name });
+  const list = (fieldsByApp[r.to_id] ||= []);
+  if (!list.some((x: any) => x.id === r.from_id)) list.push({ id: r.from_id, name });
 }
 for (const list of Object.values(fieldsByApp)) list.sort((a, b) => a.name.localeCompare(b.name));
 ---
@@ -32,7 +37,7 @@ for (const list of Object.values(fieldsByApp)) list.sort((a, b) => a.name.locale
         {serving.length ? (
           <>
             <p class="small muted" style="margin:4px 0 2px">Research fields recorded as serving this area (relation table):</p>
-            <ul class="tight small">{serving.map((f: any) => <li><a href={base + 'fields/' + f.id + '/'}>{f.name}</a></li>)}</ul>
+            <ul class="tight small">{serving.map((f: any) => <li><a href={base + 'fields/' + f.id + '/'}>{f.name}</a>{fieldScope[f.id] ? <span class="small muted"> — {fieldScope[f.id]}</span> : null}</li>)}</ul>
           </>
         ) : (
           <p class="small muted">No field is recorded as serving this application area in the relation table; search below shows where the term is discussed.</p>

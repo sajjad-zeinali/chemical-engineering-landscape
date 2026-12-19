@@ -91,7 +91,7 @@ const bibtex = bibLines.join('\n');
     <tr><th scope="row">DOI verification</th><td><StatusBadge group="doi" code={item.doi_status || 'DOI_NOT_AVAILABLE'} /></td></tr>
     <tr><th scope="row">Authors as recorded</th><td class="small">{item.authors || 'No author list recorded in the source.'}</td></tr>
     <tr><th scope="row">Source identifiers</th><td class="mono small">{(item.source_ids_parent || []).join(', ') || '—'}</td></tr>
-    <tr><th scope="row">Research topic (as recorded)</th><td class="small muted">{item.research_topic_source || '—'}</td></tr>
+    <tr><th scope="row">Research topic (as recorded in the source)</th><td class="small muted">{item.research_topic_source || '—'}{item.research_topic_source && /[^\x00-\x7F]/.test(String(item.research_topic_source)) ? <span class="small"> (source wording, reproduced untranslated)</span> : null}</td></tr>
   </tbody></table></div>
 
   {item.title && <CitationCopy id="bibtex-text" heading="Cite this publication (BibTeX)" text={bibtex} note="Generated from the metadata recorded on this page. Verify the entry against the publisher record before citing — especially where the authorship status above is qualified." />}

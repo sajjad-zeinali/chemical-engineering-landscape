@@ -12,6 +12,7 @@ import fields from '../../data/fields.json';
 import domains from '../../data/domains.json';
 import sources from '../../data/sources.json';
 import claims from '../../data/claims.json';
+import auditSemantics from '../../data/audit_semantics.json';
 import relations from '../../data/relations.json';
 import links from '../../data/links.json';
 import faculty from '../../data/faculty.json';
@@ -55,6 +56,39 @@ const docMethodsUnreg = guideForField?.doc_methods_unregistered || [];
 const fieldPeople = field ? (links as any[]).filter(l => l.field_id === field.id)
   .map(l => ({ l, p: (faculty as any[]).find(f => f.id === l.faculty_id) })).filter((x: any) => x.p) : [];
 const topicClaims = (claims as any[]).filter(c => c.target_id === item.topic_id);
+// Iteration 61 (AUD60-07): evidence-strength summary for this question,
+// computed only from recorded data already on this page (registered
+// sources, claims targeting the topic, their audit statuses). It
+// classifies what the collection holds; it upgrades nothing.
+const claimStatusById: Record<string,string> = (auditSemantics as any).claim_audit_status || {};
+const CLAIM_STATUS_PLAIN: Record<string,string> = {
+  VERIFIED_WITH_QUALIFICATIONS: 'Verified with qualifications',
+  PARTIALLY_SUPPORTED: 'Partially supported',
+  SUPPORTED: 'Supported',
+  SUPPORTED_WITH_QUALIFICATIONS: 'Supported with qualifications',
+  WEAKLY_SUPPORTED: 'Weakly supported',
+  UNSUPPORTED: 'Unsupported',
+  UNVERIFIABLE: 'Unverifiable',
+  NOT_APPLICABLE: 'Gap record (documents missing evidence)',
+  CONTRADICTED: 'Contradicted',
+};
+const topicClaimStatusCounts = new Map<string, number>();
+for (const c of topicClaims) {
+  const code = claimStatusById[c.id] || 'UNVERIFIABLE';
+  topicClaimStatusCounts.set(code, (topicClaimStatusCounts.get(code) || 0) + 1);
+}
+const gapClaimCount = topicClaims.filter((c: any) => !(c.source_ids || []).length).length;
+const sourceTierCounts = new Map<string, number>();
+for (const s of sourceRows) sourceTierCounts.set(String(s.tier || 'unrecorded'), (sourceTierCounts.get(String(s.tier || 'unrecorded')) || 0) + 1);
+// Iteration 61 (AUD60-01): parent-field researchers grouped by mapping
+// tier so the primary/secondary/occasional mix is visible at a glance
+// instead of one undifferentiated list.
+const TIER_ORDER = ['PRIMARY', 'SECONDARY', 'OCCASIONAL'];
+const peopleGroups = TIER_ORDER
+  .map(tier => ({ tier, label: tierLabel(tier), people: fieldPeople.filter((x: any) => String(x.l.tier || '').toUpperCase() === tier) }))
+  .filter(g => g.people.length);
+const peopleOther = fieldPeople.filter((x: any) => !TIER_ORDER.includes(String(x.l.tier || '').toUpperCase()));
+if (peopleOther.length) peopleGroups.push({ tier: 'OTHER', label: 'Other recorded tier', people: peopleOther });
 const related: any[] = [];
 if (topic) related.push({ label: `Research topic: ${topic.name}`, href: `topics/${topic.id}/`, note: topic.description });
 if (field) related.push({ label: `Parent field: ${field.name}`, href: `fields/${field.id}/`, note: field.scope_design });
@@ -90,6 +124,17 @@ if (field) related.push({ label: 'More registered questions in this field', href
     </section>
   )}
 
+  <section class="panel info" aria-labelledby="q-evidence-heading">
+    <h2 id="q-evidence-heading">What evidence is recorded for this question</h2>
+    <p class="small muted">A summary of what this collection actually holds for this wording — counts are collection facts, not a judgement that the question is novel or important.</p>
+    <ul class="clean">
+      <li><strong>Registered sources:</strong> {sourceRows.length}{sourceTierCounts.size ? <> ({[...sourceTierCounts.entries()].map(([t, n]) => `${t} ×${n}`).join(' · ')})</> : null}. Check these sources before treating the question as an open problem.</li>
+      <li><strong>Claims targeting its topic:</strong> {topicClaims.length}{topicClaimStatusCounts.size ? <> — {[...topicClaimStatusCounts.entries()].map(([code, n]) => `${CLAIM_STATUS_PLAIN[code] || code} ×${n}`).join(' · ')}</> : null}{!topicClaims.length ? ' (no claim is registered directly against this topic; the sources above are the evidence recorded for this wording)' : ''}.</li>
+      {gapClaimCount > 0 && <li><strong>Gap records:</strong> {gapClaimCount} claim{gapClaimCount === 1 ? '' : 's'} against this topic {gapClaimCount === 1 ? 'cites' : 'cite'} no source and document{gapClaimCount === 1 ? 's' : ''} missing evidence. A gap record is not a sourced finding and not, by itself, a research opportunity.</li>}
+    </ul>
+    <p class="small muted">How to read this: a <em>registered question</em> is recorded wording; a <em>gap record</em> documents missing evidence; a <em>source-supported statement</em> is a claim above with a supporting source. None of these, alone, proves the question is an unexplored opportunity — that judgement needs the sources themselves.</p>
+  </section>
+
   <h2>Sources registered for this question</h2>
   {sourceRows.length ? <table>
     <thead><tr><th scope="col">Source</th><th scope="col">Title</th><th scope="col">Tier / year</th><th scope="col">DOI status</th></tr></thead>
@@ -118,10 +163,14 @@ if (field) related.push({ label: 'More registered questions in this field', href
 
   <h2>Researchers mapped to the parent field</h2>
   {fieldPeople.length ? <>
-    <ul class="clean">
-      {fieldPeople.map(({l, p}: any) => <li><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span> <span class="small muted">— {tierLabel(l.tier)} · {institutionLabel(p.university)}</span></li>)}
-    </ul>
-    <p class="small muted">These researchers are mapped to the parent field at the stated evidence tiers. That is a coverage fact about this collection — not a recommendation of a supervisor or thesis topic. <a href={base + 'faculty/?field=' + field?.id}>Browse all researchers for this field →</a></p>
+    <p class="small muted">All {fieldPeople.length} researchers below are mapped to the <strong>parent field</strong> ({field?.name}), grouped by mapping tier. <strong>None is shown as working specifically on this question</strong> — the collection records no question-level researcher relevance. To judge relevance, open a profile and check which publications ground its field mapping. A mapping is a coverage fact about this collection — not a recommendation of a supervisor or thesis topic.</p>
+    {peopleGroups.map((g: any) => <>
+      <h3>{g.label} ({g.people.length})</h3>
+      <ul class="clean">
+        {g.people.map(({l, p}: any) => <li><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span> <span class="small muted">· {institutionLabel(p.university)}</span></li>)}
+      </ul>
+    </>)}
+    <p class="small muted"><a href={base + 'faculty/?field=' + field?.id}>Browse all researchers for this field with filters →</a></p>
   </> : <p class="muted">No researcher is mapped to the parent field in the current evidence.</p>}
 
   {siblings.length > 0 && <>

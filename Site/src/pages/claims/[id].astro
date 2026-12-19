@@ -84,8 +84,18 @@ const targetHref = target.startsWith('FLD-') ? 'fields/' + target + '/'
   : target.startsWith('TOP-') ? 'topics/' + target + '/' : '';
 const targetName = topic?.name || field?.name || target;
 const isGap = !sourceRows.length;
+// Iteration 63 (AUD60-14): gap records lead with the raw
+// NO_CITABLE_DATA_FOUND sentinel in the statement itself; the browser
+// title describes the record kind instead (wording on the page is
+// unchanged, as the lede below states).
+const pageTitle = String(claim.statement).startsWith('NO_CITABLE_DATA_FOUND')
+  ? `Evidence gap record — no citable data found (${claim.id})`
+  : `${String(claim.statement).slice(0, 80)} — Scientific claim`;
+const pageDescription = String(claim.statement).startsWith('NO_CITABLE_DATA_FOUND')
+  ? 'Evidence gap record: no citable data were found in the consulted sources for this statement.'
+  : claim.statement;
 ---
-<BaseLayout title={`${String(claim.statement).slice(0, 80)} — Scientific claim`} description={claim.statement} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Claims',href:'evidence/#claims'},{label:claim.id}]}>
+<BaseLayout title={pageTitle} description={pageDescription} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Claims',href:'evidence/#claims'},{label:claim.id}]}>
   <h1 class="claim-statement">{claim.statement}</h1>
   {isGap && String(claim.statement).startsWith('NO_CITABLE_DATA_FOUND') && <p class="lede">No citable data were found in the consulted sources for this statement. This record documents missing evidence; the statement wording is reproduced unchanged.</p>}
   <p class="small muted">

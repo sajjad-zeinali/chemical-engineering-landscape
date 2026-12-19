@@ -25,65 +25,19 @@ RELEASE = os.path.join(ROOT, "Data", "Releases", "CONTENT-RELEASE-1.11")
 RELEASE_ID = "CONTENT-RELEASE-1.11"
 
 
-def sha256(path):
-    h = hashlib.sha256()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
+# Iteration 62: IO + release verification extracted to builder_io.ReleaseIO
+# (behaviour-identical; aliases keep every existing call site unchanged).
+from builder_io import ReleaseIO
 
+_io = ReleaseIO(ROOT, RELEASE)
+sha256, load, loadl, dump, dump_compact = _io.sha256, _io.load, _io.loadl, _io.dump, _io.dump_compact
 
-# --- Integrity gate: verify the immutable corrected release before reading it ---
-def verify_release():
-    manifest = json.load(open(os.path.join(RELEASE, "RELEASE_MANIFEST.json"), encoding="utf-8"))
-    bad = []
-    for entry in manifest.get("files", []):
-        p = os.path.join(RELEASE, entry["path"].replace("/", os.sep))
-        if not os.path.exists(p) or sha256(p) != entry["sha256"]:
-            bad.append(entry["path"])
-    if bad:
-        raise SystemExit("CONTENT-RELEASE-1.11 checksum mismatch; aborting: " + ", ".join(bad[:10]))
-    self_hash_file = os.path.join(RELEASE, "MANIFEST_SELF_SHA256.txt")
-    if os.path.exists(self_hash_file):
-        declared = open(self_hash_file, encoding="utf-8").read().strip().split()[0]
-        actual = sha256(os.path.join(RELEASE, "RELEASE_MANIFEST.json"))
-        if declared != actual:
-            raise SystemExit("CONTENT-RELEASE-1.11 manifest self-checksum mismatch; aborting")
-    return manifest
+# Iteration 62: pure text helpers extracted to builder_text (verbatim segments).
+from builder_text import (
+    _public_phase, _public_batch, _public_body, _public_text, _sanitise_fields, _sanitise_strings, _sanitise_keys, _sanitise_fields_batch, _basis_words, clean, capids, short, _norm_simple, _def_expansions, _vocab_aliases, _edu_search_text, _md_section, _expand_shorthand_ids, _prose_from_markdown, _beginner_summary, _detail_text, _subfield_scope, _csv_cell, write_csv, bib_escape, _gloss_text, _BASIS_WORDS,
+)
 
-
-def load(p):
-    return json.load(open(os.path.join(RELEASE, p.replace("/", os.sep)), encoding="utf-8"))
-
-
-def loadl(p):
-    return [json.loads(line) for line in open(os.path.join(RELEASE, p.replace("/", os.sep)), encoding="utf-8") if line.strip()]
-
-
-def dump(path, obj):
-    p = os.path.join(ROOT, path)
-    os.makedirs(os.path.dirname(p), exist_ok=True)
-    with open(p, "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, indent=2)
-        f.write("\n")
-
-
-def dump_compact(path, obj):
-    """Compact JSON for browser-fetched public payloads (Iteration 14).
-
-    The pretty-printer above is kept for human-readable derived data files.
-    Public indexes are machine-read only, so whitespace is pure overhead:
-    compact separators cut the search payload by roughly a third before any
-    other optimisation, with identical parsed content.
-    """
-    p = os.path.join(ROOT, path)
-    os.makedirs(os.path.dirname(p), exist_ok=True)
-    with open(p, "w", encoding="utf-8") as f:
-        json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
-        f.write("\n")
-
-
-release_manifest = verify_release()
+release_manifest = _io.verify_release(RELEASE_ID)
 os.makedirs(OUT, exist_ok=True)
 os.makedirs(PUB, exist_ok=True)
 
@@ -133,221 +87,10 @@ for _p in files["pubs"]:
 # status, count, ID used for linking, or DOI field is altered by this block,
 # except that a Crossref DOI-work URL attached to a publication without a
 # verified DOI (a dead verification link) is cleared in this derived view.
-def _public_phase(text):
-    out = text
-    out = out.replace("listed in Phase 2 Research Activity dimension",
-                      "listed in the source faculty profile's research-activity record")
-    out = out.replace("from Phase 1 faculty table", "from the source faculty table")
-    out = out.replace("title not stated in the Phase 2 profile",
-                      "title not stated in the source faculty profile")
-    out = out.replace("Reconciled in Phase 3:", "Reconciled:")
-    out = out.replace("publication-title match Iteration", "publication-title match: Iteration")
-    # Case-insensitive with the digit anchor kept: ordinary scientific uses
-    # of "phase" without a following project number are untouched (census:
-    # no phase+digit in claim statements or beginner summaries).
-    out = re.sub(r"Phase 1\.1", "earlier", out, flags=re.IGNORECASE)
-    out = re.sub(r"Phase 2", "source profile", out, flags=re.IGNORECASE)
-    out = re.sub(r"Phase 1", "earlier", out, flags=re.IGNORECASE)
-    out = re.sub(r"Phase 3", "final synthesis", out, flags=re.IGNORECASE)
-    return out
-
-
-def _public_batch(text):
-    # Iteration 44 (R-04): "in this batch" is internal production wording for
-    # "in the sources consulted when this collection was assembled". The
-    # replacements preserve meaning and grammar; scientific uses of "batch"
-    # (batch reactor, fed-batch) never match because the match requires the
-    # exact phrase "in this batch" / "No source in this batch".
-    if not isinstance(text, str) or not text:
-        return text
-
-    def _no_source(m):
-        return ("No consulted source" if m.group(0)[0].isupper()
-                else "no consulted source")
-
-    out = re.sub(r"[Nn]o source in this batch", _no_source, text)
-
-    def _in_batch(m):
-        return ("In the sources consulted for this collection"
-                if m.group(0)[0].isupper()
-                else "in the sources consulted for this collection")
-
-    return re.sub(r"[Ii]n this batch", _in_batch, out)
-
-
-def _public_body(text):
-    # Iteration 44 (R-04): derived field-document bodies get the phase/batch
-    # hygiene plus internal file-path and quality-gate wording replacements.
-    # Scientific prose is otherwise untouched; front matter is handled by the
-    # caller separately and is not rendered as body text.
-    out = _public_batch(_public_phase(text))
-    out = re.sub(r"Data/registry/[A-Za-z0-9_]+\.json",
-                 "the collection's source records", out)
-    out = re.sub(r"Data/taxonomy/[A-Za-z0-9_]+\.json", "this collection", out)
-    out = re.sub(r"Data/Releases/\S+", "this collection", out)
-    # Front-matter coverage variants (search-index field text only; the
-    # rendered body instances are handled by the exact rule below):
-    # "all ten (earlier/Phase 1) quality gates are met" is internal
-    # production vocabulary, replaced with the same plain wording.
-    out = re.sub(r"\b(?:all|the) ten (?:earlier\s+|Phase\s+1\s+)?quality gates are\s+met",
-                 "the collection's documentation checks are met", out, flags=re.I)
-    out = re.sub(r"is `COMPLETE` at the earlier depth standard: all (five|six) "
-                 r"subfields carry claim-level evidence and all ten quality "
-                 r"gates are met from the retrieved sources",
-                 r"is marked `COMPLETE`: all \1 subfields carry claim-level "
-                 r"evidence and the collection's documentation checks are met "
-                 r"from the retrieved sources", out)
-    # Iteration 50: machine status tokens embedded in derived field-doc
-    # prose are presentation vocabulary, not scientific content. The
-    # sentinel means exactly "no citable data in the consulted sources";
-    # question-status parentheticals ("(`QST-…`, OPEN)") read in words.
-    # Canonical release documents are untouched; this derived copy only.
-    out = out.replace("NO_CITABLE_DATA_FOUND",
-                      "no citable data in the consulted sources")
-    out = re.sub(r"\bPARTLY_ADDRESSED\b", "partly addressed", out)
-    out = re.sub(r"([,—]\s*)OPEN(?=\s*\))", r"\1open", out)
-    return out
-
-
-def _public_text(text, collapse=True):
-    if not isinstance(text, str) or not text:
-        return text
-    out = _public_batch(_public_phase(text))
-    # Iteration 41 (AUD40-01): review-stage prefixes such as
-    # "STAGE 5.3 / PC-0011: ..." and standalone review IDs ("PC-0009: ...")
-    # are internal workflow tags. All patterns in this function require a
-    # digit/ID anchor, so ordinary scientific uses of stage/phase/iteration
-    # (e.g. "liquid phase", "first stage") are never touched; a census of
-    # claim statements and beginner summaries found zero digit-anchored
-    # scientific uses. Sentence-initial removals capitalise the exposed word.
-    out = re.sub(r"(^|\.\s+)STAGE\s*[\d.]+\s*/\s*PC-\d{3,4}\s*:\s*([a-z])",
-                 lambda m: m.group(1) + m.group(2).upper(), out, flags=re.IGNORECASE)
-    out = re.sub(r"\bSTAGE\s*[\d.]+\s*/\s*PC-\d{3,4}\s*:\s*", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"(^|\.\s+)PC-\d{3,4}\s*:\s*([a-z])",
-                 lambda m: m.group(1) + m.group(2).upper(), out, flags=re.IGNORECASE)
-    out = re.sub(r"\bPC-\d{3,4}\s*:\s*", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"\s*\bPC-\d{3,4}\b", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"cross-reference table Iteration \d+ \([^)]*\):\s*",
-                 "cross-reference table: ", out, flags=re.IGNORECASE)
-    out = re.sub(r"BIBLIO-ADJUDICATED \(CORR-\d+\):\s*", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"Iteration \d+ \((CONTENT-RELEASE-[^)]+)\)", r"\1", out, flags=re.IGNORECASE)
-    # Date-anchored inspection stamps ("ITERATION 16 (2026-12-17): ...") keep
-    # their date; only the workflow token is removed.
-    out = re.sub(r"\bIteration\s+\d+\s*\((\d{4}-\d{2}-\d{2})\)\s*:\s*",
-                 r"(\1): ", out, flags=re.IGNORECASE)
-    # Sentence-initial removals capitalise the exposed word; mid-sentence
-    # removals (below) leave following case untouched, so abbreviations in
-    # locator fragments (pp., Fig., e.g.) are never altered.
-    out = re.sub(r"^Iteration \d+\s*\([^)]*\)\s*:\s*([a-z])",
-                 lambda m: m.group(1).upper(), out, flags=re.IGNORECASE)
-    out = re.sub(r"(\.\s+)Iteration \d+\s*\([^)]*\)\s*:\s*([a-z])",
-                 lambda m: m.group(1) + m.group(2).upper(), out, flags=re.IGNORECASE)
-    out = re.sub(r"^Iteration \d+\s*:\s*([a-z])",
-                 lambda m: m.group(1).upper(), out, flags=re.IGNORECASE)
-    out = re.sub(r"(\.\s+)Iteration \d+\s*:\s*([a-z])",
-                 lambda m: m.group(1) + m.group(2).upper(), out, flags=re.IGNORECASE)
-    out = re.sub(r"Iteration \d+\s*\([^)]*\)\s*:\s*", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"Iteration \d+\s*:\s*", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"\s*\(Iteration \d+[^)]*\)", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"\s*\(CORR-\d+(?:,\s*Iteration \d+)?\)", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"\s*\(AUD\d+-\d+\)", "", out, flags=re.IGNORECASE)
-    # Bare digit-anchored forms ("in Iteration 33", "Stage 1") also occur
-    # in the note corpus and are workflow tags there. A census of the
-    # scientific corpora this function touches (claim statements, beginner
-    # summaries, field documents) found zero digit-anchored scientific uses
-    # of stage/phase/iteration, while every digit-anchored occurrence in
-    # the note fields was a workflow tag; the digit anchor is therefore the
-    # contextual discriminator, and undigitised scientific wording
-    # ("liquid phase", "first stage", "two-stage") is never affected.
-    out = re.sub(r"\bIteration \d+\b", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"\bCORR-\d+\b", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"\bAUD\d+-\d+\b", "", out, flags=re.IGNORECASE)
-    out = re.sub(r"Stage[-\s]\d+(?:\.\d+)?", "", out, flags=re.IGNORECASE)
-    # Iteration 44 (R-04): release-history prefixes in note fields
-    # ("CONTENT-RELEASE-1.1: sole publication evidence...", "Sourced in
-    # CONTENT-RELEASE-1.6 to SRC-...") are internal production history.
-    # The scientific substance that follows is preserved verbatim. These
-    # rules run only inside this note-field sanitiser, never on
-    # template-generated provenance lines (About/Datasets/release footer).
-    # Adjudication outcomes stated in the present tense (Iteration 44,
-    # R-04): "PRIMARY downgraded/withdrawn" narrates a tier change; the
-    # recorded tier itself is unchanged and the basis sentence that
-    # follows is preserved verbatim.
-    out = out.replace("; PRIMARY downgraded.",
-                      "; PRIMARY is not retained on this evidence alone.")
-    out = out.replace("PRIMARY withdrawn —", "PRIMARY not retained —")
-    out = out.replace("PRIMARY withdrawn -", "PRIMARY not retained -")
-    out = re.sub(r"\bin CONTENT-RELEASE-[\d.]+\s+", "", out)
-    out = re.sub(r"\bCONTENT-RELEASE-[\d.]+\s+to\s+", "to ", out)
-    out = re.sub(r"\s*\bCONTENT-RELEASE-[\d.]+:\s*", " ", out)
-    out = re.sub(r"\s+in\s*\)", ")", out)
-    out = re.sub(r"\(\s*\)", "", out)
-    if collapse:
-        out = re.sub(r"[ \t]+", " ", out)
-    out = re.sub(r"\s+in\s*([.;,:])", r"\1", out)
-    out = re.sub(r"\s+in\s*$", "", out.strip())
-    out = re.sub(r" ([.,;:])", r"\1", out)
-    out = out.strip()
-    out = re.sub(r"^[:;,\s]+", "", out)
-    # Capitalise a string-initial lowercase word of sentence length only:
-    # short leading tokens are abbreviations/fragments (npj, pp.) and keep
-    # their recorded casing.
-    _first_word = re.match(r"[A-Za-z]+", out)
-    if out and out[0].islower() and _first_word and len(_first_word.group(0)) >= 4:
-        out = out[0].upper() + out[1:]
-    return out
-
-
-def _sanitise_fields(records, field_names):
-    for _rec in records or []:
-        if not isinstance(_rec, dict):
-            continue
-        for _f in field_names:
-            _v = _rec.get(_f)
-            if isinstance(_v, str):
-                _rec[_f] = _public_text(_v)
-            elif isinstance(_v, list):
-                _rec[_f] = [_public_text(x) if isinstance(x, str) else x for x in _v]
-
-
-def _sanitise_strings(obj):
-    if isinstance(obj, str):
-        return _public_text(obj)
-    if isinstance(obj, dict):
-        return {k: _sanitise_strings(v) for k, v in obj.items()}
-    if isinstance(obj, list):
-        return [_sanitise_strings(v) for v in obj]
-    return obj
-
-
-def _sanitise_keys(obj, key_names):
-    if isinstance(obj, dict):
-        return {k: (_public_text(v) if k in key_names and isinstance(v, str)
-                    else [_public_text(x) if isinstance(x, str) else x for x in v]
-                    if k in key_names and isinstance(v, list)
-                    else _sanitise_keys(v, key_names))
-                for k, v in obj.items()}
-    if isinstance(obj, list):
-        return [_sanitise_keys(v, key_names) for v in obj]
-    return obj
-
-
 _sanitise_fields(files["pubs"], ["attribution_note", "authorship_note",
                                  "notes_source", "research_topic_source"])
 _sanitise_fields(files["publinks"], ["attribution_note", "audit_note"])
 _sanitise_fields(files["claims"], ["notes"])
-
-
-def _sanitise_fields_batch(records, field_names):
-    # Iteration 44 (R-04): narrow batch-wording hygiene for fields whose
-    # scientific wording must otherwise remain verbatim (claim statements
-    # and locators, topic descriptions).
-    for _rec in records or []:
-        if not isinstance(_rec, dict):
-            continue
-        for _f in field_names:
-            if isinstance(_rec.get(_f), str):
-                _rec[_f] = _public_batch(_rec[_f])
 
 
 _sanitise_fields_batch(files["claims"], ["statement", "locator"])
@@ -378,20 +121,6 @@ _sanitise_fields(files["links"], ["rationale", "unresolved",
 # Iteration 50: evidence_basis strings carry machine tokens
 # ("PUB-0005:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED · RETAIN_PRIMARY")
 # in the derived copy; render them in words (same recorded facts).
-_BASIS_WORDS = {
-    "AUTHORSHIP_PARTIALLY_VERIFIED": "partially verified authorship",
-    "AUTHORSHIP_VERIFIED": "verified authorship",
-    "PLACEHOLDER_DOI_CONFIRMED": "placeholder DOI confirmed",
-    "AUTHORSHIP_AMBIGUOUS": "ambiguous authorship",
-    "AUTHORSHIP_UNVERIFIABLE": "authorship not verified",
-    "RETAIN_PRIMARY": "primary link retained",
-}
-def _basis_words(_b):
-    for _code, _words in _BASIS_WORDS.items():
-        _b = _b.replace(_code, _words)
-    return _b
-
-
 for _l in files["links"]:
     _b = _l.get("evidence_basis")
     if isinstance(_b, str) and _b:
@@ -607,26 +336,6 @@ dump("Site/src/data/meta.json", meta)
 # Deterministic and release-only. Human-readable titles never begin with an
 # internal ID; IDs remain in `id` for exact-ID lookup and as relation targets.
 # No placeholder DOI value is ever written into the index.
-def clean(t, limit=1200):
-    t = str(t or "")
-    t = re.sub(r"\$\$.*?\$\$", " ", t, flags=re.S)
-    t = re.sub(r"\$([^$]{0,400})\$", r" \1 ", t)
-    t = re.sub(r"\[(?:CLM|SRC|QST|SUB|FLD|TOP|MTH|TEC|PRC|APP)-[A-Za-z0-9_-]+\]", " ", t)
-    t = re.sub(r"[#*`>\[\]|_]", " ", t)
-    t = re.sub(r"[\u2010-\u2015\u2212]", "-", t)
-    t = re.sub(r"[-/]+", " ", t)
-    return " ".join(t.split())[:limit]
-
-
-def capids(ids, n=8):
-    return list(dict.fromkeys(x for x in ids if x))[:n]
-
-
-def short(text, n=150):
-    s = " ".join(str(text or "").split())
-    return s[:n].rstrip() + ("\u2026" if len(s) > n else "")
-
-
 field_by_id = {f["id"]: f for f in files["fields"]}
 domain_name = {d["id"]: d.get("name", "") for d in files["domains"]}
 field_domains = {fid: f.get("domain_id", "") for fid, f in field_by_id.items()}
@@ -855,60 +564,15 @@ except Exception:
 edu_by_id = {e["id"]: e for e in (edu_pkg or {}).get("entries", [])}
 
 
-def _norm_simple(s):
-    return " ".join(re.sub(r"[^a-z0-9]+", " ", str(s or "").lower()).split())
-
-
-def _def_expansions(name, definition):
-    """Acronym expansions stated verbatim at the head of a canonical
-    vocabulary definition, in either order: 'Computational fluid
-    dynamics (CFD): ...' (name is the acronym) or 'Redox-flow battery
-    (RFB): ...' (name is the expansion). Only the recorded wording is
-    reused; nothing is inferred beyond the definition's own head."""
-    out = []
-    d = str(definition or "").strip()
-    nname = _norm_simple(name)
-    m = re.match(r"^(.{3,90}?)\s*\(([^)]{1,40})\)\s*:", d)
-    if m:
-        head, paren = m.group(1).strip(), m.group(2).strip()
-        if _norm_simple(paren) == nname and _norm_simple(head) != nname:
-            out.append(head)
-        elif _norm_simple(head) == nname and _norm_simple(paren) != nname:
-            out.append(paren)
-        elif _norm_simple(paren) in nname.split() and _norm_simple(head) != nname:
-            out.append(head)
-    return out
-
-
-def _vocab_aliases(rec):
-    """Recorded vocabulary aliases for search, minus internal working
-    IDs (e.g. 'MTH-BI-NEW-01', 'MTH-PS-03') which are production labels,
-    not public names, plus definition-head expansions."""
-    out = []
-    for a in rec.get("aliases") or []:
-        a = str(a)
-        if re.match(r"^MTH-[A-Z]+-(NEW-)?\d+$", a):
-            continue
-        if _norm_simple(a) != _norm_simple(rec.get("name")):
-            out.append(a)
-    out += _def_expansions(rec.get("name", ""), rec.get("definition", ""))
-    return list(dict.fromkeys(out))
-
-
-def _edu_search_text(entry):
-    if not entry:
-        return ""
-    parts = [entry.get("intuitive_summary", ""), entry.get("educational_explanation", ""),
-             entry.get("operating_principle", ""), entry.get("engineering_purpose", "")]
-    return clean(" ".join(p for p in parts if p), 1200)
-
-
 for m in files["vocab"].get("methods", []):
     fid_list = capids(fields_by_related[m["id"]])
     edu = edu_by_id.get(m["id"]) if edu_by_id else None
-    sub = "Research method · " + str(m.get("kind", ""))
+    # Iteration 61 (AUD60-09): student-facing sublabels carry no internal
+    # layer tags; an unclassified kind ("other") is omitted rather than
+    # shown as a meaningless bucket.
+    sub = "Research method" + ((" · " + str(m.get("kind"))) if m.get("kind") and m.get("kind") != "other" else "")
     if edu:
-        sub += " · Educational explanation (Layer 1.2" + (" draft" if edu.get("education_status") == "fragment_draft" else "") + ")"
+        sub += " · Has a draft explanation" if edu.get("education_status") == "fragment_draft" else " · Has an educational explanation"
     base_text = clean(m.get("definition", "") or m.get("name", ""))
     index.append({"id": m["id"], "type": "method", "title": m.get("name", m["id"]),
                   "sub": sub,
@@ -923,7 +587,7 @@ for m in files["vocab"].get("technologies", []):
     edu = edu_by_id.get(m["id"]) if edu_by_id else None
     sub = "Engineering technology"
     if edu:
-        sub += " · Educational explanation (Layer 1.2)"
+        sub += " · Has an educational explanation"
     base_text = clean(m.get("description", "") or m.get("name", ""))
     index.append({"id": m["id"], "type": "technology", "title": m.get("name", m["id"]),
                   "sub": sub,
@@ -1269,139 +933,6 @@ dump_compact("Site/public/discovery-index.json", discovery)
 #   headers, orientation panels and evidence sections can use one definition
 #   and say which one they mean.
 
-def _md_section(text, letter):
-    m = re.search(r"^## " + letter + r"\..*?$", text, re.M)
-    if not m:
-        return ""
-    rest = text[m.end():]
-    nxt = re.search(r"^## ", rest, re.M)
-    return rest[:nxt.start()] if nxt else rest
-
-
-def _expand_shorthand_ids(section_text, prefix, valid_ids):
-    found = set()
-    for m in re.finditer(prefix + r"-(\d{3}(?:/\d{3})*)", section_text):
-        for num in m.group(1).split("/"):
-            cand = "%s-%s" % (prefix, num)
-            if cand in valid_ids:
-                found.add(cand)
-    return found
-
-
-def _prose_from_markdown(md_text):
-    lines = []
-    for line in md_text.splitlines():
-        stripped = line.strip()
-        if stripped.startswith("|") or re.match(r"^#{1,6}\s", stripped):
-            continue
-        lines.append(line)
-    text = " ".join(" ".join(lines).split())
-    text = re.sub(r"\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]", " ", text)
-    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
-    text = re.sub(r"[#*`>]", " ", text)
-    # Iteration 50: markup characters above become spaces, so an inline
-    # code ID in parentheses ("(`FLD-RE-07`)") would render "( FLD-RE-07 )".
-    # Re-join parenthesis boundaries before collapsing whitespace.
-    text = re.sub(r"\(\s+", "(", text)
-    text = re.sub(r"\s+\)", ")", text)
-    text = re.sub(r"\s+([,.;:])", r"\1", text)
-    # Iteration 50: marker removal can leave ",." (comma only separated
-    # two removed markers); the sentence continues with ".".
-    text = re.sub(r"[,;:]\s*\.(?!\d)", ".", text)
-    text = re.sub(r"\b(in|from|via|using|see|of)\s+(?=[,.;]|$)", "", text)
-    text = re.sub(r"\s+/\s*(?=[,.;])", "", text)
-    text = re.sub(r"\(\s*\)", "", text)
-    return " ".join(text.split())
-
-
-def _beginner_summary(section_a_text, max_words=240):
-    prose = _prose_from_markdown(section_a_text)
-    words = prose.split()
-    truncated = False
-    if len(words) > max_words:
-        cut = " ".join(words[:max_words])
-        # end at the last sentence boundary within the budget
-        bounds = [m.end() for m in re.finditer(r"[.!?](?=\s|$)", cut)]
-        if bounds:
-            cut = cut[:bounds[-1]].strip()
-        prose = cut
-        truncated = True
-    return {"text": prose, "word_count": len(prose.split()), "truncated": truncated,
-            "source": "Section A (Overview and scope) of this field's release document, verbatim prose with markup removed"}
-
-
-def _detail_text(t):
-    # Iteration 44 (R-04): guide detail strings strip bracketed citation
-    # markers (e.g. a definition ending "[CLM-PS00029]") so no literal
-    # bracket ID reaches a rendered list; the cited claim stays linked
-    # from the field document's own reference handling.
-    t = re.sub(r"\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]", "", str(t or ""))
-    return " ".join(t.split())
-
-
-def _subfield_scope(section_c, sub_id, sub_name, topic_names):
-    # Iteration 44 (R-05): verbatim scope phrase for one indicative
-    # subfield, taken from the parent field document's Section C line
-    # that names the subfield (table cell or bullet text). No prose is
-    # authored here; when the line only names a topic, the topic name
-    # is the scope fallback. Returns "" when no usable phrase exists.
-    if not section_c or not sub_id:
-        return ""
-    lines = [l.strip() for l in section_c.splitlines() if l.strip()]
-    hit = None
-    for l in lines:
-        if sub_id in l:
-            hit = l
-            break
-    if hit is None and sub_name:
-        for l in lines:
-            if re.search(r"\b" + re.escape(sub_name) + r"\b", l, re.I):
-                hit = l
-                break
-    if hit is None:
-        return ""
-    def _clean(t):
-        t = t.replace("**", "").replace("`", "")
-        t = re.sub(r"^-\s+", "", t)
-        t = re.sub(r"^" + re.escape(sub_id) + r"\s+", "", t)
-        if sub_name and t.lower().startswith(sub_name.lower()):
-            t = t[len(sub_name):]
-        t = re.sub(r"^[\s—–\-:]+", "", t)
-        t = re.sub(r"\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]", "", t)
-        t = re.sub(r"\((?:TOP|QST|CLM|SRC|SUB|FLD)-[^)]*\)", "", t)
-        t = re.sub(r"[#*]", "", t)
-        t = re.sub(r"\s+", " ", t).strip(" -|")
-        t = re.sub(r"\s+([,.;])", r"\1", t).strip()
-        return t
-
-    scope = ""
-    if hit.startswith("|"):
-        cells = [c.strip() for c in hit.strip("|").split("|") if c.strip()]
-        # Scope is usually the last cell, but some documents add an
-        # Evidence column of bracketed claim IDs after it: take the
-        # first cell (right to left, past the ID/name columns) that
-        # cleans to real text; a lone TOP- id falls back to topic name.
-        for cand in reversed(cells[1:]) if len(cells) >= 3 else [hit]:
-            cleaned = _clean(cand)
-            if re.fullmatch(r"(?:TOP|QST)-[A-Z0-9-]+", cleaned or ""):
-                m = re.search(r"\b(TOP-[A-Z]{2}-\d+)\b", cand)
-                scope = topic_names.get(m.group(1), "") if m else ""
-                break
-            if cleaned:
-                scope = cleaned
-                break
-    else:
-        scope = _clean(hit)
-    if not scope:
-        m = re.search(r"\b(TOP-[A-Z]{2}-\d+)\b", hit)
-        scope = topic_names.get(m.group(1), "") if m else ""
-    if len(scope) > 260:
-        scope = scope[:260].rsplit(" ", 1)[0].rstrip(",;:") + "…"
-    if scope and scope[0].islower():
-        scope = scope[0].upper() + scope[1:]
-    return scope
-
-
 _vocab_method_ids = {m["id"] for m in files["vocab"].get("methods", [])}
 _vocab_tech_ids = {m["id"] for m in files["vocab"].get("technologies", [])}
 _method_lookup_all = {m["id"]: m for m in files["vocab"].get("methods", [])}
@@ -1529,40 +1060,6 @@ for name, rows in evidence_shards.items():
     dump_compact("Site/public/evidence-data/%s.json" % name, rows)
 
 
-def _csv_cell(v):
-    if v is None:
-        return ""
-    if isinstance(v, list):
-        return "; ".join(_csv_cell(x) for x in v)
-    if isinstance(v, dict):
-        return json.dumps(v, ensure_ascii=False, separators=(",", ":"))
-    return v
-
-
-def write_csv(path, rows, extra_fields=None):
-    fields = []
-    for r in rows:
-        for k in r.keys():
-            if k not in fields:
-                fields.append(k)
-    for k in (extra_fields or []):
-        if k not in fields:
-            fields.append(k)
-    buf = io.StringIO()
-    w = csv.DictWriter(buf, fieldnames=fields, extrasaction="ignore")
-    w.writeheader()
-    for r in rows:
-        w.writerow({k: _csv_cell(r.get(k, "")) for k in fields})
-    p = os.path.join(ROOT, path)
-    os.makedirs(os.path.dirname(p), exist_ok=True)
-    with open(p, "w", encoding="utf-8", newline="") as f:
-        f.write(buf.getvalue())
-
-
-def bib_escape(text):
-    return str(text or "").replace("{", "").replace("}", "").replace("\\", "")
-
-
 bib_lines = [
     "%% Chemical Engineering Research Landscape — publication metadata export",
     "%% Generated from %s (recorded metadata only; verify authorship and DOI" % RELEASE_ID,
@@ -1683,28 +1180,6 @@ dump("Site/src/data/field_citations.json", field_citations)
 # Records failing the gate (MTH-035..051, MTH-053, MTH-055 in this
 # release) publish no gloss; their record pages still show the short
 # scope phrase honestly. No definition text is authored here.
-def _gloss_text(rec):
-    # Light cleaning only (markers/whitespace): hyphens and slashes in
-    # the canonical wording are preserved, unlike the search `clean()`.
-    d = str(rec.get("definition") or rec.get("description") or "")
-    d = re.sub(r"\[(?:CLM|SRC|QST|SUB|FLD|TOP|MTH|TEC|PRC|APP)-[A-Za-z0-9_-]+\]", " ", d)
-    d = re.sub(r"\s+", " ", d).strip()
-    if len(d.split()) < 15:
-        return ""
-    head, sep, rest = d.partition(": ")
-    if sep and len(head.split()) <= 12 and len(head) <= 130:
-        d = rest
-    d = re.sub(r"\s*\([^)]*\b(?:19|20)\d{2}\)\s*\.?\s*$", "", d).strip()
-    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", d) if s.strip()]
-    gloss = " ".join(sentences[:2])
-    if len(gloss.split()) > 55 and sentences:
-        gloss = sentences[0]
-    gloss = gloss.strip().rstrip(".")
-    if not gloss:
-        return ""
-    return gloss[0].upper() + gloss[1:] + "."
-
-
 term_glosses = {
     "release_id": RELEASE_ID,
     "note": ("Derived by the website builder from canonical vocabulary "
@@ -1738,502 +1213,16 @@ for _kind, _singular, _route in (("methods", "method", "methods/"),
         })
 dump("Site/src/data/term_glosses.json", term_glosses)
 
-# --- Iteration 56: shortlist comparison index (Site/public/compare-index.json) ---
-# One compact entry per shortlistable record (field, subfield, method,
-# technology, topic, question), built ONLY from the derived public data
-# dumped above (Site/src/data/*.json) -- the same values the record pages
-# render -- so the comparison view can never drift from the pages it links
-# to. Direct definition/scope text, registered relations, document-named
-# (unregistered) mentions, parent-field context and recorded counts are
-# kept in separate fields; the client renders them with those labels and
-# plain status words. No record is scored, ranked or recommended, and no
-# text is authored here: every excerpt is the record's own recorded wording
-# with citation brackets removed, capped, with the full text on the record
-# page. Statuses travel as codes; plain labels are a presentation-layer
-# mapping in the compare page (same pattern as Search).
-def _cmp_load(name):
-    with open(os.path.join(OUT, name), encoding="utf-8") as fh:
-        return json.load(fh)
+# --- Iteration 56: shortlist comparison index -- extracted to builder_compare (Iteration 62) ---
+from builder_compare import build_compare_index
 
-
-def _cmp_text(t, limit=360):
-    s = re.sub(r"\[(?:CLM|SRC|QST)-[^\]]+\]", " ", str(t or ""))
-    # Same presentation-vocabulary layer as _public_body (Iteration 50):
-    # machine tokens embedded in prose read in plain words here.
-    s = s.replace("NO_CITABLE_DATA_FOUND", "no citable data in the consulted sources")
-    s = re.sub(r"\bPARTLY_ADDRESSED\b", "partly addressed", s)
-    s = " ".join(s.split())
-    if len(s) > limit:
-        s = s[:limit].rsplit(" ", 1)[0].rstrip(" ,;:") + "\u2026"
-    return s
-
-
-def _cmp_first_sentences(t, count=2, limit=360):
-    s = re.sub(r"\[(?:CLM|SRC|QST)-[^\]]+\]", " ", str(t or ""))
-    s = s.replace("NO_CITABLE_DATA_FOUND", "no citable data in the consulted sources")
-    s = re.sub(r"\bPARTLY_ADDRESSED\b", "partly addressed", s)
-    s = " ".join(s.split())
-    parts = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"])", s)
-    out = " ".join(parts[:count]).strip()
-    if len(out) > limit:
-        out = out[:limit].rsplit(" ", 1)[0].rstrip(" ,;:") + "\u2026"
-    return out
-
-
-def _cmp_item(rid, title, href):
-    return {"id": rid, "title": title, "href": href}
-
-
-_cf = _cmp_load("fields.json")
-_cdom = {d["id"]: d.get("name", d["id"]) for d in _cmp_load("domains.json")}
-_cfield = {f["id"]: f for f in _cf}
-_cstatus = _cmp_load("field_status.json")
-_cguides = _cmp_load("field_guides.json")
-_cscopes = _cmp_load("subfield_scopes.json")
-_ctopics = _cmp_load("topics.json")
-_ctopic = {t["id"]: t for t in _ctopics}
-_cquestions = _cmp_load("questions.json")
-_cclaims = _cmp_load("claims.json")
-_caudit = _cmp_load("audit_semantics.json")
-_cclaim_status = _caudit.get("claim_audit_status") or {}
-_csources = {s["id"]: s for s in _cmp_load("sources.json")}
-_cvocab = _cmp_load("vocab.json")
-_cmethods = _cvocab.get("methods", [])
-_ctechs = _cvocab.get("technologies", [])
-_cmethod = {m["id"]: m for m in _cmethods}
-_ctech = {m["id"]: m for m in _ctechs}
-_capps = {a["id"]: a.get("name", a["id"]) for a in _cvocab.get("applications", [])}
-_cfaculty = {f["id"]: f for f in _cmp_load("faculty.json")}
-_clinks_by_field = collections.defaultdict(list)
-for _l in _cmp_load("links.json"):
-    _clinks_by_field[_l["field_id"]].append(_l)
-_crels = _cmp_load("relations.json")
-_cedu = {}
-try:
-    _cedu = {e["id"]: e for e in _cmp_load("educational-layer-1.2.json").get("entries", [])}
-except Exception:
-    _cedu = {}
-_cclaims_by_target = collections.defaultdict(list)
-for _c in _cclaims:
-    _cclaims_by_target[_c.get("target_id", "")].append(_c)
-_cquestions_by_topic = collections.defaultdict(list)
-for _q in _cquestions:
-    _cquestions_by_topic[_q.get("topic_id", "")].append(_q)
-_ctopics_by_field = collections.defaultdict(list)
-for _t in _ctopics:
-    _ctopics_by_field[_t.get("field_id", "")].append(_t)
-
-
-def _cmp_src_items(ids, cap=4):
-    out, seen = [], set()
-    for sid in ids:
-        if sid in seen or sid not in _csources:
-            continue
-        seen.add(sid)
-        out.append(_cmp_item(sid, _csources[sid].get("title", sid), "sources/" + sid + "/"))
-        if len(out) >= cap:
-            break
-    return out
-
-
-def _cmp_claim_rows(claim_list, cap=3):
-    out = []
-    for c in claim_list[:cap]:
-        out.append({"id": c["id"], "title": _cmp_text(c.get("statement", ""), 150),
-                    "statusCode": _cclaim_status.get(c["id"], "") or None,
-                    "href": "claims/" + c["id"] + "/"})
-    return out
-
-
-def _cmp_status_counts(claim_list):
-    counts = {}
-    for c in claim_list:
-        code = _cclaim_status.get(c["id"])
-        if code:
-            counts[code] = counts.get(code, 0) + 1
-    return counts
-
-
-def _cmp_field_questions(fid):
-    tids = {t["id"] for t in _ctopics_by_field.get(fid, [])}
-    return [q for q in _cquestions if q.get("topic_id") in tids]
-
-
-def _cmp_q_items(qs, cap=6):
-    return [{"id": q["id"], "title": q.get("statement", ""),
-             "statusCode": q.get("status") or None,
-             "href": "questions/" + q["id"] + "/"} for q in qs[:cap]]
-
-
-def _cmp_guide_items(rows, kind, cap=8):
-    route = "methods/" if kind == "method" else "technologies/"
-    return [_cmp_item(r["id"], r.get("name", r["id"]), route + r["id"] + "/") for r in (rows or [])[:cap]]
-
-
-def _cmp_id_items(ids, lookup, route, cap=8):
-    return [_cmp_item(i, lookup.get(i, {}).get("name", i), route + i + "/") for i in (ids or [])[:cap]]
-
-
-def _cmp_apps_for(fids):
-    out, seen = [], set()
-    for r in _crels:
-        if r.get("relation") == "serves_application" and r.get("from_id") in fids:
-            aid = r.get("to_id", "")
-            if aid and aid not in seen:
-                seen.add(aid)
-                out.append(_cmp_item(aid, _capps.get(aid, aid), "applications/#" + aid))
-    return out
-
-
-def _cmp_researchers_direct(fid, cap=8):
-    rows = _clinks_by_field.get(fid, [])
-    by_tier = {}
-    for l in rows:
-        by_tier[l.get("tier", "")] = by_tier.get(l.get("tier", ""), 0) + 1
-    named = []
-    for l in rows:
-        p = _cfaculty.get(l["faculty_id"])
-        if p:
-            named.append({"id": p["id"], "title": p.get("name", p["id"]),
-                          "href": "faculty/" + p["id"] + "/", "tierCode": l.get("tier") or None})
-    named.sort(key=lambda x: x["title"].lower())
-    return {"mode": "direct", "total": len(rows), "byTier": by_tier, "items": named[:cap]}
-
-
-def _cmp_researchers_parent(fid):
-    rows = _clinks_by_field.get(fid, [])
-    return {"mode": "parent", "total": len(rows), "byTier": {}, "items": []}
-
-
-def _cmp_empty_rel():
-    return {"registered": [], "registeredTotal": 0, "docOnly": [], "docOnlyTotal": 0,
-            "parent": [], "parentTotal": 0}
-
-
-def _cmp_parent_rel(fid):
-    g = _cguides.get(fid) or {}
-    rel = _cmp_empty_rel()
-    rel["parent"] = _cmp_guide_items(g.get("methods"), "method", 6)
-    rel["parentTotal"] = int(g.get("registered_method_count") or len(g.get("methods") or []))
-    return rel
-
-
-_cmp_records = {}
-
-for _f in _cf:
-    _fid = _f["id"]
-    _g = _cguides.get(_fid) or {}
-    _dom_id = _f.get("domain_id", "")
-    _subs = _f.get("indicative_subfields") or []
-    _sub_ids = [s["id"] for s in _subs]
-    _direct = list(_cclaims_by_target.get(_fid, []))
-    _subclaims = [c for sid in _sub_ids for c in _cclaims_by_target.get(sid, [])]
-    _linked = _direct + _subclaims
-    _src_ids = []
-    for _c in _linked:
-        for _s in _c.get("source_ids") or []:
-            if _s not in _src_ids:
-                _src_ids.append(_s)
-    _beginner = ((_g.get("beginner_summary") or {}).get("text") or "")
-    _covers_text = _cmp_first_sentences(_beginner, 2, 360)
-    _covers_kind = "sectionA" if _covers_text else "scopeDesign"
-    if not _covers_text:
-        _covers_text = _cmp_text(_f.get("scope_design", ""), 360)
-    _rels_m = _cmp_empty_rel()
-    _rels_m["registered"] = _cmp_guide_items(_g.get("methods"), "method", 8)
-    _rels_m["registeredTotal"] = int(_g.get("registered_method_count") or len(_g.get("methods") or []))
-    _rels_m["docOnly"] = _cmp_id_items(_g.get("doc_methods_unregistered"), _cmethod, "methods/", 8)
-    _rels_m["docOnlyTotal"] = len(_g.get("doc_methods_unregistered") or [])
-    _rels_t = _cmp_empty_rel()
-    _rels_t["registered"] = _cmp_guide_items(_g.get("technologies"), "technology", 8)
-    _rels_t["registeredTotal"] = int(_g.get("registered_technology_count") or len(_g.get("technologies") or []))
-    _rels_t["docOnly"] = _cmp_id_items(_g.get("doc_technologies_unregistered"), _ctech, "technologies/", 8)
-    _rels_t["docOnlyTotal"] = len(_g.get("doc_technologies_unregistered") or [])
-    _fqs = _cmp_field_questions(_fid)
-    _ftopics = _ctopics_by_field.get(_fid, [])
-    _trends = []
-    for _tr in (_g.get("trends") or [])[:5]:
-        _trends.append({"id": _tr["id"], "title": _tr.get("title", _tr["id"]),
-                        "statusCode": ((_g.get("trend_classifications") or {}).get(_tr["id"])) or None,
-                        "href": "trends/" + _tr["id"] + "/"})
-    _rel_fields, _seen_rf = [], set()
-    for _r in _crels:
-        if _r.get("relation") == "related_to" and _r.get("from_id") == _fid and str(_r.get("to_id", "")).startswith("FLD-"):
-            _o = _r["to_id"]
-            if _o not in _seen_rf and _o in _cfield:
-                _seen_rf.add(_o)
-                _rel_fields.append(_cmp_item(_o, _cfield[_o].get("name", _o), "fields/" + _o + "/"))
-    _cmp_records[_fid] = {
-        "id": _fid, "type": "field", "title": _f.get("name", _fid), "href": "fields/" + _fid + "/",
-        "domain": {"id": _dom_id, "name": _cdom.get(_dom_id, _dom_id)} if _dom_id else None,
-        "parentField": None, "parentTopic": None, "kindCode": None,
-        "docStatusCode": _cstatus.get(_fid) or None, "questionStatusCode": None,
-        "covers": {"kind": _covers_kind, "text": _covers_text, "note": _cmp_text(_f.get("scope_design", ""), 200) or None},
-        "purpose": None, "limitationsText": None, "explanationKind": None, "applicationsText": None,
-        "evidence": {"directClaims": len(_direct), "subfieldClaims": len(_subclaims),
-                     "linkedClaims": len(_linked), "linkedSources": len(_src_ids),
-                     "statusCounts": _cmp_status_counts(_linked)},
-        "researchers": _cmp_researchers_direct(_fid),
-        "methods": _rels_m, "technologies": _rels_t,
-        "registeringFields": {"registered": [], "registeredTotal": 0, "docOnly": [], "docOnlyTotal": 0},
-        "topics": {"items": [_cmp_item(t["id"], t.get("name") or t["id"], "topics/" + t["id"] + "/") for t in _ftopics[:6]],
-                   "mode": "direct", "total": len(_ftopics)},
-        "questions": {"items": _cmp_q_items(_fqs, 6), "mode": "direct", "total": len(_fqs)},
-        "applications": {"items": _cmp_apps_for({_fid})[:8], "mode": "direct",
-                         "total": len(_cmp_apps_for({_fid}))},
-        "trends": {"items": _trends, "total": int(_g.get("trend_count") or len(_trends))},
-        "relatedFields": {"items": _rel_fields[:6], "total": len(_rel_fields)},
-        "claimsSample": _cmp_claim_rows(_linked, 3),
-        "sources": {"items": _cmp_src_items(_src_ids, 4), "total": len(_src_ids)},
-    }
-
-for _f in _cf:
-    _fid = _f["id"]
-    _g = _cguides.get(_fid) or {}
-    _dom_id = _f.get("domain_id", "")
-    _parent = {"id": _fid, "title": _f.get("name", _fid), "href": "fields/" + _fid + "/"}
-    _parent_methods = _cmp_parent_rel(_fid)
-    _parent_techs = _cmp_empty_rel()
-    _parent_techs["parent"] = _cmp_guide_items(_g.get("technologies"), "technology", 6)
-    _parent_techs["parentTotal"] = int(_g.get("registered_technology_count") or len(_g.get("technologies") or []))
-    _parent_questions = _cmp_field_questions(_fid)
-    _parent_topics = _ctopics_by_field.get(_fid, [])
-    _parent_apps = _cmp_apps_for({_fid})
-    for _s in (_f.get("indicative_subfields") or []):
-        _sid = _s["id"]
-        _direct = list(_cclaims_by_target.get(_sid, []))
-        _src_ids = []
-        for _c in _direct:
-            for _x in _c.get("source_ids") or []:
-                if _x not in _src_ids:
-                    _src_ids.append(_x)
-        _siblings = [o for o in (_f.get("indicative_subfields") or []) if o["id"] != _sid]
-        _scope = _cmp_text(_cscopes.get(_sid, ""), 360)
-        _cmp_records[_sid] = {
-            "id": _sid, "type": "subfield", "title": _s.get("name", _sid), "href": "subfields/" + _sid + "/",
-            "domain": {"id": _dom_id, "name": _cdom.get(_dom_id, _dom_id)} if _dom_id else None,
-            "parentField": _parent, "parentTopic": None, "kindCode": None,
-            "docStatusCode": None, "questionStatusCode": None,
-            "covers": {"kind": "sectionC" if _scope else "none", "text": _scope, "note": None},
-            "purpose": None, "limitationsText": None, "explanationKind": None, "applicationsText": None,
-            "evidence": {"directClaims": len(_direct), "directSources": len(_src_ids),
-                         "statusCounts": _cmp_status_counts(_direct)},
-            "researchers": _cmp_researchers_parent(_fid),
-            "methods": _parent_methods, "technologies": _parent_techs,
-            "registeringFields": {"registered": [], "registeredTotal": 0, "docOnly": [], "docOnlyTotal": 0},
-            "topics": {"items": [_cmp_item(t["id"], t.get("name") or t["id"], "topics/" + t["id"] + "/") for t in _parent_topics[:6]],
-                       "mode": "parent", "total": len(_parent_topics)},
-            "questions": {"items": _cmp_q_items(_parent_questions, 4), "mode": "parent",
-                          "total": len(_parent_questions)},
-            "applications": {"items": _parent_apps[:8], "mode": "parent", "total": len(_parent_apps)},
-            "trends": {"items": [], "total": 0},
-            "relatedFields": {"items": [], "total": 0},
-            "claimsSample": _cmp_claim_rows(_direct, 4),
-            "sources": {"items": _cmp_src_items(_src_ids, 4), "total": len(_src_ids)},
-            "siblings": {"items": [_cmp_item(o["id"], o.get("name", o["id"]), "subfields/" + o["id"] + "/") for o in _siblings[:6]],
-                         "total": len(_siblings)},
-        }
-
-_CMP_FRAGMENT_LEDE = {"MTH-051", "MTH-052", "MTH-053", "MTH-055"}
-
-
-def _cmp_vocab_record(_rec, _kind):
-    _route = "methods/" if _kind == "method" else "technologies/"
-    _edu = _cedu.get(_rec["id"])
-    _vocab_edu = _rec.get("educational") if not _edu else None
-    _purpose_src = (_edu or {}).get("engineering_purpose") if _edu else ((_vocab_edu or {}).get("engineering_purpose"))
-    _purpose_kind = None
-    if _edu:
-        _purpose_kind = "fragment" if _edu.get("education_status") == "fragment_draft" else "educational"
-    elif _vocab_edu:
-        _purpose_kind = "vocabulary"
-    _expl = None
-    if _edu:
-        _expl = "fragment" if _edu.get("education_status") == "fragment_draft" else "promoted"
-    elif _vocab_edu:
-        _expl = "vocabulary"
-    _def = _cmp_text(_rec.get("definition", ""), 600)
-    _def_words = len(_def.split())
-    if _kind == "method" and _rec["id"] in _CMP_FRAGMENT_LEDE and _edu:
-        _covers = {"kind": "fragmentScope", "text": _cmp_first_sentences(_edu.get("educational_explanation", ""), 1, 360), "note": None}
-    elif _def_words >= 10:
-        _covers = {"kind": "definition", "text": _def, "note": None}
-    elif _def:
-        _covers = {"kind": "scopePhrase", "text": _def, "note": None}
-    else:
-        _covers = {"kind": "none", "text": "", "note": None}
-    _lim_src = (_edu or {}).get("limitations") if _edu else ((_vocab_edu or {}).get("limitations"))
-    _app_src = (_edu or {}).get("applications_display") if _edu else ((_vocab_edu or {}).get("applications"))
-    _reg_fields = sorted({r["from_id"] for r in _crels
-                          if r.get("to_id") == _rec["id"] and str(r.get("from_id", "")).startswith("FLD-")})
-    _reg_items = []
-    for _fid2 in _reg_fields:
-        _ff = _cfield.get(_fid2)
-        if _ff:
-            _reg_items.append({"id": _fid2, "title": _ff.get("name", _fid2),
-                               "href": "fields/" + _fid2 + "/",
-                               "note": _cdom.get(_ff.get("domain_id", ""), "") or None})
-    _reg_items.sort(key=lambda x: x["title"].lower())
-    _guide_key = "doc_methods" if _kind == "method" else "doc_technologies"
-    _doc_fields = []
-    for _fid3, _gg in _cguides.items():
-        if any(m.get("id") == _rec["id"] for m in (_gg.get(_guide_key) or [])) and _fid3 not in _reg_fields:
-            _ff = _cfield.get(_fid3)
-            if _ff:
-                _doc_fields.append({"id": _fid3, "title": _ff.get("name", _fid3),
-                                    "href": "fields/" + _fid3 + "/",
-                                    "note": _cdom.get(_ff.get("domain_id", ""), "") or None})
-    _doc_fields.sort(key=lambda x: x["title"].lower())
-    return {
-        "id": _rec["id"], "type": _kind, "title": _rec.get("name", _rec["id"]),
-        "href": _route + _rec["id"] + "/",
-        "domain": None, "parentField": None, "parentTopic": None,
-        "kindCode": _rec.get("kind") or None,
-        "docStatusCode": None, "questionStatusCode": None,
-        "covers": _covers,
-        "purpose": {"kind": _purpose_kind, "text": _cmp_text(_purpose_src, 360)} if _purpose_src and _cmp_text(_purpose_src, 360) else None,
-        "limitationsText": _cmp_text(_lim_src, 360) or None,
-        "explanationKind": _expl,
-        "applicationsText": _cmp_text(_app_src, 360) or None,
-        "evidence": {"vocabSources": len(_rec.get("source_ids") or []),
-                     "registeringFields": len(_reg_items), "docOnlyFields": len(_doc_fields)},
-        "researchers": {"mode": "viaFields", "total": None, "byTier": {}, "items": []},
-        "methods": _cmp_empty_rel(), "technologies": _cmp_empty_rel(),
-        "registeringFields": {"registered": _reg_items[:8], "registeredTotal": len(_reg_items),
-                              "docOnly": _doc_fields[:8], "docOnlyTotal": len(_doc_fields)},
-        "topics": {"items": [], "mode": None, "total": 0},
-        "questions": {"items": [], "mode": None, "total": 0},
-        "applications": {"items": [], "mode": None, "total": 0},
-        "trends": {"items": [], "total": 0},
-        "relatedFields": {"items": [], "total": 0},
-        "claimsSample": [],
-        "sources": {"items": _cmp_src_items(_rec.get("source_ids") or [], 4),
-                    "total": len(_rec.get("source_ids") or [])},
-    }
-
-
-for _m in _cmethods:
-    _cmp_records[_m["id"]] = _cmp_vocab_record(_m, "method")
-for _m in _ctechs:
-    _cmp_records[_m["id"]] = _cmp_vocab_record(_m, "technology")
-
-for _t in _ctopics:
-    _tid = _t["id"]
-    _fid = _t.get("field_id", "")
-    _ff = _cfield.get(_fid) or {}
-    _dom_id = _ff.get("domain_id", "")
-    _g = _cguides.get(_fid) or {}
-    _tclaims = list(_cclaims_by_target.get(_tid, []))
-    _tqs = _cquestions_by_topic.get(_tid, [])
-    _siblings = [o for o in _ctopics_by_field.get(_fid, []) if o["id"] != _tid]
-    _parent_methods = _cmp_parent_rel(_fid)
-    _parent_techs = _cmp_empty_rel()
-    _parent_techs["parent"] = _cmp_guide_items(_g.get("technologies"), "technology", 6)
-    _parent_techs["parentTotal"] = int(_g.get("registered_technology_count") or len(_g.get("technologies") or []))
-    _parent_apps = _cmp_apps_for({_fid}) if _fid else []
-    _cmp_records[_tid] = {
-        "id": _tid, "type": "topic", "title": _t.get("name") or _tid, "href": "topics/" + _tid + "/",
-        "domain": {"id": _dom_id, "name": _cdom.get(_dom_id, _dom_id)} if _dom_id else None,
-        "parentField": {"id": _fid, "title": _ff.get("name", _fid), "href": "fields/" + _fid + "/"} if _fid in _cfield else None,
-        "parentTopic": None, "kindCode": None,
-        "docStatusCode": None, "questionStatusCode": None,
-        "covers": {"kind": "description" if _cmp_text(_t.get("description", ""), 600) else "none",
-                   "text": _cmp_text(_t.get("description", ""), 600), "note": None},
-        "purpose": None, "limitationsText": None, "explanationKind": None, "applicationsText": None,
-        "evidence": {"questions": len(_tqs), "directClaims": len(_tclaims),
-                     "sources": len(_t.get("source_ids") or []),
-                     "statusCounts": _cmp_status_counts(_tclaims)},
-        "researchers": _cmp_researchers_parent(_fid) if _fid else {"mode": "parent", "total": 0, "byTier": {}, "items": []},
-        "methods": _parent_methods, "technologies": _parent_techs,
-        "registeringFields": {"registered": [], "registeredTotal": 0, "docOnly": [], "docOnlyTotal": 0},
-        "topics": {"items": [_cmp_item(o["id"], o.get("name") or o["id"], "topics/" + o["id"] + "/") for o in _siblings[:6]],
-                   "mode": "siblings", "total": len(_siblings)},
-        "questions": {"items": _cmp_q_items(_tqs, 6), "mode": "direct", "total": len(_tqs)},
-        "applications": {"items": _parent_apps[:8], "mode": "parent", "total": len(_parent_apps)},
-        "trends": {"items": [], "total": 0},
-        "relatedFields": {"items": [], "total": 0},
-        "claimsSample": _cmp_claim_rows(_tclaims, 3),
-        "sources": {"items": _cmp_src_items(_t.get("source_ids") or [], 4),
-                    "total": len(_t.get("source_ids") or [])},
-    }
-
-for _q in _cquestions:
-    _qid = _q["id"]
-    _topic = _ctopic.get(_q.get("topic_id", "")) or {}
-    _fid = _topic.get("field_id", "")
-    _ff = _cfield.get(_fid) or {}
-    _dom_id = _ff.get("domain_id", "")
-    _g = _cguides.get(_fid) or {}
-    _topic_claims = list(_cclaims_by_target.get(_q.get("topic_id", ""), []))
-    _siblings = [o for o in _cquestions_by_topic.get(_q.get("topic_id", ""), []) if o["id"] != _qid]
-    _parent_methods = _cmp_parent_rel(_fid) if _fid else _cmp_empty_rel()
-    _parent_techs = _cmp_empty_rel()
-    _parent_techs["parent"] = _cmp_guide_items(_g.get("technologies"), "technology", 6)
-    _parent_techs["parentTotal"] = int(_g.get("registered_technology_count") or len(_g.get("technologies") or []))
-    _parent_apps = _cmp_apps_for({_fid}) if _fid else []
-    _cmp_records[_qid] = {
-        "id": _qid, "type": "question", "title": _q.get("statement", _qid), "href": "questions/" + _qid + "/",
-        "domain": {"id": _dom_id, "name": _cdom.get(_dom_id, _dom_id)} if _dom_id else None,
-        "parentField": {"id": _fid, "title": _ff.get("name", _fid), "href": "fields/" + _fid + "/"} if _fid in _cfield else None,
-        "parentTopic": {"id": _topic.get("id", ""), "title": _topic.get("name") or _topic.get("id", ""),
-                        "href": "topics/" + _topic.get("id", "") + "/"} if _topic.get("id") else None,
-        "kindCode": None,
-        "docStatusCode": None, "questionStatusCode": _q.get("status") or None,
-        "covers": {"kind": "statement", "text": _cmp_text(_q.get("statement", ""), 600), "note": None},
-        "purpose": None, "limitationsText": None, "explanationKind": None, "applicationsText": None,
-        "evidence": {"sources": len(_q.get("source_ids") or []), "topicClaims": len(_topic_claims)},
-        "researchers": _cmp_researchers_parent(_fid) if _fid else {"mode": "parent", "total": 0, "byTier": {}, "items": []},
-        "methods": _parent_methods, "technologies": _parent_techs,
-        "registeringFields": {"registered": [], "registeredTotal": 0, "docOnly": [], "docOnlyTotal": 0},
-        "topics": {"items": [], "mode": None, "total": 0},
-        "questions": {"items": _cmp_q_items(_siblings, 5), "mode": "siblings", "total": len(_siblings)},
-        "applications": {"items": _parent_apps[:8], "mode": "parent", "total": len(_parent_apps)},
-        "trends": {"items": [], "total": 0},
-        "relatedFields": {"items": [], "total": 0},
-        "claimsSample": _cmp_claim_rows(_topic_claims, 3),
-        "sources": {"items": _cmp_src_items(_q.get("source_ids") or [], 4),
-                    "total": len(_q.get("source_ids") or [])},
-    }
-
-_cmp_types = {}
-for _rec in _cmp_records.values():
-    _cmp_types[_rec["type"]] = _cmp_types.get(_rec["type"], 0) + 1
-dump_compact("Site/public/compare-index.json", {
-    "release": RELEASE_ID,
-    "max": 6,
-    "types": _cmp_types,
-    "records": _cmp_records,
-})
-
+build_compare_index(OUT, dump_compact, RELEASE_ID, fields_md_dir)
 # --- Iteration 58: public Tier-3 search contexts (AUD57-05) ---
-# Tiny scope/anchor index over the SAME governed inventory
-# (Site/src/data/tier3_contextual_explanations.json, untouched): term,
-# matching keys, scope field/domain and source anchor only -- never the
-# explanation text. Search uses it for a scoped pointer note ("contextual
-# explanation in FLD-… §…") so snippets never present a contextual
-# explanation as a universal definition. Question pages read the
-# inventory directly at build time (server-rendered panel).
-_t3pkg = _cmp_load("tier3_contextual_explanations.json")
-_t3ctx = []
-for _te in _t3pkg.get("entries", []):
-    if _te.get("status") != "approved":
-        continue
-    _tsrc = _te.get("source") or {}
-    _tscope = _te.get("scope") or {}
-    _tfields = _tscope.get("fields") or []
-    _tdoms = _tscope.get("domains") or []
-    _tsec = str(_tsrc.get("section") or "").strip()
-    _t3ctx.append({
-        "id": _te.get("id"), "term": _te.get("term"), "display": _te.get("display"),
-        "keys": _te.get("keys") or [],
-        "scopeField": _tfields[0] if _tfields else None,
-        "scopeFields": _tfields,
-        "scopeDomain": _tdoms[0] if _tdoms else None,
-        "doc": _tsrc.get("document"), "anchor": _tsrc.get("anchor"),
-        "sectionLetter": _tsec[0:1] or None,
-        "fieldName": field_names.get(_tsrc.get("document", ""), _tsrc.get("document", "")),
-    })
-dump_compact("Site/public/tier3-contexts.json", {"release": RELEASE_ID, "entries": _t3ctx})
+# Extracted to builder_tier3.build_tier3_contexts in Iteration 62 (same
+# governed inventory, same output; see that module's docstring).
+from builder_tier3 import build_tier3_contexts
+
+build_tier3_contexts(OUT, dump_compact, field_names, RELEASE_ID)
 
 manifest = {
     "generated": datetime.date.today().isoformat(),
@@ -2248,6 +1237,7 @@ derived = ([x for x in glob.glob(os.path.join(SITE, "src", "data", "*.json"))
               os.path.join(PUB, "discovery-index.json"),
               os.path.join(PUB, "compare-index.json"),
               os.path.join(PUB, "tier3-contexts.json")]
+           + glob.glob(os.path.join(PUB, "compare-index", "*.json"))
            + glob.glob(os.path.join(PUB, "search-index", "*.json"))
            + glob.glob(os.path.join(PUB, "evidence-data", "*.json"))
            + glob.glob(os.path.join(PUB, "downloads", "*")))
