@@ -10,6 +10,7 @@ import faculty from '../../data/faculty.json';
 import facultyLinks from '../../data/links.json';
 import fields from '../../data/fields.json';
 import meta from '../../data/meta.json';
+import { statusLabel } from '../../lib/publicLabels';
 
 export function getStaticPaths() {
   return (pubs as any[]).map((p) => ({ params: { id: p.id }, props: { item: p } }));
@@ -50,7 +51,7 @@ if (item.title) bibLines.push(`  title = {${bibEscape(item.title)}},`);
 if (item.journal) bibLines.push(`  journal = {${bibEscape(item.journal)}},`);
 if (item.year) bibLines.push(`  year = {${item.year}},`);
 if (hasRealDoi) bibLines.push(`  doi = {${bibEscape(item.doi_value)}},`);
-bibLines.push(`  note = {Landscape record ${item.id}; authorship status as recorded: ${bibEscape(authorshipCode)}}`);
+bibLines.push(`  note = {Landscape record ${item.id}; authorship status as recorded: ${bibEscape(statusLabel(authorshipCode))}}`);
 bibLines.push('}');
 const bibtex = bibLines.join('\n');
 ---

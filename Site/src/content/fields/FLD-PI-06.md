@@ -124,7 +124,7 @@ flowchart LR
 
 **Last 5–10 years:** a 2019 review systematises upgrading processes [CLM-PI00085]; 2021 in-situ upgrading review groups solvent/ISC/catalytic routes and documents economic barriers [CLM-PI00094][CLM-PI00096]; a 2024 review catalogues non-catalytic technologies and named hydroprocessing routes [CLM-PI00097]; a 2024 slurry-phase study explores low-temperature coke suppression [CLM-PI00093].
 
-**Latest:** the most recent field-specific items with retrieved abstracts are the 2024 comparative hydrovisbreaking/hydrocracking study [CLM-PI00091][CLM-PI00092] and the 2024 two-stage slurry-phase study [CLM-PI00093]. No 2025–2026 residue-upgrading source in the consulted DOM-PI set provides a load-bearing operating result; `NO_CITABLE_DATA_FOUND` applies to such data.
+**Latest:** the most recent field-specific items with retrieved abstracts are the 2024 comparative hydrovisbreaking/hydrocracking study [CLM-PI00091][CLM-PI00092] and the 2024 two-stage slurry-phase study [CLM-PI00093]. No 2025–2026 residue-upgrading source in the consulted DOM-PI set provides a load-bearing operating result; `no citable data in the consulted sources` applies to such data.
 
 **Plausible future directions (explicitly speculative):** (a) combined SDA–hydroconversion schemes tuned to metal/CCR feed boundaries [CLM-PI00090][CLM-PI00085]; (b) slurry-phase catalysts that lower the hydrogen penalty of asphaltene conversion [CLM-PI00093][CLM-PI00087]; (c) selective downhole catalytic upgrading with measured coke/metal deposition [CLM-PI00094][CLM-PI00095]. No maturity or importance ranking is asserted.
 

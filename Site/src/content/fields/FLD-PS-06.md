@@ -97,7 +97,7 @@ Intensification path: novel equipment OR novel method
 
 **Established commercial:** pinch-based energy integration has been applied in industry since the IChemE User Guide (1982) [CLM-PS00070]. Reactive distillation covers "established large scale processes" according to the Wiley-VCH volume, with the methyl *tert*-butyl ether-type chemistry being the classic context — but the specific named process is **not stated in the retrieved text**, so no named commercial case is asserted here. `APP-003` light olefins and `PRC-003` distillation are representative settings; individual plants are not documented in the consulted sources.
 
-**Pilot/demonstration:** novel intensified equipment and modular plants are described as emerging rather than standard [CLM-PS00071]; a 2022 industrial-perspective review treats intensification at scale [CLM-PS00103], but it does not assign a maturity level and no named verified pilot or capacity figure was extracted (`NO_CITABLE_DATA_FOUND` for specific pilot installations).
+**Pilot/demonstration:** novel intensified equipment and modular plants are described as emerging rather than standard [CLM-PS00071]; a 2022 industrial-perspective review treats intensification at scale [CLM-PS00103], but it does not assign a maturity level and no named verified pilot or capacity figure was extracted (`no citable data in the consulted sources` for specific pilot installations).
 
 **Laboratory:** reactive-distillation analysis, design and control are demonstrated in the edited volume's Parts III–IV [CLM-PS00073], [CLM-PS00074].
 

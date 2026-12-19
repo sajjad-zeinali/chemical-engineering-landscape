@@ -113,12 +113,12 @@ Sources for the components: [CLM-EM00044][CLM-EM00045][CLM-EM00049]. For the pla
 
 ## F. Industrial applications
 
-- **Commercial/documented use:** `NO_CITABLE_DATA_FOUND`. No product-level or market evidence was retrieved for autonomous laboratories or chemical digital twins.
+- **Commercial/documented use:** `no citable data in the consulted sources`. No product-level or market evidence was retrieved for autonomous laboratories or chemical digital twins.
 - **Pilot/demonstration:** a 2025 peer-reviewed report demonstrates an AI-driven autonomous laboratory [CLM-EM00046]; the 2024 Chemical Reviews survey documents the research state of self-driving laboratories [CLM-EM00044]. Neither assigns a TRL.
 - **Laboratory:** closed-loop experimentation is the principal documented context [CLM-EM00044][CLM-EM00049].
 - **Plant/operational context:** the digital-twin review names process optimisation, operational efficiency and safety management as application areas [CLM-EM00048].
-- **Maturity:** `NO_CITABLE_DATA_FOUND` for quantitative TRL or deployment counts — this is an explicit evidence gap, not an implicit low or high rating [CLM-EM00053].
-- **Barriers:** human trust and anomaly handling are posed as open questions (`QST-EM-32`, `QST-EM-36`); cost and regulatory barriers are `NO_CITABLE_DATA_FOUND`.
+- **Maturity:** `no citable data in the consulted sources` for quantitative TRL or deployment counts — this is an explicit evidence gap, not an implicit low or high rating [CLM-EM00053].
+- **Barriers:** human trust and anomaly handling are posed as open questions (`QST-EM-32`, `QST-EM-36`); cost and regulatory barriers are `no citable data in the consulted sources`.
 
 ## G. Current research and open problems
 

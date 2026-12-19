@@ -81,7 +81,7 @@ The distinct/discrete element method models an assembly of discs or spheres with
 
 ### 5. Size reduction and enlargement
 
-Particle formation and size enlargement (granulation) and size reduction are distinct unit operations [CLM-TF00069]. The causal logic is: breakage reduces particles to a target size distribution; agglomeration builds larger, more handleable granules; classification separates by size so that each stream meets its specification [SRC-TF0024]. No specific comminution-energy law is quoted here because a verified source locator for one was not obtained (`NO_CITABLE_DATA_FOUND`).
+Particle formation and size enlargement (granulation) and size reduction are distinct unit operations [CLM-TF00069]. The causal logic is: breakage reduces particles to a target size distribution; agglomeration builds larger, more handleable granules; classification separates by size so that each stream meets its specification [SRC-TF0024]. No specific comminution-energy law is quoted here because a verified source locator for one was not obtained (`no citable data in the consulted sources`).
 
 ### 6. Powder flow and dust hazards
 
@@ -102,7 +102,7 @@ Hopper discharge, pneumatic transport and standpipes govern powder handling [CLM
 
 **Emerging/active directions:** re-examination of the Geldart classification after fifty years [SRC-TF0005]; particle-resolved simulation of force networks [CLM-TF00065].
 
-**Open vs limitation:** extending the classification near group boundaries is open (`QST-TF-22`, PARTLY_ADDRESSED); the group-to-group non-transferability of empirical conclusions is an established limitation [CLM-TF00070].
+**Open vs limitation:** extending the classification near group boundaries is open (`QST-TF-22`, partly addressed); the group-to-group non-transferability of empirical conclusions is an established limitation [CLM-TF00070].
 
 ## D. Research methods
 
@@ -142,14 +142,14 @@ particle formation → size reduction → classification → agglomeration/granu
 
 **Laboratory:** photoelastic validation of DEM force-vector plots [CLM-TF00066] [CLM-TF00009]; minimum-fluidization measurement and Geldart grouping [SRC-TF0004].
 
-**Barriers:** group-specific empirical behaviour limits transfer between powders [CLM-TF00070]; dust health and explosion hazards require controls [CLM-TF00068]. No quantitative dust-explosion indices or throughput capacities were retrieved (`NO_CITABLE_DATA_FOUND`). Application tags: `APP-006` (pharmaceutical manufacturing, via granulation and powder handling), `APP-009` (soil remediation is out of scope here; solids handling is cross-cutting).
+**Barriers:** group-specific empirical behaviour limits transfer between powders [CLM-TF00070]; dust health and explosion hazards require controls [CLM-TF00068]. No quantitative dust-explosion indices or throughput capacities were retrieved (`no citable data in the consulted sources`). Application tags: `APP-006` (pharmaceutical manufacturing, via granulation and powder handling), `APP-009` (soil remediation is out of scope here; solids handling is cross-cutting).
 
 ## G. Current research and open problems
 
-1. **Partly addressed:** extension/qualification of the Geldart classification near group boundaries (`QST-TF-22`, PARTLY_ADDRESSED) [SRC-TF0005].
-2. **Partly addressed:** prediction of $u_{mf}$ and dense-phase expansion from particle properties alone (`QST-TF-23`, PARTLY_ADDRESSED) [CLM-TF00063].
-3. **Open:** sensitivity of DEM force-network and mixing predictions to contact-law parameters (`QST-TF-24`, OPEN) [CLM-TF00009].
-4. **Partly addressed:** powder properties controlling dust ignition and explosion severity (`QST-TF-25`, PARTLY_ADDRESSED) [CLM-TF00068].
+1. **Partly addressed:** extension/qualification of the Geldart classification near group boundaries (`QST-TF-22`, partly addressed) [SRC-TF0005].
+2. **Partly addressed:** prediction of $u_{mf}$ and dense-phase expansion from particle properties alone (`QST-TF-23`, partly addressed) [CLM-TF00063].
+3. **Open:** sensitivity of DEM force-network and mixing predictions to contact-law parameters (`QST-TF-24`, open) [CLM-TF00009].
+4. **Partly addressed:** powder properties controlling dust ignition and explosion severity (`QST-TF-25`, partly addressed) [CLM-TF00068].
 5. **Known limitation:** conclusions from one Geldart group should not be transferred to another [CLM-TF00070].
 
 ## H. Recent developments and future directions

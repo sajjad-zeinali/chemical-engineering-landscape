@@ -42,7 +42,7 @@ where r_f is the rate of formation of coke precursors and r_g is their gasificat
 
 **Post-mortem characterization data.** The same review reports TGA mass loss below 200 C assigned to water desorption, 200-500 C to amorphous carbon and higher temperatures to fibrous/graphitic carbon, with coke combustion around 640-750 C; in-situ synchrotron XRD showed copper crystallites growing from about 8.5 nm at 250 C to 15 nm at 500 C, and SEM showed grains increasing from about 30 nm to 50 nm after reaction [CLM-RE00081]. **Assumptions:** values are quoted from several different primary studies with differing catalysts and conditions and are examples of characterization evidence, not universal thresholds.
 
-> **NO_CITABLE_DATA_FOUND:** quantitative kinetic constants for individual deactivation mechanisms were still not reproduced in the consulted sources and are not asserted here.
+> **no citable data in the consulted sources:** quantitative kinetic constants for individual deactivation mechanisms were still not reproduced in the consulted sources and are not asserted here.
 
 ## C. Subfields and research topics
 
@@ -62,7 +62,7 @@ Topics/questions: `TOP-RE-14` (`QST-RE-24`, `QST-RE-25`), `TOP-RE-15` (`QST-RE-2
 ## D. Research methods
 
 - **Deactivation testing and lifetime measurement** (`MTH-030` reactor experimentation): track activity/selectivity versus time on stream; limitation is that accelerating conditions may change the mechanism [CLM-RE00059].
-- **Surface and bulk characterization** (`MTH-019` XPS, `MTH-020` SEM/TEM, `MTH-021` XRD, `MTH-025` BET, `MTH-023` FTIR as relevant; `MTH-024` TGA-FTIR for coke):** in-situ/operando methods are emphasised in catalyst design overviews [CLM-RE00062]; a 2022 review supplies concrete TGA, XPS, XRD, SEM and in-situ diffraction/FTIR examples linked to coke, leaching and sintering [CLM-RE00081], and a 2024 study uses operando regeneration to follow reversible coke removal [CLM-RE00082]. Quantitative deactivation kinetic constants remain — `NO_CITABLE_DATA_FOUND`.
+- **Surface and bulk characterization** (`MTH-019` XPS, `MTH-020` SEM/TEM, `MTH-021` XRD, `MTH-025` BET, `MTH-023` FTIR as relevant; `MTH-024` TGA-FTIR for coke):** in-situ/operando methods are emphasised in catalyst design overviews [CLM-RE00062]; a 2022 review supplies concrete TGA, XPS, XRD, SEM and in-situ diffraction/FTIR examples linked to coke, leaching and sintering [CLM-RE00081], and a 2024 study uses operando regeneration to follow reversible coke removal [CLM-RE00082]. Quantitative deactivation kinetic constants remain — `no citable data in the consulted sources`.
 - **Mechanism diagnosis** (adsorption isotherms `MTH-028`, breakthrough tests `MTH-029` where poison uptake is measured): distinguish poisoning from fouling by adsorption strength and deposit location [CLM-RE00056].
 - **Regeneration trials** (`MTH-030`): compare restored performance with fresh catalyst [CLM-RE00060].
 - **Computational/kinetic tools** (`MTH-001` CFD, `MTH-017` surrogates where used): listed among modern catalyst design tools [CLM-RE00062].
@@ -85,7 +85,7 @@ Each deactivation route maps to a different feasible intervention [CLM-RE00055] 
 
 **Established commercial:** ammonia-synthesis iron catalysts lasting 5-10 years and cracking catalysts with mortality on the order of seconds illustrate the enormous lifetime range [CLM-RE00059]. Selective catalytic reduction (SCR) catalysts for NOx from utility boilers are a documented commercial case: high-dust catalyst life of 2-3 years can be extended by regeneration, and regeneration has returned performance to original or better after long exposure to fly ash, foulants and poisons [CLM-RE00060]. Fischer–Tropsch cobalt catalysts are a second case-study area for sintering, coking and regeneration [CLM-RE00055]. Refining and petrochemical sectors rely mainly on heterogeneous catalysts [CLM-RE00064].
 
-**Pilot/demonstration:** targeted regeneration studies for specific poison/foulant combinations are reviewed [CLM-RE00063]; a 2020 review is devoted to coke-removal regeneration methods including oxidation, gasification and hydrogenation [CLM-RE00080], and a 2024 Chem Catalysis paper uses operando regeneration to follow the reversible coke removal in methanol-to-hydrocarbons catalysis [CLM-RE00082]. These are literature-level and experimental studies, not plant campaigns; plant-scale quantitative regeneration results were not retrieved — `NO_CITABLE_DATA_FOUND`.
+**Pilot/demonstration:** targeted regeneration studies for specific poison/foulant combinations are reviewed [CLM-RE00063]; a 2020 review is devoted to coke-removal regeneration methods including oxidation, gasification and hydrogenation [CLM-RE00080], and a 2024 Chem Catalysis paper uses operando regeneration to follow the reversible coke removal in methanol-to-hydrocarbons catalysis [CLM-RE00082]. These are literature-level and experimental studies, not plant campaigns; plant-scale quantitative regeneration results were not retrieved — `no citable data in the consulted sources`.
 
 **Laboratory:** mechanism classification and accelerated deactivation tests [CLM-RE00055] [CLM-RE00059].
 
@@ -93,14 +93,14 @@ Each deactivation route maps to a different feasible intervention [CLM-RE00055] 
 
 ## G. Current research and open problems
 
-Open questions `QST-RE-24` to `QST-RE-28`. Established limitations: the six mechanism classes are well known but their relative importance is system-specific [CLM-RE00055]; regeneration is not universally feasible [CLM-RE00063]. Economic constraints are documented at an order-of-magnitude level [CLM-RE00059]; environmental and regulatory constraints are `NO_CITABLE_DATA_FOUND` in the consulted sources.
+Open questions `QST-RE-24` to `QST-RE-28`. Established limitations: the six mechanism classes are well known but their relative importance is system-specific [CLM-RE00055]; regeneration is not universally feasible [CLM-RE00063]. Economic constraints are documented at an order-of-magnitude level [CLM-RE00059]; environmental and regulatory constraints are `no citable data in the consulted sources` in the consulted sources.
 
 ## H. Recent developments and future directions
 
 **Foundations:** Bartholomew (2001) mechanism review [CLM-RE00055] [CLM-RE00056] [CLM-RE00057] [CLM-RE00058].
 **Recent research (5-10 years):** Argyle and Bartholomew (2015) comprehensive deactivation/regeneration review with SCR and Fischer–Tropsch case studies [CLM-RE00059] [CLM-RE00060] [CLM-RE00063]; ACS overview (2013) of modern catalyst design integrating in-situ characterization and computation [CLM-RE00062]; Innovate UK/KTN (2021) market and strategic-areas report [CLM-RE00064]; institutional catalysis programmes (2025) emphasising alternative feedstocks and single-atom catalysis [CLM-RE00064].
 **Post-2020 additions:** Zhou et al., *Chinese Journal of Catalysis* 41(7):1048-1061 (2020), a review of catalyst regeneration after coke deactivation [CLM-RE00080]; Sobczak et al., *Energies* 15(15):5420 (2022), synthesis, characterization and regeneration of DME catalysts [CLM-RE00083] [CLM-RE00081]; van Vreeswijk et al., *Chem Catalysis* 4(11):101134 (2024), operando regeneration in the methanol-to-hydrocarbons process [CLM-RE00082].
-**Latest advances:** the 2024 operando-regeneration study is the most recent verified primary-research record in the sources consulted for this collection [CLM-RE00082]; `NO_CITABLE_DATA_FOUND` for verified 2025-2026 regeneration-mechanism results.
+**Latest advances:** the 2024 operando-regeneration study is the most recent verified primary-research record in the sources consulted for this collection [CLM-RE00082]; `no citable data in the consulted sources` for verified 2025-2026 regeneration-mechanism results.
 
 Speculative directions, labelled: mechanism-specific regeneration protocols guided by operando characterization; catalyst designs tolerant to variable feedstock (biomass, plastic waste) [CLM-RE00064]. Not presented as established.
 

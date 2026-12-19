@@ -69,13 +69,13 @@ RTO preheats waste gas through ceramic heat-storage beds, oxidises VOCs to CO₂
 
 | Subfield (ID) | Object | Evidence status |
 |---|---|---|
-| Scrubbing (`SUB-EN-06-01`) | Wet/dry acid-gas absorption | Category evidenced [CLM-EN00037]; performance NO_CITABLE_DATA_FOUND |
+| Scrubbing (`SUB-EN-06-01`) | Wet/dry acid-gas absorption | Category evidenced [CLM-EN00037]; performance no citable data in the consulted sources |
 | Filtration (`SUB-EN-06-02`) | Fabric filters, ESPs, cyclones | Well evidenced [CLM-EN00035][CLM-EN00036][CLM-EN00059] |
 | NOx/SOx control (`SUB-EN-06-03`) | SCR/SNCR, desulfurisation | SCR evidenced [CLM-EN00034] |
 | VOC abatement (`SUB-EN-06-04`) | Oxidation/adsorption of organics | Mechanisms and performance ranges evidenced [CLM-EN00080][CLM-EN00083] |
 | Monitoring (`SUB-EN-06-05`) | Emission measurement and compliance | Regulatory CEMS requirements evidenced [CLM-EN00085] |
 
-**Topics:** `TOP-EN-12` (NOx control) — `QST-EN-23` (low-temperature SCR without ammonia slip — PARTLY_ADDRESSED) and `QST-EN-24` (poisoning-resistant catalysts — OPEN). `TOP-EN-13` (particulate, acid gas, VOC) — `QST-EN-25` (cake vs fabric control of fine particles — PARTLY_ADDRESSED) and `QST-EN-26` (simultaneous multi-pollutant removal — OPEN). `TOP-EN-22` (VOC abatement and continuous monitoring) adds `QST-EN-43` (poisoning-resistant low-temperature RCO catalyst — OPEN) and `QST-EN-44` (integrating monitoring data with oxidiser operation — OPEN). The 99–99.9% fabric-filter range [CLM-EN00035] and the >99% RTO destruction figure [CLM-EN00081] are *known engineering capabilities*, not open questions.
+**Topics:** `TOP-EN-12` (NOx control) — `QST-EN-23` (low-temperature SCR without ammonia slip — partly addressed) and `QST-EN-24` (poisoning-resistant catalysts — open). `TOP-EN-13` (particulate, acid gas, VOC) — `QST-EN-25` (cake vs fabric control of fine particles — partly addressed) and `QST-EN-26` (simultaneous multi-pollutant removal — open). `TOP-EN-22` (VOC abatement and continuous monitoring) adds `QST-EN-43` (poisoning-resistant low-temperature RCO catalyst — open) and `QST-EN-44` (integrating monitoring data with oxidiser operation — open). The 99–99.9% fabric-filter range [CLM-EN00035] and the >99% RTO destruction figure [CLM-EN00081] are *known engineering capabilities*, not open questions.
 
 ## D. Research methods
 
@@ -104,7 +104,7 @@ Ordering is illustrative; actual trains vary by source and pollutant. The diagra
 
 ## G. Current research and open problems
 
-Open questions: `QST-EN-23`–`QST-EN-26` and `QST-EN-43`–`QST-EN-44`. Established limitations: the design-vs-operating efficiency gap for fabric filters [CLM-EN00035], the catalyst requirement of SCR [CLM-EN00034], and the RTO/RCO trade-off between high-temperature fuel demand and catalyst poisoning [CLM-EN00082][CLM-EN00081]. Scale-up challenges include gas distribution and cleaning cycles in large baghouses [CLM-EN00059] and pressure/space penalties in three-chamber RTOs [CLM-EN00084]. Economic/regulatory constraints: EPA maintains separate cost reports for VOC, PM, NOx and acid-gas rules [CLM-EN00027]; specific cost values remain **NO_CITABLE_DATA_FOUND**, and the CEMS mandate is pollutant-specific [CLM-EN00086]. Safety constraints were not documented in the consulted sources — stated explicitly rather than assumed absent.
+Open questions: `QST-EN-23`–`QST-EN-26` and `QST-EN-43`–`QST-EN-44`. Established limitations: the design-vs-operating efficiency gap for fabric filters [CLM-EN00035], the catalyst requirement of SCR [CLM-EN00034], and the RTO/RCO trade-off between high-temperature fuel demand and catalyst poisoning [CLM-EN00082][CLM-EN00081]. Scale-up challenges include gas distribution and cleaning cycles in large baghouses [CLM-EN00059] and pressure/space penalties in three-chamber RTOs [CLM-EN00084]. Economic/regulatory constraints: EPA maintains separate cost reports for VOC, PM, NOx and acid-gas rules [CLM-EN00027]; specific cost values remain **no citable data in the consulted sources**, and the CEMS mandate is pollutant-specific [CLM-EN00086]. Safety constraints were not documented in the consulted sources — stated explicitly rather than assumed absent.
 
 ## H. Recent developments and future directions
 

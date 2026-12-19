@@ -46,7 +46,7 @@ with `\xi` the extent of reaction (mol) and `\Delta H_rxn` the reaction enthalpy
 
 $$\frac{d\ln K}{dT}=\frac{\Delta H^\circ}{RT^2}$$
 
-**Assumptions:** reversible reaction, equilibrium-controlled conversion, negligible sensible heat of the solid phases. **Significance:** because products can be stored separately at ambient temperature, thermochemical storage offers the prospect of near-lossless long-duration storage [CLM-EN00058]; the open question is whether sorbent/reaction stability survives thousands of cycles (`QST-EN-15`, OPEN).
+**Assumptions:** reversible reaction, equilibrium-controlled conversion, negligible sensible heat of the solid phases. **Significance:** because products can be stored separately at ambient temperature, thermochemical storage offers the prospect of near-lossless long-duration storage [CLM-EN00058]; the open question is whether sorbent/reaction stability survives thousands of cycles (`QST-EN-15`, open).
 
 ### 4. System integration
 
@@ -64,7 +64,7 @@ $$\eta_{\text{rt}}=\frac{Q_{\text{recovered}}}{Q_{\text{stored}}}\times 100\%$$
 | Phase-change materials (`SUB-EN-04-02`) | Fusion/solid–solid transitions, salt eutectics | Pilot/prototype [CLM-EN00023] |
 | Thermochemical storage (`SUB-EN-04-03`) | Reversible reactions/sorption | Mostly research-stage [CLM-EN00058] |
 
-**Topics:** `TOP-EN-07` (molten-salt/high-temperature latent) contains `QST-EN-13` (extend the 290–565 °C window without freezing/corrosion — OPEN) and `QST-EN-14` (when high-temperature latent beats two-tank salt — OPEN). `TOP-EN-08` (thermochemical) contains `QST-EN-15` (cycle-stable reaction — OPEN) and `QST-EN-16` (seasonal near-zero loss at acceptable cost — OPEN). The 290–565 °C limitation [CLM-EN00022] is a *known engineering limitation*, deliberately kept distinct from these open questions.
+**Topics:** `TOP-EN-07` (molten-salt/high-temperature latent) contains `QST-EN-13` (extend the 290–565 °C window without freezing/corrosion — open) and `QST-EN-14` (when high-temperature latent beats two-tank salt — open). `TOP-EN-08` (thermochemical) contains `QST-EN-15` (cycle-stable reaction — open) and `QST-EN-16` (seasonal near-zero loss at acceptable cost — open). The 290–565 °C limitation [CLM-EN00022] is a *known engineering limitation*, deliberately kept distinct from these open questions.
 
 ## D. Research methods
 
@@ -87,11 +87,11 @@ Latent option: charge → melt PCM (e.g. Si ~1400°C) → discharge → solidify
 
 ## F. Industrial applications
 
-**Established commercial:** two-tank molten-salt storage in concentrating solar power plants using solar salt [CLM-EN00021][CLM-EN00025]. **Pilot/demonstration:** a high-temperature silicon latent-heat prototype began operating in 2019 [CLM-EN00023]; salt-eutectic PCMs remain under review [CLM-EN00024]. **Laboratory:** thermochemical/sorption storage [CLM-EN00058]. **Case study (documented):** Solar Two is the documented switch from mineral oil to molten salt [CLM-EN00025]. *Barriers documented:* freeze/decomposition window of solar salt [CLM-EN00022] and (for salt PCMs) the challenges noted in the 2024 review [CLM-EN00024]; cost figures were **NO_CITABLE_DATA_FOUND** and are not given.
+**Established commercial:** two-tank molten-salt storage in concentrating solar power plants using solar salt [CLM-EN00021][CLM-EN00025]. **Pilot/demonstration:** a high-temperature silicon latent-heat prototype began operating in 2019 [CLM-EN00023]; salt-eutectic PCMs remain under review [CLM-EN00024]. **Laboratory:** thermochemical/sorption storage [CLM-EN00058]. **Case study (documented):** Solar Two is the documented switch from mineral oil to molten salt [CLM-EN00025]. *Barriers documented:* freeze/decomposition window of solar salt [CLM-EN00022] and (for salt PCMs) the challenges noted in the 2024 review [CLM-EN00024]; cost figures were **no citable data in the consulted sources** and are not given.
 
 ## G. Current research and open problems
 
-Open questions: `QST-EN-13`–`QST-EN-16`. Established limitations: solar-salt temperature window [CLM-EN00022] and the pilot (not commercial) status of high-temperature latent systems [CLM-EN00023]. Scale-up challenges: tank materials and freeze protection for molten salts [CLM-EN00021]; cycling stability for PCMs [CLM-EN00024]. Economic and safety constraints were **NO_CITABLE_DATA_FOUND** in the consulted set (no specific cost, toxicity or fire data retrieved) — they are not asserted.
+Open questions: `QST-EN-13`–`QST-EN-16`. Established limitations: solar-salt temperature window [CLM-EN00022] and the pilot (not commercial) status of high-temperature latent systems [CLM-EN00023]. Scale-up challenges: tank materials and freeze protection for molten salts [CLM-EN00021]; cycling stability for PCMs [CLM-EN00024]. Economic and safety constraints were **no citable data in the consulted sources** in the consulted set (no specific cost, toxicity or fire data retrieved) — they are not asserted.
 
 ## H. Recent developments and future directions
 

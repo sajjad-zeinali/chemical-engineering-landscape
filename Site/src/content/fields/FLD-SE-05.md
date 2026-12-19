@@ -74,7 +74,7 @@ A low-energy SWRO review identifies three improvement axes: minimizing irreversi
 - `TOP-SE-14` Fouling mechanisms and antifouling membrane design [CLM-SE00042][CLM-SE00044].
 - `TOP-SE-15` Low-energy desalination and emerging membrane processes, including contactors [CLM-SE00043][CLM-SE00048].
 
-**Representative research questions.** `QST-SE-21` (which transport description is valid for a given dense membrane — OPEN); `QST-SE-22` (shifting the permeability–selectivity upper bound without losing stability — OPEN); `QST-SE-23` (dominant foulant–surface interaction under real multi-foulant feed — OPEN); `QST-SE-24` (CFD fouling models across cost/accuracy — OPEN); `QST-SE-25` (largest practically obtainable low-energy SWRO gain — PARTLY_ADDRESSED).
+**Representative research questions.** `QST-SE-21` (which transport description is valid for a given dense membrane — open); `QST-SE-22` (shifting the permeability–selectivity upper bound without losing stability — open); `QST-SE-23` (dominant foulant–surface interaction under real multi-foulant feed — open); `QST-SE-24` (CFD fouling models across cost/accuracy — open); `QST-SE-25` (largest practically obtainable low-energy SWRO gain — partly addressed).
 
 **Established vs emerging.** Spiral-wound RO modules and gas-separation modules are established; membrane contactors are treated explicitly in modern texts but are less mature [CLM-SE00046][CLM-SE00048]. A *known limitation* is fouling and its consequences [CLM-SE00042]; an *open question* is the correct transport description [CLM-SE00045].
 
@@ -106,7 +106,7 @@ The causal link in RO is that pretreatment controls fouling, fouling controls re
 
 **Established commercial.** Reviews report RO at roughly 70% of installed desalination capacity and specific energy consumption near 1.8 kWh per cubic metre for modern seawater RO [CLM-SE00040]. These are review-level figures; plant-specific values vary with salinity, recovery and pretreatment. Gas separation and UF/MF are served by the same module families [CLM-SE00046].
 
-**Pilot/demonstration.** Osmotically driven processes and membrane contactors are presented as emerging configurations in the reviewed texts; NO_CITABLE_DATA_FOUND for a named pilot plant or commercial installation of these configurations in the consulted SE sources [CLM-SE00048].
+**Pilot/demonstration.** Osmotically driven processes and membrane contactors are presented as emerging configurations in the reviewed texts; no citable data in the consulted sources for a named pilot plant or commercial installation of these configurations in the consulted SE sources [CLM-SE00048].
 
 **Laboratory.** Antifouling surface engineering — increased hydrophilicity, reduced roughness, tuned charge, zwitterionic grafting and nanomaterial incorporation — is demonstrated at laboratory scale, aimed at weakening foulant–surface adhesion [CLM-SE00044]. The solution–diffusion debate is an active theoretical topic [CLM-SE00045].
 
@@ -150,4 +150,4 @@ The causal link in RO is that pretreatment controls fouling, fouling controls re
 
 **Claim IDs used:** CLM-SE00037, CLM-SE00038, CLM-SE00039, CLM-SE00040, CLM-SE00041, CLM-SE00042, CLM-SE00043, CLM-SE00044, CLM-SE00045, CLM-SE00046, CLM-SE00047, CLM-SE00048; CLM-SE00063 is used for a cross-field scope link.
 
-**Uncertainty statement.** The capacity share and specific-energy figures are review-level with unspecified plant boundaries [CLM-SE00040], and the disagreement on the validity of solution–diffusion remains unresolved [CLM-SE00045]. No named commercial plant dataset, no vendor-verified performance guarantee and no citable pilot data for membrane contactors or osmotically driven processes were found; these gaps are recorded as `NO_CITABLE_DATA_FOUND` rather than filled with plausible values.
+**Uncertainty statement.** The capacity share and specific-energy figures are review-level with unspecified plant boundaries [CLM-SE00040], and the disagreement on the validity of solution–diffusion remains unresolved [CLM-SE00045]. No named commercial plant dataset, no vendor-verified performance guarantee and no citable pilot data for membrane contactors or osmotically driven processes were found; these gaps are recorded as `no citable data in the consulted sources` rather than filled with plausible values.

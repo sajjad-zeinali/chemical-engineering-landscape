@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Related from '../../components/Related.astro';
+import ShortlistToggle from '../../components/ShortlistToggle.astro';
 import CorrectionLink from '../../components/CorrectionLink.astro';
 import Limitations from '../../components/Limitations.astro';
 import fields from '../../data/fields.json';
@@ -18,9 +19,11 @@ import pubs from '../../data/pubs.json';
 import audit from '../../data/audit_semantics.json';
 import fieldCitations from '../../data/field_citations.json';
 import meta from '../../data/meta.json';
+import vocab from '../../data/vocab.json';
 import fieldGuides from '../../data/field_guides.json';
 import eduPkg from '../../data/educational-layer-1.2.json';
 import { slugify } from '../../plugins/heading-ids.mjs';
+import { depthLabel, evidenceStrengthLabel, institutionLabel, questionStatusLabel, statusLabel, tierLabel } from '../../lib/publicLabels';
 
 const modules = import.meta.glob('../../content/fields/*.md', { eager: true }) as any;
 const rawModules = import.meta.glob('../../content/fields/*.md', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>;
@@ -75,9 +78,10 @@ for (const r of rels) {
     if (other.startsWith('FLD-')) {
       const f = (fields as any[]).find((x) => x.id === other);
       if (!f) continue;
-      entry = { label: `${other} — ${f.name}`, href: `fields/${other}/`, notes: new Set() };
+      entry = { label: f.name, href: `fields/${other}/`, notes: new Set() };
     } else if (other.startsWith('MTH-') || other.startsWith('TEC-')) {
-      entry = { label: other, href: `${other.startsWith('MTH-') ? 'methods' : 'technologies'}/${other}/`, notes: new Set() };
+      const rec = ((other.startsWith('MTH-') ? (vocab as any).methods : (vocab as any).technologies) || []).find((x: any) => x.id === other);
+      entry = { label: rec?.name || other, href: `${other.startsWith('MTH-') ? 'methods' : 'technologies'}/${other}/`, notes: new Set() };
     } else {
       continue;
     }
@@ -85,8 +89,11 @@ for (const r of rels) {
   }
   entry.notes.add(r.relation);
 }
+// Iteration 52: relation-code notes (uses_method, related_to, …) are
+// internal vocabulary; the rail shows names and links only. The
+// registered-vs-named distinction remains stated in the records map.
 const related: any[] = Array.from(relatedById.values()).map((e) => ({
-  label: e.label, href: e.href, note: Array.from(e.notes).join(' · '),
+  label: e.label, href: e.href, note: '',
 }));
 const depthCounts: Record<string, number> = (audit as any).verification_depth_counts || {};
 const depthTotal = Object.values(depthCounts).reduce((a: number, b: number) => a + (b as number), 0);
@@ -118,117 +125,98 @@ const eduForFieldList = [...eduForField.values()].sort((a, b) =>
   (a.entry.education_status === b.entry.education_status ? a.entry.id.localeCompare(b.entry.id)
     : a.entry.education_status === 'promoted' ? -1 : 1));
 
+// Iteration 52: short recorded scope phrase for the links map — the
+// vocabulary definition/guide detail wording, truncated. No gloss is
+// authored here; the full recorded text stays on the record page.
+const shortPhrase = (t: any, n = 7) => {
+  const w = String(t || '').replace(/\[(?:CLM|SRC|QST)-[^\]]+\]/g, '').trim().split(/\s+/).filter(Boolean);
+  return w.length > n ? w.slice(0, n).join(' ') + '…' : w.join(' ');
+};
+
 const limitations = [
   status === 'PARTIAL'
-    ? 'This field is marked PARTIAL because its scientific core is documented, but some subfields, industrial-scale data or recent sources are still unavailable. The gaps are set out in the document below and in the contradiction register.'
+    ? 'Documentation partial: the scientific core is documented, but some subfields, industrial-scale data or recent sources are still unavailable (see §§G–H and the contradiction register).'
     : 'The available sources support every quality check applied to this field. That does not imply that plant-scale or commercial data exist for every topic.',
-  `These figures describe the ${claimIds.size} claims and ${sourceIds.size} sources collected for this field. They do not measure the size or importance of the field worldwide.`,
-  'The collection is not a representative bibliometric sample. A missing number is not a negative finding.',
+  'Counts describe this field\'s linked records here, not its worldwide size or importance.',
+  'Missing numbers are coverage gaps in this collection, not negative findings.',
 ];
 ---
-<BaseLayout title={field.name} description={field.scope_design} crumbs={[{label:'Fields',href:'taxonomy/'},{label:domain?.name ?? field.domain_id,href:'taxonomy/#'+field.domain_id},{label:field.name}]}>
+<BaseLayout title={field.name} description={field.scope_design} crumbs={[{label:'Fields',href:'taxonomy/'},{label:domain?.name ?? field.domain_id,href:'domains/'+field.domain_id+'/'},{label:field.name}]}>
   <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
-    <span class="mono muted">{field.id}</span>
-    <Badge kind={status} text={status} />
-    <span class="mono small muted">{field.domain_id}</span>
+    {domain && <span class="small muted">Domain: <a href={base + 'domains/' + domain.id + '/'}>{domain.name}</a></span>}
+    <Badge kind={status} text={statusLabel(status)} />
   </div>
   <h1>{field.name}</h1>
   <p class="lede">{field.scope_design}</p>
-  {status === 'PARTIAL' && <p class="small status-note">Document status <span class="mono">PARTIAL</span>: this field's scientific core is documented, but some subfields, industrial-scale data or recent sources are still unavailable. The gaps are itemised in sections G–H below and in the contradiction register — PARTIAL describes documentation here, not scientific importance.</p>}
+  <ShortlistToggle id={field.id} type="field" title={field.name} />
 
-  <section class="panel field-guide" aria-labelledby="beginner-summary-heading">
-    <h2 id="beginner-summary-heading">Beginner summary — start here</h2>
-    {guide.beginner_summary?.text ? <>
-      <p>{guide.beginner_summary.text}</p>
-      <p class="small muted">From Section A (Overview and scope) of this field's document — {guide.beginner_summary.word_count} words of the document's own prose, with markup removed and nothing added.{guide.beginner_summary.truncated ? ' The full Section A continues in the document below.' : ''} Prerequisites, applications and next steps are included only where that section states them; the foundations, methods, applications and learning pathway follow in sections B–I below.</p>
-    </> : <p class="muted">No opening overview text is recorded for this field in the current release. Start from the scope line above and the document below.</p>}
+  <section class="panel field-guide" aria-labelledby="start-here-heading">
+    <h2 id="start-here-heading">Start here</h2>
+    <p>New to this field? Start with <a href="#field-document">the document below</a> — it opens with an overview (§A) for readers coming to it fresh.</p>
+    <p><button type="button" class="button no-print" onclick="window.print()">Print / save field summary</button></p>
   </section>
 
-  {toc.length > 0 && (
-    <nav class="panel field-toc" aria-label="On this page">
-      <h2>On this page</h2>
-      <ol>{toc.map((s) => <li><a href={'#' + s.id}>{s.text}</a></li>)}</ol>
-    </nav>
-  )}
-
-  <div class="grid cols-4 stat-strip" style="margin:18px 0">
-    <div class="stat"><div class="num">{(field.indicative_subfields || []).length}</div><div class="label">Indicative subfields</div></div>
-    <div class="stat"><div class="num">{guide.linked_claim_count ?? claimIds.size}</div><div class="label">Claims linked to this field</div></div>
-    <div class="stat"><div class="num">{guide.linked_source_count ?? sourceIds.size}</div><div class="label">Sources behind those claims</div></div>
-    <div class="stat"><div class="num">{people.length}</div><div class="label">Researcher–field links</div></div>
-  </div>
-  <p class="small muted">Claim counts here are <strong>linked</strong> claims: {guide.direct_claim_count ?? claimIds.size} registered directly against this field plus {guide.subfield_claim_count ?? 0} registered against its subfields (sources likewise). The evidence section below gives the same breakdown, and the orientation footer repeats it — one definition, stated each time.</p>
-
-  <section class="panel field-guide" aria-labelledby="quick-orientation">
-    <h2 id="quick-orientation">Quick orientation</h2>
-    <p><button type="button" class="button no-print" onclick="window.print()">Print / save field summary</button></p>
-    <p>A concise orientation to this field, drawn only from records registered for it — read this first, then continue into the full document below. Open any linked topic, method, question or researcher to follow it further.</p>
+  <section class="panel field-guide" aria-labelledby="explore-records">
+    <h2 id="explore-records">Explore this field's records</h2>
+    <p class="small muted">Registered records, by name; methods/technologies add the vocabulary's short scope phrase.</p>
     <div class="guide-grid">
       <div><h3>Subfields covered</h3><p class="small">{(field.indicative_subfields || []).length ? (field.indicative_subfields || []).map((s: any, i: number) => <span>{i > 0 ? ' · ' : ''}<a href={base + 'subfields/' + s.id + '/'}>{s.name}</a></span>) : 'No subfields are listed in the release.'}</p></div>
       <div><h3>Research topics</h3>{guide.topics?.length
-        ? <><ul class="tight small">{guide.topics.map((t: any) => <li><a href={base + 'topics/' + t.id + '/'}>{t.name}</a>{t.description ? ` — ${t.description.length > 160 ? t.description.slice(0, 160).trimEnd() + '…' : t.description}` : ''}</li>)}</ul>{(guide.topic_count || 0) > guide.topics.length && <p class="small muted">Showing {guide.topics.length} of {guide.topic_count} topics — see Section C below and the taxonomy browser for the rest.</p>}</>
+        ? <><ul class="tight small">{guide.topics.slice(0, 8).map((t: any) => <li><a href={base + 'topics/' + t.id + '/'}>{t.name}</a></li>)}</ul>{(guide.topic_count || 0) > 8 && <p class="small"><a href={base + 'topics/#' + field.domain_id}>All {guide.topic_count} topics in this domain →</a></p>}</>
         : <p class="small">No topics are registered for this field.</p>}</div>
-      <div><h3>Methods — registered relations</h3>{guide.methods?.length
-        ? <><p class="small">{guide.registered_method_count} method(s) registered for this field in the relation register (<span class="mono">uses_method</span>):</p><ul class="tight small">{guide.methods.map((m: any) => <li><a href={base + 'methods/' + m.id + '/'}>{m.name}</a>{m.detail ? ` — ${m.detail}` : ' (no definition recorded in the vocabulary)'}</li>)}</ul></>
-        : <p class="small">No <span class="mono">uses_method</span> relation is registered for this field in {meta.release_id}. The field document may still name methods — see below.</p>}
-        {guide.doc_methods_unregistered?.length > 0 && <><p class="small">Also named in Section D (Research methods) of this field's document — explicit mentions derived from the document text, <strong>not</strong> registered relations:</p><ul class="tight small">{guide.doc_methods_unregistered.map((id: string) => { const m = (guide.doc_methods || []).find((x: any) => x.id === id); return <li><a href={base + 'methods/' + id + '/'}>{m?.name || id}</a> <span class="mono small muted">{id}</span></li>; })}</ul></>}
-        {!(guide.methods?.length) && !(guide.doc_methods_unregistered?.length > 0) && <p class="small">No method is registered for this field or named in its Section D.</p>}</div>
-      <div><h3>Technologies — registered relations</h3>{guide.technologies?.length
-        ? <><p class="small">{guide.registered_technology_count} technolog(ies) registered for this field in the relation register (<span class="mono">employs_technology</span>):</p><ul class="tight small">{guide.technologies.map((t: any) => <li><a href={base + 'technologies/' + t.id + '/'}>{t.name}</a>{t.detail ? ` — ${t.detail}` : ' (no description recorded in the vocabulary)'}</li>)}</ul></>
-        : <p class="small">No <span class="mono">employs_technology</span> relation is registered for this field in {meta.release_id}. The field document may still name technologies — see below.</p>}
-        {guide.doc_technologies_unregistered?.length > 0 && <><p class="small">Also named in Section E (Technologies and engineering systems) of this field's document — explicit mentions derived from the document text, <strong>not</strong> registered relations:</p><ul class="tight small">{guide.doc_technologies_unregistered.map((id: string) => { const t = (guide.doc_technologies || []).find((x: any) => x.id === id); return <li><a href={base + 'technologies/' + id + '/'}>{t?.name || id}</a> <span class="mono small muted">{id}</span></li>; })}</ul></>}
-        {!(guide.technologies?.length) && !(guide.doc_technologies_unregistered?.length > 0) && <p class="small">No technology is registered for this field or named in its Section E.</p>}</div>
-      <div><h3>Research questions</h3>{guide.questions?.length
-        ? <><ul class="tight small">{guide.questions.map((q: any) => <li><a href={base + 'questions/' + q.id + '/'}>{q.statement}</a> <span class="mono small muted">{q.id}</span> <span class="small muted">({q.status})</span></li>)}</ul>{(guide.question_count || 0) > guide.questions.length && <p class="small muted">Showing {guide.questions.length} of {guide.question_count} registered questions — <a href={base + 'questions/?field=' + field.id}>open the Research Question Explorer</a> for all of them.</p>}</>
+      <div><h3>Methods</h3>{guide.methods?.length
+        ? <><p class="small">{guide.registered_method_count} registered:</p><ul class="tight small">{guide.methods.map((m: any) => <li><a href={base + 'methods/' + m.id + '/'}>{m.name}</a>{m.detail ? <span class="small muted"> — {shortPhrase(m.detail)}</span> : null}</li>)}</ul></>
+        : <p class="small">None registered for this field.</p>}
+        {guide.doc_methods_unregistered?.length > 0 && <p class="small">Also named in §D of the document (mentions, not registered relations): {guide.doc_methods_unregistered.map((id: string, i: number) => { const m = (guide.doc_methods || []).find((x: any) => x.id === id); return <span>{i > 0 ? ' · ' : ''}<a href={base + 'methods/' + id + '/'}>{m?.name || id}</a></span>; })}</p>}
+        {!(guide.methods?.length) && !(guide.doc_methods_unregistered?.length > 0) && <p class="small muted">No method is named in §D either.</p>}</div>
+      <div><h3>Technologies</h3>{guide.technologies?.length
+        ? <><p class="small">{guide.registered_technology_count} registered:</p><ul class="tight small">{guide.technologies.map((t: any) => <li><a href={base + 'technologies/' + t.id + '/'}>{t.name}</a>{t.detail ? <span class="small muted"> — {shortPhrase(t.detail)}</span> : null}</li>)}</ul></>
+        : <p class="small">None registered for this field.</p>}
+        {guide.doc_technologies_unregistered?.length > 0 && <p class="small">Also named in §E of the document (mentions, not registered relations): {guide.doc_technologies_unregistered.map((id: string, i: number) => { const t = (guide.doc_technologies || []).find((x: any) => x.id === id); return <span>{i > 0 ? ' · ' : ''}<a href={base + 'technologies/' + id + '/'}>{t?.name || id}</a></span>; })}</p>}
+        {!(guide.technologies?.length) && !(guide.doc_technologies_unregistered?.length > 0) && <p class="small muted">No technology is named in §E either.</p>}</div>
+      <div><h3>Research questions</h3>{(guide.question_count || fieldQuestions.length)
+        ? <p class="small">{guide.question_count || fieldQuestions.length} registered — <a href="#open-questions">listed below</a> · <a href={base + 'questions/?field=' + field.id}>Research Question Explorer →</a></p>
         : <p class="small">No question is registered against this field's topics.</p>}</div>
       <div><h3>Trend signals</h3>{guide.trends?.length
-        ? <><ul class="tight small">{guide.trends.map((t: any) => <li><a href={base + 'trends/' + t.id + '/'}>{t.title}</a>{t.assessment ? ` — ${t.assessment}` : ''}{guide.trend_classifications?.[t.id] === 'UNSUPPORTED' ? <span class="small"> — <strong>UNSUPPORTED</strong> (qualitative support absent; kept separate on the Trends page)</span> : null}{guide.trend_classifications?.[t.id] === 'WEAKLY_SUPPORTED' ? <span class="small muted"> — weakly supported (qualitative)</span> : null}</li>)}</ul>{(guide.trend_count || 0) > guide.trends.length && <p class="small muted">Showing {guide.trends.length} of {guide.trend_count} trend signals naming this field.</p>}</>
+        ? <><ul class="tight small">{guide.trends.map((t: any) => <li><a href={base + 'trends/' + t.id + '/'}>{t.title}</a>{guide.trend_classifications?.[t.id] === 'UNSUPPORTED' ? <span class="small muted"> — unsupported</span> : null}{guide.trend_classifications?.[t.id] === 'WEAKLY_SUPPORTED' ? <span class="small muted"> — weakly supported</span> : null}</li>)}</ul>{(guide.trend_count || 0) > guide.trends.length && <p class="small muted">Showing {guide.trends.length} of {guide.trend_count}.</p>}</>
         : <p class="small">No trend signal names this field.</p>}</div>
       <div><h3>Researchers mapped to this field</h3>{people.length
-        ? <><ul class="tight small">{people.slice(0, 5).map(({l, p}: any) => <li><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span> — {l.tier} · {p.university}</li>)}</ul>{people.length > 5 && <p class="small muted">Showing 5 of {people.length} mapped researchers — the full evidence table is below.</p>}</>
+        ? <><ul class="tight small">{people.slice(0, 5).map(({p}: any) => <li><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a></li>)}</ul>{people.length > 5 && <p class="small muted">5 of {people.length} — full evidence table below.</p>}</>
         : <p class="small">No researcher is mapped to this field in the current evidence — a coverage fact, not a judgement.</p>}<p class="small"><a href={base + 'faculty/?field=' + field.id}>All researchers for this field →</a></p></div>
-      <div><h3>Suggested exploration path</h3><ol class="tight small">
-        <li><a href={base + 'taxonomy/#' + field.domain_id}>{domain?.name ?? field.domain_id}</a> — neighbouring fields in this domain</li>
-        <li>Topics and subfields in the summaries above</li>
-        <li><a href={base + 'questions/?field=' + field.id}>Registered research questions</a> in this field (registered ≠ validated gap)</li>
-        <li><a href={base + 'faculty/?field=' + field.id}>Researchers mapped to this field</a>, with evidence tiers</li>
-        <li><a href={base + 'search/?type=claim&domain=' + field.domain_id + '&q=' + encodeURIComponent(field.name)}>Claims linked to this field</a>, with verification statuses</li>
-      </ol></div>
+      <div><h3>Claims &amp; evidence</h3><p class="small">{guide.linked_claim_count ?? claimIds.size} linked claims (statuses below) · <a href={base + 'search/?type=claim&domain=' + field.domain_id + '&q=' + encodeURIComponent(field.name)}>search →</a></p></div>
     </div>
-    <p class="small muted">Counts used on this page: {guide.direct_claim_count || 0} direct claims + {guide.subfield_claim_count || 0} subfield claims = {guide.linked_claim_count || claimIds.size} linked claims, citing {guide.linked_source_count || sourceIds.size} distinct sources ({guide.direct_source_count || 0} direct). People: {guide.faculty_count || 0} researcher–field links; {guide.publication_count || 0} publication links derived through those researchers (not a direct field–publication relationship). Method and technology lists above distinguish registered relations from document-named mentions; the Research Question Explorer filters use registered relations only.</p>
   </section>
 
   {eduForFieldList.length > 0 && (
     <section class="panel info" aria-labelledby="educational-connections-heading">
       <h2 id="educational-connections-heading">Educational explanations connected to this field</h2>
-      <p class="small muted">Methods and technologies with an Educational Layer 1.2 explanation that are either registered
-      for this field or explicitly named for this field in their educational application notes. This is a reading aid
-      linking to their explanations — it does not add a new registered relation. <a href={base + 'guides/'}>All guides →</a></p>
+      <p class="small muted">Educational Layer 1.2 explanations linked to this field's methods/technologies. Reading aids only. <a href={base + 'guides/'}>All guides →</a></p>
       <ul class="clean">
         {eduForFieldList.map(({ entry, via }: any) => (
           <li><a href={base + (entry.kind === 'method' ? 'methods/' : 'technologies/') + entry.id + '/#educational'}>{entry.name}</a>
-          <span class="mono small muted">{entry.id}</span> <span class="small muted">— {via} · {entry.education_status === 'fragment_draft' ? 'fragment draft' : 'promoted entry'}{entry.validation_status === 'VALIDATED_WITH_CAVEAT' ? ' · with caveats' : ''}</span></li>
+          <span class="small muted">({via === 'registered for this field' ? 'registered' : 'named in notes'} · {entry.education_status === 'fragment_draft' ? 'fragment draft' : 'promoted'}{entry.validation_status === 'VALIDATED_WITH_CAVEAT' ? ' · with caveats' : ''})</span></li>
         ))}
       </ul>
     </section>
   )}
 
-  <section class="field-doc">
+  <section class="field-doc" id="field-document">
     {Content ? <Content /> : <p class="empty">This document could not be displayed.</p>}
   </section>
 
   <section class="panel" aria-labelledby="evidence-status-heading">
     <h2 id="evidence-status-heading">Evidence status of linked claims</h2>
-    <p class="small muted">Each claim keeps the evidence status assigned in <span class="mono">{meta.release_id}</span>. Partially supported, qualified and gap records are never shown as fully verified. The counts describe only the claims linked to this field. Verification depth is shown per claim: across this release, {depthMetaOnly} of {depthTotal} claims rest on <span class="mono">REGISTRY_METADATA_ONLY</span> — bibliographic metadata checked, full text not independently re-read — which is weaker than a full-text verification. <a href={base + 'evidence/#verification-depth'}>What the depth codes mean →</a></p>
+    <p class="small muted"><strong>Linked</strong> claims here means {guide.direct_claim_count ?? claimIds.size} registered directly against this field plus {guide.subfield_claim_count ?? 0} against its subfields (sources likewise) — the one definition used for every count on this page. Each claim keeps the evidence status assigned in <span class="mono">{meta.release_id}</span>; partially supported, qualified and gap records are never shown as fully verified.</p>
     <div class="status-line">
       {Object.entries(statusCounts).map(([code,n]) => <span><StatusBadge group="claim" code={code} /> <span class="small muted">×{n}</span></span>)}
       {!Object.keys(statusCounts).length && <span class="small muted">No audit status annotation is recorded for these claims.</span>}
     </div>
     <details>
       <summary>Review each claim and its evidence status ({evidenceRows.length})</summary>
+      <p class="small muted">Verification depth is shown per claim. Across this release, {depthMetaOnly} of {depthTotal} claims rest on a bibliographic-metadata check only — the record was checked, but the full text was not independently re-read — which is weaker than a full-text verification. <a href={base + 'evidence/#verification-depth'}>What the depth codes mean →</a></p>
       <ul class="clean status-list">
         {evidenceRows.slice(0,80).map((r: any) => <li>
-          <a class="mono small" href={base + 'claims/' + r.id + '/'}>{r.id}</a> {r.status ? <StatusBadge group="claim" code={r.status} /> : <Badge text="NO OVERLAY STATUS" />} {r.depth && <span class="small mono muted">depth: {r.depth}</span>}
+          <a class="mono small" href={base + 'claims/' + r.id + '/'}>{r.id}</a> {r.status ? <StatusBadge group="claim" code={r.status} /> : <span class="small muted">No evidence assessment recorded</span>} {r.depth && <span class="small muted">Checked: {depthLabel(r.depth)}</span>}
           <div class="small muted">{r.statement}</div>
           <div class="small mono">{r.sources.length ? r.sources.map((s: string, i: number) => <span>{i > 0 ? ', ' : ''}<a href={base + 'sources/' + s + '/'}>{s}</a></span>) : 'No source — evidence-gap record'}</div>
         </li>)}
@@ -247,11 +235,11 @@ const limitations = [
     </ul>
   </details>}
 
-  <h2>Open research questions ({fieldQuestions.length})</h2>
+  <h2 id="open-questions">Open research questions ({fieldQuestions.length})</h2>
   {fieldQuestions.length ? (
     <>
     <ul class="clean">
-      {fieldQuestions.slice(0,40).map((q: any) => <li><span class="mono small muted">{q.id}</span> {q.statement} <Badge kind={q.status === 'OPEN' ? 'partial' : ''} text={q.status} /></li>)}
+      {fieldQuestions.slice(0,40).map((q: any) => <li><a href={base + 'questions/' + q.id + '/'}>{q.statement}</a> <Badge kind={q.status === 'OPEN' ? 'partial' : ''} text={questionStatusLabel(q.status || 'OPEN')} /></li>)}
     </ul>
     {fieldQuestions.length > 40 && <p class="small muted">Showing 40 of {fieldQuestions.length} registered questions — <a href={base + 'questions/?field=' + field.id}>open the Research Question Explorer</a> for all of them.</p>}
     </>
@@ -266,12 +254,12 @@ const limitations = [
         {people.map(({l,p}: any) => {
           const evBits: string[] = [];
           if (l.rationale) evBits.push(l.rationale);
-          if (l.evidence_strength) evBits.push('strength ' + l.evidence_strength);
+          if (l.evidence_strength) evBits.push(evidenceStrengthLabel(l.evidence_strength));
           const evPubs = (l.evidence || []).slice(0,3).map((e: string) => String(e).match(/^(?:PUB:)?(PUB-\d+)$/)?.[1]).filter(Boolean);
           return <tr>
           <td><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span></td>
           <td>{p.university}</td>
-          <td><Badge kind={l.tier} text={l.tier} /></td>
+          <td><Badge kind={l.tier} text={tierLabel(l.tier)} /></td>
           <td><StatusBadge group="confidence" code={l.confidence} /></td>
           <td>{l.attribution_status ? <StatusBadge group="attribution" code={l.attribution_status} /> : <span class="small muted">No separate qualification</span>}</td>
           <td class="small muted">{evBits.join(' · ') || 'See researcher page for the recorded basis'}{evPubs.length ? <span>{evBits.length ? ' · ' : ''}{evPubs.map((pid: string, i: number) => <span>{i > 0 ? ', ' : ''}<a href={base + 'publications/' + pid + '/'}>{pubsById.get(pid)?.title || pid}</a></span>)}</span> : null}{l.audit_note ? <span class="small"> · {l.audit_note}</span> : null}</td>
@@ -283,5 +271,5 @@ const limitations = [
 
   <Related items={related} title={`Related records (${related.length} unique)`} />
   <CorrectionLink recordId={field.id} />
-  <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · <a href={base + 'methodology/'}>Methodology &amp; evidence definitions ▸</a> {status === 'PARTIAL' ? '· PARTIAL label and itemised evidence gaps are preserved.' : ''}</p>
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · Field <span class="mono">{field.id}</span> · <a href={base + 'methodology/'}>Methodology &amp; evidence definitions ▸</a></p>
 </BaseLayout>

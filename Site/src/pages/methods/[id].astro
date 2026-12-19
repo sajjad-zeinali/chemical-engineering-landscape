@@ -2,7 +2,9 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import Related from '../../components/Related.astro';
+import ShortlistToggle from '../../components/ShortlistToggle.astro';
 import EducationalPanel from '../../components/EducationalPanel.astro';
+import TermGlossText from '../../components/TermGlossText.astro';
 import eduPkg from '../../data/educational-layer-1.2.json';
 import vocab from '../../data/vocab.json';
 import relations from '../../data/relations.json';
@@ -66,18 +68,19 @@ const vocabEdu = !eduEntry && item.educational ? item.educational : null;
   <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span><Badge kind={item.kind} text={item.kind || 'method'} /></div>
   <h1>{item.name}</h1>
   <p class="lede">{ledeText}</p>
+  <ShortlistToggle id={item.id} type="method" title={item.name} />
 
   {eduEntry && <EducationalPanel entry={eduEntry} />}
 
   {vocabEdu && (
     <section class="panel info" aria-labelledby="vocab-explanation-heading">
       <h2 id="vocab-explanation-heading">Vocabulary explanation</h2>
-      <p class="small muted">From the Release {meta.release_id} vocabulary entry for this method. This is educational synthesis traceable to the entry’s recorded sources; it is not part of Educational Layer 1.2. Methods with a Layer 1.2 explanation show that panel instead — see <a href={base + 'methodology/#methods'}>Methodology: methods &amp; technologies</a> for how the two are distinguished.</p>
-      {vocabEdu.operating_principle && <><h3>How it works in research use</h3><p>{cleanEduText(vocabEdu.operating_principle)}</p></>}
-      {vocabEdu.engineering_purpose && <p><strong>Purpose in research use:</strong> {cleanEduText(vocabEdu.engineering_purpose)}</p>}
-      {vocabEdu.applications && <><h3>Where it appears</h3><p>{cleanEduText(vocabEdu.applications)}</p></>}
-      {vocabEdu.limitations && <><h3>Limitations</h3><p>{cleanEduText(vocabEdu.limitations)}</p></>}
-      {vocabEdu.prerequisites && <p class="small"><strong>Background that helps:</strong> {cleanEduText(vocabEdu.prerequisites)}</p>}
+      <p class="small muted">Explanation type: vocabulary entry ({meta.release_id}) — educational synthesis traceable to the entry’s recorded sources. Some methods carry a fuller educational explanation instead; see <a href={base + 'methodology/#methods'}>Methodology: methods &amp; technologies</a> for how explanation types are distinguished.</p>
+      {vocabEdu.operating_principle && <><h3>How it works in research use</h3><p><TermGlossText text={cleanEduText(vocabEdu.operating_principle)} uid="vocab-op" /></p></>}
+      {vocabEdu.engineering_purpose && <p><strong>Purpose in research use:</strong>{' '}<TermGlossText text={cleanEduText(vocabEdu.engineering_purpose)} uid="vocab-purpose" /></p>}
+      {vocabEdu.applications && <><h3>Where it appears</h3><p><TermGlossText text={cleanEduText(vocabEdu.applications)} uid="vocab-app" /></p></>}
+      {vocabEdu.limitations && <><h3>Limitations</h3><p><TermGlossText text={cleanEduText(vocabEdu.limitations)} uid="vocab-limit" /></p></>}
+      {vocabEdu.prerequisites && <p class="small"><strong>Background that helps:</strong>{' '}{cleanEduText(vocabEdu.prerequisites)}</p>}
     </section>
   )}
 

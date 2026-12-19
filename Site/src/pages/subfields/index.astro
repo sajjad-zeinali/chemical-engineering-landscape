@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ShortlistToggle from '../../components/ShortlistToggle.astro';
+import domains from '../../data/domains.json';
+import fields from '../../data/fields.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const total = (fields as any[]).reduce((n, f) => n + (f.indicative_subfields || []).length, 0);
+---
+<BaseLayout title="Subfields" crumbs={[{label:'Fields',href:'taxonomy/'},{label:'Subfields'}]} description="Browse all indicative subfields in the collection, grouped by domain and parent field.">
+  <h1>Indicative subfields</h1>
+  <p class="lede">{total} indicative subfields under the {(fields as any[]).length} documented fields, grouped by domain and field. Subfields are taxonomy names indicating areas within a field; subfield pages state where a name has no narrative of its own. Jump to a domain: {domains.map((d: any, i: number) => <span>{i > 0 ? ' · ' : ''}<a href={'#' + d.id}>{d.name}</a></span>)}.</p>
+  {domains.map((d: any) => (
+    <section id={d.id} class="domain-section" aria-labelledby={'sub-' + d.id}>
+      <h2 id={'sub-' + d.id}><a href={base + 'domains/' + d.id + '/'}>{d.name}</a></h2>
+      {(fields as any[]).filter((f: any) => f.domain_id === d.id).map((f: any) => (
+        <section aria-labelledby={'sub-' + f.id}>
+          <h3 id={'sub-' + f.id}><a href={base + 'fields/' + f.id + '/'}>{f.name}</a> <span class="small muted">({(f.indicative_subfields || []).length} subfields)</span></h3>
+          <ul class="clean">
+            {(f.indicative_subfields || []).map((s: any) => <li><a href={base + 'subfields/' + s.id + '/'}>{s.name}</a><ShortlistToggle id={s.id} type="subfield" title={s.name} compact /></li>)}
+          </ul>
+        </section>
+      ))}
+    </section>
+  ))}
+</BaseLayout>

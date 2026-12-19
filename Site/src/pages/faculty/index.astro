@@ -5,6 +5,7 @@ import faculty from '../../data/faculty.json';
 import fields from '../../data/fields.json';
 import links from '../../data/links.json';
 import meta from '../../data/meta.json';
+import { institutionLabel, tierLabel } from '../../lib/publicLabels';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const fieldMap: Record<string,string> = Object.fromEntries((fields as any[]).map(f => [f.id, f.name]));
 const universities = Array.from(new Set((faculty as any[]).map(f => f.university))).sort();
@@ -24,18 +25,29 @@ const attrLabels: Record<string,string> = {
   NO_SEPARATE_QUALIFICATION: 'No separate qualification',
 };
 const attributionValues = Array.from(new Set((links as any[]).map(l => String(l.attribution_status || 'NO_SEPARATE_QUALIFICATION')))).sort();
+// Iteration 58 (AUD57-02): collection statistic lives HERE (aggregate
+// Finder context), recomputed from recorded signals — individual
+// profiles carry only their own counts (see Assumptions in profile text).
+let primarySingleHitTotal = 0;
+let primaryLinkTotal = 0;
+for (const f of faculty as any[]) {
+  for (const a of f.primary_fields || []) {
+    primaryLinkTotal++;
+    if ((a.signals?.publication_title_hits ?? 0) === 1) primarySingleHitTotal++;
+  }
+}
 ---
-<BaseLayout title="Researchers" crumbs={[{label:'Researchers'}]} description="Find researchers at UT, SUT and AUT and see how their work relates to chemical engineering fields.">
+<BaseLayout title="Researchers" crumbs={[{label:'Researchers'}]} description="Find researchers at the University of Tehran (UT), Sharif University of Technology (SUT) and Amirkabir University of Technology (AUT) and see how their work relates to chemical engineering fields.">
   <h1>Researchers</h1>
-  <p class="lede">Browse {meta.counts.faculty} researchers at three Iranian universities (UT, SUT and AUT) and the fields their work is connected to. Connections are drawn from publications, declared research areas and supporting sources. Each tier reflects the strength of that evidence, not research quality. Coverage is limited to these three universities, so an empty result here does not mean nobody works in that area.</p>
+  <p class="lede">Browse {meta.counts.faculty} researchers at three Iranian universities — University of Tehran (UT), Sharif University of Technology (SUT) and Amirkabir University of Technology (AUT) — and the fields their work is connected to. Connections are drawn from publications, declared research areas and supporting sources. Each tier reflects the strength of that evidence, not research quality. Coverage is limited to these three universities, so an empty result here does not mean nobody works in that area.</p>
   <p class="small muted">Research mappings are based on the cited sources and available public information. They do not imply endorsement, collaboration, supervision, or approval by the listed researchers or their institutions.</p>
-  <p class="small muted">Reading the tiers: <strong>PRIMARY</strong> rests on a recorded publication-title match, usually with declared-area or core-area corroboration — open a researcher page to see the signal counts behind each mapping, because some PRIMARY tiers rest on a single publication-title match. <strong>SECONDARY</strong> is a distinct supporting line; <strong>OCCASIONAL</strong> rests on a declaration or limited evidence. Where a publication's DOI is unavailable or placeholder-only, the record says so on the publication page.</p>
+  <p class="small muted">Reading the tiers: a <strong>primary research connection</strong> rests on a recorded publication-title match, usually with declared-area or core-area corroboration — open a researcher page to see the signal counts behind each mapping, because some primary connections rest on a single publication-title match. Across the collection, {primarySingleHitTotal} of {primaryLinkTotal} primary links rest on exactly one publication-title hit in their recorded signals; each researcher page states how many of theirs do. A <strong>secondary research connection</strong> is a distinct supporting line; an <strong>occasional research connection</strong> rests on a declaration or limited evidence. Where a publication's DOI is unavailable or placeholder-only, the record says so on the publication page.</p>
 
   <div data-filterbar>
     <div class="controls">
       <input type="search" id="q" placeholder="Search name, department or field…" aria-label="Search researchers" />
-      <select id="uni" aria-label="Filter by university"><option value="">All universities</option>{universities.map(u => <option value={u}>{u}</option>)}</select>
-      <select id="tier" aria-label="Filter by mapping tier"><option value="">Any mapping</option><option value="PRIMARY">PRIMARY</option><option value="SECONDARY">SECONDARY</option><option value="OCCASIONAL">OCCASIONAL</option></select>
+      <select id="uni" aria-label="Filter by university"><option value="">All universities</option>{universities.map(u => <option value={u}>{institutionLabel(u)}</option>)}</select>
+      <select id="tier" aria-label="Filter by mapping tier"><option value="">Any mapping</option><option value="PRIMARY">{tierLabel('PRIMARY')}</option><option value="SECONDARY">{tierLabel('SECONDARY')}</option><option value="OCCASIONAL">{tierLabel('OCCASIONAL')}</option></select>
       <select id="field" aria-label="Filter by field"><option value="">All fields</option>{(fields as any[]).map(f => <option value={f.id}>{f.id} — {f.name}</option>)}</select>
       <select id="conf" aria-label="Filter by mapping confidence"><option value="">Any confidence</option><option value="High">High confidence</option><option value="Medium">Medium confidence</option><option value="Low">Low confidence</option></select>
       <select id="attr" aria-label="Filter by attribution status"><option value="">Any attribution</option>{attributionValues.map(v => <option value={v}>{attrLabels[v] || v}</option>)}</select>
@@ -65,7 +77,7 @@ const attributionValues = Array.from(new Set((links as any[]).map(l => String(l.
         <p>{p.rank} · {p.department}</p>
         <div class="small muted">{p.primary_fields.length} primary · {p.secondary_fields.length} secondary · {p.occasional_fields.length} occasional</div>
         <div class="small muted">{fieldNames.slice(0, 3).join(' · ')}{fieldNames.length > 3 ? ` · +${fieldNames.length - 3} more` : ''}</div>
-        {p.coverage_status === 'NO_PUBLICATION_RECORD' && <Badge kind="partial" text="NO_PUBLICATION_RECORD" />}
+        {p.coverage_status === 'NO_PUBLICATION_RECORD' && <Badge kind="partial" text="No linked publications recorded" />}
         {p.profile_url && <div class="small muted">University profile recorded ↗</div>}
         {p.orcid && <div class="small muted">ORCID recorded</div>}
       </a>;

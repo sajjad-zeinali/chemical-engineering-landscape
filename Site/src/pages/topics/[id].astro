@@ -3,6 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Related from '../../components/Related.astro';
+import ShortlistToggle from '../../components/ShortlistToggle.astro';
+import TermGlossText from '../../components/TermGlossText.astro';
 import CorrectionLink from '../../components/CorrectionLink.astro';
 import topics from '../../data/topics.json';
 import questions from '../../data/questions.json';
@@ -12,6 +14,7 @@ import claims from '../../data/claims.json';
 import sources from '../../data/sources.json';
 import audit from '../../data/audit_semantics.json';
 import meta from '../../data/meta.json';
+import { questionStatusLabel } from '../../lib/publicLabels';
 export function getStaticPaths() {
   return (topics as any[]).map((t) => ({ params: { id: t.id }, props: { item: t } }));
 }
@@ -29,24 +32,25 @@ if (field) related.push({ label: `Parent field: ${field.name}`, href: `fields/${
 <BaseLayout title={`${item.name || item.id} — Research topic`} crumbs={[{label:'Fields',href:'taxonomy/'},...(domain ? [{label:domain.name,href:'taxonomy/#'+domain.id}] : []),...(field ? [{label:field.name,href:'fields/'+field.id+'/'}] : []),{label:item.name || item.id}]}>
   <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span>{field && <Badge text={field.id} />}{domain && <Badge text={domain.id} />}</div>
   <h1>{item.name || item.id}</h1>
-  <p class="lede">{item.description || 'No description is recorded for this topic.'}</p>
+  <p class="lede">{item.description ? <TermGlossText text={item.description} uid="topic-lede" /> : 'No description is recorded for this topic.'}</p>
+  <ShortlistToggle id={item.id} type="topic" title={item.name || item.id} />
 
   <section class="panel info">
     <h2>Where this topic fits</h2>
-    {field ? <p><a href={base + 'fields/' + field.id + '/'}>{field.name}</a> in {domain?.name ?? field.domain_id}. Field scope: {field.scope_design}</p>
+    {field ? <p><a href={base + 'fields/' + field.id + '/'}>{field.name}</a> in {domain?.name ?? field.domain_id}. Field scope: <TermGlossText text={field.scope_design} uid="topic-scope" max={1} /></p>
       : <p>No parent field is registered for this topic.</p>}
     <p class="small muted">A research topic names an object of study within a field. It is not a method or a separate scientific claim.</p>
   </section>
 
   <h2>Research questions</h2>
-  {qs.length ? <ul class="clean">{qs.map((q: any) => <li><a href={base + 'questions/' + q.id + '/'}>{q.statement}</a> <span class="mono small muted">{q.id}</span> <Badge kind={q.status === 'OPEN' ? 'partial' : ''} text={q.status} /></li>)}</ul>
+  {qs.length ? <ul class="clean">{qs.map((q: any) => <li><a href={base + 'questions/' + q.id + '/'}>{q.statement}</a> <span class="mono small muted">{q.id}</span> <Badge kind={q.status === 'OPEN' ? 'partial' : ''} text={questionStatusLabel(q.status || 'OPEN')} /></li>)}</ul>
     : <p class="muted">No questions are registered for this topic.</p>}
 
   {topicClaims.length > 0 && <>
     <h2>Claims registered for this topic</h2>
     <ul class="clean">{topicClaims.map((c: any) => <li>
       <a href={base + 'claims/' + c.id + '/'}>{c.statement}</a> <span class="mono small muted">{c.id}</span>
-      {claimStatuses[c.id] ? <StatusBadge group="claim" code={claimStatuses[c.id]} /> : <Badge text="NO OVERLAY STATUS" />}
+      {claimStatuses[c.id] ? <StatusBadge group="claim" code={claimStatuses[c.id]} /> : <span class="small muted">No evidence assessment recorded</span>}
     </li>)}</ul>
   </>}
 

@@ -72,7 +72,7 @@ For a simple batch still, the Rayleigh relation $\ln(W_0/W) = \int_{x_W}^{x_{W,0
 - `TOP-SE-02` Intensified and thermally coupled columns: dividing-wall, Kaibel and reactive dividing-wall columns [CLM-SE00004][CLM-SE00008].
 - `TOP-SE-03` Batch and azeotropic/extractive distillation [CLM-SE00007][CLM-SE00001].
 
-**Representative research questions.** `QST-SE-01` (reliable minimum-reflux for strongly non-ideal systems — OPEN); `QST-SE-02` (pilot-to-plant efficiency transfer — PARTLY_ADDRESSED); `QST-SE-03` (control barriers to reactive DWC commercialization — OPEN); `QST-SE-04` (systematic synthesis of multi-partition columns — PARTLY_ADDRESSED); `QST-SE-05` (entrainer strategy minimizing duty and solvent loss — PARTLY_ADDRESSED).
+**Representative research questions.** `QST-SE-01` (reliable minimum-reflux for strongly non-ideal systems — open); `QST-SE-02` (pilot-to-plant efficiency transfer — partly addressed); `QST-SE-03` (control barriers to reactive DWC commercialization — open); `QST-SE-04` (systematic synthesis of multi-partition columns — partly addressed); `QST-SE-05` (entrainer strategy minimizing duty and solvent loss — partly addressed).
 
 **Established vs emerging.** Stage design and internals are established; process intensification and operability of highly integrated columns are active. The distinction between an open question (QST-SE-03) and a known limitation (azeotropic boundary, CLM-SE00001) is explicit.
 

@@ -65,7 +65,7 @@ with the particle Reynolds number Re_p = rho*U_s*D_p/(mu*(1-eps)) and friction f
 
 **Fluidized-bed contacting.** A review-cited comparison for direct dimethyl ether synthesis reports CO conversion of 48.5% in a fluidized bed versus 10.7% in a fixed bed and 17% in a slurry reactor, with DME selectivity of 97%, 91.9% and 70% respectively; the fluidized bed's advantages are good mixing and near-isothermal operation, low pressure drop, short diffusion paths in fine particles and easy catalyst circulation for regeneration, offset by catalyst attrition against vessel walls [CLM-RE00074].
 
-> **NO_CITABLE_DATA_FOUND:** quantitative fluidized-bed hydrodynamic correlations (for example minimum-fluidization velocity or bubble-growth laws) were not reproduced in the consulted sources and are not asserted here; see `FLD-TF-06`.
+> **no citable data in the consulted sources:** quantitative fluidized-bed hydrodynamic correlations (for example minimum-fluidization velocity or bubble-growth laws) were not reproduced in the consulted sources and are not asserted here; see `FLD-TF-06`.
 
 ## C. Subfields and research topics
 
@@ -87,8 +87,8 @@ Topics registered in `this collection`:
 - **Pellet-scale reaction experimentation** (`MTH-030`): vary particle size to test for internal diffusion; vary flow rate to test for external transfer [CLM-RE00010] [CLM-RE00013].
 - **Effectiveness-factor analysis** (`MTH-001` CFD where detailed profiles are needed): apply eta–phi relations to interpret rates [CLM-RE00011].
 - **Dispersion/pore characterization** (`MTH-025` BET, `MTH-028` adsorption isotherms): supply phi_p and pore geometry that control D_eff [CLM-RE00012]; detailed characterization belongs to `FLD-RE-07`.
-- **Fixed/fluidized-bed testing** (`MTH-030`): measure conversion and selectivity under realistic contacting; a pressure-drop review now supplies general packed-bed correlations and their validity limits [CLM-RE00071] [CLM-RE00072], and a review-cited case compares fixed, fluidized and slurry contacting [CLM-RE00074]; limitation is that fluidized-bed hydrodynamic correlations are scale- and powder-specific and were not reproduced here — `NO_CITABLE_DATA_FOUND`.
-- ** stirred-cell / rotating-disc kinetic screening** — not documented in the consulted sources; `NO_CITABLE_DATA_FOUND`.
+- **Fixed/fluidized-bed testing** (`MTH-030`): measure conversion and selectivity under realistic contacting; a pressure-drop review now supplies general packed-bed correlations and their validity limits [CLM-RE00071] [CLM-RE00072], and a review-cited case compares fixed, fluidized and slurry contacting [CLM-RE00074]; limitation is that fluidized-bed hydrodynamic correlations are scale- and powder-specific and were not reproduced here — `no citable data in the consulted sources`.
+- ** stirred-cell / rotating-disc kinetic screening** — not documented in the consulted sources; `no citable data in the consulted sources`.
 
 ## E. Technologies and engineering systems
 
@@ -108,7 +108,7 @@ The relative time scales of these steps determine which one limits the observed 
 
 **Established commercial:** catalytic processes dominate chemical manufacturing, with heterogeneous catalysts the most widely used class [CLM-RE00008]. Industrial sectors whose catalyst dependence is documented in authoritative pages include petrochemicals/refining, pharmaceuticals, polymers, fuel processing and emissions control [CLM-RE00064]. The ammonia, methanol and Fischer-Tropsch routes are prominent catalytic processes referenced in the consulted reviews and roadmaps, though process-specific operating data were not retrieved here.
 
-**Pilot/demonstration:** a 2022 review reports a comparative study of fixed-bed, fluidized-bed and slurry reactors for direct dimethyl ether synthesis with quantitative conversions and yields [CLM-RE00074]; this is a review-cited comparative study, not an independently verified plant campaign. No plant-scale dataset with full operating conditions was retrieved — `NO_CITABLE_DATA_FOUND` for plant-scale validation.
+**Pilot/demonstration:** a 2022 review reports a comparative study of fixed-bed, fluidized-bed and slurry reactors for direct dimethyl ether synthesis with quantitative conversions and yields [CLM-RE00074]; this is a review-cited comparative study, not an independently verified plant campaign. No plant-scale dataset with full operating conditions was retrieved — `no citable data in the consulted sources` for plant-scale validation.
 
 **Laboratory:** pellet diffusion–reaction experiments and intrinsic kinetic measurement are standard laboratory practice [CLM-RE00010] [CLM-RE00015].
 
@@ -125,7 +125,7 @@ Established limitations: transport can halve the apparent activation energy and 
 **Foundations:** Thiele/effectiveness theory and transport correlations are long-established [CLM-RE00010] [CLM-RE00013].
 **Recent research (5-10 years):** an ACS overview (2013) frames modern heterogeneous catalyst design as combining synthesis, in-situ characterization and computational kinetics [CLM-RE00062]; institutional catalysis programmes (2025) emphasise non-conventional energy input and alternative feedstocks [CLM-RE00064].
 **Recent research additions:** a 2022 review compares fixed, fluidized and slurry catalyst contacting for dimethyl ether synthesis and documents deactivation/regeneration coupling at reactor level [CLM-RE00074]; a 2024 open-access review evaluates packed-bed pressure-drop correlations and their limits [CLM-RE00071] [CLM-RE00072].
-**Latest advances:** `NO_CITABLE_DATA_FOUND` for verified 2024-2026 catalytic-reactor design developments beyond general packed-bed pressure-drop correlations in the consulted sources.
+**Latest advances:** `no citable data in the consulted sources` for verified 2024-2026 catalytic-reactor design developments beyond general packed-bed pressure-drop correlations in the consulted sources.
 
 Speculative directions, explicitly labelled: coupling pellet-resolved transport models with plant digital twins (`FLD-PS-02`); designing pellet pore architecture to place active sites within the effectiveness-limited region. Neither is presented as established.
 

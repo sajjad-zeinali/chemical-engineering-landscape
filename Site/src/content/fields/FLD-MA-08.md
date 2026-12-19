@@ -36,7 +36,7 @@ A widely used volumetric energy-density parameter is
 
 $$ E_v = \frac{P}{v\,h\,t} $$
 
-**Variables:** $E_v$ volumetric energy density (J mm⁻³), $P$ laser power (W = J s⁻¹), $v$ scan speed (mm s⁻¹), $h$ hatch spacing (mm), $t$ layer thickness (mm). **Assumptions:** constant power absorption, uniform track geometry and no powder packing variation; real absorptivity depends on material, powder size and wavelength. **Significance:** too little $E_v$ gives lack-of-fusion pores, too much gives keyholing, spatter and high residual stress — so $E_v$ is the primary lever linking machine settings to part density [CLM-MA00092]. Process parameters (energy density, layer thickness, build orientation, post-processing) govern density, residual stress, surface texture and mechanical properties, making qualification material- and machine-specific [CLM-MA00092]. A consulted quantitative SLS parameter study was **not registered**, so `NO_CITABLE_DATA_FOUND` is recorded for specific numeric windows; none are asserted here.
+**Variables:** $E_v$ volumetric energy density (J mm⁻³), $P$ laser power (W = J s⁻¹), $v$ scan speed (mm s⁻¹), $h$ hatch spacing (mm), $t$ layer thickness (mm). **Assumptions:** constant power absorption, uniform track geometry and no powder packing variation; real absorptivity depends on material, powder size and wavelength. **Significance:** too little $E_v$ gives lack-of-fusion pores, too much gives keyholing, spatter and high residual stress — so $E_v$ is the primary lever linking machine settings to part density [CLM-MA00092]. Process parameters (energy density, layer thickness, build orientation, post-processing) govern density, residual stress, surface texture and mechanical properties, making qualification material- and machine-specific [CLM-MA00092]. A consulted quantitative SLS parameter study was **not registered**, so `no citable data in the consulted sources` is recorded for specific numeric windows; none are asserted here.
 
 ### B.3 Thermal gradients and residual stress
 
@@ -87,7 +87,7 @@ $$ \tau_w \approx \frac{4Q\mu}{\pi R^3} $$
 
 ## D. Research methods
 
-- **Process parameter studies (candidate MTH addition):** sweep $P,v,h,t$ [CLM-MA00092]; limitation — no registered numeric SLS window (`NO_CITABLE_DATA_FOUND`).
+- **Process parameter studies (candidate MTH addition):** sweep $P,v,h,t$ [CLM-MA00092]; limitation — no registered numeric SLS window (`no citable data in the consulted sources`).
 - **Density/microstructure characterization (SEM/TEM MTH-020):** porosity and lack-of-fusion defects [CLM-MA00092]; limitation — local sampling and sectioning artifacts.
 - **Mechanical testing (candidate MTH addition):** tensile/fatigue qualification [CLM-MA00092]; limitation — machine/material specificity.
 - **Rheometry (MTH-026):** bioink and functional-ink printability [CLM-MA00098][CLM-MA00095]; limitation — printability is not captured by a single viscosity.
@@ -117,11 +117,11 @@ ink: functional ink -> substrate -> transistor/sensor/display           CLM-MA00
 
 **Laboratory:** 4D shape-changing demonstrators [CLM-MA00094], flexible TFTs [CLM-MA00096], printed skin/bone/vascular-graft constructs [CLM-MA00099].
 
-**Barriers documented:** material- and machine-specific qualification [CLM-MA00092]; organic-semiconductor instability [CLM-MA00096]; cell stress, vascularisation and long-term viability [CLM-MA00100]; certification evidence for safety-critical parts (QST-MA-77/78). NO_CITABLE_DATA_FOUND for production volumes, market values or formal TRL assignments.
+**Barriers documented:** material- and machine-specific qualification [CLM-MA00092]; organic-semiconductor instability [CLM-MA00096]; cell stress, vascularisation and long-term viability [CLM-MA00100]; certification evidence for safety-critical parts (QST-MA-77/78). no citable data in the consulted sources for production volumes, market values or formal TRL assignments.
 
 ## G. Current research and open problems
 
-- Energy density/layer thickness/orientation → porosity and tensile performance in SLS (QST-MA-69, PARTLY_ADDRESSED) [CLM-MA00092].
+- Energy density/layer thickness/orientation → porosity and tensile performance in SLS (QST-MA-69, partly addressed) [CLM-MA00092].
 - Reliable process-monitoring signals for build failure (QST-MA-70) [CLM-MA00092].
 - Independent trigger-time/final-shape programming and repeatable large-deformation 4D actuation (QST-MA-71/72) [CLM-MA00093][CLM-MA00094].
 - High-performance printable inks and predictive compact device models (QST-MA-73/74) [CLM-MA00095][CLM-MA00096].
@@ -135,7 +135,7 @@ ink: functional ink -> substrate -> transistor/sensor/display           CLM-MA00
 
 **Last 5–10 years:** the 2021 textbook consolidated process chains and qualification [SRC-MA0039]; the 2014 4D concept matured into programmable-matter research [CLM-MA00093][CLM-MA00094]; the 2021 printed-electronics roadmap quantified mobility progress and persistent instability [CLM-MA00096]; 2014–2016 bioprinting reviews catalogued modalities, tissues and challenges [CLM-MA00097][CLM-MA00098][CLM-MA00099].
 
-**Latest advances (current direction):** no verified online-first source was retrieved for this batch; NO_CITABLE_DATA_FOUND for the most recent stratum. **Speculation (explicitly labelled):** certified end-use AM parts and vascularised printed organs are plausible future directions; they are goals, not demonstrated capabilities [CLM-MA00102][CLM-MA00100].
+**Latest advances (current direction):** no verified online-first source was retrieved for this batch; no citable data in the consulted sources for the most recent stratum. **Speculation (explicitly labelled):** certified end-use AM parts and vascularised printed organs are plausible future directions; they are goals, not demonstrated capabilities [CLM-MA00102][CLM-MA00100].
 
 ## I. Learning and literature pathway
 
@@ -159,4 +159,4 @@ ink: functional ink -> substrate -> transistor/sensor/display           CLM-MA00
 
 **Claim IDs used:** CLM-MA00089, CLM-MA00090, CLM-MA00091, CLM-MA00092, CLM-MA00093, CLM-MA00094, CLM-MA00095, CLM-MA00096, CLM-MA00097, CLM-MA00098, CLM-MA00099, CLM-MA00100, CLM-MA00101, CLM-MA00102.
 
-*Note: claim_count in front matter counts the 14 claims whose `target_id` is FLD-MA-08 or one of its subfields. Equations are presented with variables, assumptions and engineering significance; the qualitative linkages are claimed from the cited sources, while specific numeric SLS process windows, production volumes and formal TRL assignments are recorded as `NO_CITABLE_DATA_FOUND` and are not asserted.*
+*Note: claim_count in front matter counts the 14 claims whose `target_id` is FLD-MA-08 or one of its subfields. Equations are presented with variables, assumptions and engineering significance; the qualitative linkages are claimed from the cited sources, while specific numeric SLS process windows, production volumes and formal TRL assignments are recorded as `no citable data in the consulted sources` and are not asserted.*

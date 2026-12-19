@@ -68,7 +68,7 @@ Incineration with energy recovery converts combustible waste to heat/electricity
 | Plastics recycling/upcycling (`SUB-EN-08-03`) | Material/monomer/product routes | Mechanical commercial; chemical/upcycling emerging [CLM-EN00048] |
 | Waste-to-energy (`SUB-EN-08-04`) | Thermal/biological energy recovery | Commercial in some jurisdictions; UNEP/ISWA statistics UNCERTAIN [CLM-EN00049], EU shares consistent but scope-specific [CLM-EN00093] |
 
-**Topics:** `TOP-EN-16` (plastics circularity) — `QST-EN-31` (break-even among mechanical/chemical/energy recovery — OPEN) and `QST-EN-32` (stable markets for upcycled products — OPEN). `TOP-EN-17` (e-waste/metals) — `QST-EN-33` (higher recovery without secondary residues — PARTLY_ADDRESSED) and `QST-EN-34` (unaccounted losses — OPEN). `TOP-EN-24` (WtE statistics and denominator consistency) adds `QST-EN-47` (make shares comparable across jurisdictions — OPEN). The 2.1→3.8 billion-tonne projection [CLM-EN00043] is an established scenario result, not a question.
+**Topics:** `TOP-EN-16` (plastics circularity) — `QST-EN-31` (break-even among mechanical/chemical/energy recovery — open) and `QST-EN-32` (stable markets for upcycled products — open). `TOP-EN-17` (e-waste/metals) — `QST-EN-33` (higher recovery without secondary residues — partly addressed) and `QST-EN-34` (unaccounted losses — open). `TOP-EN-24` (WtE statistics and denominator consistency) adds `QST-EN-47` (make shares comparable across jurisdictions — open). The 2.1→3.8 billion-tonne projection [CLM-EN00043] is an established scenario result, not a question.
 
 ## D. Research methods
 
@@ -95,7 +95,7 @@ E-waste → [manual/mechanical separation] → {pyrometallurgy | hydrometallurgy
 
 ## G. Current research and open problems
 
-Open questions: `QST-EN-31`–`QST-EN-34` and `QST-EN-47`. Established limitations: scattered and inconsistent waste statistics — the contradiction between CLM-EN00049 (collected-waste and jurisdiction-specific bases) and CLM-EN00093/CLM-EN00094 (total-generated basis and differing reporting rules) is explicitly preserved rather than resolved — and the difference between collection and recycling rates. Scale-up challenges: informal-sector integration and secondary-residue management (`QST-EN-33`). Economic/environmental constraints are documented in UNEP scenarios [CLM-EN00044][CLM-EN00045]. Safety constraints were **NO_CITABLE_DATA_FOUND** in the consulted set and are not asserted. The 2026 e-waste statistics guidelines provide a classification framework rather than performance data [CLM-EN00047].
+Open questions: `QST-EN-31`–`QST-EN-34` and `QST-EN-47`. Established limitations: scattered and inconsistent waste statistics — the contradiction between CLM-EN00049 (collected-waste and jurisdiction-specific bases) and CLM-EN00093/CLM-EN00094 (total-generated basis and differing reporting rules) is explicitly preserved rather than resolved — and the difference between collection and recycling rates. Scale-up challenges: informal-sector integration and secondary-residue management (`QST-EN-33`). Economic/environmental constraints are documented in UNEP scenarios [CLM-EN00044][CLM-EN00045]. Safety constraints were **no citable data in the consulted sources** in the consulted set and are not asserted. The 2026 e-waste statistics guidelines provide a classification framework rather than performance data [CLM-EN00047].
 
 ## H. Recent developments and future directions
 

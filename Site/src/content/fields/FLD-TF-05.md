@@ -104,7 +104,7 @@ A 2023 review separates **true gels** (non-fluid soft solids that rupture rather
 
 **Emerging/active directions:** nonlinear rheology and shear banding [SRC-TF0023]; modern refinements of tube theory [CLM-TF00060]; molecular thermodynamic links to polymer structure [CLM-TF00061].
 
-**Open vs limitation:** measuring tube-theory parameters independently is open (`QST-TF-19`, OPEN); the inability of the original tube model to describe fast large deformations is an established limitation [CLM-TF00057].
+**Open vs limitation:** measuring tube-theory parameters independently is open (`QST-TF-19`, open); the inability of the original tube model to describe fast large deformations is an established limitation [CLM-TF00057].
 
 ## D. Research methods
 
@@ -142,14 +142,14 @@ molecular/network structure
 
 **Laboratory:** oscillatory and steady-shear rheometry on polymer melts and model complex fluids [CLM-TF00058]; validation of tube theory against relaxation data [SRC-TF0023].
 
-**Barriers:** unknown tube-theory parameters limit prediction [CLM-TF00056]; nonlinear behaviour under fast deformation is not captured by mean-field theory [CLM-TF00057]. No quantitative processing rates or costs were retrieved (`NO_CITABLE_DATA_FOUND`). Application tags: `APP-008` (food packaging, via polymer processing), `APP-006` (pharmaceutical manufacturing, via formulation rheology).
+**Barriers:** unknown tube-theory parameters limit prediction [CLM-TF00056]; nonlinear behaviour under fast deformation is not captured by mean-field theory [CLM-TF00057]. No quantitative processing rates or costs were retrieved (`no citable data in the consulted sources`). Application tags: `APP-008` (food packaging, via polymer processing), `APP-006` (pharmaceutical manufacturing, via formulation rheology).
 
 ## G. Current research and open problems
 
-1. **Open:** measuring tube-theory parameters independently (`QST-TF-19`, OPEN) [CLM-TF00056].
-2. **Open:** mechanism of shear banding and non-quiescent relaxation after large deformations (`QST-TF-20`, OPEN) [CLM-TF00057].
-3. **Open:** constitutive forms that capture linear spectra and nonlinear history dependence without excessive fitted parameters (`QST-TF-21`, OPEN).
-4. **Partly addressed:** tube-theory prediction of nonlinear stress relaxation for branched melts (`QST-TF-18`, PARTLY_ADDRESSED) [SRC-TF0022] [SRC-TF0023].
+1. **Open:** measuring tube-theory parameters independently (`QST-TF-19`, open) [CLM-TF00056].
+2. **Open:** mechanism of shear banding and non-quiescent relaxation after large deformations (`QST-TF-20`, open) [CLM-TF00057].
+3. **Open:** constitutive forms that capture linear spectra and nonlinear history dependence without excessive fitted parameters (`QST-TF-21`, open).
+4. **Partly addressed:** tube-theory prediction of nonlinear stress relaxation for branched melts (`QST-TF-18`, partly addressed) [SRC-TF0022] [SRC-TF0023].
 5. **Known limitation:** mean-field tube theory cannot explain the origin of entanglements or fast-deformation response [CLM-TF00057]; for yield-stress fluids the common elasto-visco-plastic form ignores normal stresses, while recent measurements show N1 and N2 can be appreciable and test-history dependent [CLM-TF00077] [CLM-TF00078].
 
 ## H. Recent developments and future directions
@@ -158,7 +158,7 @@ molecular/network structure
 - **2023 (suspensions):** a review of carbon-black shear rheology established the Mason number as a quantitative organiser of agglomerate break-up, reversible thixotropy and weak-flow structuration, and identified direct measurement of shear-induced anisotropy as an open experimental need [CLM-TF00075] [CLM-TF00076] (SRC-TF0026).
 - **2023 (gels):** a review of gels and yielding liquids clarified the gel versus gel-like distinction, documented time-dependent yield behaviour and typical errors in extrapolating flow curves, and argued that yield stress is test- and history-dependent [CLM-TF00073] [CLM-TF00074] (SRC-TF0025).
 - **2024 (emulsions/microgels):** an original study measured shear and both normal stress differences on a Carbopol microgel, showing reproducible chaos in N1 and a von Mises yield criterion that differs from the shear-only criterion used in standard elasto-visco-plastic models [CLM-TF00077] [CLM-TF00078] (SRC-TF0027).
-- **Latest advances:** `NO_CITABLE_DATA_FOUND` for verified 2025-2026 rheology developments in the sources consulted for this collection; the three registered recent sources are the current evidence frontier.
+- **Latest advances:** `no citable data in the consulted sources` for verified 2025-2026 rheology developments in the sources consulted for this collection; the three registered recent sources are the current evidence frontier.
 - **Future directions (labelled speculation):** data-driven constitutive discovery, multiscale linking of molecular simulation to rheometry, and integration of rheological models into process digital twins (method-homes `FLD-EM-01`, `FLD-EM-06`). These are plausible directions inferred from the open problems, not established research findings.
 
 ## I. Learning and literature pathway

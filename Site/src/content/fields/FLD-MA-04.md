@@ -96,7 +96,7 @@ porous solid --shaping--> contactor (TEC-013) --adsorption/catalysis--> product 
 
 **Laboratory:** new MOF topologies [CLM-MA00045], HKUST-1 functionalization [CLM-MA00046], BET-method development [CLM-MA00041].
 
-NO_CITABLE_DATA_FOUND for commercial MOF capacity or market deployment tonnages. Barrier **documented in consulted sources**: concerns about MOF cost and stability (Nature Nanotechnology milestone text, search result not registered as source — not cited as claim); rigorous barriers stated in registered sources are diffusion limitation [CLM-MA00049] and selectivity loss from excess mesoporosity [CLM-MA00050].
+no citable data in the consulted sources for commercial MOF capacity or market deployment tonnages. Barrier **documented in consulted sources**: concerns about MOF cost and stability (Nature Nanotechnology milestone text, search result not registered as source — not cited as claim); rigorous barriers stated in registered sources are diffusion limitation [CLM-MA00049] and selectivity loss from excess mesoporosity [CLM-MA00050].
 
 ## G. Current research and open problems
 

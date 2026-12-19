@@ -65,7 +65,7 @@ const jsonLd = [
       <a class="card task-card" href={base + 'faculty/'}>
         <span class="task-step">02 · Researchers</span>
         <h3>Find researchers in a field</h3>
-        <p>Search {c.faculty} mapped researchers (UT, SUT, AUT) by university, field and evidence tier, with their publications and public profiles where recorded.</p>
+        <p>Search {c.faculty} mapped researchers at the University of Tehran (UT), Sharif University of Technology (SUT) and Amirkabir University of Technology (AUT), by university, field and evidence tier, with their publications and public profiles where recorded.</p>
         <span class="task-link">Find researchers →</span>
       </a>
       <a class="card task-card" href={base + 'questions/'}>
@@ -114,7 +114,7 @@ const jsonLd = [
 
   <section class="panel info">
     <h2>How to read this site</h2>
-    <p>This is a <strong>curated collection of evidence</strong>, not a representative survey of chemical engineering worldwide. The counts describe what is documented here; they are <strong>not</strong> measures of scientific importance, research quality or institutional standing. The disciplinary taxonomy draws on international literature, but the mapped researcher and publication records cover <strong>three Iranian universities (UT, SUT, AUT)</strong> only — a curated research taxonomy with a geographically limited faculty dataset, not a global faculty census. Trend signals are qualitative descriptions, not statistical measurements.</p>
+    <p>This is a <strong>curated collection of evidence</strong>, not a representative survey of chemical engineering worldwide. The counts describe what is documented here; they are <strong>not</strong> measures of scientific importance, research quality or institutional standing. The disciplinary taxonomy draws on international literature, but the mapped researcher and publication records cover <strong>three Iranian universities — University of Tehran (UT), Sharif University of Technology (SUT) and Amirkabir University of Technology (AUT)</strong> only — a curated research taxonomy with a geographically limited faculty dataset, not a global faculty census. Trend signals are qualitative descriptions, not statistical measurements.</p>
     <p class="small muted">Data release <span class="mono">{meta.release_id}</span> · baseline <span class="mono">{meta.freeze_id}</span>. Read <a href={base + 'about/'}>About &amp; limitations</a> for the evidence policy.</p>
   </section>
 
@@ -125,7 +125,7 @@ const jsonLd = [
       const domainFields = fields.filter((f: any) => f.domain_id === d.id);
       const n = domainFields.length;
       const examples = domainFields.slice(0, 3).map((f: any) => f.name).join(' · ');
-      return <a class="domain-card" style={`--domain-accent:${domainAccents[d.id] || '#62c6d6'}`} href={base + 'taxonomy/#' + d.id}>
+      return <a class="domain-card" style={`--domain-accent:${domainAccents[d.id] || '#62c6d6'}`} href={base + 'domains/' + d.id + '/'}>
         <span class="mono small muted">{String(i + 1).padStart(2, '0')} · {d.id}</span>
         <h3>{d.name}</h3>
         <span class="small muted">Including {examples}{n > 3 ? '…' : ''}</span>

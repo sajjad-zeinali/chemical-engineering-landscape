@@ -77,7 +77,7 @@ $$ f(x) \approx \phi_0 + \sum_{i=1}^{m}\phi_i $$
 
 **Research topics (registered TOP IDs):** TOP-PS-20 Data-driven soft sensors and inferential measurement (QST-PS-26/27); TOP-PS-21 Fault detection, isolation and diagnosis (QST-PS-28); TOP-PS-22 Deep learning for process monitoring (QST-PS-29); TOP-PS-23 Explainable monitoring and operator trust (QST-PS-30). These are *objects of study*; PCA, PLS, kernel regression and SHAP (section D) are **methods**, while a digital-twin platform or DCS historian (section E) is a **technology**.
 
-**Established vs emerging:** statistical monitoring and soft sensors are established [CLM-PS00079][CLM-PS00084]; kernel and deep-learning approaches are active recent directions [CLM-PS00083][CLM-PS00082]; explainable monitoring is emerging [CLM-PS00087]. Input selection and kernel/deep methods for nonlinear, nonstationary data are PARTLY_ADDRESSED (QST-PS-27) [CLM-PS00017][CLM-PS00016] (evidence).
+**Established vs emerging:** statistical monitoring and soft sensors are established [CLM-PS00079][CLM-PS00084]; kernel and deep-learning approaches are active recent directions [CLM-PS00083][CLM-PS00082]; explainable monitoring is emerging [CLM-PS00087]. Input selection and kernel/deep methods for nonlinear, nonstationary data are partly addressed (QST-PS-27) [CLM-PS00017][CLM-PS00016] (evidence).
 
 **Open question vs known limitation:** open — sensor drift maintenance (QST-PS-26), multi-fault diagnosis (QST-PS-28), scarce-label validation (QST-PS-29), verifiable attributions (QST-PS-30); known limitation — statistical learning gives correlation, not causation [CLM-PS00019], and ML without process knowledge gives obvious or misleading correlations [CLM-PS00024] (in FLD-PS-02).
 
@@ -109,7 +109,7 @@ plant sensors -> historian/DCS -> pre-treatment -> [PCA/PLS | kernel | deep mode
 
 ## F. Industrial applications
 
-**Established commercial/practice:** data-driven monitoring is documented in a textbook for industrial systems [CLM-PS00084] and a survey that includes real industrial implementations [CLM-PS00086]; soft sensors are reviewed specifically for the process industry [CLM-PS00081]. No named commercial product with verified deployment statistics was retrieved — `NO_CITABLE_DATA_FOUND`.
+**Established commercial/practice:** data-driven monitoring is documented in a textbook for industrial systems [CLM-PS00084] and a survey that includes real industrial implementations [CLM-PS00086]; soft sensors are reviewed specifically for the process industry [CLM-PS00081]. No named commercial product with verified deployment statistics was retrieved — `no citable data in the consulted sources`.
 
 **Pilot/demonstration:** auto-encoder/SHAP diagnosis on two chemical process systems [CLM-PS00088] and alarm-based explanations [CLM-PS00089] — research demonstrations, not plant deployments.
 
@@ -120,7 +120,7 @@ plant sensors -> historian/DCS -> pre-treatment -> [PCA/PLS | kernel | deep mode
 ## G. Current research and open problems
 
 - Soft-sensor maintenance under drift outside the training region (QST-PS-26) [CLM-PS00082].
-- Reliable input selection and kernel/deep methods for nonlinear, nonstationary data (QST-PS-27, PARTLY_ADDRESSED) [CLM-PS00083].
+- Reliable input selection and kernel/deep methods for nonlinear, nonstationary data (QST-PS-27, partly addressed) [CLM-PS00083].
 - Incipient and multiple simultaneous faults under changing modes (QST-PS-28) [CLM-PS00084][CLM-PS00088].
 - Training/validating deep models with scarce labels (QST-PS-29) [CLM-PS00082][CLM-PS00088].
 - Verifiable, trustworthy attributions in multi-mode processes (QST-PS-30) [CLM-PS00087][CLM-PS00089][CLM-PS00090].
@@ -157,4 +157,4 @@ plant sensors -> historian/DCS -> pre-treatment -> [PCA/PLS | kernel | deep mode
 
 **Claim IDs used:** CLM-PS00016, CLM-PS00017, CLM-PS00019, CLM-PS00024, CLM-PS00033, CLM-PS00079, CLM-PS00080, CLM-PS00081, CLM-PS00082, CLM-PS00083, CLM-PS00084, CLM-PS00085, CLM-PS00086, CLM-PS00087, CLM-PS00088, CLM-PS00089, CLM-PS00090, CLM-PS00091, CLM-PS00092.
 
-*Note: claim_count in front matter counts the 14 claims whose `target_id` is FLD-PS-07. CLM-PS00016, 00017, 00019, 00024 and 00033 are cross-field markers from FLD-PS-02/03/04; vendor statements are labelled INDUSTRY_CLAIMED and author-reported diagnosis results are not independently reproduced. Equations are presented with variables, assumptions and significance; the qualitative mechanisms are claimed from the cited sources, while named commercial deployments and deployment statistics are recorded as `NO_CITABLE_DATA_FOUND`.*
+*Note: claim_count in front matter counts the 14 claims whose `target_id` is FLD-PS-07. CLM-PS00016, 00017, 00019, 00024 and 00033 are cross-field markers from FLD-PS-02/03/04; vendor statements are labelled INDUSTRY_CLAIMED and author-reported diagnosis results are not independently reproduced. Equations are presented with variables, assumptions and significance; the qualitative mechanisms are claimed from the cited sources, while named commercial deployments and deployment statistics are recorded as `no citable data in the consulted sources`.*

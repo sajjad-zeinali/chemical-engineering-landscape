@@ -30,6 +30,15 @@ export const GET: APIRoute = ({ site }) => {
     'about/',
     'methodology/',
     'guides/',
+    // Iteration 56: shortlist & comparison workflow (personal state lives
+    // in the browser; the page itself is a normal public route).
+    'compare/',
+    'domains/',
+    'methods/',
+    'technologies/',
+    'subfields/',
+    'topics/',
+    'applications/',
   ];
   for (const g of ((eduPkg as any).guides || [])) urls.push('guides/' + g.slug + '/');
   const push = (prefix: string, rows: any[]) => rows.forEach((r) => urls.push(`${prefix}${r.id}/`));

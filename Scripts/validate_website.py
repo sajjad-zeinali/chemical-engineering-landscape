@@ -3,7 +3,7 @@
 Run: python Scripts/validate_website.py
 Writes Reports/WEBSITE_VALIDATION_REPORT.md. Read-only except the report.
 """
-import os, json, re, glob, hashlib, datetime, collections
+import os, sys, json, re, glob, hashlib, datetime, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "Site")
@@ -65,7 +65,8 @@ for p in ["index.html","taxonomy/index.html","faculty/index.html","institutions/
           "downloads/sources.csv","downloads/claims.csv","downloads/questions.csv",
           "downloads/publications.csv","downloads/publications.bib",
           "downloads/faculty-field-links.csv","downloads/trends.csv","downloads/taxonomy.json",
-          "questions/index.html","datasets/index.html","sitemap.xml","robots.txt"]:
+          "questions/index.html","datasets/index.html","sitemap.xml","robots.txt",
+          "compare/index.html","compare-index.json","tier3-contexts.json"]:
     if not os.path.exists(os.path.join(DIST,p)): errors.append("Missing build artifact: " + p)
 
 # 4. internal link integrity (HTML only; skip external and anchors)
@@ -185,8 +186,14 @@ try:
     checks.append(("EM-01 claims direct/subfield/linked",
                    "%s/%s/%s" % (em.get("direct_claim_count"), em.get("subfield_claim_count"), em.get("linked_claim_count"))))
     em_html = _dist_raw("fields/FLD-EM-01/index.html")
-    for needle, label in [("Beginner summary", "EM-01 beginner summary"),
-                          ("Showing 5 of 25", "EM-01 truncation label")]:
+    # Iteration 52: the §A excerpt panel and Quick Orientation prose lists
+    # were removed by design (I49 standard: §A once, links map only).
+    # Equivalent-strength assertions for the same underlying facts:
+    # the Start-here entry point and the in-document §A overview exist,
+    # and the 5-of-25 researcher truncation is still disclosed.
+    for needle, label in [("Start here", "EM-01 start-here panel"),
+                          ("Overview and scope", "EM-01 document section A"),
+                          ("5 of 25", "EM-01 truncation label")]:
         if needle not in em_html: errors.append("%s missing on EM-01 page: %s" % (label, needle))
     # Iteration 37: in CONTENT-RELEASE-1.11 every EM-01 document-named method is
     # registered, so the document-derived (unregistered) label legitimately does
@@ -227,6 +234,32 @@ try:
     checks.append(("Iteration 15 spot checks run", "EM-01, TF-01, trends, PUB-0003, MTH-010, TEC-001, evidence"))
 except Exception as exc:  # keep the report writable; surface as an error
     errors.append("Iteration 15 checks could not run: %r" % (exc,))
+
+# Iteration 54: approved gloss inventory guard (standalone script,
+# same failure surface: nonzero exit becomes a validation error).
+try:
+    import subprocess as _sp
+    _gr = _sp.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "validate_term_glosses.py")],
+                  capture_output=True, text=True)
+    checks.append(("Term gloss inventory (validate_term_glosses.py)", "exit %d" % _gr.returncode))
+    if _gr.returncode != 0:
+        _first = (_gr.stdout.strip().splitlines() or [""])[0]
+        errors.append("Term gloss inventory failed: %s" % _first[:200])
+except Exception as exc:
+    errors.append("Term gloss validator could not run: %r" % (exc,))
+
+# Iteration 55: Tier-3 contextual-explanation guard (separate inventory;
+# canonical validator above re-run inside it, meaning unchanged).
+try:
+    import subprocess as _sp2
+    _gr2 = _sp2.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "validate_tier3_glosses.py")],
+                    capture_output=True, text=True)
+    checks.append(("Tier-3 contextual inventory (validate_tier3_glosses.py)", "exit %d" % _gr2.returncode))
+    if _gr2.returncode != 0:
+        _first2 = (_gr2.stdout.strip().splitlines() or [""])[0]
+        errors.append("Tier-3 gloss inventory failed: %s" % _first2[:200])
+except Exception as exc:
+    errors.append("Tier-3 gloss validator could not run: %r" % (exc,))
 
 lines = ["# Phase 4 Website Validation Report", "",
   "**Generated:** %s" % datetime.date.today().isoformat(), "",

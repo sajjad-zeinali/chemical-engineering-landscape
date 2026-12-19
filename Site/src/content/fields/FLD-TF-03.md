@@ -158,7 +158,7 @@ molecular structure
 
 **Laboratory:** validation of SAFT terms against Monte Carlo simulation [CLM-TF00032]; measurement of partition coefficients and hydration free energies used in COSMO-RS parameterisation [CLM-TF00034].
 
-**Barriers:** two-constant EOS have inherent limitations [CLM-TF00028]; COSMO-RS parameter transferability across diverse chemical classes is an open question (`QST-TF-12`). No market-size or cost data were retrieved (`NO_CITABLE_DATA_FOUND`). Application tags: `APP-002` (CO₂ utilization, via solvent/phase-equilibrium design), `APP-001` (green hydrogen, via equilibrium limits).
+**Barriers:** two-constant EOS have inherent limitations [CLM-TF00028]; COSMO-RS parameter transferability across diverse chemical classes is an open question (`QST-TF-12`). No market-size or cost data were retrieved (`no citable data in the consulted sources`). Application tags: `APP-002` (CO₂ utilization, via solvent/phase-equilibrium design), `APP-001` (green hydrogen, via equilibrium limits).
 
 ## G. Current research and open problems
 

@@ -39,7 +39,7 @@ ISO 14040/14044 organise LCA into: (1) goal and scope definition, (2) life-cycle
 
 $$I_k=\sum_i m_i\,\mathrm{CF}_{i,k}$$
 
-`I_k` is the score for impact category `k` (e.g. climate change), `m_i` the inventory flow of substance `i` (kg) and `CF_{i,k}` its characterisation factor (category units per kg). **Assumptions:** linear characterisation factors and a selected impact method. **Significance:** results depend on the factor set and database; UNEP's Global Guidance Principles address database quality [CLM-EN00051]. No specific `CF` values are asserted — **NO_CITABLE_DATA_FOUND** in the retrieved set.
+`I_k` is the score for impact category `k` (e.g. climate change), `m_i` the inventory flow of substance `i` (kg) and `CF_{i,k}` its characterisation factor (category units per kg). **Assumptions:** linear characterisation factors and a selected impact method. **Significance:** results depend on the factor set and database; UNEP's Global Guidance Principles address database quality [CLM-EN00051]. No specific `CF` values are asserted — **no citable data in the consulted sources** in the retrieved set.
 
 ### 3. Atom economy and waste prevention
 
@@ -70,7 +70,7 @@ Performance data now support the principle of safer solvents. Choline chloride:g
 | Green solvents/processes (`SUB-EN-09-03`) | Safer solvents and process design | Principles and DES extraction data evidenced [CLM-EN00050][CLM-EN00061][CLM-EN00096] |
 | Circular design (`SUB-EN-09-04`) | Design for circulation/regeneration | Evidenced [CLM-EN00052] |
 
-**Topics:** `TOP-EN-18` (LCA methodology) — `QST-EN-35` (allocation/system boundaries — OPEN) and `QST-EN-36` (background database influence — PARTLY_ADDRESSED). `TOP-EN-19` (green metrics/circular design) — `QST-EN-37` (which metric predicts life-cycle reduction — OPEN) and `QST-EN-38` (design for disassembly vs cost — OPEN). The four LCA phases [CLM-EN00051] and the twelve principles [CLM-EN00050] are established frameworks, not open questions.
+**Topics:** `TOP-EN-18` (LCA methodology) — `QST-EN-35` (allocation/system boundaries — open) and `QST-EN-36` (background database influence — partly addressed). `TOP-EN-19` (green metrics/circular design) — `QST-EN-37` (which metric predicts life-cycle reduction — open) and `QST-EN-38` (design for disassembly vs cost — open). The four LCA phases [CLM-EN00051] and the twelve principles [CLM-EN00050] are established frameworks, not open questions.
 
 ## D. Research methods
 

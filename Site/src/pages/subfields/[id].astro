@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Related from '../../components/Related.astro';
+import ShortlistToggle from '../../components/ShortlistToggle.astro';
+import TermGlossText from '../../components/TermGlossText.astro';
 import fields from '../../data/fields.json';
 import domains from '../../data/domains.json';
 import claims from '../../data/claims.json';
@@ -55,19 +57,21 @@ const methodRows = methodIds.map(id => { const m = (vocab.methods as any[]).find
 const hasContext = fieldTopics.length > 0 || methodRows.length > 0 || techIds.length > 0 || fieldFaculty.length > 0 || fieldPubs.length > 0;
 const sectionCAnchor = 'c-subfields-and-research-topics';
 ---
-<BaseLayout title={subfield.name} description={`Subfield of ${field.name}`} crumbs={[{label:'Fields',href:'taxonomy/'},{label:domain?.name ?? field.domain_id,href:'taxonomy/#'+field.domain_id},{label:field.name,href:'fields/'+field.id+'/'},{label:subfield.name}]}>
+<BaseLayout title={subfield.name} description={`Subfield of ${field.name}`} crumbs={[{label:'Fields',href:'taxonomy/'},{label:domain?.name ?? field.domain_id,href:'domains/'+field.domain_id+'/'},{label:field.name,href:'fields/'+field.id+'/'},{label:subfield.name}]}>
   <p class="small muted"><span class="mono">{subfield.id}</span> · subfield of <a href={base + 'fields/' + field.id + '/'}>{field.name}</a>{domain ? ` in ${domain.name}` : ''}</p>
   <h1>{subfield.name}</h1>
 
   {scopeText ? (
     <section class="panel info" aria-labelledby="subfield-scope-heading">
       <h2 id="subfield-scope-heading">What this area covers</h2>
-      <p>{scopeText}</p>
+      <p><TermGlossText text={scopeText} uid="sub-scope" /></p>
       <p class="small muted">Wording from Section C of the <a href={base + 'fields/' + field.id + '/#' + sectionCAnchor}>{field.name} field document</a>, where this subfield is described in context.</p>
     </section>
   ) : (
     <p class="lede">An indicative subfield (a taxonomy name) of <a href={base + 'fields/' + field.id + '/'}>{field.name}</a>. The field document does not give it a separate scope description; see <a href={base + 'fields/' + field.id + '/#' + sectionCAnchor}>Section C of {field.name}</a> for its context.</p>
   )}
+
+  <ShortlistToggle id={subfield.id} type="subfield" title={subfield.name} />
 
   {directClaims.length ? (
     <>
@@ -110,7 +114,7 @@ const sectionCAnchor = 'c-subfields-and-research-topics';
 
       {fieldTopics.length > 0 && <>
         <h3>Research topics in {field.name}</h3>
-        <ul class="clean">{fieldTopics.map((t: any) => <li><a href={base + 'topics/' + t.id + '/'}>{t.name}</a><div class="small muted">{t.description || 'No description is recorded for this topic.'}</div></li>)}</ul>
+        <ul class="clean">{fieldTopics.map((t: any, ti: number) => <li><a href={base + 'topics/' + t.id + '/'}>{t.name}</a><div class="small muted">{t.description ? <TermGlossText text={t.description} uid={'sub-topic-' + ti} max={1} /> : 'No description is recorded for this topic.'}</div></li>)}</ul>
       </>}
 
       {(methodRows.length > 0 || techIds.length > 0) && <>

@@ -253,6 +253,26 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 a.xref-id { text-decoration: none; }
 a.xref-id:hover, a.xref-id:focus-visible { text-decoration: underline; text-underline-offset: 2px; }
 
+/* Iteration 53: contextual terminology glosses (gloss-terms.mjs).
+   The term itself stays inline as a button; its recorded definition
+   expands in flow below the term on small screens and as a popover
+   on larger ones. Closed by default (hidden), toggled by
+   term-gloss.ts (click / keyboard / Escape). */
+.term-gloss { position: relative; }
+.term-gloss-btn { background: none; border: 0; padding: 0; margin: 0; font: inherit; color: inherit; cursor: pointer; text-decoration: underline dotted; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.term-gloss-btn:hover, .term-gloss-btn:focus-visible { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+.term-gloss-pop[hidden] { display: none !important; }
+.term-gloss-pop { position: absolute; left: 0; top: calc(100% + 6px); z-index: 40; width: min(340px, 85vw); background: var(--bg-elev); border: 1px solid var(--border-strong); border-radius: 8px; padding: 10px 12px; font-size: .88rem; line-height: 1.45; color: var(--text); box-shadow: 0 10px 30px rgba(0, 0, 0, .35); }
+@media (max-width: 640px) {
+  .term-gloss-pop { position: static; width: auto; margin-top: 6px; box-shadow: none; }
+}
+/* Iteration 55: Tier-3 contextual explanations — visibly distinct from
+   canonical vocabulary glosses (dashed underline, labelled kind line,
+   tinted border), same toggle behaviour. */
+.term-gloss.ctx .term-gloss-btn { text-decoration-style: dashed; }
+.term-gloss-pop.ctx-pop { border-color: var(--border-strong); background: var(--bg-elev); }
+.term-gloss-kind { display: block; font-size: .72rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin-bottom: 5px; }
+
 /* Long field documents */
 .claim-statement { font-size: clamp(1.25rem, 2.5vw, 1.6rem); line-height: 1.5; max-width: var(--measure); margin: 6px 0 12px; }
 .field-guide .guide-grid { display: grid; gap: 12px 22px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 12px; }
@@ -393,4 +413,57 @@ textarea.copytext {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
+}
+
+/* Iteration 56: shortlist & comparison workflow. */
+.shortlist-link {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px; min-height: 36px;
+  padding: 6px 12px; border: 1px solid var(--border-strong); border-radius: 999px;
+  background: var(--bg-elev-2); color: var(--text); font-size: .88rem; font-weight: 600;
+}
+.shortlist-link:hover { border-color: var(--accent); text-decoration: none; }
+.shortlist-count {
+  display: inline-grid; place-items: center; min-width: 24px; height: 24px; border-radius: 999px;
+  background: var(--accent); color: #08131a; font-size: .78rem; font-weight: 700; padding: 0 6px;
+}
+.shortlist-toggle { margin: 10px 0; }
+.shortlist-toggle[aria-pressed="true"] { border-color: var(--accent); background: #10262c; color: var(--text-strong); }
+.shortlist-toggle.compact { margin: 4px 0 4px 10px; padding: 4px 10px; min-height: 32px; font-size: .8rem; }
+.shortlist-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0 4px; }
+.shortlist-actions .shortlist-toggle { margin: 0; }
+.compare-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0; }
+.compare-notice { margin: 14px 0; }
+.compare-list { list-style: none; padding: 0; margin: 10px 0; }
+.compare-list li {
+  display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between;
+  padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px; margin-bottom: 8px; background: var(--bg-elev);
+}
+.compare-list .compare-remove { min-height: 36px; }
+.compare-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-elev); }
+/* Iteration 58 (AUD57-04): right-edge cue only while more columns sit
+   to the right; removed by the compare script once scrolled to the end
+   or when the table fits (no permanent overlay). */
+.compare-table-wrap.can-scroll-right { box-shadow: inset -18px 0 14px -12px rgba(0,0,0,.65); }
+.cmp-scroll-hint { margin: 0 0 6px; }
+table.compare-table { display: table; border-collapse: collapse; margin: 0; font-size: .88rem; min-width: 640px; }
+.compare-table th, .compare-table td { min-width: 250px; max-width: 360px; border-bottom: 1px solid var(--border); border-right: 1px solid var(--border); padding: 12px 14px; vertical-align: top; white-space: normal; }
+.compare-table th.row-label { min-width: 180px; max-width: 180px; position: sticky; left: 0; background: var(--bg-elev-2); z-index: 2; color: var(--muted); font-weight: 600; }
+.compare-table thead th { background: var(--bg-elev-2); color: var(--text-strong); }
+.compare-table thead th:first-child { position: sticky; left: 0; z-index: 3; }
+.compare-table .cell-kind { display: block; font-size: .78rem; color: var(--muted); margin-top: 6px; }
+.compare-table .cell-na { color: var(--muted); }
+.compare-table ul { margin: 4px 0; padding-left: 18px; }
+.compare-table li { margin: 3px 0; }
+.compare-table .col-remove { float: right; min-height: 32px; padding: 2px 9px; }
+dialog.confirm-dialog {
+  background: var(--bg-elev); color: var(--text); border: 1px solid var(--border-strong);
+  border-radius: var(--radius); padding: 20px 22px; max-width: min(480px, 90vw);
+}
+dialog.confirm-dialog::backdrop { background: rgba(3,6,10,.7); }
+dialog.confirm-dialog .dialog-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+@media (max-width: 640px) {
+  .shortlist-link { min-height: 44px; }
+  .shortlist-toggle.compact { min-height: 36px; }
+  .compare-table th.row-label { min-width: 130px; max-width: 130px; }
+  .compare-table th, .compare-table td { min-width: 230px; }
 }

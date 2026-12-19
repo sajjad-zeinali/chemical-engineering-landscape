@@ -154,14 +154,14 @@ reactant → adsorption on site → surface reaction → desorption → product
 
 **Laboratory:** rate-law determination and mechanism discrimination [SRC-TF0017]; DFT calculation of adsorption energies and barriers [SRC-TF0018]; structure-sensitivity measurements on single crystals [SRC-TF0020].
 
-**Barriers:** uncertainty in DFT-derived descriptors propagates through scaling relations into rate and selectivity predictions [CLM-TF00050]; internal diffusion limits observed pellet performance [CLM-TF00042]. No production-capacity or cost figures were retrieved (`NO_CITABLE_DATA_FOUND`). Application tags: `APP-001` (green hydrogen, via methanation/electrolysis-related catalysis), `APP-003` (light olefins).
+**Barriers:** uncertainty in DFT-derived descriptors propagates through scaling relations into rate and selectivity predictions [CLM-TF00050]; internal diffusion limits observed pellet performance [CLM-TF00042]. No production-capacity or cost figures were retrieved (`no citable data in the consulted sources`). Application tags: `APP-001` (green hydrogen, via methanation/electrolysis-related catalysis), `APP-003` (light olefins).
 
 ## G. Current research and open problems
 
-1. **Open:** whether BEP relations remain linear across changing transition-state character (`QST-TF-14`, PARTLY_ADDRESSED) [SRC-TF0018].
-2. **Open:** propagation of DFT descriptor uncertainty into microkinetic predictions (`QST-TF-15`, OPEN) [CLM-TF00050].
-3. **Open:** identifying which active sites exist under working conditions and how their distribution changes descriptor relations (`QST-TF-16`, OPEN) [CLM-TF00049].
-4. **Partly addressed:** diffusional effects on selectivity in competing reactions (`QST-TF-17`, PARTLY_ADDRESSED) [CLM-TF00042].
+1. **Open:** whether BEP relations remain linear across changing transition-state character (`QST-TF-14`, partly addressed) [SRC-TF0018].
+2. **Open:** propagation of DFT descriptor uncertainty into microkinetic predictions (`QST-TF-15`, open) [CLM-TF00050].
+3. **Open:** identifying which active sites exist under working conditions and how their distribution changes descriptor relations (`QST-TF-16`, open) [CLM-TF00049].
+4. **Partly addressed:** diffusional effects on selectivity in competing reactions (`QST-TF-17`, partly addressed) [CLM-TF00042].
 5. **Known limitation:** internal diffusion lowers effectiveness; two-constant descriptors cannot capture every site geometry.
 
 ## H. Recent developments and future directions

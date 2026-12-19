@@ -136,7 +136,7 @@ The causal chain is: power input and gas flow set bubble population and k_L a [C
 
 Separation by maturity (evidence-limited):
 
-- **Established commercial:** aerobic fermentation for organic acids and antibiotics, and stirred-tank cultivation for biopharmaceuticals, using the sterilization and fed-batch principles described above [CLM-BI00009][CLM-BI00014]. Specific plant capacities: NO_CITABLE_DATA_FOUND.
+- **Established commercial:** aerobic fermentation for organic acids and antibiotics, and stirred-tank cultivation for biopharmaceuticals, using the sterilization and fed-batch principles described above [CLM-BI00009][CLM-BI00014]. Specific plant capacities: no citable data in the consulted sources.
 - **Pilot/demonstration:** scale-up programmes that combine constant vvm with similar specific power [CLM-BI00005]; these are documented in a peer-reviewed industrial study but are not asserted as universal practice. Large-scale mixing data show 80–180 s needed for >95% homogeneity at 5,000–20,000 L versus about 10 s at 3 L [CLM-BI00153], which is why single-parameter scale-up fails.
 - **Laboratory:** scale-down simulators and kLa characterisation by DoE [CLM-BI00003].
 
@@ -152,7 +152,7 @@ Unanswered questions: prediction of kLa without repeated empirical measurement [
 
 Established limitations (not open questions): oxygen solubility ceiling [CLM-BI00015]; inability to hold kLa, P/V, mixing time and shear constant simultaneously [CLM-BI00012]; sterility requirement [CLM-BI00009]; 2–4-fold method dependence of predicted OTR without industrial-scale validation data [CLM-BI00151]; cell-line-specific shear tolerance [CLM-BI00156].
 
-Economic, environmental and safety constraints: microbial containment and sterilisation are safety-relevant [CLM-BI00017]; quantitative energy and cost penalties are NO_CITABLE_DATA_FOUND.
+Economic, environmental and safety constraints: microbial containment and sterilisation are safety-relevant [CLM-BI00017]; quantitative energy and cost penalties are no citable data in the consulted sources.
 
 ## H. Recent developments and future directions
 

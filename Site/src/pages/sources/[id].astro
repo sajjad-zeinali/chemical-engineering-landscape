@@ -10,6 +10,7 @@ import fields from '../../data/fields.json';
 import claims from '../../data/claims.json';
 import audit from '../../data/audit_semantics.json';
 import meta from '../../data/meta.json';
+import { claimTypeLabel, humanizeCode } from '../../lib/publicLabels';
 
 export function getStaticPaths() {
   return (sources as any[]).map((source) => ({ params: { id: source.id }, props: { source } }));
@@ -42,20 +43,20 @@ const citationText = [
       <tr><th scope="row">URL</th><td>{source.url ? <a href={source.url} rel="noopener">{source.url}</a> : 'not recorded'}</td></tr>
       <tr><th scope="row">Access date</th><td>{source.access_date || 'not recorded'}</td></tr>
       <tr><th scope="row">Locator</th><td>{source.locator || 'not recorded'}</td></tr>
-      <tr><th scope="row">Verification status</th><td class="small">{source.verification_status || 'not recorded'}</td></tr>
+      <tr><th scope="row">Verification status</th><td class="small">{source.verification_status ? humanizeCode(source.verification_status) : 'Not recorded'}</td></tr>
       <tr><th scope="row">Related fields</th><td class="mono small">{(source.fields || []).join(', ') || '—'}</td></tr>
       {source.aliases?.length ? <tr><th scope="row">Aliases</th><td class="mono small">{source.aliases.join(', ')}</td></tr> : null}
     </tbody></table>
     {source.notes && <p class="small muted">{source.notes}</p>}
     {url ? <p><a class="button" href={url} rel="noopener">Open source ↗</a></p> : <p class="small muted">No verified source URL is available. You can still find this record through its identifier in search.</p>}
   </div>
-  {citationText && <CitationCopy id="source-citation" heading="Cite this source" text={citationText} note="Assembled from the bibliographic metadata recorded above. The DOI is included only where the record has a verified (REAL_DOI) DOI; otherwise the recorded URL is used if present." />}
+  {citationText && <CitationCopy id="source-citation" heading="Cite this source" text={citationText} note="Assembled from the bibliographic metadata recorded above. The DOI is included only where the record has a verified DOI; otherwise the recorded URL is used if present." />}
 
   <h2>Claims supported by this source</h2>
   {relatedClaims.length ? (
     <>
     <ul class="clean">
-      {relatedClaims.slice(0,80).map((c: any) => <li><a class="mono small" href={base + 'claims/' + c.id + '/'}>{c.id}</a> <Badge kind={c.claim_type} text={c.claim_type} /> {claimStatuses[c.id] ? <StatusBadge group="claim" code={claimStatuses[c.id]} /> : null} {c.statement} <span class="small muted">→ {c.target_id}</span></li>)}
+      {relatedClaims.slice(0,80).map((c: any) => <li><a href={base + 'claims/' + c.id + '/'}>{c.statement}</a> <span class="small muted">({claimTypeLabel(c.claim_type)})</span> {claimStatuses[c.id] ? <StatusBadge group="claim" code={claimStatuses[c.id]} /> : null} <span class="small mono muted">{c.id} → {c.target_id}</span></li>)}
     </ul>
     {relatedClaims.length > 80 && <p class="small muted">Showing the first 80 of {relatedClaims.length} claims. <a href={base + 'evidence/?q=' + encodeURIComponent(source.id)}>Find all linked claims →</a></p>}
     </>

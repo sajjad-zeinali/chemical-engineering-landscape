@@ -1,0 +1,27 @@
+---
+/**
+ * Iteration 56: add/remove control for the personal shortlist.
+ * Server-rendered; Site/src/scripts/shortlist.ts hydrates aria-pressed,
+ * label and text from localStorage state (delegated clicks, so dynamic
+ * Search cards reuse the same behaviour). The record title is carried
+ * only for the accessible name; storage keeps IDs alone.
+ */
+interface Props {
+  id: string;
+  type: string;
+  title: string;
+  compact?: boolean;
+}
+const { id, type, title, compact = false } = Astro.props;
+const shortTitle = String(title).length > 90 ? String(title).slice(0, 90).replace(/\s+\S*$/, '') + '…' : String(title);
+---
+<button
+  type="button"
+  class:list={['shortlist-toggle', 'no-print', compact && 'compact']}
+  data-shortlist-id={id}
+  data-shortlist-type={type}
+  data-shortlist-title={title}
+  data-compact={String(compact)}
+  aria-pressed="false"
+  aria-label={`Add ${shortTitle} to shortlist`}
+>{compact ? '+ Shortlist' : 'Add to shortlist'}</button>

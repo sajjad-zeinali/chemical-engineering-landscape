@@ -193,7 +193,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0005:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0005:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -216,7 +216,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0005:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0005:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -470,7 +470,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0008:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0008:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -529,7 +529,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0009:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0009:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -552,7 +552,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0010:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0010:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -661,7 +661,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0012:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0012:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -740,7 +740,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0013:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0013:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -762,7 +762,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0014:AUTHORSHIP_AMBIGUOUS/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0014:ambiguous authorship/placeholder DOI confirmed",
     "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
@@ -836,7 +836,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0016:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0016:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1256,7 +1256,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0024:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0024:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1346,7 +1346,7 @@
     "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0025:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0026:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0025:verified authorship/placeholder DOI confirmed; PUB-0026:placeholder DOI confirmed/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1370,7 +1370,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0025:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0025:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1457,7 +1457,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0027:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0027:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1481,7 +1481,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0028:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0028:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1503,7 +1503,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0028:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0028:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1525,7 +1525,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0027:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0027:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1632,7 +1632,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0030:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0030:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1656,7 +1656,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0030:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0030:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1678,7 +1678,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0029:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0029:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1732,7 +1732,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0031:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0031:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1830,7 +1830,7 @@
     "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0032:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0033:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0032:verified authorship/placeholder DOI confirmed; PUB-0033:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1852,7 +1852,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0033:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0033:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1911,7 +1911,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0034:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0034:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -1933,7 +1933,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0035:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0035:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2035,7 +2035,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0036:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0036:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2060,7 +2060,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0037:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0037:placeholder DOI confirmed/placeholder DOI confirmed",
     "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
@@ -2084,7 +2084,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0036:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0036:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2155,7 +2155,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0039:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0039:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2230,7 +2230,7 @@
     "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0040:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0041:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0040:verified authorship/placeholder DOI confirmed; PUB-0041:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2254,7 +2254,7 @@
     "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0040:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0041:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0040:verified authorship/placeholder DOI confirmed; PUB-0041:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2310,7 +2310,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0043:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0043:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2334,7 +2334,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0042:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0042:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2372,7 +2372,7 @@
     "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0044:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0045:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0044:verified authorship/placeholder DOI confirmed; PUB-0045:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2413,7 +2413,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0046:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0046:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2466,7 +2466,7 @@
     "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "INSUFFICIENT_EVIDENCE_TO_ASSESS",
-    "evidence_basis": "PUB-0047:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0048:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0047:verified authorship/placeholder DOI confirmed; PUB-0048:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No declared/core-area corroboration or fewer than two evidence rows; PRIMARY not defensible.",
     "audit_note": "PRIMARY not retained — No declared/core-area corroboration or fewer than two evidence rows; PRIMARY not defensible. Declared/core-area corroboration retained as SECONDARY."
   },
@@ -2490,7 +2490,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0048:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0048:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2579,7 +2579,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0051:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0051:placeholder DOI confirmed/placeholder DOI confirmed",
     "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
@@ -2673,7 +2673,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0053:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0053:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2697,7 +2697,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0053:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0053:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2720,7 +2720,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0054:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0054:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2743,7 +2743,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0053:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0053:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2818,7 +2818,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0055:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0055:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2841,7 +2841,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0055:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0055:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2908,7 +2908,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0057:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0057:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -2932,7 +2932,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0058:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0058:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -3018,7 +3018,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0060:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0060:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -3081,7 +3081,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0060:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0060:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -3134,7 +3134,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0061:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0061:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -3158,7 +3158,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0061:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0061:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -3357,7 +3357,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0065:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0065:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -3447,7 +3447,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0067:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0067:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -3581,7 +3581,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0069:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0069:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -3648,7 +3648,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0071:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0071:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -3671,7 +3671,7 @@
     "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0070:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0071:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0070:verified authorship/placeholder DOI confirmed; PUB-0071:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -3709,7 +3709,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "VERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0072:AUTHORSHIP_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0072:verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
   },
   {
@@ -3748,7 +3748,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0075:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0075:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -3771,7 +3771,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0075:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0075:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -3793,7 +3793,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0074:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0074:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -3883,7 +3883,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0077:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0077:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -3940,7 +3940,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0079:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0079:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -4518,7 +4518,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0091:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0091:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -4571,7 +4571,7 @@
     "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0092:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0093:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0092:partially verified authorship/placeholder DOI confirmed; PUB-0093:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -4593,7 +4593,7 @@
     "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0092:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0093:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0092:partially verified authorship/placeholder DOI confirmed; PUB-0093:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -4786,7 +4786,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0100:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0100:placeholder DOI confirmed/placeholder DOI confirmed",
     "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
@@ -4925,7 +4925,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0104:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0104:placeholder DOI confirmed/placeholder DOI confirmed",
     "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
@@ -5383,7 +5383,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0119:AUTHORSHIP_AMBIGUOUS/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0119:ambiguous authorship/placeholder DOI confirmed",
     "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
@@ -5403,7 +5403,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0119:AUTHORSHIP_AMBIGUOUS/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0119:ambiguous authorship/placeholder DOI confirmed",
     "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
@@ -5477,7 +5477,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0122:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0122:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -5711,7 +5711,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0126:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0126:placeholder DOI confirmed/placeholder DOI confirmed",
     "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
@@ -5797,7 +5797,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0129:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0129:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -5917,7 +5917,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0134:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0134:placeholder DOI confirmed/placeholder DOI confirmed",
     "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
@@ -6724,7 +6724,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
     "attribution_status": "UNVERIFIED_ATTRIBUTION",
-    "evidence_basis": "PUB-0159:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0159:placeholder DOI confirmed/placeholder DOI confirmed",
     "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
   },
   {
@@ -6811,7 +6811,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0163:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0163:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -7071,7 +7071,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0168:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0168:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -7290,7 +7290,7 @@
     "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0172:PLACEHOLDER_DOI_CONFIRMED/PLACEHOLDER_DOI_CONFIRMED; PUB-0173:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0174:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0172:placeholder DOI confirmed/placeholder DOI confirmed; PUB-0173:partially verified authorship/placeholder DOI confirmed; PUB-0174:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -7571,7 +7571,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0184:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0184:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -7821,7 +7821,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0186:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0186:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -7949,7 +7949,7 @@
     "rationale": "Publication-title match",
     "unresolved": [],
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0189:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED; PUB-0190:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0189:partially verified authorship/placeholder DOI confirmed; PUB-0190:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {
@@ -8255,7 +8255,7 @@
     "unresolved": [],
     "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
     "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
-    "evidence_basis": "PUB-0199:AUTHORSHIP_PARTIALLY_VERIFIED/PLACEHOLDER_DOI_CONFIRMED",
+    "evidence_basis": "PUB-0199:partially verified authorship/placeholder DOI confirmed",
     "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
   },
   {

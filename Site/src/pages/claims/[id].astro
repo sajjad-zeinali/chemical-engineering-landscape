@@ -87,6 +87,7 @@ const isGap = !sourceRows.length;
 ---
 <BaseLayout title={`${String(claim.statement).slice(0, 80)} — Scientific claim`} description={claim.statement} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Claims',href:'evidence/#claims'},{label:claim.id}]}>
   <h1 class="claim-statement">{claim.statement}</h1>
+  {isGap && String(claim.statement).startsWith('NO_CITABLE_DATA_FOUND') && <p class="lede">No citable data were found in the consulted sources for this statement. This record documents missing evidence; the statement wording is reproduced unchanged.</p>}
   <p class="small muted">
     {targetHref ? <a href={base + targetHref}>{targetName}</a> : <span>{targetName}</span>}
     {field && topic ? <> · <a href={base + 'fields/' + field.id + '/'}>{field.name}</a></> : null}

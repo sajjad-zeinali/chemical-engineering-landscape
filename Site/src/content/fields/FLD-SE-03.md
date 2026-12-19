@@ -62,7 +62,7 @@ Metal extractants operate either in the metal's inner coordination sphere (donor
 - `TOP-SE-08` Extraction-column hydrodynamics and multiscale modelling [CLM-SE00020][CLM-SE00024].
 - `TOP-SE-09` Reactive and metallurgical solvent extraction [CLM-SE00023].
 
-**Questions.** `QST-SE-11` (solvent ranking with raffinate recovery — PARTLY_ADDRESSED); `QST-SE-12` (can screening replace pilot testing — OPEN); `QST-SE-13` (transferable breakage/coalescence data — OPEN); `QST-SE-14` (in-situ plant-scale measurement — OPEN); `QST-SE-15` (predictive ligand design — PARTLY_ADDRESSED).
+**Questions.** `QST-SE-11` (solvent ranking with raffinate recovery — partly addressed); `QST-SE-12` (can screening replace pilot testing — open); `QST-SE-13` (transferable breakage/coalescence data — open); `QST-SE-14` (in-situ plant-scale measurement — open); `QST-SE-15` (predictive ligand design — partly addressed).
 
 **Contradiction preserved.** The cost figure for the best solvent in [CLM-SE00022] is internally inconsistent in its source; the ranking is retained, the number is not.
 

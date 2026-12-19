@@ -97,7 +97,7 @@ Phase change exploits large latent heats, yielding heat-transfer coefficients fa
 
 **Emerging/active directions:** CFD of boiling at component and single-bubble scales [CLM-TF00022]; surface-engineered phase change [SRC-TF0009]; molecular-dynamics study of nucleation (reviewed in 2024, source not registered — noted here as a lead, not a cited claim).
 
-**Open vs limitation:** predicting CHF from first principles in complex geometry is open (`QST-TF-07`, OPEN). That nucleate boiling breaks down beyond a maximum heat flux is an established limitation [CLM-TF00019], not an open question.
+**Open vs limitation:** predicting CHF from first principles in complex geometry is open (`QST-TF-07`, open). That nucleate boiling breaks down beyond a maximum heat flux is an established limitation [CLM-TF00019], not an open question.
 
 ## D. Research methods
 
@@ -136,14 +136,14 @@ heated surface → nucleation sites → bubble growth (microlayer evaporation)
 
 **Laboratory:** pool-boiling curves and CHF determination [SRC-TF0008]; single-bubble visualisation and CFD validation [CLM-TF00022].
 
-**Barriers documented in the consulted sources:** boiling CFD is promising but not yet reliable for industrially relevant flows [CLM-TF00023]; porous/engineered coatings can wear off over time, exposing the base surface (lead from an unregistered 2023 review — not used as a supported claim). No capacity, cost or efficiency numbers were verified (`NO_CITABLE_DATA_FOUND`). Application tags: `APP-007` (energy storage, via thermal systems), `APP-001` (green hydrogen, via electrolyser thermal management).
+**Barriers documented in the consulted sources:** boiling CFD is promising but not yet reliable for industrially relevant flows [CLM-TF00023]; porous/engineered coatings can wear off over time, exposing the base surface (lead from an unregistered 2023 review — not used as a supported claim). No capacity, cost or efficiency numbers were verified (`no citable data in the consulted sources`). Application tags: `APP-007` (energy storage, via thermal systems), `APP-001` (green hydrogen, via electrolyser thermal management).
 
 ## G. Current research and open problems
 
-1. **Open:** first-principles CHF prediction for complex geometries (`QST-TF-07`, OPEN) [CLM-TF00019].
-2. **Open:** durability of surface enhancements at high heat flux (`QST-TF-09`, OPEN) [SRC-TF0009].
-3. **Open:** modification of heat–mass transfer analogies for multicomponent phase change (`QST-TF-08`, OPEN) [CLM-TF00021].
-4. **Partly addressed:** relative contributions of microlayer evaporation, transient conduction and thermocapillary flow (`QST-TF-06`, PARTLY_ADDRESSED) [CLM-TF00018].
+1. **Open:** first-principles CHF prediction for complex geometries (`QST-TF-07`, open) [CLM-TF00019].
+2. **Open:** durability of surface enhancements at high heat flux (`QST-TF-09`, open) [SRC-TF0009].
+3. **Open:** modification of heat–mass transfer analogies for multicomponent phase change (`QST-TF-08`, open) [CLM-TF00021].
+4. **Partly addressed:** relative contributions of microlayer evaporation, transient conduction and thermocapillary flow (`QST-TF-06`, partly addressed) [CLM-TF00018].
 5. **Known limitation:** nucleate boiling is bounded by a maximum heat flux beyond which a vapour blanket forms [CLM-TF00017].
 6. **Model gap:** component-scale boiling prediction lags single-bubble understanding [CLM-TF00023].
 

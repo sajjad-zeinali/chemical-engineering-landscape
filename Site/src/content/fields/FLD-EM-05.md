@@ -106,10 +106,10 @@ Sources for the boxes: [CLM-EM00035][CLM-EM00036][CLM-EM00040]; the cycle is an 
 ## F. Industrial applications
 
 - **Government/institutional programme:** the Materials Genome Initiative is a documented multi-agency policy effort with a stated 50% time-reduction target [CLM-EM00037]. This is a policy fact, not an achieved result.
-- **Commercial/documented use:** `NO_CITABLE_DATA_FOUND` for specific commercial products or market figures in the consulted sources.
-- **Pilot/demonstration:** `NO_CITABLE_DATA_FOUND` for a specific pilot line. The Materials Project is an open research infrastructure rather than a commercial deployment [CLM-EM00035].
+- **Commercial/documented use:** `no citable data in the consulted sources` for specific commercial products or market figures in the consulted sources.
+- **Pilot/demonstration:** `no citable data in the consulted sources` for a specific pilot line. The Materials Project is an open research infrastructure rather than a commercial deployment [CLM-EM00035].
 - **Laboratory/research use:** active learning, high-throughput screening and generative design are documented research methods [CLM-EM00036][CLM-EM00040][CLM-EM00039].
-- **Barriers documented:** data availability, representation and reproducibility are identified as challenges in the 2019 review [CLM-EM00038]. Cost and regulatory barriers are `NO_CITABLE_DATA_FOUND`.
+- **Barriers documented:** data availability, representation and reproducibility are identified as challenges in the 2019 review [CLM-EM00038]. Cost and regulatory barriers are `no citable data in the consulted sources`.
 
 ## G. Current research and open problems
 

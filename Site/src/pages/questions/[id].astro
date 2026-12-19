@@ -3,6 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Related from '../../components/Related.astro';
+import ShortlistToggle from '../../components/ShortlistToggle.astro';
+import TermGlossText from '../../components/TermGlossText.astro';
 import CorrectionLink from '../../components/CorrectionLink.astro';
 import questions from '../../data/questions.json';
 import topics from '../../data/topics.json';
@@ -16,6 +18,9 @@ import faculty from '../../data/faculty.json';
 import vocab from '../../data/vocab.json';
 import meta from '../../data/meta.json';
 import fieldGuides from '../../data/field_guides.json';
+import tier3Pkg from '../../data/tier3_contextual_explanations.json';
+import { buildKeys, findMatches } from '../../lib/glossMatch.mjs';
+import { questionStatusLabel, tierLabel, institutionLabel } from '../../lib/publicLabels';
 export function getStaticPaths() {
   return (questions as any[]).map((q) => ({ params: { id: q.id }, props: { item: q } }));
 }
@@ -24,6 +29,21 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const topic = (topics as any[]).find(t => t.id === item.topic_id);
 const field = (fields as any[]).find(f => f.id === topic?.field_id);
 const domain = (domains as any[]).find(d => d.id === field?.domain_id);
+// Iteration 58 (AUD57-05): Tier-3 contextual explanations, deck-side
+// only. The recorded question statement is NEVER modified or wrapped;
+// approved entries scoped to this question's parent field render as a
+// separate labelled panel when their keys match the statement or topic
+// description (same matcher rules as the field-document plugin).
+// Scope isolation is by parent field; rejected entries never render.
+const tier3Approved = (((tier3Pkg as any).entries || []) as any[]).filter(
+  (e: any) => e.status === 'approved' && field && ((e.scope?.fields || []) as string[]).includes(field.id),
+);
+let tier3Hits: any[] = [];
+if (tier3Approved.length && field) {
+  const tState = { seen: new Set<string>(), count: 0, max: 3 };
+  const probe = `${item.statement} ${topic?.description || ''}`;
+  tier3Hits = findMatches(probe, buildKeys(tier3Approved), tState as any).map((m: any) => m.entry);
+}
 const siblings = (questions as any[]).filter(q => q.topic_id === item.topic_id && q.id !== item.id);
 const sourceRows = (item.source_ids || []).map((sid: string) => (sources as any[]).find(s => s.id === sid)).filter(Boolean);
 const methodName: Record<string,string> = Object.fromEntries(((vocab as any).methods || []).map((m: any) => [m.id, m.name]));
@@ -41,16 +61,34 @@ if (field) related.push({ label: `Parent field: ${field.name}`, href: `fields/${
 if (field) related.push({ label: 'More registered questions in this field', href: `questions/?field=${field.id}`, note: 'opens the Research Question Explorer filtered to this field' });
 ---
 <BaseLayout title={`${String(item.statement).slice(0, 80)} — Research question`} crumbs={[{label:'Fields',href:'taxonomy/'},...(domain ? [{label:domain.name,href:'taxonomy/#'+domain.id}] : []),...(field ? [{label:field.name,href:'fields/'+field.id+'/'}] : []),...(topic ? [{label:topic.name || topic.id,href:'topics/'+topic.id+'/'}] : []),{label:'Research question'}]}>
-  <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span><Badge kind={item.status === 'OPEN' ? 'partial' : ''} text={item.status || 'OPEN'} />{domain && <Badge text={domain.id} />}</div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><Badge kind={item.status === 'OPEN' ? 'partial' : ''} text={questionStatusLabel(item.status || 'OPEN')} />{domain && <span class="small muted">{domain.name}</span>}<span class="mono muted small">{item.id}</span></div>
   <h1 class="claim-statement">{item.statement}</h1>
+  <p class="lede">{questionStatusLabel(item.status || 'OPEN')} in this collection. This is the recorded question{topic ? <> in <a href={base + 'topics/' + topic.id + '/'}>{topic.name}</a></> : null} — check the linked sources before treating it as an open problem.</p>
+  <ShortlistToggle id={item.id} type="question" title={item.statement} />
 
   <section class="panel info">
     <h2>Research context</h2>
-    {topic ? <p><strong>Topic:</strong> <a href={base + 'topics/' + topic.id + '/'}>{topic.name}</a> — {topic.description || 'No topic description is recorded.'}</p>
+    {topic ? <p><strong>Topic:</strong> <a href={base + 'topics/' + topic.id + '/'}>{topic.name}</a> — {topic.description ? <TermGlossText text={topic.description} uid="q-topic" /> : 'No topic description is recorded.'}</p>
       : <p>No topic is linked to this question in the release.</p>}
-    {field ? <p><strong>Field:</strong> <a href={base + 'fields/' + field.id + '/'}>{field.name}</a> in {domain?.name ?? field.domain_id}. {field.scope_design}</p> : null}
-    <p class="small muted">The wording above is the recorded question. <span class="mono">{item.status || 'OPEN'}</span> describes how far the collection documents an answer; it is not a new finding.</p>
+    {field ? <p><strong>Field:</strong> <a href={base + 'fields/' + field.id + '/'}>{field.name}</a> in {domain?.name ?? field.domain_id}. <TermGlossText text={field.scope_design} uid="q-field" max={1} /></p> : null}
+    <p class="small muted">“{questionStatusLabel(item.status || 'OPEN')}” describes how far this collection documents an answer; the recorded wording is not itself a new finding.</p>
   </section>
+
+  {tier3Hits.length > 0 && field && (
+    <section class="panel info" aria-labelledby="tier3-context-heading">
+      <h2 id="tier3-context-heading">Contextual explanations for terms in this question</h2>
+      <p class="small muted">Approved Tier-3 contextual explanations scoped to {field.name} research in this collection, drawn from the field-document passages linked below. They explain the term in that field context — they are not general dictionary definitions, and the recorded question above is unchanged.</p>
+      <ul class="clean">
+        {tier3Hits.map((e: any) => (
+          <li>
+            <span class="term-gloss-kind">Contextual explanation · {e.source.document} §{String(e.source.section || '').trim().charAt(0)}</span>
+            <strong>{e.display}:</strong> {e.explanation}{' '}
+            <a href={base + 'fields/' + e.source.document + '/#' + e.source.anchor}>Source context in {field.name} →</a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 
   <h2>Sources registered for this question</h2>
   {sourceRows.length ? <table>
@@ -81,14 +119,14 @@ if (field) related.push({ label: 'More registered questions in this field', href
   <h2>Researchers mapped to the parent field</h2>
   {fieldPeople.length ? <>
     <ul class="clean">
-      {fieldPeople.map(({l, p}: any) => <li><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span> <span class="small muted">— {l.tier} · {p.university}</span></li>)}
+      {fieldPeople.map(({l, p}: any) => <li><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span> <span class="small muted">— {tierLabel(l.tier)} · {institutionLabel(p.university)}</span></li>)}
     </ul>
     <p class="small muted">These researchers are mapped to the parent field at the stated evidence tiers. That is a coverage fact about this collection — not a recommendation of a supervisor or thesis topic. <a href={base + 'faculty/?field=' + field?.id}>Browse all researchers for this field →</a></p>
   </> : <p class="muted">No researcher is mapped to the parent field in the current evidence.</p>}
 
   {siblings.length > 0 && <>
     <h2>Other questions in this topic</h2>
-    <ul class="clean">{siblings.map((q: any) => <li><a href={base + 'questions/' + q.id + '/'}>{q.statement}</a> <span class="mono small muted">{q.id}</span> <Badge kind={q.status === 'OPEN' ? 'partial' : ''} text={q.status} /></li>)}</ul>
+    <ul class="clean">{siblings.map((q: any) => <li><a href={base + 'questions/' + q.id + '/'}>{q.statement}</a> <span class="mono small muted">{q.id}</span> <Badge kind={q.status === 'OPEN' ? 'partial' : ''} text={questionStatusLabel(q.status || 'OPEN')} /></li>)}</ul>
   </>}
 
   <Related items={related} title="Continue exploring" />

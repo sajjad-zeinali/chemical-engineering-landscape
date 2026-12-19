@@ -6,6 +6,8 @@ import linkifyIds from './src/plugins/linkify-ids.mjs';
 import headingIds from './src/plugins/heading-ids.mjs';
 import normalizeMath from './src/plugins/normalize-math.mjs';
 import fixMultilineMath from './src/plugins/fix-multiline-math.mjs';
+import glossTerms from './src/plugins/gloss-terms.mjs';
+import glossContextual from './src/plugins/gloss-contextual.mjs';
 
 export default defineConfig({
   output: 'static',
@@ -18,7 +20,13 @@ export default defineConfig({
     // fixMultilineMath runs after remark-math to repair the multi-line $$…$$
     // display-math blocks that remark-math v6 swallows at parse time.
     remarkPlugins: [remarkMath, fixMultilineMath],
-    rehypePlugins: [stripInlineCitations, normalizeMath, linkifyIds, headingIds, rehypeKatex],
+    rehypePlugins: [stripInlineCitations, normalizeMath, linkifyIds, headingIds, rehypeKatex, glossTerms, glossContextual],
+  },
+  // Iteration 51: the Fields browse index lives at /taxonomy/ (its page
+  // title is "Research fields"); /fields/ redirects there instead of
+  // duplicating it. Domain pages live at /domains/<id>/.
+  redirects: {
+    '/fields/': '/chemical-engineering-landscape/taxonomy/',
   },
   build: { inlineStylesheets: 'auto' },
   vite: { build: { chunkSizeWarningLimit: 900 } },

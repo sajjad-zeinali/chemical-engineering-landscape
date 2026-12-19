@@ -50,9 +50,11 @@ import meta from '../../data/meta.json';
       domain: 'Domain', field: 'Field', subfield: 'Subfield', topic: 'Research topic',
       question: 'Research question', faculty: 'Researcher', publication: 'Publication',
       trend: 'Research trend', claim: 'Scientific claim', source: 'Source / reference',
-      method: 'Method', technology: 'Technology', guide: 'Guide (example / comparison / pathway)',
+      method: 'Method', technology: 'Technology', application: 'Application area',
+      guide: 'Guide (example / comparison / pathway)',
     };
-    const TYPE_ORDER = ['domain','field','subfield','topic','question','faculty','publication','trend','claim','source','method','technology','guide'];
+    const TYPE_ORDER = ['domain','field','subfield','topic','question','faculty','publication','trend','claim','source','method','technology','application','guide'];
+    const UNI_LABELS: Record<string,string> = { UT: 'University of Tehran (UT)', SUT: 'Sharif University of Technology (SUT)', AUT: 'Amirkabir University of Technology (AUT)' };
     const STATUS_LABELS: Record<string,string> = {
       VERIFIED_WITH_QUALIFICATIONS: 'Verified with qualifications',
       PARTIALLY_SUPPORTED: 'Partially supported', UNVERIFIABLE: 'Unverifiable',
@@ -63,11 +65,13 @@ import meta from '../../data/meta.json';
       AUTHORSHIP_PARTIALLY_VERIFIED: 'Partially verified authorship',
       PLACEHOLDER_DOI_CONFIRMED: 'Placeholder DOI confirmed',
       AUTHORSHIP_AMBIGUOUS: 'Ambiguous authorship',
-      AUTHORSHIP_UNVERIFIABLE: 'Authorship unverifiable',
-      PUBLICATION_IDENTITY_UNVERIFIED: 'Publication identity unverified',
-      REAL_DOI: 'Verified DOI', DOI_NOT_AVAILABLE: 'DOI unavailable', DOI_NOT_VERIFIED: 'DOI not verified',
+      AUTHORSHIP_UNVERIFIABLE: 'Authorship not verified',
+      PUBLICATION_IDENTITY_UNVERIFIED: 'Publication identity not verified',
+      REAL_DOI: 'Verified DOI', DOI_NOT_AVAILABLE: 'No DOI recorded', DOI_NOT_VERIFIED: 'DOI not verified',
       HIGH: 'High', MEDIUM: 'Medium', LOW: 'Low',
-      COMPLETE: 'Documentation COMPLETE', PARTIAL: 'Documentation PARTIAL',
+      COMPLETE: 'Documentation complete', PARTIAL: 'Documentation partial',
+      NOT_APPLICABLE: 'Not applicable (gap record)',
+      CONTRADICTED: 'Contradicted',
     };
     const STATUS_HINTS: Record<string,string> = {
       VERIFIED_WITH_QUALIFICATIONS: 'Supported, but with stated qualifications; not presented as fully verified.',
@@ -112,16 +116,30 @@ import meta from '../../data/meta.json';
     const loadedTypes = new Set<string>();
     const shardPromises: Record<string, Promise<void>> = {};
 
+    // Iteration 50: explicit record-type -> canonical route map.
+    // (The previous type+'s' construction produced /technologys/….)
+    // Unknown types return null and render without a link.
+    const RECORD_ROUTES: Record<string,string> = {
+      field: 'fields/', subfield: 'subfields/', topic: 'topics/', question: 'questions/',
+      faculty: 'faculty/', publication: 'publications/', trend: 'trends/', claim: 'claims/',
+      source: 'sources/', method: 'methods/', technology: 'technologies/', guide: 'guides/',
+    };
+    const REL_ROUTES: Record<string,string> = {
+      sources: 'sources/', fields: 'fields/', faculty: 'faculty/', publications: 'publications/',
+      topics: 'topics/', claims: 'claims/', trends: 'trends/', subfields: 'subfields/',
+      questions: 'questions/', technologies: 'technologies/', methods: 'methods/', guides: 'guides/',
+    };
     function hrefForRecord(x: any) {
-      const t = x.type, ident = x.id;
-      if (t === 'domain') return basePath + 'taxonomy/#' + ident;
-      if (t === 'field') return basePath + 'fields/' + ident + '/';
-      if (t === 'faculty') return basePath + 'faculty/' + ident + '/';
-      return basePath + t + 's/' + ident + '/';
+      // Iteration 51: domains now have their own browse pages; the
+      // taxonomy anchor section remains linked from each domain page.
+      if (x.type === 'domain') return basePath + 'domains/' + x.id + '/';
+      if (x.type === 'application') return basePath + 'applications/#' + x.id;
+      const route = RECORD_ROUTES[x.type];
+      return route ? basePath + route + x.id + '/' : null;
     }
     function relHref(key: string, rid: string) {
-      const t = ({ sources: 'sources', fields: 'fields', faculty: 'faculty', publications: 'publications', topics: 'topics', claims: 'claims', trends: 'trends', subfields: 'subfields', questions: 'questions' } as Record<string,string>)[key] || 'fields';
-      return basePath + t + '/' + rid + '/';
+      const route = REL_ROUTES[key];
+      return route ? basePath + route + rid + '/' : null;
     }
     async function loadShard(type: string) {
       if (loadedTypes.has(type)) return;
@@ -169,9 +187,9 @@ import meta from '../../data/meta.json';
     }
     function badge(code: string, label?: string) {
       if (!code) return '';
-      const text = label || STATUS_LABELS[code] || code;
+      const text = label || STATUS_LABELS[code] || code.replace(/_/g, ' ').replace(/^./, c => c.toUpperCase());
       const hint = STATUS_HINTS[code] ? `<span class="sr-only"> — ${esc(STATUS_HINTS[code])}</span>` : '';
-      return `<span class="badge ${badgeClass(code)}">${esc(text)} <span class="mono status-code">${esc(code)}</span>${hint}</span>`;
+      return `<span class="badge ${badgeClass(code)}" data-status="${esc(code)}">${esc(text)}${hint}</span>`;
     }
     function populateSelect(el: HTMLSelectElement, pairs: {value:string,label:string}[], allLabel: string) {
       const current = el.value;
@@ -197,21 +215,115 @@ import meta from '../../data/meta.json';
       }
     }
 
-    function scoreRecord(x: any, terms: string[], rawId: string) {
-      const title = norm(x.title), sub = norm(x.sub), text = norm(x.text), idn = norm(x.id);
-      const hay = title + ' ' + sub + ' ' + text + ' ' + idn;
-      if (terms.length > 1 && !terms.every(t => hay.includes(t))) return 0;
-      let s = 0;
-      for (const t of terms) {
-        if (title === t) s += 120;
-        else if (title.startsWith(t + ' ')) s += 80;
-        else if (title.includes(t)) s += 50;
-        if (sub.includes(t)) s += 12;
-        if (text.includes(t)) s += 6;
-        if (idn.includes(t)) s += 3;
-      }
-      if (rawId && idn === norm(rawId)) s += 200;
+    // Iteration 51 scorer: morphology- and spelling-variant-aware token
+    // matching, phrase/title-sequence bonuses scaled by title brevity,
+    // coverage bonuses, generic-suffix-aware entity intent, method-category
+    // intent, and a domain-prefix hierarchy boost (applied in run()).
+    // Weights were evaluated against the 35-query suite in the Iteration 51
+    // audit (internal report); no query-specific exceptions exist here.
+    const STOPWORDS = new Set(['and','of','the','a','an','in','for','to','on','with','how','do','does','what','is','are']);
+    const GENERIC_SUFFIX = new Set(['engineering','science']);
+    const METHOD_STEMS = new Set(['method','technique']);
+    const ENTITY_TYPES = new Set(['domain','field','subfield','topic','method','technology','application']);
+    function stemToken(t: string): string {
+      let s = t.replace(/ization/g, 'isation').replace(/izing/g, 'ising');
+      if (s.length > 4 && s.endsWith('ize')) s = s.slice(0, -3) + 'ise';
+      if (s.endsWith('lling')) s = s.slice(0, -5) + 'ling';
+      if (s.length > 4 && s.endsWith('ies')) s = s.slice(0, -3) + 'y';
+      if (s.length > 3 && s.endsWith('s') && !s.endsWith('ss')) s = s.slice(0, -1);
       return s;
+    }
+    function stemToks(v: any): string[] { return norm(v).split(' ').filter(Boolean).map(stemToken); }
+    function filtToks(ts: string[]): string[] { return ts.filter(t => !STOPWORDS.has(t)); }
+    function prepQuery(raw: string) {
+      const phraseRaw = norm(raw);
+      let stems = phraseRaw.split(' ').filter(Boolean).map(stemToken);
+      if (stems.length >= 3) { const f = filtToks(stems); if (f.length) stems = f; }
+      const core = [...stems];
+      while (core.length > 1 && GENERIC_SUFFIX.has(core[core.length - 1])) core.pop();
+      return { phraseRaw, stems, core };
+    }
+    function isSubseq(needle: string[], hay: string[]): boolean {
+      if (!needle.length) return true;
+      let i = 0;
+      for (const h of hay) { if (h === needle[i]) i++; if (i === needle.length) return true; }
+      return false;
+    }
+    function containsPhrase(hayToks: string[], phrase: string): boolean {
+      return (' ' + hayToks.join(' ') + ' ').includes(' ' + phrase + ' ');
+    }
+    type Scored = { s: number; why: string[] };
+    function scoreRecord(x: any, pq: { phraseRaw: string; stems: string[]; core: string[] }): Scored {
+      const qstems = pq.stems, core = pq.core, phraseRaw = pq.phraseRaw;
+      const n = qstems.length, qset = new Set(qstems), coreSet = new Set(core);
+      const titleTAll = stemToks(x.title), titleT = filtToks(titleTAll), titleSet = new Set(titleTAll);
+      const aliasStrs = values(x, 'aliases').map(norm);
+      const aliasSet = new Set<string>();
+      for (const a of aliasStrs) for (const t of stemToks(a)) aliasSet.add(t);
+      const ctxStr = (x.ctx || '') + ' ' + (x.sub || '');
+      const ctxSet = new Set(stemToks(ctxStr));
+      const textSet = new Set(stemToks(x.text));
+      const idSet = new Set(stemToks(x.id));
+      const titleAlias = new Set([...titleSet, ...aliasSet]);
+      const allSet = new Set([...titleAlias, ...ctxSet, ...textSet, ...idSet]);
+      const covTitle = n ? [...qset].filter(t => titleAlias.has(t)).length / n : 0;
+      const covCoreTitle = coreSet.size ? [...coreSet].filter(t => titleAlias.has(t)).length / coreSet.size : 0;
+      const covAll = n ? [...qset].filter(t => allSet.has(t)).length / n : 0;
+      const sPhrase = qstems.join(' ');
+      const phraseInTitle = containsPhrase(titleT, sPhrase);
+      const phraseInAlias = aliasStrs.some(a => containsPhrase(filtToks(stemToks(a)), sPhrase));
+      const phraseInCtx = containsPhrase(filtToks(stemToks(ctxStr)), sPhrase);
+      const phraseInText = containsPhrase(filtToks(stemToks(x.text)), sPhrase);
+      const why: string[] = [];
+      if ([...qset].some(t => titleSet.has(t))) why.push('title');
+      if (phraseInTitle || phraseInAlias) why.push('exact phrase');
+      if ([...qset].some(t => aliasSet.has(t))) why.push('also known as');
+      if ([...qset].some(t => ctxSet.has(t))) why.push('domain / field context');
+      if ([...qset].some(t => textSet.has(t))) why.push('description');
+      if (covAll === 0) return { s: 0, why };
+      if (n > 1) {
+        let ok = covAll === 1 || covCoreTitle >= 0.5 || phraseInTitle || phraseInAlias;
+        if (n >= 4) ok = ok || (covAll >= 0.6 && [...qset].some(t => titleAlias.has(t) || ctxSet.has(t)));
+        if (!ok) return { s: 0, why };
+      }
+      const tw = Math.max(titleTAll.length, 1);
+      const ef = tw <= 8 ? 1.25 : (tw <= 16 ? 1.0 : 0.6);
+      let s = 0;
+      for (const t of qstems) {
+        if (titleAlias.has(t)) s += 50;
+        else if (ctxSet.has(t)) s += 25;
+        else if (textSet.has(t)) s += 8;
+      }
+      if (n > 1) {
+        const seq = (ef >= 1.0 && isSubseq(qstems, titleT)) ? (titleT[0] === qstems[0] ? 300 : 200) : 0;
+        const titlePhrase = Math.max(phraseInTitle ? 300 : 0, seq);
+        if (titlePhrase) s += titlePhrase * ef;
+        else if (phraseInAlias) s += 250 * ef;
+        else if (phraseInCtx) s += 120;
+        else if (phraseInText) s += 40;
+      }
+      const titleN = norm(x.title);
+      if (titleN === phraseRaw) s += 200;
+      else if (phraseRaw && titleN.startsWith(phraseRaw + ' ')) s += 80;
+      if (aliasStrs.includes(phraseRaw)) s += 150;
+      s += covAll * 100 + covTitle * 150 * ef;
+      if (n <= 4 && ENTITY_TYPES.has(x.type) && covCoreTitle >= 0.5) s += 120;
+      if (n >= 2 && core.length >= 1 && titleTAll.slice(0, core.length).join(' ') === core.join(' ')) {
+        s += core.length >= 2 ? 350 : 150;
+      }
+      if (x.type === 'method' && [...qset].some(t => METHOD_STEMS.has(t))) {
+        s += 150 * covAll;
+        const cat = core.filter(t => !METHOD_STEMS.has(t));
+        if (cat.length && cat.every(t => ctxSet.has(t))) s += 100;
+      }
+      if (phraseRaw && norm(x.id) === phraseRaw) s += 200;
+      return { s, why };
+    }
+    function domainPrefixHit(core: string[]): string | null {
+      if (core.length < 2) return null;
+      const hit = index.find(x => x.type === 'domain'
+        && stemToks(x.title).slice(0, core.length).join(' ') === core.join(' '));
+      return hit ? hit.id : null;
     }
 
     function matchFilters(x: any) {
@@ -231,7 +343,7 @@ import meta from '../../data/meta.json';
       const parts: string[] = [];
       const doms = values(x, 'domains').map(d => domainNames[d] || d);
       if (doms.length) parts.push(doms.join(', '));
-      if (values(x, 'unis').length) parts.push(values(x, 'unis').join(' · '));
+      if (values(x, 'unis').length) parts.push(values(x, 'unis').map(u => UNI_LABELS[u] || u).join(' · '));
       if (x.tier) parts.push('Tier ' + x.tier);
       if (values(x, 'fields').length) {
         const names = values(x, 'fields').slice(0, 2).map(f => byId[f]?.title || f);
@@ -250,6 +362,45 @@ import meta from '../../data/meta.json';
       return badges.length ? `<div class="result-status">${badges.join(' ')}</div>` : '';
     }
 
+    // Iteration 58 (AUD57-05): scoped Tier-3 pointer note. Emits NO
+    // definition text — only a kind-labelled pointer to the defining
+    // field-document passage, gated by the record's own field context
+    // and the shared matcher rules (acronyms case-sensitive, word
+    // boundaries). Snippets therefore never imply a universal gloss.
+    let tier3Entries: any[] = [];
+    function tier3Note(x: any): string {
+      if (!tier3Entries.length) return '';
+      const fieldsFor = new Set<string>([
+        ...(Array.isArray(x.fields) ? x.fields : []),
+        ...(((x.rels || {}).fields) || []),
+        ...(x.type === 'field' ? [x.id] : []),
+      ]);
+      const hay = `${x.title || ''} ${x.sub || ''} ${x.text || ''}`;
+      const hayLower = hay.toLowerCase();
+      for (const e of tier3Entries) {
+        // Exact-context gate (Iteration 58): fire only when the record's
+        // field set is a single field equal to the scope field. Multi-field
+        // sources (78 records) are deliberately excluded — their context
+        // is not unambiguously the scoped field's.
+        if (fieldsFor.size !== 1 || !((e.scopeFields || []) as string[]).some(f => fieldsFor.has(f))) continue;
+        for (const k of (e.keys || []) as string[]) {
+          const sensitive = /^[A-Z][A-Z0-9+/\-.]*$/.test(k) && /[A-Z]/.test(k);
+          const h = sensitive ? hay : hayLower;
+          const ndl = sensitive ? k : k.toLowerCase();
+          let idx = h.indexOf(ndl);
+          while (idx >= 0) {
+            const before = idx > 0 ? hay[idx - 1] : '';
+            const after = hay[idx + k.length] || '';
+            if (!/[A-Za-z0-9]/.test(before) && !/[A-Za-z0-9]/.test(after)) {
+              return `<span>Term “${esc(e.display)}” — contextual explanation scoped to ${esc(e.fieldName)} (§${esc(e.sectionLetter || '')}) in this collection: <a href="${esc(basePath + 'fields/' + e.doc + '/#' + e.anchor)}">source context →</a></span>`;
+            }
+            idx = h.indexOf(ndl, idx + 1);
+          }
+        }
+      }
+      return '';
+    }
+
     function pathwayLine(x: any) {
       const rel = x.rels || {};
       const links: string[] = [];
@@ -259,7 +410,8 @@ import meta from '../../data/meta.json';
         const items = idsForRel.map((rid: string) => {
           const target = byId[rid];
           const href = target ? hrefForRecord(target) : relHref(key, rid);
-          return `<a href="${esc(href)}">${esc(target?.title || rid)}</a>`;
+          const label = esc(target?.title || rid);
+          return href ? `<a href="${esc(href)}">${label}</a>` : `<span>${label}</span>`;
         });
         links.push(`<span><span class="small muted">${REL_LABELS[key] || key}:</span> ${items.join(', ')}</span>`);
         if (links.length >= 3) break;
@@ -267,6 +419,8 @@ import meta from '../../data/meta.json';
       if (x.type === 'field' && (rel.faculty || []).length) {
         links.push(`<a href="${esc(basePath + 'faculty/?field=' + encodeURIComponent(x.id))}">Browse ${rel.faculty.length} mapped researchers →</a>`);
       }
+      const t3note = tier3Note(x);
+      if (t3note) links.push(t3note);
       if (x.type === 'claim' && !(rel.sources || []).length) {
         links.push('<span class="small status-note">Evidence-gap record — no source is cited.</span>');
       }
@@ -276,12 +430,34 @@ import meta from '../../data/meta.json';
       return links.length ? `<div class="result-pathways">${links.join('')}</div>` : '';
     }
 
-    function render(matches: any[], shown: any[], terms: string[]) {
+    // Iteration 56: shortlist toggle for research-direction record types.
+    // Behaviour (storage, aria state) lives in the shared shortlist script;
+    // this only renders the button and asks it to re-sync after each render.
+    const SHORTLIST_TYPES = new Set(['field','subfield','method','technology','topic','question']);
+    function shortlistToggleHTML(x: any) {
+      if (!SHORTLIST_TYPES.has(x.type)) return '';
+      const label = String(x.title || x.id).length > 90 ? String(x.title || x.id).slice(0, 90).replace(/\s+\S*$/, '') + '…' : String(x.title || x.id);
+      return `<button type="button" class="shortlist-toggle compact no-print" data-shortlist-id="${esc(x.id)}" data-shortlist-type="${esc(x.type)}" data-shortlist-title="${esc(x.title || x.id)}" data-compact="true" aria-pressed="false" aria-label="Add ${esc(label)} to shortlist">+ Shortlist</button>`;
+    }
+
+    type Entry = { x: any; s: number; why: string[] };
+    function resultCard(x: any, why?: string[]) {
+      const whyLine = why && why.length
+        ? `<p class="small muted">Matches: ${esc(why.slice(0, 3).join(' · '))}</p>` : '';
+      return `<article class="result-card">
+        <div class="result-meta"><span class="badge primary">${esc(TYPE_LABELS[x.type] || x.type)}</span> <span class="mono small muted">${esc(x.id)}</span></div>
+        <h3>${hrefForRecord(x) ? `<a href="${esc(hrefForRecord(x))}">${esc(x.title)}</a>` : esc(x.title)}</h3>
+        ${x.sub ? `<p class="result-sub">${esc(x.sub)}</p>` : ''}
+        ${whyLine}${contextLine(x)}${statusLine(x)}${pathwayLine(x)}${shortlistToggleHTML(x)}
+      </article>`;
+    }
+
+    function render(matches: Entry[], shown: Entry[], terms: string[]) {
       if (!shown.length) {
         const hasQuery = terms.length > 0;
         const filtered = ids.some(k => controls[k].value);
         resultsEl.innerHTML = !hasQuery && !filtered
-          ? '<div class="empty"><strong>Ready to explore</strong><span>Type a topic, field, researcher, publication, trend, claim or source — or choose a record type or domain above to browse. You can also paste an identifier such as FLD-SE-01.</span><br /><span class="small muted">Try:</span> <button type="button" class="button small example-search" data-q="polymer">polymer</button> <button type="button" class="button small example-search" data-q="heat transfer">heat transfer</button> <button type="button" class="button small example-search" data-q="enzyme">enzyme</button></div>'
+          ? '<div class="empty"><strong>Ready to explore</strong><span>Type a topic, field, researcher, publication, trend, claim or source — or choose a record type or domain above to browse. You can also paste an identifier such as FLD-SE-01.</span><br /><span class="small muted">Try:</span> <button type="button" class="button small example-search" data-q="polymer">polymer</button> <button type="button" class="button small example-search" data-q="heat transfer">heat transfer</button> <button type="button" class="button small example-search" data-q="computational methods">computational methods</button> <button type="button" class="button small example-search" data-q="enzyme">enzyme</button><br /><span class="small muted">Browse:</span> <a href="' + esc(basePath + 'domains/') + '">Domains</a> · <a href="' + esc(basePath + 'taxonomy/') + '">Fields</a> · <a href="' + esc(basePath + 'methods/') + '">Methods</a> · <a href="' + esc(basePath + 'technologies/') + '">Technologies</a> · <a href="' + esc(basePath + 'topics/') + '">Research topics</a> · <a href="' + esc(basePath + 'applications/') + '">Applications</a></div>'
           : hasQuery && terms.join('').length < 2
             ? '<div class="empty"><strong>Keep typing</strong><span>Enter at least two characters, or paste an identifier such as FLD-SE-01.</span></div>'
             : '<div class="empty"><strong>No matches in this collection</strong><span>Try a shorter term, a different spelling, or remove an active filter.</span><br /><button type="button" class="button" id="empty-reset">Clear all filters</button></div>';
@@ -297,27 +473,36 @@ import meta from '../../data/meta.json';
           }
           run(); writeUrl(true);
         });
+        window.dispatchEvent(new CustomEvent('cerl:shortlist-refresh'));
         return;
       }
-      const groups = new Map<string, any[]>();
-      for (const x of shown) { if (!groups.has(x.type)) groups.set(x.type, []); groups.get(x.type)!.push(x); }
-      const ordered = TYPE_ORDER.filter(t => groups.has(t));
-      resultsEl.innerHTML = ordered.map(type => {
-        const items = groups.get(type)!;
-        return `<section class="result-group"><h2>${esc(TYPE_LABELS[type] || type)} <span class="mono small muted">${items.length}</span></h2><div class="result-grid">` +
-          items.map(x => `<article class="result-card">
-            <div class="result-meta"><span class="badge primary">${esc(TYPE_LABELS[x.type] || x.type)}</span> <span class="mono small muted">${esc(x.id)}</span></div>
-            <h3><a href="${esc(hrefForRecord(x))}">${esc(x.title)}</a></h3>
-            ${x.sub ? `<p class="result-sub">${esc(x.sub)}</p>` : ''}
-            ${contextLine(x)}${statusLine(x)}${pathwayLine(x)}
-          </article>`).join('') + '</div></section>';
-      }).join('');
+      if (terms.length) {
+        // Iteration 51: a text query shows one relevance-ordered list
+        // (no fixed type grouping), with a per-type count summary so the
+        // mix of record types stays visible.
+        const counts = new Map<string, number>();
+        for (const e of matches) counts.set(e.x.type, (counts.get(e.x.type) || 0) + 1);
+        const summary = TYPE_ORDER.filter(t => counts.has(t))
+          .map(t => `${esc(TYPE_LABELS[t] || t)} ${counts.get(t)}`).join(' · ');
+        resultsEl.innerHTML = `<p class="small muted">${summary}</p><div class="result-grid">` +
+          shown.map(e => resultCard(e.x, e.why)).join('') + '</div>';
+      } else {
+        const groups = new Map<string, any[]>();
+        for (const e of shown) { if (!groups.has(e.x.type)) groups.set(e.x.type, []); groups.get(e.x.type)!.push(e.x); }
+        const ordered = TYPE_ORDER.filter(t => groups.has(t));
+        resultsEl.innerHTML = ordered.map(type => {
+          const items = groups.get(type)!;
+          return `<section class="result-group"><h2>${esc(TYPE_LABELS[type] || type)} <span class="mono small muted">${items.length}</span></h2><div class="result-grid">` +
+            items.map(x => resultCard(x)).join('') + '</div></section>';
+        }).join('');
+      }
       if (matches.length > shown.length) {
         const note = document.createElement('p');
         note.className = 'small muted';
         note.textContent = `Showing the first ${shown.length} of ${matches.length} matching records. Narrow the search or add a filter to see more.`;
         resultsEl.appendChild(note);
       }
+      window.dispatchEvent(new CustomEvent('cerl:shortlist-refresh'));
     }
 
     async function run() {
@@ -348,17 +533,27 @@ import meta from '../../data/meta.json';
         return;
       }
       if (seq !== runSeq) return;
-      let matched: any[] = [];
+      let matched: Entry[] = [];
       if (terms.length === 0 || tooShort) {
         // Empty query with a type/domain filter is ordinary browsing; a
         // lone 1-character query reaching here also has another filter.
-        matched = index.filter(matchFilters);
+        matched = index.filter(matchFilters).map(x => ({ x, s: 0, why: [] as string[] }));
       } else {
-        matched = index.map((x, i) => ({ x, i, s: scoreRecord(x, terms, raw) }))
+        const pq = prepQuery(raw);
+        const hitDomain = domainPrefixHit(pq.core);
+        const tord = (t: string) => { const i = TYPE_ORDER.indexOf(t); return i < 0 ? 99 : i; };
+        matched = index.map((x, i) => {
+          const r = scoreRecord(x, pq);
+          let s = r.s;
+          if (s > 0 && hitDomain && x.type !== 'domain' && values(x, 'domains').includes(hitDomain)) s += 150;
+          return { x, i, s, why: r.why };
+        })
           .filter(r => r.s > 0 && matchFilters(r.x))
-          .sort((a, b) => b.s - a.s || a.i - b.i).map(r => r.x);
+          .sort((a, b) => b.s - a.s || tord(a.x.type) - tord(b.x.type)
+            || String(a.x.title || '').toLowerCase().localeCompare(String(b.x.title || '').toLowerCase()) || a.i - b.i)
+          .map(r => ({ x: r.x, s: r.s, why: r.why }));
       }
-      const shown = matched.slice(0, 200);
+      const shown = matched.slice(0, terms.length ? 60 : 200);
       const label = matched.length === 1 ? '1 result' : `${matched.length} results`;
       count.textContent = (!terms.length && !hasFilter)
         ? 'Type to search — or choose a record type or domain above to browse'
@@ -387,6 +582,13 @@ import meta from '../../data/meta.json';
 
     // Fetch only the manifest (a few KB: counts + facet lists). Record shards
     // load lazily inside run() via ensureForRun().
+    // Small Tier-3 contexts index (scope/anchors only); failure simply
+    // leaves pathway notes absent — search itself is unaffected.
+    fetch(basePath + 'tier3-contexts.json').then(r => r.ok ? r.json() : null).then((d: any) => {
+      tier3Entries = (d && d.entries) || [];
+      if (tier3Entries.length && (controls.q.value || controls.type.value)) run();
+    }).catch(() => {});
+
     manifestReady = fetch(basePath + 'search-index.json').then(r => r.json()).then((m: any) => {
       manifest = m;
       domainNames = m.domain_names || {};
@@ -396,7 +598,7 @@ import meta from '../../data/meta.json';
       populateSelect(controls.domain as HTMLSelectElement, Object.entries(domainNames).map(([v, label]) => ({ value: v, label: String(label) })), 'All domains');
       for (const [key, allLabel] of [['uni','All institutions'],['evidence','Any evidence status'],['confidence','Any confidence level'],['authorship','Any authorship status'],['doi','Any DOI status']] as [Key,string][]) {
         const vals = (m.facets && m.facets[key]) || [];
-        populateSelect(controls[key] as HTMLSelectElement, vals.map((v: string) => ({ value: v, label: STATUS_LABELS[v] || v })), allLabel);
+        populateSelect(controls[key] as HTMLSelectElement, vals.map((v: string) => ({ value: v, label: key === 'uni' ? (UNI_LABELS[v] || v) : (STATUS_LABELS[v] || v.replace(/_/g, ' ').replace(/^./, c => c.toUpperCase())) })), allLabel);
       }
       if (!interacted) {
         readUrl();

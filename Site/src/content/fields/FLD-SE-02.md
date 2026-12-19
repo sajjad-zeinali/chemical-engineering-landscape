@@ -60,7 +60,7 @@ Mass balance gives solvent circulation $\dot m_s = \dot n_{CO2}/(\alpha_{rich}-\
 - `TOP-SE-05` Solvent regeneration energy and phase-change absorbents [CLM-SE00013][CLM-SE00014].
 - `TOP-SE-06` Gas–liquid contactor design and stripping [CLM-SE00011][CLM-SE00016].
 
-**Questions.** `QST-SE-06` (structure–product distribution — PARTLY_ADDRESSED); `QST-SE-07` (simultaneous rate/capacity/energy — OPEN); `QST-SE-08` (phase-change heat terms at industrial conditions — PARTLY_ADDRESSED); `QST-SE-09` (decanter kinetics/viscosity limits — OPEN); `QST-SE-10` (co-optimizing packing hydraulics and reaction — OPEN).
+**Questions.** `QST-SE-06` (structure–product distribution — partly addressed); `QST-SE-07` (simultaneous rate/capacity/energy — open); `QST-SE-08` (phase-change heat terms at industrial conditions — partly addressed); `QST-SE-09` (decanter kinetics/viscosity limits — open); `QST-SE-10` (co-optimizing packing hydraulics and reaction — open).
 
 **Open question vs known limitation.** Corrosion, volatility and thermal degradation at typical regeneration temperatures are documented limitations [CLM-SE00013]; whether a solvent can overcome all trade-offs at once remains an open question [CLM-SE00017].
 

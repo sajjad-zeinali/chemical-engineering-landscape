@@ -36,7 +36,7 @@ A historical nuance matters: reanalysis of the original data showed Michaelis an
 
 **Cofactor economics.** Oxidoreductases require nicotinamide cofactors that are consumed and must be regenerated. Their low molecular weight (NAD+ ≈ 663 g/mol) makes membrane retention difficult, and purchase cost makes single-use operation uneconomic; consequently applications have concentrated on high-value pharmaceuticals [CLM-RE00035]. Regeneration strategies — coupling a second enzyme, sacrificial substrates, membrane retention or cofactor immobilization — change the reactor from a single-enzyme system into a cascade with spatial and temporal organisation requirements [CLM-RE00036] [CLM-RE00037].
 
-> **NO_CITABLE_DATA_FOUND:** explicit design equations for immobilized-enzyme packed-bed reactors (e.g., substrate consumption with axial position and effectiveness factors for enzyme layers) were not reproduced in the retrieved sources and are not asserted here.
+> **no citable data in the consulted sources:** explicit design equations for immobilized-enzyme packed-bed reactors (e.g., substrate consumption with axial position and effectiveness factors for enzyme layers) were not reproduced in the retrieved sources and are not asserted here.
 
 ## C. Subfields and research topics
 
@@ -77,7 +77,7 @@ Co-immobilisation of an oxidative and a reductive enzyme enables in-situ cofacto
 
 **Established commercial:** immobilized enzymes are routine in pharmaceutical, chemical and food manufacturing [CLM-RE00032]. Documented cases: BASF's use of immobilized *Candida antarctica* lipase B to make the chiral herbicide Dimethenamide-P with ee > 99% at < 60 °C [CLM-RE00033]; one-tonne-scale biodiesel conversion with 2.5 kg Lipozyme RM IM in 60 min at 50 °C [CLM-RE00034]. The 2018 review notes commercial scale-up in pharmaceutical, food and beverage industries and remaining barriers in biofuels and natural-gas conversion [CLM-RE00032].
 
-**Pilot/demonstration:** continuous-flow cofactor-immobilized systems are demonstrated at laboratory-to-pilot scale [CLM-RE00036] [CLM-RE00037]; specific plant capacity data — `NO_CITABLE_DATA_FOUND`.
+**Pilot/demonstration:** continuous-flow cofactor-immobilized systems are demonstrated at laboratory-to-pilot scale [CLM-RE00036] [CLM-RE00037]; specific plant capacity data — `no citable data in the consulted sources`.
 
 **Laboratory:** enzyme cascades, combi-CLEAs and membrane-retained cofactor systems [CLM-RE00032] [CLM-RE00037].
 
@@ -85,7 +85,7 @@ Co-immobilisation of an oxidative and a reductive enzyme enables in-situ cofacto
 
 ## G. Current research and open problems
 
-Open questions: `QST-RE-14`, `QST-RE-15`, `QST-RE-16`. Established limitations: activity loss on immobilization [CLM-RE00032]; cofactor economics [CLM-RE00035]; enzyme deactivation in flow [CLM-RE00036]. Economic constraints are documented qualitatively; no full techno-economic assessment was retrieved — `NO_CITABLE_DATA_FOUND` for quantified TEA figures.
+Open questions: `QST-RE-14`, `QST-RE-15`, `QST-RE-16`. Established limitations: activity loss on immobilization [CLM-RE00032]; cofactor economics [CLM-RE00035]; enzyme deactivation in flow [CLM-RE00036]. Economic constraints are documented qualitatively; no full techno-economic assessment was retrieved — `no citable data in the consulted sources` for quantified TEA figures.
 
 ## H. Recent developments and future directions
 

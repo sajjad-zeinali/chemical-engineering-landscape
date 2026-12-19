@@ -32,7 +32,7 @@ The field matters because many hazardous, fast or highly exothermic reactions ar
 
 **Quantitative transport metrics (now sourced).** A 2021 review reports surface-to-volume ratios as high as 100000 m^2/m^3 in microstructured devices and Reynolds numbers typically in the range 100-500 for microreactor nanomaterial synthesis; shortened diffusion and conduction paths can reduce reaction times from hours to seconds [CLM-RE00075]. In ordinary laminar microchannels mixing relies on molecular diffusion, so geometry is used to create secondary flow: helical and meandering channels generate Dean vortices through centripetal force, which enhances both mass- and heat-transfer coefficients relative to straight channels [CLM-RE00079]. A spinning-disc contactor produces a thin film of 1-200 micrometres at 300-3000 rpm, giving rapid micromixing and system-specific particle-size reductions [CLM-RE00078].
 
-> **NO_CITABLE_DATA_FOUND:** explicit microscale Nusselt/Sherwood correlation coefficients, quantitative two-phase flow-regime maps and standalone pressure-drop design equations were still not reproduced in the retrieved sources; they are not asserted here. The transport advantage is therefore supported at the level of geometry, dimensionless operating ranges and review-cached outcomes, not by a transferable correlation.
+> **no citable data in the consulted sources:** explicit microscale Nusselt/Sherwood correlation coefficients, quantitative two-phase flow-regime maps and standalone pressure-drop design equations were still not reproduced in the retrieved sources; they are not asserted here. The transport advantage is therefore supported at the level of geometry, dimensionless operating ranges and review-cached outcomes, not by a transferable correlation.
 
 ## C. Subfields and research topics
 
@@ -41,7 +41,7 @@ The field matters because many hazardous, fast or highly exothermic reactions ar
 | `SUB-RE-05-01` microreactors | Capillary, chip and channel reactors | Well evidenced [CLM-RE00039] [CLM-RE00040] |
 | `SUB-RE-05-02` monoliths | Structured channels with wall-coated catalyst | Mentioned in catalytic context [CLM-RE00041]; no dedicated data retrieved |
 | `SUB-RE-05-03` spinning disc | High-gravity thin-film contactors | Review-level evidence: 1-200 micrometre film at 300-3000 rpm and a curcumin size comparison [CLM-RE00078] |
-| `SUB-RE-05-04` oscillatory flow | Oscillatory baffled reactors | `NO_CITABLE_DATA_FOUND` in consulted sources |
+| `SUB-RE-05-04` oscillatory flow | Oscillatory baffled reactors | `no citable data in the consulted sources` in consulted sources |
 | `SUB-RE-05-05` modular plants | Numbered-up distributed production | Conceptual only; bottlenecks documented [CLM-RE00042] |
 
 Topics/questions: `TOP-RE-10` (`QST-RE-17`), `TOP-RE-11` (`QST-RE-18`, `QST-RE-19`).
@@ -52,7 +52,7 @@ Topics/questions: `TOP-RE-10` (`QST-RE-17`), `TOP-RE-11` (`QST-RE-18`, `QST-RE-1
 
 - **Thermal and hydraulic characterization** (`MTH-030` reactor experimentation; `MTH-001` CFD): measure heat-transfer coefficients and pressure drop; limitation is that correlations from large channels do not transfer directly [CLM-RE00039] [CLM-RE00041].
 - ** Residence-time and mixing characterization** (`MTH-030` tracer methods, linked to `FLD-RE-01`): short residence times require fast, low-dead-volume detection [CLM-RE00039].
-- **Flow-regime visualization** (`MTH-001` CFD / imaging): segmented (gas–liquid, liquid–liquid) flows give recirculation that enhances mixing; specific quantitative maps — `NO_CITABLE_DATA_FOUND`.
+- **Flow-regime visualization** (`MTH-001` CFD / imaging): segmented (gas–liquid, liquid–liquid) flows give recirculation that enhances mixing; specific quantitative maps — `no citable data in the consulted sources`.
 - **Stability/aging tests** (`MTH-020` SEM/TEM for deposits, `MTH-030` long-duration operation): document aggregation and fouling [CLM-RE00042].
 
 ## E. Technologies and engineering systems
@@ -71,7 +71,7 @@ Scale-up by repeating units rather than enlarging a single channel preserves the
 
 ## F. Industrial applications
 
-**Established commercial:** the consulted sources document application across chemical, pharmaceutical and food industries in general terms, including reactions, crystallization, extraction and emulsification [CLM-RE00039] [CLM-RE00043]. Named commercial plants with verified capacities were not retrieved — `NO_CITABLE_DATA_FOUND`. A review-cited continuous microreactor synthesis reports 9.3 kg/day of [BMIM]Br ionic liquid at above 99% purity [CLM-RE00076]; this is a published continuous-production example, not confirmed commercial capacity.
+**Established commercial:** the consulted sources document application across chemical, pharmaceutical and food industries in general terms, including reactions, crystallization, extraction and emulsification [CLM-RE00039] [CLM-RE00043]. Named commercial plants with verified capacities were not retrieved — `no citable data in the consulted sources`. A review-cited continuous microreactor synthesis reports 9.3 kg/day of [BMIM]Br ionic liquid at above 99% purity [CLM-RE00076]; this is a published continuous-production example, not confirmed commercial capacity.
 
 **Pilot/demonstration:** Fischer–Tropsch microreactor studies comparing packed-bed and wash-coated designs are the most concretely documented pilot-scale application in the consulted sources [CLM-RE00041]. Nanomaterial synthesis in microreactors is reviewed at laboratory-to-pilot scale [CLM-RE00043].
 
@@ -81,7 +81,7 @@ Scale-up by repeating units rather than enlarging a single channel preserves the
 
 ## G. Current research and open problems
 
-Open questions `QST-RE-17` to `QST-RE-19` concern geometry selection, numbering-up uniformity and degradation mechanisms. Established limitations are the documented cost/stability/scale-up barriers [CLM-RE00042]. Safety is improved by small inventory [CLM-RE00039], but no quantified hazard or regulatory data were retrieved — `NO_CITABLE_DATA_FOUND`.
+Open questions `QST-RE-17` to `QST-RE-19` concern geometry selection, numbering-up uniformity and degradation mechanisms. Established limitations are the documented cost/stability/scale-up barriers [CLM-RE00042]. Safety is improved by small inventory [CLM-RE00039], but no quantified hazard or regulatory data were retrieved — `no citable data in the consulted sources`.
 
 ## H. Recent developments and future directions
 

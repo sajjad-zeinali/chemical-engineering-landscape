@@ -21,14 +21,14 @@ const rows = us.map(u => {
 ---
 <BaseLayout title="Institutional Research Coverage" crumbs={[{label:'Institutions'}]} description="Evidence-tiered research coverage at UT, SUT and AUT with explicit definitions and no rankings.">
   <h1>Institutional Research Coverage</h1>
-  <p class="lede">How the taxonomy is represented in the evidence collected for UT, SUT and AUT. These figures describe which fields are documented and how strongly they are supported; they are not rankings or measures of research quality.</p>
+  <p class="lede">How the taxonomy is represented in the evidence collected for the University of Tehran (UT), Sharif University of Technology (SUT) and Amirkabir University of Technology (AUT). These figures describe which fields are documented and how strongly they are supported; they are not rankings or measures of research quality.</p>
 
   <section class="panel info">
     <h2>Coverage definitions (reconciled)</h2>
     <table><thead><tr><th scope="col">Measure</th><th scope="col">Value</th><th scope="col">Definition</th></tr></thead><tbody>
-      <tr><td>Fields with ≥1 mapping (any tier)</td><td class="mono">{(summary as any).fields_with_any_valid_mapping} / 67</td><td>At least one PRIMARY, SECONDARY or OCCASIONAL faculty–field link</td></tr>
-      <tr><td>Fields with PRIMARY or SECONDARY</td><td class="mono">{psView.represented_fields} / 67</td><td>Stricter view excluding OCCASIONAL-only mappings</td></tr>
-      <tr><td>Fields with ≥1 PRIMARY mapping</td><td class="mono">{(summary as any).fields_with_primary_mapping} / 67</td><td>Publication-backed and coherent declared activity</td></tr>
+      <tr><td>Fields with ≥1 mapping (any tier)</td><td class="mono">{(summary as any).fields_with_any_valid_mapping} / 67</td><td>At least one primary, secondary or occasional faculty–field link</td></tr>
+      <tr><td>Fields with primary or secondary mapping</td><td class="mono">{psView.represented_fields} / 67</td><td>Stricter view excluding occasional-only mappings</td></tr>
+      <tr><td>Fields with ≥1 primary mapping</td><td class="mono">{(summary as any).fields_with_primary_mapping} / 67</td><td>Publication-backed and coherent declared activity</td></tr>
       <tr><td>Fields with no mapping</td><td class="mono">{(summary as any).fields_with_no_valid_mapping} / 67</td><td>No link of any tier — a coverage fact, not scientific unimportance</td></tr>
     </tbody></table>
   </section>
@@ -60,9 +60,9 @@ const rows = us.map(u => {
       <p class="small muted">Unrepresented: {anyView.unrepresented.map((f:any) => f.id).join(', ')}</p>
     </div>
     <div class="panel">
-      <h3>PRIMARY + SECONDARY ({psView.represented_fields} fields)</h3>
+      <h3>Primary + secondary ({psView.represented_fields} fields)</h3>
       <p>{psView.all_three.length} at all three · {psView.two_institutions.length} at two · {psView.one_institution.length} at one · {psView.unrepresented.length} unrepresented</p>
-      <p class="small muted">The three additional fields with only OCCASIONAL mappings: FLD-BI-02, FLD-BI-03, FLD-BI-07.</p>
+      <p class="small muted">The three additional fields with only occasional mappings: FLD-BI-02, FLD-BI-03, FLD-BI-07.</p>
     </div>
   </div>
 

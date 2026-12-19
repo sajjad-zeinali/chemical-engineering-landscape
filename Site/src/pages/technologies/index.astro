@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ShortlistToggle from '../../components/ShortlistToggle.astro';
+import vocab from '../../data/vocab.json';
+import relations from '../../data/relations.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const techs = [...(vocab.technologies as any[])].sort((a: any, b: any) => String(a.name).localeCompare(String(b.name)));
+const short = (t: any, n = 170) => { const s = String(t || '').replace(/\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]/g, '').trim().replace(/\s+/g, ' '); return s.length > n ? s.slice(0, n).replace(/\s+\S*$/, '') + '…' : s; };
+const fieldCount = (mid: string) => new Set((relations as any[]).filter(r => r.to_id === mid && r.from_id.startsWith('FLD-')).map(r => r.from_id)).size;
+---
+<BaseLayout title="Technologies" crumbs={[{label:'Fields',href:'taxonomy/'},{label:'Technologies'}]} description="Browse every registered engineering technology in the collection, with the fields that register it.">
+  <h1>Engineering technologies</h1>
+  <p class="lede">{techs.length} registered technologies in the collection’s vocabulary. Open a technology to see its recorded definition, educational explanation where one exists, and the fields that register it.</p>
+  <div class="grid cols-2">
+    {techs.map((m: any) => (
+      <article class="card">
+        <div><span class="mono small muted">{m.id}</span></div>
+        <h3><a href={base + 'technologies/' + m.id + '/'}>{m.name}</a></h3>
+        {m.definition && <p>{short(m.definition)}</p>}
+        <div class="small muted">{fieldCount(m.id)} field{fieldCount(m.id) === 1 ? '' : 's'} register this technology</div>
+        <ShortlistToggle id={m.id} type="technology" title={m.name} compact />
+      </article>
+    ))}
+  </div>
+  <p class="small muted">Technologies are searchable from <a href={base + 'search/?type=technology'}>Search (Technology filter)</a>; methods are listed on the <a href={base + 'methods/'}>methods index</a>.</p>
+</BaseLayout>

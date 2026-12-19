@@ -1,0 +1,544 @@
+{
+  "release_id": "CONTENT-RELEASE-1.11",
+  "note": "Derived by the website builder from canonical vocabulary definitions in CONTENT-RELEASE-1.11. Only records whose definition is a substantive statement (>=15 words) publish a gloss; scope-phrase and limitation-only records publish none. Gloss text is the record's own definition (head label and trailing citation removed), never authored prose.",
+  "entries": [
+    {
+      "id": "MTH-001",
+      "term": "CFD",
+      "kind": "method",
+      "gloss": "Numerical solution of the governing conservation equations for mass, momentum, energy and species on a discretised domain to predict velocity, pressure, temperature and concentration fields in equipment or processes.",
+      "href": "methods/MTH-001/",
+      "keys": [
+        "CFD",
+        "Computational fluid dynamics"
+      ]
+    },
+    {
+      "id": "MTH-002",
+      "term": "CFD-DEM",
+      "kind": "method",
+      "gloss": "A coupled simulation in which computational fluid dynamics resolves the gas/liquid flow field while the discrete element method tracks individual particles, with two-way exchange of momentum (and heat/mass) between the phases.",
+      "href": "methods/MTH-002/",
+      "keys": [
+        "CFD-DEM"
+      ]
+    },
+    {
+      "id": "MTH-003",
+      "term": "DEM",
+      "kind": "method",
+      "gloss": "Tracking of individual particles (each treated as a discrete element with position, velocity and contacts) to simulate granular and particulate systems from the particle scale up.",
+      "href": "methods/MTH-003/",
+      "keys": [
+        "DEM",
+        "Discrete element method"
+      ]
+    },
+    {
+      "id": "MTH-004",
+      "term": "LBM",
+      "kind": "method",
+      "gloss": "A mesoscopic simulation that evolves particle distribution functions on a lattice to recover macroscopic fluid behaviour, suited to complex geometries such as pore spaces.",
+      "href": "methods/MTH-004/",
+      "keys": [
+        "LBM",
+        "Lattice Boltzmann method"
+      ]
+    },
+    {
+      "id": "MTH-005",
+      "term": "DNS/LES",
+      "kind": "method",
+      "gloss": "High-fidelity CFD approaches in which DNS resolves all turbulent scales, while LES resolves the large energetic eddies and models only the smaller sub-grid scales.",
+      "href": "methods/MTH-005/",
+      "keys": [
+        "DNS/LES",
+        "Direct numerical simulation / large-eddy simulation"
+      ]
+    },
+    {
+      "id": "MTH-006",
+      "term": "RSM/DoE",
+      "kind": "method",
+      "gloss": "The planned variation of process factors according to a statistical design, and fitting of a response-surface (usually polynomial) model that maps factors to outcomes.",
+      "href": "methods/MTH-006/",
+      "keys": [
+        "RSM/DoE",
+        "Response surface methodology / design of experiments"
+      ]
+    },
+    {
+      "id": "MTH-007",
+      "term": "ANOVA",
+      "kind": "method",
+      "gloss": "A statistical method that partitions the total variation in a response among factors and error, testing whether factor effects are larger than expected from random variation alone.",
+      "href": "methods/MTH-007/",
+      "keys": [
+        "ANOVA",
+        "Analysis of variance"
+      ]
+    },
+    {
+      "id": "MTH-008",
+      "term": "PCA",
+      "kind": "method",
+      "gloss": "A linear latent-variable method that re-expresses correlated measured variables as a smaller set of uncorrelated principal components ordered by explained variance.",
+      "href": "methods/MTH-008/",
+      "keys": [
+        "PCA",
+        "Principal component analysis"
+      ]
+    },
+    {
+      "id": "MTH-009",
+      "term": "PLS",
+      "kind": "method",
+      "gloss": "A latent-variable regression that constructs components maximising covariance between predictor (X) and response (Y) blocks, enabling prediction when variables are collinear and samples are few.",
+      "href": "methods/MTH-009/",
+      "keys": [
+        "PLS",
+        "Partial least squares"
+      ]
+    },
+    {
+      "id": "MTH-010",
+      "term": "PINN",
+      "kind": "method",
+      "gloss": "A neural network trained to satisfy both observed data and the residual of a governing partial differential equation, so the network itself becomes a mesh-free solver/identifier of the physical field.",
+      "href": "methods/MTH-010/",
+      "keys": [
+        "PINN",
+        "Physics-informed neural network"
+      ]
+    },
+    {
+      "id": "MTH-011",
+      "term": "CNN/Transformer",
+      "kind": "method",
+      "gloss": "Deep-learning architectures for high-dimensional structured data — CNNs exploit local spatial/temporal patterns through shared convolutional filters; Transformers model sequences/images through self-attention over all positions.",
+      "href": "methods/MTH-011/",
+      "keys": [
+        "CNN/Transformer"
+      ]
+    },
+    {
+      "id": "MTH-012",
+      "term": "LSTM",
+      "kind": "method",
+      "gloss": "A recurrent neural network whose gated memory cells retain information over long time sequences, mitigating the vanishing-gradient failure of plain recurrent networks.",
+      "href": "methods/MTH-012/",
+      "keys": [
+        "LSTM",
+        "Long short-term memory"
+      ]
+    },
+    {
+      "id": "MTH-013",
+      "term": "GAN",
+      "kind": "method",
+      "gloss": "A generative model in which a generator proposes candidate objects (e.g. molecules/structures) and a discriminator learns to distinguish generated from real examples; training drives the generator toward realistic, novel candidates.",
+      "href": "methods/MTH-013/",
+      "keys": [
+        "GAN",
+        "Generative adversarial network"
+      ]
+    },
+    {
+      "id": "MTH-014",
+      "term": "KAN",
+      "kind": "method",
+      "gloss": "A neural-network architecture inspired by the Kolmogorov-Arnold representation theorem, in which learnable univariate functions on the connections (edges) between nodes replace the fixed node activations and linear weights of a multi-layer perceptron.",
+      "href": "methods/MTH-014/",
+      "keys": [
+        "KAN",
+        "Kolmogorov-Arnold Network"
+      ]
+    },
+    {
+      "id": "MTH-015",
+      "term": "XGBoost/RF",
+      "kind": "method",
+      "gloss": "Tree-ensemble learners — RF averages many independently grown decision trees (bagging), while XGBoost builds trees sequentially (boosting) to correct residual errors, typically with regularisation.",
+      "href": "methods/MTH-015/",
+      "keys": [
+        "XGBoost/RF",
+        "XGBoost/random forest"
+      ]
+    },
+    {
+      "id": "MTH-016",
+      "term": "SHAP",
+      "kind": "method",
+      "gloss": "A post-hoc attribution method that assigns each input feature a contribution to a model's prediction, computed from Shapley values of cooperative game theory averaged over all feature subsets.",
+      "href": "methods/MTH-016/",
+      "keys": [
+        "SHAP",
+        "SHapley Additive exPlanations"
+      ]
+    },
+    {
+      "id": "MTH-017",
+      "term": "surrogate models",
+      "kind": "method",
+      "gloss": "A fast, data-derived approximation of an expensive input-output map (simulation or experiment), used in place of the original whenever repeated evaluation is needed.",
+      "href": "methods/MTH-017/",
+      "keys": [
+        "surrogate models"
+      ]
+    },
+    {
+      "id": "MTH-018",
+      "term": "active learning",
+      "kind": "method",
+      "gloss": "A data-acquisition strategy in which the model itself selects the most informative next experiments/samples (typically by uncertainty or expected improvement), iteratively improving the model with few labels.",
+      "href": "methods/MTH-018/",
+      "keys": [
+        "active learning"
+      ]
+    },
+    {
+      "id": "MTH-019",
+      "term": "XPS",
+      "kind": "method",
+      "gloss": "A surface-analysis technique that irradiates a sample with X-rays and measures the kinetic energies of emitted photoelectrons, yielding elemental composition and chemical (oxidation) states of the outermost nanometres.",
+      "href": "methods/MTH-019/",
+      "keys": [
+        "XPS",
+        "X-ray photoelectron spectroscopy"
+      ]
+    },
+    {
+      "id": "MTH-020",
+      "term": "SEM/TEM",
+      "kind": "method",
+      "gloss": "Electron-beam imaging techniques — SEM scans a focused beam over a surface to image morphology and composition; TEM transmits electrons through an ultrathin specimen to image internal structure at atomic resolution.",
+      "href": "methods/MTH-020/",
+      "keys": [
+        "SEM/TEM",
+        "Scanning/transmission electron microscopy"
+      ]
+    },
+    {
+      "id": "MTH-021",
+      "term": "XRD",
+      "kind": "method",
+      "gloss": "Measurement of X-rays scattered by a crystalline sample; peak positions give lattice spacings/phases via Bragg's law and peak intensities carry structural information.",
+      "href": "methods/MTH-021/",
+      "keys": [
+        "XRD",
+        "X-ray diffraction"
+      ]
+    },
+    {
+      "id": "MTH-022",
+      "term": "NMR",
+      "kind": "method",
+      "gloss": "Spectroscopy of atomic nuclei in a magnetic field; resonant radiofrequency absorption reveals nuclei (e.g. 1H, 13C) in distinct chemical environments, giving molecular structure and quantification.",
+      "href": "methods/MTH-022/",
+      "keys": [
+        "NMR",
+        "Nuclear magnetic resonance"
+      ]
+    },
+    {
+      "id": "MTH-023",
+      "term": "FTIR",
+      "kind": "method",
+      "gloss": "Measurement of infrared absorption bands of molecular vibrations, fingerprinted by an interferogram that is Fourier-transformed into a spectrum of functional groups present.",
+      "href": "methods/MTH-023/",
+      "keys": [
+        "FTIR"
+      ]
+    },
+    {
+      "id": "MTH-024",
+      "term": "TGA-FTIR",
+      "kind": "method",
+      "gloss": "Simultaneous measurement of mass loss on programmed heating and identification of the evolved gases by FTIR, linking thermal events to gas-evolution chemistry.",
+      "href": "methods/MTH-024/",
+      "keys": [
+        "TGA-FTIR",
+        "Thermogravimetric analysis coupled to FTIR"
+      ]
+    },
+    {
+      "id": "MTH-025",
+      "term": "BET",
+      "kind": "method",
+      "gloss": "Determination of specific surface area (and, with pore models, pore-size information) from a gas adsorption isotherm using the Brunauer-Emmett-Teller multilayer adsorption model.",
+      "href": "methods/MTH-025/",
+      "keys": [
+        "BET"
+      ]
+    },
+    {
+      "id": "MTH-026",
+      "term": "rheometry",
+      "kind": "method",
+      "gloss": "Controlled measurement of flow and deformation — viscosity, viscoelastic moduli, yield stress and relaxation spectra — as a function of shear rate/stress, frequency, temperature and time.",
+      "href": "methods/MTH-026/",
+      "keys": [
+        "rheometry"
+      ]
+    },
+    {
+      "id": "MTH-027",
+      "term": "chromatography",
+      "kind": "method",
+      "gloss": "Separation of mixture components by differential partitioning between a moving mobile phase and a stationary phase, producing retention-separated peaks that identify and quantify analytes (GC, LC, SEC variants).",
+      "href": "methods/MTH-027/",
+      "keys": [
+        "chromatography"
+      ]
+    },
+    {
+      "id": "MTH-028",
+      "term": "adsorption isotherms",
+      "kind": "method",
+      "gloss": "Equilibrium relations q(p) or q(c) between the amount adsorbed per unit adsorbent (q) and the fluid-phase pressure/concentration at fixed temperature, e.g. the Langmuir q = qsat*K*p/(1+K*p).",
+      "href": "methods/MTH-028/",
+      "keys": [
+        "adsorption isotherms"
+      ]
+    },
+    {
+      "id": "MTH-029",
+      "term": "breakthrough tests",
+      "kind": "method",
+      "gloss": "Dynamic column experiments in which feed is passed through a packed adsorbent bed and the outlet concentration history (breakthrough curve) is recorded to obtain usable capacity, mass-transfer-zone length and cyclic behaviour.",
+      "href": "methods/MTH-029/",
+      "keys": [
+        "breakthrough tests"
+      ]
+    },
+    {
+      "id": "MTH-030",
+      "term": "reactor experimentation",
+      "kind": "method",
+      "gloss": "Controlled experiments in laboratory reactors, electrochemical cells or pilot test rigs in which conversion, reaction rates, selectivity and transport are measured while operating variables are deliberately varied, designed so that intrinsic kinetics can be separated from heat- and mass-transfer limitations.",
+      "href": "methods/MTH-030/",
+      "keys": [
+        "reactor experimentation"
+      ]
+    },
+    {
+      "id": "MTH-031",
+      "term": "LCA",
+      "kind": "method",
+      "gloss": "A standardised accounting (ISO 14040/14044 family) of the environmental burdens of a product/process over its whole life — raw materials, manufacture, use and end-of-life — per declared functional unit.",
+      "href": "methods/MTH-031/",
+      "keys": [
+        "LCA",
+        "Life cycle assessment"
+      ]
+    },
+    {
+      "id": "MTH-032",
+      "term": "TEA",
+      "kind": "method",
+      "gloss": "Structured estimation of capital and operating costs and economic metrics (e.g. levelised cost, NPV) for a technology/process, used to compare alternatives on cost under stated assumptions.",
+      "href": "methods/MTH-032/",
+      "keys": [
+        "TEA",
+        "Techno-economic analysis"
+      ]
+    },
+    {
+      "id": "MTH-033",
+      "term": "HAZOP",
+      "kind": "method",
+      "gloss": "A structured, team-based qualitative hazard-identification method that applies guidewords to design intent at each node of a process, generating deviation-cause-consequence-safeguard tables.",
+      "href": "methods/MTH-033/",
+      "keys": [
+        "HAZOP",
+        "Hazard and operability study"
+      ]
+    },
+    {
+      "id": "MTH-034",
+      "term": "pinch analysis",
+      "kind": "method",
+      "gloss": "A targeting method for heat-recovery networks that finds the minimum utility demand and the pinch point (where hot and cold composite curves touch at the chosen minimum temperature approach) before designing exchangers.",
+      "href": "methods/MTH-034/",
+      "keys": [
+        "pinch analysis"
+      ]
+    },
+    {
+      "id": "MTH-052",
+      "term": "flowsheet decomposition and tearing",
+      "kind": "method",
+      "gloss": "A sequential-modular simulation technique that breaks flowsheet recycle loops by selecting tear streams, guessing their values, solving the resulting blocks in sequence, and iterating the guesses until the tear values reproduce themselves through the flowsheet calculation.",
+      "href": "methods/MTH-052/",
+      "keys": [
+        "flowsheet decomposition and tearing"
+      ]
+    },
+    {
+      "id": "MTH-054",
+      "term": "MINLP / outer approximation / generalised Benders decomposition",
+      "kind": "method",
+      "gloss": "Decomposition algorithms for MINLP problems that alternate between a master problem handling discrete structural decisions and continuous subproblems, using linearisations of the nonlinear functions; their validity rests on convexity assumptions that process models frequently violate.",
+      "href": "methods/MTH-054/",
+      "keys": [
+        "MINLP / outer approximation / generalised Benders decomposition",
+        "MINLP",
+        "outer approximation",
+        "GBD"
+      ]
+    },
+    {
+      "id": "MTH-056",
+      "term": "composite and total site profiles",
+      "kind": "method",
+      "gloss": "Pinch-analysis constructs that aggregate the heat sources and sinks of several processes or plants on a site into composite curves and total-site profiles over multiple utility levels, targeting minimum external utility use and maximum site-wide heat recovery.",
+      "href": "methods/MTH-056/",
+      "keys": [
+        "composite and total site profiles",
+        "total site profiles",
+        "site-wide composite curves"
+      ]
+    },
+    {
+      "id": "TEC-001",
+      "term": "fluidized/spouted bed",
+      "kind": "technology",
+      "gloss": "A vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and uniform temperature; a spouted bed uses a high-velocity central jet for coarse particles.",
+      "href": "technologies/TEC-001/",
+      "keys": [
+        "fluidized/spouted bed"
+      ]
+    },
+    {
+      "id": "TEC-002",
+      "term": "microreactor",
+      "kind": "technology",
+      "gloss": "A reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass transfer, precise residence-time control and safe handling of hazardous chemistry at small throughput.",
+      "href": "technologies/TEC-002/",
+      "keys": [
+        "microreactor"
+      ]
+    },
+    {
+      "id": "TEC-003",
+      "term": "membrane module",
+      "kind": "technology",
+      "gloss": "The engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled feed/permeate flow path for pressure- or concentration-driven separation.",
+      "href": "technologies/TEC-003/",
+      "keys": [
+        "membrane module"
+      ]
+    },
+    {
+      "id": "TEC-004",
+      "term": "packed column",
+      "kind": "technology",
+      "gloss": "A vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large interfacial area for counter-current mass transfer (distillation, absorption, stripping, chromatography).",
+      "href": "technologies/TEC-004/",
+      "keys": [
+        "packed column"
+      ]
+    },
+    {
+      "id": "TEC-005",
+      "term": "agitated extractor",
+      "kind": "technology",
+      "gloss": "A liquid-liquid extraction contactor with mechanical agitation (mixer-settler units, stirred/pulsed columns, rotating-disc contactors) that disperses one liquid phase in another to accelerate interphase mass transfer.",
+      "href": "technologies/TEC-005/",
+      "keys": [
+        "agitated extractor"
+      ]
+    },
+    {
+      "id": "TEC-006",
+      "term": "heat exchanger",
+      "kind": "technology",
+      "gloss": "Equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-Tlm (overall coefficient U, area A, log-mean temperature difference).",
+      "href": "technologies/TEC-006/",
+      "keys": [
+        "heat exchanger"
+      ]
+    },
+    {
+      "id": "TEC-007",
+      "term": "electrolyser",
+      "kind": "technology",
+      "gloss": "An electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxygen — across electrodes separated by an electrolyte/membrane (alkaline, PEM, solid-oxide, AEM types).",
+      "href": "technologies/TEC-007/",
+      "keys": [
+        "electrolyser"
+      ]
+    },
+    {
+      "id": "TEC-008",
+      "term": "fuel cell",
+      "kind": "technology",
+      "gloss": "An electrochemical device that converts the chemical energy of a fuel (typically hydrogen) and an oxidant directly into electrical work and heat, running continuously as long as reactants are fed.",
+      "href": "technologies/TEC-008/",
+      "keys": [
+        "fuel cell"
+      ]
+    },
+    {
+      "id": "TEC-009",
+      "term": "redox-flow battery",
+      "kind": "technology",
+      "gloss": "A rechargeable electrochemical storage system in which energy is stored in liquid electrolytes (catholyte/anolyte) held in external tanks and converted to electricity as the liquids are pumped through a cell stack.",
+      "href": "technologies/TEC-009/",
+      "keys": [
+        "redox-flow battery",
+        "RFB"
+      ]
+    },
+    {
+      "id": "TEC-010",
+      "term": "photocatalytic reactor",
+      "kind": "technology",
+      "gloss": "A reactor in which a semiconductor photocatalyst absorbs photons to drive redox chemistry (e.g. water splitting, pollutant oxidation), engineered so light reaches the catalyst with useful intensity throughout the reaction volume.",
+      "href": "technologies/TEC-010/",
+      "keys": [
+        "photocatalytic reactor"
+      ]
+    },
+    {
+      "id": "TEC-011",
+      "term": "microfluidic chip",
+      "kind": "technology",
+      "gloss": "A planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar flow, used as an experimental/analytical platform.",
+      "href": "technologies/TEC-011/",
+      "keys": [
+        "microfluidic chip"
+      ]
+    },
+    {
+      "id": "TEC-012",
+      "term": "3D printer",
+      "kind": "technology",
+      "gloss": "Additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jetting), depositing or solidifying material only where the cross-section requires it.",
+      "href": "technologies/TEC-012/",
+      "keys": [
+        "3D printer"
+      ]
+    },
+    {
+      "id": "TEC-013",
+      "term": "adsorbent contactor",
+      "kind": "technology",
+      "gloss": "Equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or temperature-swing cycles (PSA/VSA/TSA), or slurry contactors followed by solid-liquid separation.",
+      "href": "technologies/TEC-013/",
+      "keys": [
+        "adsorbent contactor"
+      ]
+    },
+    {
+      "id": "TEC-014",
+      "term": "digital-twin platform",
+      "kind": "technology",
+      "gloss": "A coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by calibrated models (including surrogates) — used for monitoring, prediction and optimisation.",
+      "href": "technologies/TEC-014/",
+      "keys": [
+        "digital-twin platform"
+      ]
+    }
+  ]
+}

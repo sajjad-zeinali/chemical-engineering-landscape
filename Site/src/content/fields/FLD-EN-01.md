@@ -64,7 +64,7 @@ where `V_t` is electrolyte tank volume, `c` the redox-active concentration and `
 | Electrolysers (`SUB-EN-01-04`) | Water electrolysis cells and stacks | Commercial across alkaline/PEM; see FLD-EN-02 |
 | Membrane-electrode assemblies (`SUB-EN-01-05`) | Catalyst layer, ionomer and membrane integration | Established engineering practice; active degradation research |
 
-**Topics and questions.** `TOP-EN-01` (ORR/OER electrocatalysis) asks how overpotential can be cut without iridium/platinum (`QST-EN-01`, OPEN) and how alkaline media change active-site structure (`QST-EN-02`, PARTLY_ADDRESSED). `TOP-EN-02` (redox-flow batteries) asks which electrolytes raise energy density without crossover (`QST-EN-03`, OPEN) and which degradation mechanisms dominate lifetime (`QST-EN-04`, PARTLY_ADDRESSED). These are genuine open/unresolved questions, distinct from the *known engineering limitation* of low energy density [CLM-EN00007].
+**Topics and questions.** `TOP-EN-01` (ORR/OER electrocatalysis) asks how overpotential can be cut without iridium/platinum (`QST-EN-01`, open) and how alkaline media change active-site structure (`QST-EN-02`, partly addressed). `TOP-EN-02` (redox-flow batteries) asks which electrolytes raise energy density without crossover (`QST-EN-03`, open) and which degradation mechanisms dominate lifetime (`QST-EN-04`, partly addressed). These are genuine open/unresolved questions, distinct from the *known engineering limitation* of low energy density [CLM-EN00007].
 
 Established directions: platinum-group catalysts, carbon supports, alkaline and PEM cell architectures, all-vanadium chemistry developed from the 1980s onward [CLM-EN00004]. Emerging directions: non-precious alkaline catalysts [CLM-EN00003], alternative redox couples beyond vanadium [CLM-EN00005].
 
@@ -103,7 +103,7 @@ The diagram is a schematic synthesis of the cited DOE handbook and flow-battery 
 
 ## G. Current research and open problems
 
-Open questions are listed in `QST-EN-01`–`QST-EN-04`. Established limitations are different in kind: low flow-battery energy density [CLM-EN00007] and the ORR kinetic penalty [CLM-EN00002] are *known* constraints, not unresolved questions. Scale-up challenges include keeping MEA interfacial area high at lower precious-metal loading [CLM-EN00009], and preventing crossover/degradation while increasing redox-active concentration [CLM-EN00005]. Economic constraints are documented qualitatively (electrolyte affects overall battery cost [CLM-EN00010]); specific cost figures were **NO_CITABLE_DATA_FOUND** in the consulted sources and are not stated. Safety is treated mainly in FLD-EN-02.
+Open questions are listed in `QST-EN-01`–`QST-EN-04`. Established limitations are different in kind: low flow-battery energy density [CLM-EN00007] and the ORR kinetic penalty [CLM-EN00002] are *known* constraints, not unresolved questions. Scale-up challenges include keeping MEA interfacial area high at lower precious-metal loading [CLM-EN00009], and preventing crossover/degradation while increasing redox-active concentration [CLM-EN00005]. Economic constraints are documented qualitatively (electrolyte affects overall battery cost [CLM-EN00010]); specific cost figures were **no citable data in the consulted sources** in the consulted sources and are not stated. Safety is treated mainly in FLD-EN-02.
 
 ## H. Recent developments and future directions
 

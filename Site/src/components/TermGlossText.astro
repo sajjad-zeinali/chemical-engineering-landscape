@@ -1,0 +1,36 @@
+---
+/**
+ * Iteration 54: template-surface counterpart of the markdown gloss
+ * plugin. Renders a prose string with approved terms (the existing
+ * 51-entry term_glosses.json set only) wrapped in the identical
+ * button + hidden-note markup the plugin emits, matched by the
+ * shared lib/glossMatch.mjs rules (acronym case-sensitivity, word
+ * boundaries, longest-at-position, first occurrence per entry).
+ *
+ * Per-block cap (default 2) keeps interaction density low on
+ * template pages; the markdown plugin's per-page cap of 8 is
+ * unchanged. `uid` keeps popover ids unique across blocks on a page.
+ * Toggle behaviour is the existing term-gloss.ts script — no second
+ * interaction system.
+ */
+import termGlossPkg from '../data/term_glosses.json';
+import { buildKeys, findMatches } from '../lib/glossMatch.mjs';
+
+interface Props { text: string; max?: number; uid?: string; }
+const { text, max = 2, uid = 't' } = Astro.props as Props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const keys = buildKeys((termGlossPkg as any).entries || []);
+const state = { seen: new Set<string>(), count: 0, max };
+const matches = findMatches(String(text || ''), keys, state);
+const segments: Array<{ text: string } | { entry: any; matched: string; gid: string }> = [];
+let last = 0;
+for (const m of matches) {
+  if (m.start > last) segments.push({ text: String(text).slice(last, m.start) });
+  segments.push({ entry: m.entry, matched: m.matched, gid: `tg-${m.entry.id.toLowerCase()}-${uid}` });
+  last = m.end;
+}
+if (last < String(text || '').length) segments.push({ text: String(text).slice(last) });
+---
+{segments.map((s: any) => s.entry ? (
+  <span class="term-gloss"><button type="button" class="term-gloss-btn" aria-expanded="false" aria-describedby={s.gid} data-gloss={s.entry.id}>{s.matched}</button><span class="term-gloss-pop" id={s.gid} role="note" hidden>{s.entry.gloss + ' '}<a href={base + s.entry.href}>Full record →</a></span></span>
+) : <span>{s.text}</span>)}

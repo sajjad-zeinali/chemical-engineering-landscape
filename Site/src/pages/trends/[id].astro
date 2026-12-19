@@ -4,6 +4,7 @@ import Badge from '../../components/Badge.astro';
 import StatusBadge from '../../components/StatusBadge.astro';
 import Limitations from '../../components/Limitations.astro';
 import Related from '../../components/Related.astro';
+import TermGlossText from '../../components/TermGlossText.astro';
 import trends from '../../data/trends.json';
 import domains from '../../data/domains.json';
 import fields from '../../data/fields.json';
@@ -27,12 +28,12 @@ const topicRows = (item.field_ids || []).slice(0, 4).flatMap((id: string) =>
   (topics as any[]).filter(t => t.field_id === id).slice(0, 2).map(t => ({ topic: t, fieldId: id })));
 ---
 <BaseLayout title={item.title} crumbs={[{label:'Trends',href:'trends/'},{label:item.id}]} description={item.assessment}>
-  <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span><Badge kind={item.dimension} text={item.dimension} /><Badge kind="partial" text={item.maturity_label} /><Badge text="QUALITATIVE" />{classification && <StatusBadge group="trend" code={classification} />}</div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><Badge kind={item.dimension} text={item.dimension} /><Badge kind="partial" text={item.maturity_label} /><Badge text="Qualitative signal" />{classification && <StatusBadge group="trend" code={classification} />}<span class="mono muted small">{item.id}</span></div>
   <h1>{item.title}</h1>
-  <p class="lede">{item.assessment}</p>
+  <p class="lede"><TermGlossText text={item.assessment} uid="trend-lede" /></p>
   <p class="small muted">What this signal represents: a qualitative observation of type “{item.dimension}” with the maturity label “{item.maturity_label}”. These are descriptive labels from the collection, not growth rates, popularity rankings or forecasts.</p>
 
-  {classification === 'UNSUPPORTED' && <section class="panel warn" aria-labelledby="unsupported-heading"><h2 id="unsupported-heading">Unsupported signal — not an established trend</h2><p>The release audit overlay classifies this signal as <span class="mono">UNSUPPORTED</span>: no supporting qualitative evidence was found in the collected sources. The record is preserved with its provenance so the gap stays visible; do not cite it as an established research trend.</p></section>}
+  {classification === 'UNSUPPORTED' && <section class="panel warn" aria-labelledby="unsupported-heading"><h2 id="unsupported-heading">Unsupported signal — not an established trend</h2><p>The evidence assessment for this release classifies this signal as unsupported: no supporting qualitative evidence was found in the collected sources. The record is preserved with its provenance so the gap stays visible; do not cite it as an established research trend.</p></section>}
   {classification === 'WEAKLY_SUPPORTED' && <p class="status-note small">Support level: <strong>weakly supported</strong> — limited qualitative support in the collected sources; no statistical strength is implied. Treat accordingly.</p>}
 
   <Limitations title="Evidence limitation" items={[item.evidence_note, 'No global publication-growth rate, popularity ranking, market size or forecast is inferred from these sources.']} />
@@ -44,7 +45,7 @@ const topicRows = (item.field_ids || []).slice(0, 4).flatMap((id: string) =>
   {topicRows.length > 0 && <>
     <h2>Research topics in the affected fields</h2>
     <p class="small muted">Topics are registered at field level; the trend record does not link to them individually.</p>
-    <ul class="clean">{topicRows.map((r: any) => <li><a href={base + 'topics/' + r.topic.id + '/'}>{r.topic.name}</a> <span class="small muted">— {r.topic.description || 'no description recorded'}</span> <span class="mono small muted">{r.fieldId}</span></li>)}</ul>
+    <ul class="clean">{topicRows.map((r: any, rti: number) => <li><a href={base + 'topics/' + r.topic.id + '/'}>{r.topic.name}</a> <span class="small muted">— {r.topic.description ? <TermGlossText text={r.topic.description} uid={'trend-topic-' + rti} max={1} /> : 'no description recorded'}</span> <span class="mono small muted">{r.fieldId}</span></li>)}</ul>
   </>}
 
   <h2>Supporting sources</h2>

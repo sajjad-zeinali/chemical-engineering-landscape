@@ -7,6 +7,7 @@ import trends from '../../data/trends.json';
 import domains from '../../data/domains.json';
 import audit from '../../data/audit_semantics.json';
 import meta from '../../data/meta.json';
+import { statusLabel } from '../../lib/publicLabels';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const dims = Array.from(new Set((trends as any[]).map(t => t.dimension))).sort();
 const mats = Array.from(new Set((trends as any[]).map(t => t.maturity_label))).sort();
@@ -24,10 +25,10 @@ const unsupportedTrends = (trends as any[]).filter(t => classOf(t.id) === 'UNSUP
 
   <Limitations items={[
     'These signals are qualitative syntheses from a curated source registry, not a representative bibliometric sample and not publication-growth measurements.',
-    'The taxonomy takes an international disciplinary perspective, but the mapped faculty and publication records cover three Iranian universities (UT, SUT, AUT) only. A "global" research direction must not be read as a globally representative faculty census.',
+    'The taxonomy takes an international disciplinary perspective, but the mapped faculty and publication records cover three Iranian universities — University of Tehran (UT), Sharif University of Technology (SUT) and Amirkabir University of Technology (AUT) — only. A "global" research direction must not be read as a globally representative faculty census.',
     'Publication counts, funding announcements or industrial interest are not treated as proof of scientific maturity.',
-    'Every signal has quantitative_claim = false in the underlying data.',
-    unsupportedTrends.length ? `${unsupportedTrends.length} signal(s) are classified UNSUPPORTED in the release audit overlay (no supporting qualitative evidence was found in the collected sources). They are preserved below, hidden by default, and must not be cited as established trends.` : 'All signals are qualitative; none is a quantitative growth measurement.',
+    'Every signal is qualitative: no growth rate or other quantitative measure is estimated from these sources.',
+    unsupportedTrends.length ? `${unsupportedTrends.length} signal(s) are classified as unsupported in the evidence assessment for this release (no supporting qualitative evidence was found in the collected sources). They are preserved below, hidden by default, and must not be cited as established trends.` : 'All signals are qualitative; none is a quantitative growth measurement.',
   ]} />
 
   <div data-filterbar>
@@ -36,7 +37,7 @@ const unsupportedTrends = (trends as any[]).filter(t => classOf(t.id) === 'UNSUP
       <select id="dom" aria-label="Filter by domain"><option value="">All domains</option>{domains.map((d:any) => <option value={d.id}>{d.id} — {d.name}</option>)}</select>
       <select id="dim" aria-label="Filter by dimension"><option value="">All dimensions</option>{dims.map(d => <option value={d}>{d}</option>)}</select>
       <select id="mat" aria-label="Filter by maturity"><option value="">All maturity labels</option>{mats.map(m => <option value={m}>{m}</option>)}</select>
-      <select id="cls" aria-label="Filter by evidence support classification"><option value="">All support levels</option>{classes.map(c => <option value={c}>{c}</option>)}</select>
+      <select id="cls" aria-label="Filter by evidence support classification"><option value="">All support levels</option>{classes.map(c => <option value={c}>{statusLabel(c)}</option>)}</select>
       <button type="button" data-filter-reset>Reset filters</button>
       <span class="small muted" id="count"></span>
     </div>
@@ -53,7 +54,7 @@ const unsupportedTrends = (trends as any[]).filter(t => classOf(t.id) === 'UNSUP
   {unsupportedTrends.length > 0 && (
     <section class="panel warn" aria-labelledby="unsupported-trends-heading">
       <h2 id="unsupported-trends-heading">Unsupported signals ({unsupportedTrends.length}) — preserved, not established</h2>
-      <p class="small">The release audit overlay classifies the signal(s) below as <span class="mono">UNSUPPORTED</span>: no supporting qualitative evidence was found in the collected sources. They are retained for provenance, hidden by default, and must not be cited as research trends.</p>
+      <p class="small">The evidence assessment for this release classifies the signal(s) below as unsupported: no supporting qualitative evidence was found in the collected sources. They are retained for provenance, hidden by default, and must not be cited as research trends.</p>
       <label class="small"><input type="checkbox" id="show-unsupported" /> Show unsupported signals</label>
       <div class="grid cols-2" id="unsupported-trends" hidden style="margin-top:12px">
         {unsupportedTrends.map(t => <div class="trend-item" data-text={(t.title + ' ' + t.assessment + ' ' + t.domain_id).toLowerCase()} data-domain={t.domain_id} data-dim={t.dimension} data-mat={t.maturity_label} data-cls={classOf(t.id)}>

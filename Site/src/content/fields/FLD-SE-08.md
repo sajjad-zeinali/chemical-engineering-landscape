@@ -79,9 +79,9 @@ For powders the objective is content uniformity at the blender outlet, which is 
 - `TOP-SE-24` Mixing-sensitive operations and equipment diversity: local micromixing, static/jet mixing, powder mixing, low-shear alternatives [CLM-SE00074][CLM-SE00073].
 - `TOP-SE-29` Static-mixer and powder-blend performance: distributive/dispersive mixing, pressure-drop trade-offs and mixing-index selection [CLM-SE00096][CLM-SE00098][CLM-SE00097].
 
-**Representative research questions.** `QST-SE-36` (which impeller balances power, pumping and shear — PARTLY_ADDRESSED); `QST-SE-37` (reliability of $k$–$\varepsilon$ closures near impellers — OPEN); `QST-SE-38` (valid scale-up criterion for solid suspension — PARTLY_ADDRESSED); `QST-SE-39` (gas–liquid patterns scaling from Rushton to axial impellers — OPEN); `QST-SE-40` (predicting/controlling local micromixing — OPEN); `QST-SE-48` (can mixing quality be inferred from static-mixer pressure drop — PARTLY_ADDRESSED); `QST-SE-49` (which mixing index predicts powder blend uniformity across systems — PARTLY_ADDRESSED).
+**Representative research questions.** `QST-SE-36` (which impeller balances power, pumping and shear — partly addressed); `QST-SE-37` (reliability of $k$–$\varepsilon$ closures near impellers — open); `QST-SE-38` (valid scale-up criterion for solid suspension — partly addressed); `QST-SE-39` (gas–liquid patterns scaling from Rushton to axial impellers — open); `QST-SE-40` (predicting/controlling local micromixing — open); `QST-SE-48` (can mixing quality be inferred from static-mixer pressure drop — partly addressed); `QST-SE-49` (which mixing index predicts powder blend uniformity across systems — partly addressed).
 
-**Established vs emerging.** Power correlations and impeller classification are established; Froude-based suspension rules and low-shear impellers are active refinements [CLM-SE00070][CLM-SE00072]. The exponent disagreement is a *documented contradiction*, while turbulence-closure reliability is an *open question*. Static mixers and powder blending now have dedicated reviews and static-mixer performance data, but no generalisable predictive correlation or universally valid mixing index (NO_CITABLE_DATA_FOUND for those specific generalisations).
+**Established vs emerging.** Power correlations and impeller classification are established; Froude-based suspension rules and low-shear impellers are active refinements [CLM-SE00070][CLM-SE00072]. The exponent disagreement is a *documented contradiction*, while turbulence-closure reliability is an *open question*. Static mixers and powder blending now have dedicated reviews and static-mixer performance data, but no generalisable predictive correlation or universally valid mixing index (no citable data in the consulted sources for those specific generalisations).
 
 ## D. Research methods
 
@@ -113,7 +113,7 @@ The causal link is that flow pattern, not just power input, sets local shear and
 
 **Established commercial.** Mechanically agitated vessels are standard across the process industries for blending, suspension and gas dispersion [CLM-SE00074]; Rushton turbines remain a widely used gas-dispersion impeller [CLM-SE00068]. Static in-line mixers are established devices for mixing, heat transfer and emulsification in chemical, pharmaceutical and wastewater service, with commercial element families documented in the reviews [CLM-SE00096][CLM-SE00074]; continuous powder blending is an established pharmaceutical operation whose uniformity control is an active engineering problem [CLM-SE00097].
 
-**Pilot/demonstration.** The suspension scale-up experiments in 290/600/800 mm vessels constitute a pilot-scale dataset for the tested geometries [CLM-SE00071]; Kenics aspect-ratio experiments provide element-scale performance data [CLM-SE00098]. NO_CITABLE_DATA_FOUND for a named full-scale plant validation of the proposed Froude rule or of an optimised static-mixer geometry.
+**Pilot/demonstration.** The suspension scale-up experiments in 290/600/800 mm vessels constitute a pilot-scale dataset for the tested geometries [CLM-SE00071]; Kenics aspect-ratio experiments provide element-scale performance data [CLM-SE00098]. no citable data in the consulted sources for a named full-scale plant validation of the proposed Froude rule or of an optimised static-mixer geometry.
 
 **Laboratory.** Low-Reynolds impeller characterization [CLM-SE00072]; multiphase stirred-tank geometry studies [CLM-SE00068]; powder-blend index comparisons in DEM [CLM-SE00097].
 
@@ -131,7 +131,7 @@ The causal link is that flow pattern, not just power input, sets local shear and
 
 **Recent-research stratum (≈2016–2026).** Jaszczur et al. (2020) [SRC-SE0029] provide power-number equations and low-shear impeller data [CLM-SE00066][CLM-SE00072]; Jirout et al. (2020) [SRC-SE0027] supply multi-vessel suspension data and a Froude rule [CLM-SE00071]; Böhm et al. (2019) [SRC-SE0028] discuss multiphase stirred-tank geometry and scale-up rules of thumb [CLM-SE00068]. A 2020 review classifies powder-mixing indices and DEM evaluation [SRC-SE0048][CLM-SE00097], a 2021 Kenics study quantifies the aspect-ratio/mixing-time/pressure-drop trade-off [SRC-SE0049][CLM-SE00098], and a 2022 review compiles static-mixer droplet-size and pressure-drop models [SRC-SE0047][CLM-SE00096].
 
-**Latest stratum.** NO_CITABLE_DATA_FOUND for 2024–2026 original research specific to `FLD-SE-08` in the consulted SE register; the most recent retrieved sources are 2020–2022. Proposed directions — validated scale-up criteria, reliable turbulence closures, generalisable static-mixer models and micromixing control — are research directions (`QST-SE-37`, `QST-SE-38`, `QST-SE-40`, `QST-SE-48`), not demonstrated industrial outcomes.
+**Latest stratum.** no citable data in the consulted sources for 2024–2026 original research specific to `FLD-SE-08` in the consulted SE register; the most recent retrieved sources are 2020–2022. Proposed directions — validated scale-up criteria, reliable turbulence closures, generalisable static-mixer models and micromixing control — are research directions (`QST-SE-37`, `QST-SE-38`, `QST-SE-40`, `QST-SE-48`), not demonstrated industrial outcomes.
 
 ## I. Learning and literature pathway
 
@@ -141,7 +141,7 @@ The causal link is that flow pattern, not just power input, sets local shear and
 
 **Recent reviews and original research.** Valdés, Kahouadji & Matar, "Current advances in liquid–liquid mixing in static mixers: A review", *Chemical Engineering Research and Design* 177, 694–731 (2022), doi:10.1016/j.cherd.2021.11.016 [SRC-SE0047]. Bhalode & Ierapetritou, "A review of existing mixing indices in solid-based continuous blending operations", *Powder Technology* 373, 195–209 (2020), doi:10.1016/j.powtec.2020.06.043 [SRC-SE0048]. Jiang, Yang & Wang, "Effect of Aspect Ratio on the Mixing Performance in the Kenics Static Mixer", *Processes* 9(3), 464 (2021), doi:10.3390/pr9030464 [SRC-SE0049].
 
-**Gap.** NO_CITABLE_DATA_FOUND for a generalisable predictive static-mixer correlation, a single mixing index valid across powder systems, or a full-scale plant validation of any of the above scale-up rules in the consulted SE register.
+**Gap.** no citable data in the consulted sources for a generalisable predictive static-mixer correlation, a single mixing index valid across powder systems, or a full-scale plant validation of any of the above scale-up rules in the consulted SE register.
 
 ## Cross-references and evidence
 
@@ -156,4 +156,4 @@ The causal link is that flow pattern, not just power input, sets local shear and
 
 **Claim IDs used:** CLM-SE00066, CLM-SE00067, CLM-SE00068, CLM-SE00069, CLM-SE00070, CLM-SE00071, CLM-SE00072, CLM-SE00073, CLM-SE00074, CLM-SE00096, CLM-SE00097, CLM-SE00098.
 
-**Uncertainty statement.** The published scale-up exponent disagreement is preserved rather than resolved [CLM-SE00070], and low-shear impeller gains come from a single geometry [CLM-SE00072]. Static-mixer performance data are element- and Reynolds-specific [CLM-SE00098] and most predictive models are explicitly non-generalisable [CLM-SE00096]; powder-mixing indices are system-dependent [CLM-SE00097]. No full-scale plant validation and no 2024–2026 field-specific source were found; those gaps are recorded as `NO_CITABLE_DATA_FOUND`.
+**Uncertainty statement.** The published scale-up exponent disagreement is preserved rather than resolved [CLM-SE00070], and low-shear impeller gains come from a single geometry [CLM-SE00072]. Static-mixer performance data are element- and Reynolds-specific [CLM-SE00098] and most predictive models are explicitly non-generalisable [CLM-SE00096]; powder-mixing indices are system-dependent [CLM-SE00097]. No full-scale plant validation and no 2024–2026 field-specific source were found; those gaps are recorded as `no citable data in the consulted sources`.

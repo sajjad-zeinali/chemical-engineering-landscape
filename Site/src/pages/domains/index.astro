@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import domains from '../../data/domains.json';
+import fields from '../../data/fields.json';
+import topics from '../../data/topics.json';
+import trends from '../../data/trends.json';
+import links from '../../data/links.json';
+import relations from '../../data/relations.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+function domainSummary(id: string) {
+  const fids = (fields as any[]).filter(f => f.domain_id === id).map(f => f.id);
+  const set = new Set(fids);
+  const subs = (fields as any[]).filter(f => f.domain_id === id).reduce((n, f) => n + (f.indicative_subfields || []).length, 0);
+  const tops = (topics as any[]).filter(t => set.has(t.field_id)).length;
+  const meths = new Set((relations as any[]).filter(r => set.has(r.from_id) && r.to_id.startsWith('MTH-')).map(r => r.to_id)).size;
+  const techs = new Set((relations as any[]).filter(r => set.has(r.from_id) && r.to_id.startsWith('TEC-')).map(r => r.to_id)).size;
+  const people = new Set((links as any[]).filter(l => set.has(l.field_id)).map(l => l.faculty_id)).size;
+  const trs = (trends as any[]).filter(t => t.domain_id === id).length;
+  return { fids, subs, tops, meths, techs, people, trs };
+}
+---
+<BaseLayout title="Research domains" crumbs={[{label:'Fields',href:'taxonomy/'},{label:'Domains'}]} description="Browse the nine research domains of chemical engineering in this collection and open each domain's fields.">
+  <h1>Research domains</h1>
+  <p class="lede">Start from a broad research area. Each domain page lists its fields with their recorded scopes, and links onward to subfields, topics, methods, researchers and trends. Counts describe this collection only — they do not measure the size or importance of a domain.</p>
+  <div class="grid cols-2">
+    {domains.map((d: any) => {
+      const s = domainSummary(d.id);
+      return (
+        <a class="card" href={base + 'domains/' + d.id + '/'} style="text-decoration:none;color:inherit">
+          <div><span class="mono small muted">{d.id}</span></div>
+          <h2>{d.name}</h2>
+          <p>{s.fids.length} fields · {s.subs} indicative subfields · {s.tops} topics · {s.meths + s.techs} registered methods &amp; technologies · {s.people} mapped researchers · {s.trs} trend signals</p>
+          <p class="small muted">Open domain page →</p>
+        </a>
+      );
+    })}
+  </div>
+  <p class="small muted">The same nine domains with their field cards also appear as sections on the <a href={base + 'taxonomy/'}>Fields page</a>, which adds documentation-status filters.</p>
+</BaseLayout>

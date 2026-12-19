@@ -62,7 +62,7 @@ Reactive oxygen species (ROS) generation is the predominant toxicity mechanism: 
 
 ## D. Research methods
 
-- **Colloidal/chemical synthesis (candidate MTH addition):** control nucleation and growth; limitation — dedicated retrieved source missing; NO_CITABLE_DATA_FOUND for specific recipes and size-control laws.
+- **Colloidal/chemical synthesis (candidate MTH addition):** control nucleation and growth; limitation — dedicated retrieved source missing; no citable data in the consulted sources for specific recipes and size-control laws.
 - **Electrospinning (candidate MTH addition):** jet-based fiber formation [CLM-MA00029]; limitation — bead formation and scale-up [CLM-MA00038].
 - **Electron microscopy (SEM/TEM, MTH-020):** size/shape/facet imaging; limitation — drying artifacts and sampling bias.
 - **X-ray diffraction (MTH-021) and XPS (MTH-019):** phase and surface chemistry; limitation — surface sensitivity vs bulk representativeness.
@@ -89,7 +89,7 @@ precursor + stabilizer --> [nucleation/growth or electrospinning]
 
 **Laboratory:** facet-engineered nanozymes [CLM-MA00028], multi-responsive nanocarriers [CLM-MA00031], environmental risk studies [CLM-MA00034].
 
-NO_CITABLE_DATA_FOUND for production volumes, product names or market values; none asserted. Barriers **documented**: uncertain environmental concentrations and ecotoxicity [CLM-MA00034], lack of standardized regulation [CLM-MA00036].
+no citable data in the consulted sources for production volumes, product names or market values; none asserted. Barriers **documented**: uncertain environmental concentrations and ecotoxicity [CLM-MA00034], lack of standardized regulation [CLM-MA00036].
 
 ## G. Current research and open problems
 

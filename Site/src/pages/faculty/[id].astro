@@ -10,6 +10,7 @@ import fields from '../../data/fields.json';
 import pubs from '../../data/pubs.json';
 import publinks from '../../data/publinks.json';
 import meta from '../../data/meta.json';
+import { evidenceStrengthLabel, institutionLabel } from '../../lib/publicLabels';
 
 export function getStaticPaths() {
   return (faculty as any[]).map((person) => ({ params: { id: person.id }, props: { person } }));
@@ -44,23 +45,21 @@ const mappingHeadings: Record<string,string> = {
   occasional_fields: 'Occasional fields',
   unverified_claims: 'Unverified claims',
 };
-// Collection-wide PRIMARY signal profile (Iteration 15), recomputed from the
-// recorded mapping signals so this page can state plainly how thin some
-// PRIMARY bases are: most rest on a single publication-title match,
-// corroborated (in most cases) by a declared or core research area.
-let primarySingleHit = 0;
-let primaryTotal = 0;
-for (const f of faculty as any[]) {
-  for (const a of f.primary_fields || []) {
-    primaryTotal++;
-    if ((a.signals?.publication_title_hits ?? 0) === 1) primarySingleHit++;
-  }
-}
+// Iteration 58 (AUD57-02): profile-specific signal note. The previous
+// collection-wide "107 of 149" statistic appeared verbatim on all 101
+// profiles; it now lives only on the Researchers index (aggregate
+// context). Here, counts are recomputed from THIS researcher's recorded
+// primary-field signals — truthful at profile level, no borrowed numbers.
+const primaryLinkCount = (person.primary_fields || []).length;
+const primarySingleHitHere = (person.primary_fields || []).filter((a: any) => (a.signals?.publication_title_hits ?? 0) === 1).length;
+const primaryNote = primaryLinkCount > 0
+  ? ` For this researcher, ${primarySingleHitHere} of ${primaryLinkCount} primary link${primaryLinkCount === 1 ? '' : 's'} ${primarySingleHitHere === 1 ? 'rests' : 'rest'} on exactly one publication-title hit in the recorded signals — see Signals in each field row below.`
+  : ' This researcher has no primary-field mapping in this collection; the secondary and occasional tiers below rest on weaker recorded evidence.';
 const limitations = [
   person.coverage_status === 'NO_PUBLICATION_RECORD'
     ? 'No publication is linked to this researcher in the available evidence. The fields below come from declared research areas and claim-level sources. This is a coverage fact, not evidence of inactivity.'
     : `This collection records ${activeCount} publication link${activeCount === 1 ? '' : 's'} for this researcher. It is not a complete publication record.`,
-  `PRIMARY is the strongest mapping tier in this collection and rests on a recorded publication-title match, usually with declared-area or core-area corroboration — but the base can be thin: across the collection, ${primarySingleHit} of ${primaryTotal} PRIMARY links rest on exactly one publication-title hit in their recorded signals. The per-field signals below show the basis for each mapping here. Tiers describe recorded evidence strength only; they do not imply supervision availability, endorsement or institutional approval.`,
+  `A primary research connection is the strongest mapping tier in this collection and rests on a recorded publication-title match, usually with declared-area or core-area corroboration — but the base can be thin, so check the per-field signals below.${primaryNote} Tiers describe recorded evidence strength only; they do not imply supervision availability, endorsement or institutional approval.`,
   'High confidence denotes the strongest evidence used here. Medium confidence and Low confidence denote weaker evidence; they are not equivalent to High confidence. Qualified and unverified attributions are never presented as confirmed.',
   'Co-authored papers show collaboration, not sole ownership of the research.',
 ];
@@ -68,9 +67,9 @@ const limitations = [
 <BaseLayout title={person.name} crumbs={[{label:'Researchers',href:'faculty/'},{label:person.name}]} description={`Research fields and evidence for ${person.name}, ${person.university}.`}>
   <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
     <span class="mono muted">{person.id}</span>
-    <Badge kind={person.university} text={person.university} />
+    <Badge kind={person.university} text={institutionLabel(person.university)} />
     {person.status && <Badge text={person.status} />}
-    {person.coverage_status === 'NO_PUBLICATION_RECORD' && <Badge kind="partial" text="NO_PUBLICATION_RECORD" />}
+    {person.coverage_status === 'NO_PUBLICATION_RECORD' && <Badge kind="partial" text="No linked publications recorded" />}
   </div>
   <h1>{person.name}</h1>
   <p class="lede">{person.rank} · {person.department}</p>
@@ -111,7 +110,7 @@ const limitations = [
             <td>{fieldName[a.field_id] || a.field_id} <span class="mono small muted">{a.field_id}</span><br /><a class="small" href={base + 'fields/' + a.field_id + '/'}>Open field →</a></td>
             <td><StatusBadge group="confidence" code={a.confidence} /></td>
             <td>{a.attribution_status ? <StatusBadge group="attribution" code={a.attribution_status} /> : <span class="small muted">No separate qualification</span>}</td>
-            <td class="small">{a.evidence_strength}</td>
+            <td class="small">{a.evidence_strength ? evidenceStrengthLabel(a.evidence_strength) : '—'}</td>
             <td class="small">{(a.evidence || []).length ? (a.evidence || []).slice(0,4).map((e: string) => { const m = String(e).match(/^(?:PUB:)?(PUB-\d+)$/); return m ? <span><a href={base + 'publications/' + m[1] + '/'}>{pubsById.get(m[1])?.title || m[1]}</a>{' '}</span> : <span>{String(e)}{' '}</span>; }) : '—'}</td>
             <td class="small muted">{a.signals ? <>Signals: {[
               a.signals.publication_title_hits != null ? `${a.signals.publication_title_hits} publication-title match${a.signals.publication_title_hits === 1 ? '' : 'es'} in the recorded publication list` : null,

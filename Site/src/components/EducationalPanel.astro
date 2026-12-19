@@ -1,5 +1,6 @@
 ---
 import Badge from './Badge.astro';
+import TermGlossText from './TermGlossText.astro';
 import eduPkg from '../data/educational-layer-1.2.json';
 import meta from '../data/meta.json';
 interface Props { entry: any; }
@@ -46,32 +47,32 @@ const listOrDash = (xs: any[]) => (xs && xs.length ? xs : null);
 
   {isFragment ? <>
     <h3>Explanation</h3>
-    <p>{entry.educational_explanation}</p>
+    <p><TermGlossText text={entry.educational_explanation} uid="edu-exp" /></p>
     {entry.endpoint_selection_only && <p class="status-note" role="note"><strong>Endpoint-selection logic only.</strong> No test protocols, acceptance limits or standard editions are asserted here.</p>}
-    {entry.intuitive_summary && <p><strong>In plain terms:</strong> {entry.intuitive_summary}</p>}
-    {entry.engineering_purpose && <p><strong>Purpose in research use:</strong> {entry.engineering_purpose}</p>}
+    {entry.intuitive_summary && <p><strong>In plain terms:</strong>{' '}<TermGlossText text={entry.intuitive_summary} uid="edu-intuitive" /></p>}
+    {entry.engineering_purpose && <p><strong>Purpose in research use:</strong>{' '}<TermGlossText text={entry.engineering_purpose} uid="edu-purpose" /></p>}
   </> : <>
     <h3>What it is</h3>
     <p>{linkify(entry.core_definition).map((s: Seg) => s.href ? <a href={s.href}>{s.text}</a> : <span>{s.text}</span>)}</p>
     {entry.id === 'TEC-002' && entry.validation_caveat && (
       <div class="caveat-box" id={`edu-caveat-${entry.id}`} role="note">
-        <strong>With caveats:</strong> {entry.validation_caveat}
+        <strong>With caveats:</strong>{' '}{entry.validation_caveat}
       </div>)}
-    {entry.intuitive_summary && <p><strong>In plain terms:</strong> {entry.intuitive_summary}</p>}
+    {entry.intuitive_summary && <p><strong>In plain terms:</strong>{' '}<TermGlossText text={entry.intuitive_summary} uid="edu-intuitive" /></p>}
     {entry.operating_principle && <>
       <h3>How it works in research use</h3>
       <p>{linkify(entry.operating_principle).map((s: Seg) => s.href ? <a href={s.href}>{s.text}</a> : <span>{s.text}</span>)}</p>
     </>}
     {entry.basis_label && (
       <div class="caveat-box" role="note">
-        <strong>Basis for the numeric range above:</strong> {entry.basis_label} The range is a textbook-typical
+        <strong>Basis for the numeric range above:</strong>{' '}{entry.basis_label} The range is a textbook-typical
         educational value, not an independently established experimental fact in this collection.
       </div>)}
     {entry.id !== 'TEC-002' && entry.validation_caveat && (
       <div class="caveat-box" id={`edu-caveat-${entry.id}`} role="note">
-        <strong>With caveats:</strong> {entry.validation_caveat}
+        <strong>With caveats:</strong>{' '}{entry.validation_caveat}
       </div>)}
-    {entry.engineering_purpose && <p><strong>Purpose in research use:</strong> {entry.engineering_purpose}</p>}
+    {entry.engineering_purpose && <p><strong>Purpose in research use:</strong>{' '}<TermGlossText text={entry.engineering_purpose} uid="edu-purpose" /></p>}
   </>}
 
   {(listOrDash(entry.typical_inputs) || listOrDash(entry.typical_outputs) || listOrDash(entry.key_assumptions)) && (
@@ -88,11 +89,11 @@ const listOrDash = (xs: any[]) => (xs && xs.length ? xs : null);
     <p>{linkify(entry.applications_display).map((s: Seg) => s.href ? <a href={s.href}>{s.text}</a> : <span>{s.text}</span>)}</p></>
   )}
 
-  {entry.disentangle_note && <p class="status-note" role="note"><strong>Not to be confused with:</strong> {entry.disentangle_note}</p>}
+  {entry.disentangle_note && <p class="status-note" role="note"><strong>Not to be confused with:</strong>{' '}{entry.disentangle_note}</p>}
 
   {entry.limitations && <>
     <h3>Limitations</h3>
-    <p>{entry.limitations}</p>
+    <p><TermGlossText text={entry.limitations} uid="edu-limit" /></p>
   </>}
 
   {entry.prerequisites && (entry.prerequisites.STRICT?.length > 0 || entry.prerequisites.HELPFUL?.length > 0 || entry.prerequisites.FOLLOW_UP?.length > 0) && (

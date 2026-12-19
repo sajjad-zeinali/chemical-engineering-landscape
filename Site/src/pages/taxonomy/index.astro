@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
+import ShortlistToggle from '../../components/ShortlistToggle.astro';
 import domains from '../../data/domains.json';
 import fields from '../../data/fields.json';
 import statuses from '../../data/field_status.json';
@@ -28,7 +29,7 @@ function domainSummary(id: string) {
     <h2 id="taxonomy-principle-heading">How this hierarchy works — and what it does not claim</h2>
     <p>The nine domains deliberately mix kinds of thing, because chemical engineering does: scientific foundations (for example thermodynamics), unit operations (for example distillation), application sectors (for example petroleum and minerals), and emerging frontiers (for example AI-driven methods). Each field has exactly one parent domain so identifiers stay stable; its other facets are carried by cross-references on the field page rather than by duplicate placements.</p>
     <p class="small">The 301 <strong>indicative subfields</strong> are taxonomy names under the 67 documented fields — they indicate areas within a field and do not each have a fully developed field document. Only the 67 fields have full documents; subfield pages state plainly where a name has no narrative of its own. Domain method counts above are <strong>registered</strong> relation counts; several domains (notably the foundation, biotechnology, process-systems and emerging domains) register few or no method relations although their field documents name methods in prose — field pages separate the two.</p>
-    <p class="small">Scope: the disciplinary taxonomy draws on international literature, but the mapped researcher/publication dataset covers <strong>three Iranian universities (UT, SUT, AUT)</strong> only. This is a curated research taxonomy with a geographically limited faculty dataset, not a global faculty census.</p>
+    <p class="small">Scope: the disciplinary taxonomy draws on international literature, but the mapped researcher/publication dataset covers <strong>three Iranian universities — University of Tehran (UT), Sharif University of Technology (SUT) and Amirkabir University of Technology (AUT)</strong> only. This is a curated research taxonomy with a geographically limited faculty dataset, not a global faculty census.</p>
   </section>
 
   <nav class="panel domain-index" aria-label="Research domains">
@@ -56,18 +57,18 @@ function domainSummary(id: string) {
 
   {domains.map((d: any) => (
     <section id={d.id} class="domain-section">
-      <h2>{d.id} — {d.name}</h2>
+      <h2><a href={base + 'domains/' + d.id + '/'}>{d.id} — {d.name}</a></h2>
       <p class="small muted">Coverage in this collection: {domainSummary(d.id)}. These counts describe the documented collection, not the size or importance of the domain.</p>
       <div class="grid cols-2">
         {fields.filter((f: any) => f.domain_id === d.id).map((f: any) => (
-          <a class="card field-item" data-domain={d.id} data-status={statuses[f.id]}
-             data-text={(f.name + ' ' + f.scope_design + ' ' + (f.indicative_subfields || []).map((s: any) => s.name).join(' ')).toLowerCase()}
-             href={base + 'fields/' + f.id + '/'} style="text-decoration:none;color:inherit">
+          <article class="card field-item" data-domain={d.id} data-status={statuses[f.id]}
+             data-text={(f.name + ' ' + f.scope_design + ' ' + (f.indicative_subfields || []).map((s: any) => s.name).join(' ')).toLowerCase()}>
             <div><span class="mono small muted">{f.id}</span> <Badge kind={statuses[f.id]} text={statuses[f.id]} /></div>
-            <h3>{f.name}</h3>
+            <h3><a href={base + 'fields/' + f.id + '/'}>{f.name}</a></h3>
             <p>{f.scope_design}</p>
             <div class="small muted">{(f.indicative_subfields || []).length} subfields</div>
-          </a>
+            <ShortlistToggle id={f.id} type="field" title={f.name} compact />
+          </article>
         ))}
       </div>
     </section>

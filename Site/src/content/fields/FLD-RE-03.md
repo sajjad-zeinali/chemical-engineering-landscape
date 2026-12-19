@@ -85,13 +85,13 @@ Photocatalyst panels of 1 × 1 m containing SrTiO3:Al sheets have been demonstra
 
 **Laboratory:** TiO2 photoelectrochemical water splitting [CLM-RE00016]; Cu CO2 reduction in flow cells reaching 1.6 A/cm2 and ~80% C2+ Faradaic efficiency [CLM-RE00024]; plasma N2/CO2/CH4 activation studies [CLM-RE00026].
 
-**Barriers:** low quantum efficiency in photocatalysis [CLM-RE00017]; reproducibility and false positives [CLM-RE00018]; disputed plasma synergy and surface kinetic barriers [CLM-RE00029]; cost and durability of flow-cell electrolysers — `NO_CITABLE_DATA_FOUND` for quantified durability data here.
+**Barriers:** low quantum efficiency in photocatalysis [CLM-RE00017]; reproducibility and false positives [CLM-RE00018]; disputed plasma synergy and surface kinetic barriers [CLM-RE00029]; cost and durability of flow-cell electrolysers — `no citable data in the consulted sources` for quantified durability data here.
 
 ## G. Current research and open problems
 
 Open questions: `QST-RE-07` through `QST-RE-13`. The most consequential scientific disagreement is the origin of plasma synergy [CLM-RE00029] versus [CLM-RE00027]; both are retained with their scopes. The Cu active-site question is also unresolved in the sense that different preparations give different site distributions [CLM-RE00022] [CLM-RE00023].
 
-Established limitations: thermodynamic band-gap and band-edge constraints [CLM-RE00017]; the need for rigorous measurement protocols [CLM-RE00018]; economic cost ceiling for solar-H2 systems [CLM-RE00019]. Safety, scale-up and regulatory constraints were not documented in the consulted sources for this field — `NO_CITABLE_DATA_FOUND`.
+Established limitations: thermodynamic band-gap and band-edge constraints [CLM-RE00017]; the need for rigorous measurement protocols [CLM-RE00018]; economic cost ceiling for solar-H2 systems [CLM-RE00019]. Safety, scale-up and regulatory constraints were not documented in the consulted sources for this field — `no citable data in the consulted sources`.
 
 ## H. Recent developments and future directions
 

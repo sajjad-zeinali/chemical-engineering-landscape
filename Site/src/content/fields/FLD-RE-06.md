@@ -32,7 +32,7 @@ The field matters because polymer quality is set in the reactor and is expensive
 
 **Reactor-model structure.** An industrial polymer reactor model couples four components: kinetics, thermodynamics, transport effects and particle dynamics [CLM-RE00048]. **Mechanism → consequence:** transport and mixing change local monomer and radical concentrations, which change chain growth and termination probabilities, which in turn change MWD — this is the causal chain the field seeks to predict.
 
-**Gel effect / diffusion-controlled termination** is acknowledged in the reviewed methods [CLM-RE00049]; explicit quantitative correlations are `NO_CITABLE_DATA_FOUND` in the consulted sources.
+**Gel effect / diffusion-controlled termination** is acknowledged in the reviewed methods [CLM-RE00049]; explicit quantitative correlations are `no citable data in the consulted sources` in the consulted sources.
 
 ## C. Subfields and research topics
 
@@ -58,7 +58,7 @@ Topics/questions: `TOP-RE-12` (`QST-RE-20`, `QST-RE-21`), `TOP-RE-13` (`QST-RE-2
 
 ## E. Technologies and engineering systems
 
-Reactor configurations evidenced: solution copolymerization reactors (benchmark control case), emulsion polymerization trains of CSTRs producing SBR and NBR elastomers, and low-density-polyethylene autoclave reactors [CLM-RE00054] [CLM-RE00050] [CLM-RE00053]. The `TEC-001` fluidized bed is widely used in polyolefin production industrially, but operating details were not verified here — `NO_CITABLE_DATA_FOUND`.
+Reactor configurations evidenced: solution copolymerization reactors (benchmark control case), emulsion polymerization trains of CSTRs producing SBR and NBR elastomers, and low-density-polyethylene autoclave reactors [CLM-RE00054] [CLM-RE00050] [CLM-RE00053]. The `TEC-001` fluidized bed is widely used in polyolefin production industrially, but operating details were not verified here — `no citable data in the consulted sources`.
 
 Schematic of a model hierarchy (synthesised from cited sources):
 
@@ -76,11 +76,11 @@ microscale kinetics -> mesoscale transport/thermodynamics/particle dynamics
 
 **Laboratory:** moment-method and PBE development [CLM-RE00049] [CLM-RE00051].
 
-**Barriers documented:** computational expense of coupled CFD–MWD [CLM-RE00053]; scarcity of reliable kinetic parameters under diffusion-controlled conditions [CLM-RE00050]; simplifying assumptions in PSD models [CLM-RE00051]. Cost and environmental figures were not retrieved — `NO_CITABLE_DATA_FOUND`.
+**Barriers documented:** computational expense of coupled CFD–MWD [CLM-RE00053]; scarcity of reliable kinetic parameters under diffusion-controlled conditions [CLM-RE00050]; simplifying assumptions in PSD models [CLM-RE00051]. Cost and environmental figures were not retrieved — `no citable data in the consulted sources`.
 
 ## G. Current research and open problems
 
-Open questions `QST-RE-20` to `QST-RE-23`. Established limitations: moment closure [CLM-RE00049], coagulation approximations [CLM-RE00051] and CFD–MWD computational cost [CLM-RE00053]. Safety, economic and regulatory constraints are not documented in the consulted sources for this field — `NO_CITABLE_DATA_FOUND`.
+Open questions `QST-RE-20` to `QST-RE-23`. Established limitations: moment closure [CLM-RE00049], coagulation approximations [CLM-RE00051] and CFD–MWD computational cost [CLM-RE00053]. Safety, economic and regulatory constraints are not documented in the consulted sources for this field — `no citable data in the consulted sources`.
 
 ## H. Recent developments and future directions
 

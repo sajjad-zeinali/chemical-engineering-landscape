@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Badge from '../../components/Badge.astro';
+import domains from '../../data/domains.json';
+import fields from '../../data/fields.json';
+import statuses from '../../data/field_status.json';
+import topics from '../../data/topics.json';
+import trends from '../../data/trends.json';
+import links from '../../data/links.json';
+import relations from '../../data/relations.json';
+import vocab from '../../data/vocab.json';
+export function getStaticPaths() {
+  return (domains as any[]).map((d) => ({ params: { id: d.id }, props: { item: d } }));
+}
+const { item } = Astro.props as any;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const domFields = (fields as any[]).filter(f => f.domain_id === item.id);
+const fidSet = new Set(domFields.map(f => f.id));
+const subs = domFields.reduce((n, f) => n + (f.indicative_subfields || []).length, 0);
+const tops = (topics as any[]).filter(t => fidSet.has(t.field_id)).length;
+const people = new Set((links as any[]).filter(l => fidSet.has(l.field_id)).map(l => l.faculty_id)).size;
+const trs = (trends as any[]).filter(t => t.domain_id === item.id);
+const relTargets = (prefix: string) => Array.from(new Set((relations as any[])
+  .filter(r => fidSet.has(r.from_id) && r.to_id.startsWith(prefix)).map(r => r.to_id)))
+  .map(id => (vocab as any).methods.concat((vocab as any).technologies).find((m: any) => m.id === id))
+  .filter(Boolean).sort((a: any, b: any) => String(a.name).localeCompare(String(b.name)));
+const meths = relTargets('MTH-');
+const techs = relTargets('TEC-');
+const peopleLinks = (links as any[]).filter(l => fidSet.has(l.field_id)).length;
+---
+<BaseLayout title={`${item.name} — Domain`} crumbs={[{label:'Fields',href:'taxonomy/'},{label:'Domains',href:'domains/'},{label:item.id}]} description={`Research domain ${item.name}: its ${domFields.length} fields, subfields, topics, registered methods and technologies, mapped researchers and trend signals in this collection.`}>
+  <div><span class="mono muted">{item.id}</span> <span class="badge primary">Research domain</span></div>
+  <h1>{item.name}</h1>
+  <p class="lede">This domain contains {domFields.length} fields, {subs} indicative subfields and {tops} research topics in this collection. {people} researchers are mapped to its fields ({peopleLinks} researcher–field links), and {meths.length} methods and {techs.length} technologies are registered by its field documents. These counts describe the documented collection, not the size or importance of the domain.</p>
+
+  <section aria-labelledby="domain-fields-heading">
+    <h2 id="domain-fields-heading">Fields in this domain</h2>
+    <div class="grid cols-2">
+      {domFields.map((f: any) => (
+        <a class="card" href={base + 'fields/' + f.id + '/'} style="text-decoration:none;color:inherit">
+          <div><span class="mono small muted">{f.id}</span> <Badge kind={statuses[f.id]} text={statuses[f.id]} /></div>
+          <h3>{f.name}</h3>
+          <p>{f.scope_design}</p>
+          <div class="small muted">{(f.indicative_subfields || []).length} subfields · {(topics as any[]).filter(t => t.field_id === f.id).length} topics</div>
+        </a>
+      ))}
+    </div>
+    <p class="small muted">The same field cards appear in the <a href={base + 'taxonomy/#' + item.id}>Fields page section for this domain</a>, where documentation-status filters are available.</p>
+  </section>
+
+  <section class="panel info" aria-labelledby="domain-continue-heading">
+    <h2 id="domain-continue-heading">Continue exploring this domain</h2>
+    <ul class="clean">
+      <li><a href={base + 'subfields/#' + item.id}>Subfields in this domain</a> ({subs})</li>
+      <li><a href={base + 'topics/#' + item.id}>Research topics in this domain</a> ({tops})</li>
+      <li>{people} researchers are mapped to this domain’s fields — open a field above to see its researchers, or use the <a href={base + 'faculty/'}>researchers index</a> filtered by field</li>
+      <li><a href={base + 'explore/?path=' + item.id}>Guided exploration starting at this domain</a></li>
+      <li><a href={base + 'search/?domain=' + item.id}>Search everything filed under this domain</a></li>
+    </ul>
+    {meths.length > 0 && <>
+      <h3>Methods registered by this domain’s fields</h3>
+      <ul class="clean">{meths.map((m: any) => <li><a href={base + 'methods/' + m.id + '/'}>{m.name}</a> <span class="mono small muted">{m.id}</span></li>)}</ul>
+    </>}
+    {techs.length > 0 && <>
+      <h3>Technologies registered by this domain’s fields</h3>
+      <ul class="clean">{techs.map((m: any) => <li><a href={base + 'technologies/' + m.id + '/'}>{m.name}</a> <span class="mono small muted">{m.id}</span></li>)}</ul>
+    </>}
+    {(meths.length === 0 && techs.length === 0) &&
+      <p class="small muted">No method or technology relation is registered for this domain’s fields in the relation table; methods named in field-document prose are listed on the individual field pages. See the <a href={base + 'methods/'}>methods index</a> and <a href={base + 'technologies/'}>technologies index</a>.</p>}
+    {trs.length > 0 && <>
+      <h3>Trend signals for this domain</h3>
+      <ul class="clean">{trs.map((t: any) => <li><a href={base + 'trends/' + t.id + '/'}>{t.title}</a></li>)}</ul>
+    </>}
+  </section>
+  <p class="small muted">Each field has exactly one parent domain so identifiers stay stable; other connections are carried by cross-references on the field pages. See <a href={base + 'taxonomy/'}>how this hierarchy works</a>.</p>
+</BaseLayout>

@@ -49,7 +49,7 @@ Hydrogels are water-swollen, crosslinked networks of hydrophilic polymers; the f
 $$ \Pi_{\text{total}} = \Pi_{\text{mix}} + \Pi_{\text{el}} = 0 \quad\text{at equilibrium}, $$
 $$ \Pi_{\text{mix}} \approx -\frac{RT}{V_1}\left[\ln(1-\phi_2)+\phi_2+\chi\phi_2^2\right],\qquad \Pi_{\text{el}} \approx \frac{\nu_e RT}{V_0}\left(\phi_2^{1/3}-\frac{\phi_2}{2}\right) $$
 
-**Variables:** $\Pi$ osmotic pressure (Pa), $V_1$ solvent molar volume (m³ mol⁻¹), $\phi_2$ polymer volume fraction, $\chi$ interaction parameter, $\nu_e$ effective number of elastic network chains, $V_0$ reference (dry) network volume, $R$ gas constant, $T$ temperature. **Assumptions:** isotropic affine network, Gaussian chain statistics, crosslinking in the dry state; real heterogeneous networks deviate. **Significance:** swelling and mechanical properties depend on the hydrophilic/hydrophobic balance and crosslink density [CLM-MA00069]; the historical pHEMA formulation absorbed roughly 40% water at equilibrium (system-specific, MEDIUM confidence). Design tension: raising crosslink density raises modulus but lowers water uptake — formalised as open question QST-MA-54 [CLM-MA00027] (context). A dedicated retrieved source for the full Flory–Rehner derivation was **not** obtained; the qualitative crosslink/swelling dependence is supported by CLM-MA00068 and CLM-MA00069, while the exact equations are presented as standard network theory and `NO_CITABLE_DATA_FOUND` is recorded for a citable primary derivation.
+**Variables:** $\Pi$ osmotic pressure (Pa), $V_1$ solvent molar volume (m³ mol⁻¹), $\phi_2$ polymer volume fraction, $\chi$ interaction parameter, $\nu_e$ effective number of elastic network chains, $V_0$ reference (dry) network volume, $R$ gas constant, $T$ temperature. **Assumptions:** isotropic affine network, Gaussian chain statistics, crosslinking in the dry state; real heterogeneous networks deviate. **Significance:** swelling and mechanical properties depend on the hydrophilic/hydrophobic balance and crosslink density [CLM-MA00069]; the historical pHEMA formulation absorbed roughly 40% water at equilibrium (system-specific, MEDIUM confidence). Design tension: raising crosslink density raises modulus but lowers water uptake — formalised as open question QST-MA-54 [CLM-MA00027] (context). A dedicated retrieved source for the full Flory–Rehner derivation was **not** obtained; the qualitative crosslink/swelling dependence is supported by CLM-MA00068 and CLM-MA00069, while the exact equations are presented as standard network theory and `no citable data in the consulted sources` is recorded for a citable primary derivation.
 
 ### B.4 Self-healing through reversible bonds
 
@@ -91,7 +91,7 @@ $$ V = -\frac{Q}{\varepsilon_0 S}(d_0+x) + \frac{\sigma x}{\varepsilon_0} $$
 - **Microscopy (SEM/TEM MTH-020):** images gel pore structure and self-healed interfaces; limitation — drying artifacts.
 - **Electrical output measurement for TENGs (candidate MTH addition):** voltage/current/charge under defined load [CLM-MA00073]; limitation — no universally agreed protocol until standardisation work [CLM-MA00074].
 - **Design of experiments / ANOVA (MTH-006/007):** screens multi-stimulus formulations; limitation — cross-interference between stimuli (QST-MA-52).
-- **Biocompatibility and translation assessment (candidate MTH addition):** NO_CITABLE_DATA_FOUND for a dedicated retrieved protocol; challenges are documented qualitatively [CLM-MA00077].
+- **Biocompatibility and translation assessment (candidate MTH addition):** no citable data in the consulted sources for a dedicated retrieved protocol; challenges are documented qualitatively [CLM-MA00077].
 
 ## E. Technologies and engineering systems
 
@@ -114,7 +114,7 @@ trigger (T / pH / light / field / strain)
 
 **Laboratory:** TENG prototypes and figure-of-merit studies [CLM-MA00073][CLM-MA00074]; self-healing dynamic-bond networks [CLM-MA00070]; multi-responsive delivery systems [CLM-MA00076].
 
-**Documented barriers:** translation is limited by biocompatibility, reproducible scale-up, long-term stability and regulatory approval [CLM-MA00077]. NO_CITABLE_DATA_FOUND for approved product names, production volumes or specific regulatory dossiers; none asserted. No formal TRL assignment was made — maturity is interpreted from source language only.
+**Documented barriers:** translation is limited by biocompatibility, reproducible scale-up, long-term stability and regulatory approval [CLM-MA00077]. no citable data in the consulted sources for approved product names, production volumes or specific regulatory dossiers; none asserted. No formal TRL assignment was made — maturity is interpreted from source language only.
 
 ## G. Current research and open problems
 
@@ -126,7 +126,7 @@ trigger (T / pH / light / field / strain)
 - Integrating responsiveness, conductivity and healing without mutual degradation (QST-MA-59).
 - Evidence needed for regulated use of multifunctional soft materials (QST-MA-60) [CLM-MA00077].
 - **Known limitations, not open debates:** healing-rate/modulus trade-off [CLM-MA00071]; TENG metric heterogeneity [CLM-MA00074]; physiological pH ranges are fixed boundaries used in design [CLM-MA00067].
-- LCST/UCST dependence on chain architecture is PARTLY_ADDRESSED (QST-MA-51) [CLM-MA00066].
+- LCST/UCST dependence on chain architecture is partly addressed (QST-MA-51) [CLM-MA00066].
 
 ## H. Recent developments and future directions
 
@@ -158,4 +158,4 @@ trigger (T / pH / light / field / strain)
 
 **Claim IDs used:** CLM-MA00031, CLM-MA00065, CLM-MA00066, CLM-MA00067, CLM-MA00068, CLM-MA00069, CLM-MA00070, CLM-MA00071, CLM-MA00072, CLM-MA00073, CLM-MA00074, CLM-MA00075, CLM-MA00076, CLM-MA00077.
 
-*Note: claim_count in front matter counts the 13 claims whose `target_id` is FLD-MA-06 or one of its subfields. CLM-MA00031 is a cross-field marker from FLD-MA-03. Numeric LCST and swelling values are reported as system-specific with the confidence recorded in the claim registry; the full Flory–Rehner derivation and translation-specific regulatory data are recorded as `NO_CITABLE_DATA_FOUND` rather than asserted.*
+*Note: claim_count in front matter counts the 13 claims whose `target_id` is FLD-MA-06 or one of its subfields. CLM-MA00031 is a cross-field marker from FLD-MA-03. Numeric LCST and swelling values are reported as system-specific with the confidence recorded in the claim registry; the full Flory–Rehner derivation and translation-specific regulatory data are recorded as `no citable data in the consulted sources` rather than asserted.*

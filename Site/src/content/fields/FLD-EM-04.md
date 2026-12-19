@@ -116,10 +116,10 @@ Sources for the layers: [CLM-EM00028][CLM-EM00029][CLM-EM00031]. The stack is a 
 
 ## F. Industrial applications
 
-- **Commercial/documented use:** `NO_CITABLE_DATA_FOUND` for specific commercial wearable products or market figures. The consulted reviews do not provide product-level commercial evidence.
+- **Commercial/documented use:** `no citable data in the consulted sources` for specific commercial wearable products or market figures. The consulted reviews do not provide product-level commercial evidence.
 - **Pilot/demonstration:** roll-to-roll production is discussed as a manufacturing route in the printing review [CLM-EM00032]; the source does not assign TRL or name a pilot line. Treat as a reported process option, not a maturity claim.
 - **Laboratory:** epidermal electronics [CLM-EM00028], TENG power sources and active sensors [CLM-EM00029][CLM-EM00030], end-to-end wearable-sensor design [CLM-EM00031], printed flexible electronics [CLM-EM00032] are all documented research-level work.
-- **Barriers documented:** mechanical mismatch and power supply are interpreted as the two coupled bottlenecks [CLM-EM00033]; long-term charge-transfer stability is an open question (`QST-EM-21`). Cost, regulatory approval and supply-chain barriers are `NO_CITABLE_DATA_FOUND`.
+- **Barriers documented:** mechanical mismatch and power supply are interpreted as the two coupled bottlenecks [CLM-EM00033]; long-term charge-transfer stability is an open question (`QST-EM-21`). Cost, regulatory approval and supply-chain barriers are `no citable data in the consulted sources`.
 
 ## G. Current research and open problems
 

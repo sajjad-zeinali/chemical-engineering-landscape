@@ -92,7 +92,7 @@ FRP route: fibre preform + resin --> impregnation --> cure/consolidation --> par
 
 **Laboratory:** constitutive-model validation, short-shot prediction studies, FRP interfacial characterization, and recycling route screening [CLM-MA00017][CLM-MA00022].
 
-NO_CITABLE_DATA_FOUND for plant capacities, cycle times or market volumes; none estimated. Barrier **documented in consulted sources**: thermoset FRP recyclability [CLM-MA00022]; high manufacturing cost and limited design guidelines for fibrous composites are noted in SRC-MA0051 but not quantified here.
+no citable data in the consulted sources for plant capacities, cycle times or market volumes; none estimated. Barrier **documented in consulted sources**: thermoset FRP recyclability [CLM-MA00022]; high manufacturing cost and limited design guidelines for fibrous composites are noted in SRC-MA0051 but not quantified here.
 
 ## G. Current research and open problems
 

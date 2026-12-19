@@ -118,7 +118,7 @@ flowchart LR
 
 **Open questions:** zeolite accessibility/stability under heavier feeds and higher olefin severity [CLM-PI00072][CLM-PI00084]; conversion-sequence optimisation across crude slates [CLM-PI00074]; lower-duty amine or hybrid solvents preserving H₂S selectivity [CLM-PI00078][CLM-PI00080]; flexibility of the refinery–petrochemical interface [CLM-PI00071].
 
-**Established limitations:** metal poisoning and steam deactivation degrade FCC catalysts [CLM-PI00072]; amine processes suffer solvent degradation, volatility losses, corrosion and high energy demand [CLM-PI00081]; ≥3.3 GJ/t CO₂ regeneration duty is a documented cost driver [CLM-PI00078]; the 500–600 °C and 40/90–120 °C figures are unit-specific [CLM-PI00075][CLM-PI00082]. No dedicated catalytic-reforming source was retrieved — `NO_CITABLE_DATA_FOUND` for any reforming-specific quantitative claim.
+**Established limitations:** metal poisoning and steam deactivation degrade FCC catalysts [CLM-PI00072]; amine processes suffer solvent degradation, volatility losses, corrosion and high energy demand [CLM-PI00081]; ≥3.3 GJ/t CO₂ regeneration duty is a documented cost driver [CLM-PI00078]; the 500–600 °C and 40/90–120 °C figures are unit-specific [CLM-PI00075][CLM-PI00082]. No dedicated catalytic-reforming source was retrieved — `no citable data in the consulted sources` for any reforming-specific quantitative claim.
 
 ## H. Recent developments and future directions
 
@@ -126,7 +126,7 @@ flowchart LR
 
 **Last 5–10 years:** a 2015 review documents metal poisoning, steam deactivation and hierarchical-pore/rare-earth/phosphorus modification as the main FCC catalyst research axis [CLM-PI00072]; 2021 and 2024 reviews document new solvents and H₂S-removal advances for gas treating [CLM-PI00077][CLM-PI00080]; process descriptions continue to frame FCC as the gasoline/propylene bridge [CLM-PI00071].
 
-**Latest:** a 2026 CRC chapter on catalytic cracking processes is listed in the source register with a verified publisher page but its body was not read; it is not used for any load-bearing claim here. `NO_CITABLE_DATA_FOUND` therefore applies to any 2026-specific operating result.
+**Latest:** a 2026 CRC chapter on catalytic cracking processes is listed in the source register with a verified publisher page but its body was not read; it is not used for any load-bearing claim here. `no citable data in the consulted sources` therefore applies to any 2026-specific operating result.
 
 **Plausible future directions (explicitly speculative):** (a) zeolite architectures that tolerate metals while raising propylene selectivity [CLM-PI00072][CLM-PI00084]; (b) phase-change/hybrid solvents that reduce the ≥3.3 GJ/t penalty [CLM-PI00078][CLM-PI00081]; (c) refinery–petrochemical co-optimisation under changing product demand [CLM-PI00071]. No maturity ranking is asserted.
 
@@ -156,4 +156,4 @@ flowchart LR
 
 **Claim IDs used:** CLM-PI00069, CLM-PI00070, CLM-PI00071, CLM-PI00072, CLM-PI00073, CLM-PI00074, CLM-PI00075, CLM-PI00076, CLM-PI00077, CLM-PI00078, CLM-PI00079, CLM-PI00080, CLM-PI00081, CLM-PI00082, CLM-PI00083, CLM-PI00084 (16 field claims; plus cross-field CLM-PI00085 where indicated). All resolve in `the collection's source recordsl` to sources SRC-PI0035 – SRC-PI0040 and SRC-PI0042.
 
-**Explicit uncertainty statement:** No dedicated catalytic-reforming source was retrieved, so `NO_CITABLE_DATA_FOUND` applies to reforming-specific operating data. The ~344 °C cut point, 500–600 °C FCC range and 40/90–120 °C sweetening temperatures are source-stated for the cited units, not universal design rules; the 3.3 GJ/t CO₂ figure is a source-estimated lower bound under optimal conditions. The 2026 CRC chapter was not read and supports no claim here.
+**Explicit uncertainty statement:** No dedicated catalytic-reforming source was retrieved, so `no citable data in the consulted sources` applies to reforming-specific operating data. The ~344 °C cut point, 500–600 °C FCC range and 40/90–120 °C sweetening temperatures are source-stated for the cited units, not universal design rules; the 3.3 GJ/t CO₂ figure is a source-estimated lower bound under optimal conditions. The 2026 CRC chapter was not read and supports no claim here.

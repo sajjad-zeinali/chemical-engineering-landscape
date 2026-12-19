@@ -42,7 +42,7 @@ $$\mathrm{RNH_2 + CO_2 + H_2O \rightleftharpoons RNH_3^+ + HCO_3^-}$$
 
 $$\alpha = \frac{n_{\mathrm{CO_2}}}{n_{\text{amine}}}\quad(\text{mol CO}_2/\text{mol amine})$$
 
-**Assumptions:** well-mixed lean/rich loadings at absorber/stripper outlets. **Significance:** the rich–lean loading difference multiplied by circulation rate fixes CO₂ captured per unit solvent; solvent degradation reduces effective `\alpha` over time (`QST-EN-18`, OPEN).
+**Assumptions:** well-mixed lean/rich loadings at absorber/stripper outlets. **Significance:** the rich–lean loading difference multiplied by circulation rate fixes CO₂ captured per unit solvent; solvent degradation reduces effective `\alpha` over time (`QST-EN-18`, open).
 
 ### 3. Supercriticality and storage depth
 
@@ -56,7 +56,7 @@ Structural/stratigraphic trapping beneath an impermeable caprock acts first; res
 
 $$\mathrm{CO_2 + 3H_2 \rightleftharpoons CH_3OH + H_2O},\qquad \Delta H^\circ<0,\ \Delta n_{\text{gas}}<0$$
 
-with the competing reverse water-gas shift `CO₂ + H₂ ⇌ CO + H₂O`. **Assumptions:** equilibrium reasoning; Cu/ZnO/Al₂O₃ is the industrial catalyst family adapted from syngas methanol synthesis [CLM-EN00030]. **Significance:** exothermicity favours low temperature and the negative mole change favours high pressure; selectivity to methanol rather than CO is the central catalyst problem, and net emissions reduction depends on the hydrogen source (`QST-EN-20`, OPEN).
+with the competing reverse water-gas shift `CO₂ + H₂ ⇌ CO + H₂O`. **Assumptions:** equilibrium reasoning; Cu/ZnO/Al₂O₃ is the industrial catalyst family adapted from syngas methanol synthesis [CLM-EN00030]. **Significance:** exothermicity favours low temperature and the negative mole change favours high pressure; selectivity to methanol rather than CO is the central catalyst problem, and net emissions reduction depends on the hydrogen source (`QST-EN-20`, open).
 
 ## C. Subfields and research topics
 
@@ -66,7 +66,7 @@ with the competing reverse water-gas shift `CO₂ + H₂ ⇌ CO + H₂O`. **Assu
 | Conversion to fuels/chemicals (`SUB-EN-05-02`) | CO₂ as carbon feedstock | Pilot/commercial niches; methanol route promising [CLM-EN00030] |
 | Geological storage (`SUB-EN-05-03`) | Long-term containment | Commercial at scale in some basins [CLM-EN00028] |
 
-**Topics:** `TOP-EN-09` (post-combustion amine capture) — `QST-EN-17` (lower regeneration energy — PARTLY_ADDRESSED) and `QST-EN-18` (impurity effects on solvent lifetime — OPEN). `TOP-EN-10` (utilisation) — `QST-EN-19` (durable high-pressure Cu-ZnO — PARTLY_ADDRESSED) and `QST-EN-20` (net emissions conditions — OPEN). `TOP-EN-11` (geological storage) — `QST-EN-21` (monitoring leakage — PARTLY_ADDRESSED) and `QST-EN-22` (mineral-trapping rates — OPEN). Known limitations (regeneration energy, need for >800 m depth [CLM-EN00028]) are kept separate from these questions.
+**Topics:** `TOP-EN-09` (post-combustion amine capture) — `QST-EN-17` (lower regeneration energy — partly addressed) and `QST-EN-18` (impurity effects on solvent lifetime — open). `TOP-EN-10` (utilisation) — `QST-EN-19` (durable high-pressure Cu-ZnO — partly addressed) and `QST-EN-20` (net emissions conditions — open). `TOP-EN-11` (geological storage) — `QST-EN-21` (monitoring leakage — partly addressed) and `QST-EN-22` (mineral-trapping rates — open). Known limitations (regeneration energy, need for >800 m depth [CLM-EN00028]) are kept separate from these questions.
 
 ## D. Research methods
 

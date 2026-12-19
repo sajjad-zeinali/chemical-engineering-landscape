@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Badge from '../../components/Badge.astro';
+import ShortlistToggle from '../../components/ShortlistToggle.astro';
 import questions from '../../data/questions.json';
 import topics from '../../data/topics.json';
 import fields from '../../data/fields.json';
@@ -10,6 +11,7 @@ import links from '../../data/links.json';
 import claims from '../../data/claims.json';
 import vocab from '../../data/vocab.json';
 import meta from '../../data/meta.json';
+import { questionStatusLabel } from '../../lib/publicLabels';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
 const topicById: Record<string, any> = Object.fromEntries((topics as any[]).map((t) => [t.id, t]));
@@ -56,7 +58,7 @@ const fieldIndex = Object.fromEntries((fields as any[]).map((f) => [f.id, { doma
     <summary>How to read these questions — registered questions are not validated gaps</summary>
     <ul class="tight small">
       <li><strong>Registered question</strong> means the collection records this wording against a research topic. It is <strong>not</strong> proof that the question is novel, unexplored or a validated research gap.</li>
-      <li><strong>Status</strong> describes how far this collection documents an answer: <span class="mono">OPEN</span> ({statusCounts['OPEN'] || 0} questions) or <span class="mono">PARTLY_ADDRESSED</span> ({statusCounts['PARTLY_ADDRESSED'] || 0}). Always check the linked sources before treating a question as an open problem.</li>
+      <li><strong>Status</strong> describes how far this collection documents an answer: <strong>Open</strong> ({statusCounts['OPEN'] || 0} questions) or <strong>Partly addressed</strong> ({statusCounts['PARTLY_ADDRESSED'] || 0}). Always check the linked sources before treating a question as an open problem.</li>
       <li><strong>Methods and technologies</strong> shown on a card belong to the parent <em>field</em> (release relation register), not to the individual question. The filters here use <strong>registered relations only</strong>; {fieldsWithNoRegisteredMethods === 0 ? 'every field has at least one registered method relation' : fieldsWithNoRegisteredMethods === 1 ? '1 field has no registered method relations although its document names methods in prose' : `${fieldsWithNoRegisteredMethods} fields have no registered method relations although their documents name methods in prose`} — those document-named methods are listed separately on the field page and are deliberately excluded from this filter. Absence of a registered relation is a collection-coverage fact, not a judgement that a method is irrelevant to the field.</li>
       <li><strong>Researchers</strong> are those mapped to the parent field at any evidence tier. A mapping is not a supervision recommendation; see each researcher page for tier, confidence and attribution.</li>
     </ul>
@@ -72,8 +74,8 @@ const fieldIndex = Object.fromEntries((fields as any[]).map((f) => [f.id, { doma
       <select id="field" aria-label="Filter by field"><option value="">All fields</option></select>
       <select id="status" aria-label="Filter by question status">
         <option value="">Any status</option>
-        <option value="OPEN">OPEN ({statusCounts['OPEN'] || 0})</option>
-        <option value="PARTLY_ADDRESSED">PARTLY_ADDRESSED ({statusCounts['PARTLY_ADDRESSED'] || 0})</option>
+        <option value="OPEN">Open ({statusCounts['OPEN'] || 0})</option>
+        <option value="PARTLY_ADDRESSED">Partly addressed ({statusCounts['PARTLY_ADDRESSED'] || 0})</option>
       </select>
       <select id="method" aria-label="Filter by field method">
         <option value="">Any field method</option>
@@ -109,7 +111,7 @@ const fieldIndex = Object.fromEntries((fields as any[]).map((f) => [f.id, { doma
         >
           <div>
             <span class="mono small muted">{item.id}</span>{' '}
-            <Badge kind={item.status === 'OPEN' ? 'partial' : ''} text={item.status || 'OPEN'} />
+            <Badge kind={item.status === 'OPEN' ? 'partial' : ''} text={questionStatusLabel(item.status || 'OPEN')} />
           </div>
           <h3><a href={base + 'questions/' + item.id + '/'}>{item.statement}</a></h3>
           <p class="small muted">
@@ -123,6 +125,7 @@ const fieldIndex = Object.fromEntries((fields as any[]).map((f) => [f.id, { doma
               {fieldTechs.length > 0 && <span>{fieldMethods.length > 0 ? ' · ' : ''}Field technologies: {fieldTechs.slice(0, 3).map((id) => techName[id] || id).join(' · ')}</span>}
             </p>
           )}
+          <ShortlistToggle id={item.id} type="question" title={item.statement} compact />
           <div class="question-meta small muted">
             <span>{(item.source_ids || []).length} registered source{(item.source_ids || []).length === 1 ? '' : 's'}</span>
             {topicClaims > 0 && topic && <span>· <a href={base + 'topics/' + topic.id + '/'}>{topicClaims} claim{topicClaims === 1 ? '' : 's'} for this topic</a></span>}

@@ -134,13 +134,13 @@ Status must be separated explicitly; the consulted sources do **not** establish 
 - **Commercial/documented industrial use:** A review reports that first fault-detection tools are commercially available for the process industry [CLM-EM00008]. This is a review-level statement, not independently corroborated by a vendor document in the sources consulted for this collection; treat as `INDUSTRY_REPORTED_VIA_REVIEW`.
 - **Pilot/demonstration:** Supervised models are reported for air separation units, injection moulding and reverse osmosis of seawater [CLM-EM00001]. The review does not state deployment scale for each case, so scale is left unassigned rather than guessed.
 - **Laboratory:** PINNs and hybrid models are predominantly demonstrated on benchmark PDEs and process case studies in the cited papers [CLM-EM00003][CLM-EM00004]. Generative inverse design is a research method in the cited review [CLM-EM00006].
-- **Barriers documented in sources:** data heterogeneity, knowledge representation, safety and trust, and creativity are named as challenges [CLM-EM00002]. No consulted source gives a cost figure or a quantified deployment barrier; therefore `NO_CITABLE_DATA_FOUND` for cost and market data.
+- **Barriers documented in sources:** data heterogeneity, knowledge representation, safety and trust, and creativity are named as challenges [CLM-EM00002]. No consulted source gives a cost figure or a quantified deployment barrier; therefore `no citable data in the consulted sources` for cost and market data.
 
 ## G. Current research and open problems
 
 Open questions (not yet answered): `QST-EM-01` through `QST-EM-06` in section C. Established limitations (known, not open): residual penalties are evaluated at collocation points; hybrid models require identifiable parametric and learned parts; generative models require explicit validity constraints [CLM-EM00003][CLM-EM00005][CLM-EM00006].
 
-Technical bottlenecks documented in the consulted perspective are data heterogeneity, representation of knowledge, and safety/trust in ML applications [CLM-EM00002]. The interpretation that these are partly organisational rather than purely algorithmic is labelled as such [CLM-EM00009]. Scale-up, economic and regulatory constraints are `NO_CITABLE_DATA_FOUND` in this source set.
+Technical bottlenecks documented in the consulted perspective are data heterogeneity, representation of knowledge, and safety/trust in ML applications [CLM-EM00002]. The interpretation that these are partly organisational rather than purely algorithmic is labelled as such [CLM-EM00009]. Scale-up, economic and regulatory constraints are `no citable data in the consulted sources` in this source set.
 
 ## H. Recent developments and future directions
 

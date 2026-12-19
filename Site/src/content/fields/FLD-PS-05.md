@@ -105,7 +105,7 @@ Each IPL reduces scenario frequency: f = f_init * prod(PFD)   CLM-PS00059
 
 **Established commercial:** HAZOP and LOPA are standard practice across chemical and petrochemical plants, documented in CCPS guidelines used industry-wide [CLM-PS00056], [CLM-PS00058]. Consequence-analysis guidelines were written to satisfy company and EPA rule needs [CLM-PS00061]. Pressure-relief system design is likewise documented in CCPS/DIERS guidance used in practice [CLM-PS00101], [CLM-PS00102], independently of any software vendor. Named facilities are not documented in the consulted sources.
 
-**Pilot/demonstration:** STPA has been applied to real-world systems in other domains (aerospace, medical, water supply) as described in the MIT Press monograph [CLM-PS00062]; a verified process-industry STPA case study was **not** retrieved (`NO_CITABLE_DATA_FOUND` for that specific claim).
+**Pilot/demonstration:** STPA has been applied to real-world systems in other domains (aerospace, medical, water supply) as described in the MIT Press monograph [CLM-PS00062]; a verified process-industry STPA case study was **not** retrieved (`no citable data in the consulted sources` for that specific claim).
 
 **Laboratory:** CCPS guidelines include worked examples for an example facility across R&D, conceptual design and pilot-plant phases [CLM-PS00056], [CLM-PS00057].
 

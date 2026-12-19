@@ -24,7 +24,7 @@ Objectives are to: (i) understand bubble–particle attachment and froth behavio
 
 **Q2 boundary — explicitly resolved.** Nuclear fuel-cycle *chemical processing* (uranium leaching/purification, actinide solvent extraction, centrifugal-contactor intensification, U/Th/Ra separation from REE streams) is included inside this existing field and cross-referenced to `FLD-SE-03` (liquid–liquid extraction) and `FLD-EN-07`/`FLD-EN-08` (radioactive waste treatment). `FLD-PI-09` remains reserved and inactive; no standalone nuclear field is created [CLM-PI00143][CLM-PI00144][CLM-PI00145].
 
-**Explicitly out of scope:** ore geology and reserve estimation, and pulp-and-paper process engineering — the latter is an assigned indicative subfield with `NO_CITABLE_DATA_FOUND` in the sources consulted for this collection and is not populated by plausibility.
+**Explicitly out of scope:** ore geology and reserve estimation, and pulp-and-paper process engineering — the latter is an assigned indicative subfield with `no citable data in the consulted sources` in the sources consulted for this collection and is not populated by plausibility.
 
 ## B. Scientific and engineering foundations
 

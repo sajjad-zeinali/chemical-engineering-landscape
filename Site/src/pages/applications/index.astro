@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import vocab from '../../data/vocab.json';
+import relations from '../../data/relations.json';
+import fields from '../../data/fields.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const apps = [...(vocab.applications as any[])].sort((a: any, b: any) => String(a.name).localeCompare(String(b.name)));
+// Iteration 58 (AUD57-01): each application area links onward to the
+// fields recorded as serving it in the relation table
+// (serves_application edges only — nothing is inferred beyond the
+// recorded relation). Areas with no recorded field say so plainly.
+const fieldName: Record<string, string> = Object.fromEntries((fields as any[]).map((f: any) => [f.id, f.name]));
+const fieldsByApp: Record<string, { id: string; name: string }[]> = {};
+for (const r of relations as any[]) {
+  if (r.relation !== 'serves_application') continue;
+  const name = fieldName[r.from_id];
+  if (!name) continue;
+  (fieldsByApp[r.to_id] ||= []).push({ id: r.from_id, name });
+}
+for (const list of Object.values(fieldsByApp)) list.sort((a, b) => a.name.localeCompare(b.name));
+---
+<BaseLayout title="Applications" crumbs={[{label:'Fields',href:'taxonomy/'},{label:'Applications'}]} description="The application areas named in the collection's vocabulary, each linked to the research fields recorded as serving it and to matching content in Search.">
+  <h1>Application areas</h1>
+  <p class="lede">The collection’s vocabulary names {apps.length} application areas. No fuller descriptions are recorded for them in the vocabulary, so none are invented here: follow each area to the research fields recorded as serving it, or search related content to see the topics, claims and sources that discuss the term in context.</p>
+  <div class="grid cols-2">
+    {apps.map((a: any) => {
+      const serving = fieldsByApp[a.id] || [];
+      return (
+      <article class="card" id={a.id}>
+        <div><span class="mono small muted">{a.id}</span> <span class="badge primary">Application area</span></div>
+        <h2>{a.name}</h2>
+        {serving.length ? (
+          <>
+            <p class="small muted" style="margin:4px 0 2px">Research fields recorded as serving this area (relation table):</p>
+            <ul class="tight small">{serving.map((f: any) => <li><a href={base + 'fields/' + f.id + '/'}>{f.name}</a></li>)}</ul>
+          </>
+        ) : (
+          <p class="small muted">No field is recorded as serving this application area in the relation table; search below shows where the term is discussed.</p>
+        )}
+        <p><a href={base + 'search/?q=' + encodeURIComponent(a.name)}>Search related content →</a></p>
+      </article>
+      );
+    })}
+  </div>
+  <p class="small muted">Application areas are vocabulary terms, not fields, and no fuller profile is recorded for them. Fields are listed only where a serving relation is recorded in this release; an area with no listed field is not thereby irrelevant — its discussion may sit in field documents and sources reachable through Search. Methods and technologies for an area are those registered by the fields above (see each field page, where registered relations and document mentions are kept apart).</p>
+</BaseLayout>

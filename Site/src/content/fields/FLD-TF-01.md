@@ -105,7 +105,7 @@ Using the assigned `SUB-` IDs and the topics/questions registered in `this colle
 
 **Emerging/active directions:** preferential concentration and two-way/two-way-plus-four-way coupling in turbulence [SRC-TF0003]; particle-resolved simulation that follows contacts and particle motion individually [CLM-TF00008], validated against photoelastic experiment [CLM-TF00009]; reassessment of established empirical classifications after fifty years [SRC-TF0005].
 
-**Open research question vs known engineering limitation:** whether a single closure can represent two-way coupling across Stokes numbers is an open question (`QST-TF-02`, OPEN). That Stokes' law is invalid outside creeping flow is a known, established limitation, not an open question.
+**Open research question vs known engineering limitation:** whether a single closure can represent two-way coupling across Stokes numbers is an open question (`QST-TF-02`, open). That Stokes' law is invalid outside creeping flow is a known, established limitation, not an open question.
 
 ## D. Research methods
 
@@ -145,13 +145,13 @@ gas inlet → plenum/distributor → bed of solids → freeboard → cyclone/dus
 
 **Laboratory:** photoelastic validation of contact force networks [CLM-TF00009]; droplet- and particle-laden turbulence experiments [SRC-TF0003].
 
-**Industrial context and barriers:** the Geldart classification is widely used industrially but the source explicitly warns against transferring conclusions between groups [CLM-TF00070]; this is an engineering limitation, not a research question. No quantitative capacity or cost figures were retrieved, so none are stated (`NO_CITABLE_DATA_FOUND` for capacity/cost). Application tags: `APP-003` (light olefins, via fluidized-bed reactors), `APP-001` (green hydrogen, via gas–solid and gas–liquid contactors).
+**Industrial context and barriers:** the Geldart classification is widely used industrially but the source explicitly warns against transferring conclusions between groups [CLM-TF00070]; this is an engineering limitation, not a research question. No quantitative capacity or cost figures were retrieved, so none are stated (`no citable data in the consulted sources` for capacity/cost). Application tags: `APP-003` (light olefins, via fluidized-bed reactors), `APP-001` (green hydrogen, via gas–solid and gas–liquid contactors).
 
 ## G. Current research and open problems
 
-1. **Open:** a general closure for two-way coupling across particle Stokes numbers (`QST-TF-02`, OPEN). The review documents that current experimental and computational techniques each have strengths and limitations [CLM-TF00011].
-2. **Open:** whether particle-scale contact parameters can predict regime transitions across Geldart groups (`QST-TF-03`, OPEN).
-3. **Partly addressed:** preferential concentration mechanisms, but their quantitative effect on collision and mixing rates remains unsettled (`QST-TF-01`, PARTLY_ADDRESSED) [CLM-TF00006].
+1. **Open:** a general closure for two-way coupling across particle Stokes numbers (`QST-TF-02`, open). The review documents that current experimental and computational techniques each have strengths and limitations [CLM-TF00011].
+2. **Open:** whether particle-scale contact parameters can predict regime transitions across Geldart groups (`QST-TF-03`, open).
+3. **Partly addressed:** preferential concentration mechanisms, but their quantitative effect on collision and mixing rates remains unsettled (`QST-TF-01`, partly addressed) [CLM-TF00006].
 4. **Known limitation (not open):** Stokes drag is valid only for creeping flow; empirical regime maps are group-specific [CLM-TF00070].
 5. **Scale-up constraint:** DNS/LES cannot reach industrial Reynolds numbers, so closure models are unavoidable in practice.
 
@@ -186,4 +186,4 @@ gas inlet → plenum/distributor → bed of solids → freeboard → cyclone/dus
 
 **Claim IDs used in this document:** CLM-TF00001, CLM-TF00002, CLM-TF00003, CLM-TF00004, CLM-TF00005, CLM-TF00006, CLM-TF00007, CLM-TF00008, CLM-TF00009, CLM-TF00010, CLM-TF00011, CLM-TF00012, CLM-TF00062, CLM-TF00064, CLM-TF00070.
 
-**Uncertainty statement:** claims whose mechanism was inferred rather than quoted are labelled `INTERPRETATION` in the registry (CLM-TF00006, CLM-TF00011). No capacity, cost or quantitative performance data were retrieved for industrial systems; this is recorded as `NO_CITABLE_DATA_FOUND` rather than estimated.
+**Uncertainty statement:** claims whose mechanism was inferred rather than quoted are labelled `INTERPRETATION` in the registry (CLM-TF00006, CLM-TF00011). No capacity, cost or quantitative performance data were retrieved for industrial systems; this is recorded as `no citable data in the consulted sources` rather than estimated.
