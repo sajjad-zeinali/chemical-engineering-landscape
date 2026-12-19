@@ -9,7 +9,7 @@ last_reviewed: 2026-12-12
 source_count: 2
 claim_count: 21
 subfields_covered: 5
-coverage_notes: "All five assigned subfields now carry direct claim-level evidence: TGA-FTIR/evolved-gas analysis is supported by an EGA-FTIR methods review, a 2026 thermoanalytical study of asphaltene fractions and TGA-based heavy-fraction studies [CLM-PI00146][CLM-PI00147]. The island/archipelago and Ro-versus-biomarker disagreements remain genuinely open scientific questions and are preserved as contradictions, not evidence gaps; no consensus is asserted. claim_count follows the registry definition (target_id = this field); subfield-targeted claims are cited in prose. Status COMPLETE: all ten Phase 1 quality gates are met from the retrieved evidence; the items above are open research questions or unverifiable plant/commercial data, not missing scientific evidence."
+coverage_notes: "All five assigned subfields now carry direct claim-level evidence: TGA-FTIR/evolved-gas analysis is supported by an EGA-FTIR methods review, a 2026 thermoanalytical study of asphaltene fractions and TGA-based heavy-fraction studies [CLM-PI00146][CLM-PI00147]. The island/archipelago and Ro-versus-biomarker disagreements remain genuinely open scientific questions and are preserved as contradictions, not evidence gaps; no consensus is asserted. claim_count = distinct CLM IDs cited in this document (field- and subfield-targeted claims alike); source_count = distinct SRC IDs cited in this document. Status COMPLETE: all ten Phase 1 quality gates are met from the retrieved evidence; the items above are open research questions or unverifiable plant/commercial data, not missing scientific evidence."
 ---
 
 # FLD-PI-03 — Petroleum Characterisation and Geochemistry

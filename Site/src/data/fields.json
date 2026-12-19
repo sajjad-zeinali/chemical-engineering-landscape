@@ -3,7 +3,7 @@
     "id": "FLD-TF-01",
     "name": "Fluid Mechanics and Multiphase Flow",
     "domain_id": "DOM-TF",
-    "scope_design": "Flow of single and multiphase systems; governing balances",
+    "scope_design": "Single- and multiphase flow and its governing momentum balances; fundamental porous-media transport stays here, reservoir-scale flow belongs to FLD-PI-01",
     "indicative_subfields": [
       {
         "id": "SUB-TF-01-01",
@@ -118,7 +118,7 @@
     "id": "FLD-TF-04",
     "name": "Reaction Kinetics and Catalysis Fundamentals",
     "domain_id": "DOM-TF",
-    "scope_design": "Rate laws, mechanisms and catalytic principles",
+    "scope_design": "Homogeneous/heterogeneous rate laws and surface-reaction mechanisms; fundamentals of catalysis - catalytic reactor engineering is FLD-RE-02, catalyst materials/lifetime FLD-RE-07",
     "indicative_subfields": [
       {
         "id": "SUB-TF-04-01",
@@ -183,7 +183,7 @@
     "id": "FLD-TF-06",
     "name": "Particle and Powder Technology",
     "domain_id": "DOM-TF",
-    "scope_design": "Particulate solids behaviour and processing",
+    "scope_design": "Particulate solids: formation, fluidization, powder handling and dust hazards; separation-equipment design belongs to FLD-SE-07, crystallization to FLD-SE-06",
     "indicative_subfields": [
       {
         "id": "SUB-TF-06-01",
@@ -223,7 +223,7 @@
     "id": "FLD-RE-01",
     "name": "Reactor Design and Analysis",
     "domain_id": "DOM-RE",
-    "scope_design": "Reactor types, non-ideal flow and selection",
+    "scope_design": "Ideal and nonideal reactor models, RTD diagnostics and configuration selection; catalytic pellet internals are FLD-RE-02/FLD-TF-04",
     "indicative_subfields": [
       {
         "id": "SUB-RE-01-01",
@@ -258,7 +258,7 @@
     "id": "FLD-RE-02",
     "name": "Heterogeneous Catalysis and Catalytic Reactors",
     "domain_id": "DOM-RE",
-    "scope_design": "Solid catalysts in reacting systems",
+    "scope_design": "Heterogeneous catalytic reactors: solid catalysts coupled to heat/mass transfer and hydrodynamics in fixed/fluidized beds; catalyst design/lifetime is FLD-RE-07",
     "indicative_subfields": [
       {
         "id": "SUB-RE-02-01",
@@ -313,7 +313,7 @@
     "id": "FLD-RE-04",
     "name": "Biocatalysis and Enzymatic Reaction Engineering",
     "domain_id": "DOM-RE",
-    "scope_design": "Enzymes/biocatalysts in reactors (cross-link DOM-BI)",
+    "scope_design": "Enzymes and biocatalysts operated in reactors (immobilisation, cofactor systems); living-cell production processes belong to FLD-BI-01/BI-02",
     "indicative_subfields": [
       {
         "id": "SUB-RE-04-01",
@@ -343,7 +343,7 @@
     "id": "FLD-RE-05",
     "name": "Microreactors and Process Intensification",
     "domain_id": "DOM-RE",
-    "scope_design": "Small-scale and intensified reaction systems",
+    "scope_design": "Microreactors and process intensification: small-scale, numbering-up and intensified reaction systems; intensified separations/energy integration are FLD-PS-06",
     "indicative_subfields": [
       {
         "id": "SUB-RE-05-01",
@@ -408,7 +408,7 @@
     "id": "FLD-RE-07",
     "name": "Catalyst Materials, Synthesis and Deactivation",
     "domain_id": "DOM-RE",
-    "scope_design": "Catalyst design, preparation and lifetime",
+    "scope_design": "Catalyst materials: synthesis, active-site design, characterisation and deactivation/lifetime; reactor operation with catalysts is FLD-RE-02",
     "indicative_subfields": [
       {
         "id": "SUB-RE-07-01",
@@ -483,7 +483,7 @@
     "id": "FLD-SE-02",
     "name": "Absorption and Gas Treating",
     "domain_id": "DOM-SE",
-    "scope_design": "Gas–liquid contacting and sweetening",
+    "scope_design": "Gas-liquid contacting and acid-gas sweetening with liquid solvents; complete CCS chain context is FLD-EN-05, adsorptive capture FLD-SE-04",
     "indicative_subfields": [
       {
         "id": "SUB-SE-02-01",
@@ -543,7 +543,7 @@
     "id": "FLD-SE-04",
     "name": "Adsorption and Swing Processes",
     "domain_id": "DOM-SE",
-    "scope_design": "Solid adsorbents and cyclic operation",
+    "scope_design": "Adsorptive separations with solid adsorbents in cyclic PSA/VSA/TSA operation; CO2 capture chain context is FLD-EN-05, solvent absorption FLD-SE-02",
     "indicative_subfields": [
       {
         "id": "SUB-SE-04-01",
@@ -573,7 +573,7 @@
     "id": "FLD-SE-05",
     "name": "Membrane Separations",
     "domain_id": "DOM-SE",
-    "scope_design": "Membrane materials, modules and processes",
+    "scope_design": "Membrane materials, modules and transport processes (RO/NF/UF/MF, gas separation); water-treatment application trains are FLD-EN-07",
     "indicative_subfields": [
       {
         "id": "SUB-SE-05-01",
@@ -683,7 +683,7 @@
     "id": "FLD-SE-08",
     "name": "Mixing and Agitation",
     "domain_id": "DOM-SE",
-    "scope_design": "Homogenization and contacting",
+    "scope_design": "Mixing/agitation fundamentals: impeller hydrodynamics, power draw and scale-up criteria for liquid and multiphase contacting",
     "indicative_subfields": [
       {
         "id": "SUB-SE-08-01",
@@ -718,7 +718,7 @@
     "id": "FLD-SE-09",
     "name": "Cryogenics and Industrial Gas Separation",
     "domain_id": "DOM-SE",
-    "scope_design": "Low-temperature and bulk gas processing",
+    "scope_design": "Cryogenic bulk-gas processing: air separation, liquefaction/refrigeration and LNG/NGL cold integration; adsorptive gas splits are FLD-SE-04",
     "indicative_subfields": [
       {
         "id": "SUB-SE-09-01",
@@ -753,7 +753,7 @@
     "id": "FLD-PS-01",
     "name": "Process Synthesis and Design",
     "domain_id": "DOM-PS",
-    "scope_design": "Flowsheets, equipment selection and design",
+    "scope_design": "Process synthesis and conceptual design: deciding flowsheet structure and equipment selection before detailed simulation (FLD-PS-02) and optimisation (FLD-PS-04)",
     "indicative_subfields": [
       {
         "id": "SUB-PS-01-01",
@@ -783,7 +783,7 @@
     "id": "FLD-PS-02",
     "name": "Process Modelling and Simulation",
     "domain_id": "DOM-PS",
-    "scope_design": "Steady-state/dynamic models and flowsheeting",
+    "scope_design": "Process modelling and flowsheet simulation (steady/dynamic, equation-oriented and sequential-modular); choosing what to build is FLD-PS-01",
     "indicative_subfields": [
       {
         "id": "SUB-PS-02-01",
@@ -848,7 +848,7 @@
     "id": "FLD-PS-04",
     "name": "Optimization and Multi-Agent Systems",
     "domain_id": "DOM-PS",
-    "scope_design": "Static/dynamic optimization and distributed systems",
+    "scope_design": "Process optimisation, scheduling and distributed/multi-agent systems for decisions on a given structure; inventing structures is FLD-PS-01",
     "indicative_subfields": [
       {
         "id": "SUB-PS-04-01",
@@ -913,7 +913,7 @@
     "id": "FLD-PS-06",
     "name": "Process Integration and Intensification",
     "domain_id": "DOM-PS",
-    "scope_design": "Cross-unit efficiency and intensified equipment",
+    "scope_design": "Process integration and intensification across units: heat/mass integration, pinch targeting and intensified equipment; single-unit synthesis is FLD-PS-01",
     "indicative_subfields": [
       {
         "id": "SUB-PS-06-01",
@@ -943,7 +943,7 @@
     "id": "FLD-PS-07",
     "name": "Process Monitoring, Soft Sensing and Fault Diagnosis",
     "domain_id": "DOM-PS",
-    "scope_design": "Data-driven plant surveillance",
+    "scope_design": "Monitoring, soft sensing and fault diagnosis from plant data; developing learning methods themselves is FLD-EM-01, control responses FLD-PS-03",
     "indicative_subfields": [
       {
         "id": "SUB-PS-07-01",
@@ -973,7 +973,7 @@
     "id": "FLD-MA-01",
     "name": "Polymer Science and Engineering",
     "domain_id": "DOM-MA",
-    "scope_design": "Synthesis, structure and properties",
+    "scope_design": "Polymer synthesis science: mechanisms, structure and properties of polymers as materials; polymerization reactor engineering is FLD-RE-06, shaping is FLD-MA-02",
     "indicative_subfields": [
       {
         "id": "SUB-MA-01-01",
@@ -1033,7 +1033,7 @@
     "id": "FLD-MA-03",
     "name": "Nanomaterials and Nanotechnology",
     "domain_id": "DOM-MA",
-    "scope_design": "Nanoscale synthesis and application",
+    "scope_design": "Nanomaterials: nanoparticle/fibre synthesis and surface-driven function (catalysis, carriers, nanozymes); porous frameworks are FLD-MA-04, 2D materials FLD-MA-05",
     "indicative_subfields": [
       {
         "id": "SUB-MA-03-01",
@@ -1068,7 +1068,7 @@
     "id": "FLD-MA-04",
     "name": "Porous and Framework Materials",
     "domain_id": "DOM-MA",
-    "scope_design": "Designed porosity and adsorption/catalysis support",
+    "scope_design": "Porous and framework materials (MOFs, zeolites, carbons): designed porosity for adsorption and catalysis support; discrete nanoparticles are FLD-MA-03",
     "indicative_subfields": [
       {
         "id": "SUB-MA-04-01",
@@ -1158,7 +1158,7 @@
     "id": "FLD-MA-07",
     "name": "Coatings, Adhesives and Formulation",
     "domain_id": "DOM-MA",
-    "scope_design": "Surface/interface products",
+    "scope_design": "Formulation products: coatings, adhesives, inks and detergents whose function is barrier/adhesion/rheology in use; making devices/parts from them is FLD-MA-08",
     "indicative_subfields": [
       {
         "id": "SUB-MA-07-01",
@@ -1193,7 +1193,7 @@
     "id": "FLD-MA-08",
     "name": "Additive and Advanced Manufacturing",
     "domain_id": "DOM-MA",
-    "scope_design": "Layer-by-layer and novel fabrication",
+    "scope_design": "Additive and advanced manufacturing: layer-wise fabrication and printed/flexible devices; formulated products as materials are FLD-MA-07",
     "indicative_subfields": [
       {
         "id": "SUB-MA-08-01",
@@ -1223,7 +1223,7 @@
     "id": "FLD-BI-01",
     "name": "Biochemical Engineering and Bioreactors",
     "domain_id": "DOM-BI",
-    "scope_design": "Biological process engineering",
+    "scope_design": "Bioreactor engineering: oxygen transfer, mixing, sterile operation and scale-up of living-cell processes; strain creation is FLD-BI-02/FLD-BI-04",
     "indicative_subfields": [
       {
         "id": "SUB-BI-01-01",
@@ -1253,7 +1253,7 @@
     "id": "FLD-BI-02",
     "name": "Fermentation and Enzyme Technology",
     "domain_id": "DOM-BI",
-    "scope_design": "Microbial/enzymatic production",
+    "scope_design": "Microbial/enzymatic production: strain and media development for fermentation products; enzyme-only reacted systems cross-link FLD-RE-04",
     "indicative_subfields": [
       {
         "id": "SUB-BI-02-01",
@@ -1343,7 +1343,7 @@
     "id": "FLD-BI-05",
     "name": "Pharmaceutical Engineering and Drug Delivery",
     "domain_id": "DOM-BI",
-    "scope_design": "Dosage forms and delivery systems",
+    "scope_design": "Pharmaceutical engineering: dosage forms and drug-delivery systems (liposomes, micelles, controlled release); medical devices/tissues are FLD-BI-06",
     "indicative_subfields": [
       {
         "id": "SUB-BI-05-01",
@@ -1448,7 +1448,7 @@
     "id": "FLD-EN-01",
     "name": "Electrochemical Energy Conversion and Storage",
     "domain_id": "DOM-EN",
-    "scope_design": "Electrochemical devices",
+    "scope_design": "Electrochemical energy conversion/storage devices and their electrocatalysis (fuel cells, electrolysers, flow batteries); hydrogen system chain is FLD-EN-02",
     "indicative_subfields": [
       {
         "id": "SUB-EN-01-01",
@@ -1483,7 +1483,7 @@
     "id": "FLD-EN-02",
     "name": "Hydrogen Technologies",
     "domain_id": "DOM-EN",
-    "scope_design": "H₂ production, storage and use",
+    "scope_design": "Hydrogen chain: low-carbon production, storage, safety and delivery economics; electrode-device science is FLD-EN-01, subsurface storage FLD-PI-07",
     "indicative_subfields": [
       {
         "id": "SUB-EN-02-01",
@@ -1573,7 +1573,7 @@
     "id": "FLD-EN-05",
     "name": "Carbon Capture, Utilization and Storage",
     "domain_id": "DOM-EN",
-    "scope_design": "CO₂ management across chain",
+    "scope_design": "Complete CO2 chain: capture, conversion/utilisation and geological storage as one system; individual separation units belong to FLD-SE-02/04/05 (taxonomy Rule 3)",
     "indicative_subfields": [
       {
         "id": "SUB-EN-05-01",
@@ -1728,7 +1728,7 @@
     "id": "FLD-PI-01",
     "name": "Reservoir Engineering and Porous Media Flow",
     "domain_id": "DOM-PI",
-    "scope_design": "Subsurface flow and characterization",
+    "scope_design": "Reservoir engineering: subsurface flow, simulation, history matching and pore-scale upscaling for hydrocarbon recovery; fundamental porous-media transport is FLD-TF-01",
     "indicative_subfields": [
       {
         "id": "SUB-PI-01-01",
@@ -1868,7 +1868,7 @@
     "id": "FLD-PI-05",
     "name": "Refining, Petrochemicals and Gas Processing",
     "domain_id": "DOM-PI",
-    "scope_design": "Downstream conversion and processing",
+    "scope_design": "Refining, petrochemicals and gas processing: crude fractionation and conversion to fuels/intermediates in hydrocarbon context; distillation science is FLD-SE-01",
     "indicative_subfields": [
       {
         "id": "SUB-PI-05-01",
@@ -1948,7 +1948,7 @@
     "id": "FLD-PI-08",
     "name": "Minerals Processing and Bulk Chemicals",
     "domain_id": "DOM-PI",
-    "scope_design": "Extractive and bulk production",
+    "scope_design": "Extractive/bulk industries sharing unit operations: beneficiation, hydrometallurgy, ammonia/fertilizers, cement, sulfuric acid, kraft pulping, nuclear fuel-cycle processing (Q2)",
     "indicative_subfields": [
       {
         "id": "SUB-PI-08-01",
@@ -2118,7 +2118,7 @@
     "id": "FLD-EM-05",
     "name": "Materials Informatics and Data-Driven Discovery",
     "domain_id": "DOM-EM",
-    "scope_design": "Data-driven materials/process discovery",
+    "scope_design": "Materials/process discovery by data-driven search: descriptors, high-throughput screening and uncertainty-guided design; developing the learning methods is FLD-EM-01",
     "indicative_subfields": [
       {
         "id": "SUB-EM-05-01",
@@ -2148,7 +2148,7 @@
     "id": "FLD-EM-06",
     "name": "Autonomous Laboratories and Digital Twins",
     "domain_id": "DOM-EM",
-    "scope_design": "Self-steering experimentation and plant twins",
+    "scope_design": "Autonomous laboratories and digital twins: closed-loop execution and synchronised plant counterparts; optimisation algorithms are FLD-PS-04, monitoring models FLD-PS-07",
     "indicative_subfields": [
       {
         "id": "SUB-EM-06-01",

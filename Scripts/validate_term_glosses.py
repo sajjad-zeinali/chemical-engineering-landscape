@@ -4,9 +4,10 @@
 Verifies the builder-derived Site/src/data/term_glosses.json against
 the Iteration 53 audited approved set:
 
-- exactly the 51 approved entries (no missing, no unexpected);
-- none of the 19 excluded records (16 scope-phrase + 3 limitation-
-  fragment records from the I53 classification) is published;
+- exactly the approved entries (51 from Iteration 53, extended to 70
+  in Iteration 74 when the 19 formerly excluded records received
+  complete definitions from field-document evidence);
+- none of the excluded records (currently none) is published;
 - SHA-256 fingerprint over the canonical entries JSON — any wording
   or key change fails here and requires an intentional re-audit,
   after which EXPECTED_FINGERPRINT is regenerated (see below) and
@@ -40,17 +41,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "Site", "dist")
 
 EXPECTED_IDS = {
-    *(f"MTH-{i:03d}" for i in range(1, 35)),
-    "MTH-052", "MTH-054", "MTH-056",
+    *(f"MTH-{i:03d}" for i in range(1, 57)),
     *(f"TEC-{i:03d}" for i in range(1, 15)),
 }
-EXCLUDED_IDS = {
-    *(f"MTH-{i:03d}" for i in range(35, 52)),  # MTH-035..MTH-051
-    "MTH-053", "MTH-055",
-}
+# Iteration 74: the 19 formerly excluded records (MTH-035..MTH-051, MTH-053,
+# MTH-055) received complete definitions (>=15 words) from field-document
+# evidence; all 70 vocabulary records now publish a gloss. Excluded set empty.
+EXCLUDED_IDS = set()
 # SHA-256 of json.dumps(entries, sort_keys=True, separators=(",", ":"),
-# ensure_ascii=False) over the I53-approved 51 entries.
-EXPECTED_FINGERPRINT = "8255395dd38a98bd6a94aa209215320ac297d93dbfd8653dd82445916b96cd04"
+# ensure_ascii=False) over the 70 entries (I53 51 + I74 additions).
+EXPECTED_FINGERPRINT = "32a9234c3c709664f96fb122efd98cf9a0f3a8f23073d94d163508b58c281c75"
 
 LEAK_PATTERNS = ["MTH-BI-NEW", "MTH-PS-", "MTH-EM-", "Data/", "Scripts/",
                  "CORR-", "AUD", ".json", "taxonomy/"]

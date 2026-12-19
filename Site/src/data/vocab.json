@@ -830,9 +830,23 @@
         "dynamic reoxygenation",
         "MTH-BI-NEW-01"
       ],
-      "definition": "measurement of kLa",
+      "definition": "Dynamic reoxygenation and sulfite kLa determination: experimental methods that estimate the volumetric oxygen-transfer coefficient kLa of an aerated vessel by following dissolved-oxygen transients or by steady chemical oxygen consumption.",
+      "educational": {
+        "operating_principle": "kLa is the product of the liquid-side coefficient kL and interfacial area per unit volume a, so oxygen transfer follows kLa(C* - C) with saturation concentration C* and bulk concentration C. In dynamic gassing-out/reoxygenation the dissolved-oxygen rise after switching the gas supply is fitted to recover kLa; in the sulfite method rapid chemical oxidation holds dissolved oxygen near zero so uptake equals transfer rate. The probe response must be faster than, or deconvolved from, the transient.",
+        "engineering_purpose": "To measure kLa in a specific vessel, broth and operating condition set, so oxygen supply can be compared with cellular uptake and scale-up criteria can be tested.",
+        "applications": "Aerated stirred tanks and bioreactors in FLD-BI-01 and related gas-liquid contacting in FLD-TF-01; used to characterise sparger/agitation performance before and during fermentation development.",
+        "limitations": "Dynamic and sulfite methods probe different regimes and need not agree. Sulfite chemistry can alter bubble coalescence and is not representative of fermentation broths; biological oxygen uptake confounds dynamic fits in culture. A kLa value is meaningful only with its method and conditions stated.",
+        "related_concepts": [
+          "MTH-036",
+          "MTH-030",
+          "FLD-BI-01",
+          "FLD-TF-02"
+        ],
+        "prerequisites": "Gas-liquid mass transfer and dissolved-oxygen measurement; continuity and film theory as in FLD-TF-02."
+      },
       "source_ids": [
-        "SRC-BI0001"
+        "SRC-BI0001",
+        "SRC-BI0053"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
@@ -844,9 +858,22 @@
         "scale-down model",
         "MTH-BI-NEW-02"
       ],
-      "definition": "physiological response to heterogeneity",
+      "definition": "Scale-down simulation of large-scale gradients: laboratory systems that impose controlled substrate, oxygen or pH fluctuations mimicking the heterogeneous environments cells experience when circulating through large production vessels.",
+      "educational": {
+        "operating_principle": "Two-compartment vessels, pulsed feeds or interrupted aeration reproduce the temporal feast/famine or oxygen fluctuations of a large fermenter at laboratory scale, so physiological and productivity penalties can be measured without building the large vessel. The imposed fluctuation amplitude and timescale are chosen to mimic the target vessel.",
+        "engineering_purpose": "To test how a strain or process responds to large-scale heterogeneity, and to choose scale-up criteria, before committing to production scale.",
+        "applications": "Bioreactor scale-up and scale-down studies in FLD-BI-01; physiological response testing for microbial and cell-culture processes.",
+        "limitations": "Fidelity is partial by design: imposed temporal fluctuations are not every spatial gradient of a tall vessel (for example pressure or CO2 accumulation), and no validated universal protocol exists. Results support scale-up decisions; they do not reproduce the plant.",
+        "related_concepts": [
+          "MTH-035",
+          "MTH-030",
+          "FLD-BI-01"
+        ],
+        "prerequisites": "Bioreactor scale-up criteria (kLa, power per volume, mixing time) and fermentation physiology as in FLD-BI-01."
+      },
       "source_ids": [
-        "SRC-BI0001"
+        "SRC-BI0001",
+        "SRC-BI0054"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
@@ -859,7 +886,20 @@
         "genome-scale model-guided design",
         "MTH-BI-NEW-03"
       ],
-      "definition": "predicting knockout and flux targets",
+      "definition": "Genome-scale-model-guided strain design: use of a genome-scale stoichiometric metabolic model with in-silico gene or reaction knockouts and flux forcing to nominate strain-engineering targets, which remain hypotheses until tested.",
+      "educational": {
+        "operating_principle": "The genome-scale model encodes the reaction network and gene associations; perturbations such as knockouts or imposed production fluxes are simulated (commonly with flux balance analysis, MTH-041) under a stated objective, and candidate designs are ranked by predicted growth-coupled production. Predictions inherit model gaps, curation choices and the objective function.",
+        "engineering_purpose": "To nominate and prioritise knockout and flux targets for strain improvement before laboratory construction and testing.",
+        "applications": "Systems metabolic engineering in FLD-BI-04 and strain/process development in FLD-BI-02, typically feeding design-build-test-learn cycles (MTH-044).",
+        "limitations": "Predictions are hypotheses ranked by the model, not measurements: they require experimental validation and inherit every model-gap and objective-choice error. A nominated target is a design proposal, not evidence of an improved strain.",
+        "related_concepts": [
+          "MTH-041",
+          "MTH-042",
+          "MTH-044",
+          "FLD-BI-04"
+        ],
+        "prerequisites": "Stoichiometric modelling and flux balance analysis (MTH-041); genome-scale reconstruction curation as in FLD-BI-04."
+      },
       "source_ids": [
         "SRC-BI0013"
       ],
@@ -873,9 +913,26 @@
         "immobilisation screening",
         "MTH-BI-NEW-04"
       ],
-      "definition": "support chemistry and retention",
+      "definition": "Enzyme immobilisation screening: comparative laboratory tests of support materials, activation chemistries, enzyme loading and attachment methods, judged by retained activity, stability and reuse of the immobilised enzyme.",
+      "educational": {
+        "operating_principle": "Candidate supports and chemistries (for example glutaraldehyde, epoxide, glyoxyl or vinyl-sulfone activation, including multipoint covalent attachment) are compared under common assay conditions, measuring retained activity, operational stability and reuse against the free enzyme. Immobilisation retains the enzyme for reuse, but support geometry, bond density and intra-particle substrate gradients change the observed rate.",
+        "engineering_purpose": "To select an immobilisation support and chemistry that preserves useful activity and lifetime for a target reaction before reactor design.",
+        "applications": "Biocatalysis and enzyme technology in FLD-BI-02, including recyclable heterogeneous biocatalysts for packed-bed operation.",
+        "limitations": "Apparent activity is confounded by internal diffusion in the support and by immobilisation chemistry, and conversion to a heterogeneous catalyst can carry activity loss, carrier cost and particle abrasion. Screened rankings are condition-specific and must be rechecked at process conditions.",
+        "related_concepts": [
+          "MTH-030",
+          "FLD-BI-02",
+          "FLD-RE-04"
+        ],
+        "prerequisites": "Enzyme kinetics and effects of mass-transfer limitation on apparent rates, as in FLD-BI-02 and FLD-RE-02."
+      },
       "source_ids": [
-        "SRC-BI0012"
+        "SRC-BI0012",
+        "SRC-RE0019",
+        "SRC-BI0011",
+        "SRC-BI0003",
+        "SRC-BI0055",
+        "SRC-BI0056"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
@@ -888,7 +945,20 @@
         "asymmetrical-flow field-flow fractionation",
         "MTH-BI-NEW-05"
       ],
-      "definition": "liposome/protein separation and sizing",
+      "definition": "Asymmetrical-flow field-flow fractionation (AF4): channel-flow separation without a packed stationary phase, in which cross-flow drives analytes toward a membrane while Brownian diffusion opposes it, separating by hydrodynamic size.",
+      "educational": {
+        "operating_principle": "Sample flows along a channel while a cross-flow pushes analytes toward a semipermeable wall; smaller species diffuse back more strongly and elute earlier in the normal Brownian mode, so fractions are resolved by diffusion/hydrodynamic size. For larger particles the steric/hyperlayer mode takes over and elution order inverts, with larger particles eluting earlier.",
+        "engineering_purpose": "Gentle size separation and sizing of macromolecules and particles, including liposomes and proteins, without a packed column stationary phase.",
+        "applications": "Bioseparation analytics in FLD-BI-03 and nanocarrier characterisation in FLD-BI-05; recognised in a specific standardised scope (ASTM E3409-24 context).",
+        "limitations": "The elution mode must be stated with every result: steric inversion, membrane interactions, dilution and recovery all affect reported sizes. AF4 results are not interchangeable with a single fixed size number divorced from mode and conditions.",
+        "related_concepts": [
+          "MTH-045",
+          "MTH-027",
+          "FLD-BI-03",
+          "FLD-BI-05"
+        ],
+        "prerequisites": "Transport in laminar channel flow and Brownian diffusion; detector calibration for the reported size/molar-mass basis."
+      },
       "source_ids": [
         "SRC-BI0049"
       ],
@@ -903,7 +973,19 @@
         "log-reduction accounting",
         "MTH-BI-NEW-06"
       ],
-      "definition": "step recovery and viral/HCP clearance",
+      "definition": "Process-scale yield and log-reduction accounting: bookkeeping that expresses purification performance as step and overall yields and as log10 impurity reduction values, computed on a stated amount basis across successive steps.",
+      "educational": {
+        "operating_principle": "Step yield is the amount leaving a step divided by the amount entering it, on a stated basis (mass, activity or infectious units); overall yield is the product of step yields. Log reduction value is log10(amount in / amount out) for a cleared impurity such as virus or host-cell protein, and LRVs add across independent steps.",
+        "engineering_purpose": "To quantify where product is lost and where impurities are cleared across a downstream process, so bottlenecks and step contributions can be compared.",
+        "applications": "Biopharmaceutical downstream processing in FLD-BI-03, including capture, polishing and viral-clearance accounting.",
+        "limitations": "LRVs add only across independent steps, and mixing bases (mass versus activity versus infectious units) invalidates comparisons. No verified numerical yield or LRV values are asserted in this collection; project-specific values must be measured and reported per step with assay and basis.",
+        "related_concepts": [
+          "MTH-027",
+          "MTH-030",
+          "FLD-BI-03"
+        ],
+        "prerequisites": "Downstream process structure and mass balances as in FLD-BI-03; assay basis discipline for each measured quantity."
+      },
       "source_ids": [
         "SRC-BI0045"
       ],
@@ -917,9 +999,25 @@
         "FBA",
         "MTH-BI-NEW-07"
       ],
-      "definition": "feasible flux distributions and growth-coupled designs",
+      "definition": "Flux balance analysis (FBA): steady-state stoichiometric modelling that computes feasible metabolic flux distributions by imposing mass balance with flux bounds and solving for an stated objective, typically by linear programming.",
+      "educational": {
+        "operating_principle": "With stoichiometric matrix S and flux vector v, FBA imposes S*v = 0 (pseudo-steady state) with uptake, secretion and thermodynamic bounds, then optimises a stated objective such as biomass formation by linear programming. The result is one feasible optimum under the stated assumptions, not the realised flux in a cell.",
+        "engineering_purpose": "To predict growth and production trade-offs and growth-coupled designs in genome-scale metabolic networks, and to nominate engineering targets for testing.",
+        "applications": "Constraint-based metabolic modelling in FLD-BI-04 and model-guided strain design in FLD-BI-02 (MTH-037).",
+        "limitations": "The system is underdetermined: alternative optima are common and the objective choice is a modelling assumption, not a measurement, so conclusions are conditional on bounds and objective. FBA cannot by itself resolve fluxes that stoichiometry leaves free (see 13C-MFA, MTH-043).",
+        "related_concepts": [
+          "MTH-042",
+          "MTH-043",
+          "MTH-037",
+          "FLD-BI-04"
+        ],
+        "prerequisites": "Linear programming and steady-state mass balances; genome-scale reconstruction structure as in FLD-BI-04."
+      },
       "source_ids": [
-        "SRC-BI0015"
+        "SRC-BI0015",
+        "SRC-BI0014",
+        "SRC-BI0016",
+        "SRC-BI0024"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
@@ -932,9 +1030,23 @@
         "thermodynamic flux constraints",
         "MTH-BI-NEW-08"
       ],
-      "definition": "range and infeasible loops in the solution space",
+      "definition": "Flux variability analysis with thermodynamic constraints: computation of the minimum and maximum attainable flux of every reaction across the FBA feasible space, optionally narrowed by Gibbs-energy direction constraints at stated concentrations.",
+      "educational": {
+        "operating_principle": "For each reaction, FVA solves minimisation and maximisation problems subject to S*v = 0, the flux bounds and the chosen objective level, turning a single FBA optimum into defensible ranges and exposing blocked reactions and infeasible loops. Thermodynamic constraints add a separate layer requiring flux direction to respect the sign of the reaction Gibbs energy (DeltaG = DeltaG-standard + RT ln Q) at the stated concentrations.",
+        "engineering_purpose": "To establish which fluxes are actually determined by the model, which are merely bounded, and which predictions survive thermodynamic consistency checks.",
+        "applications": "Constraint-based modelling analysis in FLD-BI-04, supporting and qualifying FBA (MTH-041) design predictions.",
+        "limitations": "Ranges depend on the objective level imposed, and Gibbs-energy signs are concentration-dependent, so thermodynamic narrowing is conditional on the stated concentrations. The FVA range and the thermodynamic layer must be named separately when quoting results.",
+        "related_concepts": [
+          "MTH-041",
+          "MTH-043",
+          "FLD-BI-04"
+        ],
+        "prerequisites": "Flux balance analysis including LP formulation (MTH-041); reaction Gibbs energy and concentration dependence."
+      },
       "source_ids": [
-        "SRC-BI0015"
+        "SRC-BI0015",
+        "SRC-BI0016",
+        "SRC-BI0024"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
@@ -947,9 +1059,22 @@
         "isotopic flux analysis",
         "MTH-BI-NEW-09"
       ],
-      "definition": "intracellular fluxes not fixed by stoichiometry",
+      "definition": "13C metabolic flux analysis (13C-MFA): estimation of intracellular fluxes by feeding 13C-labelled substrate and fitting the resulting metabolite labelling patterns, with measured uptake and secretion rates, using atom-transition models.",
+      "educational": {
+        "operating_principle": "Carbon rearrangement through the network imprints characteristic labelling patterns on metabolites and proteinogenic amino acids. Elementary-metabolite-unit or isotopomer models predict those patterns from fluxes; fitting measured mass-spectrometry or NMR labelling data together with extracellular rates resolves fluxes that stoichiometry alone leaves free.",
+        "engineering_purpose": "To quantify intracellular fluxes that FBA cannot determine, and to test model predictions against measured labelling evidence.",
+        "applications": "Metabolic flux quantification in FLD-BI-04, including resolving alternative optima left open by FBA (MTH-041) and validating constraint-based models.",
+        "limitations": "Results are model-dependent estimates with confidence ranges, not direct measurements. The method is advanced and specialised: it needs tracer design, labelling data and a correct, complete atom-transition network, typically under isotopic steady state or an explicitly modelled transient.",
+        "related_concepts": [
+          "MTH-041",
+          "MTH-042",
+          "FLD-BI-04"
+        ],
+        "prerequisites": "Stoichiometric flux modelling (MTH-041) plus isotope labelling, MS/NMR measurement and atom-transition networks."
+      },
       "source_ids": [
-        "SRC-BI0022"
+        "SRC-BI0022",
+        "SRC-BI0015"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
@@ -962,9 +1087,23 @@
         "DBTL",
         "MTH-BI-NEW-10"
       ],
-      "definition": "accelerated strain development",
+      "definition": "Design-build-test-learn (DBTL) cycles: an iterative engineering loop in which a design hypothesis is built, tested against a discriminating assay, and used to update the model or design rules before the next cycle.",
+      "educational": {
+        "operating_principle": "Design states the hypothesis or library; Build constructs the variants; Test measures phenotypes with assays designed to discriminate the current hypotheses; Learn updates the model and design rules, and the cycle repeats. The value lies in loop discipline: uninformative tests measure noise however fast they run.",
+        "engineering_purpose": "To improve strains and processes iteratively by ensuring each experimental round maximally informs the next design.",
+        "applications": "Strain engineering workflows in FLD-BI-04 and FLD-BI-02, combining model-guided design (MTH-037) with laboratory testing (MTH-043, MTH-030).",
+        "limitations": "Cycles converge on measurement noise if assays are unreplicated or cannot discriminate the hypotheses, and outcomes depend on screening throughput and model quality. Throughput per cycle is a logistics fact, not a definition of the method.",
+        "related_concepts": [
+          "MTH-037",
+          "MTH-043",
+          "MTH-006",
+          "FLD-BI-04"
+        ],
+        "prerequisites": "Experimental design and assay statistics (MTH-006/MTH-007) and a testable design hypothesis."
+      },
       "source_ids": [
-        "SRC-BI0013"
+        "SRC-BI0013",
+        "SRC-BI0019"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
@@ -976,7 +1115,19 @@
         "AF4 liposome sizing",
         "MTH-BI-NEW-11"
       ],
-      "definition": "separating and sizing liposomal components",
+      "definition": "Asymmetrical-flow field-flow fractionation for liposomes: application of AF4 (MTH-039) to separate and size liposomal components, in the specific multidetector scope recognised by ASTM E3409-24.",
+      "educational": {
+        "operating_principle": "The AF4 channel and cross-flow programme of MTH-039 are applied to liposome dispersions so vesicle populations are fractionated by hydrodynamic size without a packed stationary phase, with multidetector sizing within the recognised standard scope. Mode (normal versus steric), membrane and recovery conditions condition every reported size, exactly as for general AF4.",
+        "engineering_purpose": "To separate and size liposomal components during pharmaceutical formulation characterisation and quality assessment.",
+        "applications": "Liposome and lipid-nanoparticle analytics in FLD-BI-05 and bioseparations support in FLD-BI-03.",
+        "limitations": "Recognition is for a specific standardised scope only (ASTM E3409-24 context); dilution, membrane interactions, recovery and possible mode inversion bound interpretation, and results outside the recognised scope are not standardised by it.",
+        "related_concepts": [
+          "MTH-039",
+          "MTH-046",
+          "FLD-BI-05"
+        ],
+        "prerequisites": "AF4 operating principle and elution modes (MTH-039); liposome structure and characterisation needs as in FLD-BI-05."
+      },
       "source_ids": [
         "SRC-BI0049"
       ],
@@ -990,7 +1141,19 @@
         "in vitro release testing",
         "MTH-BI-NEW-12"
       ],
-      "definition": "release-rate characterisation",
+      "definition": "In vitro release testing of nanosized products: laboratory measurement of drug-release rate profiles from nanosized carriers under controlled in-vitro conditions, used to characterise formulation release behaviour.",
+      "educational": {
+        "operating_principle": "A nanosized product is held under controlled in-vitro release conditions and the amount of drug released from the carrier is measured over time. The central analytical difficulty is separating released drug from intact nanoparticles without disrupting the carrier, so the separation step can itself generate or suppress apparent release.",
+        "engineering_purpose": "To characterise and compare release-rate profiles between formulations and batches during development and quality control.",
+        "applications": "Nanocarrier and complex dosage-form characterisation in FLD-BI-05, alongside sizing (MTH-045) and composition assays (MTH-027).",
+        "limitations": "Published collection evidence records carrier/release separation as unresolved for these products, and predicting in vivo performance from in vitro release remains an open question. A release profile alone does not establish clinical or in-vivo behaviour.",
+        "related_concepts": [
+          "MTH-045",
+          "MTH-027",
+          "FLD-BI-05"
+        ],
+        "prerequisites": "Nanocarrier structure and release mechanisms as in FLD-BI-05; separation analytics for released versus encapsulated drug."
+      },
       "source_ids": [
         "SRC-BI0031"
       ],
@@ -1004,7 +1167,18 @@
         "biocompatibility testing",
         "MTH-BI-NEW-13"
       ],
-      "definition": "cytotoxicity, sensitisation, irritation and other endpoints",
+      "definition": "Biocompatibility endpoint testing: selection and conduct of biological evaluation endpoints (such as cytotoxicity, sensitisation and irritation) appropriate to a device material's nature and duration of body contact.",
+      "educational": {
+        "operating_principle": "Evaluation determines the acceptability of potential adverse biological responses from contact between device materials and the body. The applicable endpoint set depends on contact site and duration, is addressed to the final finished device including manufacturing, sterilisation and residuals, and proceeds within a risk-management framework before additional testing is commissioned.",
+        "engineering_purpose": "To select the right biological endpoints for a device/contact case, avoiding both under-testing (missed risks) and indiscriminate testing.",
+        "applications": "Biomedical device and biomaterial evaluation in FLD-BI-06, under ISO 10993-family biological evaluation practice.",
+        "limitations": "This entry covers endpoint catalogue and selection logic only: specific test protocols, acceptance limits and standard editions must be sourced per device type before any regulatory use, and none are asserted here.",
+        "related_concepts": [
+          "MTH-048",
+          "FLD-BI-06"
+        ],
+        "prerequisites": "Device contact categorisation and final-device manufacturing state; risk-management framing as in FLD-BI-06."
+      },
       "source_ids": [
         "SRC-BI0043"
       ],
@@ -1018,9 +1192,23 @@
         "microfluidic perfusion",
         "MTH-BI-NEW-14"
       ],
-      "definition": "cell response under controlled transport",
+      "definition": "Microfluidic perfusion and gradient studies: cell-culture experiments in microchannels where controlled perfusion sets shear stress and concentration gradients, used to observe cell responses under defined transport conditions.",
+      "educational": {
+        "operating_principle": "Channel geometry and flow rate set wall shear and solute gradients; together they define the cellular microenvironment, which determines the observed response. Perfusion culture and imposed gradients therefore let transport conditions be varied independently of bulk culture variables, as in organs-on-chips.",
+        "engineering_purpose": "To study cell response as a function of controlled transport, flow and gradient exposure at microscale.",
+        "applications": "Organ-on-chip and cell-culture device studies in FLD-BI-06 (see also the microfluidic chip technology, TEC-011).",
+        "limitations": "Physiological scaling from chip conditions to human tissue response remains unresolved. Chip observations establish response under the imposed microenvironment; they do not by themselves establish in-vivo behaviour.",
+        "related_concepts": [
+          "MTH-047",
+          "TEC-011",
+          "FLD-BI-06",
+          "FLD-EM-03"
+        ],
+        "prerequisites": "Laminar microchannel flow and transport (FLD-EM-03) and cell-culture fundamentals as in FLD-BI-06."
+      },
       "source_ids": [
-        "SRC-BI0043"
+        "SRC-BI0043",
+        "SRC-EM0013"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
@@ -1034,7 +1222,18 @@
         "F0 calculation",
         "MTH-BI-NEW-15"
       ],
-      "definition": "establishing safe process times",
+      "definition": "Thermal-process calculation (D/z/F0): computation of microbial lethality from measured decimal-reduction times D and temperature coefficients z, integrated over a temperature profile into an equivalent-time F value on a stated reference basis.",
+      "educational": {
+        "operating_principle": "D at temperature T is the time for one log10 reduction of the target population under first-order, log-linear inactivation; z is the temperature change that shifts D tenfold, log D_T = log D_ref - (T - T_ref)/z. F0 integrates a whole profile as equivalent minutes at the reference temperature (conventionally 121.1 degC with z = 10 degC): F0 = integral of 10^((T(t)-121.1)/z) dt, with T in degC and time in minutes.",
+        "engineering_purpose": "To set and check thermal process times (sterilisation or pasteurisation contexts) that achieve a defined log reduction without excess severity.",
+        "applications": "Thermal processing and preservation design in FLD-BI-07, where holding time follows from the required log reduction and the stated D/z basis.",
+        "limitations": "D and z are organism- and matrix-specific measured quantities, not universal constants, and non-log-linear tails break simple F integrals. Every F value must state its reference temperature and z basis; no verified numerical D, z or F0 values for a specific food product are asserted in this collection.",
+        "related_concepts": [
+          "MTH-050",
+          "FLD-BI-07"
+        ],
+        "prerequisites": "First-order death kinetics and log reductions; temperature-profile measurement for the product cold point."
+      },
       "source_ids": [
         "SRC-BI0033"
       ],
@@ -1049,9 +1248,22 @@
         "hazard analysis critical control points",
         "MTH-BI-NEW-16"
       ],
-      "definition": "identifying CCPs and critical limits",
+      "definition": "HACCP hazard analysis: a preventive food-safety management system that analyses hazards, sets critical limits at critical control points, and applies monitoring, corrective action, verification and records around them.",
+      "educational": {
+        "operating_principle": "HACCP builds the plan in seven principles: conduct a hazard analysis; determine critical control points (steps where control prevents, eliminates or reduces a hazard to an acceptable level); establish critical limits for each; monitor them; define corrective actions; verify the system; and document procedures and records. Unlike a one-off HAZOP study (MTH-033), it is an owned operational management system with limits and monitoring.",
+        "engineering_purpose": "To prevent food-safety hazards by controlling identified critical points during production, rather than relying on end-product testing.",
+        "applications": "Food process design and operation in FLD-BI-07, following Codex general food-hygiene principles, applied product- and process-specifically.",
+        "limitations": "Application requires product- and process-specific hazard data, a verified flow diagram and sector guidance sourced per application. Identifying a CCP on paper does not control anything until limits, monitoring and corrective actions operate in practice.",
+        "related_concepts": [
+          "MTH-049",
+          "MTH-033",
+          "FLD-BI-07"
+        ],
+        "prerequisites": "Process flow definition and hazard inventory for the specific product/process, as in FLD-BI-07."
+      },
       "source_ids": [
-        "SRC-BI0036"
+        "SRC-BI0036",
+        "SRC-BI0033"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
@@ -1064,7 +1276,19 @@
         "hierarchical decision procedure",
         "MTH-PS-01"
       ],
-      "definition": "Relies on correlations valid only near their calibration range; poor for novel feeds",
+      "definition": "Shortcut design and hierarchical decision procedure: early conceptual-design practice combining an ordered sequence of design decisions with correlation-based shortcut estimates that screen and size flowsheet alternatives before rigorous simulation.",
+      "educational": {
+        "operating_principle": "Two related ideas share this entry and must be distinguished. The hierarchical procedure (Douglas) sequences decisions from coarse to fine - input-output structure, recycle and separation structure, then detailed sizing - eliminating infeasible flowsheets early. Shortcut methods use correlations valid near their calibration range to estimate and screen alternatives cheaply before rigorous simulation.",
+        "engineering_purpose": "To reduce an intractable combinatorial flowsheet space to a few screened structures that merit detailed modelling and optimisation.",
+        "applications": "Conceptual process design and synthesis in FLD-PS-01, feeding rigorous flowsheeting (MTH-052) and optimisation approaches.",
+        "limitations": "Shortcut estimates degrade outside their calibration range and are poor for novel feeds, and the hierarchy is a heuristic decision order, not an optimisation guarantee. Screened-out alternatives reflect the shortcuts used, not proof of infeasibility.",
+        "related_concepts": [
+          "MTH-052",
+          "MTH-054",
+          "FLD-PS-01"
+        ],
+        "prerequisites": "Unit-operation selection basics and conceptual-design problem structure as in FLD-PS-01."
+      },
       "source_ids": [
         "SRC-PS0006"
       ],
@@ -1093,9 +1317,22 @@
         "MPC",
         "MTH-PS-03"
       ],
-      "definition": "Online computation and model fidelity [CLM-PS00029]",
+      "definition": "Model predictive control (MPC): multivariable control that at each sampling instant optimises future manipulated inputs over a prediction horizon using an explicit dynamic model under constraints, applies only the first move, then re-optimises.",
+      "educational": {
+        "operating_principle": "At each sampling instant MPC uses the current state estimate to solve a constrained optimisation over future manipulated inputs across a prediction horizon, applies only the first computed move, and repeats at the next sample with fresh measurements (receding horizon). Handling multivariable coupling and input/state constraints explicitly is what distinguishes MPC from single-loop regulatory control such as PID.",
+        "engineering_purpose": "To control multivariable processes at constrained optima - for example pushing throughput against quality or equipment limits - where unconstrained single-loop control cannot operate.",
+        "applications": "Process control and dynamics in FLD-PS-03, with structured optimisation links to FLD-PS-04 and monitoring/state-estimation links to FLD-PS-07.",
+        "limitations": "Online computation burden and model fidelity are practical limits: MPC requires a model adequate over the horizon and an optimisation solvable within the sampling interval. Stability and feasibility guarantees depend on horizon, terminal conditions and model quality, and are hardest for nonlinear MPC.",
+        "related_concepts": [
+          "MTH-052",
+          "FLD-PS-03",
+          "FLD-PS-04"
+        ],
+        "prerequisites": "Dynamic modelling, feedback control and state estimation basics as in FLD-PS-03."
+      },
       "source_ids": [
-        "SRC-PS0021"
+        "SRC-PS0021",
+        "SRC-PS0022"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
@@ -1123,9 +1360,22 @@
         "LOPA",
         "MTH-PS-05"
       ],
-      "definition": "Requires independence and PFD data; common-cause failure breaks the model",
+      "definition": "Layer of protection analysis (LOPA): semi-quantitative evaluation that credits independent protection layers, each with a probability of failure on demand, against a hazardous scenario to judge whether risk is tolerable.",
+      "educational": {
+        "operating_principle": "Starting from a HAZOP-type scenario, LOPA multiplies the initiating-event frequency by conditional modifiers (such as ignition or exposure probabilities that must also occur for harm) and by the probability of failure on demand of each credited independent protection layer, comparing the result with a tolerable-risk criterion. A layer may be credited only if it is independent of the initiating cause and other layers, effective and auditable.",
+        "engineering_purpose": "To decide whether existing safeguards suffice for a scenario, or whether an additional layer such as a safety-instrumented function is needed.",
+        "applications": "Process hazard evaluation in FLD-PS-05, following scenario identification methods such as HAZOP (MTH-033).",
+        "limitations": "LOPA requires independence and applicable PFD data; common-cause failure breaks the independence the arithmetic assumes. It is order-of-magnitude screening, not a substitute for detailed quantitative risk assessment where rigour is needed.",
+        "related_concepts": [
+          "MTH-033",
+          "MTH-049",
+          "FLD-PS-05"
+        ],
+        "prerequisites": "HAZOP-type scenario identification and safeguard description as in FLD-PS-05."
+      },
       "source_ids": [
-        "SRC-PS0011"
+        "SRC-PS0011",
+        "SRC-PS0012"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
@@ -1471,81 +1721,266 @@
   "processes": [
     {
       "id": "PRC-001",
-      "name": "steam reforming"
+      "name": "steam reforming",
+      "definition": "Steam reforming: reaction of methane (or light hydrocarbons) with steam over a catalyst to produce hydrogen-rich syngas, typically followed by water-gas shift and purification (e.g. pressure-swing adsorption). It is the conventional hydrogen route in FLD-EN-02 that electrolytic green-hydrogen configurations replace; reformer and shift-train design details sit in FLD-EN-02/FLD-PI-08.",
+      "source_ids": [
+        "SRC-EN0008",
+        "SRC-EN0053",
+        "SRC-EN0049"
+      ],
+      "relation_fields": [
+        "FLD-PI-08"
+      ],
+      "mention_fields": [
+        "FLD-EN-02",
+        "FLD-PI-08",
+        "FLD-PS-01"
+      ]
     },
     {
       "id": "PRC-002",
-      "name": "hydrocracking"
+      "name": "hydrocracking",
+      "definition": "Hydrocracking: hydrogen-addition conversion of heavy hydrocarbon fractions over bifunctional catalysts into lighter, higher-quality distillates and fuels. In this collection it appears as a long-running commercial refinery conversion route (FLD-PI-05) and as one side of the hydrogen-addition versus carbon-rejection choice for residues (FLD-PI-06, TOP-PI-22).",
+      "source_ids": [
+        "SRC-PI0019",
+        "SRC-PI0024",
+        "SRC-PI0021"
+      ],
+      "relation_fields": [
+        "FLD-PI-05",
+        "FLD-PI-06"
+      ],
+      "mention_fields": [
+        "FLD-PI-03",
+        "FLD-PI-05",
+        "FLD-PI-06",
+        "FLD-TF-01"
+      ]
     },
     {
       "id": "PRC-003",
-      "name": "distillation"
+      "name": "distillation",
+      "definition": "Distillation: separation by repeated partial vaporisation/condensation exploiting vapour-liquid equilibrium in trayed or packed columns. The separation science (equilibrium stages, reflux trade-offs, efficiency) is FLD-SE-01; crude-oil fractionation in refineries is its principal hydrocarbon application there and in FLD-PI-05 - the process tag denotes the operation, the field denotes which question is asked of it.",
+      "source_ids": [
+        "SRC-PI0019",
+        "SRC-PI0024",
+        "SRC-PI0021"
+      ],
+      "relation_fields": [
+        "FLD-PI-05",
+        "FLD-SE-01"
+      ],
+      "mention_fields": [
+        "FLD-PI-03",
+        "FLD-PI-05",
+        "FLD-PS-06",
+        "FLD-SE-01",
+        "FLD-TF-02"
+      ]
     },
     {
       "id": "PRC-004",
-      "name": "VSA/PSA"
+      "name": "VSA/PSA",
+      "definition": "VSA/PSA (vacuum/pressure swing adsorption): cyclic gas separation in which a solid adsorbent is loaded at elevated pressure and regenerated by pressure reduction (VSA) or purge (PSA), in multi-bed trains with equalisation steps. The registered reference process for FLD-SE-04; cycle design and breakthrough behaviour are that field's object, not the adsorbent material itself (FLD-MA-04).",
+      "source_ids": [
+        "SRC-EN0018",
+        "SRC-SE0005",
+        "SRC-SE0004"
+      ],
+      "relation_fields": [
+        "FLD-SE-04"
+      ],
+      "mention_fields": [
+        "FLD-EN-05",
+        "FLD-SE-04",
+        "FLD-TF-01"
+      ]
     },
     {
       "id": "PRC-005",
-      "name": "RO desalination"
+      "name": "RO desalination",
+      "definition": "RO desalination: reverse-osmosis desalination forcing water through semipermeable membranes against osmotic pressure, in spiral-wound modules with high-pressure pumps and energy-recovery devices. Registered as the reference process in FLD-SE-05 (membrane science) and applied in desalination/reuse trains in FLD-EN-07; membrane transport theory is TOP-SE-13.",
+      "source_ids": [
+        "SRC-SE0007",
+        "SRC-SE0008",
+        "SRC-SE0015"
+      ],
+      "relation_fields": [
+        "FLD-SE-05"
+      ],
+      "mention_fields": [
+        "FLD-SE-05"
+      ]
     },
     {
       "id": "PRC-006",
-      "name": "activated-sludge treatment"
+      "name": "activated-sludge treatment",
+      "definition": "Activated-sludge treatment: aerobic biological wastewater treatment in which microbial flocs (activated sludge) degrade dissolved organics in aerated basins, followed by clarification and solids recycle. Its home field is FLD-EN-07 (water/wastewater engineering); FLD-BI-01 records it as a cross-link only, since fermentation broth treatment is governed by bioreactor-specific vocabulary gaps noted there.",
+      "relation_fields": [],
+      "mention_fields": [
+        "FLD-BI-01"
+      ]
     },
     {
       "id": "PRC-007",
-      "name": "WAG injection"
+      "name": "WAG injection",
+      "definition": "WAG injection: water-alternating-gas enhanced oil recovery alternating water and gas injection slugs to combine sweep (water) with displacement (gas) while controlling mobility. A documented commercial EOR method in FLD-PI-02 (variants: SAG, low-salinity WAG, NWAG/FWAG); coupled CO2 storage aspects cross-reference FLD-EN-05.",
+      "source_ids": [
+        "SRC-PI0005",
+        "SRC-PI0008",
+        "SRC-PI0001"
+      ],
+      "relation_fields": [
+        "FLD-PI-02"
+      ],
+      "mention_fields": [
+        "FLD-PI-01",
+        "FLD-PI-02",
+        "FLD-PI-04"
+      ]
     },
     {
       "id": "PRC-008",
-      "name": "gasification"
+      "name": "gasification",
+      "definition": "Gasification: partial oxidation of solid/liquid carbon feedstocks (coal, biomass, wastes) at high temperature into syngas (CO + H2), whose composition suits fuels, power or chemical synthesis. In this collection: biomass/waste conversion in FLD-EN-03/FLD-EN-08 and waste-to-energy variants; product-slate control (pyrolysis/gasification split) is TOP-EN-05.",
+      "source_ids": [
+        "SRC-EN0033"
+      ],
+      "relation_fields": [
+        "FLD-EN-03",
+        "FLD-EN-08"
+      ],
+      "mention_fields": [
+        "FLD-EN-03",
+        "FLD-EN-08"
+      ]
     },
     {
       "id": "PRC-009",
-      "name": "crystallization"
+      "name": "crystallization",
+      "definition": "Crystallization: formation and recovery of solid crystals from supersaturated solutions or melts by controlled nucleation and growth, with crystal size distribution as the key product quality variable. Home field FLD-SE-06; used where crystallisation serves as a formulation/purification step in FLD-BI-03 and where a food component is crystallised in FLD-BI-07.",
+      "source_ids": [
+        "SRC-BI0003",
+        "SRC-BI0004",
+        "SRC-SE0026"
+      ],
+      "relation_fields": [
+        "FLD-SE-06"
+      ],
+      "mention_fields": [
+        "FLD-BI-03",
+        "FLD-BI-07",
+        "FLD-SE-06"
+      ]
     },
     {
       "id": "PRC-010",
-      "name": "injection moulding"
+      "name": "injection moulding",
+      "definition": "Injection moulding: shaping molten polymer by injecting it into a mould cavity, then packing, holding and cooling (fill-pack-cool cycle) to a solid part. The principal registered industrial shaping process of FLD-MA-02 (SUB-MA-02-02); mold-flow morphology and short-shot limits are TOP-MA-07, distinct from additive manufacturing (FLD-MA-08).",
+      "source_ids": [
+        "SRC-MA0006",
+        "SRC-MA0007",
+        "SRC-RE0024"
+      ],
+      "relation_fields": [
+        "FLD-MA-01",
+        "FLD-MA-02",
+        "FLD-RE-06"
+      ],
+      "mention_fields": [
+        "FLD-MA-01",
+        "FLD-MA-02",
+        "FLD-RE-06"
+      ]
     }
   ],
   "applications": [
     {
       "id": "APP-001",
-      "name": "green hydrogen"
+      "name": "green hydrogen",
+      "definition": "Green hydrogen: hydrogen produced by water electrolysis powered by renewable electricity (alkaline, PEM, solid-oxide or AEM electrolysers), as opposed to fossil reforming routes. Application tag for the low-carbon hydrogen chain in FLD-EN-02 - including electrolyser cost/performance questions (TOP-EN-03) - and for green-ammonia integration in FLD-PI-08.",
+      "source_ids": [
+        "SRC-PI0063",
+        "SRC-PI0069",
+        "SRC-PI0071"
+      ]
     },
     {
       "id": "APP-002",
-      "name": "CO₂ utilization"
+      "name": "CO₂ utilization",
+      "definition": "CO2 utilization: capture of carbon dioxide followed by conversion into fuels, chemicals or materials (e.g. methanol synthesis, Fischer-Tropsch routes), as the utilisation branch of the CCS/CCU chain in FLD-EN-05. Per taxonomy Rule 3, individual capture units are homed in FLD-SE-02/04/05 and tagged APP-002; net emissions benefit depends on boundaries and must be demonstrated (TOP-EN-10).",
+      "source_ids": [
+        "SRC-EN0033",
+        "SRC-MA0018",
+        "SRC-MA0020"
+      ]
     },
     {
       "id": "APP-003",
-      "name": "light olefins"
+      "name": "light olefins",
+      "definition": "Light olefins: ethylene, propylene and butylenes as petrochemical intermediates feeding polymer and chemical production, produced principally via steam cracking and FCC in refineries (FLD-PI-05). The application tag denotes the product slate/integration question (TOP-PI-21), including FCC-severity trade-offs against gasoline yield and catalyst life.",
+      "source_ids": [
+        "SRC-PI0005",
+        "SRC-PI0008",
+        "SRC-PI0001"
+      ]
     },
     {
       "id": "APP-004",
-      "name": "water reuse"
+      "name": "water reuse",
+      "definition": "Water reuse: reclamation of treated wastewater for further beneficial use (irrigation, industrial supply, groundwater recharge or potable reuse trains) in FLD-EN-07. Distinct from APP-005: reuse denotes the downstream purpose and its quality targets (pathogens, micropollutants), served by treatment trains including membrane bioreactors (TOP-EN-14).",
+      "source_ids": [
+        "SRC-EN0033"
+      ]
     },
     {
       "id": "APP-005",
-      "name": "wastewater treatment"
+      "name": "wastewater treatment",
+      "definition": "Wastewater treatment: purification of municipal/industrial effluents to discharge or reuse standards by biological, physical and chemical unit operations (activated sludge PRC-006, membrane and advanced-oxidation processes). Home context FLD-EN-07; also a documented application context for nanozyme oxidation in FLD-MA-03 and a cross-link for fermentation effluents in FLD-BI-01.",
+      "source_ids": [
+        "SRC-MA0047",
+        "SRC-MA0048",
+        "SRC-MA0045"
+      ]
     },
     {
       "id": "APP-006",
-      "name": "pharmaceutical manufacturing"
+      "name": "pharmaceutical manufacturing",
+      "definition": "Pharmaceutical manufacturing: production of drug substances and dosage forms, including fermentation-derived biologics, formulated nanocarriers and their purification/QC. Primary application tag across FLD-BI-01/02/03/05; no dosage-form-specific process record exists in v1 vocabulary, which the field documents record as a gap rather than filling by invention.",
+      "source_ids": [
+        "SRC-RE0003",
+        "SRC-RE0001",
+        "SRC-RE0040"
+      ]
     },
     {
       "id": "APP-007",
-      "name": "energy storage"
+      "name": "energy storage",
+      "definition": "Energy storage: technologies storing energy for later delivery across electrochemical (batteries/fuel cells, FLD-EN-01), thermal (FLD-EN-04), hydrogen (FLD-EN-02) and subsurface (FLD-PI-07) classes. As an application tag it groups end-use questions (duration, efficiency, cost) that cut across device fields; specific mechanisms remain homed in those fields.",
+      "source_ids": [
+        "SRC-MA0022",
+        "SRC-MA0036",
+        "SRC-PI0055"
+      ]
     },
     {
       "id": "APP-008",
-      "name": "food packaging"
+      "name": "food packaging",
+      "definition": "Food packaging: packaging and labelling systems that protect food quality/safety and extend shelf life (including modified atmospheres), regulated as part of food-safety control. Application context in FLD-BI-07 (TOP-BI-31) and a downstream context for barrier nanomaterials in FLD-MA-05; it is not the primary application of fermentation or drug-delivery fields.",
+      "source_ids": [
+        "SRC-BI0033",
+        "SRC-BI0034",
+        "SRC-BI0036"
+      ]
     },
     {
       "id": "APP-009",
-      "name": "soil remediation"
+      "name": "soil remediation",
+      "definition": "Soil remediation: application area concerned with removal, containment or treatment of pollutants in contaminated soils. No field in this collection develops soil remediation as a primary object (recorded only as out-of-scope/cross-cutting solids handling in FLD-TF-06); the tag is retained for vocabulary completeness and no serving-field claim is made beyond recorded relations.",
+      "source_ids": [
+        "SRC-TF0004",
+        "SRC-TF0024"
+      ]
     }
   ],
   "scales": [

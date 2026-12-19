@@ -16,6 +16,8 @@ import auditSemantics from '../../data/audit_semantics.json';
 import relations from '../../data/relations.json';
 import links from '../../data/links.json';
 import faculty from '../../data/faculty.json';
+import publinks from '../../data/publinks.json';
+import facultyTopics from '../../data/faculty_topics.json';
 import vocab from '../../data/vocab.json';
 import meta from '../../data/meta.json';
 import fieldGuides from '../../data/field_guides.json';
@@ -89,6 +91,44 @@ const peopleGroups = TIER_ORDER
   .filter(g => g.people.length);
 const peopleOther = fieldPeople.filter((x: any) => !TIER_ORDER.includes(String(x.l.tier || '').toUpperCase()));
 if (peopleOther.length) peopleGroups.push({ tier: 'OTHER', label: 'Other recorded tier', people: peopleOther });
+// Iteration 66 (question-to-researcher relevance governance): the
+// canonical model records researcher mappings only to fields
+// (faculty_field_links), never to topics, subfields, or individual
+// questions, and no claim targets a question. Classification is
+// therefore computed here, in the presentation layer only, from
+// recorded data: every researcher in the parent-field list below is
+// PARENT-FIELD CONTEXT (level 3 of the governance rule), grouped by
+// mapping tier; no direct question evidence (level 1) exists in this
+// release. Topic-level evidence (level 2) is shown separately above
+// the parent-field list only where the Iteration 68 governed
+// faculty-topic register has activated a mapping for this topic.
+// Counts of linked publications use the same active-links rule as
+// the researcher profile page (publinks excluding
+// exclude_from_active_statistics), so the number shown here matches
+// the profile's "Publication links" figure. Canonical scientific
+// data is unchanged. Rule: Reports/
+// ITERATION_66_QUESTION_RESEARCHER_GOVERNANCE_AND_HYGIENE/
+// RELEVANCE_GOVERNANCE_RULE.md; validator:
+// Scripts/validate_question_researcher_relevance.py.
+const activePubCountByFaculty = new Map<string, number>();
+for (const l of (publinks as any[])) {
+  if (!l.exclude_from_active_statistics) {
+    activePubCountByFaculty.set(l.faculty_id, (activePubCountByFaculty.get(l.faculty_id) || 0) + 1);
+  }
+}
+const pubCountText = (facultyId: string): string => {
+  const n = activePubCountByFaculty.get(facultyId) || 0;
+  if (n === 0) return 'no linked publication recorded';
+  return `${n} linked publication${n === 1 ? '' : 's'} recorded`;
+};
+// Iteration 68 (governed activation): activated faculty-topic mappings
+// for this question's topic, exported from the internal governed
+// register (Scripts/build_faculty_topic_register.py). Topic-level
+// evidence only — never direct question-level relevance.
+const topicResearchers: any[] = ((facultyTopics as any[]) || [])
+  .filter((m: any) => m.topic_id === item.topic_id)
+  .map((m: any) => ({ m, p: (faculty as any[]).find(f => f.id === m.faculty_id) }))
+  .filter((x: any) => x.p);
 const related: any[] = [];
 if (topic) related.push({ label: `Research topic: ${topic.name}`, href: `topics/${topic.id}/`, note: topic.description });
 if (field) related.push({ label: `Parent field: ${field.name}`, href: `fields/${field.id}/`, note: field.scope_design });
@@ -161,17 +201,42 @@ if (field) related.push({ label: 'More registered questions in this field', href
     <ul class="clean">{topicClaims.map((c: any) => <li><a class="mono small" href={base + 'claims/' + c.id + '/'}>{c.id}</a> <span class="small">{c.statement}</span></li>)}</ul>
   </>}
 
+  {topicResearchers.length > 0 && (
+    <section aria-labelledby="q-topic-researchers-heading">
+      <h2 id="q-topic-researchers-heading">Researchers recorded for this topic</h2>
+      <p class="small muted">Governed topic-level evidence: each researcher below has supporting publications recorded against <strong>{topic?.name}</strong> in the faculty–topic register. This is evidence about the <strong>topic</strong>, not about this specific question — nobody here is shown as working on this question. Open a supporting publication to inspect the evidence.</p>
+      <ul class="clean">
+        {topicResearchers.map(({m, p}: any) => <li>
+          <a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span> <span class="small muted">· {institutionLabel(p.university)}</span>
+          <div class="small">Supporting publications: {(m.supporting_publications || []).map((sp: any, i: number) => <span><a href={base + 'publications/' + sp.publication_id + '/'}>{sp.title || sp.publication_id}</a> <span class="mono muted small">({sp.publication_id})</span>{i < (m.supporting_publications || []).length - 1 ? '; ' : ''}</span>)}</div>
+          <div class="small muted">Basis: {m.independent_supporting_publications} independent supporting publication{m.independent_supporting_publications === 1 ? '' : 's'} recorded for this topic mapping.</div>
+        </li>)}
+      </ul>
+    </section>
+  )}
+
   <h2>Researchers mapped to the parent field</h2>
   {fieldPeople.length ? <>
-    <p class="small muted">All {fieldPeople.length} researchers below are mapped to the <strong>parent field</strong> ({field?.name}), grouped by mapping tier. <strong>None is shown as working specifically on this question</strong> — the collection records no question-level researcher relevance. To judge relevance, open a profile and check which publications ground its field mapping. A mapping is a coverage fact about this collection — not a recommendation of a supervisor or thesis topic.</p>
+    <section class="panel info" aria-labelledby="q-researcher-relevance-heading">
+      <h3 id="q-researcher-relevance-heading">How researcher relevance is recorded on this page</h3>
+      <ul class="clean">
+        <li><strong>Direct evidence for this specific question:</strong> none recorded — for this question or any other in this release. No researcher or publication is linked to an individual research question, so <strong>nobody below is presented as working on this question</strong>.</li>
+        <li><strong>Related topic or subfield:</strong> {topicResearchers.length ? <>recorded for this topic — see “Researchers recorded for this topic” above. Topic-level evidence is not evidence of work on this specific question.</> : <>not recorded for this topic. Researcher mappings in this collection are recorded to fields, and to topics for only a small number of topics; no qualifying topic mapping is recorded here, and none is inferred from field membership.</>}</li>
+        <li><strong>Parent-field context:</strong> all {fieldPeople.length} researchers below are mapped to this question's parent field ({field?.name}), grouped by mapping tier. A tier describes the recorded evidence for that field mapping — it is a coverage fact about this collection, not a recommendation of a supervisor or thesis topic.</li>
+      </ul>
+      <p class="small muted">Why is a researcher listed here? Because the collection records a faculty–field mapping to {field?.name}. The linked-publication count beside each name is that researcher's recorded publication links (the same figure as on their profile); open the profile to inspect those publications and the basis of the mapping before judging relevance to your own interests.</p>
+    </section>
     {peopleGroups.map((g: any) => <>
       <h3>{g.label} ({g.people.length})</h3>
       <ul class="clean">
-        {g.people.map(({l, p}: any) => <li><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span> <span class="small muted">· {institutionLabel(p.university)}</span></li>)}
+        {g.people.map(({l, p}: any) => <li><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span> <span class="small muted">· {institutionLabel(p.university)} · {pubCountText(p.id)}</span></li>)}
       </ul>
     </>)}
     <p class="small muted"><a href={base + 'faculty/?field=' + field?.id}>Browse all researchers for this field with filters →</a></p>
-  </> : <p class="muted">No researcher is mapped to the parent field in the current evidence.</p>}
+  </> : <section class="panel info" aria-labelledby="q-researcher-relevance-heading">
+      <h3 id="q-researcher-relevance-heading">No supported researcher identified for this field</h3>
+      <p class="small">No researcher is mapped to this question's parent field ({field?.name}) in this collection, so no researcher can be listed here without inventing a relationship. This is a gap in the recorded evidence — not evidence that nobody works in this area. The topic and field pages linked above are the available starting points.</p>
+    </section>}
 
   {siblings.length > 0 && <>
     <h2>Other questions in this topic</h2>

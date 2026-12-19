@@ -156,6 +156,6 @@ surfactant + builder (e.g. zeolite) -> detergent product  CLM-MA00113
 | MTH-026 | uses_method | Rheometry measures yield stress and viscosity |
 | MTH-020, MTH-019 | uses_method | Microscopy and XPS assess dispersion and surface chemistry |
 
-**Claim IDs used:** CLM-MA00064, CLM-MA00078, CLM-MA00079, CLM-MA00080, CLM-MA00081, CLM-MA00082, CLM-MA00083, CLM-MA00084, CLM-MA00085, CLM-MA00086, CLM-MA00087, CLM-MA00088.
+**Claim IDs used:** CLM-MA00037, CLM-MA00038, CLM-MA00064, CLM-MA00078, CLM-MA00079, CLM-MA00080, CLM-MA00081, CLM-MA00082, CLM-MA00083, CLM-MA00084, CLM-MA00085, CLM-MA00086, CLM-MA00087, CLM-MA00088, CLM-MA00110, CLM-MA00111, CLM-MA00112, CLM-MA00113, CLM-MA00114.
 
-*Note: claim_count in front matter counts the 11 claims whose `target_id` is FLD-MA-07 or one of its subfields. CLM-MA00064 is a cross-field marker from FLD-MA-05. The Dupré and tortuous-path/Herschel–Bulkley equations are standard models presented with variables, assumptions and significance; only the qualitative mechanisms are claimed from the cited reviews. Adhesives, inks and detergents are now evidenced in §B–§D and no commercial names, prices, market values, production volumes or formal maturity levels are asserted.*
+*Note: claim_count in front matter = distinct CLM IDs cited in this document (19; field- and subfield-targeted claims alike). CLM-MA00064 is a cross-field marker also cited from FLD-MA-05. The Dupré and tortuous-path/Herschel–Bulkley equations are standard models presented with variables, assumptions and significance; only the qualitative mechanisms are claimed from the cited reviews. Adhesives, inks and detergents are now evidenced in §B–§D and no commercial names, prices, market values, production volumes or formal maturity levels are asserted.*

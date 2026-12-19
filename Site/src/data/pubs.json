@@ -4283,32 +4283,6 @@
     "doi_value": "10.1038/s41598-026-49719-1"
   },
   {
-    "id": "PUB-0166",
-    "faculty_id": "AUT-009",
-    "title": "Novel blue hydrogen production process through chemical looping water splitting with sorption enhanced—steam methane reforming (CLWS+ SE-SMR) coupling",
-    "year": "2026",
-    "journal": "Scientific Reports",
-    "doi": "DOI_NOT_AVAILABLE",
-    "authors": "Zainab Khoja Neamah; Rouein Halladj; Mohammad Rahmani; Abdolaziz Edrisi",
-    "type": "",
-    "research_topic_source": "اعلامی: catalyst science، nanocatalysts، SAPO-34/ZSM-5، blue hydrogen، population balance. عملی: سنتز/تبلور زئولیت و MOF، population balance، blue H₂ با chemical looping، کاتالیست ساختاریافته (electrospun)، nitrogen photofixation. پایدار + گسترش هیدروژن. [Confirmed — U-AUT-00, U-AUT-01, U-AUT-03/A50",
-    "publication_status": "Not qualified in source",
-    "source_ids_parent": [
-      "U-AUT-03",
-      "U-AUT-04"
-    ],
-    "notes_source": "Representative publication from the source faculty table (sample, not a complete publication list).",
-    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
-    "authorship_verification_date": "2026-12-12",
-    "authorship_source_url": "https://api.crossref.org/works?query.bibliographic=Novel%20blue%20hydrogen%20production%20process%20through%20chemical%20looping%20water%20splitting%20with%20sorption%20enhanced%E2%80%94steam%20methane%20reforming%20%28CLWS%2B%20SE-SMR%29%20coupling&rows=5",
-    "doi_status": "PLACEHOLDER_DOI_CONFIRMED",
-    "candidate_doi_from_title_search": "10.1038/s41598-026-49719-1",
-    "authorship_note": "CANDIDATE author list from bibliographic search; near-exact title match (similarity 1.000, basis: registered-title is a prefix of the CrossRef title (subtitle/suffix omitted)); DOI NOT assigned. All linked faculty surnames present in candidate list, but identity is i;",
-    "doi_status_normalized": "DOI_NOT_AVAILABLE",
-    "doi_value": null,
-    "doi_legacy_value": "DOI_NOT_AVAILABLE"
-  },
-  {
     "id": "PUB-0167",
     "faculty_id": "AUT-010",
     "title": "Application of the Alinaghipour–Falamaki Theory to Mesoporous Materials: Algorithm and Computational Code",

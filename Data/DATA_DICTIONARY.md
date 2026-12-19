@@ -50,9 +50,9 @@ This dictionary documents canonical entities, identifiers, relationships, status
 
 Claim types: `VERIFIED_FACT`, `QUANTITATIVE_EXTRACTED`, `DERIVED`, `INTERPRETATION`, `ASSUMPTION`, `UNCERTAIN`.
 
-Faculty evidence strength: `DIRECT_PRIMARY`, `DIRECT_OFFICIAL`, `CORROBORATED_SECONDARY`, `SINGLE_SECONDARY`, `INFERRED`, `INSUFFICIENT`.
+Faculty evidence strength: `DIRECT_PRIMARY`, `DIRECT_OFFICIAL`, `CORROBORATED_SECONDARY`, `SINGLE_SECONDARY`, `INFERRED`, `INSUFFICIENT`. `DIRECT_PRIMARY` denotes a primary link derived from a publication-title match in the recorded publication sample with a canonical source reference, usually with declared/core-area corroboration recorded in the link's `signals` (see release `STATUS_SEMANTICS.md`, Stages 8 and 10); it does not by itself verify a sustained research programme in the field.
 
-Confidence: `High`, `Medium`, `Low` — describes evidence quality for the mapping, **not** research or professor quality.
+Confidence: `High`, `Medium`, `Low` — describes evidence quality for the mapping, **not** research or professor quality. In the derived website view, displayed confidence (`display_confidence`) caps thin publication-title-match primaries at `Medium` (Iteration 73 rule in `STATUS_SEMANTICS.md` Stage 10); the recorded `confidence` value is unchanged in release records and downloads.
 
 Source tiers: `S1` primary peer-reviewed, `S2` review, `S3` textbook/reference, `S4` official institution/standards, `S5` government/inter-governmental, `S6` industrial/vendor/patent, `S7` scientific database/index, `S8` restricted science communication. Parent tiers `T1`/`T2` exist only in the source crosswalk.
 

@@ -34,7 +34,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-02",
@@ -56,7 +57,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-03",
@@ -78,7 +80,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-05",
@@ -101,7 +104,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-02",
@@ -125,7 +129,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-04",
@@ -149,7 +154,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-02",
@@ -173,7 +179,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-01",
@@ -195,7 +202,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -221,7 +229,8 @@
           "declared_area_hit": false,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -272,7 +281,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-EM-06",
@@ -301,7 +311,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0005:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-02",
@@ -330,7 +341,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0005:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-01",
@@ -356,7 +368,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -380,7 +393,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-08",
@@ -404,7 +418,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-06",
@@ -426,7 +441,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -450,7 +466,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PI-05",
@@ -472,7 +489,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -521,7 +539,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-05",
@@ -545,7 +564,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-03",
@@ -567,7 +587,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-01",
@@ -591,7 +612,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -616,7 +638,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -666,7 +689,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-PI-01",
@@ -694,7 +718,8 @@
           "declared_area_hit": true,
           "evidence_rows": 7,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-PS-04",
@@ -723,7 +748,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0008:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -749,7 +775,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -773,7 +800,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -828,7 +856,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0009:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-04",
@@ -857,7 +886,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0010:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -883,7 +913,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-04",
@@ -905,7 +936,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -929,7 +961,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -953,7 +986,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PI-07",
@@ -975,7 +1009,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -1032,7 +1067,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0012:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-01",
@@ -1057,7 +1093,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -1083,7 +1120,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-04",
@@ -1107,7 +1145,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -1162,7 +1201,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0013:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -1186,7 +1226,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-01",
@@ -1208,7 +1249,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-02",
@@ -1231,7 +1273,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-03",
@@ -1259,7 +1302,8 @@
         "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
         "attribution_status": "UNVERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0014:ambiguous authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship.",
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -1317,7 +1361,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0016:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -1341,7 +1386,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-05",
@@ -1365,7 +1411,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-02",
@@ -1387,7 +1434,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-05",
@@ -1409,7 +1457,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-02",
@@ -1433,7 +1482,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -1457,7 +1507,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-TF-02",
@@ -1479,7 +1530,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -1528,7 +1580,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-04",
@@ -1551,7 +1604,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-07",
@@ -1573,7 +1627,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-01",
@@ -1596,7 +1651,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -1620,7 +1676,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-TF-06",
@@ -1641,7 +1698,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -1689,7 +1747,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-03",
@@ -1712,7 +1771,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-01",
@@ -1735,7 +1795,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -1760,7 +1821,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PI-05",
@@ -1781,7 +1843,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -1830,7 +1893,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-06",
@@ -1852,7 +1916,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -1874,7 +1939,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-08",
@@ -1898,7 +1964,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -1922,7 +1989,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-TF-06",
@@ -1944,7 +2012,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -1998,7 +2067,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0024:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -2023,7 +2093,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-01",
@@ -2046,7 +2117,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-06",
@@ -2069,7 +2141,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -2092,7 +2165,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -2146,7 +2220,8 @@
         },
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0025:verified authorship/placeholder DOI confirmed; PUB-0026:placeholder DOI confirmed/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-05",
@@ -2176,7 +2251,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0025:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -2200,7 +2276,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-03",
@@ -2224,7 +2301,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -2248,7 +2326,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-SE-06",
@@ -2269,7 +2348,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -2321,7 +2401,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0027:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -2351,7 +2432,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0028:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EM-01",
@@ -2379,7 +2461,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0028:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-02",
@@ -2407,7 +2490,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0027:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -2433,7 +2517,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-06",
@@ -2456,7 +2541,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-03",
@@ -2481,7 +2567,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -2504,7 +2591,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-EN-05",
@@ -2526,7 +2614,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -2581,7 +2670,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0030:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-03",
@@ -2611,7 +2701,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0030:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-05",
@@ -2639,7 +2730,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0029:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -2663,7 +2755,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -2686,7 +2779,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -2739,7 +2833,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0031:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -2763,7 +2858,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-03",
@@ -2786,7 +2882,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -2808,7 +2905,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-RE-02",
@@ -2828,7 +2926,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-SE-05",
@@ -2849,7 +2948,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -2901,7 +3001,8 @@
         },
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0032:verified authorship/placeholder DOI confirmed; PUB-0033:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-03",
@@ -2929,7 +3030,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0033:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -2956,7 +3058,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -2978,7 +3081,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -3033,7 +3137,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0034:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-04",
@@ -3061,7 +3166,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0035:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -3085,7 +3191,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -3108,7 +3215,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -3131,7 +3239,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-TF-03",
@@ -3151,7 +3260,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -3203,7 +3313,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0036:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-05",
@@ -3233,7 +3344,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0036:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -3259,7 +3371,8 @@
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
         },
-        "audit_note": "Sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY is not retained on this evidence alone."
+        "audit_note": "Sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY is not retained on this evidence alone.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-05",
@@ -3282,7 +3395,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-02",
@@ -3313,7 +3427,8 @@
         "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
         "attribution_status": "UNVERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0037:placeholder DOI confirmed/placeholder DOI confirmed",
-        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship.",
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -3336,7 +3451,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-MA-03",
@@ -3358,7 +3474,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -3413,7 +3530,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0039:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -3438,7 +3556,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -3461,7 +3580,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-02",
@@ -3484,7 +3604,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -3541,7 +3662,8 @@
         },
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0040:verified authorship/placeholder DOI confirmed; PUB-0041:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-TF-03",
@@ -3571,7 +3693,8 @@
         },
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0040:verified authorship/placeholder DOI confirmed; PUB-0041:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -3596,7 +3719,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-08",
@@ -3618,7 +3742,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -3672,7 +3797,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0043:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-04",
@@ -3702,7 +3828,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0042:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -3726,7 +3853,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -3779,7 +3907,8 @@
         },
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0044:verified authorship/placeholder DOI confirmed; PUB-0045:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -3804,7 +3933,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -3859,7 +3989,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0046:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -3884,7 +4015,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -3907,7 +4039,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -3960,7 +4093,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0048:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -3985,7 +4119,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-01",
@@ -4013,7 +4148,8 @@
         "attribution_status": "INSUFFICIENT_EVIDENCE_TO_ASSESS",
         "evidence_basis": "PUB-0047:verified authorship/placeholder DOI confirmed; PUB-0048:verified authorship/placeholder DOI confirmed",
         "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No declared/core-area corroboration or fewer than two evidence rows; PRIMARY not defensible.",
-        "audit_note": "PRIMARY not retained — No declared/core-area corroboration or fewer than two evidence rows; PRIMARY not defensible. Declared/core-area corroboration retained as SECONDARY."
+        "audit_note": "PRIMARY not retained — No declared/core-area corroboration or fewer than two evidence rows; PRIMARY not defensible. Declared/core-area corroboration retained as SECONDARY.",
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -4036,7 +4172,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -4084,7 +4221,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-03",
@@ -4107,7 +4245,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -4157,7 +4296,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EM-03",
@@ -4183,7 +4323,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-BI-05",
@@ -4212,7 +4353,8 @@
         "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
         "attribution_status": "UNVERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0051:placeholder DOI confirmed/placeholder DOI confirmed",
-        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship.",
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -4237,7 +4379,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-MA-08",
@@ -4259,7 +4402,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -4312,7 +4456,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0053:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-07",
@@ -4342,7 +4487,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0053:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-05",
@@ -4371,7 +4517,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0054:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-04",
@@ -4400,7 +4547,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0053:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -4426,7 +4574,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-03",
@@ -4448,7 +4597,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-07",
@@ -4472,7 +4622,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -4529,7 +4680,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0055:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-08",
@@ -4558,7 +4710,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0055:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -4582,7 +4735,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -4604,7 +4758,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-MA-03",
@@ -4625,7 +4780,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -4677,7 +4833,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0057:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -4707,7 +4864,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0058:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -4732,7 +4890,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -4754,7 +4913,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-SE-05",
@@ -4774,7 +4934,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -4822,7 +4983,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-02",
@@ -4851,7 +5013,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0060:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-03",
@@ -4879,7 +5042,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-PS-04",
@@ -4904,7 +5068,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-02",
@@ -4932,7 +5097,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0060:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -4956,7 +5122,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -4979,7 +5146,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -5031,7 +5199,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0061:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-03",
@@ -5061,7 +5230,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0061:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -5086,7 +5256,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-05",
@@ -5111,7 +5282,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-05",
@@ -5134,7 +5306,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -5158,7 +5331,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PS-01",
@@ -5179,7 +5353,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -5227,7 +5402,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EM-03",
@@ -5249,7 +5425,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-03",
@@ -5271,7 +5448,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -5293,7 +5471,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-MA-03",
@@ -5315,7 +5494,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-TF-02",
@@ -5335,7 +5515,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -5387,7 +5568,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0065:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -5413,7 +5595,8 @@
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
         },
-        "audit_note": "Sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY is not retained on this evidence alone."
+        "audit_note": "Sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY is not retained on this evidence alone.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-01",
@@ -5435,7 +5618,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-05",
@@ -5457,7 +5641,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -5505,7 +5690,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -5560,7 +5746,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0067:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -5585,7 +5772,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-05",
@@ -5608,7 +5796,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-07",
@@ -5630,7 +5819,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-08",
@@ -5652,7 +5842,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -5674,7 +5865,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-MA-02",
@@ -5697,7 +5889,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-MA-06",
@@ -5717,7 +5910,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -5770,7 +5964,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0069:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -5794,7 +5989,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -5816,7 +6012,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-TF-02",
@@ -5836,7 +6033,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -5889,7 +6087,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0071:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-06",
@@ -5918,7 +6117,8 @@
         },
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0070:verified authorship/placeholder DOI confirmed; PUB-0071:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -5942,7 +6142,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -5995,7 +6196,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "VERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0072:verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration."
+        "primary_evidence_review": "RETAIN_PRIMARY — At least one cited publication has a verified author-token match plus declared/core-area corroboration.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -6020,7 +6222,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -6073,7 +6276,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0075:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EM-03",
@@ -6102,7 +6306,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0075:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-03",
@@ -6130,7 +6335,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0074:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -6155,7 +6361,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-BI-06",
@@ -6177,7 +6384,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EM-02",
@@ -6200,7 +6408,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-01",
@@ -6223,7 +6432,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -6277,7 +6487,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0077:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -6301,7 +6512,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-04",
@@ -6323,7 +6535,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -6379,7 +6592,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0079:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -6405,7 +6619,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-02",
@@ -6429,7 +6644,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -6453,7 +6669,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -6477,7 +6694,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -6526,7 +6744,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-BI-06",
@@ -6552,7 +6771,8 @@
           "declared_area_hit": true,
           "evidence_rows": 8,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -6602,7 +6822,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [],
@@ -6626,7 +6847,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-EN-03",
@@ -6648,7 +6870,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-TF-01",
@@ -6668,7 +6891,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-TF-06",
@@ -6688,7 +6912,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -6744,7 +6969,8 @@
           "declared_area_hit": false,
           "evidence_rows": 9,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -6773,7 +6999,8 @@
           "declared_area_hit": false,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-02",
@@ -6798,7 +7025,8 @@
           "declared_area_hit": false,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-03",
@@ -6825,7 +7053,8 @@
           "declared_area_hit": false,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-04",
@@ -6848,7 +7077,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-07",
@@ -6871,7 +7101,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -6923,7 +7154,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-EN-01",
@@ -6950,7 +7182,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -6975,7 +7208,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-05",
@@ -6998,7 +7232,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -7049,7 +7284,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-02",
@@ -7075,7 +7311,8 @@
           "declared_area_hit": true,
           "evidence_rows": 9,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-03",
@@ -7100,7 +7337,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -7123,7 +7361,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-EN-02",
@@ -7144,7 +7383,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -7192,7 +7432,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-08",
@@ -7213,7 +7454,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-02",
@@ -7236,7 +7478,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -7257,7 +7500,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -7303,7 +7547,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PI-04",
@@ -7323,7 +7568,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -7376,7 +7622,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0091:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [],
@@ -7400,7 +7647,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PS-03",
@@ -7422,7 +7670,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -7474,7 +7723,8 @@
         },
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0092:partially verified authorship/placeholder DOI confirmed; PUB-0093:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-09",
@@ -7502,7 +7752,8 @@
         },
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0092:partially verified authorship/placeholder DOI confirmed; PUB-0093:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [],
@@ -7526,7 +7777,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PS-01",
@@ -7548,7 +7800,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -7599,7 +7852,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -7624,7 +7878,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -7674,7 +7929,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-EN-03",
@@ -7699,7 +7955,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -7723,7 +7980,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -7747,7 +8005,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -7794,7 +8053,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-MA-06",
@@ -7815,7 +8075,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -7862,7 +8123,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-02",
@@ -7892,7 +8154,8 @@
         "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
         "attribution_status": "UNVERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0100:placeholder DOI confirmed/placeholder DOI confirmed",
-        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship.",
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -7915,7 +8178,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -7964,7 +8228,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-EN-02",
@@ -7989,7 +8254,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -8016,7 +8282,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -8038,7 +8305,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-TF-03",
@@ -8058,7 +8326,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -8108,7 +8377,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-03",
@@ -8137,7 +8407,8 @@
         "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
         "attribution_status": "UNVERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0104:placeholder DOI confirmed/placeholder DOI confirmed",
-        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship.",
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -8159,7 +8430,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -8212,7 +8484,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -8239,7 +8512,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -8289,7 +8563,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-RE-02",
@@ -8314,7 +8589,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-05",
@@ -8338,7 +8614,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -8363,7 +8640,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-02",
@@ -8387,7 +8665,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-04",
@@ -8409,7 +8688,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -8431,7 +8711,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -8479,7 +8760,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-02",
@@ -8503,7 +8785,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -8529,7 +8812,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [],
@@ -8552,7 +8836,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-TF-04",
@@ -8572,7 +8857,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -8622,7 +8908,8 @@
           "evidence_rows": 8,
           "coauthor_publication_hits": 0
         },
-        "audit_note": "Crossref author list for DOI 10.1007/s11242-025-02193-1 contains neither 'Hassan' nor 'Mahani'. Attribution to SUT-019 is UNVERIFIED; excluded from active statistics. Original attribution retained only as legacy provenance; no replacement faculty guessed."
+        "audit_note": "Crossref author list for DOI 10.1007/s11242-025-02193-1 contains neither 'Hassan' nor 'Mahani'. Attribution to SUT-019 is UNVERIFIED; excluded from active statistics. Original attribution retained only as legacy provenance; no replacement faculty guessed.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-02",
@@ -8644,7 +8931,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -8668,7 +8956,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -8716,7 +9005,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-MA-06",
@@ -8740,7 +9030,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [],
@@ -8763,7 +9054,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -8812,7 +9104,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-PI-01",
@@ -8840,7 +9133,8 @@
           "declared_area_hit": false,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -8864,7 +9158,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -8910,7 +9205,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-03",
@@ -8936,7 +9232,8 @@
         "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
         "attribution_status": "UNVERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0119:ambiguous authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -8962,7 +9259,8 @@
         "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
         "attribution_status": "UNVERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0119:ambiguous authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship.",
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -9011,7 +9309,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-05",
@@ -9037,7 +9336,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-RE-06",
@@ -9065,7 +9365,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0122:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -9088,7 +9389,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-07",
@@ -9112,7 +9414,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -9136,7 +9439,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -9185,7 +9489,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-BI-04",
@@ -9208,7 +9513,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -9233,7 +9539,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-04",
@@ -9256,7 +9563,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -9305,7 +9613,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-07",
@@ -9326,7 +9635,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-05",
@@ -9347,7 +9657,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -9371,7 +9682,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PI-04",
@@ -9391,7 +9703,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-RE-02",
@@ -9413,7 +9726,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -9460,7 +9774,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -9490,7 +9805,8 @@
         "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
         "attribution_status": "UNVERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0126:placeholder DOI confirmed/placeholder DOI confirmed",
-        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship.",
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -9512,7 +9828,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -9558,7 +9875,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -9607,7 +9925,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-MA-06",
@@ -9635,7 +9954,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0129:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -9661,7 +9981,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-BI-06",
@@ -9684,7 +10005,8 @@
           "declared_area_hit": false,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -9707,7 +10029,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -9754,7 +10077,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-03",
@@ -9776,7 +10100,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -9825,7 +10150,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -9872,7 +10198,8 @@
           "declared_area_hit": true,
           "evidence_rows": 2,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-02",
@@ -9899,7 +10226,8 @@
         "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
         "attribution_status": "UNVERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0134:placeholder DOI confirmed/placeholder DOI confirmed",
-        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship.",
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -9922,7 +10250,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PS-05",
@@ -9943,7 +10272,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-TF-01",
@@ -9964,7 +10294,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -10014,7 +10345,8 @@
           "declared_area_hit": false,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-01",
@@ -10040,7 +10372,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [],
@@ -10063,7 +10396,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -10113,7 +10447,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-PS-04",
@@ -10140,7 +10475,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -10164,7 +10500,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-09",
@@ -10187,7 +10524,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-04",
@@ -10210,7 +10548,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -10233,7 +10572,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -10281,7 +10621,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-EN-07",
@@ -10310,7 +10651,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -10337,7 +10679,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -10361,7 +10704,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-EN-03",
@@ -10381,7 +10725,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PI-05",
@@ -10403,7 +10748,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -10456,7 +10802,8 @@
           "declared_area_hit": true,
           "evidence_rows": 7,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-EM-03",
@@ -10484,7 +10831,8 @@
           "declared_area_hit": true,
           "evidence_rows": 9,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-PS-07",
@@ -10511,7 +10859,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -10538,7 +10887,8 @@
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
         },
-        "audit_note": "Sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY is not retained on this evidence alone."
+        "audit_note": "Sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY is not retained on this evidence alone.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-05",
@@ -10562,7 +10912,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-02",
@@ -10586,7 +10937,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -10609,7 +10961,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PI-05",
@@ -10630,7 +10983,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PS-04",
@@ -10651,7 +11005,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-SE-05",
@@ -10672,7 +11027,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -10722,7 +11078,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-01",
@@ -10748,7 +11105,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-05",
@@ -10777,7 +11135,8 @@
           "declared_area_hit": true,
           "evidence_rows": 9,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-04",
@@ -10802,7 +11161,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -10827,7 +11187,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-04",
@@ -10850,7 +11211,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -10873,7 +11235,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PS-06",
@@ -10894,7 +11257,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -10943,7 +11307,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-EN-05",
@@ -10968,7 +11333,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -10995,7 +11361,8 @@
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
         },
-        "audit_note": "Sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY is not retained on this evidence alone."
+        "audit_note": "Sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY is not retained on this evidence alone.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-04",
@@ -11019,7 +11386,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -11042,7 +11410,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -11092,7 +11461,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-PI-05",
@@ -11121,7 +11491,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -11146,7 +11517,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-05",
@@ -11169,7 +11541,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-04",
@@ -11198,7 +11571,8 @@
         "audit_note": "PRIMARY not retained — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship. Declared/core-area corroboration retained as SECONDARY.",
         "attribution_status": "UNVERIFIED_ATTRIBUTION",
         "evidence_basis": "PUB-0159:placeholder DOI confirmed/placeholder DOI confirmed",
-        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship."
+        "primary_evidence_review": "DOWNGRADE_TO_SECONDARY — No author-token match for the linked faculty; publication-title/subject match alone is not proof of authorship.",
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -11220,7 +11594,8 @@
           "declared_area_hit": true,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-RE-02",
@@ -11241,7 +11616,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -11295,7 +11671,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0163:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-04",
@@ -11321,7 +11698,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-04",
@@ -11349,7 +11727,8 @@
           "declared_area_hit": true,
           "evidence_rows": 7,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -11375,7 +11754,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-02",
@@ -11400,7 +11780,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -11423,7 +11804,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PS-01",
@@ -11444,7 +11826,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -11476,8 +11859,7 @@
         "confidence": "High",
         "evidence_strength": "DIRECT_PRIMARY",
         "evidence": [
-          "PUB:PUB-0165",
-          "PUB:PUB-0166"
+          "PUB:PUB-0165"
         ],
         "source_ids": [
           "PSRC-0001",
@@ -11496,7 +11878,8 @@
           "declared_area_hit": true,
           "evidence_rows": 7,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -11521,16 +11904,15 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-05",
         "tier": "SECONDARY",
         "confidence": "Medium",
         "evidence_strength": "SINGLE_SECONDARY",
-        "evidence": [
-          "PUB:PUB-0166"
-        ],
+        "evidence": [],
         "source_ids": [
           "PSRC-0039",
           "PSRC-0105",
@@ -11546,7 +11928,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-02",
@@ -11571,16 +11954,15 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-03",
         "tier": "SECONDARY",
         "confidence": "Medium",
         "evidence_strength": "SINGLE_SECONDARY",
-        "evidence": [
-          "PUB:PUB-0166"
-        ],
+        "evidence": [],
         "source_ids": [
           "PSRC-0105",
           "PSRC-0106",
@@ -11595,7 +11977,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -11616,7 +11999,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-06",
@@ -11640,7 +12024,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -11648,7 +12033,7 @@
     "methods": [],
     "technologies": [],
     "applications": [],
-    "publication_count": 3,
+    "publication_count": 2,
     "coverage_status": "PUBLICATION_BACKED",
     "identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and source profile evidence; verified email at aut.ac.ir.",
     "parent_profile_reference": "",
@@ -11694,7 +12079,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0168:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -11719,7 +12105,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -11742,7 +12129,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -11766,7 +12154,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PS-04",
@@ -11788,7 +12177,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-SE-01",
@@ -11810,7 +12200,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -11858,7 +12249,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-03",
@@ -11887,7 +12279,8 @@
           "declared_area_hit": true,
           "evidence_rows": 7,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-TF-06",
@@ -11913,7 +12306,8 @@
           "declared_area_hit": false,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [],
@@ -11937,7 +12331,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PI-05",
@@ -11958,7 +12353,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -12008,7 +12404,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-EN-07",
@@ -12040,7 +12437,8 @@
         },
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0172:placeholder DOI confirmed/placeholder DOI confirmed; PUB-0173:partially verified authorship/placeholder DOI confirmed; PUB-0174:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-05",
@@ -12065,7 +12463,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -12090,7 +12489,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -12113,7 +12513,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -12162,7 +12563,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -12188,7 +12590,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-07",
@@ -12212,7 +12615,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -12234,7 +12638,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-EN-07",
@@ -12255,7 +12660,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PI-05",
@@ -12276,7 +12682,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -12326,7 +12733,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -12352,7 +12760,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-01",
@@ -12376,7 +12785,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-02",
@@ -12400,7 +12810,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-04",
@@ -12421,7 +12832,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -12474,7 +12886,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-05",
@@ -12504,7 +12917,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0184:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -12530,7 +12944,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-04",
@@ -12554,7 +12969,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-05",
@@ -12578,7 +12994,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-01",
@@ -12602,7 +13019,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -12625,7 +13043,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PI-08",
@@ -12646,7 +13065,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -12698,7 +13118,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -12726,7 +13147,8 @@
           "declared_area_hit": true,
           "evidence_rows": 7,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-03",
@@ -12751,7 +13173,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-06",
@@ -12776,7 +13199,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -12798,7 +13222,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-RE-02",
@@ -12820,7 +13245,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-SE-04",
@@ -12840,7 +13266,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -12898,7 +13325,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0186:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -12922,7 +13350,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 2
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-MA-03",
@@ -12946,7 +13375,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -12969,7 +13399,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PS-05",
@@ -12990,7 +13421,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -13043,7 +13475,8 @@
           "declared_area_hit": true,
           "evidence_rows": 8,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-PS-04",
@@ -13067,7 +13500,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-TF-05",
@@ -13096,7 +13530,8 @@
         },
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0189:partially verified authorship/placeholder DOI confirmed; PUB-0190:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [],
@@ -13148,7 +13583,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-MA-06",
@@ -13172,7 +13608,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -13198,7 +13635,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PI-03",
@@ -13221,7 +13659,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-04",
@@ -13245,7 +13684,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -13268,7 +13708,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PI-05",
@@ -13289,7 +13730,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PS-01",
@@ -13310,7 +13752,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-TF-03",
@@ -13330,7 +13773,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -13383,7 +13827,8 @@
           "declared_area_hit": true,
           "evidence_rows": 9,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-TF-03",
@@ -13412,7 +13857,8 @@
           "declared_area_hit": true,
           "evidence_rows": 9,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [],
@@ -13462,7 +13908,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-07",
@@ -13483,7 +13930,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-04",
@@ -13504,7 +13952,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -13554,7 +14003,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-EN-03",
@@ -13580,7 +14030,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-EN-05",
@@ -13610,7 +14061,8 @@
         "audit_note": "PRIMARY retained on declared/core-area corroboration; sole publication evidence has placeholder DOI and requires future verification.",
         "attribution_status": "ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS",
         "evidence_basis": "PUB-0199:partially verified authorship/placeholder DOI confirmed",
-        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned."
+        "primary_evidence_review": "RETAIN_PRIMARY — Author list from title/partial search matched a faculty name token; candidate DOI not assigned.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EM-03",
@@ -13636,7 +14088,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -13663,7 +14116,8 @@
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
         },
-        "audit_note": "Sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY is not retained on this evidence alone."
+        "audit_note": "Sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY is not retained on this evidence alone.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-02",
@@ -13688,7 +14142,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 1
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -13713,7 +14168,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PI-05",
@@ -13735,7 +14191,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       },
       {
         "field_id": "FLD-PS-01",
@@ -13756,7 +14213,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -13808,7 +14266,8 @@
           "declared_area_hit": true,
           "evidence_rows": 8,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-05",
@@ -13836,7 +14295,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -13862,7 +14322,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -13911,7 +14372,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-03",
@@ -13935,7 +14397,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-PS-04",
@@ -13959,7 +14422,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-06",
@@ -13982,7 +14446,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -14035,7 +14500,8 @@
           "declared_area_hit": false,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-SE-01",
@@ -14062,7 +14528,8 @@
           "declared_area_hit": false,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-05",
@@ -14091,7 +14558,8 @@
           "declared_area_hit": false,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -14118,7 +14586,8 @@
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
         },
-        "audit_note": "Sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY is not retained on this evidence alone."
+        "audit_note": "Sole publication evidence has placeholder DOI and insufficient corroboration; PRIMARY is not retained on this evidence alone.",
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-01",
@@ -14141,7 +14610,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-02",
@@ -14165,7 +14635,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-RE-03",
@@ -14188,7 +14659,8 @@
           "declared_area_hit": true,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -14238,7 +14710,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-05",
@@ -14263,7 +14736,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       }
     ],
     "secondary_fields": [
@@ -14291,7 +14765,8 @@
           "declared_area_hit": true,
           "evidence_rows": 6,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -14338,7 +14813,8 @@
           "declared_area_hit": false,
           "evidence_rows": 1,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -14363,7 +14839,8 @@
           "declared_area_hit": false,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],
@@ -14413,7 +14890,8 @@
           "declared_area_hit": true,
           "evidence_rows": 5,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "High"
       },
       {
         "field_id": "FLD-SE-04",
@@ -14437,7 +14915,8 @@
           "declared_area_hit": false,
           "evidence_rows": 2,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "secondary_fields": [
@@ -14462,7 +14941,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-01",
@@ -14485,7 +14965,8 @@
           "declared_area_hit": true,
           "evidence_rows": 3,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       },
       {
         "field_id": "FLD-EN-07",
@@ -14511,7 +14992,8 @@
           "declared_area_hit": false,
           "evidence_rows": 4,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [
@@ -14533,7 +15015,8 @@
           "declared_area_hit": false,
           "evidence_rows": 0,
           "coauthor_publication_hits": 0
-        }
+        },
+        "display_confidence": "Low"
       }
     ],
     "unverified_claims": [],

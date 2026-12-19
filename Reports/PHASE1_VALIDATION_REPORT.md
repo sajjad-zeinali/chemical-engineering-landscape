@@ -1,6 +1,6 @@
 # Phase 1 Validation Report
 
-**Generated:** 2026-12-16
+**Generated:** 2026-12-19
 **Taxonomy:** 9 domains / 67 fields / 301 indicative subfields
 
 ## Counts

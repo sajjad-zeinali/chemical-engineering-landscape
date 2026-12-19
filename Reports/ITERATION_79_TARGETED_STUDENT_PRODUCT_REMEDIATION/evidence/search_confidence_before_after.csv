@@ -1,0 +1,13 @@
+faculty_id,name,capped_links,before_search_confidence_canonical,after_search_confidence_display,faculty_index_basis
+AUT-001,HamidReza Norouzi,1,"HIGH,LOW","MEDIUM,HIGH,LOW","HIGH,LOW,MEDIUM"
+AUT-011,Bahram Dabir,2,"HIGH,LOW","MEDIUM,HIGH,LOW","HIGH,LOW,MEDIUM"
+AUT-013,Abdolreza Aroujalian Mashhadi,1,"HIGH,LOW,MEDIUM","MEDIUM,LOW","LOW,MEDIUM"
+AUT-014,Habib Ale-Ebrahim,1,"HIGH,MEDIUM",MEDIUM,MEDIUM
+AUT-018,Leila Nasr Azadani,1,HIGH,"HIGH,MEDIUM","HIGH,MEDIUM"
+AUT-019,Mehrdad Mozaffarian,1,"HIGH,LOW,MEDIUM","HIGH,MEDIUM,LOW","HIGH,LOW,MEDIUM"
+AUT-025,Farzin Zokaee Ashtiani,1,"HIGH,MEDIUM","MEDIUM,HIGH","HIGH,MEDIUM"
+SUT-017,Mohammad Kazemeini,1,"HIGH,LOW,MEDIUM","HIGH,MEDIUM,LOW","HIGH,LOW,MEDIUM"
+SUT-018,Farhad Khorasheh,2,"HIGH,LOW","MEDIUM,HIGH,LOW","HIGH,LOW,MEDIUM"
+SUT-023,Seyyed Abbas Mousavi,1,"HIGH,LOW,MEDIUM","MEDIUM,HIGH,LOW","HIGH,LOW,MEDIUM"
+UT-031,Omid Tavakoli,2,"HIGH,LOW,MEDIUM","MEDIUM,HIGH,LOW","HIGH,LOW,MEDIUM"
+W-AUT-016,Farzaneh Vahabzadeh,1,"HIGH,LOW,MEDIUM","HIGH,MEDIUM,LOW","HIGH,LOW,MEDIUM"

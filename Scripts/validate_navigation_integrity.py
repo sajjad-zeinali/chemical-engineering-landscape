@@ -84,10 +84,15 @@ search_broken = []
 if shard_dir.is_dir():
     # Iteration 51: domains resolve to their own /domains/<id>/ pages and
     # applications to anchors on /applications/ (both added in I51).
+    # Iteration 79: processes resolve to anchors on /processes/ (I78-F02).
     applications_html = ""
     apps_page = DIST / "applications" / "index.html"
     if apps_page.exists():
         applications_html = apps_page.read_text(encoding="utf-8", errors="ignore")
+    processes_html = ""
+    procs_page = DIST / "processes" / "index.html"
+    if procs_page.exists():
+        processes_html = procs_page.read_text(encoding="utf-8", errors="ignore")
     for shard in sorted(shard_dir.glob("*.json")):
         rtype = shard.stem
         rows = json.loads(shard.read_text(encoding="utf-8"))
@@ -102,6 +107,12 @@ if shard_dir.is_dir():
             for row in rows:
                 search_records += 1
                 if f'id="{row["id"]}"' not in applications_html:
+                    search_broken.append((rtype, row["id"]))
+            continue
+        if rtype == "process":
+            for row in rows:
+                search_records += 1
+                if f'id="{row["id"]}"' not in processes_html:
                     search_broken.append((rtype, row["id"]))
             continue
         route = ROUTES.get(rtype)

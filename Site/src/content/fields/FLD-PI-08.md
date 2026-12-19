@@ -9,7 +9,7 @@ last_reviewed: 2026-12-12
 source_count: 2
 claim_count: 31
 subfields_covered: 6
-coverage_notes: "All six assigned subfields now carry claim-level evidence; the former pulp-and-paper gap is closed by a detailed kraft-pulping modelling study and a 2024 biorefinery perspective [CLM-PI00150][CLM-PI00151]. Haber–Bosch condition disagreement and the dated 1995 US sulfuric-acid snapshot are preserved as explicit contradictions/dated records [CLM-PI00152][CLM-PI00153]. Nuclear fuel-cycle chemical processing remains a cross-referenced topic under owner decision Q2; no standalone nuclear field is created. claim_count follows the registry definition (target_id = this field); subfield-targeted claims are cited in prose. Status COMPLETE: all ten Phase 1 quality gates are met from the retrieved evidence; the items above are open research questions or unverifiable plant/commercial data, not missing scientific evidence."
+coverage_notes: "All six assigned subfields now carry claim-level evidence; the former pulp-and-paper gap is closed by a detailed kraft-pulping modelling study and a 2024 biorefinery perspective [CLM-PI00150][CLM-PI00151]. Haber–Bosch condition disagreement and the dated 1995 US sulfuric-acid snapshot are preserved as explicit contradictions/dated records [CLM-PI00152][CLM-PI00153]. Nuclear fuel-cycle chemical processing remains a cross-referenced topic under owner decision Q2; no standalone nuclear field is created. claim_count = distinct CLM IDs cited in this document (field- and subfield-targeted claims alike); source_count = distinct SRC IDs cited in this document. Status COMPLETE: all ten Phase 1 quality gates are met from the retrieved evidence; the items above are open research questions or unverifiable plant/commercial data, not missing scientific evidence."
 ---
 
 # FLD-PI-08 — Minerals Processing and Bulk Chemicals
@@ -24,7 +24,7 @@ Objectives are to: (i) understand bubble–particle attachment and froth behavio
 
 **Q2 boundary — explicitly resolved.** Nuclear fuel-cycle *chemical processing* (uranium leaching/purification, actinide solvent extraction, centrifugal-contactor intensification, U/Th/Ra separation from REE streams) is included inside this existing field and cross-referenced to `FLD-SE-03` (liquid–liquid extraction) and `FLD-EN-07`/`FLD-EN-08` (radioactive waste treatment). `FLD-PI-09` remains reserved and inactive; no standalone nuclear field is created [CLM-PI00143][CLM-PI00144][CLM-PI00145].
 
-**Explicitly out of scope:** ore geology and reserve estimation, and pulp-and-paper process engineering — the latter is an assigned indicative subfield with `no citable data in the consulted sources` in the sources consulted for this collection and is not populated by plausibility.
+**Explicitly out of scope (with homes elsewhere):** ore geology and reserve estimation. Pulp-and-paper process engineering is an assigned indicative subfield (`SUB-PI-08-06`) and is covered in §C: kraft pulping is documented by a phenomena-based modelling study and a 2024 biorefinery perspective [CLM-PI00150][CLM-PI00151] — the earlier evidence gap recorded for this subfield is closed, and no pulp-and-paper figure is asserted beyond those cited claims.
 
 ## B. Scientific and engineering foundations
 
@@ -68,7 +68,7 @@ $$
 \mathrm{CaO + SiO_2/Al_2O_3/Fe_2O_3 \rightarrow clinker\ minerals}
 $$
 
-**Assumptions:** temperature windows from the cited official guidebook; simplified stoichiometry ignores minor phases. **Significance:** the first reaction releases CO₂ chemically regardless of fuel, which is why grid decarbonisation alone cannot eliminate cement emissions [CLM-PI00137]. About 1.57 t raw material are needed per t clinker; theoretical thermal demand is about 1700 MJ/t clinker and actual demand roughly 3000–6500 MJ/t for different kiln systems [CLM-PI00135]. Global process emissions in 2018 were 1.50 ± 0.12 Gt CO₂ (~4% of fossil-fuel emissions) with cumulative 1928–2018 emissions of 38.3 ± 2.4 Gt [CLM-PI00136]; calcination emits 0.5–0.7 t CO₂ per t clinker and cement represents roughly 8% of global CO₂ emissions [CLM-PI00137].
+**Assumptions:** temperature windows from the cited official guidebook; simplified stoichiometry ignores minor phases. **Significance:** the first reaction releases CO₂ chemically regardless of fuel, which is why grid decarbonisation alone cannot eliminate cement emissions [CLM-PI00137]. About 1.57 t raw material are needed per t clinker; theoretical thermal demand is about 1700 MJ/t clinker and actual demand roughly 3000–6500 MJ/t for different kiln systems [CLM-PI00135]. Global process emissions in 2018 were 1.50 ± 0.12 Gt CO₂ (~4% of fossil-fuel emissions) with cumulative 1928–2018 emissions of 38.3 ± 2.4 Gt [CLM-PI00136]; calcination emits 0.5–0.7 t CO₂ per t clinker and cement represents roughly 8% of global CO₂ emissions [CLM-PI00137]. The two percentages have different denominators and scopes as recorded in their sources (~4% of fossil-fuel emissions in 2018, process emissions only, vs roughly 8% of global CO₂ emissions, sector including kiln fuel) and must not be averaged or interchanged.
 
 ### B.5 Sulfuric acid by the contact process
 

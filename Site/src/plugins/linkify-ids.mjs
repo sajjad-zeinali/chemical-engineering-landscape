@@ -39,6 +39,8 @@ const VALID = {
   SUB: loadIds('fields.json', (r) => (r || []).flatMap((f) => (f.indicative_subfields || []).map((s) => s.id))),
   MTH: loadIds('vocab.json', (r) => (r.methods || []).map((x) => x.id)),
   TEC: loadIds('vocab.json', (r) => (r.technologies || []).map((x) => x.id)),
+  // Iteration 79 (I78-F02): industrial processes anchor on /processes/.
+  PRC: loadIds('vocab.json', (r) => (r.processes || []).map((x) => x.id)),
   SRC: loadIds('sources.json', (r) => r.map((x) => x.id)),
   CLM: loadIds('claims.json', (r) => r.map((x) => x.id)),
 };
@@ -50,12 +52,13 @@ const ROUTES = {
   SUB: (id) => `../../subfields/${id}/`,
   MTH: (id) => `../../methods/${id}/`,
   TEC: (id) => `../../technologies/${id}/`,
+  PRC: (id) => `../../processes/#${id}`,
   SRC: (id) => `../../sources/${id}/`,
   CLM: (id) => `../../claims/${id}/`,
 };
 
-const ID_RE = /\b(FLD|TOP|QST|SUB|MTH|TEC|SRC|CLM)-[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*/g;
-const EXACT_CODE_RE = /^(FLD|TOP|QST|SUB|MTH|TEC|SRC|CLM)-[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*$/;
+const ID_RE = /\b(FLD|TOP|QST|SUB|MTH|TEC|SRC|CLM|PRC)-[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*/g;
+const EXACT_CODE_RE = /^(FLD|TOP|QST|SUB|MTH|TEC|SRC|CLM|PRC)-[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*$/;
 
 function linkFor(id) {
   const prefix = id.split('-')[0];

@@ -4306,7 +4306,9 @@
     "authorship_note": "CANDIDATE author list from bibliographic search; near-exact title match (similarity 1.000, basis: registered-title is a prefix of the CrossRef title (subtitle/suffix omitted)); DOI NOT assigned. All linked faculty surnames present in candidate list, but identity is i;",
     "doi_status_normalized": "DOI_NOT_AVAILABLE",
     "doi_value": null,
-    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+    "doi_legacy_value": "DOI_NOT_AVAILABLE",
+    "superseded_by": "PUB-0165",
+    "supersession_note": "Duplicate of PUB-0165 (same work; Phase-1 sample record). Superseded under AUTH-DEDUP-A (Iteration 71); retained in the release for provenance and excluded from derived website outputs by the builder."
   },
   {
     "id": "PUB-0167",

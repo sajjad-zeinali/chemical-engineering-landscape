@@ -1,0 +1,3466 @@
+{
+ "register_id": "FACULTY-TOPIC-CANDIDATE-REGISTER-2026-12-19",
+ "status": "ADJUDICATED_ITERATION_68",
+ "active_mappings": 5,
+ "source_release": "CONTENT-RELEASE-1.11",
+ "governance_spec": "Reports/ITERATION_67_GOVERNED_FACULTY_TOPIC_EVIDENCE/FACULTY_TOPIC_GOVERNANCE_SPEC.md",
+ "note": "Internal governed register, adjudicated in Iteration 68. Only mappings with activation_status=APPROVED_FOR_GOVERNED_ACTIVATION are active and exported to the presentation layer; all others remain inactive. Adjudication is AI-led deep-evidence review, not human review or expert certification. An active faculty-topic mapping establishes recorded topic-level relevance only; it does not establish direct relevance to any individual question.",
+ "counts": {
+  "screened_candidates": 27,
+  "eligible_ai_audited": 4,
+  "single_hit": 8,
+  "review_queue": 12,
+  "excluded_after_audit": 3,
+  "preserved_not_registered": 153,
+  "total_candidate_pairs": 180,
+  "adjudication_ready": 5,
+  "adjudication_provisional": 13,
+  "adjudication_review": 6,
+  "adjudication_rejected": 5,
+  "adjudication_insufficient": 1,
+  "title_first_admissions": 3
+ },
+ "mappings": [
+  {
+   "mapping_id": "FTM-0001",
+   "faculty_id": "AUT-005",
+   "topic_id": "TOP-SE-15",
+   "field_id": "FLD-SE-05",
+   "topic_name": "Low-energy desalination and emerging membrane processes",
+   "candidate_class": "SINGLE_HIT",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0150",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "3D-CFD simulation of hollow fiber direct contact membrane distillation module",
+     "label_overlap": [
+      "desalination",
+      "membrane"
+     ],
+     "title_overlap": [
+      "membrane"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "ساخت غشا، liquid membranes، جداسازی گاز، membrane distillation، نمکزدایی. عملی: ساخت/اصلاح غشا (VIPS-NIPS، geopolymer-zeolite)، MD، desalination؛ از ۲۰۲۶ افزوده شدن adsorption + DFT simulation. پایدار با broadening محاسباتی. [Confirmed — U-AUT-00, U-AUT-01, U-AUT-03/A5028418723]",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": false,
+    "field_mapping_pub_evidence": [
+     "PUB-0150",
+     "PUB-0151"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Only PUB-0150 (membrane distillation) supports the topic scope; PUB-0149/PUB-0151 are gas-separation on titles despite label overlap.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-SE-25"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 1,
+    "rationale": "Iteration 67 single-hit record carried forward as provisional; not activated.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0002",
+   "faculty_id": "AUT-006",
+   "topic_id": "TOP-RE-05",
+   "field_id": "FLD-RE-03",
+   "topic_name": "Particulate semiconductor photocatalytic water splitting",
+   "candidate_class": "EXCLUDED",
+   "review_status": "EXCLUDED",
+   "active": false,
+   "single_hit": false,
+   "supporting_publications": [],
+   "evidence": {
+    "label_segment": "پلاسما، اصلاح سطح، جداسازی روغن از آب، مدلسازی مخزن. عملی: مشهای اصلاحشدهٔ پلاسما برای oil/water، واجدگی/فاینز/وکس و مدلسازی مخزن، CO₂ capture، تخریب piezo-photocatalytic. تنوعیافتگی به سمت فوتوکاتالیز. [Supported — U-AUT-00, U-AUT-01, U-AUT-03/A5108784188]",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": false,
+    "field_mapping_pub_evidence": [
+     "PUB-0153"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Titles are CO2 capture, diclofenac degradation, superhydrophobic meshes and water flooding; none supports photocatalytic water splitting. Label overlap is profile-level only.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-RE-07",
+    "QST-RE-08"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "REJECTED",
+    "independent_supporting_publications": 0,
+    "rationale": "Iteration 67 audit exclusion upheld in Iteration 68 deep audit.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0003",
+   "faculty_id": "AUT-007",
+   "topic_id": "TOP-PS-13",
+   "field_id": "FLD-PS-04",
+   "topic_name": "Reinforcement learning for process control and optimization",
+   "candidate_class": "EXCLUDED",
+   "review_status": "EXCLUDED",
+   "active": false,
+   "single_hit": false,
+   "supporting_publications": [],
+   "evidence": {
+    "label_segment": "reaction engineering، کاتالیست، simulation/optimization/control، ML. عملی: methanol/autothermal reforming و تولید H₂، بهینهمسازی پیکربندی راکتور، CO₂-to-CO الکترو-/فوتوکاتالیز، غشاهای پلاسما. تمرکز هیدروژن پایدار. [Confirmed — U-AUT-00, U-AUT-01, U-AUT-03/A5006514672]",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": false,
+    "field_mapping_pub_evidence": [
+     "PUB-0159"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Titles are methanol/autothermal reforming optimisation; no title supports reinforcement learning for process control. Generic profile label (simulation/optimization/control, ML) is insufficient.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-PS-17",
+    "QST-PS-18"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "REJECTED",
+    "independent_supporting_publications": 0,
+    "rationale": "Iteration 67 audit exclusion upheld in Iteration 68 deep audit.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0004",
+   "faculty_id": "AUT-009",
+   "topic_id": "TOP-EN-03",
+   "field_id": "FLD-EN-02",
+   "topic_name": "Low-carbon hydrogen production routes",
+   "candidate_class": "ELIGIBLE_AI_AUDITED",
+   "review_status": "AI_AUDITED_PENDING_HUMAN_REVIEW",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0165",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Novel blue hydrogen production process… (CLWS+ SE-SMR) coupling",
+     "label_overlap": [
+      "hydrogen"
+     ],
+     "title_overlap": [
+      "hydrogen",
+      "production"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "catalyst science، nanocatalysts، SAPO-34/ZSM-5، blue hydrogen، population balance. عملی: سنتز/تبلور زئولیت و MOF، population balance، blue H₂ با chemical looping، کاتالیست ساختاریافته (electrospun)، nitrogen photofixation. پایدار + گسترش هیدروژن. [Confirmed — U-AUT-00, U-AUT-01, U-AUT-03/A50",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": false,
+    "field_mapping_pub_evidence": [
+     "PUB-0165"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Both titles directly address blue hydrogen production; label also states blue hydrogen.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-EN-05",
+    "QST-EN-06"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 1,
+    "rationale": "PUB-0165 and PUB-0166 are the same publication recorded twice (identical authors; PUB-0166 title is the full form of PUB-0165 truncated title; only PUB-0165 is Crossref-verified with a DOI). Effective support is one direct verified publication: provisional, not activation-ready under the independence rule.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0005",
+   "faculty_id": "AUT-010",
+   "topic_id": "TOP-SE-13",
+   "field_id": "FLD-SE-05",
+   "topic_name": "Membrane transport theory and structure–performance relations",
+   "candidate_class": "REVIEW_QUEUE",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0168",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+     "title": "Techno-Economic and Environmental Assessment of Propylene/Propane Separation in Two-Stage ZIF-67-Based Membrane Cascades",
+     "label_overlap": [
+      "membrane",
+      "theory"
+     ],
+     "title_overlap": [
+      "membrane"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "nanotechnology، adsorption theory، membrane separation، plasma/ozone، MD. عملی: تئوری جذب (Alinaghipour–Falamaki، مواد متخلخل)، غشا، جذب آسفالتین، CO oxidation، الکترودهای کپسیتی. الگوی تئوریمحور. [Confirmed — U-AUT-00, U-AUT-01, U-AUT-03/A5067627212]",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": false,
+    "field_mapping_pub_evidence": [
+     "PUB-0168"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "PUB-0168 is membrane separation techno-economics; neither title directly supports membrane transport theory/structure-performance scope.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-SE-21",
+    "QST-SE-22"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETURN_TO_REVIEW_QUEUE",
+    "independent_supporting_publications": 0,
+    "rationale": "Only supporting title is a membrane-cascade techno-economic assessment; it does not establish membrane transport theory / structure-performance scope.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0006",
+   "faculty_id": "AUT-022",
+   "topic_id": "TOP-EM-02",
+   "field_id": "FLD-EM-01",
+   "topic_name": "Hybrid and interpretable surrogate modelling",
+   "candidate_class": "ELIGIBLE_AI_AUDITED",
+   "review_status": "AI_AUDITED_PENDING_HUMAN_REVIEW",
+   "active": true,
+   "single_hit": false,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0197",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Interpretable machine learning for predicting and optimizing water-in-oil droplet formation in minichannel flow",
+     "label_overlap": [
+      "interpretable",
+      "surrogate"
+     ],
+     "title_overlap": [
+      "interpretable"
+     ]
+    },
+    {
+     "publication_id": "PUB-0198",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "A hybrid approach for photobioreactor modeling in CO2 biofixation using microalgae cultivation",
+     "label_overlap": [
+      "interpretable",
+      "surrogate"
+     ],
+     "title_overlap": [
+      "hybrid"
+     ]
+    },
+    {
+     "publication_id": "PUB-0199",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+     "title": "Multi-objective optimization of the amine-based natural gas-fired post-combustion carbon capture process using machine learning surrogate modeling",
+     "label_overlap": [
+      "interpretable",
+      "surrogate"
+     ],
+     "title_overlap": [
+      "surrogate"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "reaction engineering، کاتالیست ناهمگن، محاسبات ChE. عملی تأییدشده: ML surrogate برای carbon capture، interpretable ML droplet formation، مدلسازی photobioreactor/CO₂ biofixation، blue hydrogen process؛ hydrogen storage در MOF انتساب غیرمستقیم (فاز ۱). تنوع بالا حول ML/simulation. [Supported —",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": false,
+    "field_mapping_pub_evidence": [
+     "PUB-0197",
+     "PUB-0199"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Titles cover interpretable ML, hybrid photobioreactor modelling and ML surrogate optimisation; label confirms ML surrogate + interpretable ML.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-EM-03",
+    "QST-EM-04"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "READY_FOR_AI_GOVERNED_ACTIVATION",
+    "independent_supporting_publications": 3,
+    "rationale": "Three distinct publications (different first authors, journals, years 2025-2026) directly support hybrid/interpretable surrogate modelling; two Crossref-verified.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "APPROVED_FOR_GOVERNED_ACTIVATION"
+  },
+  {
+   "mapping_id": "FTM-0007",
+   "faculty_id": "SUT-004",
+   "topic_id": "TOP-EN-02",
+   "field_id": "FLD-EN-01",
+   "topic_name": "Redox-flow batteries for long-duration stationary storage",
+   "candidate_class": "SINGLE_HIT",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0085",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Current distribution in a zinc–bromine redox flow battery: Modeling and simulation",
+     "label_overlap": [
+      "flow",
+      "redox"
+     ],
+     "title_overlap": [
+      "flow",
+      "redox"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "تشدید فرایند؛ پدیدههای انتقال؛ شبیهسازی multiphase؛ باتری جریانی؛ جداسازی CO₂ [Confirmed] — U-SUT-01. عملی: CFD–DEM در fluidized/spouted beds +Zn–Br redox flow battery +CO₂ capture [Confirmed] — U-SUT-10. تحول: گسترش از جداسازی/کاتالیست (۲۰۲۱: `10.1016/j.cep.2020.108239`) به الکتروشیمی انرژی",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [
+     "PUB-0085"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "PUB-0085 (zinc-bromine redox flow battery) is on-topic; PUB-0086 is CO2 capture.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-EN-03",
+    "QST-EN-04"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 1,
+    "rationale": "Iteration 67 single-hit record carried forward as provisional; not activated.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0008",
+   "faculty_id": "SUT-010",
+   "topic_id": "TOP-PI-06",
+   "field_id": "FLD-PI-02",
+   "topic_name": "Low-salinity water injection mechanisms",
+   "candidate_class": "SINGLE_HIT",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0096",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Microfluidics study on immiscible displacement mechanisms of oil by hybrid low salinity water and polymer in fractured porous media",
+     "label_overlap": [
+      "salinity",
+      "water"
+     ],
+     "title_overlap": [
+      "mechanisms",
+      "salinity",
+      "water"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "پدیدههای انتقال در محیط متخلخل (TiPM)؛ میکروفلوئیدیک؛ CFD منفذی [Confirmed] — U-SUT-01. عملی: جابهجایی ناپذیرا، low-salinity water + polymer، pore-scale CFD [Confirmed] — U-SUT-01. تحول: میکروفلوئیدیک → pore-scale simulation (۲۰۲۵) [Supported] — U-SUT-01.",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [
+     "PUB-0097"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "PUB-0096 (hybrid low-salinity water flooding microfluidics) supports; PUB-0097 excluded from supporting set (PUBLICATION_IDENTITY_UNVERIFIED authorship), PUB-0094/0095 titles do not discriminate.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-PI-007"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 1,
+    "rationale": "Iteration 67 single-hit record carried forward as provisional; not activated.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0009",
+   "faculty_id": "SUT-013",
+   "topic_id": "TOP-PI-06",
+   "field_id": "FLD-PI-02",
+   "topic_name": "Low-salinity water injection mechanisms",
+   "candidate_class": "SINGLE_HIT",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0100",
+     "association_type": "Primary",
+     "authorship_status": "PLACEHOLDER_DOI_CONFIRMED",
+     "title": "A holistic review of two methods (chemical and low-salinity water) for EOR…",
+     "label_overlap": [
+      "injection",
+      "salinity"
+     ],
+     "title_overlap": [
+      "salinity",
+      "water"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "مهندسی نفت؛ آسفالتین؛ EOR؛ انتقال در محیط متخلخل [Confirmed] — U-SUT-01. عملی: enriched-gas injection، flow functions و مرور EOR شیمیایی/low-salinity [Confirmed] — U-SUT-16, U-SUT-01. تحول: از آسفالتین به تزریق گاز/enriched gas (۲۰۲۵) [Supported].",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [
+     "PUB-0100"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "PUB-0100 (low-salinity water EOR review) supports; PUB-0099 is gas injection.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-PI-007"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 1,
+    "rationale": "Iteration 67 single-hit record carried forward as provisional; not activated.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0010",
+   "faculty_id": "SUT-014",
+   "topic_id": "TOP-EN-04",
+   "field_id": "FLD-EN-02",
+   "topic_name": "Hydrogen storage, safety and delivery economics",
+   "candidate_class": "REVIEW_QUEUE",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0101",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Accelerating discovery of MOFs for hydrogen storage via machine learning in energy related applications",
+     "label_overlap": [
+      "hydrogen",
+      "storage"
+     ],
+     "title_overlap": [
+      "hydrogen",
+      "storage"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "ترمودینامیک؛ کاتالیست؛ غربالگری MOF با یادگیری ماشین [Confirmed] — U-SUT-01. عملی: Pd/phosphotungstic acid@MIL-101(Cr) برای CO oxidation؛ سپس ML برایMOF hydrogen storage [Confirmed] — U-SUT-13, U-SUT-14. تحول: کاتالیست تجربی (۲۰۲۱–۲۰۲۵) → ML screening (۲۰۲۶) [Confirmed].",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": true,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [
+     "PUB-0101"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Single discriminating publication (MOF hydrogen storage) also fits narrower TOP-EN-20; parent-vs-narrow topic cannot be resolved from records alone.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-EN-07",
+    "QST-EN-08"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "REJECTED",
+    "independent_supporting_publications": 0,
+    "rationale": "Same single publication (PUB-0101, MOF discovery for hydrogen storage) adjudicated to the narrower material-based topic TOP-EN-20; the broader parent topic is not separately evidenced.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0011",
+   "faculty_id": "SUT-014",
+   "topic_id": "TOP-EN-20",
+   "field_id": "FLD-EN-02",
+   "topic_name": "Underground and material-based hydrogen storage",
+   "candidate_class": "REVIEW_QUEUE",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0101",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Accelerating discovery of MOFs for hydrogen storage via machine learning in energy related applications",
+     "label_overlap": [
+      "hydrogen",
+      "storage"
+     ],
+     "title_overlap": [
+      "hydrogen",
+      "storage"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "ترمودینامیک؛ کاتالیست؛ غربالگری MOF با یادگیری ماشین [Confirmed] — U-SUT-01. عملی: Pd/phosphotungstic acid@MIL-101(Cr) برای CO oxidation؛ سپس ML برایMOF hydrogen storage [Confirmed] — U-SUT-13, U-SUT-14. تحول: کاتالیست تجربی (۲۰۲۱–۲۰۲۵) → ML screening (۲۰۲۶) [Confirmed].",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": true,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [
+     "PUB-0101"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Material-based (MOF) storage fits this narrower topic, but evidence is a single publication shared with TOP-EN-04 candidate.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-EN-39",
+    "QST-EN-40"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 1,
+    "rationale": "PUB-0101 (Crossref-verified) directly supports material-based hydrogen storage (MOFs); single publication, hence provisional.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0012",
+   "faculty_id": "SUT-016",
+   "topic_id": "TOP-PI-01",
+   "field_id": "FLD-PI-01",
+   "topic_name": "Reservoir simulation and automatic history matching",
+   "candidate_class": "REVIEW_QUEUE",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0107",
+     "association_type": "Primary",
+     "authorship_status": "PLACEHOLDER_DOI_CONFIRMED",
+     "title": "Simulation and experimentation of CO2 sequestration in depleted hydrocarbon reservoir…",
+     "label_overlap": [
+      "reservoir",
+      "simulation"
+     ],
+     "title_overlap": [
+      "reservoir",
+      "simulation"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "شبیهسازی مخازن؛ رفتار فازی و آسفالتین؛ ML/LSTM و GAN [Confirmed] — U-SUT-01. عملی: time-series forecasting و CO₂ sequestration [Supported] — U-SUT-01. تحول: reservoir simulation → deep learning forecasting (۲۰۲۵) [Supported].",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [
+     "PUB-0106",
+     "PUB-0107"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "PUB-0107 supports reservoir simulation; neither title supports automatic history matching (topic scope). Half-scope support only.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-PI-001",
+    "QST-PI-002"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "INSUFFICIENT_EVIDENCE",
+    "independent_supporting_publications": 0,
+    "rationale": "Attribution record incomplete (canonical authors field empty, placeholder DOI, truncated title) and support covers simulation only, not automatic history matching.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0013",
+   "faculty_id": "SUT-019",
+   "topic_id": "TOP-PI-02",
+   "field_id": "FLD-PI-01",
+   "topic_name": "Pore-scale flow, volume averaging and upscaling",
+   "candidate_class": "ELIGIBLE_AI_AUDITED",
+   "review_status": "AI_AUDITED_PENDING_HUMAN_REVIEW",
+   "active": true,
+   "single_hit": false,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0114",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Pore-scale simulation of the effects of the interfacial viscoelasticity on oil displacement by low-salinity water…",
+     "label_overlap": [
+      "pore",
+      "scale"
+     ],
+     "title_overlap": [
+      "pore",
+      "scale"
+     ]
+    },
+    {
+     "publication_id": "PUB-0115",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Pore-scale insights into the impact of microporosity on the performance of underground hydrogen storage",
+     "label_overlap": [
+      "pore",
+      "scale"
+     ],
+     "title_overlap": [
+      "pore",
+      "scale"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "EOR؛ ذخیرهسازی گاز؛ digital rock؛ کانیسازی CO₂؛ ترشوندگی [Confirmed] — U-SUT-01. عملی: pore-scale simulation، capillary networks، interfacial viscoelasticity [Confirmed] — U-SUT-01. تحول: LSWF pore-scale (۲۰۲۵) → CO₂ mineralization و H₂ storage (۲۰۲۵–۲۰۲۶) [Supported] — U-SUT-17.",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": true,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Both titles are direct pore-scale simulation studies matching the topic name/scope; TOP-PI-03 ambiguity noted but titles discriminate to pore-scale flow.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-PI-003"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "READY_FOR_AI_GOVERNED_ACTIVATION",
+    "independent_supporting_publications": 2,
+    "rationale": "Two independent verified pore-scale studies (2025 Physics of Fluids; 2026 Advances in Water Resources) with the faculty in the author lists.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "APPROVED_FOR_GOVERNED_ACTIVATION"
+  },
+  {
+   "mapping_id": "FTM-0014",
+   "faculty_id": "SUT-023",
+   "topic_id": "TOP-SE-14",
+   "field_id": "FLD-SE-05",
+   "topic_name": "Fouling mechanisms and antifouling membrane design",
+   "candidate_class": "SINGLE_HIT",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0121",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Improving ofloxacin removal and antifouling performances of polysulfone-based mixed matrix membranes using chitosan-grafted UiO-66-NH2 MOFs",
+     "label_overlap": [
+      "design",
+      "membrane"
+     ],
+     "title_overlap": [
+      "antifouling"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "مهندسی پلیمر؛ غشا؛ پیل سوختی؛ غشاهای mixed-matrix [Confirmed] — U-SUT-01. عملی: UiO-66-NH2/chitosan در polysulfone و RO interfacial polymerization [Supported] — U-SUT-01. تحول: MMM → RO membrane design (۲۰۲۶) [Supported].",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": false,
+    "field_mapping_pub_evidence": [
+     "PUB-0121",
+     "PUB-0122"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "PUB-0121 (antifouling membranes) supports; PUB-0122 (RO interfacial polymerisation) does not state fouling.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-SE-23",
+    "QST-SE-24"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 1,
+    "rationale": "Iteration 67 single-hit record carried forward as provisional; not activated.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0015",
+   "faculty_id": "SUT-024",
+   "topic_id": "TOP-PS-11",
+   "field_id": "FLD-PS-04",
+   "topic_name": "Production scheduling and supply/energy network optimization",
+   "candidate_class": "REVIEW_QUEUE",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0091",
+     "association_type": "Co-author faculty (same publication)",
+     "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+     "title": "Consensus-based dynamic optimization of the integrated energy-to-product networks through an ontologically-aware multi-agent system",
+     "label_overlap": [
+      "energy",
+      "optimization"
+     ],
+     "title_overlap": [
+      "energy",
+      "optimization"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "بهینهمسازی پویا؛ سامانههای چندعامله؛ AI در شبکههای energy-to-product [Confirmed] — U-SUT-01. عملی: همان خوشهٔ multi-agent consensus optimization (همarticle با Pishvaie) [Supported] — U-SUT-01. تحول: نامشخص [Unavailable].",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": true,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "One co-authored publication (multi-agent energy-network optimisation) is shared with the TOP-PS-12 candidate; PUB-0123 (MPC fermenter) supports neither directly.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-PS-14"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETURN_TO_REVIEW_QUEUE",
+    "independent_supporting_publications": 0,
+    "rationale": "The single shared co-authored publication (PUB-0091) discriminates to multi-agent coordination (TOP-PS-12) by its title; production scheduling is not evidenced.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0016",
+   "faculty_id": "SUT-024",
+   "topic_id": "TOP-PS-12",
+   "field_id": "FLD-PS-04",
+   "topic_name": "Distributed control and multi-agent coordination",
+   "candidate_class": "REVIEW_QUEUE",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0091",
+     "association_type": "Co-author faculty (same publication)",
+     "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+     "title": "Consensus-based dynamic optimization of the integrated energy-to-product networks through an ontologically-aware multi-agent system",
+     "label_overlap": [
+      "agent",
+      "multi"
+     ],
+     "title_overlap": [
+      "agent",
+      "multi"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "بهینهمسازی پویا؛ سامانههای چندعامله؛ AI در شبکههای energy-to-product [Confirmed] — U-SUT-01. عملی: همان خوشهٔ multi-agent consensus optimization (همarticle با Pishvaie) [Supported] — U-SUT-01. تحول: نامشخص [Unavailable].",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": true,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Same single shared publication as TOP-PS-11 candidate; multi-agent coordination vs network optimisation scope cannot be separated on this evidence.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-PS-15",
+    "QST-PS-16"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 1,
+    "rationale": "PUB-0091 title (consensus-based dynamic optimization ... multi-agent system) directly supports distributed/multi-agent coordination; single co-authored publication, hence provisional.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0017",
+   "faculty_id": "UT-002",
+   "topic_id": "TOP-EM-18",
+   "field_id": "FLD-EM-06",
+   "topic_name": "Digital twins and online model updating (synchronisation and uncertainty)",
+   "candidate_class": "REVIEW_QUEUE",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0005",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "On digital twins in bioprocessing: Opportunities and limitations",
+     "label_overlap": [
+      "digital",
+      "twins"
+     ],
+     "title_overlap": [
+      "digital",
+      "twins"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "fluidization، CFD-DEM، machine learning، digital twins",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [
+     "PUB-0005"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "PUB-0005 (digital twins in bioprocessing) is the only discriminating title and fits both sibling digital-twin topics; synchronisation/uncertainty scope vs plant-simulation coupling unresolved.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-EM-35",
+    "QST-EM-36"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETURN_TO_REVIEW_QUEUE",
+    "independent_supporting_publications": 0,
+    "rationale": "Single publication (digital twins in bioprocessing) does not discriminate synchronisation/uncertainty scope (EM-18) from plant-simulation coupling (PS-05).",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0018",
+   "faculty_id": "UT-002",
+   "topic_id": "TOP-PS-05",
+   "field_id": "FLD-PS-02",
+   "topic_name": "Digital twins and online model updating (plant-simulation coupling)",
+   "candidate_class": "REVIEW_QUEUE",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0005",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "On digital twins in bioprocessing: Opportunities and limitations",
+     "label_overlap": [
+      "digital",
+      "twins"
+     ],
+     "title_overlap": [
+      "digital",
+      "twins"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "fluidization، CFD-DEM، machine learning، digital twins",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [
+     "PUB-0005"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Same single publication as TOP-EM-18 candidate; sibling-topic ambiguity unresolved.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-PS-06",
+    "QST-PS-07"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETURN_TO_REVIEW_QUEUE",
+    "independent_supporting_publications": 0,
+    "rationale": "Same single publication as TOP-EM-18 candidate; sibling scopes cannot be separated on title-level evidence.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0019",
+   "faculty_id": "UT-004",
+   "topic_id": "TOP-PI-01",
+   "field_id": "FLD-PI-01",
+   "topic_name": "Reservoir simulation and automatic history matching",
+   "candidate_class": "EXCLUDED",
+   "review_status": "EXCLUDED",
+   "active": false,
+   "single_hit": false,
+   "supporting_publications": [],
+   "evidence": {
+    "label_segment": "reservoir simulation، upscaling، LBM/CFD",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": false,
+    "field_mapping_pub_evidence": [
+     "PUB-0007",
+     "PUB-0008"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Titles are underground hydrogen site selection/optimisation; they do not support reservoir simulation or automatic history matching despite profile-label overlap.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-PI-001",
+    "QST-PI-002"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "REJECTED",
+    "independent_supporting_publications": 0,
+    "rationale": "Iteration 67 audit exclusion upheld in Iteration 68 deep audit.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0020",
+   "faculty_id": "UT-005",
+   "topic_id": "TOP-EN-04",
+   "field_id": "FLD-EN-02",
+   "topic_name": "Hydrogen storage, safety and delivery economics",
+   "candidate_class": "REVIEW_QUEUE",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0009",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "The critical role of water brine salinity and ion types on underground hydrogen storage in saline aquifers",
+     "label_overlap": [
+      "hydrogen",
+      "storage"
+     ],
+     "title_overlap": [
+      "hydrogen",
+      "storage"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "reservoir simulation، upscaling، LBM/CFD",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": true,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [
+     "PUB-0009"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Underground hydrogen storage evidence is shared across EN-04/EN-20/PI-29 candidates; general storage/safety/economics scope not discriminated.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-EN-07",
+    "QST-EN-08"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETURN_TO_REVIEW_QUEUE",
+    "independent_supporting_publications": 0,
+    "rationale": "Supporting publications discriminate to underground-storage scope (TOP-PI-29); general storage/safety/economics topic not separately evidenced.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0021",
+   "faculty_id": "UT-005",
+   "topic_id": "TOP-EN-20",
+   "field_id": "FLD-EN-02",
+   "topic_name": "Underground and material-based hydrogen storage",
+   "candidate_class": "REVIEW_QUEUE",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0009",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "The critical role of water brine salinity and ion types on underground hydrogen storage in saline aquifers",
+     "label_overlap": [
+      "hydrogen",
+      "storage",
+      "underground"
+     ],
+     "title_overlap": [
+      "hydrogen",
+      "storage",
+      "underground"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "reservoir simulation، upscaling، LBM/CFD",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": true,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [
+     "PUB-0009"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "PUB-0009 (underground H2 storage in saline aquifers) fits subsurface scope but is shared with TOP-PI-29 candidate.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-EN-39",
+    "QST-EN-40"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETURN_TO_REVIEW_QUEUE",
+    "independent_supporting_publications": 0,
+    "rationale": "Publications concern subsurface aquifer/reservoir storage operations, not the material-binding emphasis distinguishing TOP-EN-20; retained in queue rather than rejected because subsurface scope overlaps.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0022",
+   "faculty_id": "UT-005",
+   "topic_id": "TOP-PI-29",
+   "field_id": "FLD-PI-07",
+   "topic_name": "Underground hydrogen, CO2 and natural-gas storage",
+   "candidate_class": "REVIEW_QUEUE",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": true,
+   "single_hit": false,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0007",
+     "association_type": "Co-author faculty (same publication)",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs",
+     "label_overlap": [],
+     "title_overlap": [
+      "hydrogen",
+      "storage",
+      "underground"
+     ]
+    },
+    {
+     "publication_id": "PUB-0009",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "The critical role of water brine salinity and ion types on underground hydrogen storage in saline aquifers",
+     "label_overlap": [
+      "hydrogen",
+      "storage",
+      "underground"
+     ],
+     "title_overlap": [
+      "hydrogen",
+      "storage",
+      "underground"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "reservoir simulation، upscaling، LBM/CFD",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Aquifer/storage titles fit this topic, but the same publications ground the EN-20 candidate; cross-field topic assignment needs governance adjudication.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-PI-031",
+    "QST-PI-032"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "READY_FOR_AI_GOVERNED_ACTIVATION",
+    "independent_supporting_publications": 2,
+    "rationale": "Two independent verified publications (2027 Geoenergy Science and Engineering, Crossref surname-checked; 2026 IJHE) directly match underground-storage-in-aquifers/depleted-reservoirs scope.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "APPROVED_FOR_GOVERNED_ACTIVATION"
+  },
+  {
+   "mapping_id": "FTM-0023",
+   "faculty_id": "UT-022",
+   "topic_id": "TOP-PI-16",
+   "field_id": "FLD-PI-04",
+   "topic_name": "Formation damage and fines migration",
+   "candidate_class": "SINGLE_HIT",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0042",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Brine-chemistry-controlled fines migration and formation damage in clay-bearing sandstone: From fine release index to electrostatic detachment mapping",
+     "label_overlap": [
+      "damage",
+      "fines",
+      "formation",
+      "migration"
+     ],
+     "title_overlap": [
+      "damage",
+      "fines",
+      "formation",
+      "migration"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "fines migration، formation damage",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [
+     "PUB-0042"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "PUB-0042 (fines migration and formation damage) is an exact title match; PUB-0043 is soil remediation.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-PI-018"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 1,
+    "rationale": "Iteration 67 single-hit record carried forward as provisional; not activated.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0024",
+   "faculty_id": "UT-031",
+   "topic_id": "TOP-EN-03",
+   "field_id": "FLD-EN-02",
+   "topic_name": "Low-carbon hydrogen production routes",
+   "candidate_class": "SINGLE_HIT",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0060",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Catalytic optimization in hydrogen production from co-gasification of canola meal and N95 filter mask through supercritical water: Products analysis and reaction pathway",
+     "label_overlap": [
+      "hydrogen",
+      "production"
+     ],
+     "title_overlap": [
+      "hydrogen",
+      "production"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "microalgae، supercritical water gasification، hydrogen production",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [
+     "PUB-0060"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "PUB-0060 (hydrogen production from co-gasification) supports; PUB-0059 is microalgal productivity.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-EN-05",
+    "QST-EN-06"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 1,
+    "rationale": "Iteration 67 single-hit record carried forward as provisional; not activated.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0025",
+   "faculty_id": "UT-034",
+   "topic_id": "TOP-MA-08",
+   "field_id": "FLD-MA-02",
+   "topic_name": "Rheology of polymer processing",
+   "candidate_class": "REVIEW_QUEUE",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0065",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Molecular dynamics study of short-chain branching effects on melt behavior of entangled polyethylene: A deep insight of efficacy of branches length, content and distribution",
+     "label_overlap": [
+      "polymer",
+      "rheology"
+     ],
+     "title_overlap": []
+    }
+   ],
+   "evidence": {
+    "label_segment": "polymer blends، rheology، molecular dynamics of polyethylene",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": false,
+    "field_mapping_pub_evidence": [
+     "PUB-0064"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Titles concern biodegradable composites and melt behaviour; polymer-processing rheology scope is only indirectly supported.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-MA-15",
+    "QST-MA-16"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "REJECTED",
+    "independent_supporting_publications": 0,
+    "rationale": "PUB-0065 (molecular dynamics of entangled polyethylene melt) supports TOP-TF-13 (already the SINGLE_HIT record for that publication), not polymer-processing rheology scope.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0026",
+   "faculty_id": "UT-034",
+   "topic_id": "TOP-TF-13",
+   "field_id": "FLD-TF-05",
+   "topic_name": "Entangled polymer dynamics and tube theory",
+   "candidate_class": "SINGLE_HIT",
+   "review_status": "REVIEW_QUEUE_AI_AUDITED",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0065",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Molecular dynamics study of short-chain branching effects on melt behavior of entangled polyethylene: A deep insight of efficacy of branches length, content and distribution",
+     "label_overlap": [
+      "dynamics",
+      "polymer"
+     ],
+     "title_overlap": [
+      "dynamics",
+      "entangled"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "polymer blends، rheology، molecular dynamics of polyethylene",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "PUB-0065 (entangled polyethylene dynamics) directly supports; PUB-0064 does not.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-TF-18",
+    "QST-TF-19"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 1,
+    "rationale": "Iteration 67 single-hit record carried forward as provisional; not activated.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0027",
+   "faculty_id": "UT-038",
+   "topic_id": "TOP-MA-27",
+   "field_id": "FLD-MA-06",
+   "topic_name": "Hydrogel network design and swelling",
+   "candidate_class": "ELIGIBLE_AI_AUDITED",
+   "review_status": "AI_AUDITED_PENDING_HUMAN_REVIEW",
+   "active": true,
+   "single_hit": false,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0070",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Unveiling the pivotal role of pH in the development of a mechanically strong and adsorptive nanocomposite double-network hydrogel",
+     "label_overlap": [
+      "network"
+     ],
+     "title_overlap": [
+      "hydrogel",
+      "network"
+     ]
+    },
+    {
+     "publication_id": "PUB-0071",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "High-performance strain sensor based on stretchable and flexible nanocomposite double network hydrogel",
+     "label_overlap": [
+      "network"
+     ],
+     "title_overlap": [
+      "hydrogel",
+      "network"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "double-network hydrogels، strain sensors",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": false,
+    "field_mapping_pub_evidence": [
+     "PUB-0070",
+     "PUB-0071"
+    ],
+    "discovery": "active publink + >=2-token overlap of publication label or title with topic NAME; screen required field-consistency and (>=2 pubs with both-signals or field-mapping PUB evidence)"
+   },
+   "rationale": "Both titles are double-network hydrogel studies; label confirms double-network hydrogels.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 67)",
+    "audit": "AI-led evidence audit, Iteration 67; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-MA-53",
+    "QST-MA-54"
+   ],
+   "adjudication": {
+    "iteration": "68-deep-evidence-audit",
+    "final_class": "READY_FOR_AI_GOVERNED_ACTIVATION",
+    "independent_supporting_publications": 2,
+    "rationale": "Two distinct double-network hydrogel publications (different journals/applications, 2025-2026). Bibliographic identity rests on title-search author-list evidence (similarity 1.000), recorded in publication records; no DOI is assigned in the register.",
+    "basis": "deep audit of titles, authorship records, Crossref/title-search identity notes, topic scope, and independence analysis; no full texts or abstracts exist in project records"
+   },
+   "activation_status": "APPROVED_FOR_GOVERNED_ACTIVATION"
+  },
+  {
+   "mapping_id": "FTM-0028",
+   "faculty_id": "UT-004",
+   "topic_id": "TOP-PI-29",
+   "field_id": "FLD-PI-07",
+   "topic_name": "Underground hydrogen, CO2 and natural-gas storage",
+   "candidate_class": "TITLE_FIRST_AUDITED",
+   "review_status": "AI_AUDITED_PENDING_HUMAN_REVIEW",
+   "active": true,
+   "single_hit": false,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0007",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs",
+     "label_overlap": [],
+     "title_overlap": [
+      "hydrogen",
+      "storage",
+      "underground"
+     ]
+    },
+    {
+     "publication_id": "PUB-0008",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "AI-driven- high-fidelity optimization of Underground Hydrogen Storage in depleted gas reservoirs",
+     "label_overlap": [],
+     "title_overlap": [
+      "hydrogen",
+      "storage",
+      "underground"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [],
+    "discovery": "Iteration 69 title-first: >=2 title-token overlap with topic NAME, field-consistent, >=2 independent publications after duplicate-group collapse; deep-audited before admission."
+   },
+   "rationale": "Title-first pathway: PUB-0007 (Crossref-verified, surname-checked) and PUB-0008 (verified) both directly address underground hydrogen storage in depleted gas reservoirs, discriminating to TOP-PI-29 scope as in the UT-005 adjudication.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 69 title-first admission)",
+    "audit": "AI-led title-first deep audit, Iteration 69; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-PI-031",
+    "QST-PI-032"
+   ],
+   "adjudication": {
+    "iteration": "69-title-first-deep-audit",
+    "final_class": "READY_FOR_AI_GOVERNED_ACTIVATION",
+    "independent_supporting_publications": 2,
+    "rationale": "Title-first pathway: PUB-0007 (Crossref-verified, surname-checked) and PUB-0008 (verified) both directly address underground hydrogen storage in depleted gas reservoirs, discriminating to TOP-PI-29 scope as in the UT-005 adjudication.",
+    "basis": "publication titles, authorship records, topic scope, duplicate-group independence analysis"
+   },
+   "activation_status": "APPROVED_FOR_GOVERNED_ACTIVATION"
+  },
+  {
+   "mapping_id": "FTM-0029",
+   "faculty_id": "AUT-007",
+   "topic_id": "TOP-EN-03",
+   "field_id": "FLD-EN-02",
+   "topic_name": "Low-carbon hydrogen production routes",
+   "candidate_class": "TITLE_FIRST_AUDITED",
+   "review_status": "AI_AUDITED_PENDING_HUMAN_REVIEW",
+   "active": false,
+   "single_hit": true,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0157",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Simultaneous OPEX and carbon footprint reduction with hydrogen enhancement in autothermal reforming…",
+     "label_overlap": [],
+     "title_overlap": [
+      "carbon",
+      "hydrogen"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [],
+    "discovery": "Iteration 69 title-first: >=2 title-token overlap with topic NAME, field-consistent, >=2 independent publications after duplicate-group collapse; deep-audited before admission."
+   },
+   "rationale": "Two verified reforming titles support hydrogen production, but their low-carbon character is not established by title evidence alone; provisional pending stronger evidence.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 69 title-first admission)",
+    "audit": "AI-led title-first deep audit, Iteration 69; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-EN-05",
+    "QST-EN-06"
+   ],
+   "adjudication": {
+    "iteration": "69-title-first-deep-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 2,
+    "rationale": "Two verified reforming titles support hydrogen production, but their low-carbon character is not established by title evidence alone; provisional pending stronger evidence.",
+    "basis": "publication titles, authorship records, topic scope, duplicate-group independence analysis"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  },
+  {
+   "mapping_id": "FTM-0030",
+   "faculty_id": "SUT-028",
+   "topic_id": "TOP-BI-27",
+   "field_id": "FLD-BI-06",
+   "topic_name": "Organs-on-chips and microfluidic cell analysis",
+   "candidate_class": "TITLE_FIRST_AUDITED",
+   "review_status": "AI_AUDITED_PENDING_HUMAN_REVIEW",
+   "active": false,
+   "single_hit": false,
+   "supporting_publications": [
+    {
+     "publication_id": "PUB-0128",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "title": "Design clues for motility and rheotaxis-based microfluidic chips for sperm sorting",
+     "label_overlap": [
+      "microfluidic"
+     ],
+     "title_overlap": [
+      "chips",
+      "microfluidic"
+     ]
+    },
+    {
+     "publication_id": "PUB-0129",
+     "association_type": "Primary",
+     "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+     "title": "Microfluidic 3D cell culture: potential application of collagen hydrogels with an optimal dose of bioactive glasses",
+     "label_overlap": [
+      "microfluidic"
+     ],
+     "title_overlap": [
+      "cell",
+      "microfluidic"
+     ]
+    }
+   ],
+   "evidence": {
+    "label_segment": "",
+    "label_is_profile_level": true,
+    "field_consistent": true,
+    "ambiguous_same_field": false,
+    "both_label_and_title_signals": true,
+    "field_mapping_pub_evidence": [],
+    "discovery": "Iteration 69 title-first: >=2 title-token overlap with topic NAME, field-consistent, >=2 independent publications after duplicate-group collapse; deep-audited before admission."
+   },
+   "rationale": "Microfluidic chip/cell-culture titles support the microfluidic cell-analysis half of the topic; organs-on-chips scope not directly evidenced; provisional.",
+   "provenance": {
+    "source_release": "CONTENT-RELEASE-1.11",
+    "generated_by": "Scripts/build_faculty_topic_register.py (Iteration 69 title-first admission)",
+    "audit": "AI-led title-first deep audit, Iteration 69; not human-reviewed"
+   },
+   "question_ids": [
+    "QST-BI-44",
+    "QST-BI-45"
+   ],
+   "adjudication": {
+    "iteration": "69-title-first-deep-audit",
+    "final_class": "RETAIN_AS_PROVISIONAL",
+    "independent_supporting_publications": 2,
+    "rationale": "Microfluidic chip/cell-culture titles support the microfluidic cell-analysis half of the topic; organs-on-chips scope not directly evidenced; provisional.",
+    "basis": "publication titles, authorship records, topic scope, duplicate-group independence analysis"
+   },
+   "activation_status": "NOT_ACTIVATED"
+  }
+ ],
+ "not_registered_preserved": [
+  {
+   "faculty_id": "AUT-001",
+   "topic_id": "TOP-EN-05",
+   "field_id": "FLD-EN-03",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0135"
+   ]
+  },
+  {
+   "faculty_id": "AUT-001",
+   "topic_id": "TOP-RE-12",
+   "field_id": "FLD-RE-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0138"
+   ]
+  },
+  {
+   "faculty_id": "AUT-002",
+   "topic_id": "TOP-BI-32",
+   "field_id": "FLD-BI-07",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 3,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0139",
+    "PUB-0140",
+    "PUB-0141"
+   ]
+  },
+  {
+   "faculty_id": "AUT-002",
+   "topic_id": "TOP-EN-25",
+   "field_id": "FLD-EN-09",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0141"
+   ]
+  },
+  {
+   "faculty_id": "AUT-004",
+   "topic_id": "TOP-RE-12",
+   "field_id": "FLD-RE-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0148"
+   ]
+  },
+  {
+   "faculty_id": "AUT-006",
+   "topic_id": "TOP-EN-09",
+   "field_id": "FLD-EN-05",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0152"
+   ]
+  },
+  {
+   "faculty_id": "AUT-006",
+   "topic_id": "TOP-PI-16",
+   "field_id": "FLD-PI-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0156"
+   ]
+  },
+  {
+   "faculty_id": "AUT-007",
+   "topic_id": "TOP-EN-03",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0157"
+   ]
+  },
+  {
+   "faculty_id": "AUT-007",
+   "topic_id": "TOP-PI-22",
+   "field_id": "FLD-PI-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0157"
+   ]
+  },
+  {
+   "faculty_id": "AUT-007",
+   "topic_id": "TOP-RE-01",
+   "field_id": "FLD-RE-01",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0158"
+   ]
+  },
+  {
+   "faculty_id": "AUT-008",
+   "topic_id": "TOP-PS-06",
+   "field_id": "FLD-PS-02",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0161"
+   ]
+  },
+  {
+   "faculty_id": "AUT-008",
+   "topic_id": "TOP-PS-20",
+   "field_id": "FLD-PS-07",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0161"
+   ]
+  },
+  {
+   "faculty_id": "AUT-009",
+   "topic_id": "TOP-RE-12",
+   "field_id": "FLD-RE-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0164"
+   ]
+  },
+  {
+   "faculty_id": "AUT-009",
+   "topic_id": "TOP-SE-17",
+   "field_id": "FLD-SE-06",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0164"
+   ]
+  },
+  {
+   "faculty_id": "AUT-011",
+   "topic_id": "TOP-TF-01",
+   "field_id": "FLD-TF-01",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0170"
+   ]
+  },
+  {
+   "faculty_id": "AUT-012",
+   "topic_id": "TOP-EN-07",
+   "field_id": "FLD-EN-04",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0171"
+   ]
+  },
+  {
+   "faculty_id": "AUT-012",
+   "topic_id": "TOP-RE-01",
+   "field_id": "FLD-RE-01",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0174"
+   ]
+  },
+  {
+   "faculty_id": "AUT-012",
+   "topic_id": "TOP-SE-13",
+   "field_id": "FLD-SE-05",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0171"
+   ]
+  },
+  {
+   "faculty_id": "AUT-012",
+   "topic_id": "TOP-SE-14",
+   "field_id": "FLD-SE-05",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0171"
+   ]
+  },
+  {
+   "faculty_id": "AUT-012",
+   "topic_id": "TOP-SE-20",
+   "field_id": "FLD-SE-07",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0173"
+   ]
+  },
+  {
+   "faculty_id": "AUT-015",
+   "topic_id": "TOP-EN-17",
+   "field_id": "FLD-EN-08",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0184"
+   ]
+  },
+  {
+   "faculty_id": "AUT-016",
+   "topic_id": "TOP-RE-12",
+   "field_id": "FLD-RE-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0164"
+   ]
+  },
+  {
+   "faculty_id": "AUT-016",
+   "topic_id": "TOP-SE-17",
+   "field_id": "FLD-SE-06",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0164"
+   ]
+  },
+  {
+   "faculty_id": "AUT-018",
+   "topic_id": "TOP-PS-05",
+   "field_id": "FLD-PS-02",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0190"
+   ]
+  },
+  {
+   "faculty_id": "AUT-018",
+   "topic_id": "TOP-PS-10",
+   "field_id": "FLD-PS-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0190"
+   ]
+  },
+  {
+   "faculty_id": "AUT-019",
+   "topic_id": "TOP-MA-14",
+   "field_id": "FLD-MA-03",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0191"
+   ]
+  },
+  {
+   "faculty_id": "AUT-019",
+   "topic_id": "TOP-MA-26",
+   "field_id": "FLD-MA-06",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0191"
+   ]
+  },
+  {
+   "faculty_id": "AUT-020",
+   "topic_id": "TOP-EN-25",
+   "field_id": "FLD-EN-09",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 3,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0192",
+    "PUB-0193",
+    "PUB-0194"
+   ]
+  },
+  {
+   "faculty_id": "AUT-022",
+   "topic_id": "TOP-EN-03",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 4,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0165",
+    "PUB-0197",
+    "PUB-0198",
+    "PUB-0199"
+   ]
+  },
+  {
+   "faculty_id": "AUT-022",
+   "topic_id": "TOP-EN-04",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 3,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0197",
+    "PUB-0198",
+    "PUB-0199"
+   ]
+  },
+  {
+   "faculty_id": "AUT-022",
+   "topic_id": "TOP-EN-09",
+   "field_id": "FLD-EN-05",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0199"
+   ]
+  },
+  {
+   "faculty_id": "AUT-022",
+   "topic_id": "TOP-EN-20",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 3,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0197",
+    "PUB-0198",
+    "PUB-0199"
+   ]
+  },
+  {
+   "faculty_id": "AUT-022",
+   "topic_id": "TOP-PI-22",
+   "field_id": "FLD-PI-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 3,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0197",
+    "PUB-0198",
+    "PUB-0199"
+   ]
+  },
+  {
+   "faculty_id": "AUT-022",
+   "topic_id": "TOP-PI-29",
+   "field_id": "FLD-PI-07",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 3,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0197",
+    "PUB-0198",
+    "PUB-0199"
+   ]
+  },
+  {
+   "faculty_id": "AUT-022",
+   "topic_id": "TOP-PS-13",
+   "field_id": "FLD-PS-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0199"
+   ]
+  },
+  {
+   "faculty_id": "AUT-022",
+   "topic_id": "TOP-SE-27",
+   "field_id": "FLD-SE-09",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 3,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0197",
+    "PUB-0198",
+    "PUB-0199"
+   ]
+  },
+  {
+   "faculty_id": "AUT-024",
+   "topic_id": "TOP-PS-08",
+   "field_id": "FLD-PS-03",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0204"
+   ]
+  },
+  {
+   "faculty_id": "AUT-025",
+   "topic_id": "TOP-EN-14",
+   "field_id": "FLD-EN-07",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0207"
+   ]
+  },
+  {
+   "faculty_id": "AUT-025",
+   "topic_id": "TOP-SE-15",
+   "field_id": "FLD-SE-05",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0207"
+   ]
+  },
+  {
+   "faculty_id": "AUT-027",
+   "topic_id": "TOP-BI-40",
+   "field_id": "FLD-BI-07",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0215"
+   ]
+  },
+  {
+   "faculty_id": "SUT-004",
+   "topic_id": "TOP-PI-04",
+   "field_id": "FLD-PI-01",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 2,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0085",
+    "PUB-0086"
+   ]
+  },
+  {
+   "faculty_id": "SUT-004",
+   "topic_id": "TOP-TF-01",
+   "field_id": "FLD-TF-01",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 2,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0085",
+    "PUB-0086"
+   ]
+  },
+  {
+   "faculty_id": "SUT-005",
+   "topic_id": "TOP-PI-06",
+   "field_id": "FLD-PI-02",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0088"
+   ]
+  },
+  {
+   "faculty_id": "SUT-006",
+   "topic_id": "TOP-MA-22",
+   "field_id": "FLD-MA-05",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0090"
+   ]
+  },
+  {
+   "faculty_id": "SUT-008",
+   "topic_id": "TOP-PS-11",
+   "field_id": "FLD-PS-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0091"
+   ]
+  },
+  {
+   "faculty_id": "SUT-008",
+   "topic_id": "TOP-PS-12",
+   "field_id": "FLD-PS-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0091"
+   ]
+  },
+  {
+   "faculty_id": "SUT-010",
+   "topic_id": "TOP-MA-26",
+   "field_id": "FLD-MA-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0096"
+   ]
+  },
+  {
+   "faculty_id": "SUT-010",
+   "topic_id": "TOP-PI-02",
+   "field_id": "FLD-PI-01",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 4,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0094",
+    "PUB-0095",
+    "PUB-0096",
+    "PUB-0097"
+   ]
+  },
+  {
+   "faculty_id": "SUT-010",
+   "topic_id": "TOP-TF-03",
+   "field_id": "FLD-TF-01",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0096"
+   ]
+  },
+  {
+   "faculty_id": "SUT-011",
+   "topic_id": "TOP-RE-04",
+   "field_id": "FLD-RE-02",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0098"
+   ]
+  },
+  {
+   "faculty_id": "SUT-014",
+   "topic_id": "TOP-PI-29",
+   "field_id": "FLD-PI-07",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 3,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0101",
+    "PUB-0102",
+    "PUB-0103"
+   ]
+  },
+  {
+   "faculty_id": "SUT-014",
+   "topic_id": "TOP-SE-27",
+   "field_id": "FLD-SE-09",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 3,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0101",
+    "PUB-0102",
+    "PUB-0103"
+   ]
+  },
+  {
+   "faculty_id": "SUT-014",
+   "topic_id": "TOP-TF-12",
+   "field_id": "FLD-TF-04",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0102"
+   ]
+  },
+  {
+   "faculty_id": "SUT-016",
+   "topic_id": "TOP-EN-11",
+   "field_id": "FLD-EN-05",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0106"
+   ]
+  },
+  {
+   "faculty_id": "SUT-016",
+   "topic_id": "TOP-PS-11",
+   "field_id": "FLD-PS-04",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0106"
+   ]
+  },
+  {
+   "faculty_id": "SUT-016",
+   "topic_id": "TOP-PS-22",
+   "field_id": "FLD-PS-07",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 2,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0106",
+    "PUB-0107"
+   ]
+  },
+  {
+   "faculty_id": "SUT-017",
+   "topic_id": "TOP-TF-12",
+   "field_id": "FLD-TF-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0109"
+   ]
+  },
+  {
+   "faculty_id": "SUT-018",
+   "topic_id": "TOP-PI-24",
+   "field_id": "FLD-PI-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0112"
+   ]
+  },
+  {
+   "faculty_id": "SUT-019",
+   "topic_id": "TOP-EN-04",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0115"
+   ]
+  },
+  {
+   "faculty_id": "SUT-019",
+   "topic_id": "TOP-EN-20",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0115"
+   ]
+  },
+  {
+   "faculty_id": "SUT-019",
+   "topic_id": "TOP-PI-03",
+   "field_id": "FLD-PI-01",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0114",
+    "PUB-0115"
+   ]
+  },
+  {
+   "faculty_id": "SUT-019",
+   "topic_id": "TOP-PI-06",
+   "field_id": "FLD-PI-02",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0114"
+   ]
+  },
+  {
+   "faculty_id": "SUT-019",
+   "topic_id": "TOP-PI-29",
+   "field_id": "FLD-PI-07",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0115"
+   ]
+  },
+  {
+   "faculty_id": "SUT-019",
+   "topic_id": "TOP-PS-05",
+   "field_id": "FLD-PS-02",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 2,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0114",
+    "PUB-0115"
+   ]
+  },
+  {
+   "faculty_id": "SUT-019",
+   "topic_id": "TOP-SE-27",
+   "field_id": "FLD-SE-09",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0115"
+   ]
+  },
+  {
+   "faculty_id": "SUT-021",
+   "topic_id": "TOP-PI-03",
+   "field_id": "FLD-PI-01",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0117"
+   ]
+  },
+  {
+   "faculty_id": "SUT-022",
+   "topic_id": "TOP-SE-13",
+   "field_id": "FLD-SE-05",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0120"
+   ]
+  },
+  {
+   "faculty_id": "SUT-022",
+   "topic_id": "TOP-SE-28",
+   "field_id": "FLD-SE-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0119"
+   ]
+  },
+  {
+   "faculty_id": "SUT-024",
+   "topic_id": "TOP-BI-15",
+   "field_id": "FLD-BI-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0123"
+   ]
+  },
+  {
+   "faculty_id": "SUT-024",
+   "topic_id": "TOP-PS-07",
+   "field_id": "FLD-PS-03",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0123"
+   ]
+  },
+  {
+   "faculty_id": "SUT-025",
+   "topic_id": "TOP-MA-03",
+   "field_id": "FLD-MA-01",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0124"
+   ]
+  },
+  {
+   "faculty_id": "SUT-025",
+   "topic_id": "TOP-MA-22",
+   "field_id": "FLD-MA-05",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0090"
+   ]
+  },
+  {
+   "faculty_id": "SUT-026",
+   "topic_id": "TOP-TF-01",
+   "field_id": "FLD-TF-01",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0125"
+   ]
+  },
+  {
+   "faculty_id": "SUT-028",
+   "topic_id": "TOP-BI-27",
+   "field_id": "FLD-BI-06",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0128",
+    "PUB-0129"
+   ]
+  },
+  {
+   "faculty_id": "SUT-031",
+   "topic_id": "TOP-RE-04",
+   "field_id": "FLD-RE-02",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0098"
+   ]
+  },
+  {
+   "faculty_id": "UT-001",
+   "topic_id": "TOP-PI-04",
+   "field_id": "FLD-PI-01",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 2,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0001",
+    "PUB-0002"
+   ]
+  },
+  {
+   "faculty_id": "UT-001",
+   "topic_id": "TOP-RE-09",
+   "field_id": "FLD-RE-04",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0001"
+   ]
+  },
+  {
+   "faculty_id": "UT-001",
+   "topic_id": "TOP-TF-01",
+   "field_id": "FLD-TF-01",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0001",
+    "PUB-0002"
+   ]
+  },
+  {
+   "faculty_id": "UT-003",
+   "topic_id": "TOP-EM-18",
+   "field_id": "FLD-EM-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0003"
+   ]
+  },
+  {
+   "faculty_id": "UT-003",
+   "topic_id": "TOP-MA-22",
+   "field_id": "FLD-MA-05",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0006"
+   ]
+  },
+  {
+   "faculty_id": "UT-003",
+   "topic_id": "TOP-PI-04",
+   "field_id": "FLD-PI-01",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 2,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0001",
+    "PUB-0006"
+   ]
+  },
+  {
+   "faculty_id": "UT-003",
+   "topic_id": "TOP-PS-05",
+   "field_id": "FLD-PS-02",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0003"
+   ]
+  },
+  {
+   "faculty_id": "UT-003",
+   "topic_id": "TOP-RE-09",
+   "field_id": "FLD-RE-04",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0001"
+   ]
+  },
+  {
+   "faculty_id": "UT-003",
+   "topic_id": "TOP-TF-01",
+   "field_id": "FLD-TF-01",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0001",
+    "PUB-0006"
+   ]
+  },
+  {
+   "faculty_id": "UT-004",
+   "topic_id": "TOP-EN-04",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0007",
+    "PUB-0008"
+   ]
+  },
+  {
+   "faculty_id": "UT-004",
+   "topic_id": "TOP-EN-07",
+   "field_id": "FLD-EN-04",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0008"
+   ]
+  },
+  {
+   "faculty_id": "UT-004",
+   "topic_id": "TOP-EN-20",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0007",
+    "PUB-0008"
+   ]
+  },
+  {
+   "faculty_id": "UT-004",
+   "topic_id": "TOP-PI-29",
+   "field_id": "FLD-PI-07",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0007",
+    "PUB-0008"
+   ]
+  },
+  {
+   "faculty_id": "UT-004",
+   "topic_id": "TOP-SE-27",
+   "field_id": "FLD-SE-09",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 2,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0007",
+    "PUB-0008"
+   ]
+  },
+  {
+   "faculty_id": "UT-005",
+   "topic_id": "TOP-PI-01",
+   "field_id": "FLD-PI-01",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 3,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0007",
+    "PUB-0009",
+    "PUB-0010"
+   ]
+  },
+  {
+   "faculty_id": "UT-005",
+   "topic_id": "TOP-PI-06",
+   "field_id": "FLD-PI-02",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0009"
+   ]
+  },
+  {
+   "faculty_id": "UT-005",
+   "topic_id": "TOP-SE-27",
+   "field_id": "FLD-SE-09",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 3,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0007",
+    "PUB-0009",
+    "PUB-0010"
+   ]
+  },
+  {
+   "faculty_id": "UT-006",
+   "topic_id": "TOP-PS-22",
+   "field_id": "FLD-PS-07",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 2,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0011",
+    "PUB-0012"
+   ]
+  },
+  {
+   "faculty_id": "UT-007",
+   "topic_id": "TOP-PS-17",
+   "field_id": "FLD-PS-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0013"
+   ]
+  },
+  {
+   "faculty_id": "UT-008",
+   "topic_id": "TOP-EN-07",
+   "field_id": "FLD-EN-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0016"
+   ]
+  },
+  {
+   "faculty_id": "UT-008",
+   "topic_id": "TOP-EN-08",
+   "field_id": "FLD-EN-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0016"
+   ]
+  },
+  {
+   "faculty_id": "UT-008",
+   "topic_id": "TOP-EN-11",
+   "field_id": "FLD-EN-05",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0015"
+   ]
+  },
+  {
+   "faculty_id": "UT-008",
+   "topic_id": "TOP-PS-22",
+   "field_id": "FLD-PS-07",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 2,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0015",
+    "PUB-0016"
+   ]
+  },
+  {
+   "faculty_id": "UT-009",
+   "topic_id": "TOP-PS-18",
+   "field_id": "FLD-PS-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0017"
+   ]
+  },
+  {
+   "faculty_id": "UT-009",
+   "topic_id": "TOP-PS-21",
+   "field_id": "FLD-PS-07",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0017",
+    "PUB-0018"
+   ]
+  },
+  {
+   "faculty_id": "UT-010",
+   "topic_id": "TOP-SE-27",
+   "field_id": "FLD-SE-09",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 2,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0019",
+    "PUB-0020"
+   ]
+  },
+  {
+   "faculty_id": "UT-012",
+   "topic_id": "TOP-EN-16",
+   "field_id": "FLD-EN-08",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0023",
+    "PUB-0024"
+   ]
+  },
+  {
+   "faculty_id": "UT-012",
+   "topic_id": "TOP-MA-02",
+   "field_id": "FLD-MA-01",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0024"
+   ]
+  },
+  {
+   "faculty_id": "UT-012",
+   "topic_id": "TOP-RE-12",
+   "field_id": "FLD-RE-06",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0024"
+   ]
+  },
+  {
+   "faculty_id": "UT-013",
+   "topic_id": "TOP-MA-22",
+   "field_id": "FLD-MA-05",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0025"
+   ]
+  },
+  {
+   "faculty_id": "UT-014",
+   "topic_id": "TOP-EN-12",
+   "field_id": "FLD-EN-06",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0027"
+   ]
+  },
+  {
+   "faculty_id": "UT-014",
+   "topic_id": "TOP-PI-24",
+   "field_id": "FLD-PI-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0027"
+   ]
+  },
+  {
+   "faculty_id": "UT-015",
+   "topic_id": "TOP-EN-03",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0030"
+   ]
+  },
+  {
+   "faculty_id": "UT-015",
+   "topic_id": "TOP-RE-05",
+   "field_id": "FLD-RE-03",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0030"
+   ]
+  },
+  {
+   "faculty_id": "UT-015",
+   "topic_id": "TOP-SE-30",
+   "field_id": "FLD-SE-09",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0030"
+   ]
+  },
+  {
+   "faculty_id": "UT-016",
+   "topic_id": "TOP-EN-03",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0030"
+   ]
+  },
+  {
+   "faculty_id": "UT-016",
+   "topic_id": "TOP-RE-05",
+   "field_id": "FLD-RE-03",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0030"
+   ]
+  },
+  {
+   "faculty_id": "UT-016",
+   "topic_id": "TOP-SE-30",
+   "field_id": "FLD-SE-09",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0030"
+   ]
+  },
+  {
+   "faculty_id": "UT-017",
+   "topic_id": "TOP-EM-03",
+   "field_id": "FLD-EM-01",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0032"
+   ]
+  },
+  {
+   "faculty_id": "UT-017",
+   "topic_id": "TOP-PI-31",
+   "field_id": "FLD-PI-08",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0033"
+   ]
+  },
+  {
+   "faculty_id": "UT-017",
+   "topic_id": "TOP-PI-35",
+   "field_id": "FLD-PI-08",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0033"
+   ]
+  },
+  {
+   "faculty_id": "UT-017",
+   "topic_id": "TOP-SE-09",
+   "field_id": "FLD-SE-03",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0033"
+   ]
+  },
+  {
+   "faculty_id": "UT-018",
+   "topic_id": "TOP-EM-10",
+   "field_id": "FLD-EM-04",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0034"
+   ]
+  },
+  {
+   "faculty_id": "UT-019",
+   "topic_id": "TOP-MA-22",
+   "field_id": "FLD-MA-05",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0036"
+   ]
+  },
+  {
+   "faculty_id": "UT-022",
+   "topic_id": "TOP-BI-21",
+   "field_id": "FLD-BI-05",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0042"
+   ]
+  },
+  {
+   "faculty_id": "UT-023",
+   "topic_id": "TOP-EN-07",
+   "field_id": "FLD-EN-04",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 2,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0044",
+    "PUB-0045"
+   ]
+  },
+  {
+   "faculty_id": "UT-024",
+   "topic_id": "TOP-EN-07",
+   "field_id": "FLD-EN-04",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0044"
+   ]
+  },
+  {
+   "faculty_id": "UT-024",
+   "topic_id": "TOP-PI-05",
+   "field_id": "FLD-PI-02",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0046"
+   ]
+  },
+  {
+   "faculty_id": "UT-024",
+   "topic_id": "TOP-PI-06",
+   "field_id": "FLD-PI-02",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0046"
+   ]
+  },
+  {
+   "faculty_id": "UT-025",
+   "topic_id": "TOP-EN-07",
+   "field_id": "FLD-EN-04",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0047"
+   ]
+  },
+  {
+   "faculty_id": "UT-025",
+   "topic_id": "TOP-PI-06",
+   "field_id": "FLD-PI-02",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0047"
+   ]
+  },
+  {
+   "faculty_id": "UT-025",
+   "topic_id": "TOP-PI-17",
+   "field_id": "FLD-PI-04",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0048"
+   ]
+  },
+  {
+   "faculty_id": "UT-025",
+   "topic_id": "TOP-PS-07",
+   "field_id": "FLD-PS-03",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0048"
+   ]
+  },
+  {
+   "faculty_id": "UT-026",
+   "topic_id": "TOP-PI-12",
+   "field_id": "FLD-PI-03",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0049",
+    "PUB-0050"
+   ]
+  },
+  {
+   "faculty_id": "UT-027",
+   "topic_id": "TOP-BI-19",
+   "field_id": "FLD-BI-05",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0051"
+   ]
+  },
+  {
+   "faculty_id": "UT-028",
+   "topic_id": "TOP-PS-08",
+   "field_id": "FLD-PS-03",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0054"
+   ]
+  },
+  {
+   "faculty_id": "UT-028",
+   "topic_id": "TOP-PS-11",
+   "field_id": "FLD-PS-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0053"
+   ]
+  },
+  {
+   "faculty_id": "UT-028",
+   "topic_id": "TOP-PS-13",
+   "field_id": "FLD-PS-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0053"
+   ]
+  },
+  {
+   "faculty_id": "UT-031",
+   "topic_id": "TOP-EN-05",
+   "field_id": "FLD-EN-03",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0060"
+   ]
+  },
+  {
+   "faculty_id": "UT-031",
+   "topic_id": "TOP-EN-21",
+   "field_id": "FLD-EN-03",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0059"
+   ]
+  },
+  {
+   "faculty_id": "UT-031",
+   "topic_id": "TOP-PS-11",
+   "field_id": "FLD-PS-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0060"
+   ]
+  },
+  {
+   "faculty_id": "UT-031",
+   "topic_id": "TOP-PS-13",
+   "field_id": "FLD-PS-04",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0059"
+   ]
+  },
+  {
+   "faculty_id": "UT-032",
+   "topic_id": "TOP-EN-03",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0061"
+   ]
+  },
+  {
+   "faculty_id": "UT-032",
+   "topic_id": "TOP-EN-04",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0061"
+   ]
+  },
+  {
+   "faculty_id": "UT-032",
+   "topic_id": "TOP-EN-20",
+   "field_id": "FLD-EN-02",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0061"
+   ]
+  },
+  {
+   "faculty_id": "UT-032",
+   "topic_id": "TOP-EN-21",
+   "field_id": "FLD-EN-03",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0061"
+   ]
+  },
+  {
+   "faculty_id": "UT-032",
+   "topic_id": "TOP-MA-16",
+   "field_id": "FLD-MA-04",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0061"
+   ]
+  },
+  {
+   "faculty_id": "UT-032",
+   "topic_id": "TOP-MA-22",
+   "field_id": "FLD-MA-05",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0025",
+    "PUB-0061"
+   ]
+  },
+  {
+   "faculty_id": "UT-032",
+   "topic_id": "TOP-PI-29",
+   "field_id": "FLD-PI-07",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0061"
+   ]
+  },
+  {
+   "faculty_id": "UT-032",
+   "topic_id": "TOP-SE-27",
+   "field_id": "FLD-SE-09",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0061"
+   ]
+  },
+  {
+   "faculty_id": "UT-033",
+   "topic_id": "TOP-SE-08",
+   "field_id": "FLD-SE-03",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0063"
+   ]
+  },
+  {
+   "faculty_id": "UT-034",
+   "topic_id": "TOP-MA-02",
+   "field_id": "FLD-MA-01",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0065"
+   ]
+  },
+  {
+   "faculty_id": "UT-034",
+   "topic_id": "TOP-MA-05",
+   "field_id": "FLD-MA-01",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0064",
+    "PUB-0065"
+   ]
+  },
+  {
+   "faculty_id": "UT-034",
+   "topic_id": "TOP-RE-12",
+   "field_id": "FLD-RE-06",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 1,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0065"
+   ]
+  },
+  {
+   "faculty_id": "UT-040",
+   "topic_id": "TOP-BI-21",
+   "field_id": "FLD-BI-05",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0074"
+   ]
+  },
+  {
+   "faculty_id": "UT-041",
+   "topic_id": "TOP-RE-08",
+   "field_id": "FLD-RE-04",
+   "candidate_class": "INSUFFICIENT_MULTI_PUB",
+   "n_pubs": 2,
+   "exclusion_reason": "INSUFFICIENT_MULTI_PUB: field-consistent multi-publication lexical candidate without both-signals or field-mapping PUB evidence convergence.",
+   "pub_ids": [
+    "PUB-0076",
+    "PUB-0077"
+   ]
+  },
+  {
+   "faculty_id": "UT-042",
+   "topic_id": "TOP-MA-13",
+   "field_id": "FLD-MA-03",
+   "candidate_class": "EXCLUDED_FIELD_INCONSISTENT",
+   "n_pubs": 2,
+   "exclusion_reason": "EXCLUDED_FIELD_INCONSISTENT: lexical overlap exists but topic field is outside the faculty field mappings; lexical evidence alone is insufficient and field mapping alone cannot create a topic mapping.",
+   "pub_ids": [
+    "PUB-0078",
+    "PUB-0079"
+   ]
+  },
+  {
+   "faculty_id": "UT-042",
+   "topic_id": "TOP-RE-03",
+   "field_id": "FLD-RE-02",
+   "candidate_class": "INSUFFICIENT_SINGLE_PUB",
+   "n_pubs": 1,
+   "exclusion_reason": "INSUFFICIENT_SINGLE_PUB: field-consistent single-publication lexical candidate; retained for review, not registered as a mapping.",
+   "pub_ids": [
+    "PUB-0079"
+   ]
+  }
+ ]
+}

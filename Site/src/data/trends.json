@@ -339,8 +339,8 @@
     ],
     "title": "Air-quality monitoring and thermal storage",
     "dimension": "technological development",
-    "maturity_label": "established/emerging mix",
-    "assessment": "Continuous-emission-monitoring regulations and reviews of concentrated-solar thermal storage show parallel mature regulation and developing storage materials.",
+    "maturity_label": "established regulation / emerging materials",
+    "assessment": "Two unlike developments share this signal and must not be averaged into one maturity: continuous-emission monitoring is an established regulatory practice in the jurisdictions covered, while concentrated-solar thermal-storage materials remain a developing research area.",
     "source_ids": [
       "SRC-EN0056",
       "SRC-EN0047"

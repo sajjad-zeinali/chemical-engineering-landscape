@@ -1,0 +1,5378 @@
+[
+ {
+  "qid": "QST-BI-01",
+  "topic": "TOP-BI-01",
+  "field": "FLD-BI-01",
+  "n_people": 7,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 4,
+   "PRIMARY": 2
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-02",
+  "topic": "TOP-BI-01",
+  "field": "FLD-BI-01",
+  "n_people": 7,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 4,
+   "PRIMARY": 2
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-03",
+  "topic": "TOP-BI-02",
+  "field": "FLD-BI-01",
+  "n_people": 7,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 4,
+   "PRIMARY": 2
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-04",
+  "topic": "TOP-BI-02",
+  "field": "FLD-BI-01",
+  "n_people": 7,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 4,
+   "PRIMARY": 2
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-05",
+  "topic": "TOP-BI-03",
+  "field": "FLD-BI-01",
+  "n_people": 7,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 4,
+   "PRIMARY": 2
+  },
+  "n_with_pubs": 7,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-06",
+  "topic": "TOP-BI-04",
+  "field": "FLD-BI-01",
+  "n_people": 7,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 4,
+   "PRIMARY": 2
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-07",
+  "topic": "TOP-BI-04",
+  "field": "FLD-BI-01",
+  "n_people": 7,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 4,
+   "PRIMARY": 2
+  },
+  "n_with_pubs": 7,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-08",
+  "topic": "TOP-BI-05",
+  "field": "FLD-BI-02",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-09",
+  "topic": "TOP-BI-05",
+  "field": "FLD-BI-02",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-10",
+  "topic": "TOP-BI-06",
+  "field": "FLD-BI-02",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-11",
+  "topic": "TOP-BI-06",
+  "field": "FLD-BI-02",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-12",
+  "topic": "TOP-BI-07",
+  "field": "FLD-BI-02",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-13",
+  "topic": "TOP-BI-08",
+  "field": "FLD-BI-02",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-14",
+  "topic": "TOP-BI-09",
+  "field": "FLD-BI-03",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-15",
+  "topic": "TOP-BI-10",
+  "field": "FLD-BI-03",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-16",
+  "topic": "TOP-BI-10",
+  "field": "FLD-BI-03",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-17",
+  "topic": "TOP-BI-11",
+  "field": "FLD-BI-03",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-18",
+  "topic": "TOP-BI-12",
+  "field": "FLD-BI-03",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-19",
+  "topic": "TOP-BI-13",
+  "field": "FLD-BI-03",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-20",
+  "topic": "TOP-BI-14",
+  "field": "FLD-BI-04",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-21",
+  "topic": "TOP-BI-14",
+  "field": "FLD-BI-04",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-22",
+  "topic": "TOP-BI-15",
+  "field": "FLD-BI-04",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-23",
+  "topic": "TOP-BI-15",
+  "field": "FLD-BI-04",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-24",
+  "topic": "TOP-BI-16",
+  "field": "FLD-BI-04",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-25",
+  "topic": "TOP-BI-16",
+  "field": "FLD-BI-04",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-26",
+  "topic": "TOP-BI-17",
+  "field": "FLD-BI-04",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-27",
+  "topic": "TOP-BI-17",
+  "field": "FLD-BI-04",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-28",
+  "topic": "TOP-BI-18",
+  "field": "FLD-BI-04",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-29",
+  "topic": "TOP-BI-19",
+  "field": "FLD-BI-05",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-30",
+  "topic": "TOP-BI-19",
+  "field": "FLD-BI-05",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-31",
+  "topic": "TOP-BI-20",
+  "field": "FLD-BI-05",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-32",
+  "topic": "TOP-BI-20",
+  "field": "FLD-BI-05",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-33",
+  "topic": "TOP-BI-21",
+  "field": "FLD-BI-05",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-34",
+  "topic": "TOP-BI-21",
+  "field": "FLD-BI-05",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-35",
+  "topic": "TOP-BI-22",
+  "field": "FLD-BI-05",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-36",
+  "topic": "TOP-BI-22",
+  "field": "FLD-BI-05",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-37",
+  "topic": "TOP-BI-23",
+  "field": "FLD-BI-05",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-38",
+  "topic": "TOP-BI-24",
+  "field": "FLD-BI-06",
+  "n_people": 8,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-39",
+  "topic": "TOP-BI-24",
+  "field": "FLD-BI-06",
+  "n_people": 8,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-40",
+  "topic": "TOP-BI-25",
+  "field": "FLD-BI-06",
+  "n_people": 8,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 7,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-41",
+  "topic": "TOP-BI-25",
+  "field": "FLD-BI-06",
+  "n_people": 8,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-42",
+  "topic": "TOP-BI-26",
+  "field": "FLD-BI-06",
+  "n_people": 8,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-43",
+  "topic": "TOP-BI-26",
+  "field": "FLD-BI-06",
+  "n_people": 8,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-44",
+  "topic": "TOP-BI-27",
+  "field": "FLD-BI-06",
+  "n_people": 8,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-45",
+  "topic": "TOP-BI-27",
+  "field": "FLD-BI-06",
+  "n_people": 8,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-46",
+  "topic": "TOP-BI-28",
+  "field": "FLD-BI-06",
+  "n_people": 8,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 7,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-47",
+  "topic": "TOP-BI-29",
+  "field": "FLD-BI-07",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-48",
+  "topic": "TOP-BI-29",
+  "field": "FLD-BI-07",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-49",
+  "topic": "TOP-BI-30",
+  "field": "FLD-BI-07",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-50",
+  "topic": "TOP-BI-30",
+  "field": "FLD-BI-07",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-51",
+  "topic": "TOP-BI-31",
+  "field": "FLD-BI-07",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-52",
+  "topic": "TOP-BI-32",
+  "field": "FLD-BI-07",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-53",
+  "topic": "TOP-BI-33",
+  "field": "FLD-BI-07",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 0,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-54",
+  "topic": "TOP-BI-34",
+  "field": "FLD-BI-01",
+  "n_people": 7,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 4,
+   "PRIMARY": 2
+  },
+  "n_with_pubs": 7,
+  "n_sources": 4,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-55",
+  "topic": "TOP-BI-35",
+  "field": "FLD-BI-02",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-56",
+  "topic": "TOP-BI-36",
+  "field": "FLD-BI-03",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 4,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-57",
+  "topic": "TOP-BI-37",
+  "field": "FLD-BI-04",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-58",
+  "topic": "TOP-BI-38",
+  "field": "FLD-BI-05",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-59",
+  "topic": "TOP-BI-39",
+  "field": "FLD-BI-06",
+  "n_people": 8,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 7,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-BI-60",
+  "topic": "TOP-BI-40",
+  "field": "FLD-BI-07",
+  "n_people": 1,
+  "tiers": {
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-01",
+  "topic": "TOP-EM-01",
+  "field": "FLD-EM-01",
+  "n_people": 25,
+  "tiers": {
+   "PRIMARY": 9,
+   "SECONDARY": 13,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 25,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-02",
+  "topic": "TOP-EM-01",
+  "field": "FLD-EM-01",
+  "n_people": 25,
+  "tiers": {
+   "PRIMARY": 9,
+   "SECONDARY": 13,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 25,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-03",
+  "topic": "TOP-EM-02",
+  "field": "FLD-EM-01",
+  "n_people": 25,
+  "tiers": {
+   "PRIMARY": 9,
+   "SECONDARY": 13,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 25,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-04",
+  "topic": "TOP-EM-02",
+  "field": "FLD-EM-01",
+  "n_people": 25,
+  "tiers": {
+   "PRIMARY": 9,
+   "SECONDARY": 13,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 25,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-05",
+  "topic": "TOP-EM-03",
+  "field": "FLD-EM-01",
+  "n_people": 25,
+  "tiers": {
+   "PRIMARY": 9,
+   "SECONDARY": 13,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 25,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-06",
+  "topic": "TOP-EM-03",
+  "field": "FLD-EM-01",
+  "n_people": 25,
+  "tiers": {
+   "PRIMARY": 9,
+   "SECONDARY": 13,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 25,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-07",
+  "topic": "TOP-EM-04",
+  "field": "FLD-EM-02",
+  "n_people": 16,
+  "tiers": {
+   "PRIMARY": 6,
+   "SECONDARY": 9,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 16,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-08",
+  "topic": "TOP-EM-04",
+  "field": "FLD-EM-02",
+  "n_people": 16,
+  "tiers": {
+   "PRIMARY": 6,
+   "SECONDARY": 9,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 16,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-09",
+  "topic": "TOP-EM-05",
+  "field": "FLD-EM-02",
+  "n_people": 16,
+  "tiers": {
+   "PRIMARY": 6,
+   "SECONDARY": 9,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 16,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-10",
+  "topic": "TOP-EM-05",
+  "field": "FLD-EM-02",
+  "n_people": 16,
+  "tiers": {
+   "PRIMARY": 6,
+   "SECONDARY": 9,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 16,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-11",
+  "topic": "TOP-EM-06",
+  "field": "FLD-EM-02",
+  "n_people": 16,
+  "tiers": {
+   "PRIMARY": 6,
+   "SECONDARY": 9,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 16,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-12",
+  "topic": "TOP-EM-06",
+  "field": "FLD-EM-02",
+  "n_people": 16,
+  "tiers": {
+   "PRIMARY": 6,
+   "SECONDARY": 9,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 16,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-13",
+  "topic": "TOP-EM-07",
+  "field": "FLD-EM-03",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 7,
+   "SECONDARY": 3,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-14",
+  "topic": "TOP-EM-07",
+  "field": "FLD-EM-03",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 7,
+   "SECONDARY": 3,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-15",
+  "topic": "TOP-EM-08",
+  "field": "FLD-EM-03",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 7,
+   "SECONDARY": 3,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-16",
+  "topic": "TOP-EM-08",
+  "field": "FLD-EM-03",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 7,
+   "SECONDARY": 3,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-17",
+  "topic": "TOP-EM-09",
+  "field": "FLD-EM-03",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 7,
+   "SECONDARY": 3,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-18",
+  "topic": "TOP-EM-09",
+  "field": "FLD-EM-03",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 7,
+   "SECONDARY": 3,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-19",
+  "topic": "TOP-EM-10",
+  "field": "FLD-EM-04",
+  "n_people": 3,
+  "tiers": {
+   "PRIMARY": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-20",
+  "topic": "TOP-EM-10",
+  "field": "FLD-EM-04",
+  "n_people": 3,
+  "tiers": {
+   "PRIMARY": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-21",
+  "topic": "TOP-EM-11",
+  "field": "FLD-EM-04",
+  "n_people": 3,
+  "tiers": {
+   "PRIMARY": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-22",
+  "topic": "TOP-EM-11",
+  "field": "FLD-EM-04",
+  "n_people": 3,
+  "tiers": {
+   "PRIMARY": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-23",
+  "topic": "TOP-EM-12",
+  "field": "FLD-EM-04",
+  "n_people": 3,
+  "tiers": {
+   "PRIMARY": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-24",
+  "topic": "TOP-EM-12",
+  "field": "FLD-EM-04",
+  "n_people": 3,
+  "tiers": {
+   "PRIMARY": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-25",
+  "topic": "TOP-EM-13",
+  "field": "FLD-EM-05",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-26",
+  "topic": "TOP-EM-13",
+  "field": "FLD-EM-05",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-27",
+  "topic": "TOP-EM-14",
+  "field": "FLD-EM-05",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-28",
+  "topic": "TOP-EM-14",
+  "field": "FLD-EM-05",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-29",
+  "topic": "TOP-EM-15",
+  "field": "FLD-EM-05",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-30",
+  "topic": "TOP-EM-15",
+  "field": "FLD-EM-05",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-31",
+  "topic": "TOP-EM-16",
+  "field": "FLD-EM-06",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-32",
+  "topic": "TOP-EM-16",
+  "field": "FLD-EM-06",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-33",
+  "topic": "TOP-EM-17",
+  "field": "FLD-EM-06",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-34",
+  "topic": "TOP-EM-17",
+  "field": "FLD-EM-06",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-35",
+  "topic": "TOP-EM-18",
+  "field": "FLD-EM-06",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-36",
+  "topic": "TOP-EM-18",
+  "field": "FLD-EM-06",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-37",
+  "topic": "TOP-EM-19",
+  "field": "FLD-EM-02",
+  "n_people": 16,
+  "tiers": {
+   "PRIMARY": 6,
+   "SECONDARY": 9,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 16,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EM-38",
+  "topic": "TOP-EM-19",
+  "field": "FLD-EM-02",
+  "n_people": 16,
+  "tiers": {
+   "PRIMARY": 6,
+   "SECONDARY": 9,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 16,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-01",
+  "topic": "TOP-EN-01",
+  "field": "FLD-EN-01",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 4,
+   "SECONDARY": 7,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 12,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-02",
+  "topic": "TOP-EN-01",
+  "field": "FLD-EN-01",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 4,
+   "SECONDARY": 7,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 12,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-03",
+  "topic": "TOP-EN-02",
+  "field": "FLD-EN-01",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 4,
+   "SECONDARY": 7,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 12,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-04",
+  "topic": "TOP-EN-02",
+  "field": "FLD-EN-01",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 4,
+   "SECONDARY": 7,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 12,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-05",
+  "topic": "TOP-EN-03",
+  "field": "FLD-EN-02",
+  "n_people": 18,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 11,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 18,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-06",
+  "topic": "TOP-EN-03",
+  "field": "FLD-EN-02",
+  "n_people": 18,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 11,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 18,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-07",
+  "topic": "TOP-EN-04",
+  "field": "FLD-EN-02",
+  "n_people": 18,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 11,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 18,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-08",
+  "topic": "TOP-EN-04",
+  "field": "FLD-EN-02",
+  "n_people": 18,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 11,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 18,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-09",
+  "topic": "TOP-EN-05",
+  "field": "FLD-EN-03",
+  "n_people": 14,
+  "tiers": {
+   "SECONDARY": 5,
+   "OCCASIONAL": 3,
+   "PRIMARY": 6
+  },
+  "n_with_pubs": 14,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-10",
+  "topic": "TOP-EN-05",
+  "field": "FLD-EN-03",
+  "n_people": 14,
+  "tiers": {
+   "SECONDARY": 5,
+   "OCCASIONAL": 3,
+   "PRIMARY": 6
+  },
+  "n_with_pubs": 14,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-11",
+  "topic": "TOP-EN-06",
+  "field": "FLD-EN-03",
+  "n_people": 14,
+  "tiers": {
+   "SECONDARY": 5,
+   "OCCASIONAL": 3,
+   "PRIMARY": 6
+  },
+  "n_with_pubs": 14,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-12",
+  "topic": "TOP-EN-06",
+  "field": "FLD-EN-03",
+  "n_people": 14,
+  "tiers": {
+   "SECONDARY": 5,
+   "OCCASIONAL": 3,
+   "PRIMARY": 6
+  },
+  "n_with_pubs": 14,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-13",
+  "topic": "TOP-EN-07",
+  "field": "FLD-EN-04",
+  "n_people": 1,
+  "tiers": {
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-14",
+  "topic": "TOP-EN-07",
+  "field": "FLD-EN-04",
+  "n_people": 1,
+  "tiers": {
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-15",
+  "topic": "TOP-EN-08",
+  "field": "FLD-EN-04",
+  "n_people": 1,
+  "tiers": {
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-16",
+  "topic": "TOP-EN-08",
+  "field": "FLD-EN-04",
+  "n_people": 1,
+  "tiers": {
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-17",
+  "topic": "TOP-EN-09",
+  "field": "FLD-EN-05",
+  "n_people": 8,
+  "tiers": {
+   "OCCASIONAL": 3,
+   "PRIMARY": 4,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-18",
+  "topic": "TOP-EN-09",
+  "field": "FLD-EN-05",
+  "n_people": 8,
+  "tiers": {
+   "OCCASIONAL": 3,
+   "PRIMARY": 4,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-19",
+  "topic": "TOP-EN-10",
+  "field": "FLD-EN-05",
+  "n_people": 8,
+  "tiers": {
+   "OCCASIONAL": 3,
+   "PRIMARY": 4,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-20",
+  "topic": "TOP-EN-10",
+  "field": "FLD-EN-05",
+  "n_people": 8,
+  "tiers": {
+   "OCCASIONAL": 3,
+   "PRIMARY": 4,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-21",
+  "topic": "TOP-EN-11",
+  "field": "FLD-EN-05",
+  "n_people": 8,
+  "tiers": {
+   "OCCASIONAL": 3,
+   "PRIMARY": 4,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-22",
+  "topic": "TOP-EN-11",
+  "field": "FLD-EN-05",
+  "n_people": 8,
+  "tiers": {
+   "OCCASIONAL": 3,
+   "PRIMARY": 4,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-23",
+  "topic": "TOP-EN-12",
+  "field": "FLD-EN-06",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-24",
+  "topic": "TOP-EN-12",
+  "field": "FLD-EN-06",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-25",
+  "topic": "TOP-EN-13",
+  "field": "FLD-EN-06",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-26",
+  "topic": "TOP-EN-13",
+  "field": "FLD-EN-06",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-27",
+  "topic": "TOP-EN-14",
+  "field": "FLD-EN-07",
+  "n_people": 15,
+  "tiers": {
+   "OCCASIONAL": 5,
+   "PRIMARY": 6,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 15,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-28",
+  "topic": "TOP-EN-14",
+  "field": "FLD-EN-07",
+  "n_people": 15,
+  "tiers": {
+   "OCCASIONAL": 5,
+   "PRIMARY": 6,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 15,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-29",
+  "topic": "TOP-EN-15",
+  "field": "FLD-EN-07",
+  "n_people": 15,
+  "tiers": {
+   "OCCASIONAL": 5,
+   "PRIMARY": 6,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 15,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-30",
+  "topic": "TOP-EN-15",
+  "field": "FLD-EN-07",
+  "n_people": 15,
+  "tiers": {
+   "OCCASIONAL": 5,
+   "PRIMARY": 6,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 15,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-31",
+  "topic": "TOP-EN-16",
+  "field": "FLD-EN-08",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-32",
+  "topic": "TOP-EN-16",
+  "field": "FLD-EN-08",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-33",
+  "topic": "TOP-EN-17",
+  "field": "FLD-EN-08",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-34",
+  "topic": "TOP-EN-17",
+  "field": "FLD-EN-08",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-35",
+  "topic": "TOP-EN-18",
+  "field": "FLD-EN-09",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-36",
+  "topic": "TOP-EN-18",
+  "field": "FLD-EN-09",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-37",
+  "topic": "TOP-EN-19",
+  "field": "FLD-EN-09",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-38",
+  "topic": "TOP-EN-19",
+  "field": "FLD-EN-09",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-39",
+  "topic": "TOP-EN-20",
+  "field": "FLD-EN-02",
+  "n_people": 18,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 11,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 18,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-40",
+  "topic": "TOP-EN-20",
+  "field": "FLD-EN-02",
+  "n_people": 18,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 11,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 18,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-41",
+  "topic": "TOP-EN-21",
+  "field": "FLD-EN-03",
+  "n_people": 14,
+  "tiers": {
+   "SECONDARY": 5,
+   "OCCASIONAL": 3,
+   "PRIMARY": 6
+  },
+  "n_with_pubs": 14,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-42",
+  "topic": "TOP-EN-21",
+  "field": "FLD-EN-03",
+  "n_people": 14,
+  "tiers": {
+   "SECONDARY": 5,
+   "OCCASIONAL": 3,
+   "PRIMARY": 6
+  },
+  "n_with_pubs": 14,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-43",
+  "topic": "TOP-EN-22",
+  "field": "FLD-EN-06",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-44",
+  "topic": "TOP-EN-22",
+  "field": "FLD-EN-06",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-45",
+  "topic": "TOP-EN-23",
+  "field": "FLD-EN-07",
+  "n_people": 15,
+  "tiers": {
+   "OCCASIONAL": 5,
+   "PRIMARY": 6,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 15,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-46",
+  "topic": "TOP-EN-23",
+  "field": "FLD-EN-07",
+  "n_people": 15,
+  "tiers": {
+   "OCCASIONAL": 5,
+   "PRIMARY": 6,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 15,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-47",
+  "topic": "TOP-EN-24",
+  "field": "FLD-EN-08",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-48",
+  "topic": "TOP-EN-25",
+  "field": "FLD-EN-09",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-EN-49",
+  "topic": "TOP-EN-25",
+  "field": "FLD-EN-09",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-01",
+  "topic": "TOP-MA-01",
+  "field": "FLD-MA-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-02",
+  "topic": "TOP-MA-01",
+  "field": "FLD-MA-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-03",
+  "topic": "TOP-MA-02",
+  "field": "FLD-MA-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-04",
+  "topic": "TOP-MA-02",
+  "field": "FLD-MA-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-05",
+  "topic": "TOP-MA-03",
+  "field": "FLD-MA-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-06",
+  "topic": "TOP-MA-03",
+  "field": "FLD-MA-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-07",
+  "topic": "TOP-MA-04",
+  "field": "FLD-MA-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-08",
+  "topic": "TOP-MA-04",
+  "field": "FLD-MA-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-09",
+  "topic": "TOP-MA-05",
+  "field": "FLD-MA-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-10",
+  "topic": "TOP-MA-05",
+  "field": "FLD-MA-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 8,
+  "n_sources": 5,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-11",
+  "topic": "TOP-MA-06",
+  "field": "FLD-MA-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-12",
+  "topic": "TOP-MA-06",
+  "field": "FLD-MA-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-13",
+  "topic": "TOP-MA-07",
+  "field": "FLD-MA-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-14",
+  "topic": "TOP-MA-07",
+  "field": "FLD-MA-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-15",
+  "topic": "TOP-MA-08",
+  "field": "FLD-MA-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-16",
+  "topic": "TOP-MA-08",
+  "field": "FLD-MA-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-17",
+  "topic": "TOP-MA-09",
+  "field": "FLD-MA-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-18",
+  "topic": "TOP-MA-09",
+  "field": "FLD-MA-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-19",
+  "topic": "TOP-MA-10",
+  "field": "FLD-MA-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-20",
+  "topic": "TOP-MA-10",
+  "field": "FLD-MA-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-21",
+  "topic": "TOP-MA-11",
+  "field": "FLD-MA-03",
+  "n_people": 24,
+  "tiers": {
+   "OCCASIONAL": 12,
+   "SECONDARY": 11,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 24,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-22",
+  "topic": "TOP-MA-11",
+  "field": "FLD-MA-03",
+  "n_people": 24,
+  "tiers": {
+   "OCCASIONAL": 12,
+   "SECONDARY": 11,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 24,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-23",
+  "topic": "TOP-MA-12",
+  "field": "FLD-MA-03",
+  "n_people": 24,
+  "tiers": {
+   "OCCASIONAL": 12,
+   "SECONDARY": 11,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 24,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-24",
+  "topic": "TOP-MA-12",
+  "field": "FLD-MA-03",
+  "n_people": 24,
+  "tiers": {
+   "OCCASIONAL": 12,
+   "SECONDARY": 11,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 24,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-25",
+  "topic": "TOP-MA-13",
+  "field": "FLD-MA-03",
+  "n_people": 24,
+  "tiers": {
+   "OCCASIONAL": 12,
+   "SECONDARY": 11,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 24,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-26",
+  "topic": "TOP-MA-13",
+  "field": "FLD-MA-03",
+  "n_people": 24,
+  "tiers": {
+   "OCCASIONAL": 12,
+   "SECONDARY": 11,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 24,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-27",
+  "topic": "TOP-MA-14",
+  "field": "FLD-MA-03",
+  "n_people": 24,
+  "tiers": {
+   "OCCASIONAL": 12,
+   "SECONDARY": 11,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 24,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-28",
+  "topic": "TOP-MA-14",
+  "field": "FLD-MA-03",
+  "n_people": 24,
+  "tiers": {
+   "OCCASIONAL": 12,
+   "SECONDARY": 11,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 24,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-29",
+  "topic": "TOP-MA-15",
+  "field": "FLD-MA-03",
+  "n_people": 24,
+  "tiers": {
+   "OCCASIONAL": 12,
+   "SECONDARY": 11,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 24,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-30",
+  "topic": "TOP-MA-15",
+  "field": "FLD-MA-03",
+  "n_people": 24,
+  "tiers": {
+   "OCCASIONAL": 12,
+   "SECONDARY": 11,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 24,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-31",
+  "topic": "TOP-MA-16",
+  "field": "FLD-MA-04",
+  "n_people": 13,
+  "tiers": {
+   "PRIMARY": 5,
+   "SECONDARY": 5,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 13,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-32",
+  "topic": "TOP-MA-16",
+  "field": "FLD-MA-04",
+  "n_people": 13,
+  "tiers": {
+   "PRIMARY": 5,
+   "SECONDARY": 5,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 13,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-33",
+  "topic": "TOP-MA-17",
+  "field": "FLD-MA-04",
+  "n_people": 13,
+  "tiers": {
+   "PRIMARY": 5,
+   "SECONDARY": 5,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 13,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-34",
+  "topic": "TOP-MA-17",
+  "field": "FLD-MA-04",
+  "n_people": 13,
+  "tiers": {
+   "PRIMARY": 5,
+   "SECONDARY": 5,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 13,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-35",
+  "topic": "TOP-MA-18",
+  "field": "FLD-MA-04",
+  "n_people": 13,
+  "tiers": {
+   "PRIMARY": 5,
+   "SECONDARY": 5,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 13,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-36",
+  "topic": "TOP-MA-18",
+  "field": "FLD-MA-04",
+  "n_people": 13,
+  "tiers": {
+   "PRIMARY": 5,
+   "SECONDARY": 5,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 13,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-37",
+  "topic": "TOP-MA-19",
+  "field": "FLD-MA-04",
+  "n_people": 13,
+  "tiers": {
+   "PRIMARY": 5,
+   "SECONDARY": 5,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 13,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-38",
+  "topic": "TOP-MA-19",
+  "field": "FLD-MA-04",
+  "n_people": 13,
+  "tiers": {
+   "PRIMARY": 5,
+   "SECONDARY": 5,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 13,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-39",
+  "topic": "TOP-MA-20",
+  "field": "FLD-MA-04",
+  "n_people": 13,
+  "tiers": {
+   "PRIMARY": 5,
+   "SECONDARY": 5,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 13,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-40",
+  "topic": "TOP-MA-20",
+  "field": "FLD-MA-04",
+  "n_people": 13,
+  "tiers": {
+   "PRIMARY": 5,
+   "SECONDARY": 5,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 13,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-41",
+  "topic": "TOP-MA-21",
+  "field": "FLD-MA-05",
+  "n_people": 13,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 2,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-42",
+  "topic": "TOP-MA-21",
+  "field": "FLD-MA-05",
+  "n_people": 13,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 2,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-43",
+  "topic": "TOP-MA-22",
+  "field": "FLD-MA-05",
+  "n_people": 13,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 2,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-44",
+  "topic": "TOP-MA-22",
+  "field": "FLD-MA-05",
+  "n_people": 13,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 2,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-45",
+  "topic": "TOP-MA-23",
+  "field": "FLD-MA-05",
+  "n_people": 13,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 2,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-46",
+  "topic": "TOP-MA-23",
+  "field": "FLD-MA-05",
+  "n_people": 13,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 2,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-47",
+  "topic": "TOP-MA-24",
+  "field": "FLD-MA-05",
+  "n_people": 13,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 2,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-48",
+  "topic": "TOP-MA-24",
+  "field": "FLD-MA-05",
+  "n_people": 13,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 2,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-49",
+  "topic": "TOP-MA-25",
+  "field": "FLD-MA-05",
+  "n_people": 13,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 2,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-50",
+  "topic": "TOP-MA-25",
+  "field": "FLD-MA-05",
+  "n_people": 13,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 2,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 12,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-51",
+  "topic": "TOP-MA-26",
+  "field": "FLD-MA-06",
+  "n_people": 9,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 7
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-52",
+  "topic": "TOP-MA-26",
+  "field": "FLD-MA-06",
+  "n_people": 9,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 7
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-53",
+  "topic": "TOP-MA-27",
+  "field": "FLD-MA-06",
+  "n_people": 9,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 7
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-54",
+  "topic": "TOP-MA-27",
+  "field": "FLD-MA-06",
+  "n_people": 9,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 7
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-55",
+  "topic": "TOP-MA-28",
+  "field": "FLD-MA-06",
+  "n_people": 9,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 7
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-56",
+  "topic": "TOP-MA-28",
+  "field": "FLD-MA-06",
+  "n_people": 9,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 7
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-57",
+  "topic": "TOP-MA-29",
+  "field": "FLD-MA-06",
+  "n_people": 9,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 7
+  },
+  "n_with_pubs": 8,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-58",
+  "topic": "TOP-MA-29",
+  "field": "FLD-MA-06",
+  "n_people": 9,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 7
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-59",
+  "topic": "TOP-MA-30",
+  "field": "FLD-MA-06",
+  "n_people": 9,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 7
+  },
+  "n_with_pubs": 8,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-60",
+  "topic": "TOP-MA-30",
+  "field": "FLD-MA-06",
+  "n_people": 9,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 7
+  },
+  "n_with_pubs": 8,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-61",
+  "topic": "TOP-MA-31",
+  "field": "FLD-MA-07",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 3
+  },
+  "n_with_pubs": 9,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-62",
+  "topic": "TOP-MA-31",
+  "field": "FLD-MA-07",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 3
+  },
+  "n_with_pubs": 9,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-63",
+  "topic": "TOP-MA-32",
+  "field": "FLD-MA-07",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 3
+  },
+  "n_with_pubs": 9,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-64",
+  "topic": "TOP-MA-32",
+  "field": "FLD-MA-07",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 3
+  },
+  "n_with_pubs": 9,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-65",
+  "topic": "TOP-MA-33",
+  "field": "FLD-MA-07",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 3
+  },
+  "n_with_pubs": 9,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-66",
+  "topic": "TOP-MA-33",
+  "field": "FLD-MA-07",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 3
+  },
+  "n_with_pubs": 9,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-67",
+  "topic": "TOP-MA-34",
+  "field": "FLD-MA-07",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 3
+  },
+  "n_with_pubs": 9,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-68",
+  "topic": "TOP-MA-34",
+  "field": "FLD-MA-07",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 3
+  },
+  "n_with_pubs": 9,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-69",
+  "topic": "TOP-MA-35",
+  "field": "FLD-MA-08",
+  "n_people": 4,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-70",
+  "topic": "TOP-MA-35",
+  "field": "FLD-MA-08",
+  "n_people": 4,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-71",
+  "topic": "TOP-MA-36",
+  "field": "FLD-MA-08",
+  "n_people": 4,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-72",
+  "topic": "TOP-MA-36",
+  "field": "FLD-MA-08",
+  "n_people": 4,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-73",
+  "topic": "TOP-MA-37",
+  "field": "FLD-MA-08",
+  "n_people": 4,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-74",
+  "topic": "TOP-MA-37",
+  "field": "FLD-MA-08",
+  "n_people": 4,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-75",
+  "topic": "TOP-MA-38",
+  "field": "FLD-MA-08",
+  "n_people": 4,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-76",
+  "topic": "TOP-MA-38",
+  "field": "FLD-MA-08",
+  "n_people": 4,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-77",
+  "topic": "TOP-MA-39",
+  "field": "FLD-MA-08",
+  "n_people": 4,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-MA-78",
+  "topic": "TOP-MA-39",
+  "field": "FLD-MA-08",
+  "n_people": 4,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-001",
+  "topic": "TOP-PI-01",
+  "field": "FLD-PI-01",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 4,
+   "SECONDARY": 6,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 11,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-002",
+  "topic": "TOP-PI-01",
+  "field": "FLD-PI-01",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 4,
+   "SECONDARY": 6,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 11,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-003",
+  "topic": "TOP-PI-02",
+  "field": "FLD-PI-01",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 4,
+   "SECONDARY": 6,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 11,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-004",
+  "topic": "TOP-PI-03",
+  "field": "FLD-PI-01",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 4,
+   "SECONDARY": 6,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 11,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-005",
+  "topic": "TOP-PI-04",
+  "field": "FLD-PI-01",
+  "n_people": 12,
+  "tiers": {
+   "PRIMARY": 4,
+   "SECONDARY": 6,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 11,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-006",
+  "topic": "TOP-PI-05",
+  "field": "FLD-PI-02",
+  "n_people": 10,
+  "tiers": {
+   "SECONDARY": 7,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 10,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-007",
+  "topic": "TOP-PI-06",
+  "field": "FLD-PI-02",
+  "n_people": 10,
+  "tiers": {
+   "SECONDARY": 7,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 10,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-008",
+  "topic": "TOP-PI-07",
+  "field": "FLD-PI-02",
+  "n_people": 10,
+  "tiers": {
+   "SECONDARY": 7,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 10,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-009",
+  "topic": "TOP-PI-07",
+  "field": "FLD-PI-02",
+  "n_people": 10,
+  "tiers": {
+   "SECONDARY": 7,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 10,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-010",
+  "topic": "TOP-PI-08",
+  "field": "FLD-PI-02",
+  "n_people": 10,
+  "tiers": {
+   "SECONDARY": 7,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 10,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-011",
+  "topic": "TOP-PI-09",
+  "field": "FLD-PI-02",
+  "n_people": 10,
+  "tiers": {
+   "SECONDARY": 7,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 10,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-012",
+  "topic": "TOP-PI-10",
+  "field": "FLD-PI-03",
+  "n_people": 6,
+  "tiers": {
+   "PRIMARY": 2,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 6,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-013",
+  "topic": "TOP-PI-11",
+  "field": "FLD-PI-03",
+  "n_people": 6,
+  "tiers": {
+   "PRIMARY": 2,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-014",
+  "topic": "TOP-PI-12",
+  "field": "FLD-PI-03",
+  "n_people": 6,
+  "tiers": {
+   "PRIMARY": 2,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-015",
+  "topic": "TOP-PI-13",
+  "field": "FLD-PI-03",
+  "n_people": 6,
+  "tiers": {
+   "PRIMARY": 2,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-016",
+  "topic": "TOP-PI-14",
+  "field": "FLD-PI-04",
+  "n_people": 7,
+  "tiers": {
+   "PRIMARY": 2,
+   "OCCASIONAL": 4,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-017",
+  "topic": "TOP-PI-15",
+  "field": "FLD-PI-04",
+  "n_people": 7,
+  "tiers": {
+   "PRIMARY": 2,
+   "OCCASIONAL": 4,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-018",
+  "topic": "TOP-PI-16",
+  "field": "FLD-PI-04",
+  "n_people": 7,
+  "tiers": {
+   "PRIMARY": 2,
+   "OCCASIONAL": 4,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-019",
+  "topic": "TOP-PI-17",
+  "field": "FLD-PI-04",
+  "n_people": 7,
+  "tiers": {
+   "PRIMARY": 2,
+   "OCCASIONAL": 4,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-020",
+  "topic": "TOP-PI-18",
+  "field": "FLD-PI-05",
+  "n_people": 20,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 15,
+   "PRIMARY": 2
+  },
+  "n_with_pubs": 20,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-021",
+  "topic": "TOP-PI-19",
+  "field": "FLD-PI-05",
+  "n_people": 20,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 15,
+   "PRIMARY": 2
+  },
+  "n_with_pubs": 20,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-022",
+  "topic": "TOP-PI-20",
+  "field": "FLD-PI-05",
+  "n_people": 20,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 15,
+   "PRIMARY": 2
+  },
+  "n_with_pubs": 20,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-023",
+  "topic": "TOP-PI-21",
+  "field": "FLD-PI-05",
+  "n_people": 20,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 15,
+   "PRIMARY": 2
+  },
+  "n_with_pubs": 20,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-024",
+  "topic": "TOP-PI-22",
+  "field": "FLD-PI-06",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-025",
+  "topic": "TOP-PI-23",
+  "field": "FLD-PI-06",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-026",
+  "topic": "TOP-PI-24",
+  "field": "FLD-PI-06",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-027",
+  "topic": "TOP-PI-25",
+  "field": "FLD-PI-06",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-028",
+  "topic": "TOP-PI-26",
+  "field": "FLD-PI-07",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-029",
+  "topic": "TOP-PI-27",
+  "field": "FLD-PI-07",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-030",
+  "topic": "TOP-PI-28",
+  "field": "FLD-PI-07",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-031",
+  "topic": "TOP-PI-29",
+  "field": "FLD-PI-07",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-032",
+  "topic": "TOP-PI-29",
+  "field": "FLD-PI-07",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-033",
+  "topic": "TOP-PI-30",
+  "field": "FLD-PI-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-034",
+  "topic": "TOP-PI-31",
+  "field": "FLD-PI-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-035",
+  "topic": "TOP-PI-31",
+  "field": "FLD-PI-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-036",
+  "topic": "TOP-PI-32",
+  "field": "FLD-PI-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-037",
+  "topic": "TOP-PI-33",
+  "field": "FLD-PI-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-038",
+  "topic": "TOP-PI-34",
+  "field": "FLD-PI-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-039",
+  "topic": "TOP-PI-35",
+  "field": "FLD-PI-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-040",
+  "topic": "TOP-PI-35",
+  "field": "FLD-PI-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-041",
+  "topic": "TOP-PI-36",
+  "field": "FLD-PI-03",
+  "n_people": 6,
+  "tiers": {
+   "PRIMARY": 2,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 6,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PI-042",
+  "topic": "TOP-PI-37",
+  "field": "FLD-PI-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-01",
+  "topic": "TOP-PS-01",
+  "field": "FLD-PS-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 7
+  },
+  "n_with_pubs": 9,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-02",
+  "topic": "TOP-PS-01",
+  "field": "FLD-PS-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 7
+  },
+  "n_with_pubs": 9,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-03",
+  "topic": "TOP-PS-02",
+  "field": "FLD-PS-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 7
+  },
+  "n_with_pubs": 9,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-04",
+  "topic": "TOP-PS-03",
+  "field": "FLD-PS-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 7
+  },
+  "n_with_pubs": 9,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-05",
+  "topic": "TOP-PS-04",
+  "field": "FLD-PS-02",
+  "n_people": 4,
+  "tiers": {
+   "SECONDARY": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-06",
+  "topic": "TOP-PS-05",
+  "field": "FLD-PS-02",
+  "n_people": 4,
+  "tiers": {
+   "SECONDARY": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-07",
+  "topic": "TOP-PS-05",
+  "field": "FLD-PS-02",
+  "n_people": 4,
+  "tiers": {
+   "SECONDARY": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-08",
+  "topic": "TOP-PS-06",
+  "field": "FLD-PS-02",
+  "n_people": 4,
+  "tiers": {
+   "SECONDARY": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-09",
+  "topic": "TOP-PS-07",
+  "field": "FLD-PS-03",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "PRIMARY": 1,
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 4,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-10",
+  "topic": "TOP-PS-07",
+  "field": "FLD-PS-03",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "PRIMARY": 1,
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 4,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-11",
+  "topic": "TOP-PS-08",
+  "field": "FLD-PS-03",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "PRIMARY": 1,
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 4,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-12",
+  "topic": "TOP-PS-09",
+  "field": "FLD-PS-03",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "PRIMARY": 1,
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 4,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-13",
+  "topic": "TOP-PS-10",
+  "field": "FLD-PS-04",
+  "n_people": 19,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 8,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 19,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-14",
+  "topic": "TOP-PS-11",
+  "field": "FLD-PS-04",
+  "n_people": 19,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 8,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 19,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-15",
+  "topic": "TOP-PS-12",
+  "field": "FLD-PS-04",
+  "n_people": 19,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 8,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 19,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-16",
+  "topic": "TOP-PS-12",
+  "field": "FLD-PS-04",
+  "n_people": 19,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 8,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 19,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-17",
+  "topic": "TOP-PS-13",
+  "field": "FLD-PS-04",
+  "n_people": 19,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 8,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 19,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-18",
+  "topic": "TOP-PS-13",
+  "field": "FLD-PS-04",
+  "n_people": 19,
+  "tiers": {
+   "SECONDARY": 9,
+   "PRIMARY": 8,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 19,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-19",
+  "topic": "TOP-PS-14",
+  "field": "FLD-PS-05",
+  "n_people": 5,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 5,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-20",
+  "topic": "TOP-PS-15",
+  "field": "FLD-PS-05",
+  "n_people": 5,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 5,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-21",
+  "topic": "TOP-PS-16",
+  "field": "FLD-PS-05",
+  "n_people": 5,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 5,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-22",
+  "topic": "TOP-PS-16",
+  "field": "FLD-PS-05",
+  "n_people": 5,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 5,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-23",
+  "topic": "TOP-PS-17",
+  "field": "FLD-PS-06",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-24",
+  "topic": "TOP-PS-18",
+  "field": "FLD-PS-06",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-25",
+  "topic": "TOP-PS-19",
+  "field": "FLD-PS-06",
+  "n_people": 3,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-26",
+  "topic": "TOP-PS-20",
+  "field": "FLD-PS-07",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-27",
+  "topic": "TOP-PS-20",
+  "field": "FLD-PS-07",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-28",
+  "topic": "TOP-PS-21",
+  "field": "FLD-PS-07",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-29",
+  "topic": "TOP-PS-22",
+  "field": "FLD-PS-07",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-30",
+  "topic": "TOP-PS-23",
+  "field": "FLD-PS-07",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-31",
+  "topic": "TOP-PS-24",
+  "field": "FLD-PS-02",
+  "n_people": 4,
+  "tiers": {
+   "SECONDARY": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-PS-32",
+  "topic": "TOP-PS-03",
+  "field": "FLD-PS-01",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 7
+  },
+  "n_with_pubs": 9,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-01",
+  "topic": "TOP-RE-01",
+  "field": "FLD-RE-01",
+  "n_people": 2,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-02",
+  "topic": "TOP-RE-01",
+  "field": "FLD-RE-01",
+  "n_people": 2,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-03",
+  "topic": "TOP-RE-02",
+  "field": "FLD-RE-01",
+  "n_people": 2,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-04",
+  "topic": "TOP-RE-03",
+  "field": "FLD-RE-02",
+  "n_people": 15,
+  "tiers": {
+   "SECONDARY": 7,
+   "PRIMARY": 4,
+   "OCCASIONAL": 4
+  },
+  "n_with_pubs": 15,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-05",
+  "topic": "TOP-RE-03",
+  "field": "FLD-RE-02",
+  "n_people": 15,
+  "tiers": {
+   "SECONDARY": 7,
+   "PRIMARY": 4,
+   "OCCASIONAL": 4
+  },
+  "n_with_pubs": 15,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-06",
+  "topic": "TOP-RE-04",
+  "field": "FLD-RE-02",
+  "n_people": 15,
+  "tiers": {
+   "SECONDARY": 7,
+   "PRIMARY": 4,
+   "OCCASIONAL": 4
+  },
+  "n_with_pubs": 15,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-07",
+  "topic": "TOP-RE-05",
+  "field": "FLD-RE-03",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 9,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-08",
+  "topic": "TOP-RE-05",
+  "field": "FLD-RE-03",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 9,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-09",
+  "topic": "TOP-RE-06",
+  "field": "FLD-RE-03",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 9,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-10",
+  "topic": "TOP-RE-06",
+  "field": "FLD-RE-03",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 9,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-11",
+  "topic": "TOP-RE-06",
+  "field": "FLD-RE-03",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 9,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-12",
+  "topic": "TOP-RE-07",
+  "field": "FLD-RE-03",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 9,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-13",
+  "topic": "TOP-RE-07",
+  "field": "FLD-RE-03",
+  "n_people": 9,
+  "tiers": {
+   "SECONDARY": 6,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 9,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-14",
+  "topic": "TOP-RE-08",
+  "field": "FLD-RE-04",
+  "n_people": 1,
+  "tiers": {
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-15",
+  "topic": "TOP-RE-08",
+  "field": "FLD-RE-04",
+  "n_people": 1,
+  "tiers": {
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-16",
+  "topic": "TOP-RE-09",
+  "field": "FLD-RE-04",
+  "n_people": 1,
+  "tiers": {
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 1,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-17",
+  "topic": "TOP-RE-10",
+  "field": "FLD-RE-05",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-18",
+  "topic": "TOP-RE-11",
+  "field": "FLD-RE-05",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-19",
+  "topic": "TOP-RE-11",
+  "field": "FLD-RE-05",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-20",
+  "topic": "TOP-RE-12",
+  "field": "FLD-RE-06",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-21",
+  "topic": "TOP-RE-12",
+  "field": "FLD-RE-06",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-22",
+  "topic": "TOP-RE-13",
+  "field": "FLD-RE-06",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-23",
+  "topic": "TOP-RE-13",
+  "field": "FLD-RE-06",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-24",
+  "topic": "TOP-RE-14",
+  "field": "FLD-RE-07",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-25",
+  "topic": "TOP-RE-14",
+  "field": "FLD-RE-07",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-26",
+  "topic": "TOP-RE-15",
+  "field": "FLD-RE-07",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-27",
+  "topic": "TOP-RE-16",
+  "field": "FLD-RE-07",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-28",
+  "topic": "TOP-RE-16",
+  "field": "FLD-RE-07",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-29",
+  "topic": "TOP-RE-04",
+  "field": "FLD-RE-02",
+  "n_people": 15,
+  "tiers": {
+   "SECONDARY": 7,
+   "PRIMARY": 4,
+   "OCCASIONAL": 4
+  },
+  "n_with_pubs": 15,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-RE-30",
+  "topic": "TOP-RE-15",
+  "field": "FLD-RE-07",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-01",
+  "topic": "TOP-SE-01",
+  "field": "FLD-SE-01",
+  "n_people": 4,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-02",
+  "topic": "TOP-SE-01",
+  "field": "FLD-SE-01",
+  "n_people": 4,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-03",
+  "topic": "TOP-SE-02",
+  "field": "FLD-SE-01",
+  "n_people": 4,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-04",
+  "topic": "TOP-SE-02",
+  "field": "FLD-SE-01",
+  "n_people": 4,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-05",
+  "topic": "TOP-SE-03",
+  "field": "FLD-SE-01",
+  "n_people": 4,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 4,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-06",
+  "topic": "TOP-SE-04",
+  "field": "FLD-SE-02",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-07",
+  "topic": "TOP-SE-04",
+  "field": "FLD-SE-02",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-08",
+  "topic": "TOP-SE-05",
+  "field": "FLD-SE-02",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-09",
+  "topic": "TOP-SE-05",
+  "field": "FLD-SE-02",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-10",
+  "topic": "TOP-SE-06",
+  "field": "FLD-SE-02",
+  "n_people": 2,
+  "tiers": {
+   "SECONDARY": 1,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-11",
+  "topic": "TOP-SE-07",
+  "field": "FLD-SE-03",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-12",
+  "topic": "TOP-SE-07",
+  "field": "FLD-SE-03",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-13",
+  "topic": "TOP-SE-08",
+  "field": "FLD-SE-03",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-14",
+  "topic": "TOP-SE-08",
+  "field": "FLD-SE-03",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-15",
+  "topic": "TOP-SE-09",
+  "field": "FLD-SE-03",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-16",
+  "topic": "TOP-SE-10",
+  "field": "FLD-SE-04",
+  "n_people": 20,
+  "tiers": {
+   "SECONDARY": 12,
+   "PRIMARY": 7,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 20,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-17",
+  "topic": "TOP-SE-10",
+  "field": "FLD-SE-04",
+  "n_people": 20,
+  "tiers": {
+   "SECONDARY": 12,
+   "PRIMARY": 7,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 20,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-18",
+  "topic": "TOP-SE-11",
+  "field": "FLD-SE-04",
+  "n_people": 20,
+  "tiers": {
+   "SECONDARY": 12,
+   "PRIMARY": 7,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 20,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-19",
+  "topic": "TOP-SE-11",
+  "field": "FLD-SE-04",
+  "n_people": 20,
+  "tiers": {
+   "SECONDARY": 12,
+   "PRIMARY": 7,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 20,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-20",
+  "topic": "TOP-SE-12",
+  "field": "FLD-SE-04",
+  "n_people": 20,
+  "tiers": {
+   "SECONDARY": 12,
+   "PRIMARY": 7,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 20,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-21",
+  "topic": "TOP-SE-13",
+  "field": "FLD-SE-05",
+  "n_people": 19,
+  "tiers": {
+   "PRIMARY": 13,
+   "OCCASIONAL": 4,
+   "SECONDARY": 2
+  },
+  "n_with_pubs": 19,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-22",
+  "topic": "TOP-SE-13",
+  "field": "FLD-SE-05",
+  "n_people": 19,
+  "tiers": {
+   "PRIMARY": 13,
+   "OCCASIONAL": 4,
+   "SECONDARY": 2
+  },
+  "n_with_pubs": 19,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-23",
+  "topic": "TOP-SE-14",
+  "field": "FLD-SE-05",
+  "n_people": 19,
+  "tiers": {
+   "PRIMARY": 13,
+   "OCCASIONAL": 4,
+   "SECONDARY": 2
+  },
+  "n_with_pubs": 19,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-24",
+  "topic": "TOP-SE-14",
+  "field": "FLD-SE-05",
+  "n_people": 19,
+  "tiers": {
+   "PRIMARY": 13,
+   "OCCASIONAL": 4,
+   "SECONDARY": 2
+  },
+  "n_with_pubs": 19,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-25",
+  "topic": "TOP-SE-15",
+  "field": "FLD-SE-05",
+  "n_people": 19,
+  "tiers": {
+   "PRIMARY": 13,
+   "OCCASIONAL": 4,
+   "SECONDARY": 2
+  },
+  "n_with_pubs": 19,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-26",
+  "topic": "TOP-SE-16",
+  "field": "FLD-SE-06",
+  "n_people": 6,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "PRIMARY": 1,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-27",
+  "topic": "TOP-SE-16",
+  "field": "FLD-SE-06",
+  "n_people": 6,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "PRIMARY": 1,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-28",
+  "topic": "TOP-SE-17",
+  "field": "FLD-SE-06",
+  "n_people": 6,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "PRIMARY": 1,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-29",
+  "topic": "TOP-SE-17",
+  "field": "FLD-SE-06",
+  "n_people": 6,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "PRIMARY": 1,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-30",
+  "topic": "TOP-SE-18",
+  "field": "FLD-SE-06",
+  "n_people": 6,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "PRIMARY": 1,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 6,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-31",
+  "topic": "TOP-SE-19",
+  "field": "FLD-SE-07",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-32",
+  "topic": "TOP-SE-19",
+  "field": "FLD-SE-07",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-33",
+  "topic": "TOP-SE-20",
+  "field": "FLD-SE-07",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-34",
+  "topic": "TOP-SE-20",
+  "field": "FLD-SE-07",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-35",
+  "topic": "TOP-SE-21",
+  "field": "FLD-SE-07",
+  "n_people": 0,
+  "tiers": {},
+  "n_with_pubs": 0,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-36",
+  "topic": "TOP-SE-22",
+  "field": "FLD-SE-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-37",
+  "topic": "TOP-SE-22",
+  "field": "FLD-SE-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-38",
+  "topic": "TOP-SE-23",
+  "field": "FLD-SE-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-39",
+  "topic": "TOP-SE-23",
+  "field": "FLD-SE-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-40",
+  "topic": "TOP-SE-24",
+  "field": "FLD-SE-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-41",
+  "topic": "TOP-SE-25",
+  "field": "FLD-SE-09",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-42",
+  "topic": "TOP-SE-25",
+  "field": "FLD-SE-09",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-43",
+  "topic": "TOP-SE-26",
+  "field": "FLD-SE-09",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-44",
+  "topic": "TOP-SE-26",
+  "field": "FLD-SE-09",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-45",
+  "topic": "TOP-SE-27",
+  "field": "FLD-SE-09",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-46",
+  "topic": "TOP-SE-28",
+  "field": "FLD-SE-06",
+  "n_people": 6,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "PRIMARY": 1,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-47",
+  "topic": "TOP-SE-28",
+  "field": "FLD-SE-06",
+  "n_people": 6,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "PRIMARY": 1,
+   "SECONDARY": 4
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-48",
+  "topic": "TOP-SE-29",
+  "field": "FLD-SE-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-49",
+  "topic": "TOP-SE-29",
+  "field": "FLD-SE-08",
+  "n_people": 3,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 1
+  },
+  "n_with_pubs": 3,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-50",
+  "topic": "TOP-SE-30",
+  "field": "FLD-SE-09",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-SE-51",
+  "topic": "TOP-SE-30",
+  "field": "FLD-SE-09",
+  "n_people": 2,
+  "tiers": {
+   "PRIMARY": 1,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 2,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-TF-01",
+  "topic": "TOP-TF-01",
+  "field": "FLD-TF-01",
+  "n_people": 10,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 3,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 10,
+  "n_sources": 1,
+  "n_topic_claims": 2
+ },
+ {
+  "qid": "QST-TF-02",
+  "topic": "TOP-TF-01",
+  "field": "FLD-TF-01",
+  "n_people": 10,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 3,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 10,
+  "n_sources": 1,
+  "n_topic_claims": 2
+ },
+ {
+  "qid": "QST-TF-03",
+  "topic": "TOP-TF-02",
+  "field": "FLD-TF-01",
+  "n_people": 10,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 3,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 10,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-TF-04",
+  "topic": "TOP-TF-02",
+  "field": "FLD-TF-01",
+  "n_people": 10,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 3,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 10,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-TF-05",
+  "topic": "TOP-TF-03",
+  "field": "FLD-TF-01",
+  "n_people": 10,
+  "tiers": {
+   "SECONDARY": 5,
+   "PRIMARY": 3,
+   "OCCASIONAL": 2
+  },
+  "n_with_pubs": 10,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-TF-06",
+  "topic": "TOP-TF-04",
+  "field": "FLD-TF-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 2
+ },
+ {
+  "qid": "QST-TF-07",
+  "topic": "TOP-TF-04",
+  "field": "FLD-TF-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 2
+ },
+ {
+  "qid": "QST-TF-08",
+  "topic": "TOP-TF-05",
+  "field": "FLD-TF-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 3
+ },
+ {
+  "qid": "QST-TF-09",
+  "topic": "TOP-TF-06",
+  "field": "FLD-TF-02",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 3,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-TF-10",
+  "topic": "TOP-TF-07",
+  "field": "FLD-TF-03",
+  "n_people": 6,
+  "tiers": {
+   "OCCASIONAL": 3,
+   "PRIMARY": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 6,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-TF-11",
+  "topic": "TOP-TF-07",
+  "field": "FLD-TF-03",
+  "n_people": 6,
+  "tiers": {
+   "OCCASIONAL": 3,
+   "PRIMARY": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-TF-12",
+  "topic": "TOP-TF-08",
+  "field": "FLD-TF-03",
+  "n_people": 6,
+  "tiers": {
+   "OCCASIONAL": 3,
+   "PRIMARY": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 6,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-TF-13",
+  "topic": "TOP-TF-09",
+  "field": "FLD-TF-03",
+  "n_people": 6,
+  "tiers": {
+   "OCCASIONAL": 3,
+   "PRIMARY": 2,
+   "SECONDARY": 1
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-TF-14",
+  "topic": "TOP-TF-10",
+  "field": "FLD-TF-04",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 5,
+  "n_sources": 2,
+  "n_topic_claims": 3
+ },
+ {
+  "qid": "QST-TF-15",
+  "topic": "TOP-TF-10",
+  "field": "FLD-TF-04",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 5,
+  "n_sources": 1,
+  "n_topic_claims": 3
+ },
+ {
+  "qid": "QST-TF-16",
+  "topic": "TOP-TF-11",
+  "field": "FLD-TF-04",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 5,
+  "n_sources": 2,
+  "n_topic_claims": 2
+ },
+ {
+  "qid": "QST-TF-17",
+  "topic": "TOP-TF-12",
+  "field": "FLD-TF-04",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 2,
+   "SECONDARY": 3
+  },
+  "n_with_pubs": 5,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-TF-18",
+  "topic": "TOP-TF-13",
+  "field": "FLD-TF-05",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 5,
+  "n_sources": 3,
+  "n_topic_claims": 2
+ },
+ {
+  "qid": "QST-TF-19",
+  "topic": "TOP-TF-13",
+  "field": "FLD-TF-05",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 5,
+  "n_sources": 1,
+  "n_topic_claims": 2
+ },
+ {
+  "qid": "QST-TF-20",
+  "topic": "TOP-TF-14",
+  "field": "FLD-TF-05",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 5,
+  "n_sources": 2,
+  "n_topic_claims": 1
+ },
+ {
+  "qid": "QST-TF-21",
+  "topic": "TOP-TF-15",
+  "field": "FLD-TF-05",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 5,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-TF-22",
+  "topic": "TOP-TF-16",
+  "field": "FLD-TF-06",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 1
+ },
+ {
+  "qid": "QST-TF-23",
+  "topic": "TOP-TF-16",
+  "field": "FLD-TF-06",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 6,
+  "n_sources": 2,
+  "n_topic_claims": 1
+ },
+ {
+  "qid": "QST-TF-24",
+  "topic": "TOP-TF-17",
+  "field": "FLD-TF-06",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 2
+ },
+ {
+  "qid": "QST-TF-25",
+  "topic": "TOP-TF-18",
+  "field": "FLD-TF-06",
+  "n_people": 6,
+  "tiers": {
+   "SECONDARY": 2,
+   "OCCASIONAL": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 6,
+  "n_sources": 1,
+  "n_topic_claims": 0
+ },
+ {
+  "qid": "QST-TF-26",
+  "topic": "TOP-TF-14",
+  "field": "FLD-TF-05",
+  "n_people": 5,
+  "tiers": {
+   "OCCASIONAL": 1,
+   "SECONDARY": 3,
+   "PRIMARY": 1
+  },
+  "n_with_pubs": 5,
+  "n_sources": 3,
+  "n_topic_claims": 1
+ }
+]

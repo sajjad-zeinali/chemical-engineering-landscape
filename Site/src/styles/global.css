@@ -439,7 +439,10 @@ textarea.copytext {
   padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px; margin-bottom: 8px; background: var(--bg-elev);
 }
 .compare-list .compare-remove { min-height: 36px; }
-.compare-table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-elev); }
+.compare-table-wrap { overflow-x: auto; max-width: 100%; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-elev); }
+/* Iteration 79 (I78-F04): per-cell record heading, visible only when the
+   comparison stacks into cards on narrow viewports (see media query). */
+.cmp-cell-head { display: none; }
 /* Iteration 58 (AUD57-04): right-edge cue only while more columns sit
    to the right; removed by the compare script once scrolled to the end
    or when the table fits (no permanent overlay). */
@@ -470,4 +473,18 @@ dialog.confirm-dialog .dialog-actions { display: flex; flex-wrap: wrap; gap: 10p
   .shortlist-toggle.compact { min-height: 36px; }
   .compare-table th.row-label { min-width: 130px; max-width: 130px; }
   .compare-table th, .compare-table td { min-width: 230px; }
+  /* Iteration 79 (I78-F04): on narrow screens the comparison stacks into
+     per-record cards instead of forcing horizontal page scrolling. Each
+     row label becomes the dimension heading; each cell carries its record
+     heading (.cmp-cell-head). Desktop/tablet table layout is unchanged. */
+  .compare-table-wrap { overflow-x: hidden; }
+  table.compare-table { display: block; min-width: 0; width: 100%; }
+  .compare-table thead { display: none; }
+  .compare-table tbody, .compare-table tr, .compare-table td, .compare-table th.row-label { display: block; width: 100%; max-width: none; min-width: 0; box-sizing: border-box; }
+  .compare-table th.row-label { position: static; border-right: 0; border-bottom: 0; margin-top: 16px; padding-bottom: 4px; }
+  .compare-table tbody tr:first-child th.row-label { margin-top: 0; }
+  .compare-table td { border-right: 0; }
+  .compare-table tbody tr { border-bottom: 2px solid var(--border); padding-bottom: 10px; }
+  .compare-table tbody tr:last-child { border-bottom: 0; }
+  .cmp-cell-head { display: block; font-weight: 600; color: var(--text-strong); margin-bottom: 4px; }
 }

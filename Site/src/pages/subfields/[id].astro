@@ -71,6 +71,13 @@ const sectionCAnchor = 'c-subfields-and-research-topics';
     <p class="lede">An indicative subfield (a taxonomy name) of <a href={base + 'fields/' + field.id + '/'}>{field.name}</a>. The field document does not give it a separate scope description; see <a href={base + 'fields/' + field.id + '/#' + sectionCAnchor}>Section C of {field.name}</a> for its context.</p>
   )}
 
+  {subfield.id === 'SUB-PS-01-04' && (
+    <section class="panel info" aria-labelledby="ps-simulation-xref-heading">
+      <h2 id="ps-simulation-xref-heading">Simulation as a field in its own right</h2>
+      <p class="small">Modelling and simulation are also the object of a field: <a href={base + 'fields/FLD-PS-02/'}>FLD-PS-02 Process Modelling and Simulation</a> documents flowsheet simulation and model choice (its scope notes that deciding what to build — synthesis — is FLD-PS-01). This subfield remains registered under {field.name} in its Section C; open FLD-PS-02 for field-level simulation content.</p>
+    </section>
+  )}
+
   <ShortlistToggle id={subfield.id} type="subfield" title={subfield.name} />
 
   {directClaims.length ? (

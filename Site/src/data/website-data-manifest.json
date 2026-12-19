@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-19",
   "release_id": "CONTENT-RELEASE-1.11",
-  "release_manifest_sha256": "948c0e858febcba8983bd1151ffd3ea8567be451e908ba974751d6eb19d138f0",
+  "release_manifest_sha256": "8e05a27db8ddde72bd116d54c539553eb1084d19513ce5704939c24398efd5e8",
   "files": [
     {
       "path": "Site/src/data/audit_semantics.json",
@@ -45,7 +45,12 @@
     },
     {
       "path": "Site/src/data/faculty.json",
-      "sha256": "b9dd0e231fb5bc0d362d114175faf6507d95bbd06e8f7f32be939365bc3f0839",
+      "sha256": "e1e06a5c0b21214994f6fd6c22a0aaae2f317f1e532a30271917808b72105643",
+      "records": null
+    },
+    {
+      "path": "Site/src/data/faculty_topics.json",
+      "sha256": "7ca3be69b7f692bffa37e8823e2e9671daa41ac24bf95dc04d569159289b5b7e",
       "records": null
     },
     {
@@ -55,7 +60,7 @@
     },
     {
       "path": "Site/src/data/fields.json",
-      "sha256": "919a7c3306a654acbf2d910e52ed09ca13a1dac471f18cedfc4e3bbb7669c475",
+      "sha256": "169613bf40245ba60cb368f1d691ad9897ba465d9a0b073d5e1262f722bb01b4",
       "records": null
     },
     {
@@ -65,7 +70,7 @@
     },
     {
       "path": "Site/src/data/field_guides.json",
-      "sha256": "cf3cd147416410ec778262ad9c42b4013a9beb2786abd7869e6b2bea7ce59106",
+      "sha256": "6b4cff6166e2b62c4ab2b411d3b647c17c41270259fcb434a5556c4d420f25ba",
       "records": null
     },
     {
@@ -85,22 +90,22 @@
     },
     {
       "path": "Site/src/data/links.json",
-      "sha256": "47b3f2e38543f49a1bb49d6421d71992724f2dc12dacdb29ccfd27d739e736d4",
+      "sha256": "88580d11e447342cad3525627c6179ca819afa735568cf5da9e9a6754ef48578",
       "records": null
     },
     {
       "path": "Site/src/data/meta.json",
-      "sha256": "2c76cb204692552659284a0f5c836d408a4b1ff5b494996fdaa3a48a8bcd2937",
+      "sha256": "361bfa4529b3531366eb4b9ad09fa63f70f4f507b285c7670b7e72cc6cbe4153",
       "records": null
     },
     {
       "path": "Site/src/data/publinks.json",
-      "sha256": "cc060caf351c5292c2607a43dd36714c800705db12b6fc2ee5e4f8e5def60493",
+      "sha256": "c4635774194f0228a8f70cf0d69aea8344352b6ecb06c717e7a718a3c599060f",
       "records": null
     },
     {
       "path": "Site/src/data/pubs.json",
-      "sha256": "34be3016fcd000634b5d09b5675c79c72525816754bfabf9b0eb48e661a4d6a3",
+      "sha256": "28eced45f7cf245edf884f7dfc1965eb16df4eba3f6ae8383540309a71116164",
       "records": null
     },
     {
@@ -130,7 +135,7 @@
     },
     {
       "path": "Site/src/data/term_glosses.json",
-      "sha256": "3508ac35674bf7efcdcf66ec167f614c1631c5e7f261ea48768518f153b8473e",
+      "sha256": "7bde62719d3f97119f342a8377c71fdb217b5246bff7ed090fce48922fecf3d9",
       "records": null
     },
     {
@@ -140,17 +145,17 @@
     },
     {
       "path": "Site/src/data/topics.json",
-      "sha256": "492745d47445335c2d263cc90adc949098c449df9d1d310e00046bb274b76c0a",
+      "sha256": "3978376053e6fcde2cd577047a36d29284deade6a0babfa0957debcbfc441898",
       "records": null
     },
     {
       "path": "Site/src/data/trends.json",
-      "sha256": "9cd26696ba4e8b5b70562bd24f75302d8ed3530dfac33cdeddeaf1b733269076",
+      "sha256": "e70044d9a3ba28faedbc8f49a0525b9912d4aba6324da92dfee061b854c97283",
       "records": null
     },
     {
       "path": "Site/src/data/vocab.json",
-      "sha256": "fb747783a30c5baa355c6681c7c8fcee8f82310093f525d89ff88e26246b90b6",
+      "sha256": "be9911248c0e8eb921baec3b2eb7be6df52d6fd786f65eb677545d19445b2b80",
       "records": null
     },
     {
@@ -195,7 +200,7 @@
     },
     {
       "path": "Site/src/content/fields/FLD-EM-02.md",
-      "sha256": "8a94ebcf1f4ac7908eeaeec2d680fd88fb92547829858c2831fadde789e51cb4",
+      "sha256": "1afe03efa5a34036d53acb54149bb6abc42e7926194716bd5358726d28f6c11d",
       "records": null
     },
     {
@@ -235,7 +240,7 @@
     },
     {
       "path": "Site/src/content/fields/FLD-EN-04.md",
-      "sha256": "3302bd2220201ac52b51bae19ec206fa5145163a05ab2ee142f607c2128980e1",
+      "sha256": "265329c9e125d67fb754b90ddbcd8a486b43d31d13397843df0a788cb7bfa5a4",
       "records": null
     },
     {
@@ -295,7 +300,7 @@
     },
     {
       "path": "Site/src/content/fields/FLD-MA-07.md",
-      "sha256": "3d0ec2383479b4a126cb53665ba135bb7efa1ef5ede4ef8ac4ce849d6bccaeac",
+      "sha256": "60f35e859bccb94bd93c7097ddb43c299c35b3a339d4861047c03338f662bc23",
       "records": null
     },
     {
@@ -315,7 +320,7 @@
     },
     {
       "path": "Site/src/content/fields/FLD-PI-03.md",
-      "sha256": "fcfa7d4ddd09cdac6affb03c0f23c78302539848b0a66800fc06417c95e3140c",
+      "sha256": "c3848f81d342bf009e675c7b31fe67e49048712aeb216d0af531a9332e0c8f59",
       "records": null
     },
     {
@@ -340,7 +345,7 @@
     },
     {
       "path": "Site/src/content/fields/FLD-PI-08.md",
-      "sha256": "4182579dc10e74dc238223379289d21e54369e0a408285647ea51a2e09ce71d6",
+      "sha256": "6dee623df3f40c0b8647ea50d36c68ec9546554548fccbdeddb22ded36cace2d",
       "records": null
     },
     {
@@ -480,7 +485,7 @@
     },
     {
       "path": "Site/src/content/fields/FLD-TF-05.md",
-      "sha256": "bbd72e79b0815a804c221d229f1be3da69a246fc88cf1fab9d3b7c66c4cf63b7",
+      "sha256": "bea2d18519f4be658c7b681bc85cb106a72ded4a339143b16549e8f6968c7a3b",
       "records": null
     },
     {
@@ -490,13 +495,13 @@
     },
     {
       "path": "Site/public/search-index.json",
-      "sha256": "b5e81931371c75933b58f888ee800c0e9fbb65bdd24038849b7d8544e1b7810a",
-      "records": 2994
+      "sha256": "8f2f33f05bb067eacc3c509021599da52c62e5219d54f161bfc66300c2878fe7",
+      "records": 3003
     },
     {
       "path": "Site/public/discovery-index.json",
-      "sha256": "01499f540b6fb695d29ae16d5d3e368089ae356414116081253b25633c091a96",
-      "records": 2972
+      "sha256": "3ce2756ff8999664acd7cf93d37713e9cfab635704700260e8ffdf50a86e8ed1",
+      "records": 2981
     },
     {
       "path": "Site/public/compare-index.json",
@@ -510,22 +515,22 @@
     },
     {
       "path": "Site/public/compare-index/field.json",
-      "sha256": "12cf6b25cf044b59df776d8e139fd5b3afc017011989bf8f8b90c05fdf12d09f",
+      "sha256": "3db95271d99b9537dab6d2d0407bfae668177980098b466e0e05c8c6b8336b65",
       "records": null
     },
     {
       "path": "Site/public/compare-index/method.json",
-      "sha256": "f60d78e6aadc446b9208b4d643156db84df5f4bdd39d040050b1f9eee909724e",
+      "sha256": "8704dfb8b825e89aa06eff804a3497981726feb5349a67f251ffed82112ec80d",
       "records": null
     },
     {
       "path": "Site/public/compare-index/question.json",
-      "sha256": "5550646ef6f6e95c0de3435dcf3782ce3e69a0acd0256f606e3916a61d146e8f",
+      "sha256": "59eae8f7e86838404cbbd05fa35be7b8507d1bc2cac2e11c9a40a134f86382b5",
       "records": null
     },
     {
       "path": "Site/public/compare-index/subfield.json",
-      "sha256": "c3568cc84c2b842252969de9d14ce98a42b7cf60b525223fbdbd7a5e26e39fb8",
+      "sha256": "30bbecf5ba493f6c593b2f56cacb4dbff5ee385f1d58ae3ebe37c1bf1e67903d",
       "records": null
     },
     {
@@ -535,7 +540,7 @@
     },
     {
       "path": "Site/public/compare-index/topic.json",
-      "sha256": "a680456b183d2df22a18d97280549662a2e0795dfcbbc7f572dcd4578f8462d5",
+      "sha256": "42366254c4a5692b1dc9c994027a508c28e6cc52d4a2891288eb8c23507c420b",
       "records": null
     },
     {
@@ -555,12 +560,12 @@
     },
     {
       "path": "Site/public/search-index/faculty.json",
-      "sha256": "c2fffd19fb5362898a5b81e20ba1ec8a1247cd273cf0943ec67a3095baaf71c0",
+      "sha256": "ad77a0e474d64a3a3296eac3621efd62a474e3e70e3670f05db572758496748f",
       "records": null
     },
     {
       "path": "Site/public/search-index/field.json",
-      "sha256": "d03a2ddfbc4b9431992a3b1687522dd6b178d4a15053004f50677db6246411e6",
+      "sha256": "8339d6b4ea7992d0d6eef742123ef1a6bb45913edd1e2b48dd125e37364a1456",
       "records": null
     },
     {
@@ -570,12 +575,17 @@
     },
     {
       "path": "Site/public/search-index/method.json",
-      "sha256": "94b0b4f2f398a0b65a8f14cab9beac5f1fe0670a6bd5bbb86cade82429617c13",
+      "sha256": "f5372bdfe059207d3b605ecb98e9f832d0994dc01096c942c9a489460189c517",
+      "records": null
+    },
+    {
+      "path": "Site/public/search-index/process.json",
+      "sha256": "96d24020bf62b5d31bdf03334d35bc7715f5d21c2e4d174a19c3a53113f54568",
       "records": null
     },
     {
       "path": "Site/public/search-index/publication.json",
-      "sha256": "e70e3d0222638aa4730b728910c8de264f6a27005db0e3e7c9e0dafe99141d5b",
+      "sha256": "8dd13d75a06d26af4046d116b193390e1eea67511911fb9e6fa58f9ab5f8cb76",
       "records": null
     },
     {
@@ -600,12 +610,12 @@
     },
     {
       "path": "Site/public/search-index/topic.json",
-      "sha256": "fd099173fd5738b099f7ade2b7078c15d86d503d9fadb5a60ee458d68a8c1179",
+      "sha256": "69f3438ba5fb3a33e9a578ff0ab4d4d1f75b088d0a00cef5a95e3914f8fd54d8",
       "records": null
     },
     {
       "path": "Site/public/search-index/trend.json",
-      "sha256": "d7808e5e0f6c3f0e20ae180bb0c977cc839085307b5b10b404b46127f098d468",
+      "sha256": "1b24f3717b0a17e9f527189aeebefc5c4c8e6c1a1d3fe0be6161a1008b7a6b20",
       "records": null
     },
     {
@@ -645,27 +655,27 @@
     },
     {
       "path": "Site/public/downloads/faculty-field-links.csv",
-      "sha256": "c64c064801d485d30973be68851f025e8cc48258170d808dc826ff81556b1a08",
+      "sha256": "ac7d15a91e326243f7aca2361f7067a5e7287c06e171090ef796e3d556fc4b84",
       "records": null
     },
     {
       "path": "Site/public/downloads/faculty-field-links.json",
-      "sha256": "f644193b000af9f106459e84458eea6ef765051d9d871ed7f0616608a34a93a2",
+      "sha256": "f77c496cc5c614f13063f3ed9d5b9e2689a61d05ff3bfb6701ffde05d3fec5c5",
       "records": null
     },
     {
       "path": "Site/public/downloads/publications.bib",
-      "sha256": "87f108f4749d351bd4ca0483925d8c7d72b23505fa05468b21d61e25aa208b59",
+      "sha256": "2da5f2cd522ccd70addc394f42b68129276fd762cca9aad344eecd0c47d5b60b",
       "records": null
     },
     {
       "path": "Site/public/downloads/publications.csv",
-      "sha256": "6b5dd6db04c9b93eb6bf923327d690d0ce5eb130d130d00fb9f052dcc026cf8f",
+      "sha256": "f69af1b4720656d0bc6b9c7d4ac79ae72a770d2ef484d029a093754f02a83419",
       "records": null
     },
     {
       "path": "Site/public/downloads/publications.json",
-      "sha256": "377f3a9fa6340ee05de91956e90eb9e72f47b39afe69cc2c7c2a9a7a8422b466",
+      "sha256": "a7475c130dff887dff01119978398d80b63bd8bc4a52aceaae7983a5ea7857c8",
       "records": null
     },
     {
@@ -690,17 +700,17 @@
     },
     {
       "path": "Site/public/downloads/taxonomy.json",
-      "sha256": "4047dc68b63ec5fc27d6b09758cd4b34574ba2d08a81e5eccd5c18c53f2aea55",
+      "sha256": "572efb9554202bef4787bd60501a2779cd5dbd241324179f0df738808434beae",
       "records": null
     },
     {
       "path": "Site/public/downloads/trends.csv",
-      "sha256": "bba9d8f01eef578ce63c59c7e550c073c141a3b6cc700359412ee824c195ee60",
+      "sha256": "a854caf43353d62cfdc76fccae85774350230274495c0e1bf9729ff5fd5e04cd",
       "records": null
     },
     {
       "path": "Site/public/downloads/trends.json",
-      "sha256": "b9d3ecae98e34631733469d1cf5df2048d8bdb62bf1d649333e26563b67d04e9",
+      "sha256": "786694729de0fd9b6810bd896a852aa35718081131c530677f2d1e6160428e08",
       "records": null
     }
   ]

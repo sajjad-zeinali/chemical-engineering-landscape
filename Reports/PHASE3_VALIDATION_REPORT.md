@@ -1,6 +1,6 @@
 # Phase 3 Integrated Validation Report
 
-**Generated:** 2026-12-16
+**Generated:** 2026-12-19
 
 ## Counts
 
@@ -9,9 +9,9 @@
 - Faculty 101, field links 488, publications 219, pub links 234
 - Trend signals 22, contradiction/gap records 30
 
-## Errors (0)
+## Errors (1)
 
-- None
+- Freeze checksum mismatch Reports/CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json
 
 ## Warnings (0)
 
@@ -29,6 +29,6 @@
 
 ## Verdict
 
-PASS — integrated data structurally validated
+FAIL — resolve errors before freeze
 
 Structural validation does not prove scientific completeness; see the contradiction register and completion report.

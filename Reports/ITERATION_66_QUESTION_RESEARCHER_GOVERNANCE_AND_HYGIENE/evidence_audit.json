@@ -1,0 +1,170 @@
+{
+ "counts": {
+  "questions": 406,
+  "topics": 248,
+  "claims": 1001,
+  "links": 488,
+  "pubs": 219,
+  "publinks": 234
+ },
+ "claims_targeting_question": 0,
+ "claim_target_prefixes": {
+  "FLD": 840,
+  "SUB": 143,
+  "TOP": 18
+ },
+ "question_sources": 423,
+ "pub_parent_sources": 63,
+ "link_sources": 276,
+ "q_pub_source_intersection": 0,
+ "q_link_source_intersection": 0,
+ "relations_from_prefixes": {
+  "FLD": 863,
+  "SUB": 12
+ },
+ "relations_involving_question": 0,
+ "questions_with_zero_field_people": 21,
+ "questions_with_primary_people": 289,
+ "people_count_distribution": {
+  "7": 12,
+  "3": 53,
+  "1": 22,
+  "2": 49,
+  "9": 50,
+  "8": 16,
+  "25": 6,
+  "16": 8,
+  "12": 15,
+  "0": 21,
+  "18": 6,
+  "14": 6,
+  "15": 10,
+  "6": 34,
+  "24": 10,
+  "13": 20,
+  "4": 20,
+  "10": 11,
+  "20": 9,
+  "5": 17,
+  "19": 11
+ },
+ "max_people": {
+  "qid": "QST-EM-01",
+  "topic": "TOP-EM-01",
+  "field": "FLD-EM-01",
+  "n_people": 25,
+  "tiers": {
+   "PRIMARY": 9,
+   "SECONDARY": 13,
+   "OCCASIONAL": 3
+  },
+  "n_with_pubs": 25,
+  "n_sources": 2,
+  "n_topic_claims": 0
+ },
+ "zero_people_examples": [
+  {
+   "qid": "QST-EM-25",
+   "topic": "TOP-EM-13",
+   "field": "FLD-EM-05",
+   "n_people": 0,
+   "tiers": {},
+   "n_with_pubs": 0,
+   "n_sources": 2,
+   "n_topic_claims": 0
+  },
+  {
+   "qid": "QST-EM-26",
+   "topic": "TOP-EM-13",
+   "field": "FLD-EM-05",
+   "n_people": 0,
+   "tiers": {},
+   "n_with_pubs": 0,
+   "n_sources": 1,
+   "n_topic_claims": 0
+  },
+  {
+   "qid": "QST-EM-27",
+   "topic": "TOP-EM-14",
+   "field": "FLD-EM-05",
+   "n_people": 0,
+   "tiers": {},
+   "n_with_pubs": 0,
+   "n_sources": 1,
+   "n_topic_claims": 0
+  },
+  {
+   "qid": "QST-EM-28",
+   "topic": "TOP-EM-14",
+   "field": "FLD-EM-05",
+   "n_people": 0,
+   "tiers": {},
+   "n_with_pubs": 0,
+   "n_sources": 1,
+   "n_topic_claims": 0
+  },
+  {
+   "qid": "QST-EM-29",
+   "topic": "TOP-EM-15",
+   "field": "FLD-EM-05",
+   "n_people": 0,
+   "tiers": {},
+   "n_with_pubs": 0,
+   "n_sources": 1,
+   "n_topic_claims": 0
+  }
+ ],
+ "topics_with_claims": 9,
+ "questions_on_claimed_topics": 15,
+ "link_evidence_strength": {
+  "CORROBORATED_SECONDARY": 137,
+  "SINGLE_SECONDARY": 78,
+  "INFERRED": 84,
+  "DIRECT_PRIMARY": 149,
+  "INSUFFICIENT": 40
+ },
+ "link_confidence": {
+  "Medium": 286,
+  "Low": 124,
+  "High": 78
+ },
+ "faculty_with_no_pubs_active": 5,
+ "unverified_publinks": 3,
+ "strong_example": {
+  "qid": "QST-SE-21",
+  "topic": "TOP-SE-13",
+  "field": "FLD-SE-05",
+  "n_people": 19,
+  "tiers": {
+   "PRIMARY": 13,
+   "OCCASIONAL": 4,
+   "SECONDARY": 2
+  },
+  "n_with_pubs": 19,
+  "n_sources": 3,
+  "n_topic_claims": 0
+ },
+ "dist_html_files": 3007,
+ "pages_with_comments": 3006,
+ "total_comments": 3006,
+ "comment_kinds_top": [
+  [
+   "Iteration 61 (AUD60-14): release string moved out of student",
+   3006
+  ]
+ ],
+ "status_hint_id_occurrences": 25497,
+ "status_hint_sample": [
+  "status-hint-PARTIALLY_SUPPORTED-8s773m",
+  "status-hint-PARTIALLY_SUPPORTED-8s773m",
+  "status-hint-PARTIALLY_SUPPORTED-8s773m",
+  "status-hint-PARTIALLY_SUPPORTED-fe43b2",
+  "status-hint-PARTIALLY_SUPPORTED-fe43b2",
+  "status-hint-PARTIALLY_SUPPORTED-fe43b2",
+  "status-hint-PARTIALLY_SUPPORTED-068jzc",
+  "status-hint-PARTIALLY_SUPPORTED-068jzc",
+  "status-hint-PARTIALLY_SUPPORTED-068jzc",
+  "status-hint-PARTIALLY_SUPPORTED-ilro78"
+ ],
+ "pages_with_dup_hint_ids": 0
+}

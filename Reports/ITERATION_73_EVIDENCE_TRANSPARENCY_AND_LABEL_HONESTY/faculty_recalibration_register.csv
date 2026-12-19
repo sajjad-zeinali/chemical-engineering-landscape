@@ -1,0 +1,150 @@
+faculty_id,faculty_name,field_id,tier,rationale,evidence_strength_recorded,evidence_strength_displayed,confidence_recorded,confidence_displayed,changed,title_hits,core_area_hit,declared_area_hit,evidence_publications
+UT-002,Rahmat Sotudeh Gharebagh,FLD-EM-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0003
+UT-002,Rahmat Sotudeh Gharebagh,FLD-EM-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0005
+UT-002,Rahmat Sotudeh Gharebagh,FLD-PS-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0005
+UT-002,Rahmat Sotudeh Gharebagh,FLD-TF-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0003;PUB:PUB-0004
+UT-004,Mohammadreza Rasaei,FLD-EN-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0007;PUB:PUB-0008
+UT-004,Mohammadreza Rasaei,FLD-PI-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0007;PUB:PUB-0008
+UT-004,Mohammadreza Rasaei,FLD-PS-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0008
+UT-005,Behnam Sedaee,FLD-EN-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0009
+UT-005,Behnam Sedaee,FLD-PI-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0010
+UT-006,Mohammad Emami Niri,FLD-EM-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0012
+UT-006,Mohammad Emami Niri,FLD-PI-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0011
+UT-007,Mozhdeh Sajjadi,FLD-EM-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0013
+UT-008,Hosein Abolghasemi,FLD-EN-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0016
+UT-012,Mohammad Najafi,FLD-EM-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0024
+UT-013,Mahdi Akbari,FLD-MA-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0025;PUB:PUB-0026
+UT-013,Mahdi Akbari,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0025
+UT-014,Shohreh Fatemi,FLD-PI-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0027
+UT-014,Shohreh Fatemi,FLD-SE-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0028
+UT-014,Shohreh Fatemi,FLD-EM-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0028
+UT-014,Shohreh Fatemi,FLD-RE-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0027
+UT-015,Yadallah Mortazavi,FLD-EN-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0030
+UT-015,Yadallah Mortazavi,FLD-RE-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0030
+UT-015,Yadallah Mortazavi,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0029
+UT-016,Abbasali Khodadadi,FLD-EN-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0031
+UT-017,Hedayat Azizpour,FLD-EM-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0032;PUB:PUB-0033
+UT-017,Hedayat Azizpour,FLD-SE-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0033
+UT-018,Alireza Bahramian,FLD-EM-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0034
+UT-018,Alireza Bahramian,FLD-MA-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0035
+UT-019,Mohammad Ali Aroon,FLD-EN-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0036
+UT-019,Mohammad Ali Aroon,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0036
+UT-020,Mojgan Abbasi,FLD-SE-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0039
+UT-021,Ali Nakhaee,FLD-PI-07,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0040;PUB:PUB-0041
+UT-021,Ali Nakhaee,FLD-TF-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0040;PUB:PUB-0041
+UT-022,Siavash Riahi,FLD-EM-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0043
+UT-022,Siavash Riahi,FLD-PI-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0042
+UT-023,Behzad Rostami,FLD-SE-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0044;PUB:PUB-0045
+UT-024,Alireza Fathollahi,FLD-PI-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0046
+UT-025,Negahdar Hosseinpour,FLD-PI-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0048
+UT-028,Mohammad Hossein Sarrafzadeh,FLD-EN-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0053
+UT-028,Mohammad Hossein Sarrafzadeh,FLD-EN-07,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0053
+UT-028,Mohammad Hossein Sarrafzadeh,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0054
+UT-028,Mohammad Hossein Sarrafzadeh,FLD-PS-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0053
+UT-029,Hamid Rashedi,FLD-BI-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0055
+UT-029,Hamid Rashedi,FLD-MA-08,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0055
+UT-030,Mohammad Reza Mehrnia,FLD-EN-07,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0057
+UT-030,Mohammad Reza Mehrnia,FLD-SE-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0058
+UT-031,Omid Tavakoli,FLD-EM-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0059
+UT-031,Omid Tavakoli,FLD-EN-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0060
+UT-031,Omid Tavakoli,FLD-EN-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0059;PUB:PUB-0060
+UT-031,Omid Tavakoli,FLD-PS-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,2,False,False,PUB:PUB-0059;PUB:PUB-0060
+UT-031,Omid Tavakoli,FLD-RE-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,False,PUB:PUB-0060
+UT-032,Mojtaba Shariaty Niassar,FLD-EN-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0061
+UT-032,Mojtaba Shariaty Niassar,FLD-EN-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0061
+UT-034,Ghodratollah Hashemi Motlagh,FLD-EM-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0065
+UT-036,Seyed Hassan Jafari,FLD-EM-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0067
+UT-037,Seyed Mostaffa Hosseini,FLD-MA-07,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0069
+UT-038,Sara Tarashi,FLD-EM-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0071
+UT-038,Sara Tarashi,FLD-MA-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0070;PUB:PUB-0071
+UT-039,Helma Vakili,FLD-MA-07,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0072
+UT-040,Payam Zahedi,FLD-BI-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0075
+UT-040,Payam Zahedi,FLD-EM-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,False,PUB:PUB-0075
+UT-040,Payam Zahedi,FLD-MA-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0074
+UT-041,Zeinab Salehi,FLD-MA-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0077
+UT-042,Parissa Khadiv-Parsi,FLD-RE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0079
+SUT-002,Hossein Askaripour,FLD-BI-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0080
+SUT-003,Akbar Shojaei,FLD-MA-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,3,True,False,PUB:PUB-0082;PUB:PUB-0083;PUB:PUB-0084
+SUT-004,Asghar Molaei Dehkordi,FLD-EN-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0086
+SUT-004,Asghar Molaei Dehkordi,FLD-EN-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0085
+SUT-008,Ramin Bozorgmehry Bozarjomehry,FLD-PS-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0091
+SUT-009,Saeed Eini,FLD-PS-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,False,True,PUB:PUB-0092;PUB:PUB-0093
+SUT-009,Saeed Eini,FLD-SE-09,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0092;PUB:PUB-0093
+SUT-010,Seyed Mobeen Fatemi,FLD-PI-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,False,PUB:PUB-0097
+SUT-011,Farzam Fotovat,FLD-TF-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0098
+SUT-011,Farzam Fotovat,FLD-EN-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0098
+SUT-014,Cyrus Ghotbi,FLD-MA-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0101
+SUT-014,Cyrus Ghotbi,FLD-EN-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0101
+SUT-016,Saeid Jamshidi,FLD-PI-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,2,True,True,PUB:PUB-0106;PUB:PUB-0107
+SUT-017,Mohammad Kazemeini,FLD-EM-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0109
+SUT-017,Mohammad Kazemeini,FLD-RE-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,2,False,False,PUB:PUB-0108;PUB:PUB-0109
+SUT-017,Mohammad Kazemeini,FLD-MA-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0109
+SUT-018,Farhad Khorasheh,FLD-MA-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0111
+SUT-018,Farhad Khorasheh,FLD-RE-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0112
+SUT-018,Farhad Khorasheh,FLD-SE-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0111
+SUT-020,Shohreh Mashayekhan,FLD-BI-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0116
+SUT-020,Shohreh Mashayekhan,FLD-MA-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0116
+SUT-021,Mohsen Masihi,FLD-EM-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,False,True,PUB:PUB-0117;PUB:PUB-0118
+SUT-021,Mohsen Masihi,FLD-PI-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,False,PUB:PUB-0117;PUB:PUB-0118
+SUT-023,Seyyed Abbas Mousavi,FLD-MA-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0121
+SUT-023,Seyyed Abbas Mousavi,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0121;PUB:PUB-0122
+SUT-023,Seyyed Abbas Mousavi,FLD-RE-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0122
+SUT-024,Mahmoud Reza Pishvaie,FLD-PS-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0123
+SUT-024,Mahmoud Reza Pishvaie,FLD-BI-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0123
+SUT-026,Davood Rashtchian,FLD-MA-07,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0125
+SUT-028,Maryam Saadatmand,FLD-EM-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,False,True,PUB:PUB-0128;PUB:PUB-0129
+SUT-028,Maryam Saadatmand,FLD-MA-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0129
+AUT-001,HamidReza Norouzi,FLD-EN-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0135
+AUT-001,HamidReza Norouzi,FLD-TF-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0135
+AUT-002,Abas Naderifar,FLD-SE-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0140
+AUT-002,Abas Naderifar,FLD-PS-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0139
+AUT-003,Bahram Nasernejad,FLD-EN-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,False,PUB:PUB-0143;PUB:PUB-0144
+AUT-003,Bahram Nasernejad,FLD-EN-07,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,3,True,True,PUB:PUB-0142;PUB:PUB-0143;PUB:PUB-0144
+AUT-004,Mostafa Keshavarz Moraveji,FLD-EM-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0146
+AUT-004,Mostafa Keshavarz Moraveji,FLD-EM-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0147
+AUT-004,Mostafa Keshavarz Moraveji,FLD-PS-07,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0146
+AUT-005,Ali Kargari,FLD-EM-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,False,True,PUB:PUB-0149;PUB:PUB-0151
+AUT-005,Ali Kargari,FLD-SE-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0150
+AUT-005,Ali Kargari,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0150;PUB:PUB-0151
+AUT-005,Ali Kargari,FLD-SE-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0149
+AUT-006,Fariborz Rashidi,FLD-RE-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0153
+AUT-006,Fariborz Rashidi,FLD-EN-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0152
+AUT-007,Davood Iranshahi,FLD-EN-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,3,True,False,PUB:PUB-0157;PUB:PUB-0158;PUB:PUB-0159
+AUT-007,Davood Iranshahi,FLD-PI-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,3,True,True,PUB:PUB-0157;PUB:PUB-0158;PUB:PUB-0159
+AUT-008,Sayed Alireza Hosseinzadeh Hejazi,FLD-EN-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0163
+AUT-008,Sayed Alireza Hosseinzadeh Hejazi,FLD-PS-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,False,True,PUB:PUB-0161;PUB:PUB-0162
+AUT-008,Sayed Alireza Hosseinzadeh Hejazi,FLD-SE-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,3,True,True,PUB:PUB-0161;PUB:PUB-0162;PUB:PUB-0163
+AUT-009,Rouein Halladj,FLD-EN-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0165
+AUT-010,Cavus Falamaki,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0168
+AUT-011,Bahram Dabir,FLD-EM-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0169
+AUT-011,Bahram Dabir,FLD-PI-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0169;PUB:PUB-0170
+AUT-011,Bahram Dabir,FLD-TF-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0170
+AUT-012,Babak Bonakdarpour,FLD-BI-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0171;PUB:PUB-0174
+AUT-012,Babak Bonakdarpour,FLD-EN-07,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,3,True,True,PUB:PUB-0172;PUB:PUB-0173;PUB:PUB-0174
+AUT-012,Babak Bonakdarpour,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0171
+AUT-013,Abdolreza Aroujalian Mashhadi,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0175
+AUT-014,Habib Ale-Ebrahim,FLD-EN-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0179
+AUT-015,Mahdokht Arshadi,FLD-EN-08,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0182;PUB:PUB-0183
+AUT-015,Mahdokht Arshadi,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0184
+AUT-016,Sajjad Habibzadeh,FLD-EN-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0185
+AUT-017,Narges Fallah,FLD-EN-07,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,False,PUB:PUB-0186
+AUT-018,Leila Nasr Azadani,FLD-EN-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0187;PUB:PUB-0188
+AUT-018,Leila Nasr Azadani,FLD-PS-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0188
+AUT-018,Leila Nasr Azadani,FLD-TF-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,False,True,PUB:PUB-0189;PUB:PUB-0190
+AUT-019,Mehrdad Mozaffarian,FLD-BI-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0191
+AUT-019,Mehrdad Mozaffarian,FLD-MA-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0191
+AUT-020,Gholamreza Pazouki,FLD-EM-02,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0193;PUB:PUB-0194
+AUT-020,Gholamreza Pazouki,FLD-TF-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0193;PUB:PUB-0194
+AUT-022,Mohammad Rahmani,FLD-EM-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,False,PUB:PUB-0197;PUB:PUB-0199
+AUT-022,Mohammad Rahmani,FLD-EN-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0198
+AUT-022,Mohammad Rahmani,FLD-EN-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,True,True,PUB:PUB-0199
+AUT-022,Mohammad Rahmani,FLD-EM-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,Medium,Medium,no,1,False,True,PUB:PUB-0197
+AUT-023,Ahmadreza Raisi,FLD-MA-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,True,PUB:PUB-0200;PUB:PUB-0202
+AUT-023,Ahmadreza Raisi,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,3,True,True,PUB:PUB-0201;PUB:PUB-0202;PUB:PUB-0203
+AUT-025,Farzin Zokaee Ashtiani,FLD-EN-07,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0207
+AUT-025,Farzin Zokaee Ashtiani,FLD-SE-01,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,2,True,False,PUB:PUB-0207;PUB:PUB-0210
+AUT-025,Farzin Zokaee Ashtiani,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,3,True,False,PUB:PUB-0207;PUB:PUB-0209;PUB:PUB-0210
+AUT-026,Leila Zargarzadeh,FLD-EM-03,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0212
+AUT-026,Leila Zargarzadeh,FLD-SE-05,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0211
+W-AUT-016,Farzaneh Vahabzadeh,FLD-MA-06,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,High,no,1,True,True,PUB:PUB-0218
+W-AUT-016,Farzaneh Vahabzadeh,FLD-SE-04,PRIMARY,Publication-title match,DIRECT_PRIMARY,Primary link from matched publication,High,Medium,YES,1,True,False,PUB:PUB-0217

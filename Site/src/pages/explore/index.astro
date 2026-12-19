@@ -52,6 +52,7 @@ const appChips = [...(vocab.applications as any[])]
         <option value="faculty">Researchers ({faculty.length})</option>
         <option value="trend">Research trends ({trends.length})</option>
         <option value="question">Research questions ({questions.length})</option>
+        <option value="process">Industrial processes ({(vocab.processes || []).length})</option>
       </select>
       <label class="small" for="entry-filter">2. Filter</label>
       <input type="search" id="entry-filter" placeholder="Type to filter — e.g. polymer, enzyme, a researcher’s name…" aria-label="Filter starting points" />
@@ -66,6 +67,7 @@ const appChips = [...(vocab.applications as any[])]
         <optgroup label="Researchers" data-type="faculty">{faculty.map((f: any) => <option value={f.id}>{f.name}</option>)}</optgroup>
         <optgroup label="Research trends" data-type="trend">{trends.map((t: any) => <option value={t.id}>{t.title}</option>)}</optgroup>
         <optgroup label="Research questions" data-type="question">{questions.map((q: any) => <option value={q.id}>{q.statement.slice(0,110)}</option>)}</optgroup>
+        <optgroup label="Industrial processes" data-type="process">{(vocab.processes || []).map((p: any) => <option value={p.id}>{p.name} ({p.id})</option>)}</optgroup>
       </select>
       <button type="button" id="start" class="button button-primary">Start exploring →</button>
       <button type="button" id="restart" class="button">Restart</button>

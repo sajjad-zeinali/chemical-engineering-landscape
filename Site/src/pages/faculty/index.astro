@@ -14,7 +14,8 @@ const universities = Array.from(new Set((faculty as any[]).map(f => f.university
 const confByFaculty: Record<string, Set<string>> = {};
 const attrByFaculty: Record<string, Set<string>> = {};
 for (const l of links as any[]) {
-  (confByFaculty[l.faculty_id] ||= new Set()).add(String(l.confidence));
+  // Iteration 73 (FAC-C1): filter by displayed (capped) confidence, matching the badges on researcher/field pages.
+  (confByFaculty[l.faculty_id] ||= new Set()).add(String(l.display_confidence || l.confidence));
   (attrByFaculty[l.faculty_id] ||= new Set()).add(String(l.attribution_status || 'NO_SEPARATE_QUALIFICATION'));
 }
 const attrLabels: Record<string,string> = {

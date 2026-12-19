@@ -1,0 +1,124 @@
+{
+ "audit": "Iteration 69 publication duplicate audit",
+ "method": "Pairwise over 219 canonical publications: shared real DOI; ellipsis-aware normalized title containment/prefix; token Jaccard>=0.55; author/journal/year corroboration.",
+ "shared_real_doi_groups": 0,
+ "groups": [
+  {
+   "group": "G1",
+   "publications": [
+    "PUB-0165",
+    "PUB-0166"
+   ],
+   "classification": "CONFIRMED_DUPLICATE",
+   "preferred_survivor": "PUB-0165",
+   "evidence": "Identical authors in derived record; PUB-0166 title is full form of PUB-0165 truncated title; same journal/year; PUB-0165 Crossref-verified DOI 10.1038/s41598-026-49719-1; PUB-0166 placeholder DOI.",
+   "affected_mappings": [
+    "AUT-009 TOP-EN-03: independent support 2->1 (provisional since I68)"
+   ],
+   "records": {
+    "PUB-0165": {
+     "title": "Novel blue hydrogen production process… (CLWS+ SE-SMR) coupling",
+     "year": "2026",
+     "journal": "Scientific Reports",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "doi_value": "10.1038/s41598-026-49719-1"
+    },
+    "PUB-0166": {
+     "title": "Novel blue hydrogen production process through chemical looping water splitting with sorption enhanced—steam methane reforming (CLWS+ SE-SMR) coupling",
+     "year": "2026",
+     "journal": "Scientific Reports",
+     "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+     "doi_value": null
+    }
+   }
+  },
+  {
+   "group": "G2",
+   "publications": [
+    "PUB-0094",
+    "PUB-0099"
+   ],
+   "classification": "LIKELY_DUPLICATE",
+   "preferred_survivor": "PUB-0099 (pending authorship confirmation)",
+   "evidence": "PUB-0094 title is exact truncated prefix of PUB-0099; PUB-0094 lacks year/journal/authors. Different faculty attributions (SUT-010 vs SUT-013) prevent confirmation.",
+   "affected_mappings": [
+    "none active (PUB-0094 not in any supporting set)"
+   ],
+   "records": {
+    "PUB-0094": {
+     "title": "Mechanistic analysis of flow functions…",
+     "year": "",
+     "journal": "",
+     "authorship_status": "PLACEHOLDER_DOI_CONFIRMED",
+     "doi_value": null
+    },
+    "PUB-0099": {
+     "title": "Mechanistic analysis of flow functions in tertiary enriched gas injection following secondary lean gas injection",
+     "year": "2025",
+     "journal": "Scientific Reports",
+     "authorship_status": "AUTHORSHIP_VERIFIED",
+     "doi_value": "10.1038/s41598-025-27642-1"
+    }
+   }
+  },
+  {
+   "group": "G3",
+   "publications": [
+    "PUB-0176",
+    "PUB-0177"
+   ],
+   "classification": "LIKELY_DUPLICATE",
+   "preferred_survivor": "PUB-0177 (fuller title)",
+   "evidence": "Same faculty AUT-013, same journal/year 2024, truncated vs expanded title variants.",
+   "affected_mappings": [
+    "none (AUT-013 holds no register mappings)"
+   ],
+   "records": {
+    "PUB-0176": {
+     "title": "Tailoring filler/gas vs. filler/polymer interactions… Co/Zn ratio in bimetallic ZIFs…",
+     "year": "2024",
+     "journal": "Separation and Purification Technology",
+     "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+     "doi_value": null
+    },
+    "PUB-0177": {
+     "title": "Tailoring filler/gas vs. filler/polymer interactions via optimizing Co/Zn ratio in bimetallic ZIFs… for enhanced CO2 separation",
+     "year": "2024",
+     "journal": "Separation and Purification Technology",
+     "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+     "doi_value": null
+    }
+   }
+  },
+  {
+   "group": "G4",
+   "publications": [
+    "PUB-0189",
+    "PUB-0190"
+   ],
+   "classification": "LIKELY_DUPLICATE",
+   "preferred_survivor": "PUB-0190 (fuller title)",
+   "evidence": "Same faculty AUT-018, same journal/year 2025, titles identical modulo acronym expansion LES vs Large Eddy Simulation.",
+   "affected_mappings": [
+    "none (AUT-018 holds no register mappings)"
+   ],
+   "records": {
+    "PUB-0189": {
+     "title": "Applying the Scale-Dependent Dynamic Smagorinsky Model in LES of the Turbulent non-Newtonian Burgers' Equation",
+     "year": "2025",
+     "journal": "Physica D",
+     "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+     "doi_value": null
+    },
+    "PUB-0190": {
+     "title": "Applying the Scale-Dependent Dynamic Smagorinsky Model in Large Eddy Simulation of the Turbulent non-Newtonian Burgers’ Equation",
+     "year": "2025",
+     "journal": "Physica D: Nonlinear Phenomena",
+     "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+     "doi_value": null
+    }
+   }
+  }
+ ],
+ "distinct_work_count_if_all_collapsed": 215
+}

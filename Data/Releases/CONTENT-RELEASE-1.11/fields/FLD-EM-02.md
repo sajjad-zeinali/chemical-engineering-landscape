@@ -9,7 +9,7 @@ last_reviewed: 2026-12-12
 source_count: 7
 claim_count: 14
 subfields_covered: 5
-coverage_notes: "All five subfields retain foundational books/papers (1965-2017) plus a recent 2024 review of machine-learned interatomic potentials [CLM-EM00055] and a 2026 industrial multiscale-modelling perspective [CLM-EM00056], which close the recent-development and industrial-deployment gaps at method level. Remaining limits: no named commercial simulation product, TRL or market figure was retrieved, and no specific industrial case is quantified. claim_count counts only claims whose target_id is FLD-EM-02; subfield-targeted claims are cited separately. Status COMPLETE: all ten Phase 1 quality gates are met from the retrieved evidence; the items above are open research questions or unverifiable plant/commercial data, not missing scientific evidence."
+coverage_notes: "All five subfields retain foundational books/papers (1965-2017) plus a recent 2024 review of machine-learned interatomic potentials [CLM-EM00055] and a 2026 industrial multiscale-modelling perspective [CLM-EM00056], which close the recent-development and industrial-deployment gaps at method level. Remaining limits: no named commercial simulation product, TRL or market figure was retrieved, and no specific industrial case is quantified. claim_count = distinct CLM IDs cited in this document (field- and subfield-targeted claims alike); source_count = distinct SRC IDs cited in this document. Status COMPLETE: all ten Phase 1 quality gates are met from the retrieved evidence; the items above are open research questions or unverifiable plant/commercial data, not missing scientific evidence."
 ---
 
 # FLD-EM-02 — Molecular and Multiscale Simulation Engineering

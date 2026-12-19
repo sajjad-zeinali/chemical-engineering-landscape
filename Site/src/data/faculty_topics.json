@@ -1,0 +1,192 @@
+[
+ {
+  "mapping_id": "FTM-0006",
+  "faculty_id": "AUT-022",
+  "topic_id": "TOP-EM-02",
+  "topic_name": "Hybrid and interpretable surrogate modelling",
+  "independent_supporting_publications": 3,
+  "supporting_publications": [
+   {
+    "publication_id": "PUB-0197",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title": "Interpretable machine learning for predicting and optimizing water-in-oil droplet formation in minichannel flow",
+    "label_overlap": [
+     "interpretable",
+     "surrogate"
+    ],
+    "title_overlap": [
+     "interpretable"
+    ]
+   },
+   {
+    "publication_id": "PUB-0198",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title": "A hybrid approach for photobioreactor modeling in CO2 biofixation using microalgae cultivation",
+    "label_overlap": [
+     "interpretable",
+     "surrogate"
+    ],
+    "title_overlap": [
+     "hybrid"
+    ]
+   },
+   {
+    "publication_id": "PUB-0199",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title": "Multi-objective optimization of the amine-based natural gas-fired post-combustion carbon capture process using machine learning surrogate modeling",
+    "label_overlap": [
+     "interpretable",
+     "surrogate"
+    ],
+    "title_overlap": [
+     "surrogate"
+    ]
+   }
+  ]
+ },
+ {
+  "mapping_id": "FTM-0013",
+  "faculty_id": "SUT-019",
+  "topic_id": "TOP-PI-02",
+  "topic_name": "Pore-scale flow, volume averaging and upscaling",
+  "independent_supporting_publications": 2,
+  "supporting_publications": [
+   {
+    "publication_id": "PUB-0114",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title": "Pore-scale simulation of the effects of the interfacial viscoelasticity on oil displacement by low-salinity water…",
+    "label_overlap": [
+     "pore",
+     "scale"
+    ],
+    "title_overlap": [
+     "pore",
+     "scale"
+    ]
+   },
+   {
+    "publication_id": "PUB-0115",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title": "Pore-scale insights into the impact of microporosity on the performance of underground hydrogen storage",
+    "label_overlap": [
+     "pore",
+     "scale"
+    ],
+    "title_overlap": [
+     "pore",
+     "scale"
+    ]
+   }
+  ]
+ },
+ {
+  "mapping_id": "FTM-0022",
+  "faculty_id": "UT-005",
+  "topic_id": "TOP-PI-29",
+  "topic_name": "Underground hydrogen, CO2 and natural-gas storage",
+  "independent_supporting_publications": 2,
+  "supporting_publications": [
+   {
+    "publication_id": "PUB-0007",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs",
+    "label_overlap": [],
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ]
+   },
+   {
+    "publication_id": "PUB-0009",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title": "The critical role of water brine salinity and ion types on underground hydrogen storage in saline aquifers",
+    "label_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ],
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ]
+   }
+  ]
+ },
+ {
+  "mapping_id": "FTM-0027",
+  "faculty_id": "UT-038",
+  "topic_id": "TOP-MA-27",
+  "topic_name": "Hydrogel network design and swelling",
+  "independent_supporting_publications": 2,
+  "supporting_publications": [
+   {
+    "publication_id": "PUB-0070",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title": "Unveiling the pivotal role of pH in the development of a mechanically strong and adsorptive nanocomposite double-network hydrogel",
+    "label_overlap": [
+     "network"
+    ],
+    "title_overlap": [
+     "hydrogel",
+     "network"
+    ]
+   },
+   {
+    "publication_id": "PUB-0071",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title": "High-performance strain sensor based on stretchable and flexible nanocomposite double network hydrogel",
+    "label_overlap": [
+     "network"
+    ],
+    "title_overlap": [
+     "hydrogel",
+     "network"
+    ]
+   }
+  ]
+ },
+ {
+  "mapping_id": "FTM-0028",
+  "faculty_id": "UT-004",
+  "topic_id": "TOP-PI-29",
+  "topic_name": "Underground hydrogen, CO2 and natural-gas storage",
+  "independent_supporting_publications": 2,
+  "supporting_publications": [
+   {
+    "publication_id": "PUB-0007",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs",
+    "label_overlap": [],
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ]
+   },
+   {
+    "publication_id": "PUB-0008",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title": "AI-driven- high-fidelity optimization of Underground Hydrogen Storage in depleted gas reservoirs",
+    "label_overlap": [],
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ]
+   }
+  ]
+ }
+]

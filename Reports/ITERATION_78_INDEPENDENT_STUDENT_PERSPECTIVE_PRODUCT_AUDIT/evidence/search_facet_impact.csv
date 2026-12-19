@@ -1,0 +1,13 @@
+faculty_id,name,capped_links,capped_fields,search_facet_confidence_canonical,display_confidence_set,false_HIGH_in_search,false_negative_MEDIUM_in_search
+AUT-001,HamidReza Norouzi,1,FLD-EN-03,"HIGH,LOW","HIGH,LOW,MEDIUM",False,True
+AUT-011,Bahram Dabir,2,FLD-EM-01;FLD-TF-06,"HIGH,LOW","HIGH,LOW,MEDIUM",False,True
+AUT-013,Abdolreza Aroujalian Mashhadi,1,FLD-SE-05,"HIGH,LOW,MEDIUM","LOW,MEDIUM",True,False
+AUT-014,Habib Ale-Ebrahim,1,FLD-EN-02,"HIGH,MEDIUM",MEDIUM,True,False
+AUT-018,Leila Nasr Azadani,1,FLD-PS-04,HIGH,"HIGH,MEDIUM",False,True
+AUT-019,Mehrdad Mozaffarian,1,FLD-MA-06,"HIGH,LOW,MEDIUM","HIGH,LOW,MEDIUM",False,False
+AUT-025,Farzin Zokaee Ashtiani,1,FLD-EN-07,"HIGH,MEDIUM","HIGH,MEDIUM",False,False
+SUT-017,Mohammad Kazemeini,1,FLD-RE-02,"HIGH,LOW,MEDIUM","HIGH,LOW,MEDIUM",False,False
+SUT-018,Farhad Khorasheh,2,FLD-MA-04;FLD-RE-02,"HIGH,LOW","HIGH,LOW,MEDIUM",False,True
+SUT-023,Seyyed Abbas Mousavi,1,FLD-MA-04,"HIGH,LOW,MEDIUM","HIGH,LOW,MEDIUM",False,False
+UT-031,Omid Tavakoli,2,FLD-EM-01;FLD-PS-04,"HIGH,LOW,MEDIUM","HIGH,LOW,MEDIUM",False,False
+W-AUT-016,Farzaneh Vahabzadeh,1,FLD-SE-04,"HIGH,LOW,MEDIUM","HIGH,LOW,MEDIUM",False,False

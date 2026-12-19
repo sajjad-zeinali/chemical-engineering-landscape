@@ -38,10 +38,13 @@ export const STATUS_LABELS: Record<string, StatusInfo> = {
   // Research-question status
   OPEN: { label: 'Open', cls: 'partial', hint: 'This collection documents no answer yet. Check the linked sources before treating the question as an open problem.' },
   PARTLY_ADDRESSED: { label: 'Partly addressed', cls: 'qualified', hint: 'The collected sources document part of an answer; the question is not fully resolved in this collection.' },
-  // Mapping confidence
-  High: { label: 'High confidence', cls: 'complete', hint: 'The strongest evidence tier used here.' },
-  Medium: { label: 'Medium confidence', cls: 'medium', hint: 'Moderate evidence with a recorded note; not equivalent to high-confidence evidence.' },
-  Low: { label: 'Low confidence', cls: 'low', hint: 'Based on declared or limited evidence; not an established specialisation.' },
+  // Mapping confidence (recorded on the record; for researcher mappings the
+  // displayed value may be capped by the builder's title-match derivation
+  // rule — see Methodology #faculty-tiers. Confidence is always a separate
+  // axis from evidence status, verification depth and tier.)
+  High: { label: 'High confidence', cls: 'complete', hint: 'Recorded high confidence for this record. Confidence is separate from evidence status and verification depth — see Methodology.' },
+  Medium: { label: 'Medium confidence', cls: 'medium', hint: 'Recorded medium confidence for this record; not equivalent to high confidence. See Methodology for what confidence does and does not mean.' },
+  Low: { label: 'Low confidence', cls: 'low', hint: 'Recorded low confidence for this record: based on declared or limited evidence; not an established specialisation.' },
   // Documentation completeness (field pages)
   COMPLETE: { label: 'Documentation complete', cls: 'complete', hint: 'This field is fully documented in this collection. It does not mean the science is complete or more important.' },
   PARTIAL: { label: 'Documentation partial', cls: 'partial', hint: 'The scientific core is documented, but some parts are unavailable in this collection. It does not mean the field is less important.' },
@@ -103,8 +106,13 @@ export function depthLabel(code: string): string {
 }
 
 // Faculty link evidence strength (recorded signal class, in words).
+// Iteration 73 (FAC-C1): the recorded DIRECT_PRIMARY code denotes a primary
+// link derived from a publication-title match in the recorded publication
+// sample (with canonical source reference); the public label now states that
+// derivation instead of implying direct verification of the research field.
+// The code itself is retained unchanged in data attributes and downloads.
 const EVIDENCE_STRENGTH_LABELS: Record<string, string> = {
-  DIRECT_PRIMARY: 'Direct primary link',
+  DIRECT_PRIMARY: 'Primary link from matched publication',
   CORROBORATED_SECONDARY: 'Corroborated secondary link',
   SINGLE_SECONDARY: 'Single secondary link',
   INFERRED: 'Inferred link',

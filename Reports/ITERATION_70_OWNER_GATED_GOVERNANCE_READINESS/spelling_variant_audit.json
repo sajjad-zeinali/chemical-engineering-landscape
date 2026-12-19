@@ -1,0 +1,170 @@
+[
+ {
+  "us": "behavior",
+  "uk": "behaviour",
+  "stems_equal": false,
+  "stem_us": "behavior",
+  "stem_uk": "behaviour",
+  "corpus_hits_us": 0,
+  "corpus_hits_uk": 3,
+  "examples": [
+   "TOP-RE-04",
+   "TOP-SE-12",
+   "SUB-BI-04-03"
+  ]
+ },
+ {
+  "us": "center",
+  "uk": "centre",
+  "stems_equal": false,
+  "stem_us": "center",
+  "stem_uk": "centre",
+  "corpus_hits_us": 0,
+  "corpus_hits_uk": 0,
+  "examples": []
+ },
+ {
+  "us": "fiber",
+  "uk": "fibre",
+  "stems_equal": false,
+  "stem_us": "fiber",
+  "stem_uk": "fibre",
+  "corpus_hits_us": 0,
+  "corpus_hits_uk": 0,
+  "examples": []
+ },
+ {
+  "us": "labor",
+  "uk": "labour",
+  "stems_equal": false,
+  "stem_us": "labor",
+  "stem_uk": "labour",
+  "corpus_hits_us": 0,
+  "corpus_hits_uk": 0,
+  "examples": []
+ },
+ {
+  "us": "modeling",
+  "uk": "modelling",
+  "stems_equal": true,
+  "stem_us": "modeling",
+  "stem_uk": "modeling",
+  "corpus_hits_us": 11,
+  "corpus_hits_uk": 11,
+  "examples": [
+   "FLD-PS-02",
+   "TOP-EM-02",
+   "TOP-PS-06"
+  ]
+ },
+ {
+  "us": "optimization",
+  "uk": "optimisation",
+  "stems_equal": true,
+  "stem_us": "optimisation",
+  "stem_uk": "optimisation",
+  "corpus_hits_us": 8,
+  "corpus_hits_uk": 8,
+  "examples": [
+   "FLD-PS-04",
+   "TOP-EM-17",
+   "TOP-PS-02"
+  ]
+ },
+ {
+  "us": "organization",
+  "uk": "organisation",
+  "stems_equal": true,
+  "stem_us": "organisation",
+  "stem_uk": "organisation",
+  "corpus_hits_us": 0,
+  "corpus_hits_uk": 0,
+  "examples": []
+ },
+ {
+  "us": "utilization",
+  "uk": "utilisation",
+  "stems_equal": true,
+  "stem_us": "utilisation",
+  "stem_uk": "utilisation",
+  "corpus_hits_us": 1,
+  "corpus_hits_uk": 1,
+  "examples": [
+   "FLD-EN-05"
+  ]
+ },
+ {
+  "us": "vapor",
+  "uk": "vapour",
+  "stems_equal": false,
+  "stem_us": "vapor",
+  "stem_uk": "vapour",
+  "corpus_hits_us": 0,
+  "corpus_hits_uk": 0,
+  "examples": []
+ },
+ {
+  "us": "odor",
+  "uk": "odour",
+  "stems_equal": false,
+  "stem_us": "odor",
+  "stem_uk": "odour",
+  "corpus_hits_us": 0,
+  "corpus_hits_uk": 0,
+  "examples": []
+ },
+ {
+  "us": "program",
+  "uk": "programme",
+  "stems_equal": false,
+  "stem_us": "program",
+  "stem_uk": "programme",
+  "corpus_hits_us": 0,
+  "corpus_hits_uk": 0,
+  "examples": []
+ },
+ {
+  "us": "catalog",
+  "uk": "catalogue",
+  "stems_equal": false,
+  "stem_us": "catalog",
+  "stem_uk": "catalogue",
+  "corpus_hits_us": 0,
+  "corpus_hits_uk": 0,
+  "examples": []
+ },
+ {
+  "us": "dialog",
+  "uk": "dialogue",
+  "stems_equal": false,
+  "stem_us": "dialog",
+  "stem_uk": "dialogue",
+  "corpus_hits_us": 0,
+  "corpus_hits_uk": 0,
+  "examples": []
+ },
+ {
+  "us": "fertilizer",
+  "uk": "fertiliser",
+  "stems_equal": false,
+  "stem_us": "fertilizer",
+  "stem_uk": "fertiliser",
+  "corpus_hits_us": 1,
+  "corpus_hits_uk": 0,
+  "examples": [
+   "TOP-PI-32"
+  ]
+ },
+ {
+  "us": "stabilization",
+  "uk": "stabilisation",
+  "stems_equal": true,
+  "stem_us": "stabilisation",
+  "stem_uk": "stabilisation",
+  "corpus_hits_us": 1,
+  "corpus_hits_uk": 1,
+  "examples": [
+   "SUB-PI-02-01"
+  ]
+ }
+]

@@ -99,6 +99,16 @@ const depthCounts: Record<string, number> = (audit as any).verification_depth_co
 const depthTotal = Object.values(depthCounts).reduce((a: number, b: number) => a + (b as number), 0);
 const depthMetaOnly = depthCounts['REGISTRY_METADATA_ONLY'] || 0;
 const docRefs: string[] = (fieldCitations as any)[field.id] || [];
+// Iteration 73 (SRC-C1): sources behind the claims this document cites, for
+// fields whose text does not name SRC records inline (e.g. FLD-PS-01..06).
+// Derived solely from the cited claims' recorded source_ids; rendered as a
+// separate, honestly labelled group so inline-cited sources and claim-backed
+// sources are never conflated. No citation is manufactured.
+const claimById = new Map((claims as any[]).map((c: any) => [c.id, c]));
+const claimBackedSources: string[] = Array.from(new Set(
+  docRefs.filter((id: string) => id.startsWith('CLM-'))
+    .flatMap((id: string) => (claimById.get(id)?.source_ids || []) as string[])
+)).filter((id: string) => !docRefs.includes(id)).sort();
 const allClaimIds = new Set((claims as any[]).map((c) => c.id));
 const refHref = (id: string) => id.startsWith('CLM-')
   ? (allClaimIds.has(id) ? base + 'claims/' + id + '/' : base + 'search/?type=claim&q=' + encodeURIComponent(id))
@@ -227,12 +237,22 @@ const limitations = [
 
   <Limitations items={limitations} />
 
-  {docRefs.length > 0 && <details class="panel">
-    <summary>References in this document ({docRefs.length})</summary>
+  {(docRefs.length > 0 || claimBackedSources.length > 0) && <details class="panel">
+    <summary>References and sources for this document ({docRefs.length + claimBackedSources.length})</summary>
     <p class="small muted">The document above reads without inline codes. Each reference below leads to the corresponding claim, source or question record, where its status and supporting material remain available.</p>
-    <ul class="clean status-list">
-      {docRefs.map((id: string) => <li><a href={refHref(id)}>{id}</a></li>)}
-    </ul>
+    {docRefs.length > 0 && <>
+      <h3 class="small">Cited by ID in the document text ({docRefs.length})</h3>
+      <ul class="clean status-list">
+        {docRefs.map((id: string) => <li><a href={refHref(id)}>{id}</a></li>)}
+      </ul>
+    </>}
+    {claimBackedSources.length > 0 && <>
+      <h3 class="small">Sources behind this document's cited claims, not named inline ({claimBackedSources.length})</h3>
+      <p class="small muted">These sources are recorded on the claims cited above; the document text does not name them inline. They are shown separately so inline citation and claim-level support are not conflated.</p>
+      <ul class="clean status-list">
+        {claimBackedSources.map((id: string) => <li><a href={refHref(id)}>{id}</a></li>)}
+      </ul>
+    </>}
   </details>}
 
   <h2 id="open-questions">Open research questions ({fieldQuestions.length})</h2>
@@ -260,7 +280,7 @@ const limitations = [
           <td><a href={base + 'faculty/' + p.id + '/'}>{p.name}</a> <span class="mono small muted">{p.id}</span></td>
           <td>{p.university}</td>
           <td><Badge kind={l.tier} text={tierLabel(l.tier)} /></td>
-          <td><StatusBadge group="confidence" code={l.confidence} /></td>
+          <td><StatusBadge group="confidence" code={l.display_confidence || l.confidence} /></td>
           <td>{l.attribution_status ? <StatusBadge group="attribution" code={l.attribution_status} /> : <span class="small muted">No separate qualification</span>}</td>
           <td class="small muted">{evBits.join(' · ') || 'See researcher page for the recorded basis'}{evPubs.length ? <span>{evBits.length ? ' · ' : ''}{evPubs.map((pid: string, i: number) => <span>{i > 0 ? ', ' : ''}<a href={base + 'publications/' + pid + '/'}>{pubsById.get(pid)?.title || pid}</a></span>)}</span> : null}{l.audit_note ? <span class="small"> · {l.audit_note}</span> : null}</td>
         </tr>; })}

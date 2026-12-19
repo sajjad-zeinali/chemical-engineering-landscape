@@ -1,0 +1,11 @@
+id,name,definition_words,source_ids,definition_rendered_in_dist,dist_pages_containing_id,pages,relation_counterparties
+PRC-001,steam reforming,48,SRC-EN0008;SRC-EN0053;SRC-EN0049,False,3,/fields/FLD-EN-02/index.html;/fields/FLD-PI-08/index.html;/fields/FLD-PS-01/index.html,FLD-PI-08
+PRC-002,hydrocracking,43,SRC-PI0019;SRC-PI0024;SRC-PI0021,False,4,/fields/FLD-PI-03/index.html;/fields/FLD-PI-05/index.html;/fields/FLD-PI-06/index.html;/fields/FLD-TF-01/index.html,FLD-PI-05;FLD-PI-06
+PRC-003,distillation,53,SRC-PI0019;SRC-PI0024;SRC-PI0021,False,5,/fields/FLD-PI-03/index.html;/fields/FLD-PI-05/index.html;/fields/FLD-PS-06/index.html;/fields/FLD-SE-01/index.html;/fields/FLD-TF-02/index.html,FLD-PI-05;FLD-SE-01
+PRC-004,VSA/PSA,53,SRC-EN0018;SRC-SE0005;SRC-SE0004,False,3,/fields/FLD-EN-05/index.html;/fields/FLD-SE-04/index.html;/fields/FLD-TF-01/index.html,FLD-SE-04
+PRC-005,RO desalination,42,SRC-SE0007;SRC-SE0008;SRC-SE0015,False,1,/fields/FLD-SE-05/index.html,FLD-SE-05
+PRC-006,activated-sludge treatment,50,,False,2,/applications/index.html;/fields/FLD-BI-01/index.html,
+PRC-007,WAG injection,40,SRC-PI0005;SRC-PI0008;SRC-PI0001,False,3,/fields/FLD-PI-01/index.html;/fields/FLD-PI-02/index.html;/fields/FLD-PI-04/index.html,FLD-PI-02
+PRC-008,gasification,42,SRC-EN0033,False,2,/fields/FLD-EN-03/index.html;/fields/FLD-EN-08/index.html,FLD-EN-03;FLD-EN-08
+PRC-009,crystallization,49,SRC-BI0003;SRC-BI0004;SRC-SE0026,False,3,/fields/FLD-BI-03/index.html;/fields/FLD-BI-07/index.html;/fields/FLD-SE-06/index.html,FLD-SE-06
+PRC-010,injection moulding,44,SRC-MA0006;SRC-MA0007;SRC-RE0024,False,3,/fields/FLD-MA-01/index.html;/fields/FLD-MA-02/index.html;/fields/FLD-RE-06/index.html,FLD-MA-01;FLD-MA-02;FLD-RE-06

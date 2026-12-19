@@ -1,0 +1,4 @@
+record,field,before,after,basis
+TRD-0017,maturity_label,established/emerging mix,established regulation / emerging materials,I72 TREND-C1: components must not be averaged
+TRD-0017,assessment,Continuous-emission-monitoring regulations and reviews of concentrated-solar thermal storage show parallel mature regulation and developing storage materials.,"Two unlike developments share this signal and must not be averaged into one maturity: continuous-emission monitoring is an established regulatory practice in the jurisdictions covered, while concentrated-solar thermal-storage materials remain a developing research area.",Split-maturity statement from same sources SRC-EN0056/EN0047
+faculty/[id] limitation,wording,High is shown only where... Medium and Low are not equivalent to High.,recorded High confidence is displayed only where... Medium confidence and Low confidence are not equivalent to High confidence.,Restore regression R06b phrase; semantics unchanged (I73 rule)

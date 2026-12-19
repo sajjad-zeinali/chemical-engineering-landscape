@@ -10,7 +10,18 @@ const entry = STATUS_LABELS[code];
 const cls = entry ? entry.cls : '';
 const label = entry ? entry.label : humanizeCode(code);
 const hint = entry ? entry.hint : '';
-const hintId = hint ? `status-hint-${code}-${Math.random().toString(36).slice(2, 8)}` : '';
+// Iteration 66: deterministic hint ids. The previous Math.random()
+// suffix made otherwise identical builds differ byte-for-byte, which
+// broke reproducible-build comparison. Ids are now derived from the
+// page path + status code + hint text + a per-page occurrence counter:
+// unique within a page (collision-safe for repeated badges), stable
+// across rebuilds regardless of the order pages are generated in
+// (the page path is part of the key), and still unique per instance.
+const hintCounts: Map<string, number> = ((globalThis as any).__statusHintCounts ??= new Map());
+const hintKey = `${Astro.url?.pathname || 'page'}\u0000${code}\u0000${hint}`;
+const hintN = (hintCounts.get(hintKey) || 0) + 1;
+hintCounts.set(hintKey, hintN);
+const hintId = hint ? `status-hint-${code.replace(/[^A-Za-z0-9_-]/g, '-')}-${hintN}` : '';
 ---
 {hint ? (
   <span class="status-wrap">

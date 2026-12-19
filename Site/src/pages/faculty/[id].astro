@@ -9,6 +9,7 @@ import faculty from '../../data/faculty.json';
 import fields from '../../data/fields.json';
 import pubs from '../../data/pubs.json';
 import publinks from '../../data/publinks.json';
+import facultyTopics from '../../data/faculty_topics.json';
 import meta from '../../data/meta.json';
 import { evidenceStrengthLabel, institutionLabel } from '../../lib/publicLabels';
 
@@ -76,6 +77,11 @@ for (const key of ['primary_fields', 'secondary_fields', 'occasional_fields'] as
   }
 }
 
+// Iteration 69: governed faculty-topic mappings (activated subset only,
+// exported by Scripts/build_faculty_topic_register.py). Topic-level
+// recorded evidence; provisional/review records are internal-only and
+// never rendered here.
+const myTopics: any[] = ((facultyTopics as any[]) || []).filter((m: any) => m.faculty_id === person.id);
 const mappingKeys = ['primary_fields', 'secondary_fields', 'occasional_fields', 'unverified_claims'] as const;
 const mappingHeadings: Record<string,string> = {
   primary_fields: 'Primary fields',
@@ -98,7 +104,7 @@ const limitations = [
     ? 'No publication is linked to this researcher in the available evidence. The fields below come from declared research areas and claim-level sources. This is a coverage fact, not evidence of inactivity.'
     : `This collection records ${activeCount} publication link${activeCount === 1 ? '' : 's'} for this researcher. It is not a complete publication record.`,
   `A primary research connection is the strongest mapping tier in this collection and rests on a recorded publication-title match, usually with declared-area or core-area corroboration — but the base can be thin, so check the per-field signals below.${primaryNote} Tiers describe recorded evidence strength only; they do not imply supervision availability, endorsement or institutional approval.`,
-  'High confidence denotes the strongest evidence used here. Medium confidence and Low confidence denote weaker evidence; they are not equivalent to High confidence. Qualified and unverified attributions are never presented as confirmed.',
+  'Displayed confidence is capped where a primary link rests on a thin publication-title match: recorded High confidence is displayed only where the recorded signals show at least two title matches with corroboration, or one title match with both core-area and declared-area corroboration; other title-match primaries display at most Medium confidence. The recorded confidence and full signals remain available in the downloads and in each row below. Medium confidence and Low confidence are not equivalent to High confidence. Qualified and unverified attributions are never presented as confirmed.',
   'Co-authored papers show collaboration, not sole ownership of the research.',
 ];
 ---
@@ -136,6 +142,11 @@ const limitations = [
 
   <Limitations items={limitations} />
 
+  {primaryLinkCount === 0 && <section class="panel warn" aria-labelledby="no-primary-heading">
+    <h2 id="no-primary-heading">No primary field mapping recorded</h2>
+    <p class="small">This researcher has <strong>no primary-field mapping</strong> in this collection: no field met the recorded primary derivation (a publication-title match in the recorded publication sample). The secondary and occasional fields below rest on declared-area and weaker recorded evidence and are shown with their own tiers. The absence of a primary mapping is a statement about the evidence recorded here — it is not a judgement about this researcher's work, and no expertise has been inferred from department, profile descriptions or reputation to fill the gap.</p>
+  </section>}
+
   {mappingKeys.map((key) => {
     const list = person[key] || [];
     if (!list.length) return null;
@@ -146,7 +157,7 @@ const limitations = [
         <tbody>
           {list.map((a: any) => <tr>
             <td>{fieldName[a.field_id] || a.field_id} <span class="mono small muted">{a.field_id}</span><br /><a class="small" href={base + 'fields/' + a.field_id + '/'}>Open field →</a></td>
-            <td><StatusBadge group="confidence" code={a.confidence} /></td>
+            <td><StatusBadge group="confidence" code={a.display_confidence || a.confidence} /></td>
             <td>{a.attribution_status ? <StatusBadge group="attribution" code={a.attribution_status} /> : <span class="small muted">No separate qualification</span>}</td>
             <td class="small">{a.evidence_strength ? evidenceStrengthLabel(a.evidence_strength) : '—'}</td>
             <td class="small">{(a.evidence || []).length ? (a.evidence || []).slice(0,4).map((e: string) => { const m = String(e).match(/^(?:PUB:)?(PUB-\d+)$/); return m ? <span><a href={base + 'publications/' + m[1] + '/'}>{pubsById.get(m[1])?.title || m[1]}</a>{' '}</span> : <span>{String(e)}{' '}</span>; }) : '—'}</td>
@@ -166,7 +177,7 @@ const limitations = [
     <h2>Excluded unverified attribution</h2>
     <p class="small">This publication is <strong>not</strong> a confirmed link to this researcher. It is excluded from the counts above and retained only to preserve the original attribution. No replacement researcher was assumed.</p>
     <ul class="clean">{excludedLinks.map((l: any) => <li>
-      <a href={base + 'publications/' + l.publication_id + '/'}>{l.publication_id}</a> — {l.title}
+      <a href={base + 'publications/' + (l.superseded_by_publication || l.publication_id) + '/'}>{l.publication_id}</a> — {l.title}{l.superseded_by_publication && <span class="small muted"> (superseded duplicate — see <a href={base + 'publications/' + l.superseded_by_publication + '/'}>{l.superseded_by_publication}</a>, the same publication)</span>}
       <StatusBadge group="attribution" code="UNVERIFIED_ATTRIBUTION" />
       <div class="small status-note">{l.attribution_note || l.audit_note}</div>
     </li>)}</ul>
@@ -186,6 +197,18 @@ const limitations = [
     </ul>
   ) : <p class="muted">No publication is linked to this researcher in the available evidence.</p>}
   {coPubIds.size > 0 && <p class="small muted">A further {coPubIds.size} co-author link{coPubIds.size === 1 ? '' : 's'} indicate collaboration, not sole ownership of the work.</p>}
+
+  {myTopics.length > 0 && <section aria-labelledby="recorded-topics-heading">
+    <h2 id="recorded-topics-heading">Recorded topics</h2>
+    <p class="small muted">Topics for which this collection records supporting publications by this researcher, under the governed faculty–topic register. A recorded topic is topic-level evidence from the publications listed — it does not by itself prove current research activity, supervision availability, or work on any specific research question.</p>
+    <ul class="clean">
+      {myTopics.map((m: any) => <li>
+        <a href={base + 'topics/' + m.topic_id + '/'}>{m.topic_name}</a> <span class="mono small muted">{m.topic_id}</span>
+        <div class="small">Supporting publications: {(m.supporting_publications || []).map((sp: any, i: number) => <span><a href={base + 'publications/' + sp.publication_id + '/'}>{sp.title || sp.publication_id}</a> <span class="mono muted small">({sp.publication_id})</span>{i < (m.supporting_publications || []).length - 1 ? '; ' : ''}</span>)}</div>
+        <div class="small muted">Basis: {m.independent_supporting_publications} independent supporting publication{m.independent_supporting_publications === 1 ? '' : 's'} recorded for this topic mapping.</div>
+      </li>)}
+    </ul>
+  </section>}
 
   <h2>Basis sources for these mappings</h2>
   {basisSourceCount ? (

@@ -1092,7 +1092,10 @@
     "publication_id": "PUB-0166",
     "faculty_id": "AUT-009",
     "association_type": "Primary",
-    "title": "Novel blue hydrogen production process through chemical looping water splitting with sorption enhanced—steam methane reforming (CLWS+ SE-SMR) coupling"
+    "title": "Novel blue hydrogen production process through chemical looping water splitting with sorption enhanced—steam methane reforming (CLWS+ SE-SMR) coupling",
+    "exclude_from_active_statistics": true,
+    "superseded_by_publication": "PUB-0165",
+    "attribution_note": "Superseded duplicate (AUTH-DEDUP-A): this publication record duplicates PUB-0165. Link retained for provenance; excluded from active statistics and derived outputs."
   },
   {
     "publication_id": "PUB-0167",

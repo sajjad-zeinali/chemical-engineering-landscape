@@ -62,7 +62,10 @@ const ledeText = (!isFragmentLede && defWords > 0 && defWords < 8)
   ? `${item.name} — short vocabulary scope phrase: “${definition}”. No fuller definition is recorded for this method in the vocabulary; the fields, topics and sources below show how the collection uses the term.`
   : baseLede;
 const cleanEduText = (t: any) => String(t || '').replace(/\[(?:CLM|SRC|QST)-[^\]]+\]/g, '').trim();
-const vocabEdu = !eduEntry && item.educational ? item.educational : null;
+// Iteration 74: promoted educational entries remain the single panel; methods
+// with only a fragment-draft entry (or none) also show the fuller vocabulary
+// explanation, so completed vocabulary content is never hidden behind a draft.
+const vocabEdu = item.educational && !(eduEntry && eduEntry.education_status === 'promoted') ? item.educational : null;
 ---
 <BaseLayout title={`${item.name} — Method`} crumbs={[{label:'Evidence',href:'evidence/'},{label:'Methods',href:'evidence/#methods'},{label:item.id}]}>
   <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="mono muted">{item.id}</span>{item.kind && item.kind !== 'other' && <Badge kind={item.kind} text={item.kind} />}</div>
@@ -75,7 +78,7 @@ const vocabEdu = !eduEntry && item.educational ? item.educational : null;
   {vocabEdu && (
     <section class="panel info" aria-labelledby="vocab-explanation-heading">
       <h2 id="vocab-explanation-heading">Vocabulary explanation</h2>
-      <p class="small muted">Explanation type: vocabulary entry ({meta.release_id}) — educational synthesis traceable to the entry’s recorded sources. Some methods carry a fuller educational explanation instead; see <a href={base + 'methodology/#methods'}>Methodology: methods &amp; technologies</a> for how explanation types are distinguished.</p>
+      <p class="small muted">Explanation type: vocabulary entry ({meta.release_id}) — educational synthesis traceable to the entry’s recorded sources. Methods with a promoted educational entry show that entry instead; methods with a fragment-draft entry may carry both the draft explanation above and this fuller vocabulary explanation. See <a href={base + 'methodology/#methods'}>Methodology: methods &amp; technologies</a> for how explanation types are distinguished.</p>
       {vocabEdu.operating_principle && <><h3>How it works in research use</h3><p><TermGlossText text={cleanEduText(vocabEdu.operating_principle)} uid="vocab-op" /></p></>}
       {vocabEdu.engineering_purpose && <p><strong>Purpose in research use:</strong>{' '}<TermGlossText text={cleanEduText(vocabEdu.engineering_purpose)} uid="vocab-purpose" /></p>}
       {vocabEdu.applications && <><h3>Where it appears</h3><p><TermGlossText text={cleanEduText(vocabEdu.applications)} uid="vocab-app" /></p></>}

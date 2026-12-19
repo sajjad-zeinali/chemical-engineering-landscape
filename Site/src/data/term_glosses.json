@@ -365,6 +365,201 @@
       ]
     },
     {
+      "id": "MTH-035",
+      "term": "dynamic reoxygenation / sulfite kLa determination",
+      "kind": "method",
+      "gloss": "Experimental methods that estimate the volumetric oxygen-transfer coefficient kLa of an aerated vessel by following dissolved-oxygen transients or by steady chemical oxygen consumption.",
+      "href": "methods/MTH-035/",
+      "keys": [
+        "dynamic reoxygenation / sulfite kLa determination",
+        "sulfite kLa method",
+        "dynamic reoxygenation"
+      ]
+    },
+    {
+      "id": "MTH-036",
+      "term": "scale-down simulation of large-scale gradients",
+      "kind": "method",
+      "gloss": "Laboratory systems that impose controlled substrate, oxygen or pH fluctuations mimicking the heterogeneous environments cells experience when circulating through large production vessels.",
+      "href": "methods/MTH-036/",
+      "keys": [
+        "scale-down simulation of large-scale gradients",
+        "scale-down model"
+      ]
+    },
+    {
+      "id": "MTH-037",
+      "term": "genome-scale-model-guided strain design",
+      "kind": "method",
+      "gloss": "Use of a genome-scale stoichiometric metabolic model with in-silico gene or reaction knockouts and flux forcing to nominate strain-engineering targets, which remain hypotheses until tested.",
+      "href": "methods/MTH-037/",
+      "keys": [
+        "genome-scale-model-guided strain design",
+        "GEM-guided design",
+        "genome-scale model-guided design"
+      ]
+    },
+    {
+      "id": "MTH-038",
+      "term": "enzyme immobilisation screening",
+      "kind": "method",
+      "gloss": "Comparative laboratory tests of support materials, activation chemistries, enzyme loading and attachment methods, judged by retained activity, stability and reuse of the immobilised enzyme.",
+      "href": "methods/MTH-038/",
+      "keys": [
+        "enzyme immobilisation screening",
+        "immobilisation screening"
+      ]
+    },
+    {
+      "id": "MTH-039",
+      "term": "asymmetrical-flow field-flow fractionation",
+      "kind": "method",
+      "gloss": "Channel-flow separation without a packed stationary phase, in which cross-flow drives analytes toward a membrane while Brownian diffusion opposes it, separating by hydrodynamic size.",
+      "href": "methods/MTH-039/",
+      "keys": [
+        "asymmetrical-flow field-flow fractionation",
+        "AF4"
+      ]
+    },
+    {
+      "id": "MTH-040",
+      "term": "process-scale yield and log-reduction accounting",
+      "kind": "method",
+      "gloss": "Bookkeeping that expresses purification performance as step and overall yields and as log10 impurity reduction values, computed on a stated amount basis across successive steps.",
+      "href": "methods/MTH-040/",
+      "keys": [
+        "process-scale yield and log-reduction accounting",
+        "step yield accounting",
+        "log-reduction accounting"
+      ]
+    },
+    {
+      "id": "MTH-041",
+      "term": "flux balance analysis",
+      "kind": "method",
+      "gloss": "Steady-state stoichiometric modelling that computes feasible metabolic flux distributions by imposing mass balance with flux bounds and solving for an stated objective, typically by linear programming.",
+      "href": "methods/MTH-041/",
+      "keys": [
+        "flux balance analysis",
+        "FBA"
+      ]
+    },
+    {
+      "id": "MTH-042",
+      "term": "flux variability analysis with thermodynamic constraints",
+      "kind": "method",
+      "gloss": "Computation of the minimum and maximum attainable flux of every reaction across the FBA feasible space, optionally narrowed by Gibbs-energy direction constraints at stated concentrations.",
+      "href": "methods/MTH-042/",
+      "keys": [
+        "flux variability analysis with thermodynamic constraints",
+        "FVA",
+        "thermodynamic flux constraints"
+      ]
+    },
+    {
+      "id": "MTH-043",
+      "term": "13C metabolic flux analysis",
+      "kind": "method",
+      "gloss": "Estimation of intracellular fluxes by feeding 13C-labelled substrate and fitting the resulting metabolite labelling patterns, with measured uptake and secretion rates, using atom-transition models.",
+      "href": "methods/MTH-043/",
+      "keys": [
+        "13C metabolic flux analysis",
+        "13C-MFA",
+        "isotopic flux analysis"
+      ]
+    },
+    {
+      "id": "MTH-044",
+      "term": "design-build-test-learn cycles",
+      "kind": "method",
+      "gloss": "An iterative engineering loop in which a design hypothesis is built, tested against a discriminating assay, and used to update the model or design rules before the next cycle.",
+      "href": "methods/MTH-044/",
+      "keys": [
+        "design-build-test-learn cycles",
+        "DBTL cycles",
+        "DBTL"
+      ]
+    },
+    {
+      "id": "MTH-045",
+      "term": "asymmetrical-flow field-flow fractionation for liposomes",
+      "kind": "method",
+      "gloss": "Application of AF4 (MTH-039) to separate and size liposomal components, in the specific multidetector scope recognised by ASTM E3409-24.",
+      "href": "methods/MTH-045/",
+      "keys": [
+        "asymmetrical-flow field-flow fractionation for liposomes",
+        "AF4 liposome sizing"
+      ]
+    },
+    {
+      "id": "MTH-046",
+      "term": "in vitro release testing of nanosized products",
+      "kind": "method",
+      "gloss": "Laboratory measurement of drug-release rate profiles from nanosized carriers under controlled in-vitro conditions, used to characterise formulation release behaviour.",
+      "href": "methods/MTH-046/",
+      "keys": [
+        "in vitro release testing of nanosized products",
+        "in vitro release testing"
+      ]
+    },
+    {
+      "id": "MTH-047",
+      "term": "biocompatibility endpoint testing",
+      "kind": "method",
+      "gloss": "Selection and conduct of biological evaluation endpoints (such as cytotoxicity, sensitisation and irritation) appropriate to a device material's nature and duration of body contact.",
+      "href": "methods/MTH-047/",
+      "keys": [
+        "biocompatibility endpoint testing",
+        "biocompatibility testing"
+      ]
+    },
+    {
+      "id": "MTH-048",
+      "term": "microfluidic perfusion and gradient studies",
+      "kind": "method",
+      "gloss": "Cell-culture experiments in microchannels where controlled perfusion sets shear stress and concentration gradients, used to observe cell responses under defined transport conditions.",
+      "href": "methods/MTH-048/",
+      "keys": [
+        "microfluidic perfusion and gradient studies",
+        "microfluidic perfusion"
+      ]
+    },
+    {
+      "id": "MTH-049",
+      "term": "thermal-process calculation (D/z/F0)",
+      "kind": "method",
+      "gloss": "Computation of microbial lethality from measured decimal-reduction times D and temperature coefficients z, integrated over a temperature profile into an equivalent-time F value on a stated reference basis.",
+      "href": "methods/MTH-049/",
+      "keys": [
+        "thermal-process calculation (D/z/F0)",
+        "F0 calculation"
+      ]
+    },
+    {
+      "id": "MTH-050",
+      "term": "HACCP hazard analysis",
+      "kind": "method",
+      "gloss": "A preventive food-safety management system that analyses hazards, sets critical limits at critical control points, and applies monitoring, corrective action, verification and records around them.",
+      "href": "methods/MTH-050/",
+      "keys": [
+        "HACCP hazard analysis",
+        "HACCP",
+        "hazard analysis critical control points"
+      ]
+    },
+    {
+      "id": "MTH-051",
+      "term": "shortcut design / hierarchical decision procedure",
+      "kind": "method",
+      "gloss": "Early conceptual-design practice combining an ordered sequence of design decisions with correlation-based shortcut estimates that screen and size flowsheet alternatives before rigorous simulation.",
+      "href": "methods/MTH-051/",
+      "keys": [
+        "shortcut design / hierarchical decision procedure",
+        "shortcut design methods",
+        "hierarchical decision procedure"
+      ]
+    },
+    {
       "id": "MTH-052",
       "term": "flowsheet decomposition and tearing",
       "kind": "method",
@@ -372,6 +567,17 @@
       "href": "methods/MTH-052/",
       "keys": [
         "flowsheet decomposition and tearing"
+      ]
+    },
+    {
+      "id": "MTH-053",
+      "term": "model predictive control",
+      "kind": "method",
+      "gloss": "Multivariable control that at each sampling instant optimises future manipulated inputs over a prediction horizon using an explicit dynamic model under constraints, applies only the first move, then re-optimises.",
+      "href": "methods/MTH-053/",
+      "keys": [
+        "model predictive control",
+        "MPC"
       ]
     },
     {
@@ -385,6 +591,17 @@
         "MINLP",
         "outer approximation",
         "GBD"
+      ]
+    },
+    {
+      "id": "MTH-055",
+      "term": "layer of protection analysis",
+      "kind": "method",
+      "gloss": "Semi-quantitative evaluation that credits independent protection layers, each with a probability of failure on demand, against a hazardous scenario to judge whether risk is tolerable.",
+      "href": "methods/MTH-055/",
+      "keys": [
+        "layer of protection analysis",
+        "LOPA"
       ]
     },
     {

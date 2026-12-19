@@ -1,0 +1,149 @@
+{
+ "groups": [
+  {
+   "group": "G1",
+   "survivor": "PUB-0165",
+   "superseded": "PUB-0166",
+   "classification": "CONFIRMED_DUPLICATE",
+   "publinks": [
+    {
+     "faculty_id": "AUT-009",
+     "association_type": "Primary"
+    },
+    {
+     "faculty_id": "AUT-022",
+     "association_type": "Co-author faculty (same publication)"
+    },
+    {
+     "faculty_id": "AUT-009",
+     "association_type": "Primary"
+    }
+   ],
+   "register_supporting": [
+    "FTM-0004"
+   ],
+   "candidate_raw_mentions": [],
+   "faculty_profiles_showing": [
+    "AUT-009",
+    "AUT-022"
+   ],
+   "publication_pages": [
+    "publications/PUB-0165/",
+    "publications/PUB-0166/"
+   ],
+   "search_records": [
+    "PUB-0165",
+    "PUB-0166",
+    "PUB-0165",
+    "PUB-0166"
+   ],
+   "survivor_authorship": "AUTHORSHIP_VERIFIED",
+   "superseded_authorship": "AUTHORSHIP_PARTIALLY_VERIFIED"
+  },
+  {
+   "group": "G2",
+   "survivor": "PUB-0099",
+   "superseded": "PUB-0094",
+   "classification": "LIKELY_DUPLICATE",
+   "publinks": [
+    {
+     "faculty_id": "SUT-010",
+     "association_type": "Primary"
+    },
+    {
+     "faculty_id": "SUT-013",
+     "association_type": "Primary"
+    }
+   ],
+   "register_supporting": [],
+   "candidate_raw_mentions": [],
+   "faculty_profiles_showing": [
+    "SUT-010",
+    "SUT-013"
+   ],
+   "publication_pages": [
+    "publications/PUB-0094/",
+    "publications/PUB-0099/"
+   ],
+   "search_records": [
+    "PUB-0094",
+    "PUB-0099",
+    "PUB-0094",
+    "PUB-0099"
+   ],
+   "survivor_authorship": "PLACEHOLDER_DOI_CONFIRMED",
+   "superseded_authorship": "AUTHORSHIP_VERIFIED"
+  },
+  {
+   "group": "G3",
+   "survivor": "PUB-0176",
+   "superseded": "PUB-0177",
+   "classification": "LIKELY_DUPLICATE",
+   "publinks": [
+    {
+     "faculty_id": "AUT-013",
+     "association_type": "Primary"
+    },
+    {
+     "faculty_id": "AUT-013",
+     "association_type": "Primary"
+    }
+   ],
+   "register_supporting": [],
+   "candidate_raw_mentions": [],
+   "faculty_profiles_showing": [
+    "AUT-013"
+   ],
+   "publication_pages": [
+    "publications/PUB-0176/",
+    "publications/PUB-0177/"
+   ],
+   "search_records": [
+    "PUB-0176",
+    "PUB-0177",
+    "PUB-0176",
+    "PUB-0177",
+    "PUB-0176",
+    "PUB-0177"
+   ],
+   "survivor_authorship": "AUTHORSHIP_PARTIALLY_VERIFIED",
+   "superseded_authorship": "AUTHORSHIP_PARTIALLY_VERIFIED"
+  },
+  {
+   "group": "G4",
+   "survivor": "PUB-0189",
+   "superseded": "PUB-0190",
+   "classification": "LIKELY_DUPLICATE",
+   "publinks": [
+    {
+     "faculty_id": "AUT-018",
+     "association_type": "Primary"
+    },
+    {
+     "faculty_id": "AUT-018",
+     "association_type": "Primary"
+    }
+   ],
+   "register_supporting": [],
+   "candidate_raw_mentions": [],
+   "faculty_profiles_showing": [
+    "AUT-018"
+   ],
+   "publication_pages": [
+    "publications/PUB-0189/",
+    "publications/PUB-0190/"
+   ],
+   "search_records": [
+    "PUB-0189",
+    "PUB-0190",
+    "PUB-0189",
+    "PUB-0190"
+   ],
+   "survivor_authorship": "AUTHORSHIP_PARTIALLY_VERIFIED",
+   "superseded_authorship": "AUTHORSHIP_PARTIALLY_VERIFIED"
+  }
+ ],
+ "meta_publications": 219,
+ "after_g1_only": 218,
+ "after_all_groups": 215
+}

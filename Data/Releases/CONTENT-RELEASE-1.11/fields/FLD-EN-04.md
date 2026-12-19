@@ -7,7 +7,7 @@ taxonomy_version: "1.0"
 status: COMPLETE
 last_reviewed: 2026-12-12
 source_count: 5
-claim_count: 7
+claim_count: 6
 subfields_covered: 3
 coverage_notes: All three assigned subfields are covered with authoritative DOE and peer-reviewed review evidence. Quantitative limits are reported only where a source gave them (solar-salt composition and operating window, silicon melting point). No thermal-conductivity or cost figures are asserted because none were retrieved.
 ---

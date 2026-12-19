@@ -18,8 +18,8 @@ coverage_notes: >-
   covered. Remaining limits are genuine open problems rather than missing evidence: independent
   measurement of tube-theory parameters, the origin of entanglements and fast-deformation response,
   and test-dependent yielding remain unresolved. No verified 2025-2026 development was retrieved.
-  claim_count follows the registry definition (claims with target_id = FLD-TF-05); older claims
-  targeting SUB-TF-05-* or TOP-TF-* are cited in the prose but not counted here.
+  The count definition above applies to the whole document: field- and
+  subfield-targeted claims cited here are all counted.
 ---
 
 # FLD-TF-05 — Rheology and Complex Fluids

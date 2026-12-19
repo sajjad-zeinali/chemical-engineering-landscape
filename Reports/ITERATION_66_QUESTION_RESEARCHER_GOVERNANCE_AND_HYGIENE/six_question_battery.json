@@ -1,0 +1,56 @@
+[
+ {
+  "qid": "QST-SE-21",
+  "desc": "strong primary (13 PRIMARY, 19 people, 3 sources)",
+  "people_listed": 19,
+  "governance_panel": true,
+  "pub_count_mentions": 19,
+  "no_pub_mentions": 0,
+  "bytes": 23086
+ },
+ {
+  "qid": "QST-EM-01",
+  "desc": "max people (25)",
+  "people_listed": 25,
+  "governance_panel": true,
+  "pub_count_mentions": 25,
+  "no_pub_mentions": 0,
+  "bytes": 25223
+ },
+ {
+  "qid": "QST-BI-08",
+  "desc": "parent-only OCCASIONAL, no PRIMARY",
+  "people_listed": 3,
+  "governance_panel": true,
+  "pub_count_mentions": 3,
+  "no_pub_mentions": 0,
+  "bytes": 17933
+ },
+ {
+  "qid": "QST-EM-25",
+  "desc": "zero field people",
+  "people_listed": 0,
+  "governance_panel": true,
+  "pub_count_mentions": 0,
+  "no_pub_mentions": 0,
+  "bytes": 16569
+ },
+ {
+  "qid": "QST-TF-01",
+  "desc": "topic with registered claims",
+  "people_listed": 10,
+  "governance_panel": true,
+  "pub_count_mentions": 10,
+  "no_pub_mentions": 0,
+  "bytes": 20646
+ },
+ {
+  "qid": "QST-BI-14",
+  "desc": "single OCCASIONAL person",
+  "people_listed": 1,
+  "governance_panel": true,
+  "pub_count_mentions": 1,
+  "no_pub_mentions": 0,
+  "bytes": 16916
+ }
+]

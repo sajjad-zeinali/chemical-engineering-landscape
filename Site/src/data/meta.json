@@ -1,6 +1,6 @@
 {
   "release_id": "CONTENT-RELEASE-1.11",
-  "release_manifest_sha256": "948c0e858febcba8983bd1151ffd3ea8567be451e908ba974751d6eb19d138f0",
+  "release_manifest_sha256": "8e05a27db8ddde72bd116d54c539553eb1084d19513ce5704939c24398efd5e8",
   "freeze_id": "PHASE3-FREEZE-2026-12-12",
   "frozen_at": "2026-12-12T20:11:06",
   "taxonomy_version": "1.0",
@@ -25,7 +25,7 @@
       "OCCASIONAL": 124,
       "PRIMARY": 149
     },
-    "publications": 219,
+    "publications": 218,
     "publication_links": 234,
     "trend_signals": 22,
     "contradiction_issues": 30,

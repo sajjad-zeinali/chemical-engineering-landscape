@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import vocab from '../../data/vocab.json';
+import fields from '../../data/fields.json';
+import sources from '../../data/sources.json';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+// Iteration 79 (I78-F02): industrial processes are canonical vocabulary
+// records (PRC-001..010) that previously rendered nowhere. This index
+// mirrors /applications/: one anchored card per record, definitions
+// verbatim from the vocabulary, and field navigation from the two
+// recorded bases the builder derives (relation-table edges and
+// field-document mentions). No relationship is inferred beyond those.
+const procs = [...(vocab.processes as any[])].sort((a: any, b: any) => String(a.name).localeCompare(String(b.name)));
+const fieldName: Record<string, string> = Object.fromEntries((fields as any[]).map((f: any) => [f.id, f.name]));
+const fieldScope: Record<string, string> = Object.fromEntries((fields as any[]).map((f: any) => [f.id, f.scope_design || '']));
+const sourceTitle: Record<string, string> = Object.fromEntries((sources as any[]).map((s: any) => [s.id, s.title || s.id]));
+---
+<BaseLayout title="Industrial processes" crumbs={[{label:'Fields',href:'taxonomy/'},{label:'Industrial processes'}]} description="The industrial processes named in the collection's vocabulary, each with its recorded definition and the fields that record or name it.">
+  <h1>Industrial processes</h1>
+  <p class="lede">The collection’s vocabulary names {procs.length} industrial processes — named operations such as distillation or steam reforming, as recorded in the field documents. A process is not a field, a method (a way of investigating), a technology (hardware), or an application area (where research is used); see <a href={base + 'methodology/'}>Methodology</a> and <a href={base + 'applications/'}>Application areas</a>. Each entry below carries the vocabulary definition summarising how the field documents use the term: follow it to the fields recorded with it, or search related content to see the topics, claims and sources that discuss it in context.</p>
+  <div class="grid cols-2">
+    {procs.map((p: any) => {
+      const relFields: string[] = (p.relation_fields || []).filter((id: string) => fieldName[id]);
+      const mentionOnly: string[] = (p.mention_fields || []).filter((id: string) => fieldName[id] && !relFields.includes(id));
+      const srcs: string[] = (p.source_ids || []).filter((id: string) => sourceTitle[id]);
+      return (
+      <article class="card" id={p.id}>
+        <div><span class="mono small muted">{p.id}</span> <span class="badge primary">Industrial process</span></div>
+        <h2>{p.name}</h2>
+        {p.definition && <p class="small">{p.definition}</p>}
+        {relFields.length ? (
+          <>
+            <p class="small muted" style="margin:4px 0 2px">Fields recorded with this process (relation table):</p>
+            <ul class="tight small">{relFields.map((id: string) => <li><a href={base + 'fields/' + id + '/'}>{fieldName[id]}</a>{fieldScope[id] ? <span class="small muted"> — {fieldScope[id]}</span> : null}</li>)}</ul>
+          </>
+        ) : null}
+        {mentionOnly.length ? (
+          <>
+            <p class="small muted" style="margin:4px 0 2px">Also named in the documents of (mentions, not registered relations):</p>
+            <ul class="tight small">{mentionOnly.map((id: string) => <li><a href={base + 'fields/' + id + '/'}>{fieldName[id]}</a></li>)}</ul>
+          </>
+        ) : null}
+        {srcs.length ? (
+          <>
+            <p class="small muted" style="margin:4px 0 2px">Sources recorded for this entry:</p>
+            <ul class="tight small">{srcs.map((id: string) => <li><a href={base + 'sources/' + id + '/'}>{sourceTitle[id]}</a> <span class="mono small muted">{id}</span></li>)}</ul>
+          </>
+        ) : (
+          <p class="small muted">No source is recorded directly for this vocabulary entry; the fields above document its recorded use.</p>
+        )}
+        <p><a href={base + 'search/?q=' + encodeURIComponent(p.name)}>Search related content →</a></p>
+      </article>
+      );
+    })}
+  </div>
+  <p class="small muted">Industrial processes are vocabulary terms, not fields; their definitions summarise recorded field usage and are not standalone profiles. Fields are listed only where the relation table records the process or a field document names it, and the two bases are labelled separately above; a process with no listed field here is not thereby unused — its discussion may sit in field documents and sources reachable through Search. Application areas are listed separately on <a href={base + 'applications/'}>Application areas</a>.</p>
+</BaseLayout>

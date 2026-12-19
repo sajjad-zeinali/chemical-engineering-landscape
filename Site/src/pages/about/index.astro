@@ -59,7 +59,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <li><strong>Attribution:</strong> VERIFIED_ATTRIBUTION · ATTRIBUTION_SUPPORTED_WITH_QUALIFICATIONS · UNVERIFIED_ATTRIBUTION (excluded from active statistics) · INSUFFICIENT_EVIDENCE_TO_ASSESS.</li>
     <li><strong>Claims:</strong> VERIFIED_WITH_QUALIFICATIONS · PARTIALLY_SUPPORTED · NOT_APPLICABLE (gap record) · UNVERIFIABLE · UNSUPPORTED.</li>
     <li><strong>Trends:</strong> SUPPORTED · SUPPORTED_WITH_QUALIFICATIONS · WEAKLY_SUPPORTED · UNSUPPORTED — all qualitative, never quantitative.</li>
-    <li><strong>Confidence:</strong> High · Medium · Low. Medium-confidence primary connections carry a visible indicator and are not shown as equivalent to high-confidence evidence.</li>
+    <li><strong>Confidence:</strong> High · Medium · Low - recorded per record on its own axis, separate from evidence status and verification depth. For researcher mappings, displayed confidence is capped where the recorded basis is a thin publication-title match, and medium confidence is never shown as equivalent to high-confidence evidence (see Methodology).</li>
   </ul>
 
   <h2>Corrections, maintenance and releases</h2>

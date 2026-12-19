@@ -30,7 +30,8 @@ const eduEntry = ((eduPkg as any).entries || []).find((e: any) => e.id === item.
 const techDefinition = String(item.definition || item.description || '').replace(/\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]/g, '').trim();
 const techsWithDefinition = (vocab.technologies as any[]).filter((m: any) => String(m.definition || m.description || '').trim().split(/\s+/).filter(Boolean).length >= 10).length;
 const cleanEduText = (t: any) => String(t || '').replace(/\[(?:CLM|SRC|QST)-[^\]]+\]/g, '').trim();
-const vocabEdu = !eduEntry && item.educational ? item.educational : null;
+// Iteration 74: same panel rule as methods pages (promoted entry is single panel).
+const vocabEdu = item.educational && !(eduEntry && eduEntry.education_status === 'promoted') ? item.educational : null;
 const registeredFieldIdSet = new Set(fieldIds as string[]);
 const docOnlyFieldRows = Object.entries(fieldGuides as any)
   .filter(([, g]: [string, any]) => (g.doc_technologies || []).some((m: any) => m.id === item.id))

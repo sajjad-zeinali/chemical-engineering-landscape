@@ -55,8 +55,8 @@
     },
     {
       "path": "STATUS_SEMANTICS.md",
-      "bytes": 7511,
-      "sha256": "f7e404bfeba8c942d2400e0ca6f04d4ee93c7c73aa7874f23068ab64ab67c15b"
+      "bytes": 12174,
+      "sha256": "b44194fe8b19d499b657853763a56ddf159e8b9e0f7c2df2e02f40cc19c0f7d4"
     },
     {
       "path": "VERSION.json",
@@ -65,8 +65,8 @@
     },
     {
       "path": "config/vocabularies.json",
-      "bytes": 97901,
-      "sha256": "54f86d251b8a2cb0356ea3ca6209deba32867193631bc860fad92ecc0740d7c4"
+      "bytes": 137648,
+      "sha256": "a5edb98e4bc11e36957e47fd56c364df999aeaafe4bd21d706daa3e8569e05be"
     },
     {
       "path": "derived/doi_status_summary.json",
@@ -160,8 +160,8 @@
     },
     {
       "path": "fields/FLD-EM-02.md",
-      "bytes": 19361,
-      "sha256": "67f1ee7ba804ba7225c4d82eba2c3fecc9d5f24fdaa7c399ddb05bf8b456abd2"
+      "bytes": 19408,
+      "sha256": "953b840b359250a948cafb5346f89ed97fd1a7807bf79bd4caaaef4c76a27fb4"
     },
     {
       "path": "fields/FLD-EM-03.md",
@@ -201,7 +201,7 @@
     {
       "path": "fields/FLD-EN-04.md",
       "bytes": 10370,
-      "sha256": "bd9c465995547afaff29de9686d0d8d3fbf1a2d750988cd95461aec670fbc15b"
+      "sha256": "8c7531ef5e829e76372926658215627d5c8ecf903c89fe3c9a024b46b74282f9"
     },
     {
       "path": "fields/FLD-EN-05.md",
@@ -260,8 +260,8 @@
     },
     {
       "path": "fields/FLD-MA-07.md",
-      "bytes": 22083,
-      "sha256": "ad2815c40b7785ed2c07698425f5ed9f3abbf454140a3d72c7b4ed165928e40f"
+      "bytes": 22199,
+      "sha256": "80ebdd6505d49f8815a3f397fcc3f1e11e760331232687bd2ccb6cc91624cc4f"
     },
     {
       "path": "fields/FLD-MA-08.md",
@@ -280,8 +280,8 @@
     },
     {
       "path": "fields/FLD-PI-03.md",
-      "bytes": 21379,
-      "sha256": "05f926580a3983b8739610f81cfdd727662600dec2eac2f8b5a11779f1b70718"
+      "bytes": 21419,
+      "sha256": "7e0e13315ef215956cda2996ccdf386a8b66ca9187b4179eb23027cf9701e07b"
     },
     {
       "path": "fields/FLD-PI-04.md",
@@ -305,8 +305,8 @@
     },
     {
       "path": "fields/FLD-PI-08.md",
-      "bytes": 25045,
-      "sha256": "421f1ffbcdadd4aec1749bbd13eac01ca34c7451df685279d75c9216f0858e36"
+      "bytes": 25572,
+      "sha256": "3b4bf318ab25491aa2b97f70c2b2fc70d0ee009111dd994ebe5c2bd60e4c71cf"
     },
     {
       "path": "fields/FLD-PS-01.md",
@@ -445,8 +445,8 @@
     },
     {
       "path": "fields/FLD-TF-05.md",
-      "bytes": 19835,
-      "sha256": "88cc8228fd19110c3439688bf5774dd44909088e1bb94fd69c823b55fdc8d120"
+      "bytes": 19784,
+      "sha256": "6ded4dffa40e135f937055fc590600cfe061cc4a714c55977d9d58dc22d3a621"
     },
     {
       "path": "fields/FLD-TF-06.md",
@@ -455,13 +455,13 @@
     },
     {
       "path": "publications/publication_links.json",
-      "bytes": 58265,
-      "sha256": "6c9fafc6a9906748cce6e6c903cda95cb2c576226ffdcb96dca060f1155fc12e"
+      "bytes": 58549,
+      "sha256": "e4452611e5afa13cf1b5f61b376caff45ab61b611cf2e309e4803e12e88052e7"
     },
     {
       "path": "publications/publications.json",
-      "bytes": 381460,
-      "sha256": "579ae2d968ad0d83c99c1d5a6c6c08517a88c3fa78b388611d3aae6ad3a0dfb0"
+      "bytes": 381724,
+      "sha256": "1a49c3d661e21c23b53d8559ff3748f812db01acdbe109111078a8bd19bfd4e4"
     },
     {
       "path": "registry/claims.jsonl",
@@ -580,8 +580,8 @@
     },
     {
       "path": "taxonomy/fields.json",
-      "bytes": 54543,
-      "sha256": "919a7c3306a654acbf2d910e52ed09ca13a1dac471f18cedfc4e3bbb7669c475"
+      "bytes": 58357,
+      "sha256": "169613bf40245ba60cb368f1d691ad9897ba465d9a0b073d5e1262f722bb01b4"
     },
     {
       "path": "taxonomy/questions.json",
@@ -590,8 +590,8 @@
     },
     {
       "path": "taxonomy/topics.json",
-      "bytes": 116523,
-      "sha256": "eb2407cc8720e0f791c68c304c48c3e7eaa951faa7ee90a21a674b8e76e2c042"
+      "bytes": 166635,
+      "sha256": "3978376053e6fcde2cd577047a36d29284deade6a0babfa0957debcbfc441898"
     },
     {
       "path": "taxonomy/topics_BI.json",
@@ -650,8 +650,8 @@
     },
     {
       "path": "trends/trend_signals.json",
-      "bytes": 17919,
-      "sha256": "d6c380c4017e8f433b0022a041a27e7566476236dd7eb45c7d4eda22713b34b5"
+      "bytes": 18050,
+      "sha256": "9527a94851d3a812f827f4825c4fa9d14d7e3eb650b62386b7b31dc431569be3"
     }
   ],
   "validation": {

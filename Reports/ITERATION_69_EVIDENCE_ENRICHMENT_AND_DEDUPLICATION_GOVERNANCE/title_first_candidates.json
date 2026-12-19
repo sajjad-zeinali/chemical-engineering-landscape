@@ -1,0 +1,4186 @@
+[
+ {
+  "faculty_id": "AUT-001",
+  "topic_id": "TOP-EN-05",
+  "field_id": "FLD-EN-03",
+  "topic_name": "Biomass pyrolysis and gasification mechanism and products",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0135",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "biomass",
+     "gasification"
+    ],
+    "title": "Analysis of biomass gasification in a fluidized bed using CFD-DEM",
+    "year": "2025",
+    "journal": "Energy"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-001",
+  "topic_id": "TOP-RE-12",
+  "field_id": "FLD-RE-06",
+  "topic_name": "Molecular-weight and particle-size distribution control",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0138",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "particle",
+     "size"
+    ],
+    "title": "Adjusted Gaussian kernel for coarse-grained CFD-DEM at extreme cell-to-particle size ratios",
+    "year": "2026",
+    "journal": "Chemical Engineering Science"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-002",
+  "topic_id": "TOP-EN-25",
+  "field_id": "FLD-EN-09",
+  "topic_name": "Deep eutectic solvents as green extraction media",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0141",
+    "association_type": "Primary",
+    "authorship_status": "PLACEHOLDER_DOI_CONFIRMED",
+    "title_overlap": [
+     "deep",
+     "eutectic"
+    ],
+    "title": "Experimental analysis of liquid-liquid equilibrium of Benzene/Heptane/Deep eutectic solvent mixture…",
+    "year": "2025",
+    "journal": "Journal of Petroleum Research"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-004",
+  "topic_id": "TOP-RE-12",
+  "field_id": "FLD-RE-06",
+  "topic_name": "Molecular-weight and particle-size distribution control",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0148",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "molecular",
+     "particle"
+    ],
+    "title": "Effect of initial pressure on the particle diffusion and permeability of carbon nanotubes in reverse electrodialysis process using molecular dynamics simulation",
+    "year": "2025",
+    "journal": "J. Thermal Analysis and Calorimetry"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-005",
+  "topic_id": "TOP-BI-34",
+  "field_id": "FLD-BI-01",
+  "topic_name": "Industrial-scale hydrodynamics and oxygen-transfer characterisation",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": false,
+  "pubs": [
+   {
+    "publication_id": "PUB-0150",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrodynamics",
+     "transfer"
+    ],
+    "title": "3D-CFD simulation of hollow fiber direct contact membrane distillation module",
+    "year": "2024",
+    "journal": "Desalination"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-005",
+  "topic_id": "TOP-TF-05",
+  "field_id": "FLD-TF-02",
+  "topic_name": "Coupled heat and mass transfer with phase change",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": false,
+  "pubs": [
+   {
+    "publication_id": "PUB-0150",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "heat",
+     "mass",
+     "transfer"
+    ],
+    "title": "3D-CFD simulation of hollow fiber direct contact membrane distillation module",
+    "year": "2024",
+    "journal": "Desalination"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-005",
+  "topic_id": "TOP-TF-06",
+  "field_id": "FLD-TF-02",
+  "topic_name": "Surface-engineered phase-change heat transfer",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": false,
+  "pubs": [
+   {
+    "publication_id": "PUB-0150",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "heat",
+     "transfer"
+    ],
+    "title": "3D-CFD simulation of hollow fiber direct contact membrane distillation module",
+    "year": "2024",
+    "journal": "Desalination"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-006",
+  "topic_id": "TOP-EN-09",
+  "field_id": "FLD-EN-05",
+  "topic_name": "Post-combustion CO2 capture by reversible amine absorption",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0152",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "capture",
+     "combustion",
+     "post"
+    ],
+    "title": "Enhancement of CO2 capture in post combustion process using actived carbon modified by amino ac…",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-006",
+  "topic_id": "TOP-PI-16",
+  "field_id": "FLD-PI-04",
+  "topic_name": "Formation damage and fines migration",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0156",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "damage",
+     "formation"
+    ],
+    "title": "Modeling of formation damage during smart water flooding in sandstone reservoirs",
+    "year": "2023",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-007",
+  "topic_id": "TOP-EN-03",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Low-carbon hydrogen production routes",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0157",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "carbon",
+     "hydrogen"
+    ],
+    "title": "Simultaneous OPEX and carbon footprint reduction with hydrogen enhancement in autothermal reforming…",
+    "year": "2025",
+    "journal": "Results in Engineering"
+   },
+   {
+    "publication_id": "PUB-0158",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "production"
+    ],
+    "title": "Application of a new axial flow spherical membrane reactor in methanol steam reforming process…",
+    "year": "2026",
+    "journal": "ChERD"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-007",
+  "topic_id": "TOP-PI-02",
+  "field_id": "FLD-PI-01",
+  "topic_name": "Pore-scale flow, volume averaging and upscaling",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": false,
+  "pubs": [
+   {
+    "publication_id": "PUB-0158",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "flow",
+     "scale"
+    ],
+    "title": "Application of a new axial flow spherical membrane reactor in methanol steam reforming process…",
+    "year": "2026",
+    "journal": "ChERD"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-007",
+  "topic_id": "TOP-PI-22",
+  "field_id": "FLD-PI-06",
+  "topic_name": "Carbon rejection versus hydrogen addition for residues",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0157",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "carbon",
+     "hydrogen"
+    ],
+    "title": "Simultaneous OPEX and carbon footprint reduction with hydrogen enhancement in autothermal reforming…",
+    "year": "2025",
+    "journal": "Results in Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-007",
+  "topic_id": "TOP-PS-10",
+  "field_id": "FLD-PS-04",
+  "topic_name": "MINLP and large-scale nonlinear programming algorithms",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": false,
+  "pubs": [
+   {
+    "publication_id": "PUB-0158",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "large",
+     "scale"
+    ],
+    "title": "Application of a new axial flow spherical membrane reactor in methanol steam reforming process…",
+    "year": "2026",
+    "journal": "ChERD"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-007",
+  "topic_id": "TOP-PS-11",
+  "field_id": "FLD-PS-04",
+  "topic_name": "Production scheduling and supply/energy network optimization",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": false,
+  "pubs": [
+   {
+    "publication_id": "PUB-0158",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "optimization",
+     "production"
+    ],
+    "title": "Application of a new axial flow spherical membrane reactor in methanol steam reforming process…",
+    "year": "2026",
+    "journal": "ChERD"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-007",
+  "topic_id": "TOP-PS-13",
+  "field_id": "FLD-PS-04",
+  "topic_name": "Reinforcement learning for process control and optimization",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0157",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "learning",
+     "optimization"
+    ],
+    "title": "Simultaneous OPEX and carbon footprint reduction with hydrogen enhancement in autothermal reforming…",
+    "year": "2025",
+    "journal": "Results in Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-007",
+  "topic_id": "TOP-RE-01",
+  "field_id": "FLD-RE-01",
+  "topic_name": "Nonideal flow and RTD-based reactor diagnostics",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0158",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "flow",
+     "reactor"
+    ],
+    "title": "Application of a new axial flow spherical membrane reactor in methanol steam reforming process…",
+    "year": "2026",
+    "journal": "ChERD"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-008",
+  "topic_id": "TOP-PS-06",
+  "field_id": "FLD-PS-02",
+  "topic_name": "Model validation and hybrid first-principles/data-driven modelling",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0161",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "data",
+     "driven"
+    ],
+    "title": "A data-driven framework for performance optimization and cost-effective design of adsorption-based medical oxygen concentrators",
+    "year": "2025",
+    "journal": "Separation and Purification Technology"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-008",
+  "topic_id": "TOP-PS-20",
+  "field_id": "FLD-PS-07",
+  "topic_name": "Data-driven soft sensors and inferential measurement",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0161",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "data",
+     "driven"
+    ],
+    "title": "A data-driven framework for performance optimization and cost-effective design of adsorption-based medical oxygen concentrators",
+    "year": "2025",
+    "journal": "Separation and Purification Technology"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-009",
+  "topic_id": "TOP-EN-03",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Low-carbon hydrogen production routes",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0165",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "production"
+    ],
+    "title": "Novel blue hydrogen production process… (CLWS+ SE-SMR) coupling",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   },
+   {
+    "publication_id": "PUB-0166",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "production"
+    ],
+    "title": "Novel blue hydrogen production process through chemical looping water splitting with sorption enhanced—steam methane reforming (CLWS+ SE-SMR) coupling",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-009",
+  "topic_id": "TOP-RE-05",
+  "field_id": "FLD-RE-03",
+  "topic_name": "Particulate semiconductor photocatalytic water splitting",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0165",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "splitting",
+     "water"
+    ],
+    "title": "Novel blue hydrogen production process… (CLWS+ SE-SMR) coupling",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   },
+   {
+    "publication_id": "PUB-0166",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "splitting",
+     "water"
+    ],
+    "title": "Novel blue hydrogen production process through chemical looping water splitting with sorption enhanced—steam methane reforming (CLWS+ SE-SMR) coupling",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-009",
+  "topic_id": "TOP-RE-12",
+  "field_id": "FLD-RE-06",
+  "topic_name": "Molecular-weight and particle-size distribution control",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0164",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "distribution",
+     "particle",
+     "size"
+    ],
+    "title": "Crystallization and particle size distribution of hydrothermally synthesized SAPO-34: an experimental and population balance study",
+    "year": "2025",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-009",
+  "topic_id": "TOP-SE-17",
+  "field_id": "FLD-SE-06",
+  "topic_name": "Crystal size distribution control and process analytical technology",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0164",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "distribution",
+     "size"
+    ],
+    "title": "Crystallization and particle size distribution of hydrothermally synthesized SAPO-34: an experimental and population balance study",
+    "year": "2025",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-011",
+  "topic_id": "TOP-TF-01",
+  "field_id": "FLD-TF-01",
+  "topic_name": "Turbulent dispersed multiphase flow",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0170",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "flow",
+     "turbulent"
+    ],
+    "title": "A coupled DEM-CFD analysis of asphaltene particles agglomeration in turbulent pipe flow",
+    "year": "2024",
+    "journal": "Chemical Engineering Journal"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-012",
+  "topic_id": "TOP-EN-07",
+  "field_id": "FLD-EN-04",
+  "topic_name": "Molten-salt and high-temperature latent thermal storage",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0171",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "high",
+     "salt"
+    ],
+    "title": "How high salt shock affects performance and membrane fouling characteristics of a halophilic membrane bioreactor",
+    "year": "2024",
+    "journal": "Chemosphere"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-012",
+  "topic_id": "TOP-RE-01",
+  "field_id": "FLD-RE-01",
+  "topic_name": "Nonideal flow and RTD-based reactor diagnostics",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0174",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "flow",
+     "reactor"
+    ],
+    "title": "Lowering the current density as a strategy to improve biogas upgrading… hybrid electrocoagulation–up-flow anaerobic sludge blanket reactor",
+    "year": "2025",
+    "journal": "J. Water Process Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-012",
+  "topic_id": "TOP-SE-13",
+  "field_id": "FLD-SE-05",
+  "topic_name": "Membrane transport theory and structure–performance relations",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0171",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "membrane",
+     "performance"
+    ],
+    "title": "How high salt shock affects performance and membrane fouling characteristics of a halophilic membrane bioreactor",
+    "year": "2024",
+    "journal": "Chemosphere"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-012",
+  "topic_id": "TOP-SE-14",
+  "field_id": "FLD-SE-05",
+  "topic_name": "Fouling mechanisms and antifouling membrane design",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0171",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "fouling",
+     "membrane"
+    ],
+    "title": "How high salt shock affects performance and membrane fouling characteristics of a halophilic membrane bioreactor",
+    "year": "2024",
+    "journal": "Chemosphere"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-012",
+  "topic_id": "TOP-SE-20",
+  "field_id": "FLD-SE-07",
+  "topic_name": "Drying rate periods and energy intensity",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0173",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "energy",
+     "rate"
+    ],
+    "title": "High-loaded MBR treating municipal wastewater: Does increasing organic loading rate lead to better performance and energy recovery?",
+    "year": "2026",
+    "journal": "Int. J. Environmental Science and Technology"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-015",
+  "topic_id": "TOP-EN-17",
+  "field_id": "FLD-EN-08",
+  "topic_name": "E-waste characterisation and metal recovery",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0184",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "recovery",
+     "waste"
+    ],
+    "title": "Selective gold recovery from waste mobile phone printed circuit boards through Micellar-enhanced ultrafiltration",
+    "year": "2026",
+    "journal": "J. Material Cycles and Waste Management"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-016",
+  "topic_id": "TOP-RE-12",
+  "field_id": "FLD-RE-06",
+  "topic_name": "Molecular-weight and particle-size distribution control",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0164",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "distribution",
+     "particle",
+     "size"
+    ],
+    "title": "Crystallization and particle size distribution of hydrothermally synthesized SAPO-34: an experimental and population balance study",
+    "year": "2025",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-016",
+  "topic_id": "TOP-SE-17",
+  "field_id": "FLD-SE-06",
+  "topic_name": "Crystal size distribution control and process analytical technology",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0164",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "distribution",
+     "size"
+    ],
+    "title": "Crystallization and particle size distribution of hydrothermally synthesized SAPO-34: an experimental and population balance study",
+    "year": "2025",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-018",
+  "topic_id": "TOP-PS-05",
+  "field_id": "FLD-PS-02",
+  "topic_name": "Digital twins and online model updating (plant-simulation coupling)",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0190",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "model",
+     "simulation"
+    ],
+    "title": "Applying the Scale-Dependent Dynamic Smagorinsky Model in Large Eddy Simulation of the Turbulent non-Newtonian Burgers’ Equation",
+    "year": "2025",
+    "journal": "Physica D: Nonlinear Phenomena"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-018",
+  "topic_id": "TOP-PS-10",
+  "field_id": "FLD-PS-04",
+  "topic_name": "MINLP and large-scale nonlinear programming algorithms",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0190",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "large",
+     "scale"
+    ],
+    "title": "Applying the Scale-Dependent Dynamic Smagorinsky Model in Large Eddy Simulation of the Turbulent non-Newtonian Burgers’ Equation",
+    "year": "2025",
+    "journal": "Physica D: Nonlinear Phenomena"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-019",
+  "topic_id": "TOP-MA-14",
+  "field_id": "FLD-MA-03",
+  "topic_name": "Nanocarriers for delivery",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0191",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "delivery",
+     "nanocarriers"
+    ],
+    "title": "Artificial intelligence-assisted design and optimization of stimuli-responsive nanocarriers for smart drug delivery",
+    "year": "2026",
+    "journal": "Materials Today Bio"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-019",
+  "topic_id": "TOP-MA-26",
+  "field_id": "FLD-MA-06",
+  "topic_name": "Stimuli-responsive polymer mechanisms",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0191",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "responsive",
+     "stimuli"
+    ],
+    "title": "Artificial intelligence-assisted design and optimization of stimuli-responsive nanocarriers for smart drug delivery",
+    "year": "2026",
+    "journal": "Materials Today Bio"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-020",
+  "topic_id": "TOP-EN-25",
+  "field_id": "FLD-EN-09",
+  "topic_name": "Deep eutectic solvents as green extraction media",
+  "field_consistent": false,
+  "n_pubs": 3,
+  "n_independent_groups": 3,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0192",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_AMBIGUOUS",
+    "title_overlap": [
+     "deep",
+     "eutectic",
+     "solvents"
+    ],
+    "title": "Novel glycerol–sugar natural deep eutectic solvents: a combined computational and experimental study of physicochemical properties",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   },
+   {
+    "publication_id": "PUB-0193",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_AMBIGUOUS",
+    "title_overlap": [
+     "deep",
+     "eutectic",
+     "solvents"
+    ],
+    "title": "Molecular insights into two-phase systems of water and deep eutectic solvents based on menthol and fatty acids: A combined COSMO-RS and molecular dynamics study",
+    "year": "2026",
+    "journal": "Results in Engineering"
+   },
+   {
+    "publication_id": "PUB-0194",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_AMBIGUOUS",
+    "title_overlap": [
+     "deep",
+     "eutectic",
+     "solvents"
+    ],
+    "title": "Molecular dynamics and COSMO-RS model of menthol–fatty acid deep eutectic solvents",
+    "year": "2025",
+    "journal": "Sci Rep"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-022",
+  "topic_id": "TOP-EN-03",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Low-carbon hydrogen production routes",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0165",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "production"
+    ],
+    "title": "Novel blue hydrogen production process… (CLWS+ SE-SMR) coupling",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-022",
+  "topic_id": "TOP-EN-09",
+  "field_id": "FLD-EN-05",
+  "topic_name": "Post-combustion CO2 capture by reversible amine absorption",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0199",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "amine",
+     "capture",
+     "combustion",
+     "post"
+    ],
+    "title": "Multi-objective optimization of the amine-based natural gas-fired post-combustion carbon capture process using machine learning surrogate modeling",
+    "year": "2026",
+    "journal": "Energy"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-022",
+  "topic_id": "TOP-PS-13",
+  "field_id": "FLD-PS-04",
+  "topic_name": "Reinforcement learning for process control and optimization",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0199",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "learning",
+     "optimization"
+    ],
+    "title": "Multi-objective optimization of the amine-based natural gas-fired post-combustion carbon capture process using machine learning surrogate modeling",
+    "year": "2026",
+    "journal": "Energy"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-022",
+  "topic_id": "TOP-RE-05",
+  "field_id": "FLD-RE-03",
+  "topic_name": "Particulate semiconductor photocatalytic water splitting",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": false,
+  "pubs": [
+   {
+    "publication_id": "PUB-0165",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "splitting",
+     "water"
+    ],
+    "title": "Novel blue hydrogen production process… (CLWS+ SE-SMR) coupling",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-024",
+  "topic_id": "TOP-PS-05",
+  "field_id": "FLD-PS-02",
+  "topic_name": "Digital twins and online model updating (plant-simulation coupling)",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": false,
+  "pubs": [
+   {
+    "publication_id": "PUB-0206",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "model",
+     "simulation"
+    ],
+    "title": "Application of the OpenModelica-Matlab Interface to Integrated Simulation…",
+    "year": "2023",
+    "journal": "Linköping electronic conference proceedings"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-024",
+  "topic_id": "TOP-PS-07",
+  "field_id": "FLD-PS-03",
+  "topic_name": "Constrained model predictive control",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": false,
+  "pubs": [
+   {
+    "publication_id": "PUB-0206",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "control",
+     "model",
+     "predictive"
+    ],
+    "title": "Application of the OpenModelica-Matlab Interface to Integrated Simulation…",
+    "year": "2023",
+    "journal": "Linköping electronic conference proceedings"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-024",
+  "topic_id": "TOP-PS-08",
+  "field_id": "FLD-PS-03",
+  "topic_name": "Control structure design and plant-wide control",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0204",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "design",
+     "plant"
+    ],
+    "title": "Systematic inter-plant carbon integration through emission-optimal design of robust carbon dioxide reuse networks",
+    "year": "2026",
+    "journal": "Journal of Cleaner Production"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-025",
+  "topic_id": "TOP-EN-14",
+  "field_id": "FLD-EN-07",
+  "topic_name": "Membrane bioreactors and membrane-based water reuse",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0207",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "membrane",
+     "water"
+    ],
+    "title": "Development of a high flux Janus PVDF membrane for oily saline water desalination by membrane distillation",
+    "year": "2023",
+    "journal": "Desalination"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-025",
+  "topic_id": "TOP-SE-15",
+  "field_id": "FLD-SE-05",
+  "topic_name": "Low-energy desalination and emerging membrane processes",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0207",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "desalination",
+     "membrane"
+    ],
+    "title": "Development of a high flux Janus PVDF membrane for oily saline water desalination by membrane distillation",
+    "year": "2023",
+    "journal": "Desalination"
+   }
+  ]
+ },
+ {
+  "faculty_id": "AUT-027",
+  "topic_id": "TOP-BI-40",
+  "field_id": "FLD-BI-07",
+  "topic_name": "Thermal-process parameters and nutraceutical stability",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0215",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "stability",
+     "thermal"
+    ],
+    "title": "Anthocyanin/halloysite hybrid pigments with enhanced thermal and acid stability",
+    "year": "2024",
+    "journal": "Dyes and Pigments"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-004",
+  "topic_id": "TOP-EN-02",
+  "field_id": "FLD-EN-01",
+  "topic_name": "Redox-flow batteries for long-duration stationary storage",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0085",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "flow",
+     "redox"
+    ],
+    "title": "Current distribution in a zinc–bromine redox flow battery: Modeling and simulation",
+    "year": "2024",
+    "journal": "Journal of Energy Storage"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-005",
+  "topic_id": "TOP-PI-02",
+  "field_id": "FLD-PI-01",
+  "topic_name": "Pore-scale flow, volume averaging and upscaling",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": false,
+  "pubs": [
+   {
+    "publication_id": "PUB-0088",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "pore",
+     "scale"
+    ],
+    "title": "The Effect of Dynamic Interaction between Crude Oil and Low-Salinity Water on Asphaltene Instability…",
+    "year": "2025",
+    "journal": "Scientia Iranica"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-005",
+  "topic_id": "TOP-PI-06",
+  "field_id": "FLD-PI-02",
+  "topic_name": "Low-salinity water injection mechanisms",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0088",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "salinity",
+     "water"
+    ],
+    "title": "The Effect of Dynamic Interaction between Crude Oil and Low-Salinity Water on Asphaltene Instability…",
+    "year": "2025",
+    "journal": "Scientia Iranica"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-006",
+  "topic_id": "TOP-MA-22",
+  "field_id": "FLD-MA-05",
+  "topic_name": "Graphene oxide and reduced graphene oxide chemistry",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0090",
+    "association_type": "Primary",
+    "authorship_status": "PLACEHOLDER_DOI_CONFIRMED",
+    "title_overlap": [
+     "graphene",
+     "oxide"
+    ],
+    "title": "Effects of nano graphene oxide as support on… Ziegler–Natta catalyst… UHMWPE",
+    "year": "",
+    "journal": ""
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-008",
+  "topic_id": "TOP-PS-11",
+  "field_id": "FLD-PS-04",
+  "topic_name": "Production scheduling and supply/energy network optimization",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0091",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "energy",
+     "optimization"
+    ],
+    "title": "Consensus-based dynamic optimization of the integrated energy-to-product networks through an ontologically-aware multi-agent system",
+    "year": "2024",
+    "journal": "Engineering Applications of Artificial Intelligence"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-008",
+  "topic_id": "TOP-PS-12",
+  "field_id": "FLD-PS-04",
+  "topic_name": "Distributed control and multi-agent coordination",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0091",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "agent",
+     "multi"
+    ],
+    "title": "Consensus-based dynamic optimization of the integrated energy-to-product networks through an ontologically-aware multi-agent system",
+    "year": "2024",
+    "journal": "Engineering Applications of Artificial Intelligence"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-010",
+  "topic_id": "TOP-MA-26",
+  "field_id": "FLD-MA-06",
+  "topic_name": "Stimuli-responsive polymer mechanisms",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0096",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "mechanisms",
+     "polymer"
+    ],
+    "title": "Microfluidics study on immiscible displacement mechanisms of oil by hybrid low salinity water and polymer in fractured porous media",
+    "year": "2025",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-010",
+  "topic_id": "TOP-PI-02",
+  "field_id": "FLD-PI-01",
+  "topic_name": "Pore-scale flow, volume averaging and upscaling",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0097",
+    "association_type": "Primary",
+    "authorship_status": "PUBLICATION_IDENTITY_UNVERIFIED",
+    "title_overlap": [
+     "pore",
+     "scale"
+    ],
+    "title": "Low Salinity Water Flooding: Pore Scale CFD Simulation",
+    "year": "2025",
+    "journal": "Journal of Petroleum Research"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-010",
+  "topic_id": "TOP-PI-06",
+  "field_id": "FLD-PI-02",
+  "topic_name": "Low-salinity water injection mechanisms",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0096",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "mechanisms",
+     "salinity",
+     "water"
+    ],
+    "title": "Microfluidics study on immiscible displacement mechanisms of oil by hybrid low salinity water and polymer in fractured porous media",
+    "year": "2025",
+    "journal": "Scientific Reports"
+   },
+   {
+    "publication_id": "PUB-0097",
+    "association_type": "Primary",
+    "authorship_status": "PUBLICATION_IDENTITY_UNVERIFIED",
+    "title_overlap": [
+     "salinity",
+     "water"
+    ],
+    "title": "Low Salinity Water Flooding: Pore Scale CFD Simulation",
+    "year": "2025",
+    "journal": "Journal of Petroleum Research"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-010",
+  "topic_id": "TOP-TF-03",
+  "field_id": "FLD-TF-01",
+  "topic_name": "Porous-media and interphase flow",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0096",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "media",
+     "porous"
+    ],
+    "title": "Microfluidics study on immiscible displacement mechanisms of oil by hybrid low salinity water and polymer in fractured porous media",
+    "year": "2025",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-011",
+  "topic_id": "TOP-RE-04",
+  "field_id": "FLD-RE-02",
+  "topic_name": "Catalytic fixed- and fluidized-bed reactor behaviour",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0098",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "fluidized",
+     "reactor"
+    ],
+    "title": "Co-pyrolysis of phenolic printed circuit boards with CaO and Ca(OH)2 mixture in a fluidized bed reactor…",
+    "year": "2024",
+    "journal": "Process Safety and Environmental Protection"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-013",
+  "topic_id": "TOP-PI-06",
+  "field_id": "FLD-PI-02",
+  "topic_name": "Low-salinity water injection mechanisms",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0100",
+    "association_type": "Primary",
+    "authorship_status": "PLACEHOLDER_DOI_CONFIRMED",
+    "title_overlap": [
+     "salinity",
+     "water"
+    ],
+    "title": "A holistic review of two methods (chemical and low-salinity water) for EOR…",
+    "year": "2026",
+    "journal": "Fuel"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-014",
+  "topic_id": "TOP-EN-04",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Hydrogen storage, safety and delivery economics",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0101",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "Accelerating discovery of MOFs for hydrogen storage via machine learning in energy related applications",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-014",
+  "topic_id": "TOP-EN-20",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Underground and material-based hydrogen storage",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0101",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "Accelerating discovery of MOFs for hydrogen storage via machine learning in energy related applications",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-014",
+  "topic_id": "TOP-PI-29",
+  "field_id": "FLD-PI-07",
+  "topic_name": "Underground hydrogen, CO2 and natural-gas storage",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0101",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "Accelerating discovery of MOFs for hydrogen storage via machine learning in energy related applications",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-014",
+  "topic_id": "TOP-SE-27",
+  "field_id": "FLD-SE-09",
+  "topic_name": "Beyond ASU: helium, hydrogen and cryogenic energy storage",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0101",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "energy",
+     "hydrogen",
+     "storage"
+    ],
+    "title": "Accelerating discovery of MOFs for hydrogen storage via machine learning in energy related applications",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-014",
+  "topic_id": "TOP-TF-12",
+  "field_id": "FLD-TF-04",
+  "topic_name": "Transport-reaction coupling in porous catalysts",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0102",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "catalysts",
+     "reaction"
+    ],
+    "title": "Reactivity and characteristics of Pd/MOF and Pd/calcinated-MOF catalysts for CO oxidation reaction: Effect of oxygen and hydrogen",
+    "year": "2021",
+    "journal": ""
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-016",
+  "topic_id": "TOP-EN-11",
+  "field_id": "FLD-EN-05",
+  "topic_name": "Geological storage and long-term containment of CO2",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0106",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_UNVERIFIABLE",
+    "title_overlap": [
+     "long",
+     "term"
+    ],
+    "title": "Long-Term Reservoir Fluid Production Forecasting Based on Multivariate Time-Series Analysis and a Novel Residual 3D Convolutional Long Short-Term Memory Neural Network",
+    "year": "2025",
+    "journal": "SPE Journal"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-016",
+  "topic_id": "TOP-PI-01",
+  "field_id": "FLD-PI-01",
+  "topic_name": "Reservoir simulation and automatic history matching",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0107",
+    "association_type": "Primary",
+    "authorship_status": "PLACEHOLDER_DOI_CONFIRMED",
+    "title_overlap": [
+     "reservoir",
+     "simulation"
+    ],
+    "title": "Simulation and experimentation of CO2 sequestration in depleted hydrocarbon reservoir…",
+    "year": "2025",
+    "journal": ""
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-016",
+  "topic_id": "TOP-PS-11",
+  "field_id": "FLD-PS-04",
+  "topic_name": "Production scheduling and supply/energy network optimization",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0106",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_UNVERIFIABLE",
+    "title_overlap": [
+     "network",
+     "production"
+    ],
+    "title": "Long-Term Reservoir Fluid Production Forecasting Based on Multivariate Time-Series Analysis and a Novel Residual 3D Convolutional Long Short-Term Memory Neural Network",
+    "year": "2025",
+    "journal": "SPE Journal"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-017",
+  "topic_id": "TOP-TF-11",
+  "field_id": "FLD-TF-04",
+  "topic_name": "Active-site structure and structure sensitivity",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": false,
+  "pubs": [
+   {
+    "publication_id": "PUB-0108",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "active",
+     "site"
+    ],
+    "title": "A robust kinetic modeling of CO2 hydrogenation to methanol over an industrial copper–zinc oxide catalyst…",
+    "year": "2024",
+    "journal": "International Journal of Hydrogen Energy"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-017",
+  "topic_id": "TOP-TF-12",
+  "field_id": "FLD-TF-04",
+  "topic_name": "Transport-reaction coupling in porous catalysts",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0109",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "catalysts",
+     "reaction"
+    ],
+    "title": "DFT screening of single atom catalysts in van der Waals gap of Ti3C2Tx MXenes for enhanced hydrogen evolution reaction",
+    "year": "2025",
+    "journal": "Journal of Physics and Chemistry of Solids"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-018",
+  "topic_id": "TOP-PI-24",
+  "field_id": "FLD-PI-06",
+  "topic_name": "Residue hydrocracking, catalyst deactivation and slurry-phase systems",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0112",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "catalyst",
+     "deactivation"
+    ],
+    "title": "Kinetic Modeling of Hydrothermal Aging Deactivation of a Pt–Pd-Based Wiremesh Catalyst…",
+    "year": "2025",
+    "journal": "I&EC Research"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-019",
+  "topic_id": "TOP-EN-04",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Hydrogen storage, safety and delivery economics",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0115",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "Pore-scale insights into the impact of microporosity on the performance of underground hydrogen storage",
+    "year": "2026",
+    "journal": ""
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-019",
+  "topic_id": "TOP-EN-20",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Underground and material-based hydrogen storage",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0115",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ],
+    "title": "Pore-scale insights into the impact of microporosity on the performance of underground hydrogen storage",
+    "year": "2026",
+    "journal": ""
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-019",
+  "topic_id": "TOP-PI-02",
+  "field_id": "FLD-PI-01",
+  "topic_name": "Pore-scale flow, volume averaging and upscaling",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0114",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "pore",
+     "scale"
+    ],
+    "title": "Pore-scale simulation of the effects of the interfacial viscoelasticity on oil displacement by low-salinity water…",
+    "year": "2025",
+    "journal": "Physics of Fluids"
+   },
+   {
+    "publication_id": "PUB-0115",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "pore",
+     "scale"
+    ],
+    "title": "Pore-scale insights into the impact of microporosity on the performance of underground hydrogen storage",
+    "year": "2026",
+    "journal": ""
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-019",
+  "topic_id": "TOP-PI-06",
+  "field_id": "FLD-PI-02",
+  "topic_name": "Low-salinity water injection mechanisms",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0114",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "salinity",
+     "water"
+    ],
+    "title": "Pore-scale simulation of the effects of the interfacial viscoelasticity on oil displacement by low-salinity water…",
+    "year": "2025",
+    "journal": "Physics of Fluids"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-019",
+  "topic_id": "TOP-PI-29",
+  "field_id": "FLD-PI-07",
+  "topic_name": "Underground hydrogen, CO2 and natural-gas storage",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0115",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ],
+    "title": "Pore-scale insights into the impact of microporosity on the performance of underground hydrogen storage",
+    "year": "2026",
+    "journal": ""
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-019",
+  "topic_id": "TOP-SE-27",
+  "field_id": "FLD-SE-09",
+  "topic_name": "Beyond ASU: helium, hydrogen and cryogenic energy storage",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0115",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "Pore-scale insights into the impact of microporosity on the performance of underground hydrogen storage",
+    "year": "2026",
+    "journal": ""
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-019",
+  "topic_id": "TOP-TF-03",
+  "field_id": "FLD-TF-01",
+  "topic_name": "Porous-media and interphase flow",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": false,
+  "pubs": [
+   {
+    "publication_id": "PUB-0114",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "media",
+     "porous"
+    ],
+    "title": "Pore-scale simulation of the effects of the interfacial viscoelasticity on oil displacement by low-salinity water…",
+    "year": "2025",
+    "journal": "Physics of Fluids"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-021",
+  "topic_id": "TOP-PI-03",
+  "field_id": "FLD-PI-01",
+  "topic_name": "Digital rock physics and permeability prediction",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0117",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "physics",
+     "prediction"
+    ],
+    "title": "A physics-informed hybrid ML framework for pore pressure and fracture gradient prediction in carbonate reservoirs",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-022",
+  "topic_id": "TOP-SE-13",
+  "field_id": "FLD-SE-05",
+  "topic_name": "Membrane transport theory and structure–performance relations",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0120",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "structure",
+     "theory"
+    ],
+    "title": "Electric Double Layer Structure, Diffuse, and Zeta Potentials… Using Classical Density Functional Theory",
+    "year": "2025",
+    "journal": "Langmuir"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-022",
+  "topic_id": "TOP-SE-28",
+  "field_id": "FLD-SE-06",
+  "topic_name": "Reactive precipitation and solid–liquid isolation design rules",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0119",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_AMBIGUOUS",
+    "title_overlap": [
+     "liquid",
+     "solid"
+    ],
+    "title": "Adsorption Dynamics of Surface-Modified Silica Nanoparticles at Solid–Liquid Interfaces",
+    "year": "",
+    "journal": ""
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-024",
+  "topic_id": "TOP-BI-15",
+  "field_id": "FLD-BI-04",
+  "topic_name": "Flux analysis and model validation",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0123",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "flux",
+     "model"
+    ],
+    "title": "Model predictive control of a fermenter using dynamic flux balance analysis coupled with convolutional neural networks",
+    "year": "2023",
+    "journal": "Computers & Chemical Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-024",
+  "topic_id": "TOP-PS-07",
+  "field_id": "FLD-PS-03",
+  "topic_name": "Constrained model predictive control",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0123",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "control",
+     "model",
+     "predictive"
+    ],
+    "title": "Model predictive control of a fermenter using dynamic flux balance analysis coupled with convolutional neural networks",
+    "year": "2023",
+    "journal": "Computers & Chemical Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-024",
+  "topic_id": "TOP-PS-11",
+  "field_id": "FLD-PS-04",
+  "topic_name": "Production scheduling and supply/energy network optimization",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0091",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "energy",
+     "optimization"
+    ],
+    "title": "Consensus-based dynamic optimization of the integrated energy-to-product networks through an ontologically-aware multi-agent system",
+    "year": "2024",
+    "journal": "Engineering Applications of Artificial Intelligence"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-024",
+  "topic_id": "TOP-PS-12",
+  "field_id": "FLD-PS-04",
+  "topic_name": "Distributed control and multi-agent coordination",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0091",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "agent",
+     "multi"
+    ],
+    "title": "Consensus-based dynamic optimization of the integrated energy-to-product networks through an ontologically-aware multi-agent system",
+    "year": "2024",
+    "journal": "Engineering Applications of Artificial Intelligence"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-025",
+  "topic_id": "TOP-MA-03",
+  "field_id": "FLD-MA-01",
+  "topic_name": "Copolymer composition and sequence control",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0124",
+    "association_type": "Primary",
+    "authorship_status": "PLACEHOLDER_DOI_CONFIRMED",
+    "title_overlap": [
+     "composition",
+     "copolymer"
+    ],
+    "title": "Composition-optimized AM–AMPS–XG hybrid copolymer for rheological stability and shale inhibition…",
+    "year": "2026",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-025",
+  "topic_id": "TOP-MA-22",
+  "field_id": "FLD-MA-05",
+  "topic_name": "Graphene oxide and reduced graphene oxide chemistry",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0090",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "PLACEHOLDER_DOI_CONFIRMED",
+    "title_overlap": [
+     "graphene",
+     "oxide"
+    ],
+    "title": "Effects of nano graphene oxide as support on… Ziegler–Natta catalyst… UHMWPE",
+    "year": "",
+    "journal": ""
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-026",
+  "topic_id": "TOP-TF-01",
+  "field_id": "FLD-TF-01",
+  "topic_name": "Turbulent dispersed multiphase flow",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0125",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "flow",
+     "turbulent"
+    ],
+    "title": "Applying a momentum-based variable formulation in the SIMPLE algorithm to numerically solve thermo-buoyant turbulent flow in enclosures",
+    "year": "2024",
+    "journal": ""
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-028",
+  "topic_id": "TOP-BI-27",
+  "field_id": "FLD-BI-06",
+  "topic_name": "Organs-on-chips and microfluidic cell analysis",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0128",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "chips",
+     "microfluidic"
+    ],
+    "title": "Design clues for motility and rheotaxis-based microfluidic chips for sperm sorting",
+    "year": "2025",
+    "journal": "Progress in Biomedical Engineering"
+   },
+   {
+    "publication_id": "PUB-0129",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "cell",
+     "microfluidic"
+    ],
+    "title": "Microfluidic 3D cell culture: potential application of collagen hydrogels with an optimal dose of bioactive glasses",
+    "year": "2025",
+    "journal": "Scientific Reports"
+   }
+  ]
+ },
+ {
+  "faculty_id": "SUT-031",
+  "topic_id": "TOP-RE-04",
+  "field_id": "FLD-RE-02",
+  "topic_name": "Catalytic fixed- and fluidized-bed reactor behaviour",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0098",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "fluidized",
+     "reactor"
+    ],
+    "title": "Co-pyrolysis of phenolic printed circuit boards with CaO and Ca(OH)2 mixture in a fluidized bed reactor…",
+    "year": "2024",
+    "journal": "Process Safety and Environmental Protection"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-001",
+  "topic_id": "TOP-RE-09",
+  "field_id": "FLD-RE-04",
+  "topic_name": "Cofactor-dependent continuous-flow biocatalysis",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0001",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "continuous",
+     "flow"
+    ],
+    "title": "Accuracy assessment of recurrence CFD for continuous flow systems",
+    "year": "2026",
+    "journal": "Chemical Engineering Research & Design"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-002",
+  "topic_id": "TOP-EM-18",
+  "field_id": "FLD-EM-06",
+  "topic_name": "Digital twins and online model updating (synchronisation and uncertainty)",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0005",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "digital",
+     "twins"
+    ],
+    "title": "On digital twins in bioprocessing: Opportunities and limitations",
+    "year": "2025",
+    "journal": "Process Biochemistry"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-002",
+  "topic_id": "TOP-PS-05",
+  "field_id": "FLD-PS-02",
+  "topic_name": "Digital twins and online model updating (plant-simulation coupling)",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0005",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "digital",
+     "twins"
+    ],
+    "title": "On digital twins in bioprocessing: Opportunities and limitations",
+    "year": "2025",
+    "journal": "Process Biochemistry"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-003",
+  "topic_id": "TOP-MA-22",
+  "field_id": "FLD-MA-05",
+  "topic_name": "Graphene oxide and reduced graphene oxide chemistry",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0006",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "graphene",
+     "oxide"
+    ],
+    "title": "Cu/Cu(OH)2-ZnCo2O4/graphene oxide photocatalyst for removal of ciprofloxacin and prediction using tree-based ensemble regression models",
+    "year": "2027",
+    "journal": "Journal of Molecular Structure"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-003",
+  "topic_id": "TOP-RE-09",
+  "field_id": "FLD-RE-04",
+  "topic_name": "Cofactor-dependent continuous-flow biocatalysis",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0001",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "continuous",
+     "flow"
+    ],
+    "title": "Accuracy assessment of recurrence CFD for continuous flow systems",
+    "year": "2026",
+    "journal": "Chemical Engineering Research & Design"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-004",
+  "topic_id": "TOP-EN-04",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Hydrogen storage, safety and delivery economics",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0007",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs",
+    "year": "2027",
+    "journal": "Geoenergy Science and Engineering"
+   },
+   {
+    "publication_id": "PUB-0008",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "AI-driven- high-fidelity optimization of Underground Hydrogen Storage in depleted gas reservoirs",
+    "year": "2026",
+    "journal": "Geoenergy Science and Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-004",
+  "topic_id": "TOP-EN-07",
+  "field_id": "FLD-EN-04",
+  "topic_name": "Molten-salt and high-temperature latent thermal storage",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0008",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "high",
+     "storage"
+    ],
+    "title": "AI-driven- high-fidelity optimization of Underground Hydrogen Storage in depleted gas reservoirs",
+    "year": "2026",
+    "journal": "Geoenergy Science and Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-004",
+  "topic_id": "TOP-EN-20",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Underground and material-based hydrogen storage",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0007",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ],
+    "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs",
+    "year": "2027",
+    "journal": "Geoenergy Science and Engineering"
+   },
+   {
+    "publication_id": "PUB-0008",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ],
+    "title": "AI-driven- high-fidelity optimization of Underground Hydrogen Storage in depleted gas reservoirs",
+    "year": "2026",
+    "journal": "Geoenergy Science and Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-004",
+  "topic_id": "TOP-PI-29",
+  "field_id": "FLD-PI-07",
+  "topic_name": "Underground hydrogen, CO2 and natural-gas storage",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0007",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ],
+    "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs",
+    "year": "2027",
+    "journal": "Geoenergy Science and Engineering"
+   },
+   {
+    "publication_id": "PUB-0008",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ],
+    "title": "AI-driven- high-fidelity optimization of Underground Hydrogen Storage in depleted gas reservoirs",
+    "year": "2026",
+    "journal": "Geoenergy Science and Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-004",
+  "topic_id": "TOP-SE-27",
+  "field_id": "FLD-SE-09",
+  "topic_name": "Beyond ASU: helium, hydrogen and cryogenic energy storage",
+  "field_consistent": false,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0007",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs",
+    "year": "2027",
+    "journal": "Geoenergy Science and Engineering"
+   },
+   {
+    "publication_id": "PUB-0008",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "AI-driven- high-fidelity optimization of Underground Hydrogen Storage in depleted gas reservoirs",
+    "year": "2026",
+    "journal": "Geoenergy Science and Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-005",
+  "topic_id": "TOP-EN-04",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Hydrogen storage, safety and delivery economics",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0007",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs",
+    "year": "2027",
+    "journal": "Geoenergy Science and Engineering"
+   },
+   {
+    "publication_id": "PUB-0009",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "The critical role of water brine salinity and ion types on underground hydrogen storage in saline aquifers",
+    "year": "2026",
+    "journal": "International Journal of Hydrogen Energy"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-005",
+  "topic_id": "TOP-EN-20",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Underground and material-based hydrogen storage",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0007",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ],
+    "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs",
+    "year": "2027",
+    "journal": "Geoenergy Science and Engineering"
+   },
+   {
+    "publication_id": "PUB-0009",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ],
+    "title": "The critical role of water brine salinity and ion types on underground hydrogen storage in saline aquifers",
+    "year": "2026",
+    "journal": "International Journal of Hydrogen Energy"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-005",
+  "topic_id": "TOP-PI-06",
+  "field_id": "FLD-PI-02",
+  "topic_name": "Low-salinity water injection mechanisms",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0009",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "salinity",
+     "water"
+    ],
+    "title": "The critical role of water brine salinity and ion types on underground hydrogen storage in saline aquifers",
+    "year": "2026",
+    "journal": "International Journal of Hydrogen Energy"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-005",
+  "topic_id": "TOP-PI-29",
+  "field_id": "FLD-PI-07",
+  "topic_name": "Underground hydrogen, CO2 and natural-gas storage",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0007",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ],
+    "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs",
+    "year": "2027",
+    "journal": "Geoenergy Science and Engineering"
+   },
+   {
+    "publication_id": "PUB-0009",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage",
+     "underground"
+    ],
+    "title": "The critical role of water brine salinity and ion types on underground hydrogen storage in saline aquifers",
+    "year": "2026",
+    "journal": "International Journal of Hydrogen Energy"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-005",
+  "topic_id": "TOP-SE-27",
+  "field_id": "FLD-SE-09",
+  "topic_name": "Beyond ASU: helium, hydrogen and cryogenic energy storage",
+  "field_consistent": false,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0007",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "A hybrid artificial intelligence - multi-criteria decision-making framework for optimal site selection of underground hydrogen storage in depleted gas reservoirs",
+    "year": "2027",
+    "journal": "Geoenergy Science and Engineering"
+   },
+   {
+    "publication_id": "PUB-0009",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "The critical role of water brine salinity and ion types on underground hydrogen storage in saline aquifers",
+    "year": "2026",
+    "journal": "International Journal of Hydrogen Energy"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-007",
+  "topic_id": "TOP-PS-17",
+  "field_id": "FLD-PS-06",
+  "topic_name": "Pinch analysis and heat-exchanger network synthesis",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0013",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "heat",
+     "network"
+    ],
+    "title": "Application of self-adaptive physics-informed neural network for the modeling of deep bottomhole heat exchangers",
+    "year": "2026",
+    "journal": "Applied Thermal Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-008",
+  "topic_id": "TOP-EN-07",
+  "field_id": "FLD-EN-04",
+  "topic_name": "Molten-salt and high-temperature latent thermal storage",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0016",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "latent",
+     "storage"
+    ],
+    "title": "Bio-inspired fins and obround shell geometry for enhanced shell-and-tube latent heat storage: An experimental and numerical study",
+    "year": "2026",
+    "journal": "International Communications in Heat and Mass Transfer"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-008",
+  "topic_id": "TOP-EN-08",
+  "field_id": "FLD-EN-04",
+  "topic_name": "Thermochemical storage for long-duration heat",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0016",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "heat",
+     "storage"
+    ],
+    "title": "Bio-inspired fins and obround shell geometry for enhanced shell-and-tube latent heat storage: An experimental and numerical study",
+    "year": "2026",
+    "journal": "International Communications in Heat and Mass Transfer"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-008",
+  "topic_id": "TOP-EN-11",
+  "field_id": "FLD-EN-05",
+  "topic_name": "Geological storage and long-term containment of CO2",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0015",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "long",
+     "term"
+    ],
+    "title": "Heterogeneous transfer learning for dynamic soft sensing in naphtha hydrotreating and catalytic reforming units using semi-supervised long short-term memory autoencoder and extreme gradient boosting",
+    "year": "2027",
+    "journal": "Chemical Engineering Science"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-009",
+  "topic_id": "TOP-PS-18",
+  "field_id": "FLD-PS-06",
+  "topic_name": "Reactive and reverse-flow separation intensification",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0017",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "flow",
+     "separation"
+    ],
+    "title": "CFD–DEM investigation on particle separation from fluid flow using magnetic fields",
+    "year": "2025",
+    "journal": "Powder Technology"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-012",
+  "topic_id": "TOP-MA-02",
+  "field_id": "FLD-MA-01",
+  "topic_name": "Step-growth polymerization and molecular-weight distribution control",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0024",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "distribution",
+     "molecular",
+     "weight"
+    ],
+    "title": "Decoding the predesigned HDPE synthesis recipe: utilizing the power of ANN and Monte Carlo for tailored molecular weight distribution",
+    "year": "2025",
+    "journal": "Journal of Polymer Research"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-012",
+  "topic_id": "TOP-RE-12",
+  "field_id": "FLD-RE-06",
+  "topic_name": "Molecular-weight and particle-size distribution control",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0024",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "distribution",
+     "molecular",
+     "weight"
+    ],
+    "title": "Decoding the predesigned HDPE synthesis recipe: utilizing the power of ANN and Monte Carlo for tailored molecular weight distribution",
+    "year": "2025",
+    "journal": "Journal of Polymer Research"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-013",
+  "topic_id": "TOP-MA-22",
+  "field_id": "FLD-MA-05",
+  "topic_name": "Graphene oxide and reduced graphene oxide chemistry",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0025",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "graphene",
+     "oxide"
+    ],
+    "title": "Modification degree-driven control of flux and fouling resistance in Janus graphene oxide/polysulfone ultrafiltration membranes",
+    "year": "2026",
+    "journal": "Journal of Materials Science"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-014",
+  "topic_id": "TOP-EN-12",
+  "field_id": "FLD-EN-06",
+  "topic_name": "NOx control by selective catalytic and non-catalytic reduction",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0027",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "catalytic",
+     "selective"
+    ],
+    "title": "Catalytic morphology-driven hydrocracking of vacuum residue over Ni foam and electrospun nanofibers: Selective production of diesel-range hydrocarbons",
+    "year": "2026",
+    "journal": "Journal of Analytical and Applied Pyrolysis"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-014",
+  "topic_id": "TOP-PI-24",
+  "field_id": "FLD-PI-06",
+  "topic_name": "Residue hydrocracking, catalyst deactivation and slurry-phase systems",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0027",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrocracking",
+     "residue"
+    ],
+    "title": "Catalytic morphology-driven hydrocracking of vacuum residue over Ni foam and electrospun nanofibers: Selective production of diesel-range hydrocarbons",
+    "year": "2026",
+    "journal": "Journal of Analytical and Applied Pyrolysis"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-015",
+  "topic_id": "TOP-EN-03",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Low-carbon hydrogen production routes",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0030",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "production"
+    ],
+    "title": "Innovative MFexOy (M = Zn, Ni, Co) Photocatalyst: Achieving enhanced hydrogen production through UV and visible light-driven water splitting",
+    "year": "2025",
+    "journal": "Inorganic Chemistry Communications"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-015",
+  "topic_id": "TOP-RE-05",
+  "field_id": "FLD-RE-03",
+  "topic_name": "Particulate semiconductor photocatalytic water splitting",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0030",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "splitting",
+     "water"
+    ],
+    "title": "Innovative MFexOy (M = Zn, Ni, Co) Photocatalyst: Achieving enhanced hydrogen production through UV and visible light-driven water splitting",
+    "year": "2025",
+    "journal": "Inorganic Chemistry Communications"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-015",
+  "topic_id": "TOP-SE-30",
+  "field_id": "FLD-SE-09",
+  "topic_name": "NGL fractionation and light-gas (helium/hydrogen) cryogenic recovery",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0030",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "light"
+    ],
+    "title": "Innovative MFexOy (M = Zn, Ni, Co) Photocatalyst: Achieving enhanced hydrogen production through UV and visible light-driven water splitting",
+    "year": "2025",
+    "journal": "Inorganic Chemistry Communications"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-016",
+  "topic_id": "TOP-EN-03",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Low-carbon hydrogen production routes",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0030",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "production"
+    ],
+    "title": "Innovative MFexOy (M = Zn, Ni, Co) Photocatalyst: Achieving enhanced hydrogen production through UV and visible light-driven water splitting",
+    "year": "2025",
+    "journal": "Inorganic Chemistry Communications"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-016",
+  "topic_id": "TOP-RE-05",
+  "field_id": "FLD-RE-03",
+  "topic_name": "Particulate semiconductor photocatalytic water splitting",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0030",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "splitting",
+     "water"
+    ],
+    "title": "Innovative MFexOy (M = Zn, Ni, Co) Photocatalyst: Achieving enhanced hydrogen production through UV and visible light-driven water splitting",
+    "year": "2025",
+    "journal": "Inorganic Chemistry Communications"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-016",
+  "topic_id": "TOP-SE-30",
+  "field_id": "FLD-SE-09",
+  "topic_name": "NGL fractionation and light-gas (helium/hydrogen) cryogenic recovery",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0030",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "light"
+    ],
+    "title": "Innovative MFexOy (M = Zn, Ni, Co) Photocatalyst: Achieving enhanced hydrogen production through UV and visible light-driven water splitting",
+    "year": "2025",
+    "journal": "Inorganic Chemistry Communications"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-017",
+  "topic_id": "TOP-EM-03",
+  "field_id": "FLD-EM-01",
+  "topic_name": "Generative and inverse molecular models",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0032",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "models",
+     "molecular"
+    ],
+    "title": "Prediction of supercritical carbon dioxide solubility parameter using molecular dynamics simulation and developed models",
+    "year": "2025",
+    "journal": "Journal of Molecular Liquids"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-017",
+  "topic_id": "TOP-PI-31",
+  "field_id": "FLD-PI-08",
+  "topic_name": "Hydrometallurgical leaching and solvent extraction",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0033",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "extraction",
+     "solvent"
+    ],
+    "title": "Investigation of solvent extraction of acetic acid and acetone from water in the presence of SiO2 nanoparticles using molecular dynamics simulation",
+    "year": "2024",
+    "journal": "Journal of Molecular Graphics & Modelling"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-017",
+  "topic_id": "TOP-PI-35",
+  "field_id": "FLD-PI-08",
+  "topic_name": "Nuclear fuel-cycle solvent extraction and radioactive stream treatment",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0033",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "extraction",
+     "solvent"
+    ],
+    "title": "Investigation of solvent extraction of acetic acid and acetone from water in the presence of SiO2 nanoparticles using molecular dynamics simulation",
+    "year": "2024",
+    "journal": "Journal of Molecular Graphics & Modelling"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-017",
+  "topic_id": "TOP-SE-09",
+  "field_id": "FLD-SE-03",
+  "topic_name": "Reactive and metallurgical solvent extraction",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0033",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "extraction",
+     "solvent"
+    ],
+    "title": "Investigation of solvent extraction of acetic acid and acetone from water in the presence of SiO2 nanoparticles using molecular dynamics simulation",
+    "year": "2024",
+    "journal": "Journal of Molecular Graphics & Modelling"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-018",
+  "topic_id": "TOP-EM-10",
+  "field_id": "FLD-EM-04",
+  "topic_name": "Skin-conformal epidermal sensing",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0034",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "epidermal",
+     "sensing"
+    ],
+    "title": "Dual-mode paper-based epidermal microfluidics for sweat rate normalized chloride sensing",
+    "year": "2026",
+    "journal": "Sensors and Actuators B-Chemical"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-019",
+  "topic_id": "TOP-MA-22",
+  "field_id": "FLD-MA-05",
+  "topic_name": "Graphene oxide and reduced graphene oxide chemistry",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0036",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "graphene",
+     "oxide"
+    ],
+    "title": "Optimized Pore-Filled PTFE Anion Exchange Membranes Incorporating Graphene Oxide for Durable Electrochemical Applications",
+    "year": "2025",
+    "journal": "Journal of Applied Polymer Science"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-022",
+  "topic_id": "TOP-BI-21",
+  "field_id": "FLD-BI-05",
+  "topic_name": "Controlled-release systems",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0042",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "controlled",
+     "release"
+    ],
+    "title": "Brine-chemistry-controlled fines migration and formation damage in clay-bearing sandstone: From fine release index to electrostatic detachment mapping",
+    "year": "2026",
+    "journal": "Results in Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-022",
+  "topic_id": "TOP-PI-16",
+  "field_id": "FLD-PI-04",
+  "topic_name": "Formation damage and fines migration",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0042",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "damage",
+     "fines",
+     "formation",
+     "migration"
+    ],
+    "title": "Brine-chemistry-controlled fines migration and formation damage in clay-bearing sandstone: From fine release index to electrostatic detachment mapping",
+    "year": "2026",
+    "journal": "Results in Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-023",
+  "topic_id": "TOP-EN-07",
+  "field_id": "FLD-EN-04",
+  "topic_name": "Molten-salt and high-temperature latent thermal storage",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0045",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "salt",
+     "storage"
+    ],
+    "title": "Experimental investigation of the intermittent injection of brine-scCO2 to mitigate salt precipitation during CO2 storage in saline aquifers",
+    "year": "2025",
+    "journal": "International Journal of Greenhouse Gas Control"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-024",
+  "topic_id": "TOP-PI-05",
+  "field_id": "FLD-PI-02",
+  "topic_name": "Water-alternating-gas and gas-injection EOR",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0046",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "injection",
+     "water"
+    ],
+    "title": "Synergistic effects of low-salinity water and associated gas injection in a WAG process for enhanced oil recovery",
+    "year": "2026",
+    "journal": "Journal of Petroleum Exploration and Production Technology"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-024",
+  "topic_id": "TOP-PI-06",
+  "field_id": "FLD-PI-02",
+  "topic_name": "Low-salinity water injection mechanisms",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0046",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "injection",
+     "salinity",
+     "water"
+    ],
+    "title": "Synergistic effects of low-salinity water and associated gas injection in a WAG process for enhanced oil recovery",
+    "year": "2026",
+    "journal": "Journal of Petroleum Exploration and Production Technology"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-025",
+  "topic_id": "TOP-EN-07",
+  "field_id": "FLD-EN-04",
+  "topic_name": "Molten-salt and high-temperature latent thermal storage",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0047",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "high",
+     "temperature"
+    ],
+    "title": "Synthesis and performance evaluation of novel polyacrylonitrile-based preformed particle gel (PPG) for water shut-off applications at high-salinity and high-temperature conditions of petroleum reservoirs",
+    "year": "2026",
+    "journal": "Results in Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-025",
+  "topic_id": "TOP-PI-06",
+  "field_id": "FLD-PI-02",
+  "topic_name": "Low-salinity water injection mechanisms",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0047",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "salinity",
+     "water"
+    ],
+    "title": "Synthesis and performance evaluation of novel polyacrylonitrile-based preformed particle gel (PPG) for water shut-off applications at high-salinity and high-temperature conditions of petroleum reservoirs",
+    "year": "2026",
+    "journal": "Results in Engineering"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-025",
+  "topic_id": "TOP-PI-17",
+  "field_id": "FLD-PI-04",
+  "topic_name": "Stimulation and near-wellbore damage control",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0048",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "control",
+     "damage"
+    ],
+    "title": "Control of Asphaltene Damage by In Situ Preparation of α-Fe2O3 Nanoparticles in Reservoir Model Oils: Miscible Displacement in Low-Perm Carbonates at Typical Reservoir Pressure and Temperature",
+    "year": "2024",
+    "journal": "Energy & Fuels"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-025",
+  "topic_id": "TOP-PS-07",
+  "field_id": "FLD-PS-03",
+  "topic_name": "Constrained model predictive control",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0048",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "control",
+     "model"
+    ],
+    "title": "Control of Asphaltene Damage by In Situ Preparation of α-Fe2O3 Nanoparticles in Reservoir Model Oils: Miscible Displacement in Low-Perm Carbonates at Typical Reservoir Pressure and Temperature",
+    "year": "2024",
+    "journal": "Energy & Fuels"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-027",
+  "topic_id": "TOP-BI-19",
+  "field_id": "FLD-BI-05",
+  "topic_name": "Liposome formulation and manufacturing",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0051",
+    "association_type": "Primary",
+    "authorship_status": "PLACEHOLDER_DOI_CONFIRMED",
+    "title_overlap": [
+     "liposome",
+     "manufacturing"
+    ],
+    "title": "Design and manufacturing of novel smart pegylated nano-liposome co-encapsulating two herbal compounds: Silibinin and Glycyrrhizic acid with HAb18 monoclonal antibody for targeted co-delivery to liver cancer cells",
+    "year": "2025",
+    "journal": "Nanomedicine Journal"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-028",
+  "topic_id": "TOP-PS-08",
+  "field_id": "FLD-PS-03",
+  "topic_name": "Control structure design and plant-wide control",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0054",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "control",
+     "plant"
+    ],
+    "title": "Effective biofouling control of reverse osmosis membranes via plant extract coatings",
+    "year": "2026",
+    "journal": "Environmental Science-Water Research & Technology"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-028",
+  "topic_id": "TOP-PS-11",
+  "field_id": "FLD-PS-04",
+  "topic_name": "Production scheduling and supply/energy network optimization",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0053",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "energy",
+     "optimization"
+    ],
+    "title": "Energy optimization in electrochemical oxidation for wastewater treatment using interpretable machine learning",
+    "year": "2026",
+    "journal": "Chemical Engineering Journal Advances"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-028",
+  "topic_id": "TOP-PS-13",
+  "field_id": "FLD-PS-04",
+  "topic_name": "Reinforcement learning for process control and optimization",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0053",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "learning",
+     "optimization"
+    ],
+    "title": "Energy optimization in electrochemical oxidation for wastewater treatment using interpretable machine learning",
+    "year": "2026",
+    "journal": "Chemical Engineering Journal Advances"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-031",
+  "topic_id": "TOP-EN-03",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Low-carbon hydrogen production routes",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0060",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "production"
+    ],
+    "title": "Catalytic optimization in hydrogen production from co-gasification of canola meal and N95 filter mask through supercritical water: Products analysis and reaction pathway",
+    "year": "2025",
+    "journal": "International Journal of Hydrogen Energy"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-031",
+  "topic_id": "TOP-EN-05",
+  "field_id": "FLD-EN-03",
+  "topic_name": "Biomass pyrolysis and gasification mechanism and products",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0060",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "gasification",
+     "products"
+    ],
+    "title": "Catalytic optimization in hydrogen production from co-gasification of canola meal and N95 filter mask through supercritical water: Products analysis and reaction pathway",
+    "year": "2025",
+    "journal": "International Journal of Hydrogen Energy"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-031",
+  "topic_id": "TOP-EN-21",
+  "field_id": "FLD-EN-03",
+  "topic_name": "Photobioreactor design and microalgal biomass productivity",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0059",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "biomass",
+     "microalgal",
+     "photobioreactor",
+     "productivity"
+    ],
+    "title": "Species- and reactor-aware machine learning for prediction and optimization of microalgal biomass productivity in photobioreactor-based bioresource systems",
+    "year": "2027",
+    "journal": "Bioresource Technology"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-031",
+  "topic_id": "TOP-PS-11",
+  "field_id": "FLD-PS-04",
+  "topic_name": "Production scheduling and supply/energy network optimization",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0060",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "optimization",
+     "production"
+    ],
+    "title": "Catalytic optimization in hydrogen production from co-gasification of canola meal and N95 filter mask through supercritical water: Products analysis and reaction pathway",
+    "year": "2025",
+    "journal": "International Journal of Hydrogen Energy"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-031",
+  "topic_id": "TOP-PS-13",
+  "field_id": "FLD-PS-04",
+  "topic_name": "Reinforcement learning for process control and optimization",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0059",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "learning",
+     "optimization"
+    ],
+    "title": "Species- and reactor-aware machine learning for prediction and optimization of microalgal biomass productivity in photobioreactor-based bioresource systems",
+    "year": "2027",
+    "journal": "Bioresource Technology"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-032",
+  "topic_id": "TOP-EN-03",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Low-carbon hydrogen production routes",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0061",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "production"
+    ],
+    "title": "Design and comprehensive analysis of a solar-biomass hybrid system with hydrogen production and storage: Towards self-sufficient wastewater treatment plants",
+    "year": "2025",
+    "journal": "Energy Conversion and Management"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-032",
+  "topic_id": "TOP-EN-04",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Hydrogen storage, safety and delivery economics",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0061",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "Design and comprehensive analysis of a solar-biomass hybrid system with hydrogen production and storage: Towards self-sufficient wastewater treatment plants",
+    "year": "2025",
+    "journal": "Energy Conversion and Management"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-032",
+  "topic_id": "TOP-EN-20",
+  "field_id": "FLD-EN-02",
+  "topic_name": "Underground and material-based hydrogen storage",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0061",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "Design and comprehensive analysis of a solar-biomass hybrid system with hydrogen production and storage: Towards self-sufficient wastewater treatment plants",
+    "year": "2025",
+    "journal": "Energy Conversion and Management"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-032",
+  "topic_id": "TOP-EN-21",
+  "field_id": "FLD-EN-03",
+  "topic_name": "Photobioreactor design and microalgal biomass productivity",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0061",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "biomass",
+     "design"
+    ],
+    "title": "Design and comprehensive analysis of a solar-biomass hybrid system with hydrogen production and storage: Towards self-sufficient wastewater treatment plants",
+    "year": "2025",
+    "journal": "Energy Conversion and Management"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-032",
+  "topic_id": "TOP-MA-16",
+  "field_id": "FLD-MA-04",
+  "topic_name": "MOF design, porosity and gas storage",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0061",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "design",
+     "storage"
+    ],
+    "title": "Design and comprehensive analysis of a solar-biomass hybrid system with hydrogen production and storage: Towards self-sufficient wastewater treatment plants",
+    "year": "2025",
+    "journal": "Energy Conversion and Management"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-032",
+  "topic_id": "TOP-MA-22",
+  "field_id": "FLD-MA-05",
+  "topic_name": "Graphene oxide and reduced graphene oxide chemistry",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0025",
+    "association_type": "Co-author faculty (same publication)",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "graphene",
+     "oxide"
+    ],
+    "title": "Modification degree-driven control of flux and fouling resistance in Janus graphene oxide/polysulfone ultrafiltration membranes",
+    "year": "2026",
+    "journal": "Journal of Materials Science"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-032",
+  "topic_id": "TOP-PI-29",
+  "field_id": "FLD-PI-07",
+  "topic_name": "Underground hydrogen, CO2 and natural-gas storage",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0061",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "Design and comprehensive analysis of a solar-biomass hybrid system with hydrogen production and storage: Towards self-sufficient wastewater treatment plants",
+    "year": "2025",
+    "journal": "Energy Conversion and Management"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-032",
+  "topic_id": "TOP-SE-27",
+  "field_id": "FLD-SE-09",
+  "topic_name": "Beyond ASU: helium, hydrogen and cryogenic energy storage",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0061",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogen",
+     "storage"
+    ],
+    "title": "Design and comprehensive analysis of a solar-biomass hybrid system with hydrogen production and storage: Towards self-sufficient wastewater treatment plants",
+    "year": "2025",
+    "journal": "Energy Conversion and Management"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-033",
+  "topic_id": "TOP-SE-08",
+  "field_id": "FLD-SE-03",
+  "topic_name": "Extraction-column hydrodynamics and multiscale modelling",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0063",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "column",
+     "extraction"
+    ],
+    "title": "Artificial Intelligence Modeling, RSM regression, and correlation analysis to predict of dispersed phase hold-up in the new agitated extraction column with randomly packing",
+    "year": "2026",
+    "journal": "Chemical Engineering Science"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-034",
+  "topic_id": "TOP-MA-02",
+  "field_id": "FLD-MA-01",
+  "topic_name": "Step-growth polymerization and molecular-weight distribution control",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0065",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "distribution",
+     "molecular"
+    ],
+    "title": "Molecular dynamics study of short-chain branching effects on melt behavior of entangled polyethylene: A deep insight of efficacy of branches length, content and distribution",
+    "year": "2025",
+    "journal": "Journal of Polymer Research"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-034",
+  "topic_id": "TOP-RE-12",
+  "field_id": "FLD-RE-06",
+  "topic_name": "Molecular-weight and particle-size distribution control",
+  "field_consistent": false,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0065",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "distribution",
+     "molecular"
+    ],
+    "title": "Molecular dynamics study of short-chain branching effects on melt behavior of entangled polyethylene: A deep insight of efficacy of branches length, content and distribution",
+    "year": "2025",
+    "journal": "Journal of Polymer Research"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-034",
+  "topic_id": "TOP-TF-13",
+  "field_id": "FLD-TF-05",
+  "topic_name": "Entangled polymer dynamics and tube theory",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0065",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "dynamics",
+     "entangled"
+    ],
+    "title": "Molecular dynamics study of short-chain branching effects on melt behavior of entangled polyethylene: A deep insight of efficacy of branches length, content and distribution",
+    "year": "2025",
+    "journal": "Journal of Polymer Research"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-038",
+  "topic_id": "TOP-MA-27",
+  "field_id": "FLD-MA-06",
+  "topic_name": "Hydrogel network design and swelling",
+  "field_consistent": true,
+  "n_pubs": 2,
+  "n_independent_groups": 2,
+  "in_register": true,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0070",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogel",
+     "network"
+    ],
+    "title": "Unveiling the pivotal role of pH in the development of a mechanically strong and adsorptive nanocomposite double-network hydrogel",
+    "year": "2026",
+    "journal": "Materials Today Communications"
+   },
+   {
+    "publication_id": "PUB-0071",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "title_overlap": [
+     "hydrogel",
+     "network"
+    ],
+    "title": "High-performance strain sensor based on stretchable and flexible nanocomposite double network hydrogel",
+    "year": "2025",
+    "journal": "Polymer"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-040",
+  "topic_id": "TOP-BI-21",
+  "field_id": "FLD-BI-05",
+  "topic_name": "Controlled-release systems",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0074",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "controlled",
+     "release"
+    ],
+    "title": "A comparative study of drug-loaded core-sheath nanofibers based on PVA-PCL and PVA-PLA for wound healing applications: A correlation between controlled drug release and cell culture",
+    "year": "2026",
+    "journal": "Journal of Drug Delivery Science and Technology"
+   }
+  ]
+ },
+ {
+  "faculty_id": "UT-042",
+  "topic_id": "TOP-RE-03",
+  "field_id": "FLD-RE-02",
+  "topic_name": "Diffusion-reaction coupling in porous catalyst pellets",
+  "field_consistent": true,
+  "n_pubs": 1,
+  "n_independent_groups": 1,
+  "in_register": false,
+  "in_i67_raw": true,
+  "pubs": [
+   {
+    "publication_id": "PUB-0079",
+    "association_type": "Primary",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
+    "title_overlap": [
+     "catalyst",
+     "reaction"
+    ],
+    "title": "Highly efficient Pd/anodic γ-Al2O3/Al catalyst coated on replaceable microreactor to enhance the H/D exchange reaction of methane and deuterium",
+    "year": "2024",
+    "journal": "Chemical Engineering and Processing-Process Intensification"
+   }
+  ]
+ }
+]

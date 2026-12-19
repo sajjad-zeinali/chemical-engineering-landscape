@@ -101,7 +101,7 @@ const bibtex = bibLines.join('\n');
     <p>This publication has {activeFacultyIds.length} active researcher link{activeFacultyIds.length === 1 ? '' : 's'}. The fields below are the validated research mappings of those researchers; they describe the researchers, <strong>not</strong> a classification of this publication. The "research topic" text in the metadata table is retained exactly as recorded in the source.</p>
     {contextFields.length ? <ul class="clean">{contextFields.map((l: any) => <li>
       <a href={base + 'fields/' + l.field_id + '/'}>{fieldNames[l.field_id] || l.field_id}</a> <span class="mono small muted">{l.field_id}</span>
-      <span class="small muted">Tier {l.tier} · Confidence {l.confidence}</span>
+      <span class="small muted">Tier {l.tier} · Confidence {l.display_confidence || l.confidence}</span>
     </li>)}</ul> : <p class="small muted">No validated field mapping is recorded for the linked researchers.</p>}
   </section>
 

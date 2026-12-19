@@ -51,9 +51,10 @@ import meta from '../../data/meta.json';
       question: 'Research question', faculty: 'Researcher', publication: 'Publication',
       trend: 'Research trend', claim: 'Scientific claim', source: 'Source / reference',
       method: 'Method', technology: 'Technology', application: 'Application area',
+      process: 'Industrial process',
       guide: 'Guide (example / comparison / pathway)',
     };
-    const TYPE_ORDER = ['domain','field','subfield','topic','question','faculty','publication','trend','claim','source','method','technology','application','guide'];
+    const TYPE_ORDER = ['domain','field','subfield','topic','question','faculty','publication','trend','claim','source','method','technology','application','process','guide'];
     const UNI_LABELS: Record<string,string> = { UT: 'University of Tehran (UT)', SUT: 'Sharif University of Technology (SUT)', AUT: 'Amirkabir University of Technology (AUT)' };
     const STATUS_LABELS: Record<string,string> = {
       VERIFIED_WITH_QUALIFICATIONS: 'Verified with qualifications',
@@ -96,8 +97,9 @@ import meta from '../../data/meta.json';
     const REL_LABELS: Record<string,string> = {
       sources: 'Sources', fields: 'Fields', faculty: 'Researchers', publications: 'Publications',
       topics: 'Topics', claims: 'Claims', trends: 'Trends', subfields: 'Subfields', questions: 'Questions',
+      processes: 'Processes',
     };
-    const REL_ORDER = ['sources','fields','faculty','publications','topics','claims','trends','subfields','questions'];
+    const REL_ORDER = ['sources','fields','faculty','publications','topics','claims','trends','subfields','questions','processes'];
     const ADV_KEYS: Key[] = ['uni','evidence','confidence','authorship','doi'];
 
     let index: any[] = [];
@@ -134,10 +136,12 @@ import meta from '../../data/meta.json';
       // taxonomy anchor section remains linked from each domain page.
       if (x.type === 'domain') return basePath + 'domains/' + x.id + '/';
       if (x.type === 'application') return basePath + 'applications/#' + x.id;
+      if (x.type === 'process') return basePath + 'processes/#' + x.id;
       const route = RECORD_ROUTES[x.type];
       return route ? basePath + route + x.id + '/' : null;
     }
     function relHref(key: string, rid: string) {
+      if (key === 'processes') return basePath + 'processes/#' + rid;
       const route = REL_ROUTES[key];
       return route ? basePath + route + rid + '/' : null;
     }
@@ -229,8 +233,14 @@ import meta from '../../data/meta.json';
       let s = t.replace(/ization/g, 'isation').replace(/izing/g, 'ising');
       if (s.length > 4 && s.endsWith('ize')) s = s.slice(0, -3) + 'ise';
       if (s.endsWith('lling')) s = s.slice(0, -5) + 'ling';
+      // Iteration 71 (AUTH-SEARCH-1): measured spelling equivalences.
+      // behaviour (corpus spelling) and behavior converge; the -izer
+      // rule below (after plural stripping) likewise converges
+      // fertilizer/fertiliser. Exact-token mapping only; no fuzzy match.
+      if (s.startsWith('behaviour')) s = 'behavior' + s.slice('behaviour'.length);
       if (s.length > 4 && s.endsWith('ies')) s = s.slice(0, -3) + 'y';
       if (s.length > 3 && s.endsWith('s') && !s.endsWith('ss')) s = s.slice(0, -1);
+      if (s.length > 4 && s.endsWith('izer')) s = s.slice(0, -4) + 'iser';
       return s;
     }
     function stemToks(v: any): string[] { return norm(v).split(' ').filter(Boolean).map(stemToken); }
@@ -443,7 +453,11 @@ import meta from '../../data/meta.json';
           const label = esc(target?.title || rid);
           return href ? `<a href="${esc(href)}">${label}</a>` : `<span>${label}</span>`;
         });
-        links.push(`<span><span class="small muted">${REL_LABELS[key] || key}:</span> ${items.join(', ')}</span>`);
+        // Iteration 79 (I78-F06): a field card's publications are those of
+        // its mapped researchers (derived via faculty links), not papers
+        // registered directly against the field — label them as such.
+        const relLabel = (x.type === 'field' && key === 'publications') ? 'Publications by mapped researchers' : (REL_LABELS[key] || key);
+        links.push(`<span><span class="small muted">${relLabel}:</span> ${items.join(', ')}</span>`);
         if (links.length >= 3) break;
       }
       if (x.type === 'field' && (rel.faculty || []).length) {
@@ -487,7 +501,7 @@ import meta from '../../data/meta.json';
         const hasQuery = terms.length > 0;
         const filtered = ids.some(k => controls[k].value);
         resultsEl.innerHTML = !hasQuery && !filtered
-          ? '<div class="empty"><strong>Ready to explore</strong><span>Type a topic, field, researcher, publication, trend, claim or source — or choose a record type or domain above to browse. You can also paste an identifier such as FLD-SE-01.</span><br /><span class="small muted">Try:</span> <button type="button" class="button small example-search" data-q="polymer">polymer</button> <button type="button" class="button small example-search" data-q="heat transfer">heat transfer</button> <button type="button" class="button small example-search" data-q="computational methods">computational methods</button> <button type="button" class="button small example-search" data-q="enzyme">enzyme</button><br /><span class="small muted">Browse:</span> <a href="' + esc(basePath + 'domains/') + '">Domains</a> · <a href="' + esc(basePath + 'taxonomy/') + '">Fields</a> · <a href="' + esc(basePath + 'methods/') + '">Methods</a> · <a href="' + esc(basePath + 'technologies/') + '">Technologies</a> · <a href="' + esc(basePath + 'topics/') + '">Research topics</a> · <a href="' + esc(basePath + 'applications/') + '">Applications</a></div>'
+          ? '<div class="empty"><strong>Ready to explore</strong><span>Type a topic, field, researcher, publication, trend, claim or source — or choose a record type or domain above to browse. You can also paste an identifier such as FLD-SE-01.</span><br /><span class="small muted">Try:</span> <button type="button" class="button small example-search" data-q="polymer">polymer</button> <button type="button" class="button small example-search" data-q="heat transfer">heat transfer</button> <button type="button" class="button small example-search" data-q="computational methods">computational methods</button> <button type="button" class="button small example-search" data-q="enzyme">enzyme</button><br /><span class="small muted">Browse:</span> <a href="' + esc(basePath + 'domains/') + '">Domains</a> · <a href="' + esc(basePath + 'taxonomy/') + '">Fields</a> · <a href="' + esc(basePath + 'methods/') + '">Methods</a> · <a href="' + esc(basePath + 'technologies/') + '">Technologies</a> · <a href="' + esc(basePath + 'topics/') + '">Research topics</a> · <a href="' + esc(basePath + 'applications/') + '">Applications</a> · <a href="' + esc(basePath + 'processes/') + '">Industrial processes</a></div>'
           : hasQuery && terms.join('').length < 2
             ? '<div class="empty"><strong>Keep typing</strong><span>Enter at least two characters, or paste an identifier such as FLD-SE-01.</span></div>'
             : '<div class="empty"><strong>No matches in this collection</strong><span>Try a shorter term, a different spelling, or remove an active filter.</span><br /><button type="button" class="button" id="empty-reset">Clear all filters</button></div>';

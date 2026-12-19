@@ -59,13 +59,19 @@ else:
 fields = load("Data/taxonomy/fields.json"); faculty = load("Data/faculty/faculty.json")
 trends = load("Data/trends/trend_signals.json"); topics = load("Data/taxonomy/topics.json")
 pubs = load("Data/publications/publications.json"); methods = load("Data/config/vocabularies.json")["methods"]
+# Iteration 71 (AUTH-DEDUP-A): the release supersedes confirmed duplicate
+# records (superseded_by); built publication pages cover active records only.
+_meta_rel = load("Site/src/data/meta.json").get("release_id", "")
+_rel_pubs_path = os.path.join("Data", "Releases", _meta_rel, "publications", "publications.json")
+n_pub_pages = (sum(1 for p in load(_rel_pubs_path) if not p.get("superseded_by"))
+               if _meta_rel and os.path.exists(_rel_pubs_path) else len(pubs))
 expected = {
   "field pages": ("fields/FLD-*.md".replace("*.md","*/index.html"), len(fields)),
   "faculty pages": ("faculty/*/index.html", len(faculty)),
   "trend pages": ("trends/TRD-*/index.html", len(trends)),
   "topic pages": ("topics/TOP-*/index.html", len(topics)),
   "method pages": ("methods/MTH-*/index.html", len(methods)),
-  "publication pages": ("publications/PUB-*/index.html", len(pubs)),
+  "publication pages": ("publications/PUB-*/index.html", n_pub_pages),
 }
 for label, (pattern, n) in expected.items():
     found = len(glob.glob(os.path.join(DIST, pattern)))

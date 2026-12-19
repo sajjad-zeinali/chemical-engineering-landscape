@@ -11,10 +11,14 @@ interface Props {
 }
 const { title, description = 'Curated, evidence-based map of chemical engineering research fields, researchers, questions and sources', crumbs = [], noindex = false, jsonLd } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+// Iteration 61 (AUD60-14): release string kept out of header chrome; it
+// remains in the footer and on About. Iteration 66: the former rendered
+// HTML comment recording this rendered on every public page; the note
+// now lives here only, so public output carries no internal markers.
 const nav = [
   { href: '', label: 'Overview', matches: [] },
   { href: 'explore/', label: 'Explore', matches: [] },
-  { href: 'taxonomy/', label: 'Fields', matches: ['taxonomy/', 'fields/', 'domains/', 'subfields/', 'topics/', 'methods/', 'technologies/', 'applications/'] },
+  { href: 'taxonomy/', label: 'Fields', matches: ['taxonomy/', 'fields/', 'domains/', 'subfields/', 'topics/', 'methods/', 'technologies/', 'applications/', 'processes/'] },
   { href: 'faculty/', label: 'Researchers', matches: ['faculty/', 'publications/'] },
   { href: 'questions/', label: 'Research questions', matches: ['questions/'] },
   { href: 'trends/', label: 'Trends', matches: ['trends/'] },
@@ -25,7 +29,7 @@ const nav = [
 ];
 const footerNav = [
   { href: '', label: 'Overview' }, { href: 'explore/', label: 'Explore' },
-  { href: 'taxonomy/', label: 'Fields' }, { href: 'domains/', label: 'Domains' }, { href: 'methods/', label: 'Methods' }, { href: 'technologies/', label: 'Technologies' }, { href: 'applications/', label: 'Applications' }, { href: 'faculty/', label: 'Researchers' },
+  { href: 'taxonomy/', label: 'Fields' }, { href: 'domains/', label: 'Domains' }, { href: 'methods/', label: 'Methods' }, { href: 'technologies/', label: 'Technologies' }, { href: 'applications/', label: 'Applications' }, { href: 'processes/', label: 'Industrial processes' }, { href: 'faculty/', label: 'Researchers' },
   { href: 'questions/', label: 'Research questions' },
   { href: 'institutions/', label: 'Institutions' }, { href: 'trends/', label: 'Research trends' },
   { href: 'guides/', label: 'Guides' },
@@ -97,7 +101,6 @@ const jsonLdBlocks = [breadcrumbLd, ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd
         <span class="shortlist-count" data-shortlist-count aria-hidden="true">0</span>
         <span class="sr-only" data-shortlist-count-label>Shortlist: 0 of 6 maximum. Open shortlist and comparison.</span>
       </a>
-      <!-- Iteration 61 (AUD60-14): release string moved out of student chrome; it remains in the footer and on About. -->
     </div>
   </header>
   <main id="main" class="shell" tabindex="-1">

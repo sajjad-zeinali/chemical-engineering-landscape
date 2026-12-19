@@ -91,6 +91,90 @@ _sanitise_fields(files["pubs"], ["attribution_note", "authorship_note",
                                  "notes_source", "research_topic_source"])
 _sanitise_fields(files["publinks"], ["attribution_note", "audit_note"])
 _sanitise_fields(files["claims"], ["notes"])
+# Iteration 71 (AUTH-DEDUP-A): release publications carrying superseded_by
+# are confirmed duplicates retained in the release for provenance; the
+# derived website view (counts, search index, pages, downloads) uses only
+# non-superseded records. Their links are excluded from active statistics
+# via exclude_from_active_statistics in the release link register.
+_SUPERSEDED_PUB_IDS = {p["id"] for p in files["pubs"] if p.get("superseded_by")}
+files["pubs"] = [p for p in files["pubs"] if not p.get("superseded_by")]
+# Derived faculty evidence lists must not cite superseded records (their
+# pages no longer exist); the survivor record remains cited on its own.
+for _l in files["links"]:
+    if isinstance(_l.get("evidence"), list):
+        _l["evidence"] = [e for e in _l["evidence"]
+                          if not (isinstance(e, str) and re.search(r"PUB-\d+", e)
+                                  and re.search(r"PUB-\d+", e).group(0) in _SUPERSEDED_PUB_IDS)]
+for _f in files["faculty"]:
+    for _k in ("primary_fields", "secondary_fields", "occasional_fields", "unverified_claims"):
+        for _a in _f.get(_k) or []:
+            if isinstance(_a.get("evidence"), list):
+                _a["evidence"] = [e for e in _a["evidence"]
+                                  if not (isinstance(e, str) and re.search(r"PUB-\d+", e)
+                                          and re.search(r"PUB-\d+", e).group(0) in _SUPERSEDED_PUB_IDS)]
+
+# Iteration 73 (FAC-C1): derived display confidence for faculty-field links.
+# Canonical confidence/evidence_strength/rationale/signals in the release are
+# unchanged and remain in the payloads and downloads. The derived website
+# view caps DISPLAYED High confidence for PRIMARY links whose recorded
+# derivation is publication-title matching with thin signals: displayed High
+# requires >=2 title hits with at least one corroboration flag (core-area or
+# declared-area), or exactly 1 title hit with both flags. Thin title-match
+# primaries display at most Medium; the recorded signals remain rendered
+# alongside, so no evidence is hidden or upgraded. See
+# Reports/ITERATION_73_EVIDENCE_TRANSPARENCY_AND_LABEL_HONESTY/.
+def _display_confidence(_link):
+    _conf = _link.get("confidence")
+    if _link.get("tier") != "PRIMARY" or str(_link.get("rationale") or "").strip().lower() != "publication-title match":
+        return _conf
+    _s = _link.get("signals") or {}
+    _hits = _s.get("publication_title_hits") or 0
+    _core = bool(_s.get("core_area_hit"))
+    _decl = bool(_s.get("declared_area_hit"))
+    if _conf == "High" and not ((_hits >= 2 and (_core or _decl))
+                                or (_hits == 1 and _core and _decl)):
+        return "Medium"
+    return _conf
+
+# Link-table records carry no signals; join them from the embedded faculty
+# arrays (same release records) so both derived views apply the identical rule.
+_signals_by_link = {}
+for _f in files["faculty"]:
+    for _k in ("primary_fields", "secondary_fields", "occasional_fields"):
+        for _a in _f.get(_k) or []:
+            _signals_by_link[(_f.get("id"), _a.get("field_id"))] = _a.get("signals")
+for _l in files["links"]:
+    _src = _l
+    if not _src.get("signals"):
+        _sig = _signals_by_link.get((_src.get("faculty_id"), _src.get("field_id")))
+        if _sig:
+            _src = dict(_src, signals=_sig)
+    _l["display_confidence"] = _display_confidence(_src)
+for _f in files["faculty"]:
+    for _k in ("primary_fields", "secondary_fields", "occasional_fields"):
+        for _a in _f.get(_k) or []:
+            _a["display_confidence"] = _display_confidence(_a)
+
+# Iteration 79 (I78-F02): derived process->field navigation for the
+# /processes/ index. Two recorded bases only: relation-table edges
+# (implemented_as/related_to targeting the process) and field-document
+# mentions (PRC IDs named in release field documents). No relationship is
+# invented; release vocabulary records are unchanged (these derived keys
+# exist only in this website payload).
+_prc_relation_fields = collections.defaultdict(list)
+for _r in files["relations"]:
+    if str(_r.get("to_id", "")).startswith("PRC-") and str(_r.get("from_id", "")).startswith("FLD-"):
+        if _r["from_id"] not in _prc_relation_fields[_r["to_id"]]:
+            _prc_relation_fields[_r["to_id"]].append(_r["from_id"])
+_prc_mention_fields = collections.defaultdict(list)
+for _md in sorted(glob.glob(os.path.join(fields_md_dir, "FLD-*.md"))):
+    _fid = os.path.splitext(os.path.basename(_md))[0]
+    _text = open(_md, encoding="utf-8").read()
+    for _pid in set(re.findall(r"\bPRC-\d{3}\b", _text)):
+        _prc_mention_fields[_pid].append(_fid)
+for _p in files["vocab"].get("processes", []):
+    _p["relation_fields"] = sorted(_prc_relation_fields.get(_p["id"], []))
+    _p["mention_fields"] = sorted(_prc_mention_fields.get(_p["id"], []))
 
 
 _sanitise_fields_batch(files["claims"], ["statement", "locator"])
@@ -443,6 +527,8 @@ def href_for(t, ident):
         return "taxonomy/#" + ident
     if t == "application":
         return "applications/#" + ident
+    if t == "process":
+        return "processes/#" + ident
     if t == "field":
         return "fields/" + ident + "/"
     if t == "subfield":
@@ -478,6 +564,7 @@ for f in files["fields"]:
                   "href": href_for("field", fid), "domains": [f.get("domain_id", "")],
                   "doc_status": statuses.get(fid, "UNKNOWN"),
                   "rels": rels(fields=related, subfields=[s.get("id") for s in f.get("indicative_subfields", [])],
+                               processes=capids([x for x in relations_by_from[fid] if x.startswith("PRC-")]),
                                faculty=faculty_ids, publications=pub_ids,
                                topics=[t["id"] for t in topics_by_field[fid]],
                                trends=[t["id"] for t in trends_by_field[fid]],
@@ -524,9 +611,12 @@ for f in files["faculty"]:
     fids = linked_field_ids[fid]
     source_ids = capids([sid for a in f.get("primary_fields", []) + f.get("secondary_fields", [])
                          + f.get("occasional_fields", []) for sid in (a.get("source_ids") or [])])
-    confidences = capids([str(a.get("confidence", "")).upper() for a in
+    # Iteration 79 (I78-F01): student-facing search uses the derived
+    # display confidence (same rule as researcher pages and the faculty
+    # index filter); canonical confidence stays in the payload/downloads.
+    confidences = capids([str(a.get("display_confidence", "") or a.get("confidence", "")).upper() for a in
                           f.get("primary_fields", []) + f.get("secondary_fields", [])
-                          + f.get("occasional_fields", []) if a.get("confidence")])
+                          + f.get("occasional_fields", []) if (a.get("display_confidence") or a.get("confidence"))])
     index.append({"id": fid, "type": "faculty", "title": f.get("name", fid),
                   "sub": short(" · ".join([f.get("rank", ""), f.get("department", "")])),
                   "text": clean(" ".join([f.get("university", ""), f.get("rank", ""),
@@ -617,6 +707,24 @@ for a in files["vocab"].get("applications", []):
         _app_rec["rels"] = rels(fields=_app_fields)
     index.append(_app_rec)
 
+# Iteration 79 (I78-F02): process vocabulary entries become searchable
+# records anchored on the /processes/ index (same pattern as
+# applications). Text uses the recorded name + definition only; field
+# relationships come from the relation table (implemented_as /
+# related_to edges, via the derived relation_fields payload keys).
+for _p in files["vocab"].get("processes", []):
+    _proc_fields = [f for f in (_p.get("relation_fields") or []) if f in field_names]
+    _mention_names = [field_names[f] for f in (_p.get("mention_fields") or []) if f in field_names]
+    _proc_rec = {"id": _p["id"], "type": "process", "title": _p.get("name", _p["id"]),
+                 "sub": "Industrial process",
+                 "text": clean(" ".join([_p.get("name", ""), _p.get("definition", "")] + _mention_names), 900),
+                 "ctx": ctx_of(_proc_fields, domains_of(_proc_fields)),
+                 "href": href_for("process", _p["id"]),
+                 "rels": rels(fields=_proc_fields, sources=_p.get("source_ids") or [])}
+    if _proc_fields:
+        _proc_rec["domains"] = domains_of(_proc_fields)
+    index.append(_proc_rec)
+
 if edu_pkg:
     _guide_type_label = {"worked_example": "Worked example (illustrative values)",
                          "comparison": "Method comparison", "pathway": "Concept pathway"}
@@ -706,7 +814,7 @@ for entry in index:
     entry.pop("href", None)
 
 SEARCH_TYPE_ORDER = ["domain", "field", "subfield", "topic", "question", "faculty",
-                     "publication", "trend", "claim", "source", "method", "technology", "application", "guide"]
+                     "publication", "trend", "claim", "source", "method", "technology", "application", "process", "guide"]
 shards = {}
 for t in SEARCH_TYPE_ORDER:
     rows = [x for x in index if x["type"] == t]
@@ -793,6 +901,10 @@ RELATION_LABELS = {
     ("uses_method", "MTH"): "Methods used in this field",
     ("employs_technology", "TEC"): "Technologies employed in this field",
     ("subset_of", "SUB"): "Subfields recorded for this field",
+    # Iteration 79 (I78-F02): recorded process relations from the relation
+    # register (implemented_as / related_to edges targeting PRC records).
+    ("implemented_as", "PRC"): "Processes implemented in this field",
+    ("related_to", "PRC"): "Related processes",
 }
 
 for f in files["fields"]:
@@ -810,7 +922,9 @@ for f in files["fields"]:
     for t in topics_by_field[fid]:
         add_discovery_edge(fid, t["id"], "Research topics in this field")
     for l in links_by_field[fid]:
-        note = "Tier " + str(l.get("tier", "")) + "; confidence " + str(l.get("confidence", ""))
+        # Iteration 79 (I78-F01): discovery notes show display confidence,
+        # matching researcher pages; canonical confidence stays in payloads.
+        note = "Tier " + str(l.get("tier", "")) + "; confidence " + str(l.get("display_confidence") or l.get("confidence", ""))
         add_discovery_edge(fid, l["faculty_id"], "Faculty working in this field", note)
     pub_ids = []
     for l in links_by_field[fid]:
@@ -830,6 +944,13 @@ for f in files["fields"]:
     for c in claims_by_target[fid]:
         add_discovery_edge(fid, c["id"], "Claims registered for this field",
                            "Evidence status: " + str(claim_status.get(c["id"], "")))
+
+# Iteration 79 (I78-F02): reverse process->field discovery edges from the
+# same recorded relations used for field->process edges above.
+for _r in files["relations"]:
+    if str(_r.get("to_id", "")).startswith("PRC-") and str(_r.get("from_id", "")).startswith("FLD-"):
+        add_discovery_edge(_r["to_id"], _r["from_id"], "Field recorded with this process",
+                           "Relation: " + str(_r.get("relation", "")))
 
 for t in files["topics"]:
     for qid in t.get("question_ids") or []:
@@ -851,7 +972,9 @@ for q in files["questions"]:
 for f in files["faculty"]:
     fid = f["id"]
     for l in links_by_faculty[fid]:
-        note = "Tier " + str(l.get("tier", "")) + "; confidence " + str(l.get("confidence", ""))
+        # Iteration 79 (I78-F01): discovery notes show display confidence,
+        # matching researcher pages; canonical confidence stays in payloads.
+        note = "Tier " + str(l.get("tier", "")) + "; confidence " + str(l.get("display_confidence") or l.get("confidence", ""))
         add_discovery_edge(fid, l["field_id"], "Fields mapped to this researcher", note)
     for pid in pubs_by_faculty[fid]:
         p = pub_by_id.get(pid, {})
