@@ -84,14 +84,14 @@ $$ V = -\frac{Q}{\varepsilon_0 S}(d_0+x) + \frac{\sigma x}{\varepsilon_0} $$
 
 ## D. Research methods
 
-- **Solvent-casting / crosslinking and polymerization (candidate MTH addition):** builds responsive and hydrogel networks; limitation — network heterogeneity makes structure–property inference uncertain [CLM-MA00069].
+- **Solvent-casting / crosslinking and polymerization:** builds responsive and hydrogel networks; limitation — network heterogeneity makes structure–property inference uncertain [CLM-MA00069].
 - **Rheometry (MTH-026):** measures storage/loss moduli and gel point; limitation — small-amplitude tests may not predict large-deformation healing performance.
-- **Swelling and deswelling gravimetry (candidate MTH addition):** quantifies equilibrium uptake and kinetics [CLM-MA00069]; limitation — system-specific, sensitive to ionic strength and history.
+- **Swelling and deswelling gravimetry:** quantifies equilibrium uptake and kinetics [CLM-MA00069]; limitation — system-specific, sensitive to ionic strength and history.
 - **Spectroscopy (FTIR MTH-023, NMR MTH-022) and thermal analysis (TGA-FTIR MTH-024):** confirm functional groups and transitions; limitation — bulk averaging hides local network defects.
 - **Microscopy (SEM/TEM MTH-020):** images gel pore structure and self-healed interfaces; limitation — drying artifacts.
-- **Electrical output measurement for TENGs (candidate MTH addition):** voltage/current/charge under defined load [CLM-MA00073]; limitation — no universally agreed protocol until standardisation work [CLM-MA00074].
+- **Electrical output measurement for TENGs:** voltage/current/charge under defined load [CLM-MA00073]; limitation — no universally agreed protocol until standardisation work [CLM-MA00074].
 - **Design of experiments / ANOVA (MTH-006/007):** screens multi-stimulus formulations; limitation — cross-interference between stimuli (QST-MA-52).
-- **Biocompatibility and translation assessment (candidate MTH addition):** NO_CITABLE_DATA_FOUND for a dedicated retrieved protocol; challenges are documented qualitatively [CLM-MA00077].
+- **Biocompatibility and translation assessment (MTH-047):** NO_CITABLE_DATA_FOUND for a dedicated retrieved protocol; challenges are documented qualitatively [CLM-MA00077].
 
 ## E. Technologies and engineering systems
 
@@ -153,7 +153,7 @@ trigger (T / pH / light / field / strain)
 | FLD-BI-05 | related_to | Drug delivery is the downstream home of responsive gels |
 | FLD-MA-08 | related_to | 4D printing uses responsive materials as active layers |
 | FLD-EN-01 | related_to | Triboelectric harvesting supplies self-powered devices |
-| MTH-026, MTH-020, MTH-023 | uses_method | Rheometry, microscopy and spectroscopy characterize response |
+| MTH-026, MTH-020, MTH-023, MTH-047 | uses_method | Rheometry, microscopy, spectroscopy and biocompatibility endpoint testing characterize response |
 | TEC-012 | employs_technology | 3D printing links to 4D/printed soft systems |
 
 **Claim IDs used:** CLM-MA00031, CLM-MA00065, CLM-MA00066, CLM-MA00067, CLM-MA00068, CLM-MA00069, CLM-MA00070, CLM-MA00071, CLM-MA00072, CLM-MA00073, CLM-MA00074, CLM-MA00075, CLM-MA00076, CLM-MA00077.

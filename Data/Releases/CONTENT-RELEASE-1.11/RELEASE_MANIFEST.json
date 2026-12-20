@@ -55,8 +55,8 @@
     },
     {
       "path": "STATUS_SEMANTICS.md",
-      "bytes": 12174,
-      "sha256": "b44194fe8b19d499b657853763a56ddf159e8b9e0f7c2df2e02f40cc19c0f7d4"
+      "bytes": 13667,
+      "sha256": "14ce51f3224592cb6c88d3f76e88072db04d6c8ac443022d4761c2441417755f"
     },
     {
       "path": "VERSION.json",
@@ -65,8 +65,8 @@
     },
     {
       "path": "config/vocabularies.json",
-      "bytes": 137648,
-      "sha256": "a5edb98e4bc11e36957e47fd56c364df999aeaafe4bd21d706daa3e8569e05be"
+      "bytes": 145461,
+      "sha256": "586b4e5c900335f1bf3b1f52ebbf5df3320456f9dc74b6645a6df8574bceec88"
     },
     {
       "path": "derived/doi_status_summary.json",
@@ -230,43 +230,43 @@
     },
     {
       "path": "fields/FLD-MA-01.md",
-      "bytes": 20822,
-      "sha256": "b04252d11bddbcbab78aff7c9572e23ed922c65fbdc9f374fd2fc1f5502995b4"
+      "bytes": 20698,
+      "sha256": "51c78971944036c9058e5bb6082687c7f327fea309ab2f6b52d32fa4a6d00449"
     },
     {
       "path": "fields/FLD-MA-02.md",
-      "bytes": 12612,
-      "sha256": "a780a87110f75ad7477fae4e9eebed36db90b800b8db8694f66c22ae16892903"
+      "bytes": 12587,
+      "sha256": "fa481f3f62ad4e3080cf3e28b2f44172c1b2307849eef7bc35572f0cb650f566"
     },
     {
       "path": "fields/FLD-MA-03.md",
-      "bytes": 13411,
-      "sha256": "fc849fdf084b28afd13dc2f84f0c2589e35f3b63c54fee2882c79ae495f5a34b"
+      "bytes": 13324,
+      "sha256": "554c652d1e17eb32a4c2cf671d6ea3419a5f0676dcb3fd9d3d8afa866220686d"
     },
     {
       "path": "fields/FLD-MA-04.md",
-      "bytes": 13194,
-      "sha256": "46c1f02f3d19e8942ea438715d3b5beb43a202a800d36e94681aed8a98aa3297"
+      "bytes": 13169,
+      "sha256": "7ff06317b2f8c171e52e6673644098dfe4daf5b3f729c3bd3d70479671f8c627"
     },
     {
       "path": "fields/FLD-MA-05.md",
-      "bytes": 16582,
-      "sha256": "29a1b7db659110bdb9fad07a7246a8692e643fdeb894ac3bca45ca5199ec70ac"
+      "bytes": 16483,
+      "sha256": "17d2f2a2fe024b3557ae4aec22bd79e34918be5f0bc2d443e4aa0dad21cb3c66"
     },
     {
       "path": "fields/FLD-MA-06.md",
-      "bytes": 19229,
-      "sha256": "455435e4addec5b158a1a70c2a55e802bbe38a105bc33634d1ca67a6bbe87f6f"
+      "bytes": 19183,
+      "sha256": "bfad800fee9ba1ca7a57c439b63bf1314b4ee729d0dc07d063dd7cfeccbe8b07"
     },
     {
       "path": "fields/FLD-MA-07.md",
-      "bytes": 22199,
-      "sha256": "80ebdd6505d49f8815a3f397fcc3f1e11e760331232687bd2ccb6cc91624cc4f"
+      "bytes": 22059,
+      "sha256": "1217b2a7e453e42f6f436437e9a537282917ee453c94ef8fd6b82c6a017d4e11"
     },
     {
       "path": "fields/FLD-MA-08.md",
-      "bytes": 16963,
-      "sha256": "ad712eda704a23bc2d72e786a469df6146de95dd9ba7caaca718d8a7ab1fccef"
+      "bytes": 16923,
+      "sha256": "4699eeb5a5d214eddeb6da429be78266d942a19e2a85c78257ea988f85000099"
     },
     {
       "path": "fields/FLD-PI-01.md",
@@ -340,8 +340,8 @@
     },
     {
       "path": "fields/FLD-PS-07.md",
-      "bytes": 18566,
-      "sha256": "9f77be39b7c66853845775c93eee38a98fb771b5236739faac8b322ec23c5df3"
+      "bytes": 18618,
+      "sha256": "ad629791b04ff0768b8e9fa6e24983ef0007e94f205486864aa3014b67d8b3f7"
     },
     {
       "path": "fields/FLD-RE-01.md",
@@ -515,8 +515,8 @@
     },
     {
       "path": "registry/relations.jsonl",
-      "bytes": 264485,
-      "sha256": "24a6ed03e8b39f7f8ec333cccffab3d4ddf980402397b1b2974a981c8e310487"
+      "bytes": 267536,
+      "sha256": "416162e63026de1c1c67ff14c2bc8c36a2cfbda64b51c8e1d202f076a6e2f6b2"
     },
     {
       "path": "registry/source_crosswalk.json",

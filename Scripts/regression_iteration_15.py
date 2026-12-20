@@ -125,8 +125,10 @@ check("no document-derived ID is marked registered unless in the register",
 
 # --- Methods/technologies completeness (no fabricated definitions) ----------
 with_def = [m["id"] for m in vocab["methods"] if str(m.get("definition") or "").strip()]
-check("56 of 56 methods carry a definition",
-      len(with_def) == 56 and len(vocab["methods"]) == 56, str(len(with_def)))
+# Iteration 88: vocabulary grew 56 -> 60 by governed registration of
+# MTH-057..060 (DIF-C2 hybrid); exact-count assertion retained at 60.
+check("60 of 60 methods carry a definition",
+      len(with_def) == 60 and len(vocab["methods"]) == 60, str(len(with_def)))
 check("14 of 14 technologies carry a definition (shown as recorded)",
       all(str(t.get("definition") or t.get("description") or "").strip() for t in vocab["technologies"])
       and len(vocab["technologies"]) == 14)

@@ -62,13 +62,13 @@ Reactive oxygen species (ROS) generation is the predominant toxicity mechanism: 
 
 ## D. Research methods
 
-- **Colloidal/chemical synthesis (candidate MTH addition):** control nucleation and growth; limitation — dedicated retrieved source missing; NO_CITABLE_DATA_FOUND for specific recipes and size-control laws.
-- **Electrospinning (candidate MTH addition):** jet-based fiber formation [CLM-MA00029]; limitation — bead formation and scale-up [CLM-MA00038].
+- **Colloidal/chemical synthesis:** control nucleation and growth; limitation — dedicated retrieved source missing; NO_CITABLE_DATA_FOUND for specific recipes and size-control laws.
+- **Electrospinning (MTH-058):** jet-based fiber formation [CLM-MA00029]; limitation — bead formation and scale-up [CLM-MA00038].
 - **Electron microscopy (SEM/TEM, MTH-020):** size/shape/facet imaging; limitation — drying artifacts and sampling bias.
 - **X-ray diffraction (MTH-021) and XPS (MTH-019):** phase and surface chemistry; limitation — surface sensitivity vs bulk representativeness.
-- **Enzyme-kinetics assays (candidate MTH addition):** Michaelis–Menten fitting for nanozymes [CLM-MA00027]; limitation —_active-site heterogeneity.
-- **In vitro/in vivo toxicology and oxidative-stress assays (candidate MTH additions):** ROS, viability, inflammation markers [CLM-MA00032][CLM-MA00033]; limitation — batch-to-batch biological variability and dose-metric inconsistency [CLM-MA00036].
-- **Environmental risk assessment (candidate MTH addition):** PEC/PNEC comparison [CLM-MA00034]; limitation — sparse concentration data.
+- **Enzyme-kinetics assays:** Michaelis–Menten fitting for nanozymes [CLM-MA00027]; limitation —_active-site heterogeneity.
+- **In vitro/in vivo toxicology and oxidative-stress assays:** ROS, viability, inflammation markers [CLM-MA00032][CLM-MA00033]; limitation — batch-to-batch biological variability and dose-metric inconsistency [CLM-MA00036].
+- **Environmental risk assessment:** PEC/PNEC comparison [CLM-MA00034]; limitation — sparse concentration data.
 
 ## E. Technologies and engineering systems
 
@@ -112,7 +112,7 @@ Since 2007, the discovery of intrinsic peroxidase-like activity expanded into a 
 | FLD-RE-07 | related_to | Catalytic materials and deactivation overlap |
 | FLD-BI-05 | related_to | Drug delivery is the downstream application home |
 | FLD-MA-07 | related_to | Nanofillers used in coating formulations |
-| MTH-019, MTH-020, MTH-021 | uses_method | XPS, SEM/TEM, XRD characterization |
+| MTH-019, MTH-020, MTH-021, MTH-058 | uses_method | XPS, SEM/TEM, XRD characterization and electrospinning |
 | TEC-011 | employs_technology | Microfluidic assay integration (minor use) |
 
 **Claim IDs used:** CLM-MA00026, CLM-MA00027, CLM-MA00028, CLM-MA00029, CLM-MA00030, CLM-MA00031, CLM-MA00032, CLM-MA00033, CLM-MA00034, CLM-MA00035, CLM-MA00036, CLM-MA00037, CLM-MA00038.

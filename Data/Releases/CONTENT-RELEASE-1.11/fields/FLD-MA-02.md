@@ -69,7 +69,7 @@ For fibre-reinforced polymers (FRP), properties depend on fibre and matrix prope
 - **Rheometry (MTH-026):** shear and extensional viscosity, first normal-stress difference; limitation — measurement rates may not span processing rates.
 - **CFD and CFD-DEM (MTH-001, MTH-002):** simulation of screw channels, die flow and mold filling; limitation — constitutive-model uncertainty dominates predictions [CLM-MA00018].
 - **Design of experiments / RSM (MTH-006):** optimize process windows; limitation — empirical correlations do not transfer across materials.
-- **Mechanical characterization (candidate MTH addition):** tensile, flexural, fatigue and interfacial tests for FRPs; limitation — specimen preparation and porosity strongly affect results [CLM-MA00021].
+- **Mechanical characterization:** tensile, flexural, fatigue and interfacial tests for FRPs; limitation — specimen preparation and porosity strongly affect results [CLM-MA00021].
 - **LCA (MTH-031):** assess composite recycling routes; limitation — end-of-life data are sparse [CLM-MA00022].
 
 ## E. Technologies and engineering systems

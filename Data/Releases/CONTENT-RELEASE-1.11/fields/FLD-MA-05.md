@@ -65,15 +65,15 @@ in which isomorphic substitution of divalent by trivalent cations gives the bruc
 
 ## D. Research methods
 
-- **Mechanical exfoliation (candidate MTH addition):** produces highest-quality flakes [CLM-MA00053]; limitation — low yield and small lateral size.
-- **Wet chemical oxidation/reduction (candidate MTH addition):** scalable GO/rGO route [CLM-MA00055]; limitation — defect retention and toxic byproducts.
-- **Selective etching (candidate MTH addition):** MAX → MXene conversion [CLM-MA00056]; limitation — HF handling and termination heterogeneity [CLM-MA00057].
-- **Raman spectroscopy (candidate MTH addition):** layer count and defect assessment; no dedicated source retrieved — NO_CITABLE_DATA_FOUND for specific Raman criteria.
+- **Mechanical exfoliation:** produces highest-quality flakes [CLM-MA00053]; limitation — low yield and small lateral size.
+- **Wet chemical oxidation/reduction:** scalable GO/rGO route [CLM-MA00055]; limitation — defect retention and toxic byproducts.
+- **Selective etching:** MAX → MXene conversion [CLM-MA00056]; limitation — HF handling and termination heterogeneity [CLM-MA00057].
+- **Raman spectroscopy:** layer count and defect assessment; no dedicated source retrieved — NO_CITABLE_DATA_FOUND for specific Raman criteria.
 - **Electron microscopy (SEM/TEM, MTH-020):** layer thickness and morphology [CLM-MA00023] (evidence).
 - **X-ray diffraction (MTH-021):** interlayer spacing and phase identity; limitation — preferred orientation effects.
-- **Electrical transport measurements (candidate MTH addition):** mobility and carrier density [CLM-MA00054]; limitation — substrate/contact dominated.
-- **LDH coprecipitation / hydrothermal synthesis and exfoliation (candidate MTH addition):** produce positively charged brucite-like layers with intercalated anions and delaminated nanosheets [CLM-MA00107][CLM-MA00109]; limitation — product charge density and interlayer spacing depend sensitively on cation ratio and synthesis route [CLM-MA00108].
-- **Anion-exchange and interlayer-spacing characterization (candidate MTH addition):** XRD $d_{003}$ spacing plus adsorption/selectivity tests quantify exchange behaviour [CLM-MA00108][CLM-MA00107]; limitation — reported spacing trends disagree across systems, so no universal calibration exists.
+- **Electrical transport measurements:** mobility and carrier density [CLM-MA00054]; limitation — substrate/contact dominated.
+- **LDH coprecipitation / hydrothermal synthesis and exfoliation:** produce positively charged brucite-like layers with intercalated anions and delaminated nanosheets [CLM-MA00107][CLM-MA00109]; limitation — product charge density and interlayer spacing depend sensitively on cation ratio and synthesis route [CLM-MA00108].
+- **Anion-exchange and interlayer-spacing characterization (XRD, MTH-021; adsorption isotherms, MTH-028):** XRD $d_{003}$ spacing plus adsorption/selectivity tests quantify exchange behaviour [CLM-MA00108][CLM-MA00107]; limitation — reported spacing trends disagree across systems, so no universal calibration exists.
 
 ## E. Technologies and engineering systems
 
@@ -119,6 +119,6 @@ The 2004 graphene field-effect paper launched the field's modern era [CLM-MA0005
 | FLD-MA-07 | related_to | Graphene/GO coating fillers |
 | FLD-EN-01 | related_to | Electrode materials for energy conversion/storage |
 | FLD-MA-08 | related_to | Printed electronics uses 2D conductive inks |
-| MTH-020, MTH-021 | uses_method | SEM/TEM and XRD characterization |
+| MTH-020, MTH-021, MTH-028 | uses_method | SEM/TEM, XRD and adsorption-isotherm characterization |
 
 **Claim IDs used:** CLM-MA00052, CLM-MA00053, CLM-MA00054, CLM-MA00055, CLM-MA00056, CLM-MA00057, CLM-MA00058, CLM-MA00059, CLM-MA00060, CLM-MA00061, CLM-MA00062, CLM-MA00063, CLM-MA00064, CLM-MA00107, CLM-MA00108, CLM-MA00109. (CLM-MA00060 records the earlier evidence gap for this subfield.)

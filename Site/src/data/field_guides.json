@@ -4276,6 +4276,18 @@
         "name": "surrogate models",
         "detail": "Surrogate model: a fast, data-derived approximation of an expensive input-output map (simulation or experiment), used in place of the original whenever repeated…",
         "registered": true
+      },
+      {
+        "id": "MTH-059",
+        "name": "soft-sensor regression",
+        "detail": "Soft-sensor regression: estimation of a hard-to-measure quality variable from abundant easy-to-measure process variables, using regression models trained on his…",
+        "registered": true
+      },
+      {
+        "id": "MTH-060",
+        "name": "kernel methods",
+        "detail": "Kernel methods: nonlinear regression and inference methods based on a kernel representation of process data, developed for industrial data that are nonlinear, n…",
+        "registered": true
       }
     ],
     "doc_technologies": [
@@ -4288,7 +4300,7 @@
     ],
     "doc_methods_unregistered": [],
     "doc_technologies_unregistered": [],
-    "registered_method_count": 7,
+    "registered_method_count": 9,
     "registered_technology_count": 1,
     "trends": [
       {
@@ -4392,6 +4404,11 @@
         "id": "MTH-006",
         "name": "RSM/DoE",
         "detail": "Response surface methodology / design of experiments (RSM/DoE): the planned variation of process factors according to a statistical design, and fitting of a res…"
+      },
+      {
+        "id": "MTH-057",
+        "name": "size-exclusion chromatography (SEC/GPC)",
+        "detail": "Size-exclusion chromatography (SEC/GPC): separation of polymer molecules by hydrodynamic size through a porous column, from which number- and weight-average mol…"
       }
     ],
     "technologies": [],
@@ -4419,6 +4436,12 @@
         "name": "reactor experimentation",
         "detail": "Reactor experimentation: controlled experiments in laboratory reactors, electrochemical cells or pilot test rigs in which conversion, reaction rates, selectivit…",
         "registered": true
+      },
+      {
+        "id": "MTH-057",
+        "name": "size-exclusion chromatography (SEC/GPC)",
+        "detail": "Size-exclusion chromatography (SEC/GPC): separation of polymer molecules by hydrodynamic size through a porous column, from which number- and weight-average mol…",
+        "registered": true
       }
     ],
     "doc_technologies": [
@@ -4440,7 +4463,7 @@
       "TEC-002",
       "TEC-014"
     ],
-    "registered_method_count": 4,
+    "registered_method_count": 5,
     "registered_technology_count": 0,
     "trends": [
       {
@@ -4711,6 +4734,11 @@
         "id": "MTH-021",
         "name": "XRD",
         "detail": "X-ray diffraction (XRD): measurement of X-rays scattered by a crystalline sample; peak positions give lattice spacings/phases via Bragg's law and peak intensiti…"
+      },
+      {
+        "id": "MTH-058",
+        "name": "electrospinning",
+        "detail": "Electrospinning: formation of fibres by ejecting a charged jet from a solution or melt surface under electrical forces that overcome surface tension, so the jet…"
       }
     ],
     "technologies": [
@@ -4738,6 +4766,12 @@
         "name": "XRD",
         "detail": "X-ray diffraction (XRD): measurement of X-rays scattered by a crystalline sample; peak positions give lattice spacings/phases via Bragg's law and peak intensiti…",
         "registered": true
+      },
+      {
+        "id": "MTH-058",
+        "name": "electrospinning",
+        "detail": "Electrospinning: formation of fibres by ejecting a charged jet from a solution or melt surface under electrical forces that overcome surface tension, so the jet…",
+        "registered": true
       }
     ],
     "doc_technologies": [
@@ -4758,7 +4792,7 @@
     "doc_technologies_unregistered": [
       "TEC-012"
     ],
-    "registered_method_count": 3,
+    "registered_method_count": 4,
     "registered_technology_count": 1,
     "trends": [],
     "trend_count": 0,
@@ -5012,6 +5046,11 @@
         "id": "MTH-021",
         "name": "XRD",
         "detail": "X-ray diffraction (XRD): measurement of X-rays scattered by a crystalline sample; peak positions give lattice spacings/phases via Bragg's law and peak intensiti…"
+      },
+      {
+        "id": "MTH-028",
+        "name": "adsorption isotherms",
+        "detail": "Adsorption isotherms: equilibrium relations q(p) or q(c) between the amount adsorbed per unit adsorbent (q) and the fluid-phase pressure/concentration at fixed…"
       }
     ],
     "technologies": [],
@@ -5026,6 +5065,12 @@
         "id": "MTH-021",
         "name": "XRD",
         "detail": "X-ray diffraction (XRD): measurement of X-rays scattered by a crystalline sample; peak positions give lattice spacings/phases via Bragg's law and peak intensiti…",
+        "registered": true
+      },
+      {
+        "id": "MTH-028",
+        "name": "adsorption isotherms",
+        "detail": "Adsorption isotherms: equilibrium relations q(p) or q(c) between the amount adsorbed per unit adsorbent (q) and the fluid-phase pressure/concentration at fixed…",
         "registered": true
       }
     ],
@@ -5048,7 +5093,7 @@
       "TEC-012",
       "TEC-014"
     ],
-    "registered_method_count": 2,
+    "registered_method_count": 3,
     "registered_technology_count": 0,
     "trends": [],
     "trend_count": 0,
@@ -5199,6 +5244,12 @@
         "name": "rheometry",
         "detail": "Rheometry: controlled measurement of flow and deformation — viscosity, viscoelastic moduli, yield stress and relaxation spectra — as a function of shear rate/st…",
         "registered": true
+      },
+      {
+        "id": "MTH-047",
+        "name": "biocompatibility endpoint testing",
+        "detail": "Biocompatibility endpoint testing: selection and conduct of biological evaluation endpoints (such as cytotoxicity, sensitisation and irritation) appropriate to…",
+        "registered": true
       }
     ],
     "doc_technologies": [
@@ -5220,7 +5271,7 @@
       "TEC-011",
       "TEC-012"
     ],
-    "registered_method_count": 7,
+    "registered_method_count": 8,
     "registered_technology_count": 0,
     "trends": [
       {
@@ -5468,6 +5519,11 @@
         "id": "MTH-020",
         "name": "SEM/TEM",
         "detail": "Scanning/transmission electron microscopy (SEM/TEM): electron-beam imaging techniques — SEM scans a focused beam over a surface to image morphology and composit…"
+      },
+      {
+        "id": "MTH-006",
+        "name": "RSM/DoE",
+        "detail": "Response surface methodology / design of experiments (RSM/DoE): the planned variation of process factors according to a statistical design, and fitting of a res…"
       }
     ],
     "technologies": [
@@ -5478,6 +5534,12 @@
       }
     ],
     "doc_methods": [
+      {
+        "id": "MTH-006",
+        "name": "RSM/DoE",
+        "detail": "Response surface methodology / design of experiments (RSM/DoE): the planned variation of process factors according to a statistical design, and fitting of a res…",
+        "registered": true
+      },
       {
         "id": "MTH-020",
         "name": "SEM/TEM",
@@ -5501,7 +5563,7 @@
     ],
     "doc_methods_unregistered": [],
     "doc_technologies_unregistered": [],
-    "registered_method_count": 2,
+    "registered_method_count": 3,
     "registered_technology_count": 1,
     "trends": [],
     "trend_count": 0,

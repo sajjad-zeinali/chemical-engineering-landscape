@@ -617,6 +617,53 @@
       ]
     },
     {
+      "id": "MTH-057",
+      "term": "size-exclusion chromatography (SEC/GPC)",
+      "kind": "method",
+      "gloss": "Separation of polymer molecules by hydrodynamic size through a porous column, from which number- and weight-average molar masses and the molar-mass distribution are determined against calibration standards.",
+      "href": "methods/MTH-057/",
+      "keys": [
+        "size-exclusion chromatography (SEC/GPC)",
+        "SEC",
+        "GPC",
+        "gel permeation chromatography"
+      ]
+    },
+    {
+      "id": "MTH-058",
+      "term": "electrospinning",
+      "kind": "method",
+      "gloss": "Formation of fibres by ejecting a charged jet from a solution or melt surface under electrical forces that overcome surface tension, so the jet stretches and dries into a fibre of nanometre-scale diameter.",
+      "href": "methods/MTH-058/",
+      "keys": [
+        "electrospinning",
+        "electrospun nanofibres"
+      ]
+    },
+    {
+      "id": "MTH-059",
+      "term": "soft-sensor regression",
+      "kind": "method",
+      "gloss": "Estimation of a hard-to-measure quality variable from abundant easy-to-measure process variables, using regression models trained on historical plant data stored in process information systems.",
+      "href": "methods/MTH-059/",
+      "keys": [
+        "soft-sensor regression",
+        "soft sensors",
+        "data-driven soft sensors"
+      ]
+    },
+    {
+      "id": "MTH-060",
+      "term": "kernel methods",
+      "kind": "method",
+      "gloss": "Nonlinear regression and inference methods based on a kernel representation of process data, developed for industrial data that are nonlinear, nonstationary, ill-conditioned, autocorrelated and cross-correlated.",
+      "href": "methods/MTH-060/",
+      "keys": [
+        "kernel methods",
+        "kernel-based soft-sensor methods"
+      ]
+    },
+    {
       "id": "TEC-001",
       "term": "fluidized/spouted bed",
       "kind": "technology",

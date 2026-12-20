@@ -68,7 +68,7 @@ where $\Delta[M]$ is consumed monomer and $[RX]_0$ the initial initiator (alkyl 
 
 ### B.5 Structure, characterization and blends
 
-Molar-mass averages ($M_n$, $M_w$, $M_z$) and their ratio are the standard descriptors of a polymer sample; they are measured by size-exclusion chromatography (SEC/GPC; no registered MTH ID — candidate vocabulary addition), light/neutron scattering, sedimentation, and supplemented by NMR (MTH-022), FTIR (MTH-023) and thermal methods [CLM-MA00009].
+Molar-mass averages ($M_n$, $M_w$, $M_z$) and their ratio are the standard descriptors of a polymer sample; they are measured by size-exclusion chromatography (SEC/GPC, MTH-057), light/neutron scattering, sedimentation, and supplemented by NMR (MTH-022), FTIR (MTH-023) and thermal methods [CLM-MA00009].
 
 **Blend thermodynamics (SUB-MA-01-03).** Retrieved sources now support this subfield (CLM-MA00103–CLM-MA00106), which was previously an evidence gap. Flory–Huggins theory writes the mixing free energy of a binary blend as
 
@@ -97,13 +97,13 @@ Established directions (step-growth statistics, copolymer equation, ATRP) sit be
 ## D. Research methods
 
 - **Kinetic experimentation (reactor experimentation, MTH-030):** measure monomer conversion and rate constants to test mechanistic models; limitation — heat/mass-transfer artifacts in viscous media can masquerade as kinetic effects.
-- **Molar-mass analysis (SEC/GPC; candidate MTH addition):** yields $M_n$, $M_w$ and MMD; limitation — calibration against linear standards biases branched polymers (CLM-MA00009).
-- **Scattering and sedimentation (candidate MTH additions):** absolute molar-mass and size determination; limitation — model-dependent interpretation of shape.
+- **Molar-mass analysis (SEC/GPC, MTH-057):** yields $M_n$, $M_w$ and MMD; limitation — calibration against linear standards biases branched polymers (CLM-MA00009).
+- **Scattering and sedimentation:** absolute molar-mass and size determination; limitation — model-dependent interpretation of shape.
 - **Spectroscopy (NMR MTH-022, FTIR MTH-023):** composition, tacticity and end-group structure; limitation — sensitivity to minor defects.
-- **Reactivity-ratio estimation (experimental + nonlinear fitting; candidate MTH addition):** low-conversion composition data fitted to Mayo–Lewis; limitation — composition drift biases estimates even below 5% conversion [CLM-MA00006].
+- **Reactivity-ratio estimation (experimental + nonlinear fitting):** low-conversion composition data fitted to Mayo–Lewis; limitation — composition drift biases estimates even below 5% conversion [CLM-MA00006].
 - **Design of experiments / RSM (MTH-006):** optimize polymerization conditions; limitation — empirical, does not replace mechanism.
-- **Blend thermodynamics / SANS-RPA (candidate MTH addition):** extract $\chi$ from composition fluctuations in a blend melt, or from interfacial width in phase-separated films [CLM-MA00104]; limitation — method-, composition- and temperature-dependent values are not directly interchangeable.
-- **Compatibilization and morphology control (candidate MTH addition):** add block or reactive copolymers during melt blending to lower interfacial tension, suppress coalescence and refine droplets [CLM-MA00106]; limitation — co-continuous morphologies are transient intermediate states that relax toward matrix/droplet at equilibrium [CLM-MA00106].
+- **Blend thermodynamics / SANS-RPA:** extract $\chi$ from composition fluctuations in a blend melt, or from interfacial width in phase-separated films [CLM-MA00104]; limitation — method-, composition- and temperature-dependent values are not directly interchangeable.
+- **Compatibilization and morphology control:** add block or reactive copolymers during melt blending to lower interfacial tension, suppress coalescence and refine droplets [CLM-MA00106]; limitation — co-continuous morphologies are transient intermediate states that relax toward matrix/droplet at equilibrium [CLM-MA00106].
 
 ## E. Technologies and engineering systems
 
@@ -148,7 +148,7 @@ Over the last two decades, controlled/living radical polymerization transformed 
 | FLD-TF-05 | related_to | Melt rheology explained by molecular structure here |
 | FLD-MA-02 | related_to | Processing converts the polymers designed here |
 | FLD-MA-06 | related_to | Functional/responsive polymers use these synthesis tools |
-| MTH-022, MTH-023, MTH-030 | uses_method | Spectroscopy and reactor experimentation |
+| MTH-022, MTH-023, MTH-030, MTH-057 | uses_method | Spectroscopy, reactor experimentation and SEC/GPC molar-mass analysis |
 | PRC-010 | implemented_as | Injection moulding of synthesized polymers (primary home FLD-MA-02) |
 
 **Claim IDs used:** CLM-MA00001, CLM-MA00002, CLM-MA00003, CLM-MA00004, CLM-MA00005, CLM-MA00006, CLM-MA00007, CLM-MA00008, CLM-MA00009, CLM-MA00010, CLM-MA00011, CLM-MA00012, CLM-MA00013, CLM-MA00103, CLM-MA00104, CLM-MA00105, CLM-MA00106. 

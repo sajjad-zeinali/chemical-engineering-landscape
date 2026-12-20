@@ -74,7 +74,7 @@ Hierarchical zeolites add meso-/macropores to intrinsic microporosity by templat
 - **Microscopy (SEM/TEM, MTH-020):** visualizing hierarchical pore networks [CLM-MA00018] (evidence); limitation — local rather than bulk representativeness.
 - **Adsorption isotherms (MTH-028) and breakthrough tests (MTH-029):** capacity and dynamic performance; limitation — equilibrium data do not fix kinetics.
 - **Electron microscopy/spectroscopy (MTH-019):** active-site environment; limitation — beam damage in frameworks.
-- **Diffusion measurements (candidate MTH addition):** effective diffusivity in hierarchical pores; limitation — multi-scale transport coupling [CLM-MA00049].
+- **Diffusion measurements:** effective diffusivity in hierarchical pores; limitation — multi-scale transport coupling [CLM-MA00049].
 
 ## E. Technologies and engineering systems
 

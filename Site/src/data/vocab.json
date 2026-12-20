@@ -1393,6 +1393,112 @@
         "SRC-PS0037"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
+    },
+    {
+      "id": "MTH-057",
+      "name": "size-exclusion chromatography (SEC/GPC)",
+      "kind": "experimental",
+      "aliases": [
+        "SEC",
+        "GPC",
+        "gel permeation chromatography"
+      ],
+      "definition": "Size-exclusion chromatography (SEC/GPC): separation of polymer molecules by hydrodynamic size through a porous column, from which number- and weight-average molar masses and the molar-mass distribution are determined against calibration standards.",
+      "educational": {
+        "operating_principle": "Molecules are separated by their access to the pores of a column packing: larger hydrodynamic volumes are excluded from small pores and elute earlier, while smaller molecules penetrate more pore volume and elute later. Elution volume is related to molar mass through a calibration curve built from standards, and detector traces are integrated to give molar-mass averages and distributions. This size-exclusion mechanism is distinct from the adsorptive or partition retention of general chromatography (MTH-027).",
+        "engineering_purpose": "To determine Mn, Mw and the molar-mass distribution of polymers, linking synthesis conditions to processing behaviour and end properties (FLD-MA-01).",
+        "applications": "Molar-mass analysis in polymer science and engineering (FLD-MA-01), where spectroscopy (MTH-022, MTH-023) gives composition and structure and SEC/GPC gives the chain-length distribution.",
+        "limitations": "Calibration against linear standards biases branched polymers, because elution depends on hydrodynamic volume rather than molar mass alone; values are therefore calibration-relative, not absolute (FLD-MA-01 Section D).",
+        "related_concepts": [
+          "MTH-027",
+          "MTH-022",
+          "FLD-MA-01"
+        ],
+        "prerequisites": "Molar-mass averages (Mn, Mw) and distributions; calibration-curve reasoning."
+      },
+      "source_ids": [
+        "SRC-RE0024",
+        "SRC-MA0003"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
+    },
+    {
+      "id": "MTH-058",
+      "name": "electrospinning",
+      "kind": "experimental",
+      "aliases": [
+        "electrospun nanofibres"
+      ],
+      "definition": "Electrospinning: formation of fibres by ejecting a charged jet from a solution or melt surface under electrical forces that overcome surface tension, so the jet stretches and dries into a fibre of nanometre-scale diameter.",
+      "educational": {
+        "operating_principle": "A strong electric field draws a charged jet from the polymer solution or melt; the jet stretches as solvent evaporates (or the melt solidifies) and is collected as a fibre. Solution properties, applied voltage, flow rate and collector geometry are the main levers controlling fibre morphology.",
+        "engineering_purpose": "To produce nanometre-diameter fibres whose morphology is controlled through process variables, for filtration membranes, catalytic supports, biomedical scaffolds, sensing and related fibre applications (FLD-MA-03).",
+        "applications": "Nanofibre formation in nanomaterials (FLD-MA-03); electrospun fibres are used in filtration membranes, catalytic supports, biomedical scaffolds, energy components and sensing devices, and commercial products and scale-up equipment exist.",
+        "limitations": "Bead formation can occur along fibres, and scale-up from single-jet laboratory operation remains a practical constraint; morphology depends jointly on solution, voltage, flow-rate and collector settings (FLD-MA-03 Section D).",
+        "related_concepts": [
+          "FLD-MA-03"
+        ],
+        "prerequisites": "Polymer solutions/melts and electric-field basics; fibre morphology characterisation (MTH-020)."
+      },
+      "source_ids": [
+        "SRC-MA0046",
+        "SRC-MA0047",
+        "SRC-MA0048"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
+    },
+    {
+      "id": "MTH-059",
+      "name": "soft-sensor regression",
+      "kind": "data-driven",
+      "aliases": [
+        "soft sensors",
+        "data-driven soft sensors"
+      ],
+      "definition": "Soft-sensor regression: estimation of a hard-to-measure quality variable from abundant easy-to-measure process variables, using regression models trained on historical plant data stored in process information systems.",
+      "educational": {
+        "operating_principle": "Historical data link secondary (easy-to-measure) process variables to primary quality variables that cannot be measured online. Regression models of white-box (model-driven), black-box (data-driven) or gray-box (hybrid) type learn this mapping from plant history stored in process information systems and then infer the quality variable during operation.",
+        "engineering_purpose": "To infer quality variables needed for monitoring and control when direct online measurement is unavailable, supporting process monitoring and fault diagnosis in FLD-PS-07.",
+        "applications": "Process monitoring, soft sensing and fault diagnosis (FLD-PS-07), where latent-space monitoring (MTH-008, MTH-009) and deep time-series models (MTH-011, MTH-012) complement regression-based soft sensors.",
+        "limitations": "Models drift outside their training region as plants, feeds or operating modes change, so soft-sensor estimates must be revalidated against laboratory or reference measurements (FLD-PS-07 Section D).",
+        "related_concepts": [
+          "MTH-008",
+          "MTH-009",
+          "MTH-060",
+          "FLD-PS-07"
+        ],
+        "prerequisites": "Regression fundamentals (PLS, MTH-009) and process-data handling."
+      },
+      "source_ids": [
+        "SRC-PS0014",
+        "SRC-PS0015"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
+    },
+    {
+      "id": "MTH-060",
+      "name": "kernel methods",
+      "kind": "data-driven",
+      "aliases": [
+        "kernel-based soft-sensor methods"
+      ],
+      "definition": "Kernel methods: nonlinear regression and inference methods based on a kernel representation of process data, developed for industrial data that are nonlinear, nonstationary, ill-conditioned, autocorrelated and cross-correlated.",
+      "educational": {
+        "operating_principle": "Kernel representations let linear techniques operate in a transformed feature space, so nonlinear relationships between measured process variables and quality variables can be modelled without explicitly constructing that feature space. Kernel-based soft sensors were reviewed specifically as a response to nonlinear, nonstationary, ill-conditioned, autocorrelated and cross-correlated industrial data.",
+        "engineering_purpose": "To perform nonlinear inferential sensing and monitoring in FLD-PS-07 where linear latent-variable models (MTH-008, MTH-009) are inadequate.",
+        "applications": "Kernel-based soft sensing for process monitoring and fault diagnosis (FLD-PS-07), alongside soft-sensor regression (MTH-059) and deep time-series models (MTH-011, MTH-012).",
+        "limitations": "Reliability deteriorates for ill-conditioned and strongly autocorrelated process data, and estimates drift outside the training region; kernel choice and parameter settings require validation on plant data (FLD-PS-07 Section D).",
+        "related_concepts": [
+          "MTH-059",
+          "MTH-009",
+          "FLD-PS-07"
+        ],
+        "prerequisites": "Linear regression and latent-variable basics (PLS, MTH-009); kernel functions as nonlinear mappings."
+      },
+      "source_ids": [
+        "SRC-PS0017"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     }
   ],
   "technologies": [

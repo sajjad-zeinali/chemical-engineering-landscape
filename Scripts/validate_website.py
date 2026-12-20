@@ -65,6 +65,12 @@ _meta_rel = load("Site/src/data/meta.json").get("release_id", "")
 _rel_pubs_path = os.path.join("Data", "Releases", _meta_rel, "publications", "publications.json")
 n_pub_pages = (sum(1 for p in load(_rel_pubs_path) if not p.get("superseded_by"))
                if _meta_rel and os.path.exists(_rel_pubs_path) else len(pubs))
+# Iteration 88 (DIF-C2 hybrid): method-page expectation likewise follows the
+# authoritative release vocabulary (the builder's source), not the frozen
+# Phase-3 lineage copy under Data/, whose method count predates MTH-057..060.
+_rel_vocab_path = os.path.join("Data", "Releases", _meta_rel, "config", "vocabularies.json") if _meta_rel else ""
+if _meta_rel and os.path.exists(_rel_vocab_path):
+    methods = load(_rel_vocab_path)["methods"]
 expected = {
   "field pages": ("fields/FLD-*.md".replace("*.md","*/index.html"), len(fields)),
   "faculty pages": ("faculty/*/index.html", len(faculty)),

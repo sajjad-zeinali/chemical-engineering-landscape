@@ -85,14 +85,14 @@ $$ f(x) \approx \phi_0 + \sum_{i=1}^{m}\phi_i $$
 
 | Method (vocab ID) | Investigates | Limitation |
 |---|---|---|
-| Soft-sensor regression (candidate MTH; white/black/gray taxonomy [CLM-PS00079]) | Infer quality variables [CLM-PS00080] | Drift outside training region (QST-PS-26) |
+| Soft-sensor regression (MTH-059; white/black/gray taxonomy [CLM-PS00079]) | Infer quality variables [CLM-PS00080] | Drift outside training region (QST-PS-26) |
 | PCA / PLS monitoring (MTH-008 / MTH-009) | Latent-space deviation detection [CLM-PS00084][CLM-PS00085] | Linear/stationary assumptions |
-| Kernel methods (candidate MTH) | Nonlinear, nonstationary inference [CLM-PS00083] | Ill-conditioned/autocorrelated data |
+| Kernel methods (MTH-060) | Nonlinear, nonstationary inference [CLM-PS00083] | Ill-conditioned/autocorrelated data |
 | Deep learning (CNN/Transformer MTH-011, LSTM MTH-012) | High-dimensional time series [CLM-PS00082][CLM-PS00088] | Labelled-fault scarcity (QST-PS-29) |
 | Tree ensembles (XGBoost/RF MTH-015) and surrogate models (MTH-017) | Nonlinear mapping and emulation | Interpretability and extrapolation |
 | SHAP explanations (MTH-016) | Feature attribution [CLM-PS00088][CLM-PS00090] | Explains model, not causality; trust unverified |
 | State estimation (Kalman/MHE, shared with FLD-PS-03) | Inferential sensing [CLM-PS00091] | Linear/Gaussian assumptions |
-| Tennessee Eastman benchmark testing (candidate MTH) | Method comparison [CLM-PS00092] | Simulation, not plant proof |
+| Tennessee Eastman benchmark testing | Method comparison [CLM-PS00092] | Simulation, not plant proof |
 
 ## E. Technologies and engineering systems
 
@@ -153,6 +153,7 @@ plant sensors -> historian/DCS -> pre-treatment -> [PCA/PLS | kernel | deep mode
 | FLD-PS-05 | related_to | Early fault detection supports process safety |
 | MTH-008, MTH-009 | uses_method | PCA and PLS monitoring |
 | MTH-011, MTH-012, MTH-016 | uses_method | Deep time-series models and SHAP attribution |
+| MTH-059, MTH-060 | uses_method | Soft-sensor regression and kernel methods |
 | TEC-014 | employs_technology | Digital-twin platform integration |
 
 **Claim IDs used:** CLM-PS00016, CLM-PS00017, CLM-PS00019, CLM-PS00024, CLM-PS00033, CLM-PS00079, CLM-PS00080, CLM-PS00081, CLM-PS00082, CLM-PS00083, CLM-PS00084, CLM-PS00085, CLM-PS00086, CLM-PS00087, CLM-PS00088, CLM-PS00089, CLM-PS00090, CLM-PS00091, CLM-PS00092.

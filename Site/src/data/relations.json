@@ -9612,5 +9612,128 @@
     ],
     "confidence": "DOCUMENTED",
     "notes": "CONTENT-RELEASE-1.11,: registered from FLD-PS-04 cross-reference row (energy-system optimization) with CLM-PS00055;. Target is a field, hence related_to not serves_application."
+  },
+  {
+    "from_id": "FLD-MA-01",
+    "relation": "uses_method",
+    "to_id": "MTH-057",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-MA-01.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.11",
+        "claims_on_sentence": [
+          "CLM-MA00009"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "CONTENT-RELEASE-1.11 amendment, DIF-C2 hybrid: registered from FLD-MA-01 Section D molar-mass analysis (SEC/GPC, MTH-057), formerly candidate-MTH prose. Claim CLM-MA00009."
+  },
+  {
+    "from_id": "FLD-MA-03",
+    "relation": "uses_method",
+    "to_id": "MTH-058",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-MA-03.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.11",
+        "claims_on_sentence": [
+          "CLM-MA00029",
+          "CLM-MA00038",
+          "CLM-MA00030"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "CONTENT-RELEASE-1.11 amendment, DIF-C2 hybrid: registered from FLD-MA-03 Section D electrospinning (MTH-058), formerly candidate-MTH prose. Claims CLM-MA00029, CLM-MA00030, CLM-MA00038."
+  },
+  {
+    "from_id": "FLD-PS-07",
+    "relation": "uses_method",
+    "to_id": "MTH-059",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-PS-07.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.11",
+        "claims_on_sentence": [
+          "CLM-PS00079",
+          "CLM-PS00080"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "CONTENT-RELEASE-1.11 amendment, DIF-C2 hybrid: registered from FLD-PS-07 Section D soft-sensor regression (MTH-059), formerly candidate-MTH prose. Claims CLM-PS00079, CLM-PS00080."
+  },
+  {
+    "from_id": "FLD-PS-07",
+    "relation": "uses_method",
+    "to_id": "MTH-060",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-PS-07.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.11",
+        "claims_on_sentence": [
+          "CLM-PS00083"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "CONTENT-RELEASE-1.11 amendment, DIF-C2 hybrid: registered from FLD-PS-07 Section D kernel methods (MTH-060), formerly candidate-MTH prose. Claim CLM-PS00083."
+  },
+  {
+    "from_id": "FLD-MA-05",
+    "relation": "uses_method",
+    "to_id": "MTH-028",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-MA-05.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.11",
+        "claims_on_sentence": [
+          "CLM-MA00107",
+          "CLM-MA00108"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "CONTENT-RELEASE-1.11 amendment, DIF-C2 hybrid: cross-reference from FLD-MA-05 Section D anion-exchange characterisation (adsorption/selectivity tests, MTH-028). Claims CLM-MA00107, CLM-MA00108."
+  },
+  {
+    "from_id": "FLD-MA-06",
+    "relation": "uses_method",
+    "to_id": "MTH-047",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-MA-06.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.11",
+        "claims_on_sentence": [
+          "CLM-MA00077"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "CONTENT-RELEASE-1.11 amendment, DIF-C2 hybrid: cross-reference from FLD-MA-06 Section D biocompatibility assessment (MTH-047). Claim CLM-MA00077."
+  },
+  {
+    "from_id": "FLD-MA-08",
+    "relation": "uses_method",
+    "to_id": "MTH-006",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-MA-08.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.11",
+        "claims_on_sentence": [
+          "CLM-MA00092"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "CONTENT-RELEASE-1.11 amendment, DIF-C2 hybrid: cross-reference from FLD-MA-08 Section D process parameter studies (design of experiments, MTH-006). Claim CLM-MA00092."
   }
 ]

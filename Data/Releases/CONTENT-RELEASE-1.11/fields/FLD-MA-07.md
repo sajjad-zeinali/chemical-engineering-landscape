@@ -80,16 +80,16 @@ $$ W_{12} = \gamma_1 + \gamma_2 - \gamma_{12} $$
 
 ## D. Research methods
 
-- **Coating formulation and casting (candidate MTH addition):** disperses filler into binder [CLM-MA00087]; limitation — dispersion quality controls barrier performance and is hard to quantify in situ [CLM-MA00080].
+- **Coating formulation and casting:** disperses filler into binder [CLM-MA00087]; limitation — dispersion quality controls barrier performance and is hard to quantify in situ [CLM-MA00080].
 - **Rheometry (MTH-026):** yield stress and viscosity of formulated products [CLM-MA00082]; dedicated modifier chemistry is HEUR/HASE/HMHEC [CLM-MA00111]; limitation — a single viscosity point is uninformative, so controlled-stress measurement over a wide stress range is required [CLM-MA00112].
-- **Controlled-stress rheometry and shear-stress mapping (candidate MTH addition):** identify the stress regions controlling brushing, leveling, sagging and sedimentation; an oscillatory method directly measures yield stress, and correlations were built on thirteen commercial semigloss latex paints [CLM-MA00112]; limitation — shear stress, not shear rate, is the independent variable, so conventional QC viscometers can mislead [CLM-MA00112].
-- **Adhesive joint testing (candidate MTH addition):** single-lap/hybrid joint mechanical testing and surface preparation assessment for polymer–metal and polymer–polymer joints [CLM-MA00110]; limitation — joint strength is sensitive to environment and geometry, so results are not transferable without qualification [CLM-MA00110].
-- **Electrochemical tests (candidate MTH addition):** potentiodynamic polarisation/EIS probe protection; NO_CITABLE_DATA_FOUND for a dedicated retrieved protocol in this batch (mechanisms are described at review level [CLM-MA00079]).
+- **Controlled-stress rheometry and shear-stress mapping (MTH-026):** identify the stress regions controlling brushing, leveling, sagging and sedimentation; an oscillatory method directly measures yield stress, and correlations were built on thirteen commercial semigloss latex paints [CLM-MA00112]; limitation — shear stress, not shear rate, is the independent variable, so conventional QC viscometers can mislead [CLM-MA00112].
+- **Adhesive joint testing:** single-lap/hybrid joint mechanical testing and surface preparation assessment for polymer–metal and polymer–polymer joints [CLM-MA00110]; limitation — joint strength is sensitive to environment and geometry, so results are not transferable without qualification [CLM-MA00110].
+- **Electrochemical tests:** potentiodynamic polarisation/EIS probe protection; NO_CITABLE_DATA_FOUND for a dedicated retrieved protocol in this batch (mechanisms are described at review level [CLM-MA00079]).
 - **Microscopy (SEM/TEM MTH-020):** images filler dispersion and defect population [CLM-MA00080]; limitation — local sampling.
 - **Surface analysis (XPS MTH-019, FTIR MTH-023):** functionalisation and surface chemistry [CLM-MA00079]; limitation — surface vs bulk representativeness.
 - **Statistical DoE/ANOVA (MTH-006/007):** screens additive interactions [CLM-MA00087]; limitation — many interacting variables.
-- **Ink formulation testing (candidate MTH addition):** particle-size distribution, surface tension, rheology and dispersion stability screen surfactant HLB and polymeric-dispersant coverage in pigment-based aqueous inks [CLM-MA00114]; limitation — stability and Newtonian behaviour are system-specific, not universal targets.
-- **Detergent-builder evaluation (candidate MTH addition):** ion-exchange/chelating capacity and surfactant compatibility tests for Ca²⁺/Mg²⁺ hardness removal [CLM-MA00113]; limitation — performance depends on water hardness and formulation matrix.
+- **Ink formulation testing:** particle-size distribution, surface tension, rheology and dispersion stability screen surfactant HLB and polymeric-dispersant coverage in pigment-based aqueous inks [CLM-MA00114]; limitation — stability and Newtonian behaviour are system-specific, not universal targets.
+- **Detergent-builder evaluation:** ion-exchange/chelating capacity and surfactant compatibility tests for Ca²⁺/Mg²⁺ hardness removal [CLM-MA00113]; limitation — performance depends on water hardness and formulation matrix.
 
 ## E. Technologies and engineering systems
 

@@ -87,12 +87,12 @@ $$ \tau_w \approx \frac{4Q\mu}{\pi R^3} $$
 
 ## D. Research methods
 
-- **Process parameter studies (candidate MTH addition):** sweep $P,v,h,t$ [CLM-MA00092]; limitation — no registered numeric SLS window (`no citable data in the consulted sources`).
+- **Process parameter studies (MTH-006):** sweep $P,v,h,t$ [CLM-MA00092]; limitation — no registered numeric SLS window (`no citable data in the consulted sources`).
 - **Density/microstructure characterization (SEM/TEM MTH-020):** porosity and lack-of-fusion defects [CLM-MA00092]; limitation — local sampling and sectioning artifacts.
-- **Mechanical testing (candidate MTH addition):** tensile/fatigue qualification [CLM-MA00092]; limitation — machine/material specificity.
+- **Mechanical testing:** tensile/fatigue qualification [CLM-MA00092]; limitation — machine/material specificity.
 - **Rheometry (MTH-026):** bioink and functional-ink printability [CLM-MA00098][CLM-MA00095]; limitation — printability is not captured by a single viscosity.
-- **Electrical characterization (candidate MTH addition):** mobility extraction and stability testing [CLM-MA00096]; limitation — contact resistance and humidity confounds.
-- **Cell-viability assays (candidate MTH addition):** post-print survival [CLM-MA00098]; limitation — batch variability.
+- **Electrical characterization:** mobility extraction and stability testing [CLM-MA00096]; limitation — contact resistance and humidity confounds.
+- **Cell-viability assays:** post-print survival [CLM-MA00098]; limitation — batch variability.
 - **In-situ monitoring (shared with FLD-PS-07):** QST-MA-70 open; no verified signal validated here.
 
 ## E. Technologies and engineering systems
@@ -155,7 +155,7 @@ ink: functional ink -> substrate -> transistor/sensor/display           CLM-MA00
 | FLD-BI-05 | related_to | Bioprinted constructs target regenerative medicine/tissue models |
 | FLD-PS-07 | related_to | In-situ monitoring and fault diagnosis support build qualification |
 | TEC-012 | employs_technology | 3D printer is the central enabling technology |
-| MTH-026, MTH-020 | uses_method | Rheometry and microscopy assess inks/bioinks and defects |
+| MTH-026, MTH-020, MTH-006 | uses_method | Rheometry, microscopy and design-of-experiments parameter studies assess inks/bioinks and defects |
 
 **Claim IDs used:** CLM-MA00089, CLM-MA00090, CLM-MA00091, CLM-MA00092, CLM-MA00093, CLM-MA00094, CLM-MA00095, CLM-MA00096, CLM-MA00097, CLM-MA00098, CLM-MA00099, CLM-MA00100, CLM-MA00101, CLM-MA00102.
 
