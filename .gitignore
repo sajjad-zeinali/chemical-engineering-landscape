@@ -39,6 +39,8 @@ Reports/**/_external_cache.json
 # Scripts/build_website_data.py (see CONTRIBUTING builder-first flow).
 # Site/public/downloads/ and Site/public/favicon.svg stay tracked on purpose.
 Site/src/data/*.json
+!Site/src/data/meta.json
+!Site/src/data/educational-layer-1.2.json
 Site/public/search-index.json
 Site/public/search-index/
 Site/public/compare-index.json
