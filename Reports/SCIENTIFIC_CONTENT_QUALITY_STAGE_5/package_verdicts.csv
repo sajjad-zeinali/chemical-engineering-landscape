@@ -1,0 +1,26 @@
+id,verdict,severity_origin,evidence_basis
+R-01,RESOLVED,P1,Link SECONDARY evidence withdrawn; PUB-0106/0107 UNVERIFIED_ATTRIBUTION detached; count 0; surname census 147/147 clean; CORR-0081
+R-02,PARTIALLY_RESOLVED,P1,Link SECONDARY; PUB-0097 UNVERIFIED_ATTRIBUTION excluded from counts (4->3); tier still leans on signals over unverifiable sole evidence; CORR-0083
+R-03,RESOLVED,P3,Overlay PUB-0015 = AUTHORSHIP_VERIFIED (Crossref exact match)
+R-04,RESOLVED,P2,PUB-0118 AUTHORSHIP_PARTIALLY_VERIFIED concordant file/overlay/derived
+R-06,RESOLVED,P2,PI-08->PRC-001 related_to only; no implemented_as remains
+R-10,RESOLVED,P2,CLM-RE00015/11 sources now SRC-TF0017+Fogler locator (textbook passage not re-inspected)
+R-14,RESOLVED,P3,Overlay authoritative_counts == recomputed (1005/521/1310/893)
+R-16,RESOLVED,P3,SRC-MA0049 third author added; edition-year tail deferred (non-blocking)
+R-17,RESOLVED,P3,SRC-BI0027 locator disambiguation mirrors CORR-0032 note on BI0026
+R-18,RESOLVED,P3,Doc cross-ref labels synced to related_to (MA-03/EM-04)
+R-22,RESOLVED,P3,Locators tightened (CLM-BI00095, CLM-EN00054)
+R-23,RESOLVED,P2,MTH-061..066 registered with sources/educational; 8 uses_method edges present
+R-24,RESOLVED,P2,TEC-002 harmonised sourced-range definition (vocab; gloss regenerated at transfer)
+R-25,RESOLVED,P2,TRD-0009 narrowed maturity + STPA gap sentence
+R-26,RESOLVED,P2,TRD-0010/0011 maturity labels downgraded
+R-27,RESOLVED,P3,TRD-0012 evidence note refreshed to verified state
+R-28,RESOLVED,P3,TRD-0018 maturity softened; vendor basis labelled
+R-29,RESOLVED,P3,Stale sentences replaced (BI-03 x2, EM-02, MTH-040)
+R-30,RESOLVED,P3,MA-01 18+listed; PS-02 source_count 13; PI-08 27 (O-4 via-claims)
+R-31,RESOLVED,P3,TEC-008 basis label + MTH-013 idealisation qualifier in vocab
+R-32,RESOLVED,P3,MTH-045 scoped as AF4/MTH-039 application in adopted definition; merge rejected
+R-33,RESOLVED,P3,PRC-006 source_ids=[SRC-EN0028]; EN-07 implemented_as edge present
+R-39,RESOLVED,P3,Internal+public README/CHANGELOG counts synced to 1.12
+R-43,RESOLVED,P3,SE-04 phrase fixed
+R-44,RESOLVED,P3,Ergun A~150/B~1.75 present in RE-02 Sec.B

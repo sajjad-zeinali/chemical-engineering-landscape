@@ -1,0 +1,18 @@
+item,classification,detail
+14 UNVERIFIABLE claims full texts,REQUIRES_FUTURE_EVIDENCE,Statements/sources unchanged; paywall depth limit disclosed in-record
+Snippet replacements CLM-PI00152/153,REQUIRES_FUTURE_EVIDENCE,Underlying Elsevier/USGS documents required
+Placeholder author lists (19 remaining),REQUIRES_FUTURE_EVIDENCE,Publisher lookups; PUB-0107 detached in R-01
+Source years (8) + edition years (PS0011/SE0010),REQUIRES_FUTURE_EVIDENCE,Title-page verification
+PUB-0189/0190 dedup,REQUIRES_FUTURE_EVIDENCE,Version comparison
+CLM-PS00015 independent source; CLM-SE00086 full report; SRC-RE0035 dating,REQUIRES_FUTURE_EVIDENCE,Source acquisition/inspection
+Per-claim corroboration pattern,REQUIRES_FUTURE_EVIDENCE,Future drafting
+WE-2/3/4a/4b/6 arithmetic,ACCEPTABLE_CARRY_FORWARD,Labelling confirmed; recompute when guides touched
+evidence[] schema (540 empty),REQUIRES_OWNER_DECISION,Backfill-vs-derive policy; edges doc-supported
+Controlled status vocabularies,REQUIRES_OWNER_DECISION,Governance migration
+TF-03 currency refresh,REQUIRES_OWNER_DECISION,Owner scope choice (O-5 deferred refresh)
+Corpus-wide source_count restatement,REQUIRES_OWNER_DECISION,Definition adopted for 3 fields in 1.12
+Spelling/typesetting bundles,ACCEPTABLE_CARRY_FORWARD,Editorial bundles with future releases
+Release-lineage semantic validator,REQUIRES_OWNER_DECISION,Tooling investment
+Topics rewrite (247 descriptions),REQUIRES_FUTURE_EVIDENCE,Internal editorial adjudication before adoption
+PUB-0097 tier SECONDARY vs UNVERIFIED,ACCEPTABLE_CARRY_FORWARD,R-02 residual; counts honest either way
+Internal uncommitted provenance,REQUIRES_OWNER_DECISION,Commit/freeze practice for internal repo

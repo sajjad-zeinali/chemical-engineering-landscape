@@ -1,0 +1,918 @@
+{
+  "FLD-EM-06": {
+    "SECONDARY": [
+      "UT-001"
+    ],
+    "PRIMARY": [
+      "UT-002"
+    ]
+  },
+  "FLD-EN-02": {
+    "SECONDARY": [
+      "AUT-022",
+      "AUT-025",
+      "SUT-017",
+      "SUT-031",
+      "UT-001",
+      "UT-010"
+    ],
+    "PRIMARY": [
+      "AUT-007",
+      "AUT-009",
+      "AUT-014",
+      "AUT-016",
+      "SUT-014",
+      "UT-004",
+      "UT-005",
+      "UT-015",
+      "UT-016",
+      "UT-031",
+      "UT-032"
+    ],
+    "OCCASIONAL": [
+      "SUT-005"
+    ]
+  },
+  "FLD-EN-03": {
+    "SECONDARY": [
+      "SUT-031",
+      "UT-001",
+      "UT-002",
+      "UT-007",
+      "UT-010"
+    ],
+    "OCCASIONAL": [
+      "AUT-003",
+      "SUT-002",
+      "UT-014"
+    ],
+    "PRIMARY": [
+      "AUT-001",
+      "AUT-018",
+      "AUT-022",
+      "SUT-011",
+      "UT-031",
+      "UT-032"
+    ]
+  },
+  "FLD-PI-05": {
+    "SECONDARY": [
+      "AUT-009",
+      "UT-001",
+      "UT-008"
+    ],
+    "OCCASIONAL": [
+      "AUT-002",
+      "AUT-003",
+      "AUT-004",
+      "AUT-005",
+      "AUT-006",
+      "AUT-010",
+      "AUT-011",
+      "AUT-012",
+      "AUT-013",
+      "AUT-015",
+      "AUT-017",
+      "AUT-019",
+      "AUT-022",
+      "UT-002",
+      "UT-010"
+    ],
+    "PRIMARY": [
+      "AUT-007",
+      "UT-014"
+    ]
+  },
+  "FLD-PS-02": {
+    "SECONDARY": [
+      "AUT-008",
+      "UT-001",
+      "UT-008"
+    ],
+    "PRIMARY": [
+      "UT-002"
+    ]
+  },
+  "FLD-PS-04": {
+    "SECONDARY": [
+      "AUT-007",
+      "AUT-019",
+      "AUT-022",
+      "AUT-024",
+      "SUT-024",
+      "UT-001",
+      "UT-005",
+      "UT-006",
+      "UT-009"
+    ],
+    "PRIMARY": [
+      "AUT-002",
+      "AUT-008",
+      "AUT-018",
+      "SUT-008",
+      "SUT-009",
+      "UT-004",
+      "UT-028",
+      "UT-031"
+    ],
+    "OCCASIONAL": [
+      "AUT-004",
+      "AUT-010"
+    ]
+  },
+  "FLD-RE-02": {
+    "SECONDARY": [
+      "AUT-009",
+      "AUT-014",
+      "SUT-006",
+      "SUT-015",
+      "UT-001",
+      "UT-008",
+      "UT-042"
+    ],
+    "PRIMARY": [
+      "SUT-017",
+      "SUT-018",
+      "UT-014",
+      "UT-031"
+    ],
+    "OCCASIONAL": [
+      "AUT-007",
+      "AUT-016",
+      "SUT-025",
+      "UT-016"
+    ]
+  },
+  "FLD-TF-01": {
+    "SECONDARY": [
+      "AUT-012",
+      "AUT-015",
+      "UT-001",
+      "UT-003",
+      "UT-007"
+    ],
+    "PRIMARY": [
+      "AUT-001",
+      "SUT-011",
+      "UT-002"
+    ],
+    "OCCASIONAL": [
+      "SUT-002",
+      "SUT-031"
+    ]
+  },
+  "FLD-MA-03": {
+    "OCCASIONAL": [
+      "UT-001",
+      "UT-002",
+      "UT-008",
+      "UT-009",
+      "UT-010",
+      "UT-011",
+      "UT-016",
+      "UT-019",
+      "UT-027",
+      "UT-029",
+      "UT-032",
+      "UT-033"
+    ],
+    "SECONDARY": [
+      "AUT-010",
+      "AUT-013",
+      "AUT-017",
+      "SUT-003",
+      "SUT-022",
+      "UT-013",
+      "UT-014",
+      "UT-017",
+      "UT-025",
+      "UT-028",
+      "UT-036"
+    ],
+    "PRIMARY": [
+      "UT-040"
+    ]
+  },
+  "FLD-EM-01": {
+    "PRIMARY": [
+      "AUT-004",
+      "AUT-011",
+      "AUT-022",
+      "SUT-021",
+      "UT-002",
+      "UT-006",
+      "UT-007",
+      "UT-014",
+      "UT-031"
+    ],
+    "SECONDARY": [
+      "AUT-019",
+      "AUT-024",
+      "SUT-014",
+      "SUT-016",
+      "SUT-024",
+      "UT-003",
+      "UT-004",
+      "UT-008",
+      "UT-011",
+      "UT-013",
+      "UT-019",
+      "UT-028",
+      "UT-033"
+    ],
+    "OCCASIONAL": [
+      "AUT-007",
+      "SUT-008",
+      "UT-005"
+    ]
+  },
+  "FLD-SE-08": {
+    "SECONDARY": [
+      "UT-002",
+      "UT-011"
+    ],
+    "OCCASIONAL": [
+      "UT-003"
+    ]
+  },
+  "FLD-TF-06": {
+    "SECONDARY": [
+      "SUT-011",
+      "UT-002"
+    ],
+    "OCCASIONAL": [
+      "SUT-002",
+      "UT-009",
+      "UT-011"
+    ],
+    "PRIMARY": [
+      "AUT-011"
+    ]
+  },
+  "FLD-MA-05": {
+    "SECONDARY": [
+      "AUT-004",
+      "AUT-015",
+      "SUT-006",
+      "UT-003",
+      "UT-019",
+      "UT-020",
+      "UT-032",
+      "UT-035",
+      "UT-036"
+    ],
+    "PRIMARY": [
+      "SUT-017",
+      "UT-013"
+    ],
+    "OCCASIONAL": [
+      "SUT-025",
+      "UT-015"
+    ]
+  },
+  "FLD-RE-03": {
+    "SECONDARY": [
+      "AUT-009",
+      "AUT-016",
+      "AUT-025",
+      "SUT-015",
+      "UT-003",
+      "UT-016"
+    ],
+    "PRIMARY": [
+      "AUT-006",
+      "UT-015"
+    ],
+    "OCCASIONAL": [
+      "SUT-017"
+    ]
+  },
+  "FLD-PI-01": {
+    "PRIMARY": [
+      "SUT-016",
+      "SUT-021",
+      "UT-004",
+      "UT-006"
+    ],
+    "SECONDARY": [
+      "AUT-006",
+      "SUT-019",
+      "UT-005",
+      "UT-007",
+      "UT-025",
+      "UT-026"
+    ],
+    "OCCASIONAL": [
+      "SUT-006",
+      "SUT-007"
+    ]
+  },
+  "FLD-PI-07": {
+    "OCCASIONAL": [
+      "UT-004",
+      "UT-005"
+    ],
+    "PRIMARY": [
+      "UT-021"
+    ]
+  },
+  "FLD-PI-04": {
+    "PRIMARY": [
+      "UT-005",
+      "UT-022"
+    ],
+    "OCCASIONAL": [
+      "SUT-007",
+      "SUT-013",
+      "SUT-025",
+      "UT-024"
+    ],
+    "SECONDARY": [
+      "AUT-006"
+    ]
+  },
+  "FLD-SE-04": {
+    "SECONDARY": [
+      "AUT-009",
+      "AUT-010",
+      "AUT-021",
+      "AUT-023",
+      "SUT-022",
+      "UT-005",
+      "UT-011",
+      "UT-017",
+      "UT-018",
+      "UT-020",
+      "UT-022",
+      "UT-042"
+    ],
+    "PRIMARY": [
+      "AUT-002",
+      "AUT-005",
+      "AUT-008",
+      "SUT-018",
+      "UT-014",
+      "UT-030",
+      "W-AUT-016"
+    ],
+    "OCCASIONAL": [
+      "AUT-016"
+    ]
+  },
+  "FLD-PI-02": {
+    "SECONDARY": [
+      "SUT-005",
+      "SUT-013",
+      "SUT-019",
+      "SUT-021",
+      "UT-006",
+      "UT-018",
+      "UT-023"
+    ],
+    "PRIMARY": [
+      "SUT-010",
+      "UT-024"
+    ],
+    "OCCASIONAL": [
+      "AUT-011"
+    ]
+  },
+  "FLD-TF-02": {
+    "SECONDARY": [
+      "AUT-004",
+      "UT-007",
+      "UT-020"
+    ],
+    "OCCASIONAL": [
+      "UT-008",
+      "UT-033",
+      "UT-037"
+    ]
+  },
+  "FLD-EN-04": {
+    "PRIMARY": [
+      "UT-008"
+    ]
+  },
+  "FLD-PS-05": {
+    "SECONDARY": [
+      "SUT-026",
+      "UT-008"
+    ],
+    "OCCASIONAL": [
+      "AUT-017",
+      "SUT-011",
+      "SUT-031"
+    ]
+  },
+  "FLD-BI-04": {
+    "SECONDARY": [
+      "UT-009"
+    ],
+    "PRIMARY": [
+      "SUT-024"
+    ]
+  },
+  "FLD-PS-07": {
+    "SECONDARY": [
+      "UT-009"
+    ],
+    "PRIMARY": [
+      "AUT-004"
+    ]
+  },
+  "FLD-SE-01": {
+    "SECONDARY": [
+      "UT-009"
+    ],
+    "PRIMARY": [
+      "AUT-005",
+      "AUT-025"
+    ],
+    "OCCASIONAL": [
+      "AUT-010"
+    ]
+  },
+  "FLD-PS-01": {
+    "SECONDARY": [
+      "AUT-002",
+      "UT-010"
+    ],
+    "OCCASIONAL": [
+      "AUT-001",
+      "AUT-008",
+      "AUT-019",
+      "AUT-022",
+      "SUT-009",
+      "SUT-026",
+      "UT-032"
+    ]
+  },
+  "FLD-RE-06": {
+    "SECONDARY": [
+      "UT-011",
+      "UT-012"
+    ],
+    "PRIMARY": [
+      "SUT-023"
+    ]
+  },
+  "FLD-EM-02": {
+    "PRIMARY": [
+      "AUT-005",
+      "AUT-020",
+      "SUT-017",
+      "UT-012",
+      "UT-017",
+      "UT-034"
+    ],
+    "SECONDARY": [
+      "AUT-004",
+      "AUT-025",
+      "SUT-005",
+      "SUT-022",
+      "UT-014",
+      "UT-015",
+      "UT-016",
+      "UT-021",
+      "UT-040"
+    ],
+    "OCCASIONAL": [
+      "UT-033"
+    ]
+  },
+  "FLD-EN-08": {
+    "SECONDARY": [
+      "UT-012"
+    ],
+    "PRIMARY": [
+      "AUT-015"
+    ]
+  },
+  "FLD-MA-01": {
+    "SECONDARY": [
+      "SUT-025",
+      "UT-012",
+      "UT-034",
+      "UT-038",
+      "UT-039",
+      "UT-040"
+    ],
+    "OCCASIONAL": [
+      "SUT-012",
+      "UT-019",
+      "UT-036"
+    ]
+  },
+  "FLD-EN-09": {
+    "OCCASIONAL": [
+      "AUT-008",
+      "UT-012"
+    ],
+    "SECONDARY": [
+      "UT-031"
+    ]
+  },
+  "FLD-SE-05": {
+    "PRIMARY": [
+      "AUT-005",
+      "AUT-010",
+      "AUT-012",
+      "AUT-013",
+      "AUT-015",
+      "AUT-023",
+      "AUT-025",
+      "AUT-026",
+      "SUT-023",
+      "UT-013",
+      "UT-015",
+      "UT-019",
+      "UT-028"
+    ],
+    "OCCASIONAL": [
+      "AUT-004",
+      "UT-016",
+      "UT-030",
+      "UT-031"
+    ],
+    "SECONDARY": [
+      "AUT-007",
+      "UT-032"
+    ]
+  },
+  "FLD-EN-07": {
+    "OCCASIONAL": [
+      "AUT-004",
+      "AUT-013",
+      "SUT-023",
+      "UT-013",
+      "UT-018"
+    ],
+    "PRIMARY": [
+      "AUT-003",
+      "AUT-012",
+      "AUT-017",
+      "AUT-025",
+      "UT-028",
+      "UT-030"
+    ],
+    "SECONDARY": [
+      "AUT-005",
+      "AUT-021",
+      "UT-032",
+      "W-AUT-016"
+    ]
+  },
+  "FLD-SE-06": {
+    "OCCASIONAL": [
+      "UT-013"
+    ],
+    "PRIMARY": [
+      "UT-023"
+    ],
+    "SECONDARY": [
+      "AUT-009",
+      "AUT-016",
+      "AUT-024",
+      "UT-024"
+    ]
+  },
+  "FLD-EN-06": {
+    "SECONDARY": [
+      "AUT-008",
+      "AUT-014",
+      "UT-014"
+    ]
+  },
+  "FLD-EN-05": {
+    "OCCASIONAL": [
+      "SUT-009",
+      "SUT-014",
+      "UT-014"
+    ],
+    "PRIMARY": [
+      "AUT-006",
+      "AUT-008",
+      "AUT-022",
+      "SUT-004"
+    ],
+    "SECONDARY": [
+      "AUT-021"
+    ]
+  },
+  "FLD-SE-03": {
+    "PRIMARY": [
+      "UT-017"
+    ],
+    "SECONDARY": [
+      "UT-033"
+    ]
+  },
+  "FLD-EM-03": {
+    "PRIMARY": [
+      "AUT-004",
+      "AUT-022",
+      "AUT-026",
+      "SUT-028",
+      "UT-018",
+      "UT-022",
+      "UT-040"
+    ],
+    "SECONDARY": [
+      "SUT-010",
+      "UT-027",
+      "UT-033"
+    ],
+    "OCCASIONAL": [
+      "SUT-005",
+      "SUT-019"
+    ]
+  },
+  "FLD-MA-04": {
+    "PRIMARY": [
+      "AUT-023",
+      "SUT-014",
+      "SUT-018",
+      "SUT-023",
+      "UT-018"
+    ],
+    "SECONDARY": [
+      "AUT-005",
+      "AUT-009",
+      "AUT-015",
+      "SUT-003",
+      "UT-042"
+    ],
+    "OCCASIONAL": [
+      "AUT-016",
+      "AUT-019",
+      "AUT-022"
+    ]
+  },
+  "FLD-TF-03": {
+    "OCCASIONAL": [
+      "AUT-019",
+      "SUT-014",
+      "UT-018"
+    ],
+    "PRIMARY": [
+      "AUT-020",
+      "UT-021"
+    ],
+    "SECONDARY": [
+      "AUT-026"
+    ]
+  },
+  "FLD-EN-01": {
+    "PRIMARY": [
+      "AUT-003",
+      "SUT-004",
+      "UT-019",
+      "UT-028"
+    ],
+    "SECONDARY": [
+      "AUT-007",
+      "AUT-016",
+      "AUT-017",
+      "AUT-025",
+      "SUT-017",
+      "SUT-023",
+      "W-AUT-016"
+    ],
+    "OCCASIONAL": [
+      "SUT-031"
+    ]
+  },
+  "FLD-SE-02": {
+    "SECONDARY": [
+      "UT-019"
+    ],
+    "PRIMARY": [
+      "UT-020"
+    ]
+  },
+  "FLD-PI-08": {
+    "SECONDARY": [
+      "SUT-006",
+      "UT-021"
+    ],
+    "OCCASIONAL": [
+      "AUT-015"
+    ]
+  },
+  "FLD-PI-03": {
+    "PRIMARY": [
+      "AUT-011",
+      "UT-025"
+    ],
+    "SECONDARY": [
+      "AUT-019",
+      "SUT-005",
+      "SUT-013",
+      "UT-026"
+    ]
+  },
+  "FLD-TF-05": {
+    "OCCASIONAL": [
+      "UT-025"
+    ],
+    "SECONDARY": [
+      "SUT-025",
+      "UT-034",
+      "UT-037"
+    ],
+    "PRIMARY": [
+      "AUT-018"
+    ]
+  },
+  "FLD-BI-05": {
+    "SECONDARY": [
+      "AUT-027",
+      "SUT-001",
+      "UT-027",
+      "UT-029",
+      "UT-041",
+      "W-AUT-016"
+    ],
+    "PRIMARY": [
+      "AUT-019",
+      "UT-040"
+    ],
+    "OCCASIONAL": [
+      "SUT-028"
+    ]
+  },
+  "FLD-BI-06": {
+    "SECONDARY": [
+      "AUT-003",
+      "SUT-001",
+      "SUT-028",
+      "UT-027",
+      "UT-040"
+    ],
+    "PRIMARY": [
+      "SUT-020",
+      "UT-029"
+    ],
+    "OCCASIONAL": [
+      "AUT-027"
+    ]
+  },
+  "FLD-MA-08": {
+    "OCCASIONAL": [
+      "SUT-020",
+      "UT-027"
+    ],
+    "PRIMARY": [
+      "UT-029"
+    ],
+    "SECONDARY": [
+      "UT-036"
+    ]
+  },
+  "FLD-MA-07": {
+    "SECONDARY": [
+      "AUT-013",
+      "SUT-003",
+      "SUT-023",
+      "SUT-025",
+      "UT-028",
+      "UT-036"
+    ],
+    "PRIMARY": [
+      "SUT-026",
+      "UT-037",
+      "UT-039"
+    ]
+  },
+  "FLD-BI-02": {
+    "OCCASIONAL": [
+      "SUT-002",
+      "SUT-027",
+      "UT-029"
+    ]
+  },
+  "FLD-MA-02": {
+    "SECONDARY": [
+      "SUT-003",
+      "UT-030",
+      "UT-034"
+    ],
+    "OCCASIONAL": [
+      "UT-036",
+      "UT-037",
+      "W-AUT-016"
+    ]
+  },
+  "FLD-BI-01": {
+    "OCCASIONAL": [
+      "UT-030"
+    ],
+    "SECONDARY": [
+      "AUT-015",
+      "SUT-028",
+      "SUT-029",
+      "UT-040"
+    ],
+    "PRIMARY": [
+      "AUT-012",
+      "SUT-002"
+    ]
+  },
+  "FLD-EM-04": {
+    "PRIMARY": [
+      "UT-036",
+      "UT-038"
+    ],
+    "SECONDARY": [
+      "SUT-003"
+    ]
+  },
+  "FLD-MA-06": {
+    "OCCASIONAL": [
+      "SUT-012",
+      "UT-036"
+    ],
+    "PRIMARY": [
+      "AUT-019",
+      "SUT-003",
+      "SUT-020",
+      "SUT-028",
+      "UT-038",
+      "UT-041",
+      "W-AUT-016"
+    ]
+  },
+  "FLD-RE-04": {
+    "SECONDARY": [
+      "UT-041"
+    ]
+  },
+  "FLD-RE-05": {
+    "PRIMARY": [
+      "UT-042"
+    ],
+    "SECONDARY": [
+      "SUT-004"
+    ]
+  },
+  "FLD-PS-06": {
+    "OCCASIONAL": [
+      "AUT-005",
+      "UT-042"
+    ],
+    "SECONDARY": [
+      "SUT-004"
+    ]
+  },
+  "FLD-PS-03": {
+    "OCCASIONAL": [
+      "SUT-008"
+    ],
+    "PRIMARY": [
+      "SUT-024"
+    ],
+    "SECONDARY": [
+      "AUT-024",
+      "SUT-029",
+      "SUT-030"
+    ]
+  },
+  "FLD-SE-09": {
+    "PRIMARY": [
+      "SUT-009"
+    ],
+    "SECONDARY": [
+      "AUT-002"
+    ]
+  },
+  "FLD-TF-04": {
+    "OCCASIONAL": [
+      "SUT-015",
+      "SUT-018"
+    ],
+    "SECONDARY": [
+      "AUT-002",
+      "AUT-014",
+      "SUT-017"
+    ]
+  },
+  "FLD-RE-01": {
+    "OCCASIONAL": [
+      "SUT-018"
+    ],
+    "SECONDARY": [
+      "AUT-014"
+    ]
+  },
+  "FLD-BI-03": {
+    "OCCASIONAL": [
+      "AUT-003"
+    ]
+  },
+  "FLD-BI-07": {
+    "OCCASIONAL": [
+      "AUT-013"
+    ]
+  }
+}

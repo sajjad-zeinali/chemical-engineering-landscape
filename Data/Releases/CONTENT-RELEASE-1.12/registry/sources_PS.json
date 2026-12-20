@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "SRC-PS0001",
+    "tier": "S1",
+    "title": "The pinch design method for heat exchanger networks",
+    "authors_or_org": "Linnhoff, B.; Hindmarsh, E.",
+    "year": 1983,
+    "doi": "10.1016/0009-2509(83)80185-7",
+    "url": "https://doi.org/10.1016/0009-2509(83)80185-7",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Chemical Engineering Science)",
+    "locator": "Vol. 38, No. 5, pp. 745-763",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-06",
+      "FLD-PS-01"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/0009-2509(83)80185-7"
+  },
+  {
+    "id": "SRC-PS0002",
+    "tier": "S2",
+    "title": "Process Intensification: Transforming Chemical Engineering",
+    "authors_or_org": "Stankiewicz, A. I.; Moulijn, J. A.",
+    "year": 2000,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.aiche.org/sites/default/files/docs/news/010022_cep_stankiewicz.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "American Institute of Chemical Engineers (Chemical Engineering Progress)",
+    "locator": "Vol. 96, No. 1, pp. 22-34",
+    "verification_status": "VERIFIED_NO_DOI",
+    "fields": [
+      "FLD-PS-06",
+      "FLD-RE-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-PS0003",
+    "tier": "S3",
+    "title": "Model Predictive Control: Theory and Design",
+    "authors_or_org": "Rawlings, James B.; Mayne, David Q.",
+    "year": 2009,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://sites.engineering.ucsb.edu/~jbraw/mpc/first-edition.html",
+    "access_date": "2026-12-12",
+    "publisher": "Nob Hill Publishing, Madison, WI",
+    "locator": "ISBN 978-0-9759377-0-9; chapters 2-4 (foundations), chapter 6 (distributed MPC), chapter 4 (state estimation)",
+    "verification_status": "VERIFIED_NO_DOI",
+    "fields": [
+      "FLD-PS-03",
+      "FLD-PS-04"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-PS0004",
+    "tier": "S2",
+    "title": "Mixed-Integer Nonlinear Programming: A Survey of Algorithms and Applications",
+    "authors_or_org": "Grossmann, Ignacio E.; Kravanja, Zdravko",
+    "year": 1997,
+    "doi": "10.1007/978-1-4612-1960-6_5",
+    "url": "https://doi.org/10.1007/978-1-4612-1960-6_5",
+    "access_date": "2026-12-12",
+    "publisher": "Springer-Verlag (IMA Volumes in Mathematics and its Applications, vol. 93)",
+    "locator": "pp. 73-100",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1007/978-1-4612-1960-6_5"
+  },
+  {
+    "id": "SRC-PS0005",
+    "tier": "S2",
+    "title": "Mixed-integer nonlinear programming techniques for process systems engineering",
+    "authors_or_org": "Grossmann, Ignacio E.; Kravanja, Zdravko",
+    "year": 1995,
+    "doi": "10.1016/0098-1354(95)87036-9",
+    "url": "https://doi.org/10.1016/0098-1354(95)87036-9",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Computers & Chemical Engineering)",
+    "locator": "Vol. 19, pp. 131-150 (as cited in subsequent literature)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/0098-1354(95)87036-9"
+  },
+  {
+    "id": "SRC-PS0006",
+    "tier": "S3",
+    "title": "Conceptual Design of Chemical Processes",
+    "authors_or_org": "Douglas, James M.",
+    "year": 1988,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://books.google.com/books/about/Conceptual_Design_of_Chemical_Processes.html?id=M6JTAAAAMAAJ",
+    "access_date": "2026-12-12",
+    "publisher": "McGraw-Hill, New York",
+    "locator": "ISBN 0070177627; 601 pp.; hierarchical decision procedure (Parts I-III)",
+    "verification_status": "VERIFIED_NO_DOI",
+    "fields": [
+      "FLD-PS-01"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-PS0007",
+    "tier": "S1",
+    "title": "SPEED-UP in Chemical Engineering Design (Simulation Programme for the Economic Evaluation and Design of Unsteady-State Processes)",
+    "authors_or_org": "Sargent, R. W. H.; Westerberg, A. W.",
+    "year": 1964,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://user.eng.umd.edu/~austin/nsf-crcd/dsm-refs.html",
+    "access_date": "2026-12-12",
+    "publisher": "Transactions of the Institution of Chemical Engineers",
+    "locator": "Vol. 42, pp. 190-197",
+    "verification_status": "VERIFIED_BIBLIOGRAPHIC_RECORD",
+    "fields": [
+      "FLD-PS-02",
+      "FLD-PS-01"
+    ],
+    "notes": "URL corrected 2026-12-12: previous value pointed to an unrelated 2019 MDPI article. This institutional bibliography confirms title, authors, journal, volume and year; full text not retrieved. Claims are corroborated by SRC-PS0046 and SRC-PS0043.",
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-PS0008",
+    "tier": "S3",
+    "title": "Process Dynamics and Control, 4th Edition",
+    "authors_or_org": "Seborg, Dale E.; Edgar, Thomas F.; Mellichamp, Duncan A.; Doyle, Francis J. III",
+    "year": 2016,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.wiley.com/en-us/shop/general-introductory-chemical-engineering/process-dynamics-and-control-4th-edition-p-9781119285915",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons",
+    "locator": "ISBN 9781119285915; 512 pp.",
+    "verification_status": "VERIFIED_NO_DOI",
+    "fields": [
+      "FLD-PS-03"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-PS0009",
+    "tier": "S3",
+    "title": "PID Controllers: Theory, Design, and Tuning, 2nd Edition",
+    "authors_or_org": "Åström, Karl J.; Hägglund, Tore",
+    "year": 1995,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.isa.org/book/pid-controllers-theory-design-and-tuning-second-edition",
+    "access_date": "2026-12-12",
+    "publisher": "Instrument Society of America (ISA)",
+    "locator": "ISBN 1-55617-516-7; 343 pp.",
+    "verification_status": "VERIFIED_NO_DOI",
+    "fields": [
+      "FLD-PS-03"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-PS0010",
+    "tier": "S4",
+    "title": "Guidelines for Hazard Evaluation Procedures, 3rd Edition",
+    "authors_or_org": "Center for Chemical Process Safety (CCPS), AIChE",
+    "year": 2008,
+    "doi": "10.1002/9780470924891",
+    "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9780470924891",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons / AIChE",
+    "locator": "ISBN 978-0-471-97815-2; Part I ch. 3-7 (hazard identification, scenario-based procedures, selection, risk-based adequacy of safeguards)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-05"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/9780470924891"
+  },
+  {
+    "id": "SRC-PS0011",
+    "tier": "S4",
+    "title": "Layer of Protection Analysis: Simplified Process Risk Assessment",
+    "authors_or_org": "Center for Chemical Process Safety (CCPS), AIChE",
+    "year": 2001,
+    "doi": "10.1002/9780470935590",
+    "url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9780470935590",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons / AIChE",
+    "locator": "Ch. 2-8 (overview, consequence, initiating events, IPLs, scenario frequency, risk decisions) | BIBLIO-ADJUDICATED (CORR-0026): Document both manifestations (2001 CCPS print original; 2010 Wiley e-book DOI 10.1002/9780470935590), set authors to the organization 'Center for Chemical Process Safety (CCPS), AIChE', keep the full registered title (it matches the publisher), and remove the 'wrong author' implication. Only flag PARTIAL_BIBLIOGRAPHIC if a personal-author requirement is imposed by the schema. | BIBLIO-ADJUDICATED (CORR-0030): Keep the 40 as PARTIAL_BIBLIOGRAPHIC / flag-not-proof, but revise the rationale: restore author lists from CrossRef/publisher where a DOI resolves, represent organizations explicitly (no surname overlap expected), and correct the overlap normalizer for suffixes such as 'Jr'. Do not downgrade claim support solely because of a no-overlap flag when the underlying source is publisher-verified.",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-05"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/9780470935590"
+  },
+  {
+    "id": "SRC-PS0012",
+    "tier": "S4",
+    "title": "Guidelines for Initiating Events and Independent Protection Layers in Layer of Protection Analysis",
+    "authors_or_org": "Center for Chemical Process Safety (CCPS), AIChE",
+    "year": 2015,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://ccps.aiche.org/publications/books/guidelines-initiating-events-and-independent-protection-layers-layer-protection-analysis",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons / AIChE",
+    "locator": "ISBN 978-0-470-34385-2; 384 pp.",
+    "verification_status": "VERIFIED_NO_DOI",
+    "fields": [
+      "FLD-PS-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-PS0013",
+    "tier": "S3",
+    "title": "Engineering a Safer World: Systems Thinking Applied to Safety",
+    "authors_or_org": "Leveson, Nancy G.",
+    "year": 2012,
+    "doi": "10.7551/mitpress/8179.001.0001",
+    "url": "https://direct.mit.edu/books/oa-monograph/2908/Engineering-a-Safer-WorldSystems-Thinking-Applied",
+    "access_date": "2026-12-12",
+    "publisher": "The MIT Press",
+    "locator": "ISBN 9780262016629; Part II STAMP accident model; ch. 8 STPA",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-05"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.7551/mitpress/8179.001.0001"
+  },
+  {
+    "id": "SRC-PS0014",
+    "tier": "S2",
+    "title": "Data-driven Soft Sensors in the process industry",
+    "authors_or_org": "Kadlec, Petr; Gabrys, Bogdan; Strandt, Sibylle",
+    "year": 2009,
+    "doi": "10.1016/j.compchemeng.2008.12.012",
+    "url": "https://doi.org/10.1016/j.compchemeng.2008.12.012",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Computers & Chemical Engineering)",
+    "locator": "Abstract; model-driven vs data-driven soft sensor classification; case studies",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.compchemeng.2008.12.012"
+  },
+  {
+    "id": "SRC-PS0015",
+    "tier": "S2",
+    "title": "A Review on Soft Sensors for Monitoring, Control, and Optimization of Industrial Processes",
+    "authors_or_org": "Jiang, Yuchen; Yin, Shen; Dong, Jingwei; Kaynak, Okyay",
+    "year": 2021,
+    "doi": "10.1109/JSEN.2020.3033153",
+    "url": "https://doi.org/10.1109/JSEN.2020.3033153",
+    "access_date": "2026-12-12",
+    "publisher": "IEEE (IEEE Sensors Journal)",
+    "locator": "Vol. 21, No. 11, pp. 12868-12881 (online 22 Oct 2020)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1109/JSEN.2020.3033153"
+  },
+  {
+    "id": "SRC-PS0016",
+    "tier": "S2",
+    "title": "A Survey on Deep Learning for Data-Driven Soft Sensors",
+    "authors_or_org": "Sun, Qingqiang; Ge, Zhiqiang",
+    "year": 2021,
+    "doi": "10.1109/TII.2021.3053128",
+    "url": "https://doi.org/10.1109/TII.2021.3053128",
+    "access_date": "2026-12-12",
+    "publisher": "IEEE (IEEE Transactions on Industrial Informatics)",
+    "locator": "Vol. 17, No. 9, pp. 5853-5866",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1109/TII.2021.3053128"
+  },
+  {
+    "id": "SRC-PS0017",
+    "tier": "S2",
+    "title": "Rebooting data-driven soft-sensors in process industries: A review of kernel methods",
+    "authors_or_org": "Liu, Yiqi; Xie, Min",
+    "year": 2020,
+    "doi": "10.1016/j.jprocont.2020.03.012",
+    "url": "https://doi.org/10.1016/j.jprocont.2020.03.012",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Journal of Process Control)",
+    "locator": "Vol. 89, pp. 58-73",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.jprocont.2020.03.012"
+  },
+  {
+    "id": "SRC-PS0018",
+    "tier": "S2",
+    "title": "Industrial data science - a review of machine learning applications for chemical and process industries",
+    "authors_or_org": "Mowbray, Max; Vallerio, Mattia; Perez-Galvan, Carlos; Zhang, Dongda; Del Rio Chanona, Antonio; Navarro-Brull, Francisco J.",
+    "year": 2022,
+    "doi": "10.1039/D1RE00541C",
+    "url": "https://doi.org/10.1039/D1RE00541C",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry (Reaction Chemistry & Engineering)",
+    "locator": "Vol. 7, No. 7, pp. 1471-1509; sections 2 (ML/PSE intuition), 3.3 (inferential/soft sensors), 4 (challenges, RL safety)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-07",
+      "FLD-PS-04",
+      "FLD-PS-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1039/D1RE00541C"
+  },
+  {
+    "id": "SRC-PS0019",
+    "tier": "S2",
+    "title": "Implementation of digital twins in the process industry: A systematic literature review of enablers and barriers",
+    "authors_or_org": "Perno, Matteo; Hvam, Lars; Haug, Anders",
+    "year": 2021,
+    "doi": "10.1016/j.compind.2021.103558",
+    "url": "https://doi.org/10.1016/j.compind.2021.103558",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Computers in Industry)",
+    "locator": "Vol. 134, article 103558",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.compind.2021.103558"
+  },
+  {
+    "id": "SRC-PS0020",
+    "tier": "S2",
+    "title": "The Digital Twin - Your Ingenious Companion for Process Engineering and Smart Production",
+    "authors_or_org": "Bamberg, A.; et al. (Working Group \"100% Digital\", ProcessNet PAAT)",
+    "year": 2021,
+    "doi": "10.1002/ceat.202000562",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/ceat.202000562",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (Chemical Engineering & Technology)",
+    "locator": "Sections 2-4 (product-process-resource model; plant life cycle; process model limitations)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/ceat.202000562"
+  },
+  {
+    "id": "SRC-PS0021",
+    "tier": "S2",
+    "title": "Model predictive control: Theory and practice - A survey",
+    "authors_or_org": "García, Carlos E.; Prett, David M.; Morari, Manfred",
+    "year": 1989,
+    "doi": "10.1016/0005-1098(89)90002-2",
+    "url": "https://doi.org/10.1016/0005-1098(89)90002-2",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier/Pergamon (Automatica)",
+    "locator": "Vol. 25, No. 3, pp. 335-348; abstract and body on DMC/MAC/IMC and constraint handling",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/0005-1098(89)90002-2"
+  },
+  {
+    "id": "SRC-PS0022",
+    "tier": "S2",
+    "title": "Model predictive control: past, present and future",
+    "authors_or_org": "Morari, Manfred; Lee, Jay H.",
+    "year": 1999,
+    "doi": "10.1016/S0098-1354(98)00301-9",
+    "url": "https://doi.org/10.1016/S0098-1354(98)00301-9",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Computers & Chemical Engineering)",
+    "locator": "Vol. 23, No. 4-5, pp. 667-682; abstract listing research needs",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/S0098-1354(98)00301-9"
+  },
+  {
+    "id": "SRC-PS0023",
+    "tier": "S1",
+    "title": "A New Approach to Linear Filtering and Prediction Problems",
+    "authors_or_org": "Kalman, R. E.",
+    "year": 1960,
+    "doi": "10.1115/1.3662552",
+    "url": "https://doi.org/10.1115/1.3662552",
+    "access_date": "2026-12-12",
+    "publisher": "ASME (Journal of Basic Engineering)",
+    "locator": "Vol. 82, No. 1, pp. 35-45",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-03",
+      "FLD-PS-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1115/1.3662552"
+  },
+  {
+    "id": "SRC-PS0024",
+    "tier": "S3",
+    "title": "Nonlinear Programming: Concepts, Algorithms, and Applications to Chemical Processes",
+    "authors_or_org": "Biegler, Lorenz T.",
+    "year": 2010,
+    "doi": "10.1137/1.9780898719383",
+    "url": "https://doi.org/10.1137/1.9780898719383",
+    "access_date": "2026-12-12",
+    "publisher": "Society for Industrial and Applied Mathematics (SIAM)",
+    "locator": "ISBN 978-0-89871-702-0; xiv+396 pp.; chapters on constrained optimization and DAEs",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1137/1.9780898719383"
+  },
+  {
+    "id": "SRC-PS0025",
+    "tier": "S4",
+    "title": "Guidelines for Consequence Analysis of Chemical Releases",
+    "authors_or_org": "Center for Chemical Process Safety (CCPS), AIChE",
+    "year": 1999,
+    "doi": "10.1002/9780470938119",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/9780470938119",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons / AIChE",
+    "locator": "ISBN 978-0-8169-0786-1; 352 pp. (first published 1995)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-05"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/9780470938119"
+  },
+  {
+    "id": "SRC-PS0026",
+    "tier": "S3",
+    "title": "Process Plants: A Handbook for Inherently Safer Design, 2nd Edition",
+    "authors_or_org": "Kletz, Trevor A.; Amyotte, Paul",
+    "year": 2010,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.routledge.com/Process-Plants-A-Handbook-for-Inherently-Safer-Design-Second-Edition/Kletz-Amyotte/p/book/9781439804551",
+    "access_date": "2026-12-12",
+    "publisher": "CRC Press / Taylor & Francis",
+    "locator": "ISBN 9781439804551; 362-384 pp.",
+    "verification_status": "VERIFIED_NO_DOI",
+    "fields": [
+      "FLD-PS-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-PS0027",
+    "tier": "S3",
+    "title": "Reactive Distillation: Status and Future Directions",
+    "authors_or_org": "Sundmacher, Kai; Kienle, Achim (Editors)",
+    "year": 2003,
+    "doi": "10.1002/3527600523",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1002/3527600523.fmatter_indsub",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley-VCH, Weinheim",
+    "locator": "ISBN 9783527600526; Part I industrial applications; Part IV analysis and control",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-06"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/3527600523"
+  },
+  {
+    "id": "SRC-PS0028",
+    "tier": "S3",
+    "title": "Fault Detection and Diagnosis in Industrial Systems",
+    "authors_or_org": "Chiang, Leo H.; Russell, Evan L.; Braatz, Richard D.",
+    "year": 2001,
+    "doi": "10.1007/978-1-4471-0347-9",
+    "url": "https://link.springer.com/book/10.1007/978-1-4471-0347-9",
+    "access_date": "2026-12-12",
+    "publisher": "Springer London",
+    "locator": "ISBN 978-1-85233-327-0;xiv+279 pp.; Tennessee Eastman case studies",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1007/978-1-4471-0347-9"
+  },
+  {
+    "id": "SRC-PS0029",
+    "tier": "S2",
+    "title": "Review of interpretable machine learning for process industries",
+    "authors_or_org": "Carter, A.; Imtiaz, Syed Ahmad; Naterer, G. F.",
+    "year": 2023,
+    "doi": "10.1016/j.psep.2022.12.018",
+    "url": "https://doi.org/10.1016/j.psep.2022.12.018",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Process Safety and Environmental Protection)",
+    "locator": "Vol. 170, pp. 647-659 (online 9 Dec 2022)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.psep.2022.12.018"
+  },
+  {
+    "id": "SRC-PS0030",
+    "tier": "S1",
+    "title": "Explainable Artificial Intelligence for Fault Diagnosis of Industrial Processes",
+    "authors_or_org": "Jang, Kyojin; Pilario, Karl Ezra; Lee, Nayoung; Moon, Il; Na, Jonggeol",
+    "year": 2023,
+    "doi": "10.1109/TII.2023.3240601",
+    "url": "https://doi.org/10.1109/TII.2023.3240601",
+    "access_date": "2026-12-12",
+    "publisher": "IEEE (IEEE Transactions on Industrial Informatics)",
+    "locator": "Abstract and method section (adversarial auto-encoder + SHAP applied to two chemical processes)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1109/TII.2023.3240601"
+  },
+  {
+    "id": "SRC-PS0031",
+    "tier": "S1",
+    "title": "Alarm-based explanations of process monitoring results from deep neural networks",
+    "authors_or_org": "Bhakte, Abhijit; Chakane, Mangesh; Srinivasan, Rajagopalan",
+    "year": 2023,
+    "doi": "10.1016/j.compchemeng.2023.108442",
+    "url": "https://doi.org/10.1016/j.compchemeng.2023.108442",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Computers & Chemical Engineering)",
+    "locator": "Vol. 179, article 108442",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.compchemeng.2023.108442"
+  },
+  {
+    "id": "SRC-PS0032",
+    "tier": "S2",
+    "title": "Data-Driven Process Monitoring and Fault Diagnosis: A Comprehensive Survey",
+    "authors_or_org": "Melo, Afrânio; Câmara, Maurício Melo; Pinto, José Carlos",
+    "year": 2024,
+    "doi": "10.3390/pr12020251",
+    "url": "https://www.mdpi.com/2227-9717/12/2/251",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI (Processes)",
+    "locator": "Vol. 12, No. 2, article 251; sections on PCA/PLS/ANN, benchmarks, real-world implementations | ITERATION 16 (2026-12-17): full text inspected online (open-access PMC/MDPI); supports MTH-008 (PCA, Sec.3.1) and MTH-009 (PLS, Sec.3.2) definitions and CLM-PS00085/CLM-PS00086.",
+    "verification_status": "VERIFIED_FULL_TEXT",
+    "fields": [
+      "FLD-PS-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3390/pr12020251"
+  },
+  {
+    "id": "SRC-PS0033",
+    "tier": "S3",
+    "title": "Systematic Methods of Chemical Process Design",
+    "authors_or_org": "Biegler, Lorenz T.; Grossmann, Ignacio E.; Westerberg, Arthur W.",
+    "year": 1997,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://books.google.com/books/about/Systematic_Methods_of_Chemical_Process_D.html?id=59NTAAAAMAAJ",
+    "access_date": "2026-12-12",
+    "publisher": "Prentice Hall PTR",
+    "locator": "ISBN 0134924223; 796 pp.",
+    "verification_status": "VERIFIED_NO_DOI",
+    "fields": [
+      "FLD-PS-01",
+      "FLD-PS-04"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-PS0034",
+    "tier": "S1",
+    "title": "Toward agent-based process systems engineering: proposed framework and application to non-convex optimization",
+    "authors_or_org": "Siirola, John D.; Hauan, Steinar; Westerberg, Arthur W.",
+    "year": 2003,
+    "doi": "10.1016/S0098-1354(03)00152-2",
+    "url": "https://doi.org/10.1016/S0098-1354(03)00152-2",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Computers & Chemical Engineering)",
+    "locator": "Vol. 27, No. 12, pp. 1801-1811",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/S0098-1354(03)00152-2"
+  },
+  {
+    "id": "SRC-PS0035",
+    "tier": "S2",
+    "title": "Multi-agent systems for chemical engineering: A review and perspective",
+    "authors_or_org": "Rupprecht, Sophia; Gao, Qinghe; Karia, Tanuj; Schweidtmann, Artur M.",
+    "year": 2025,
+    "doi": "10.1016/j.coche.2025.101209",
+    "url": "https://doi.org/10.1016/j.coche.2025.101209",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Current Opinion in Chemical Engineering)",
+    "locator": "Review; preprint arXiv:2508.07880, Table 1 (MAS architectures and chemical engineering tasks)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.coche.2025.101209"
+  },
+  {
+    "id": "SRC-PS0036",
+    "tier": "S2",
+    "title": "Distributed control and optimization of process system networks: A review and perspective",
+    "authors_or_org": "Tang, Wentao; Daoutidis, Prodromos",
+    "year": 2018,
+    "doi": "10.1016/j.cjche.2018.08.027",
+    "url": "https://doi.org/10.1016/j.cjche.2018.08.027",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Chinese Journal of Chemical Engineering)",
+    "locator": "Review",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-04",
+      "FLD-PS-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.cjche.2018.08.027"
+  },
+  {
+    "id": "SRC-PS0037",
+    "tier": "S3",
+    "title": "A User Guide on Process Integration for the Efficient Use of Energy",
+    "authors_or_org": "Linnhoff, B.; Boland, D.; Townsend, D. W.; Flower, J. R.; et al. (Institution of Chemical Engineers working party)",
+    "year": 1982,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://obnb.uk/p10038280-user-guide-on-process-integration-for-the-efficient-use-of-energy",
+    "access_date": "2026-12-12",
+    "publisher": "Institution of Chemical Engineers / Pergamon Press",
+    "locator": "ISBN 0080302459; v+247 pp.",
+    "verification_status": "VERIFIED_NO_DOI",
+    "fields": [
+      "FLD-PS-06"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-PS0038",
+    "tier": "S1",
+    "title": "A plant-wide industrial process control problem",
+    "authors_or_org": "Downs, James J.; Vogel, Ernest F.",
+    "year": 1993,
+    "doi": "10.1016/0098-1354(93)80018-i",
+    "url": "https://doi.org/10.1016/0098-1354(93)80018-i",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier/Pergamon (Computers & Chemical Engineering)",
+    "locator": "Vol. 17, No. 3, pp. 245-255; Table 8 (20 disturbances); process description and objectives",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-03",
+      "FLD-PS-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/0098-1354(93)80018-i"
+  },
+  {
+    "id": "SRC-PS0039",
+    "tier": "S6",
+    "title": "gPROMS Process / gPROMS Modelling Platform - vendor technical documentation and product descriptions",
+    "authors_or_org": "Siemens (formerly Process Systems Enterprise, PSE)",
+    "year": 2024,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.siemens.com/en-us/products/gproms/process/",
+    "access_date": "2026-12-12",
+    "publisher": "Siemens Digital Industries Software",
+    "locator": "Product pages and data sheet (2020-2024): equation-oriented modelling, simulation, optimization, state estimation (EKF), MINLP solver, gFLARE flare system analysis | BIBLIO-ADJUDICATED (CORR-0031): Retain the weak-status flags; do not treat these statuses as evidence of correctness. Corroborate with an accessible, DOI-resolvable or official source before using any of the 37 to support precise quantitative claims; otherwise downgrade the dependent claim confidence.",
+    "verification_status": "VERIFIED_VENDOR_CLAIM",
+    "fields": [
+      "FLD-PS-02",
+      "FLD-PS-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-PS0040",
+    "tier": "S2",
+    "title": "Reinforcement learning for batch process control: Review and perspectives",
+    "authors_or_org": "Yoo, Haeun; Byun, Ha-Eun; Han, Dongho; Lee, Jay H.",
+    "year": 2021,
+    "doi": "10.1016/j.arcontrol.2021.10.006",
+    "url": "https://doi.org/10.1016/j.arcontrol.2021.10.006",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Annual Reviews in Control)",
+    "locator": "Review",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.arcontrol.2021.10.006"
+  },
+  {
+    "id": "SRC-PS0041",
+    "tier": "S2",
+    "title": "A review On reinforcement learning: Introduction and applications in industrial process control",
+    "authors_or_org": "Nian, Rui; Liu, Jinfeng; Huang, Biao",
+    "year": 2020,
+    "doi": "10.1016/j.compchemeng.2020.106886",
+    "url": "https://doi.org/10.1016/j.compchemeng.2020.106886",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Computers & Chemical Engineering)",
+    "locator": "Vol. 139, article 106886; sections 3-4 (RL vs optimal control, shortcomings)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.compchemeng.2020.106886"
+  },
+  {
+    "id": "SRC-PS0042",
+    "tier": "S2",
+    "title": "Where Reinforcement Learning Meets Process Control: Review and Guidelines",
+    "authors_or_org": "Faria, Ruan de Rezende; Capron, Bruno Didier Olivier; Secchi, Argimiro Resende; de Souza, Maurício B. Jr.",
+    "year": 2022,
+    "doi": "10.3390/pr10112311",
+    "url": "https://doi.org/10.3390/pr10112311",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI (Processes)",
+    "locator": "Vol. 10, No. 11, article 2311; sections 4-6 (MADDPG benchmark, conclusions)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3390/pr10112311"
+  },
+  {
+    "id": "SRC-PS0043",
+    "tier": "S2",
+    "title": "Process systems engineering: Academic and industrial perspectives",
+    "authors_or_org": "Grossmann, Ignacio E.; Harjunkoski, Iiro",
+    "year": 2019,
+    "doi": "10.1016/j.compchemeng.2019.04.028",
+    "url": "https://doi.org/10.1016/j.compchemeng.2019.04.028",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Computers & Chemical Engineering)",
+    "locator": "Vol. 126, pp. 474-484; section 2.1.1 (process simulation history)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-01",
+      "FLD-PS-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.compchemeng.2019.04.028"
+  },
+  {
+    "id": "SRC-PS0044",
+    "tier": "S2",
+    "title": "Scope for industrial applications of production scheduling models and solution methods",
+    "authors_or_org": "Harjunkoski, Iiro; Maravelias, Christos T.; Bongers, Peter; Castro, Pedro M.; Engell, Sebastian; Grossmann, Ignacio E.; Hooker, John; Méndez, Carlos; Sand, Guido; Wassick, John",
+    "year": 2014,
+    "doi": "10.1016/j.compchemeng.2013.12.001",
+    "url": "https://doi.org/10.1016/j.compchemeng.2013.12.001",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Computers & Chemical Engineering)",
+    "locator": "Vol. 62, pp. 161-193; abstract and conclusions on usability/interfacing/integration",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.compchemeng.2013.12.001"
+  },
+  {
+    "id": "SRC-PS0045",
+    "tier": "S2",
+    "title": "New nonlinear programming paradigms for the future of process optimization",
+    "authors_or_org": "Biegler, Lorenz T.",
+    "year": 2017,
+    "doi": "10.1002/aic.15674",
+    "url": "https://doi.org/10.1002/aic.15674",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (AIChE Journal)",
+    "locator": "Review/perspective article",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/aic.15674"
+  },
+  {
+    "id": "SRC-PS0046",
+    "tier": "S2",
+    "title": "Advances in Energy Systems Engineering and Process Systems Engineering in China - A Review Starting from Sargent's Pioneering Work",
+    "authors_or_org": "Qian, Wenhan; Liu, Pei; Li, Zheng",
+    "year": 2019,
+    "doi": "10.3390/pr7060350",
+    "url": "https://www.mdpi.com/2227-9717/7/6/350",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI (Processes)",
+    "locator": "Vol. 7, No. 6, article 350; section on Sargent's decomposition/tearing and SPEED-UP (1964)",
+    "verification_status": "VERIFIED",
+    "fields": [
+      "FLD-PS-02",
+      "FLD-PS-01"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3390/pr7060350"
+  },
+  {
+    "id": "SRC-PS0047",
+    "tier": "S2",
+    "title": "Advances in conceptual process design: From conventional strategies to AI-assisted methods",
+    "authors_or_org": "Karagoz, Ali Tarik; Alqusair, Omar; Liu, Chao; Li, Jie; et al.",
+    "year": 2025,
+    "doi": "10.1016/j.cjche.2025.05.014",
+    "url": "https://doi.org/10.1016/j.cjche.2025.05.014",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Chinese Journal of Chemical Engineering)",
+    "locator": "Vol. 84, pp. 60-76",
+    "verification_status": "VERIFIED_CROSSREF_API",
+    "fields": [
+      "FLD-PS-01"
+    ],
+    "notes": "Title, author list, year, journal, volume and pages returned by Crossref REST API (2026-12-12). Recent review; used for the recent-developments gate, not as proof of industrial adoption.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.cjche.2025.05.014"
+  },
+  {
+    "id": "SRC-PS0048",
+    "tier": "S2",
+    "title": "Computational toolkits for model-based design and optimization",
+    "authors_or_org": "Agi, Damian T.; Jones, Kyla D.; Watson, Madelynn J.; Lynch, Hailey G.; et al.",
+    "year": 2024,
+    "doi": "10.1016/j.coche.2023.100994",
+    "url": "https://doi.org/10.1016/j.coche.2023.100994",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Current Opinion in Chemical Engineering)",
+    "locator": "Vol. 43, article 100994",
+    "verification_status": "VERIFIED_CROSSREF_API",
+    "fields": [
+      "FLD-PS-01"
+    ],
+    "notes": "Crossref reported year 2024 while the DOI string contains 2023; both are recorded without silent resolution. Review of computational toolkits for model-based design and optimization.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.coche.2023.100994"
+  },
+  {
+    "id": "SRC-PS0049",
+    "tier": "S1",
+    "title": "Continuous manufacturing: Debottlenecking of batch plants by means of modular skids",
+    "authors_or_org": "Kirschneck, D.; Drexler, C.",
+    "year": 2020,
+    "doi": "10.1002/cite.202055268",
+    "url": "https://doi.org/10.1002/cite.202055268",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley-VCH (Chemie Ingenieur Technik)",
+    "locator": "Vol. 92, No. 9, p. 1367",
+    "verification_status": "VERIFIED_CROSSREF_API",
+    "fields": [
+      "FLD-PS-01"
+    ],
+    "notes": "Short 2020 contribution; publisher page was access-restricted (403) at verification. Claims limited to the title-stated subject (debottlenecking batch plants via modular skids and continuous manufacturing); no numerical capacity figure is asserted.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/cite.202055268"
+  },
+  {
+    "id": "SRC-PS0050",
+    "tier": "S1",
+    "title": "Targeted incremental debottlenecking of batch process plants",
+    "authors_or_org": "Amaran, Satyajith; Sharda, Bikram; Bury, Scott J.",
+    "year": 2016,
+    "doi": "10.1109/wsc.2016.7822327",
+    "url": "https://doi.org/10.1109/wsc.2016.7822327",
+    "access_date": "2026-12-12",
+    "publisher": "IEEE (2016 Winter Simulation Conference)",
+    "locator": "Proceedings pp. 2924-2934",
+    "verification_status": "VERIFIED_CROSSREF_API",
+    "fields": [
+      "FLD-PS-01"
+    ],
+    "notes": "Peer-reviewed conference paper retrieved through Crossref title query; provides a dedicated debottlenecking method reference independent of pinch/design textbooks.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1109/wsc.2016.7822327"
+  },
+  {
+    "id": "SRC-PS0051",
+    "tier": "S2",
+    "title": "Compartmental Modelling in chemical engineering: A critical review",
+    "authors_or_org": "Jourdan, Nicolas; Neveux, Thibaut; Potier, Olivier; Kanniche, Mohamed; Wicks, Jim",
+    "year": 2019,
+    "doi": "10.1016/j.ces.2019.115196",
+    "url": "https://doi.org/10.1016/j.ces.2019.115196",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Chemical Engineering Science)",
+    "locator": "Vol. 210, article 115196",
+    "verification_status": "VERIFIED_CROSSREF_API",
+    "fields": [
+      "FLD-PS-02"
+    ],
+    "notes": "Full metadata verified via Crossref REST API. Review treats compartmental models as connected well-mixed zones (CSTR-like) representing a distributed system; used to close the compartmental-model evidence gap.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.ces.2019.115196"
+  },
+  {
+    "id": "SRC-PS0052",
+    "tier": "S1",
+    "title": "A generalized zoning framework for development of CFD-based reduced-order compartment models",
+    "authors_or_org": "Liu, Guanyang; Wilhite, Benjamin A.",
+    "year": 2023,
+    "doi": "10.1002/aic.18063",
+    "url": "https://doi.org/10.1002/aic.18063",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (AIChE Journal)",
+    "locator": "Vol. 69, No. 7",
+    "verification_status": "VERIFIED_CROSSREF_API",
+    "fields": [
+      "FLD-PS-02"
+    ],
+    "notes": "Recent original method paper verified via Crossref; supports a CFD-derived (rather than purely empirical) zoning route to compartment models.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/aic.18063"
+  },
+  {
+    "id": "SRC-PS0053",
+    "tier": "S2",
+    "title": "Digital twins: Transforming the chemical process industry—A review",
+    "authors_or_org": "Pal, Pratyush Kumar; Hens, Abhiram; Behera, Narottam; Lahiri, Sandip Kumar",
+    "year": 2025,
+    "doi": "10.1002/cjce.25611",
+    "url": "https://doi.org/10.1002/cjce.25611",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (The Canadian Journal of Chemical Engineering)",
+    "locator": "Vol. 103, No. 8, pp. 3611-3636",
+    "verification_status": "VERIFIED_CROSSREF_API",
+    "fields": [
+      "FLD-PS-02"
+    ],
+    "notes": "Recent peer-reviewed review verified via Crossref; used for the recent digital-twin review gate. The related 2024 peer-review records were excluded as not being the article itself.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/cjce.25611"
+  },
+  {
+    "id": "SRC-PS0054",
+    "tier": "S2",
+    "title": "Review on PID, fuzzy and hybrid fuzzy PID controllers for controlling non-linear dynamic behaviour of chemical plants",
+    "authors_or_org": "Mohindru, Pankaj",
+    "year": 2024,
+    "doi": "10.1007/s10462-024-10743-0",
+    "url": "https://doi.org/10.1007/s10462-024-10743-0",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Science and Business Media LLC (Artificial Intelligence Review)",
+    "locator": "Vol. 57, article 97; published 23 March 2024; abstract and sections 1-3",
+    "verification_status": "VERIFIED_FULLTEXT_SPRINGER_AND_CROSSREF",
+    "fields": [
+      "FLD-PS-03"
+    ],
+    "notes": "Open-access full text and abstract retrieved. Closes the adaptive/fuzzy-control evidence gap and also serves as a recent process-control review; screened papers were limited to 2015-2023 by the review authors.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1007/s10462-024-10743-0"
+  },
+  {
+    "id": "SRC-PS0055",
+    "tier": "S4",
+    "title": "Guidelines for Pressure Relief and Effluent Handling Systems, 2nd Edition",
+    "authors_or_org": "Center for Chemical Process Safety (CCPS), AIChE; with Design Institute for Emergency Relief Systems (DIERS)",
+    "year": 2017,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.wiley.com/en-us/guidelines-for-pressure-relief-and-effluent-handling-systems-2nd-edition-p-9781119330295",
+    "access_date": "2026-12-12",
+    "publisher": "John Wiley & Sons / AIChE CCPS",
+    "locator": "Hardcover ISBN 978-0-470-76773-3 (April 2017); e-book ISBN 978-1-119-33029-5 (June 2017); 784 pp.",
+    "verification_status": "VERIFIED_PUBLISHER_PAGE",
+    "fields": [
+      "FLD-PS-05"
+    ],
+    "notes": "Wiley product page retrieved; no DOI is assigned on that page. Publisher description states the book gives methodology to size all components of a pressure-relief system and incorporates DIERS designs and API standards. Independent of vendor software documentation.",
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-PS0056",
+    "tier": "S2",
+    "title": "Relief system design scope of CCPS effluent handling guidelines",
+    "authors_or_org": "Huff, James E.",
+    "year": 1992,
+    "doi": "10.1002/prsb.720110208",
+    "url": "https://doi.org/10.1002/prsb.720110208",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (Plant/Operations Progress)",
+    "locator": "Vol. 11, No. 2, pp. 53-55",
+    "verification_status": "VERIFIED_CROSSREF_API",
+    "fields": [
+      "FLD-PS-05"
+    ],
+    "notes": "Peer-reviewed paper on the scope of CCPS relief/effluent-handling design guidance; corroborates that relief-system design methodology exists in independent literature, not only in vendor documentation.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/prsb.720110208"
+  },
+  {
+    "id": "SRC-PS0057",
+    "tier": "S2",
+    "title": "Process intensification at scale: An industrial perspective",
+    "authors_or_org": "Patel, Bryan A.; Pereira, Carla S.",
+    "year": 2022,
+    "doi": "10.1016/j.cep.2022.109098",
+    "url": "https://doi.org/10.1016/j.cep.2022.109098",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Chemical Engineering and Processing - Process Intensification)",
+    "locator": "Vol. 181, article 109098",
+    "verification_status": "VERIFIED_CROSSREF_API",
+    "fields": [
+      "FLD-PS-06"
+    ],
+    "notes": "Recent industrial-perspective review verified via Crossref; used for the recent process-intensification review gate and for scale/status discussion. No capacity figures asserted because full text was not retrieved.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.cep.2022.109098"
+  },
+  {
+    "id": "SRC-PS0058",
+    "tier": "S2",
+    "title": "Process intensification in reverse flow reactors to boost various industrial applications: A review",
+    "authors_or_org": "Cole, Tristan; Ani, Paul; Jasim, Ahmed; Zeitoun, Zeyad; Smith, Joseph",
+    "year": 2025,
+    "doi": "10.1016/j.cep.2024.110097",
+    "url": "https://doi.org/10.1016/j.cep.2024.110097",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Chemical Engineering and Processing - Process Intensification)",
+    "locator": "Vol. 208, article 110097",
+    "verification_status": "VERIFIED_CROSSREF_API",
+    "fields": [
+      "FLD-PS-06"
+    ],
+    "notes": "Crossref reported publication year 2025 while the DOI string contains 2024; both retained without silent resolution. Dedicated recent reverse-flow review.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.cep.2024.110097"
+  },
+  {
+    "id": "SRC-PS0059",
+    "tier": "S2",
+    "title": "Unsteady-state operation of reactors with fixed catalyst beds",
+    "authors_or_org": "Zagoruiko, Andrey N.; Bobrova, Ludmilla; Vernikovskaya, Nadezhda; Zazhigalov, Sergey",
+    "year": 2019,
+    "doi": "10.1515/revce-2019-0017",
+    "url": "https://doi.org/10.1515/revce-2019-0017",
+    "access_date": "2026-12-12",
+    "publisher": "Walter de Gruyter GmbH (Reviews in Chemical Engineering)",
+    "locator": "Vol. 37, No. 1, pp. 193-225",
+    "verification_status": "VERIFIED_CROSSREF_API",
+    "fields": [
+      "FLD-PS-06"
+    ],
+    "notes": "Review of catalytic processes with artificially created unsteady-state conditions, including reverse-flow operation and forced feed-composition cycling; supports mechanism-level reverse-flow treatment.",
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1515/revce-2019-0017"
+  }
+]

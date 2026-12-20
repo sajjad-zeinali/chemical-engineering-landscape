@@ -1,0 +1,47 @@
+[
+  {
+    "id": "DOM-TF",
+    "name": "Foundations and Transport Phenomena",
+    "taxonomy_version": "1.0"
+  },
+  {
+    "id": "DOM-RE",
+    "name": "Reaction Engineering and Catalysis",
+    "taxonomy_version": "1.0"
+  },
+  {
+    "id": "DOM-SE",
+    "name": "Separation Processes and Unit Operations",
+    "taxonomy_version": "1.0"
+  },
+  {
+    "id": "DOM-PS",
+    "name": "Process Systems, Design and Control",
+    "taxonomy_version": "1.0"
+  },
+  {
+    "id": "DOM-MA",
+    "name": "Materials, Polymers and Product Engineering",
+    "taxonomy_version": "1.0"
+  },
+  {
+    "id": "DOM-BI",
+    "name": "Biotechnology, Pharmaceutical and Biomedical Engineering",
+    "taxonomy_version": "1.0"
+  },
+  {
+    "id": "DOM-EN",
+    "name": "Energy, Environment and Sustainability",
+    "taxonomy_version": "1.0"
+  },
+  {
+    "id": "DOM-PI",
+    "name": "Petroleum, Minerals and Heavy Process Industries",
+    "taxonomy_version": "1.0"
+  },
+  {
+    "id": "DOM-EM",
+    "name": "Emerging and Interdisciplinary Frontiers",
+    "taxonomy_version": "1.0"
+  }
+]

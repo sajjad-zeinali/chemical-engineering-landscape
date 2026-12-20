@@ -93,7 +93,7 @@ Representative questions: `QST-BI-14` minimising host-cell protein and DNA load 
 | `MTH-006` | RSM/DoE | optimisation of load, wash and elution conditions | Empirical; valid only inside the design space |
 | `MTH-007` | ANOVA | significance of operating factors | Requires replicated data |
 | `MTH-039` | asymmetrical-flow field-flow fractionation | liposome/protein separation and sizing | Recognised for specific analytes only (ASTM E3409-24 context, `FLD-BI-05`) |
-| `MTH-040` | process-scale yield and log-reduction accounting | step recovery and viral/HCP clearance | No numerical values verified in the sources consulted for this collection [CLM-BI00062] |
+| `MTH-040` | process-scale yield and log-reduction accounting | step recovery and viral/HCP clearance | Verified numerical examples now recorded [CLM-BI00167][CLM-BI00170] |
 
 The platform-process descriptions support the step-level reasoning [CLM-BI00045][CLM-BI00046][CLM-BI00055]. MTH-039/MTH-040 are canonical vocabulary IDs; MTH-040 now has verified numerical step-recovery and log-reduction examples [CLM-BI00167][CLM-BI00170]. The membrane-adsorber and 3D-printed-phase interpretation is no longer preprint-only: a peer-reviewed 2024 journal version was verified [CLM-BI00166], though the original records [CLM-BI00056][CLM-BI00058] retain their historical caveat. FDA guidance supplies the CMC and validation framing [CLM-BI00054][CLM-BI00053][CLM-BI00061].
 
@@ -135,7 +135,7 @@ Vocabulary IDs: `APP-006` pharmaceutical manufacturing is the primary applicatio
 
 Open questions: clarification design that minimises HCP/DNA without product loss [QST-BI-14]; polishing sequences that achieve required clearance in fewest steps [QST-BI-15]; how ligand density and mass-transfer kinetics set capacity at process flow rates [QST-BI-16]; whether 3D-printed ordered phases can match resin capacity at membrane productivity [QST-BI-18][CLM-BI00056]; lifecycle validation of continuous downstream trains [QST-BI-19][CLM-BI00053].
 
-Known limitations (not open questions): viral clearance is a mandatory validation element [CLM-BI00059]; sterile filtration must be compatible with product and matrix [CLM-BI00064]; no numerical yield, HCP log-reduction or resin capacity was verified [CLM-BI00062].
+Known limitations (not open questions): viral clearance is a mandatory validation element [CLM-BI00059]; sterile filtration must be compatible with product and matrix [CLM-BI00064]; numerical yields, HCP log reductions and capacities are now verified for named steps and media but remain step- and medium-specific [CLM-BI00167][CLM-BI00168][CLM-BI00170][CLM-BI00171] (the former blanket gap CLM-BI00062 is superseded).
 
 Economic and operational constraints: the downstream bottleneck is documented qualitatively [CLM-BI00057]; no monetary or throughput figures are asserted. Safety and regulatory constraints: validation applies to drug substances and biologics [CLM-BI00053][CLM-BI00061].
 

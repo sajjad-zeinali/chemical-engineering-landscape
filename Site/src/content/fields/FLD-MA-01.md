@@ -6,8 +6,8 @@ domain_name: Materials, Polymers and Product Engineering
 taxonomy_version: "1.0"
 status: COMPLETE
 last_reviewed: 2026-12-12
-source_count: 9
-claim_count: 17
+source_count: 11
+claim_count: 18
 subfields_covered: 4
 coverage_notes: "Foundations, MWD statistics, copolymerization and controlled radical synthesis are well evidenced from textbooks and primary papers. The former polymer-blend thermodynamics gap is now addressed by four retrieved sources (Flory-Huggins equation, critical chi examination, a 2025 simulation framework and a 2024 compatibilization review). Remaining gaps: no verified numeric chi for a named commercial blend; reactor-scale polymerization engineering belongs primarily to FLD-RE-06 and is cross-referenced rather than repeated; no production tonnages retrieved. Status COMPLETE: all ten Phase 1 quality gates are met from the retrieved evidence; the items above are open research questions or unverifiable plant/commercial data, not missing scientific evidence."
 ---
@@ -151,4 +151,4 @@ Over the last two decades, controlled/living radical polymerization transformed 
 | MTH-022, MTH-023, MTH-030, MTH-057 | uses_method | Spectroscopy, reactor experimentation and SEC/GPC molar-mass analysis |
 | PRC-010 | implemented_as | Injection moulding of synthesized polymers (primary home FLD-MA-02) |
 
-**Claim IDs used:** CLM-MA00001, CLM-MA00002, CLM-MA00003, CLM-MA00004, CLM-MA00005, CLM-MA00006, CLM-MA00007, CLM-MA00008, CLM-MA00009, CLM-MA00010, CLM-MA00011, CLM-MA00012, CLM-MA00013, CLM-MA00103, CLM-MA00104, CLM-MA00105, CLM-MA00106. 
+**Claim IDs used:** CLM-MA00001, CLM-MA00002, CLM-MA00003, CLM-MA00004, CLM-MA00005, CLM-MA00006, CLM-MA00007, CLM-MA00008, CLM-MA00009, CLM-MA00010, CLM-MA00011, CLM-MA00012, CLM-MA00013, CLM-MA00103, CLM-MA00104, CLM-MA00105, CLM-MA00106, CLM-MA00118. 

@@ -173,8 +173,8 @@
     ],
     "title": "Inherently safer design and relief sizing",
     "dimension": "unresolved challenge",
-    "maturity_label": "established practice",
-    "assessment": "CCPS relief-sizing guidance and peer-reviewed discussion of its scope show continued work on quantitative safety margins; STPA process-industry case studies were not retrieved.",
+    "maturity_label": "established practice (relief sizing)",
+    "assessment": "Pressure-relief sizing follows established CCPS practice. For inherently safer design via STPA, no process-industry case studies were retrieved in the consulted sources; that component is recorded as an evidence gap, not a finding. CCPS relief-sizing guidance and peer-reviewed discussion of its scope show continued work on quantitative safety margins; STPA process-industry case studies were not retrieved.",
     "source_ids": [
       "SRC-PS0055",
       "SRC-PS0056"
@@ -193,7 +193,7 @@
     ],
     "title": "Fiber-reinforced and compatibilized polymer systems",
     "dimension": "industrial relevance",
-    "maturity_label": "commercial with active research",
+    "maturity_label": "established research",
     "assessment": "Multiple 2024-2025 reviews address FRP manufacturing, raw materials and immiscible-blend compatibilization, indicating both established use and active formulation research.",
     "source_ids": [
       "SRC-MA0008",
@@ -215,7 +215,7 @@
     ],
     "title": "Formulation and functional inks/coatings",
     "dimension": "technological development",
-    "maturity_label": "laboratory/commercial mix",
+    "maturity_label": "laboratory/pilot (commercial context inferred, not documented)",
     "assessment": "Dedicated studies on inkjet pigment dispersants and associative thickeners show active formulation science; cost, tonnage and formal TRL remain undocumented in the curated set.",
     "source_ids": [
       "SRC-MA0064",
@@ -242,7 +242,7 @@
       "SRC-BI0057",
       "SRC-BI0049"
     ],
-    "evidence_note": "Preprint qualification preserved; no commercial throughput asserted.",
+    "evidence_note": "Journal-version quantitative values now verified for named steps (FLD-BI-03, CLM-BI00164-CLM-BI00172); preprint record retained for provenance; no commercial throughput asserted.",
     "analysis_type": "QUALITATIVE_SYNTHESIS",
     "quantitative_claim": false,
     "status": "DOCUMENTED"
@@ -360,7 +360,7 @@
     ],
     "title": "Residue upgrading and unconventional resources",
     "dimension": "industrial relevance",
-    "maturity_label": "commercial with active research",
+    "maturity_label": "research-active with vendor-reported deployment",
     "assessment": "Industry process descriptions, hydrate/CO2-storage reviews and recent characterization work show continuing attention to low-value feeds and non-conventional resources.",
     "source_ids": [
       "SRC-PI0047",

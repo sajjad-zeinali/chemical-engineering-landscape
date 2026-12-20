@@ -113,6 +113,6 @@ Since 2007, the discovery of intrinsic peroxidase-like activity expanded into a 
 | FLD-BI-05 | related_to | Drug delivery is the downstream application home |
 | FLD-MA-07 | related_to | Nanofillers used in coating formulations |
 | MTH-019, MTH-020, MTH-021, MTH-058 | uses_method | XPS, SEM/TEM, XRD characterization and electrospinning |
-| TEC-011 | employs_technology | Microfluidic assay integration (minor use) |
+| TEC-011 | related_to | Microfluidic assay integration (minor use) |
 
 **Claim IDs used:** CLM-MA00026, CLM-MA00027, CLM-MA00028, CLM-MA00029, CLM-MA00030, CLM-MA00031, CLM-MA00032, CLM-MA00033, CLM-MA00034, CLM-MA00035, CLM-MA00036, CLM-MA00037, CLM-MA00038.

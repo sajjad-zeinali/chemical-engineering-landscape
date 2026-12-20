@@ -1,11 +1,11 @@
-"""Generate Site/src/data and Site/public/search-index.json from CONTENT-RELEASE-1.11.
+"""Generate Site/src/data and Site/public/search-index.json from CONTENT-RELEASE-1.12.
 
 Stage 6 / Build Mode. This is the ONLY website data generator.
 
 Authority policy
 ----------------
 The sole authoritative current-data source is:
-    Data/Releases/CONTENT-RELEASE-1.11/
+    Data/Releases/CONTENT-RELEASE-1.12/
 The uncorrected Phase 3 freeze under Data/ and the field documents under
 Global_Research_Taxonomy/ are NOT read by this script. They remain untouched.
 
@@ -21,8 +21,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "Site")
 OUT = os.path.join(SITE, "src", "data")
 PUB = os.path.join(SITE, "public")
-RELEASE = os.path.join(ROOT, "Data", "Releases", "CONTENT-RELEASE-1.11")
-RELEASE_ID = "CONTENT-RELEASE-1.11"
+RELEASE = os.path.join(ROOT, "Data", "Releases", "CONTENT-RELEASE-1.12")
+RELEASE_ID = "CONTENT-RELEASE-1.12"
 
 
 # Iteration 62: IO + release verification extracted to builder_io.ReleaseIO
@@ -248,7 +248,7 @@ for u in institution_view:
             counts[link["field_id"]] += 1
     institution_view[u]["fields"] = dict(sorted(counts.items()))
     institution_view[u]["fields_basis"] = (
-        "Derived website view: count of canonical CONTENT-RELEASE-1.11 faculty_field_links "
+        "Derived website view: count of canonical CONTENT-RELEASE-1.12 faculty_field_links "
         "records of any tier whose faculty belongs to this institution."
     )
 files["institution"] = institution_view
@@ -288,7 +288,7 @@ semantics["claim_audit_status"] = {
     k: (v.get("audit_status") if isinstance(v, dict) else v)
     for k, v in (semantics.get("claim_audit_status") or {}).items()
 }
-semantics["note"] = ("Copied from CONTENT-RELEASE-1.11/AUDIT_OVERLAY.json. claim_audit_status is "
+semantics["note"] = ("Copied from CONTENT-RELEASE-1.12/AUDIT_OVERLAY.json. claim_audit_status is "
                      "normalised to the canonical audit_status code; the full records remain in "
                      "claim_audit_status_raw. No status is upgraded, merged or hidden.")
 # Iteration 15: verification-depth counts, recomputed (not asserted). These let
@@ -308,7 +308,7 @@ semantics["source_verification_summary"] = {
     "full_text_mentioned": sum(1 for v in _src_vs if "FULL" in v),
     "abstract_mentioned": sum(1 for v in _src_vs if "ABSTRACT" in v),
     "note": ("Counted literally from each source's recorded verification_status string in "
-             "CONTENT-RELEASE-1.11. Most source checks are metadata-level (publisher page, "
+             "CONTENT-RELEASE-1.12. Most source checks are metadata-level (publisher page, "
              "Crossref, index); only a small minority record full-text or abstract checks."),
 }
 semantics["trend_classification_counts"] = dict(collections.Counter(
@@ -335,7 +335,7 @@ meta = {
     "taxonomy_version": load("taxonomy/version.json").get("version", "1.0"),
     "vocabulary_version": freeze["vocabulary"]["version"],
     "generated": datetime.date.today().isoformat(),
-    "data_source": "Data/Releases/CONTENT-RELEASE-1.11/",
+    "data_source": "Data/Releases/CONTENT-RELEASE-1.12/",
     "counts": {
         "domains": len(files["domains"]),
         "fields": len(files["fields"]),
@@ -357,7 +357,7 @@ meta = {
         "methods": len(files["vocab"].get("methods", [])),
         "technologies": len(files["vocab"].get("technologies", [])),
     },
-    "note": ("All counts are recomputed from CONTENT-RELEASE-1.11 canonical records; they are "
+    "note": ("All counts are recomputed from CONTENT-RELEASE-1.12 canonical records; they are "
              "descriptive, not measures of scientific importance."),
 }
 dump("Site/src/data/meta.json", meta)
@@ -1313,7 +1313,7 @@ dump("Site/src/data/field_citations.json", field_citations)
 term_glosses = {
     "release_id": RELEASE_ID,
     "note": ("Derived by the website builder from canonical vocabulary "
-             "definitions in CONTENT-RELEASE-1.11. Only records whose "
+             "definitions in CONTENT-RELEASE-1.12. Only records whose "
              "definition is a substantive statement (>=15 words) publish "
              "a gloss; scope-phrase and limitation-only records publish "
              "none. Gloss text is the record's own definition (head label "

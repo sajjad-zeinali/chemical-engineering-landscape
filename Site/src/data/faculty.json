@@ -7826,36 +7826,7 @@
     "scholar_url": "",
     "orcid": "",
     "scopus_id": "",
-    "primary_fields": [
-      {
-        "field_id": "FLD-PI-02",
-        "tier": "PRIMARY",
-        "confidence": "Medium",
-        "evidence_strength": "DIRECT_PRIMARY",
-        "evidence": [
-          "PUB:PUB-0097"
-        ],
-        "source_ids": [
-          "PSRC-0111",
-          "PSRC-0126",
-          "PSRC-0131",
-          "PSRC-1097",
-          "PSRC-1098"
-        ],
-        "rationale": "Publication-title match",
-        "unresolved": [
-          "Sole supporting publication PUB-0097 identity unverified: recorded DOI does not resolve (Crossref/doi.org 404 on 2026-12-18; removed from active DOI fields). Title-topic fit retained pending bibliographic resolution — confidence reduced High->Medium."
-        ],
-        "signals": {
-          "publication_title_hits": 1,
-          "core_area_hit": true,
-          "declared_area_hit": false,
-          "evidence_rows": 0,
-          "coauthor_publication_hits": 0
-        },
-        "display_confidence": "Medium"
-      }
-    ],
+    "primary_fields": [],
     "secondary_fields": [
       {
         "field_id": "FLD-EM-03",
@@ -7880,6 +7851,35 @@
           "coauthor_publication_hits": 0
         },
         "display_confidence": "Medium"
+      },
+      {
+        "field_id": "FLD-PI-02",
+        "tier": "SECONDARY",
+        "confidence": "Medium",
+        "evidence_strength": "DIRECT_PRIMARY",
+        "evidence": [
+          "PUB:PUB-0097"
+        ],
+        "source_ids": [
+          "PSRC-0111",
+          "PSRC-0126",
+          "PSRC-0131",
+          "PSRC-1097",
+          "PSRC-1098"
+        ],
+        "rationale": "Publication-title match",
+        "unresolved": [
+          "Sole supporting publication PUB-0097 identity unverified: recorded DOI does not resolve (Crossref/doi.org 404 on 2026-12-18; removed from active DOI fields). Title-topic fit retained pending bibliographic resolution — confidence reduced High->Medium.",
+          "/ R-02: sole supporting publication PUB-0097 identity remains unverified (no authors recorded; DOI does not resolve; Crossref title search 2026-12-20 found no exact-title match). Tier demoted PRIMARY->SECONDARY; publication excluded from active statistics via UNVERIFIED_ATTRIBUTION. Record and uncertainty preserved."
+        ],
+        "signals": {
+          "publication_title_hits": 1,
+          "core_area_hit": true,
+          "declared_area_hit": false,
+          "evidence_rows": 0,
+          "coauthor_publication_hits": 0
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -7887,7 +7887,7 @@
     "methods": [],
     "technologies": [],
     "applications": [],
-    "publication_count": 4,
+    "publication_count": 3,
     "coverage_status": "PUBLICATION_BACKED",
     "identity_status": "Verified — 'Associate Professor at Sharif University of Technology' (verified sharif.edu email); low-salinity/micromodel papers match source profile",
     "parent_profile_reference": "",
@@ -8456,38 +8456,7 @@
     "scholar_url": "",
     "orcid": "",
     "scopus_id": "",
-    "primary_fields": [
-      {
-        "field_id": "FLD-PI-01",
-        "tier": "PRIMARY",
-        "confidence": "Medium",
-        "evidence_strength": "DIRECT_PRIMARY",
-        "evidence": [
-          "PUB:PUB-0106",
-          "PUB:PUB-0107"
-        ],
-        "source_ids": [
-          "PSRC-0006",
-          "PSRC-0009",
-          "PSRC-0080",
-          "PSRC-0111",
-          "PSRC-1112",
-          "PSRC-1113"
-        ],
-        "rationale": "Publication-title match",
-        "unresolved": [
-          "Supporting publications weak: PUB-0106 Crossref author list excludes linked faculty; PUB-0107 has placeholder DOI and no recorded author list. PRIMARY retained on declared/core-area corroboration (reservoir simulation) — confidence reduced High->Medium."
-        ],
-        "signals": {
-          "publication_title_hits": 2,
-          "core_area_hit": true,
-          "declared_area_hit": true,
-          "evidence_rows": 5,
-          "coauthor_publication_hits": 0
-        },
-        "display_confidence": "Medium"
-      }
-    ],
+    "primary_fields": [],
     "secondary_fields": [
       {
         "field_id": "FLD-EM-01",
@@ -8514,6 +8483,33 @@
           "coauthor_publication_hits": 0
         },
         "display_confidence": "Medium"
+      },
+      {
+        "field_id": "FLD-PI-01",
+        "tier": "SECONDARY",
+        "confidence": "Medium",
+        "evidence_strength": "DIRECT_PRIMARY",
+        "evidence": [],
+        "source_ids": [
+          "PSRC-0006",
+          "PSRC-0009",
+          "PSRC-0080",
+          "PSRC-0111",
+          "PSRC-1112",
+          "PSRC-1113"
+        ],
+        "rationale": "Publication-title match",
+        "unresolved": [
+          "/ R-01: publication evidence withdrawn. PUB-0106 Crossref author list (Masroor; Emami Niri; Nosrati) contains neither 'Saeid' nor 'Jamshidi'; PUB-0107 has no recorded author list (PLACEHOLDER_DOI_CONFIRMED). Attribution to SUT-016 is UNVERIFIED; excluded from active statistics. Original attribution retained only as legacy provenance; no replacement faculty guessed. ( faculty audit, Crossref re-resolution 2026-12-20.)"
+        ],
+        "signals": {
+          "publication_title_hits": 2,
+          "core_area_hit": true,
+          "declared_area_hit": true,
+          "evidence_rows": 5,
+          "coauthor_publication_hits": 0
+        },
+        "display_confidence": "Medium"
       }
     ],
     "occasional_fields": [],
@@ -8521,9 +8517,9 @@
     "methods": [],
     "technologies": [],
     "applications": [],
-    "publication_count": 2,
-    "coverage_status": "PUBLICATION_BACKED",
-    "identity_status": "Verified — 'Associate Professor, Chemical & Petroleum Engineering Department, Sharif University of Technology' (verified sharif.edu email); petroleum-engineering papers match source profile",
+    "publication_count": 0,
+    "coverage_status": "NO_PUBLICATION_RECORD",
+    "identity_status": "Verified — 'Associate Professor, Chemical & Petroleum Engineering Department, Sharif University of Technology' (verified sharif.edu email)",
     "parent_profile_reference": "",
     "evidence_limitations_source": "Some recent DOIs unverified; no capacity or funding claim.",
     "mapping_status": "MAPPED"
@@ -12033,7 +12029,7 @@
     "methods": [],
     "technologies": [],
     "applications": [],
-    "publication_count": 2,
+    "publication_count": 3,
     "coverage_status": "PUBLICATION_BACKED",
     "identity_status": "Verified — Scholar name and distinctive AUT publication overlap match the official faculty record and source profile evidence; verified email at aut.ac.ir.",
     "parent_profile_reference": "",

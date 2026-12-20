@@ -1,0 +1,11 @@
+{
+  "taxonomy_version": "1.0",
+  "baseline_date": "2026-12-12",
+  "domains": 9,
+  "fields": 67,
+  "reserved_not_active": [
+    "FLD-PI-09"
+  ],
+  "q2_decision": "Adjacent disciplines included only where chemical engineering is central. Nuclear chemical-processing topics are placed inside existing fields (separation/purification FLD-SE-02/04/05, waste treatment FLD-EN-07/08, bulk/minerals FLD-PI-08); no standalone nuclear field activated.",
+  "source_document": "GLOBAL_CHE_TAXONOMY_DESIGN.md"
+}

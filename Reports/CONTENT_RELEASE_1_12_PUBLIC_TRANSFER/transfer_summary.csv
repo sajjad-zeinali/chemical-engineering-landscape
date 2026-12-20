@@ -1,0 +1,11 @@
+item,value
+source_release,CONTENT-RELEASE-1.12
+source_manifest_sha256,409fd521dce5f111e57fb05f8308b8cdb8369ecd2b042f54a0e534f641cad9a6
+source_files_verified,133
+public_files_copied,125
+internal_only_excluded,8
+public_manifest_sha256,57bbc773748b9738f25ec9d51573b9c176d9c8597467b0367b6ef25cece43369
+postflight,PASS
+verify_only_rerun,PASS
+destination,Data/Releases/CONTENT-RELEASE-1.12
+transfer_record,Data/Transfer/CONTENT-RELEASE-1.12_MANIFEST.json

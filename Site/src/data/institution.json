@@ -63,7 +63,7 @@
       "FLD-TF-05": 3,
       "FLD-TF-06": 3
     },
-    "fields_basis": "Derived website view: count of canonical CONTENT-RELEASE-1.11 faculty_field_links records of any tier whose faculty belongs to this institution."
+    "fields_basis": "Derived website view: count of canonical CONTENT-RELEASE-1.12 faculty_field_links records of any tier whose faculty belongs to this institution."
   },
   "SUT": {
     "faculty": 31,
@@ -117,7 +117,7 @@
       "FLD-TF-05": 1,
       "FLD-TF-06": 2
     },
-    "fields_basis": "Derived website view: count of canonical CONTENT-RELEASE-1.11 faculty_field_links records of any tier whose faculty belongs to this institution."
+    "fields_basis": "Derived website view: count of canonical CONTENT-RELEASE-1.12 faculty_field_links records of any tier whose faculty belongs to this institution."
   },
   "AUT": {
     "faculty": 28,
@@ -175,6 +175,6 @@
       "FLD-TF-05": 1,
       "FLD-TF-06": 1
     },
-    "fields_basis": "Derived website view: count of canonical CONTENT-RELEASE-1.11 faculty_field_links records of any tier whose faculty belongs to this institution."
+    "fields_basis": "Derived website view: count of canonical CONTENT-RELEASE-1.12 faculty_field_links records of any tier whose faculty belongs to this institution."
   }
 }

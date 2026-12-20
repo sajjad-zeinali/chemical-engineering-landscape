@@ -4,6 +4,23 @@ All notable changes to the public website and snapshot are recorded here.
 Scientific-data changes are released as immutable, checksummed content
 releases (see `Data/Releases/`); published releases are never edited.
 
+## CONTENT-RELEASE-1.12 — controlled public transfer (2026-12-20, local only)
+
+The public candidate now integrates `CONTENT-RELEASE-1.12` (public copy:
+`Data/Releases/CONTENT-RELEASE-1.12/`, 125 files transferred under the
+fail-closed contract in `Scripts/transfer_release_1_12.py`; internal manifest
+SHA-256 `409fd521…c9a6`). This release is built internally from pristine
+`CONTENT-RELEASE-1.11` (`7c19042e…f9a`, preserved unchanged): adjudicated
+public amendments I73–I97 are adopted as correction entries, and the Stage-4
+remediation packages are applied — notably the two P1 attribution corrections
+(SUT-016/PUB-0106-0107 and SUT-010/PUB-0097 ledgers demoted/excluded with
+provenance preserved), registration of MTH-061…066 (MD/MC/GCMC/DFT/COSMO-RS/SAFT),
+TEC-002 definition harmonisation, and trend maturity qualifications
+(TRD-0009/0010/0011/0012/0018). Counts: 521 sources · 1,005 claims · 893 relations ·
+66 methods. Topic-description rewrites from the public tree were not adopted
+(deferred proposal). This transfer is local only: nothing was committed, pushed,
+or deployed; the live site continues to serve the 1.11 build until the owner publishes.
+
 ## CONTENT-RELEASE-1.11 integration — local publication candidate (2026-12-18, local only)
 
 The public candidate now integrates `CONTENT-RELEASE-1.11` (public copy:

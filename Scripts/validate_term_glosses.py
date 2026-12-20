@@ -43,7 +43,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "Site", "dist")
 
 EXPECTED_IDS = {
-    *(f"MTH-{i:03d}" for i in range(1, 61)),
+    *(f"MTH-{i:03d}" for i in range(1, 67)),
     *(f"TEC-{i:03d}" for i in range(1, 15)),
 }
 # Iteration 74: the 19 formerly excluded records (MTH-035..MTH-051, MTH-053,
@@ -53,9 +53,10 @@ EXPECTED_IDS = {
 # (DIF-C2 hybrid); all 74 vocabulary records publish a gloss.
 EXCLUDED_IDS = set()
 # SHA-256 of json.dumps(entries, sort_keys=True, separators=(",", ":"),
-# ensure_ascii=False) over the 74 entries (I53 51 + I74 19 + I88 4).
-# Regenerated in Iteration 88 by the procedure in the module docstring.
-EXPECTED_FINGERPRINT = "ba00b6e8491f32ec34b50d9978deaea116b9fcb467edccc815c2143b2f1c5da1"
+# ensure_ascii=False) over the 80 entries (I53 51 + I74 19 + I88 4 + 1.12/R-23 6).
+# Regenerated for CONTENT-RELEASE-1.12 by the procedure in the module docstring
+# (TEC-002 definition harmonised; MTH-061..066 registered).
+EXPECTED_FINGERPRINT = "6afda9e39ff5b61139832632e73b67ad24e9360dc6187a7cb7c22a9ab195ed30"
 
 LEAK_PATTERNS = ["MTH-BI-NEW", "MTH-PS-", "MTH-EM-", "Data/", "Scripts/",
                  "CORR-", "AUD", ".json", "taxonomy/"]

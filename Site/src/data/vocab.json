@@ -293,7 +293,7 @@
       "kind": "data-driven",
       "definition": "Generative adversarial network (GAN): a generative model in which a generator proposes candidate objects (e.g. molecules/structures) and a discriminator learns to distinguish generated from real examples; training drives the generator toward realistic, novel candidates.",
       "educational": {
-        "operating_principle": "Generator and discriminator are trained in opposition: the discriminator maximises classification accuracy between real data and generated samples, the generator minimises the discriminator's success. At equilibrium the generator's distribution approximates the data distribution, enabling sampling of new candidates rather than ranking of a fixed library.",
+        "operating_principle": "Generator and discriminator are trained in opposition: the discriminator maximises classification accuracy between real data and generated samples, the generator minimises the discriminator's success. Only under idealised assumptions (sufficient capacity, optimal discriminator, converged optimisation) does the equilibrium generator distribution match the data distribution; real training is unstable and mode collapse is common, enabling sampling of new candidates rather than ranking of a fixed library.",
         "engineering_purpose": "Inverse/generative design: proposing molecular or material candidates conditioned on desired properties, shifting search from screening to generation (FLD-EM-05).",
         "applications": "Generative candidate proposals in materials/molecular discovery (FLD-EM-05 §D, citing CLM-EM00006).",
         "limitations": "Validity and synthesizability are not guaranteed by realism alone; mode collapse (generating a narrow set) and unstable training are common; property labels for conditioning must exist.",
@@ -978,7 +978,7 @@
         "operating_principle": "Step yield is the amount leaving a step divided by the amount entering it, on a stated basis (mass, activity or infectious units); overall yield is the product of step yields. Log reduction value is log10(amount in / amount out) for a cleared impurity such as virus or host-cell protein, and LRVs add across independent steps.",
         "engineering_purpose": "To quantify where product is lost and where impurities are cleared across a downstream process, so bottlenecks and step contributions can be compared.",
         "applications": "Biopharmaceutical downstream processing in FLD-BI-03, including capture, polishing and viral-clearance accounting.",
-        "limitations": "LRVs add only across independent steps, and mixing bases (mass versus activity versus infectious units) invalidates comparisons. No verified numerical yield or LRV values are asserted in this collection; project-specific values must be measured and reported per step with assay and basis.",
+        "limitations": "LRVs add only across independent steps, and mixing bases (mass versus activity versus infectious units) invalidates comparisons. Verified step-specific yield/LRV examples are recorded in FLD-BI-03 (CLM-BI00167-CLM-BI00172); project-specific values must still be measured and reported per step with assay and basis.",
         "related_concepts": [
           "MTH-027",
           "MTH-030",
@@ -1501,6 +1501,117 @@
         "SRC-PS0017"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
+    },
+    {
+      "id": "MTH-061",
+      "name": "molecular dynamics",
+      "kind": "computational",
+      "definition": "Molecular dynamics (MD): numerical integration of Newton's equations of motion for a system of interacting particles under an interatomic potential, generating trajectories whose time averages estimate ensemble properties under ergodicity.",
+      "source_ids": [
+        "SRC-EM0006",
+        "SRC-EM0007"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE",
+      "educational": {
+        "operating_principle": "Newtonian trajectories are integrated timestep by timestep; time averages approximate ensemble averages when the trajectory is long enough to decorrelate. Thermostats/barostats modify the equations to sample constant-temperature or constant-pressure ensembles.",
+        "engineering_purpose": "Time-dependent properties (diffusion, viscosity, relaxation) that static sampling cannot supply.",
+        "applications": [],
+        "limitations": "Classical nuclei; timestep must resolve the fastest motion; accessible timescales remain far below macroscopic times.",
+        "related_concepts": [],
+        "prerequisites": "Newtonian mechanics; statistical mechanics (ensembles, ergodicity)."
+      }
+    },
+    {
+      "id": "MTH-062",
+      "name": "Monte Carlo",
+      "kind": "computational",
+      "definition": "Monte Carlo (MC): stochastic sampling of configuration space by Markov-chain moves accepted with probabilities (e.g. Metropolis) that enforce the target equilibrium distribution by detailed balance.",
+      "source_ids": [
+        "SRC-EM0006"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE",
+      "educational": {
+        "operating_principle": "A Metropolis move o->n is accepted with probability min[1, exp(-beta dU)], enforcing detailed balance for the canonical distribution; averages over accepted configurations estimate ensemble properties.",
+        "engineering_purpose": "Equilibrium properties and free energies without integrating trajectories.",
+        "applications": [],
+        "limitations": "Proposal scheme must be ergodic; rare configurations are sampled poorly without enhanced sampling.",
+        "related_concepts": [],
+        "prerequisites": "Statistical mechanics (ensembles, detailed balance)."
+      }
+    },
+    {
+      "id": "MTH-063",
+      "name": "grand-canonical Monte Carlo",
+      "kind": "computational",
+      "definition": "Grand-canonical Monte Carlo (GCMC): Monte Carlo sampling at fixed chemical potential, volume and temperature (mu,V,T), with insertion/deletion moves that change particle number.",
+      "source_ids": [
+        "SRC-EM0006"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE",
+      "educational": {
+        "operating_principle": "Insertion and deletion moves are accepted with factors containing the chemical potential mu, sampling adsorption equilibria at fixed mu,V,T.",
+        "engineering_purpose": "Adsorption equilibria in porous materials at imposed chemical potential.",
+        "applications": [],
+        "limitations": "Insertion/deletion inefficiency at high loading or strong binding; equilibrium only, no kinetics.",
+        "related_concepts": [],
+        "prerequisites": "Chemical potential; adsorption isotherms."
+      }
+    },
+    {
+      "id": "MTH-064",
+      "name": "density functional theory",
+      "kind": "computational",
+      "definition": "Density functional theory (DFT): reformulation of the interacting many-electron problem as self-consistent single-particle (Kohn-Sham) equations governed by the electron density and an approximate exchange-correlation functional.",
+      "source_ids": [
+        "SRC-EM0008"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE",
+      "educational": {
+        "operating_principle": "Electrons are mapped onto Kohn-Sham equations [-1/2 nabla^2 + v_ext + v_H + v_xc] phi_i = eps_i phi_i with n(r)=sum |phi_i|^2; the exactness of the mapping is limited in practice by the approximate exchange-correlation functional.",
+        "engineering_purpose": "Electronic structure, adsorption energies and reaction energetics at molecule/solid scale.",
+        "applications": [],
+        "limitations": "Functional approximation controls accuracy and transferability; a bare formalism claim without a named functional is incomplete.",
+        "related_concepts": [],
+        "prerequisites": "Quantum mechanics basics; Born-Oppenheimer separation."
+      }
+    },
+    {
+      "id": "MTH-065",
+      "name": "COSMO-RS",
+      "kind": "computational",
+      "definition": "COSMO-RS: predictive thermodynamics from quantum chemistry in which molecule-surface screening charge densities (sigma-profiles) from a conductor-like reference calculation are combined statistically to obtain chemical potentials and activity coefficients.",
+      "source_ids": [
+        "SRC-EM0010",
+        "SRC-TF0015"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE",
+      "educational": {
+        "operating_principle": "A unimolecular quantum calculation gives the sigma-profile; pairwise surface-contact statistics then yield mixture chemical potentials without mixture-specific fitted data.",
+        "engineering_purpose": "Liquid-mixture thermodynamics and solvent screening without mixture experiments.",
+        "applications": [],
+        "limitations": "Parameterisation transferability across chemical classes remains an assessed limitation (642-point fit basis).",
+        "related_concepts": [],
+        "prerequisites": "Solution thermodynamics; activity coefficients."
+      }
+    },
+    {
+      "id": "MTH-066",
+      "name": "SAFT",
+      "kind": "computational",
+      "definition": "SAFT: an equation of state for associating and chain fluids that decomposes the residual Helmholtz energy into hard-sphere, dispersion, chain-formation and association contributions around a hard-sphere reference (Wertheim perturbation theory).",
+      "source_ids": [
+        "SRC-EM0009",
+        "SRC-TF0013"
+      ],
+      "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE",
+      "educational": {
+        "operating_principle": "a_res = a_hs + a_disp + a_chain + a_assoc; the association term treats directional bonding such as hydrogen bonding explicitly, unlike two-constant cubic equations.",
+        "engineering_purpose": "Phase equilibria of associating, polymeric and complex fluids.",
+        "applications": [],
+        "limitations": "Mean-field dispersion approximation; site-definition and perturbation-order choices affect accuracy.",
+        "related_concepts": [],
+        "prerequisites": "Equations of state; statistical mechanics basics."
+      }
     }
   ],
   "technologies": [
@@ -1531,7 +1642,7 @@
     {
       "id": "TEC-002",
       "name": "microreactor",
-      "definition": "Microreactor: a reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass transfer, precise residence-time control and safe handling of hazardous chemistry at small throughput.",
+      "definition": "Microreactor: a miniaturised reactor whose characteristic channel dimensions lie on micrometre-to-millimetre scales (published definitions vary - sub-millimetre in some reviews, wider spans approaching ~1 cm in others; FLD-RE-05 cites 10^-2 to 10^1 mm - quote ranges only with their source), giving very high surface-to-volume ratio, fast heat/mass transfer, precise residence-time control and safe handling of hazardous chemistry at small throughput.",
       "educational": {
         "operating_principle": "Millimetre/sub-millimetre channels make diffusion distances tiny and laminar flow the norm (high surface/volume, narrow residence-time distribution). Heat removal through walls is rapid, suppressing hot spots; numbering-up (many parallel channels) replaces classical scale-up.",
         "engineering_purpose": "Fast, safe, selective chemistry (exothermic, hazardous, photochemical), precise kinetic screening, and distributed/intensified manufacture.",
@@ -1669,7 +1780,7 @@
       "name": "fuel cell",
       "definition": "Fuel cell: an electrochemical device that converts the chemical energy of a fuel (typically hydrogen) and an oxidant directly into electrical work and heat, running continuously as long as reactants are fed.",
       "educational": {
-        "operating_principle": "The reverse of electrolysis: H2 is oxidised at the anode, O2 (air) reduced at the cathode, ions crossing the electrolyte between them (2H2 + O2 -> 2H2O overall for PEM). Usable voltage per cell under load is typically ~0.6-0.8 V (open-circuit voltage is higher, ~0.9-1.0 V) and is stacked in series; efficiency is limited by reversible potential, activation losses and fuel utilisation.",
+        "operating_principle": "The reverse of electrolysis: H2 is oxidised at the anode, O2 (air) reduced at the cathode, ions crossing the electrolyte between them (2H2 + O2 -> 2H2O overall for PEM). Usable voltage per cell under load is typically ~0.6-0.8 V (open-circuit voltage is higher, ~0.9-1.0 V) and is stacked in series; efficiency is limited by reversible potential, activation losses and fuel utilisation. Basis label for the per-cell voltage range in this paragraph: textbook-typical values; no claim in the underlying content release states this range.",
         "engineering_purpose": "Quiet, high-efficiency electricity (and cogenerated heat) from hydrogen or reformed fuels without combustion — the conversion endpoint of hydrogen value chains.",
         "applications": "Hydrogen conversion endpoint in the taxonomy (FLD-EN-02, referencing FLD-EN-01 fuel-cell systems), stationary and mobility power contexts in FLD-EN-01.",
         "limitations": "Catalyst cost/durability (Pt in PEM), fuel purity sensitivity, water/thermal management; system efficiency depends strongly on load profile and fuel supply chain.",
@@ -1924,7 +2035,12 @@
       "id": "PRC-006",
       "name": "activated-sludge treatment",
       "definition": "Activated-sludge treatment: aerobic biological wastewater treatment in which microbial flocs (activated sludge) degrade dissolved organics in aerated basins, followed by clarification and solids recycle. Its home field is FLD-EN-07 (water/wastewater engineering); FLD-BI-01 records it as a cross-link only, since fermentation broth treatment is governed by bioreactor-specific vocabulary gaps noted there.",
-      "relation_fields": [],
+      "source_ids": [
+        "SRC-EN0028"
+      ],
+      "relation_fields": [
+        "FLD-EN-07"
+      ],
       "mention_fields": [
         "FLD-BI-01"
       ]

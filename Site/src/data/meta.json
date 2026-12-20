@@ -1,12 +1,12 @@
 {
-  "release_id": "CONTENT-RELEASE-1.11",
-  "release_manifest_sha256": "1dfd9065c0daa5799c3c64ac202d0f01b8e7206d2800b787b2b732096774911f",
+  "release_id": "CONTENT-RELEASE-1.12",
+  "release_manifest_sha256": "57bbc773748b9738f25ec9d51573b9c176d9c8597467b0367b6ef25cece43369",
   "freeze_id": "PHASE3-FREEZE-2026-12-12",
   "frozen_at": "2026-12-12T20:11:06",
   "taxonomy_version": "1.0",
   "vocabulary_version": "1.1",
   "generated": "2026-12-20",
-  "data_source": "Data/Releases/CONTENT-RELEASE-1.11/",
+  "data_source": "Data/Releases/CONTENT-RELEASE-1.12/",
   "counts": {
     "domains": 9,
     "fields": 67,
@@ -18,19 +18,19 @@
     "claim_source_links": 1310,
     "topics": 248,
     "questions": 406,
-    "relations": 884,
+    "relations": 893,
     "faculty_field_links": 488,
     "tier_counts": {
-      "SECONDARY": 215,
+      "SECONDARY": 217,
       "OCCASIONAL": 124,
-      "PRIMARY": 149
+      "PRIMARY": 147
     },
     "publications": 218,
     "publication_links": 234,
     "trend_signals": 22,
     "contradiction_issues": 30,
-    "methods": 60,
+    "methods": 66,
     "technologies": 14
   },
-  "note": "All counts are recomputed from CONTENT-RELEASE-1.11 canonical records; they are descriptive, not measures of scientific importance."
+  "note": "All counts are recomputed from CONTENT-RELEASE-1.12 canonical records; they are descriptive, not measures of scientific importance."
 }

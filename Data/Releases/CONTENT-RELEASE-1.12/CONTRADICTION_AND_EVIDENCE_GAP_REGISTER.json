@@ -1,0 +1,433 @@
+[
+  {
+    "id": "ISS-0001",
+    "affected_entity": "FLD-EN-08",
+    "conflicting_claims_or_records": "UNEP/ISWA report ~15% of collected MSW incinerated with energy recovery and 25-29% thermal WtE in selected jurisdictions; Eurostat reports 25.2% of total generated municipal waste incinerated in EU-27 (2023) and 43.3% prepare-for-reuse/recycle vs 48.0% headline.",
+    "source_ids": [
+      "CLM-EN00049",
+      "CLM-EN00093",
+      "CLM-EN00094",
+      "CLM-EN00095"
+    ],
+    "nature": "Different denominators (collected vs total generated), scopes and reporting rules",
+    "authority_note": "S5 intergovernmental statistics preferred over S2 summary, but neither is discarded",
+    "resolution": "Both retained side by side; no single global rate asserted. Confirms PARTIAL status for FLD-EN-08.",
+    "status": "UNRESOLVED",
+    "confidence": "High for each source; low for any combined single number",
+    "limitation": "Rates are not interchangeable; no averaging performed.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0002",
+    "affected_entity": "FLD-PI-08",
+    "conflicting_claims_or_records": "Haber-Bosch conditions reported as ~450 C / 10 MPa in one source and 350-550 C / 100-450 bar in others.",
+    "source_ids": [
+      "CLM-PI00130",
+      "CLM-PI00152"
+    ],
+    "nature": "Different scope/aggregation of operating envelope; source-specific conditions",
+    "authority_note": "S1/S3 peer-reviewed and textbook evidence; S6 not used",
+    "resolution": "Both ranges retained; no universal design condition asserted.",
+    "status": "UNRESOLVED",
+    "confidence": "Medium",
+    "limitation": "Values are source-specific, not a single process specification.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0003",
+    "affected_entity": "FLD-PI-03",
+    "conflicting_claims_or_records": "Asphaltene island (single aromatic core) vs archipelago (multicore) structural models; newer work indicates sample- and method-dependence.",
+    "source_ids": [
+      "CLM-PI00039",
+      "CLM-PI00051",
+      "CLM-PI00148",
+      "CLM-PI00149"
+    ],
+    "nature": "Genuine scientific debate with method-dependent evidence",
+    "authority_note": "S1 primary structural studies preferred; both positions retained",
+    "resolution": "Recorded as an OPEN research question, not an evidence gap; TGA-FTIR subfield evidence gap closed.",
+    "status": "OPEN_QUESTION",
+    "confidence": "Medium",
+    "limitation": "No consensus; no single universal asphaltene structure asserted.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0004",
+    "affected_entity": "FLD-PI-03",
+    "conflicting_claims_or_records": "Vitrinite reflectance Ro and hopane/sterane/terpane biomarker ratios disagree as maturity proxies.",
+    "source_ids": [
+      "CLM-PI00045",
+      "CLM-PI00046"
+    ],
+    "nature": "Different thermal/depositional sensitivity and alteration effects",
+    "authority_note": "S2 reviews and S3 textbook material",
+    "resolution": "Preserved as an open maturity-proxy question.",
+    "status": "OPEN_QUESTION",
+    "confidence": "Medium",
+    "limitation": "No single maturity indicator asserted as universally valid.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0005",
+    "affected_entity": "FLD-SE-08",
+    "conflicting_claims_or_records": "Published impeller power/scale-up exponents span approximately -1 to +0.5 across studies.",
+    "source_ids": [
+      "CLM-SE00070"
+    ],
+    "nature": "Different impeller, baffling, regime and definition of power number",
+    "authority_note": "S1/S3 sources; disagreement explicitly reported by the retrieved review",
+    "resolution": "Contradiction preserved; no single exponent adopted.",
+    "status": "UNRESOLVED",
+    "confidence": "Medium",
+    "limitation": "Full-scale validation of a scale-up rule remains an evidence gap.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0006",
+    "affected_entity": "FLD-SE-05",
+    "conflicting_claims_or_records": "The solution-diffusion model is simultaneously challenged and defended in recent membrane literature.",
+    "source_ids": [
+      "CLM-SE00045"
+    ],
+    "nature": "Different pore/transport regimes and modelling scopes",
+    "authority_note": "S1/S2 review and commentary sources",
+    "resolution": "Both positions retained; no consensus asserted.",
+    "status": "UNRESOLVED",
+    "confidence": "Medium",
+    "limitation": "Model validity is regime-dependent.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0007",
+    "affected_entity": "FLD-EM-02",
+    "conflicting_claims_or_records": "SAFT origin attributed to 1989 Fluid Phase Equilibria communication and 1990 I&EC Research paper.",
+    "source_ids": [
+      "CLM-EM00014"
+    ],
+    "nature": "Different publication milestones (communication vs full paper)",
+    "authority_note": "S1/S3 bibliographic records",
+    "resolution": "Both dates retained with DOI metadata; no silent resolution.",
+    "status": "RESOLVED_WITH_PROVENANCE",
+    "confidence": "High",
+    "limitation": "Distinction recorded in the source notes.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0008",
+    "affected_entity": "FLD-MA-05",
+    "conflicting_claims_or_records": "Increasing LDH layer charge density reported to narrow interlayer spacing in some systems and expand it in others.",
+    "source_ids": [
+      "CLM-MA00108"
+    ],
+    "nature": "Resident anion and pH dependent; competing layer attraction/repulsion effects",
+    "authority_note": "S1/S2 experimental and review sources",
+    "resolution": "Preserved as system-dependent; no universal spacing rule asserted.",
+    "status": "UNRESOLVED",
+    "confidence": "Medium",
+    "limitation": "Design rule remains contested.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0009",
+    "affected_entity": "FLD-MA-04",
+    "conflicting_claims_or_records": "Hierarchical zeolites: added mesoporosity improves diffusion/accessibility but can reduce micropore shape selectivity and acid-site density.",
+    "source_ids": [
+      "CLM-MA00049",
+      "CLM-MA00050"
+    ],
+    "nature": "Documented trade-off, reaction-dependent net effect",
+    "authority_note": "S2 reviews and S1 original studies",
+    "resolution": "Trade-off retained; sources disagree on net effect for specific reactions.",
+    "status": "UNRESOLVED",
+    "confidence": "Medium",
+    "limitation": "No averaged performance claim.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0010",
+    "affected_entity": "FLD-EN-05",
+    "conflicting_claims_or_records": "IEA capture capacity figures reported as >40, almost 45 and >50 MtCO2/yr; announced 2030 capacity >430 MtCO2/yr.",
+    "source_ids": [
+      "CLM-EN00031",
+      "CLM-EN00032"
+    ],
+    "nature": "Different snapshot years and installed/operating/announced scope",
+    "authority_note": "S5 agency sources preferred; dates retained",
+    "resolution": "Figures retained with scope labels; planned capacity not reported as installed.",
+    "status": "RESOLVED_WITH_PROVENANCE",
+    "confidence": "High",
+    "limitation": "No single capacity number used.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0011",
+    "affected_entity": "16 claim records",
+    "conflicting_claims_or_records": "Sixteen claim records have empty source_ids: NO_CITABLE_DATA_FOUND gap records, ASSUMPTION boundary rules and UNCERTAIN notes.",
+    "source_ids": [],
+    "nature": "Intentional evidence-gap records, not source-less factual claims",
+    "authority_note": "Methodology RESEARCH_METHODOLOGY.md §3.2 permits explicit gap records",
+    "resolution": "Retained; future schema must exempt them from 'claim without source' failure.",
+    "status": "ACCEPTED_EXCEPTION",
+    "confidence": "High",
+    "limitation": "They carry no factual assertion requiring a source.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0012",
+    "affected_entity": "FLD-BI-07, FLD-EN-08, FLD-RE-05, FLD-SE-07",
+    "conflicting_claims_or_records": "Four taxonomy fields remain PARTIAL after Phase 1.1 deepening.",
+    "source_ids": [],
+    "nature": "Genuine absence of accessible evidence for named subfields or quantitative values",
+    "authority_note": "Gap notes in field front matter and Phase 1.1 report",
+    "resolution": "Retained honestly; no promotion to COMPLETE to improve statistics.",
+    "status": "ACCEPTED_EXCEPTION",
+    "confidence": "High",
+    "limitation": "Core treatments remain evidence-backed.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0013",
+    "affected_entity": "Faculty coverage",
+    "conflicting_claims_or_records": "Phase 2 reported 63/67 represented fields alongside 7 unrepresented fields using two different tier bases.",
+    "source_ids": [],
+    "nature": "Definitional inconsistency, not a data error",
+    "authority_note": "Canonical mapping records are authoritative",
+    "resolution": "Reconciled in Phase 3: any-tier 63/4; PRIMARY+SECONDARY 60/7. No mapping record changed.",
+    "status": "RESOLVED",
+    "confidence": "High",
+    "limitation": "Both views documented with explicit definitions.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0014",
+    "affected_entity": "Phase 1 registries",
+    "conflicting_claims_or_records": "Five cross-domain duplicate sources and one later duplicate DOI (SRC-BI0056/SRC-RE0020) were registered under two IDs.",
+    "source_ids": [
+      "SRC-BI0056",
+      "SRC-RE0020"
+    ],
+    "nature": "Same document registered in two domains",
+    "authority_note": "Bibliographic identity by DOI and title",
+    "resolution": "Canonicalized; retired IDs retained as aliases.",
+    "status": "RESOLVED",
+    "confidence": "High",
+    "limitation": "Alias provenance preserved.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0015",
+    "affected_entity": "FLD-* claim markers",
+    "conflicting_claims_or_records": "104 multi-ID/trailing-text claim brackets and 13 four-digit IDs were not resolvable by the exact-marker site resolver.",
+    "source_ids": [],
+    "nature": "Formatting defect, not a scientific disagreement",
+    "authority_note": "Claim registry IDs are canonical",
+    "resolution": "Normalized to one [CLM-XX#####] marker each; 0 non-standard markers remain.",
+    "status": "RESOLVED",
+    "confidence": "High",
+    "limitation": "Check output of Scripts/normalize_claim_markers.py.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0016",
+    "affected_entity": "Data/taxonomy/topics_PI.json",
+    "conflicting_claims_or_records": "Interrupted batch wrote literal escape sequences and a trailing comma, dropping 17 PI topics/questions from the merge.",
+    "source_ids": [],
+    "nature": "Serialization defect",
+    "authority_note": "Earlier validated registry state",
+    "resolution": "Repaired and re-merged; 248 topics / 406 questions restored.",
+    "status": "RESOLVED",
+    "confidence": "High",
+    "limitation": "No content was invented.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0017",
+    "affected_entity": "Method vocabulary",
+    "conflicting_claims_or_records": "22 method labels were proposed but unregistered in BI and PS documents.",
+    "source_ids": [],
+    "nature": "Vocabulary governance gap",
+    "authority_note": "Each label had a distinct object and an existing supporting source",
+    "resolution": "Registered as MTH-035..056 with definitions, aliases and sources; vocabulary v1.1.",
+    "status": "RESOLVED",
+    "confidence": "High",
+    "limitation": "Taxonomy remains v1.0.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0018",
+    "affected_entity": "SRC-PS0007",
+    "conflicting_claims_or_records": "Source URL pointed to an unrelated 2019 MDPI article.",
+    "source_ids": [
+      "SRC-PS0007"
+    ],
+    "nature": "Bibliographic mis-link",
+    "authority_note": "Institutional bibliography and corroborating claims",
+    "resolution": "URL corrected and verification status set to VERIFIED_BIBLIOGRAPHIC_RECORD.",
+    "status": "RESOLVED",
+    "confidence": "High",
+    "limitation": "Full text not retrieved; claims corroborated by SRC-PS0046/0043.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0019",
+    "affected_entity": "Faculty mapping",
+    "conflicting_claims_or_records": "124 OCCASIONAL and 84 INFERRED links rest on declared or weak evidence.",
+    "source_ids": [],
+    "nature": "Evidence-strength limitation, not a contradiction",
+    "authority_note": "Publication-backed evidence preferred",
+    "resolution": "Retained with explicit tiers; no promotion to PRIMARY.",
+    "status": "ACCEPTED_EXCEPTION",
+    "confidence": "Medium",
+    "limitation": "Must be displayed with tier labels on the website.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0020",
+    "affected_entity": "Faculty mapping",
+    "conflicting_claims_or_records": "UT-035, SUT-001, SUT-007, SUT-012 have no publication record in the parent dataset.",
+    "source_ids": [],
+    "nature": "Coverage gap in parent evidence",
+    "authority_note": "Identity records authoritative; absence is not inactivity",
+    "resolution": "Classified from declared areas only; NO_PUBLICATION_RECORD recorded.",
+    "status": "ACCEPTED_EXCEPTION",
+    "confidence": "Medium",
+    "limitation": "No default field assigned.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0021",
+    "affected_entity": "Source metadata",
+    "conflicting_claims_or_records": "123 of 219 parent publications carry DOI_NOT_AVAILABLE.",
+    "source_ids": [],
+    "nature": "Missing DOI in parent UT/SUT/AUT records",
+    "authority_note": "Official profile URLs retained as evidence",
+    "resolution": "No DOI invented; enrichment only on verified match (none applied).",
+    "status": "ACCEPTED_EXCEPTION",
+    "confidence": "High",
+    "limitation": "Website must display the sentinel, not a blank.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0022",
+    "affected_entity": "Vendor-derived claims",
+    "conflicting_claims_or_records": "gPROMS, UOP residue-upgrading and ASU capacity statements are vendor/industry reports.",
+    "source_ids": [
+      "SRC-PS0039",
+      "SRC-PI0047"
+    ],
+    "nature": "Potential commercial-overstatement risk",
+    "authority_note": "S6 evidence lower than S1/S4/S5",
+    "resolution": "Labelled INDUSTRY_CLAIMED; corroboration sought where available.",
+    "status": "ACCEPTED_EXCEPTION",
+    "confidence": "Medium",
+    "limitation": "Not treated as independent proof of maturity.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0023",
+    "affected_entity": "BI 3D-printed stationary phase",
+    "conflicting_claims_or_records": "Earlier preprint-only evidence for mAb purification now has a peer-reviewed journal version; preprint records retained.",
+    "source_ids": [
+      "CLM-BI00056",
+      "CLM-BI00166"
+    ],
+    "nature": "Provenance layering, not a contradiction",
+    "authority_note": "S1 peer-reviewed version preferred",
+    "resolution": "Both records retained; earlier caveat preserved for audit.",
+    "status": "RESOLVED_WITH_PROVENANCE",
+    "confidence": "High",
+    "limitation": "No blanket retraction of old records.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0024",
+    "affected_entity": "Global trends",
+    "conflicting_claims_or_records": "22 trend signals are qualitative; no representative bibliometric dataset exists for growth/share claims.",
+    "source_ids": [],
+    "nature": "Sampling limitation",
+    "authority_note": "Curated source registry and 219-publication faculty set are non-representative",
+    "resolution": "No growth rates, rankings or shares computed; limitation stored per signal.",
+    "status": "ACCEPTED_EXCEPTION",
+    "confidence": "High",
+    "limitation": "Website must label trends as qualitative syntheses.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0025",
+    "affected_entity": "Parent profiles",
+    "conflicting_claims_or_records": "All profile file paths in parent metadata point to a stale <user-profile>/Desktop location.",
+    "source_ids": [],
+    "nature": "Path staleness",
+    "authority_note": "Faculty ID is authoritative",
+    "resolution": "Paths preserved verbatim as source text; no file copied from unverified path.",
+    "status": "OPEN_FOR_FUTURE_RESOLUTION",
+    "confidence": "High",
+    "limitation": "Re-resolution by ID/pattern is a later maintenance task.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0026",
+    "affected_entity": "FLD-EN-09",
+    "conflicting_claims_or_records": "Primary ISO 14040/14044 standard texts and green-solvent performance data were not retrieved.",
+    "source_ids": [],
+    "nature": "Accessible-evidence limitation",
+    "authority_note": "S4 standards explainer and S2 review used for framing only",
+    "resolution": "Explicit NO_CITABLE_DATA_FOUND retained; no characterisation factors asserted.",
+    "status": "ACCEPTED_EXCEPTION",
+    "confidence": "High",
+    "limitation": "No invented solvent data.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0027",
+    "affected_entity": "Phase 2 blacklist scan",
+    "conflicting_claims_or_records": "Inherited text 'no supervision capacity claimed' triggered a personalization blacklist flag.",
+    "source_ids": [],
+    "nature": "Negation false positive",
+    "authority_note": "Blacklist must detect affirmative claims only",
+    "resolution": "Scanner made negation-aware; provenance text preserved.",
+    "status": "RESOLVED",
+    "confidence": "High",
+    "limitation": "No personalization data present.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0028",
+    "affected_entity": "FLD-RE-05",
+    "conflicting_claims_or_records": "Microscale Nusselt/Sherwood coefficients, two-phase regime maps and named commercial plant capacities unavailable.",
+    "source_ids": [],
+    "nature": "Quantitative evidence gap",
+    "authority_note": "S1/S2 reviews used for qualitative transport metrics only",
+    "resolution": "Field remains PARTIAL; values not invented.",
+    "status": "ACCEPTED_EXCEPTION",
+    "confidence": "High",
+    "limitation": "Simulation/review figures labelled as such.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0029",
+    "affected_entity": "FLD-SE-07",
+    "conflicting_claims_or_records": "No post-2014 sources for centrifugation, cyclones or evaporation; no full-scale plant dataset.",
+    "source_ids": [],
+    "nature": "Recent-literature and plant-data gap",
+    "authority_note": "Post-2014 cross-flow sources added; others absent",
+    "resolution": "Field remains PARTIAL.",
+    "status": "ACCEPTED_EXCEPTION",
+    "confidence": "High",
+    "limitation": "Coverage fact only.",
+    "recorded": "2026-12-12"
+  },
+  {
+    "id": "ISS-0030",
+    "affected_entity": "FLD-BI-07",
+    "conflicting_claims_or_records": "No dedicated nutraceutical formulation/stability data and no verified D/z/F0 values for a named product.",
+    "source_ids": [],
+    "nature": "Subfield and quantitative gap",
+    "authority_note": "Food-safety and preservation guidance used for scope only",
+    "resolution": "Field remains PARTIAL; D/z/F0 retained as notation, not values.",
+    "status": "ACCEPTED_EXCEPTION",
+    "confidence": "High",
+    "limitation": "No invented thermal-process numbers.",
+    "recorded": "2026-12-12"
+  }
+]

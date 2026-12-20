@@ -1,11 +1,11 @@
 {
   "source": "canonical publications.json -> derived/publications.json",
-  "generated": "2026-12-18",
+  "generated": "2026-12-20",
   "authorship_status_counts": {
-    "AUTHORSHIP_VERIFIED": 146,
+    "AUTHORSHIP_VERIFIED": 145,
     "AUTHORSHIP_AMBIGUOUS": 7,
     "PLACEHOLDER_DOI_CONFIRMED": 20,
-    "AUTHORSHIP_PARTIALLY_VERIFIED": 40,
+    "AUTHORSHIP_PARTIALLY_VERIFIED": 41,
     "PUBLICATION_IDENTITY_UNVERIFIED": 1,
     "AUTHORSHIP_UNVERIFIABLE": 5
   },

@@ -1,0 +1,11 @@
+check,result,detail
+transfer_postflight,PASS,125/125 destination hashes; exact file set
+builder_checksum_gate,PASS,125 release files verified; tiers 147/217/124; links 1310
+site_build,PASS,3022 pages built
+validate_website,PASS,errors 0 warnings 0 pages 3023 links 164981
+validate_educational_layer,PASS,errors 0
+validate_term_glosses,PASS,80 glosses; fingerprint regenerated 6afda9e39ff5b61139832632e73b67ad24e9360dc6187a7cb7c22a9ab195ed30
+regression_iteration_15,PASS,all current-release checks (3 expectations rebased to 1.12)
+regression_iteration_96,PASS,all 13 checks
+validate_navigation_integrity,PASS,164944 links 0 broken; 3019 search records resolved
+browser_spot_checks,PASS,9/9 pages render 1.12 state (text extraction)

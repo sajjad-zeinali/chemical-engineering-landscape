@@ -4883,7 +4883,7 @@
   {
     "faculty_id": "SUT-010",
     "field_id": "FLD-PI-02",
-    "tier": "PRIMARY",
+    "tier": "SECONDARY",
     "confidence": "Medium",
     "evidence_strength": "DIRECT_PRIMARY",
     "evidence": [
@@ -4898,8 +4898,10 @@
     ],
     "rationale": "Publication-title match",
     "unresolved": [
-      "Sole supporting publication PUB-0097 identity unverified: recorded DOI does not resolve (Crossref/doi.org 404 on 2026-12-18; removed from active DOI fields). Title-topic fit retained pending bibliographic resolution — confidence reduced High->Medium."
+      "Sole supporting publication PUB-0097 identity unverified: recorded DOI does not resolve (Crossref/doi.org 404 on 2026-12-18; removed from active DOI fields). Title-topic fit retained pending bibliographic resolution — confidence reduced High->Medium.",
+      "/ R-02: sole supporting publication PUB-0097 identity remains unverified (no authors recorded; DOI does not resolve; Crossref title search 2026-12-20 found no exact-title match). Tier demoted PRIMARY->SECONDARY; publication excluded from active statistics via UNVERIFIED_ATTRIBUTION. Record and uncertainty preserved."
     ],
+    "audit_note": "/ R-02: sole supporting publication PUB-0097 identity remains unverified (no authors recorded; DOI does not resolve; Crossref title search 2026-12-20 found no exact-title match). Tier demoted PRIMARY->SECONDARY; publication excluded from active statistics via UNVERIFIED_ATTRIBUTION. Record and uncertainty preserved.",
     "display_confidence": "Medium"
   },
   {
@@ -5236,13 +5238,10 @@
   {
     "faculty_id": "SUT-016",
     "field_id": "FLD-PI-01",
-    "tier": "PRIMARY",
+    "tier": "SECONDARY",
     "confidence": "Medium",
     "evidence_strength": "DIRECT_PRIMARY",
-    "evidence": [
-      "PUB:PUB-0106",
-      "PUB:PUB-0107"
-    ],
+    "evidence": [],
     "source_ids": [
       "PSRC-0006",
       "PSRC-0009",
@@ -5251,10 +5250,11 @@
       "PSRC-1112",
       "PSRC-1113"
     ],
-    "rationale": "Publication-title match",
+    "rationale": "Declared/core research area with claim-level corroboration (publication-title evidence withdrawn: unverified attribution)",
     "unresolved": [
-      "Supporting publications weak: PUB-0106 Crossref author list excludes linked faculty; PUB-0107 has placeholder DOI and no recorded author list. PRIMARY retained on declared/core-area corroboration (reservoir simulation) — confidence reduced High->Medium."
+      "/ R-01: publication evidence withdrawn. PUB-0106 Crossref author list (Masroor; Emami Niri; Nosrati) contains neither 'Saeid' nor 'Jamshidi'; PUB-0107 has no recorded author list (PLACEHOLDER_DOI_CONFIRMED). Attribution to SUT-016 is UNVERIFIED; excluded from active statistics. Original attribution retained only as legacy provenance; no replacement faculty guessed. ( faculty audit, Crossref re-resolution 2026-12-20.)"
     ],
+    "audit_note": "/ R-01: publication evidence withdrawn. PUB-0106 Crossref author list (Masroor; Emami Niri; Nosrati) contains neither 'Saeid' nor 'Jamshidi'; PUB-0107 has no recorded author list (PLACEHOLDER_DOI_CONFIRMED). Attribution to SUT-016 is UNVERIFIED; excluded from active statistics. Original attribution retained only as legacy provenance; no replacement faculty guessed. ( faculty audit, Crossref re-resolution 2026-12-20.)",
     "display_confidence": "Medium"
   },
   {

@@ -6,7 +6,7 @@ domain_name: Process Systems, Design and Control
 taxonomy_version: "1.0"
 status: COMPLETE
 last_reviewed: 2026-12-12
-source_count: 0
+source_count: 13
 claim_count: 20
 subfields_covered: 4
 coverage_notes: "All four subfields are now evidenced: a 2019 critical review and a 2023 CFD-zoning paper close the compartmental-model gap [CLM-PS00097][CLM-PS00098], and a 2025 digital-twin review supplies recent currency [CLM-PS00099]. Architecture/capability statements still derive partly from vendor documentation and remain labelled INDUSTRY_CLAIMED; no independently benchmarked digital-twin pilot, no named COGNITWIN-type installation and no TRL assignment were retrieved. Status COMPLETE: all ten Phase 1 quality gates are met from the retrieved evidence; the items above are open research questions or unverifiable plant/commercial data, not missing scientific evidence."

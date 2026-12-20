@@ -1,6 +1,6 @@
 {
-  "release_id": "CONTENT-RELEASE-1.11",
-  "note": "Derived by the website builder from canonical vocabulary definitions in CONTENT-RELEASE-1.11. Only records whose definition is a substantive statement (>=15 words) publish a gloss; scope-phrase and limitation-only records publish none. Gloss text is the record's own definition (head label and trailing citation removed), never authored prose.",
+  "release_id": "CONTENT-RELEASE-1.12",
+  "note": "Derived by the website builder from canonical vocabulary definitions in CONTENT-RELEASE-1.12. Only records whose definition is a substantive statement (>=15 words) publish a gloss; scope-phrase and limitation-only records publish none. Gloss text is the record's own definition (head label and trailing citation removed), never authored prose.",
   "entries": [
     {
       "id": "MTH-001",
@@ -664,6 +664,68 @@
       ]
     },
     {
+      "id": "MTH-061",
+      "term": "molecular dynamics",
+      "kind": "method",
+      "gloss": "Numerical integration of Newton's equations of motion for a system of interacting particles under an interatomic potential, generating trajectories whose time averages estimate ensemble properties under ergodicity.",
+      "href": "methods/MTH-061/",
+      "keys": [
+        "molecular dynamics"
+      ]
+    },
+    {
+      "id": "MTH-062",
+      "term": "Monte Carlo",
+      "kind": "method",
+      "gloss": "Stochastic sampling of configuration space by Markov-chain moves accepted with probabilities (e.g. Metropolis) that enforce the target equilibrium distribution by detailed balance.",
+      "href": "methods/MTH-062/",
+      "keys": [
+        "Monte Carlo"
+      ]
+    },
+    {
+      "id": "MTH-063",
+      "term": "grand-canonical Monte Carlo",
+      "kind": "method",
+      "gloss": "Monte Carlo sampling at fixed chemical potential, volume and temperature (mu,V,T), with insertion/deletion moves that change particle number.",
+      "href": "methods/MTH-063/",
+      "keys": [
+        "grand-canonical Monte Carlo",
+        "GCMC"
+      ]
+    },
+    {
+      "id": "MTH-064",
+      "term": "density functional theory",
+      "kind": "method",
+      "gloss": "Reformulation of the interacting many-electron problem as self-consistent single-particle (Kohn-Sham) equations governed by the electron density and an approximate exchange-correlation functional.",
+      "href": "methods/MTH-064/",
+      "keys": [
+        "density functional theory",
+        "DFT"
+      ]
+    },
+    {
+      "id": "MTH-065",
+      "term": "COSMO-RS",
+      "kind": "method",
+      "gloss": "Predictive thermodynamics from quantum chemistry in which molecule-surface screening charge densities (sigma-profiles) from a conductor-like reference calculation are combined statistically to obtain chemical potentials and activity coefficients.",
+      "href": "methods/MTH-065/",
+      "keys": [
+        "COSMO-RS"
+      ]
+    },
+    {
+      "id": "MTH-066",
+      "term": "SAFT",
+      "kind": "method",
+      "gloss": "An equation of state for associating and chain fluids that decomposes the residual Helmholtz energy into hard-sphere, dispersion, chain-formation and association contributions around a hard-sphere reference (Wertheim perturbation theory).",
+      "href": "methods/MTH-066/",
+      "keys": [
+        "SAFT"
+      ]
+    },
+    {
       "id": "TEC-001",
       "term": "fluidized/spouted bed",
       "kind": "technology",
@@ -677,7 +739,7 @@
       "id": "TEC-002",
       "term": "microreactor",
       "kind": "technology",
-      "gloss": "A reactor with characteristic dimensions in the sub-millimetre range (channels), where very high surface-to-volume ratio gives fast heat/mass transfer, precise residence-time control and safe handling of hazardous chemistry at small throughput.",
+      "gloss": "A miniaturised reactor whose characteristic channel dimensions lie on micrometre-to-millimetre scales (published definitions vary - sub-millimetre in some reviews, wider spans approaching ~1 cm in others; FLD-RE-05 cites 10^-2 to 10^1 mm - quote ranges only with their source), giving very high surface-to-volume ratio, fast heat/mass transfer, precise residence-time control and safe handling of hazardous chemistry at small throughput.",
       "href": "technologies/TEC-002/",
       "keys": [
         "microreactor"

@@ -6,7 +6,7 @@ domain_name: Petroleum, Minerals and Heavy Process Industries
 taxonomy_version: "1.0"
 status: COMPLETE
 last_reviewed: 2026-12-12
-source_count: 2
+source_count: 27
 claim_count: 31
 subfields_covered: 6
 coverage_notes: "All six assigned subfields now carry claim-level evidence; the former pulp-and-paper gap is closed by a detailed kraft-pulping modelling study and a 2024 biorefinery perspective [CLM-PI00150][CLM-PI00151]. Haber–Bosch condition disagreement and the dated 1995 US sulfuric-acid snapshot are preserved as explicit contradictions/dated records [CLM-PI00152][CLM-PI00153]. Nuclear fuel-cycle chemical processing remains a cross-referenced topic under owner decision Q2; no standalone nuclear field is created. claim_count = distinct CLM IDs cited in this document (field- and subfield-targeted claims alike); source_count = distinct SRC IDs cited in this document. Status COMPLETE: all ten Phase 1 quality gates are met from the retrieved evidence; the items above are open research questions or unverifiable plant/commercial data, not missing scientific evidence."
@@ -177,7 +177,7 @@ flowchart LR
 | `FLD-RE-07` Catalyst Deactivation | `related_to` | V₂O₅ and iron catalyst behaviour [CLM-PI00130][CLM-PI00140] |
 | `FLD-EN-07`, `FLD-EN-08` | `related_to` | Radioactive/rare-earth waste streams under Q2 cross-reference [CLM-PI00145] |
 | `FLD-EN-09` Sustainability and LCA | `related_to` | Cement and ammonia decarbonisation assessment [CLM-PI00136][CLM-PI00138] |
-| `PRC-001` steam reforming | `implemented_as` | Conventional H₂ route replaced by green configurations [CLM-PI00131] |
+| `PRC-001` steam reforming | `related_to` | Conventional H₂ route replaced by green configurations [CLM-PI00131] |
 | `APP-001` green hydrogen | `serves_application` | Green ammonia feedstock [CLM-PI00131] |
 | `TEC-004`, `TEC-005`, `TEC-007` | `employs_technology` | Contacting, extraction and electrolysis [CLM-PI00124][CLM-PI00131] |
 | `MTH-021`, `MTH-025`, `MTH-027`, `MTH-029`, `MTH-030`, `MTH-031` | `uses_method` | See Section D |

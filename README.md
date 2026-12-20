@@ -19,8 +19,8 @@ traced back to a versioned, checksummed data release.
 ## What you can explore
 
 The website is a fully static site (no accounts, no tracking, no server-side
-code) with 3,006 pages generated from the current data release
-(`CONTENT-RELEASE-1.11`):
+code) with 3,022 pages generated from the current data release
+(`CONTENT-RELEASE-1.12`):
 
 - **Fields** — 67 field documents across 9 domains, each covering scope,
   key questions, methods, technologies, mapped researchers, and related
@@ -70,7 +70,7 @@ Domain (9)
     ├── Indicative subfields (301)
     ├── Research topics (248)
     ├── Open questions (406)
-    ├── Methods (56) and technologies (14)
+    ├── Methods (66) and technologies (14)
     └── Mapped researchers and publications
 ```
 
@@ -88,11 +88,11 @@ Each researcher–field link carries an evidence tier:
 - **SECONDARY** — a substantial, established part of their work
 - **OCCASIONAL** — occasional or emerging involvement
 
-There are 488 faculty–field links in total (149 Primary, 215 Secondary,
+There are 488 faculty–field links in total (147 Primary, 217 Secondary,
 124 Occasional). Tiers describe the *strength of recorded evidence for the
 link*, not a judgement of importance. PRIMARY rests on a recorded
 publication-title match, usually with declared-area or core-area
-corroboration — and the base can be thin: 107 of the 149 PRIMARY links rest
+corroboration — and the base can be thin: 106 of the 147 PRIMARY links rest
 on a single publication-title hit in their recorded signals. Each researcher
 page shows the signal counts, confidence and attribution status behind every
 mapping so readers can judge the basis themselves, including records whose
@@ -112,19 +112,19 @@ that a researcher does not work in a field.
 The site distinguishes four things that are often blurred together:
 
 - a **claim** — a specific statement the project makes
-- a **source** — the publication or record behind it (519 sources, each with
-  bibliographic metadata and a DOI where one exists: 376 with a recorded
+- a **source** — the publication or record behind it (521 sources, each with
+  bibliographic metadata and a DOI where one exists: 378 with a recorded
   DOI, 138 recorded as DOI_NOT_AVAILABLE and 5 as DOI_NOT_VERIFIED)
 - a **verification status** — how thoroughly the source was checked.
-  Depth matters and is shown per claim: 922 of 1,001 claims rest on
+  Depth matters and is shown per claim: 922 of 1,005 claims rest on
   registry (bibliographic) metadata only — checked metadata, not a full-text
-  re-read — and only 21 of 519 sources carry a verification string recording
+  re-read — and only 23 of 521 sources carry a verification string recording
   a full-text check. Metadata verification must not be read as full-text
   verification.
 - **limitations and contradictions** — known weaknesses, disagreements
   between sources, and evidence gaps, shown alongside the claims they affect
 
-Claim–source links (1,304 in the current release) make the chain auditable:
+Claim–source links (1,310 in the current release) make the chain auditable:
 from any statement, you can reach the source it rests on and see exactly how
 much verification stands behind it. Bibliographic metadata only is stored —
 no abstracts or full texts are reproduced.
@@ -133,10 +133,10 @@ no abstracts or full texts are reproduced.
 
 This distinction is the core design rule of the project:
 
-- **Authoritative records** live in `Data/Releases/CONTENT-RELEASE-1.11/`
+- **Authoritative records** live in `Data/Releases/CONTENT-RELEASE-1.12/`
   (the public copy of the current release; 125 files, SHA-256 manifest in
   `RELEASE_MANIFEST.json`, with the transfer record in
-  `Data/Transfer/CONTENT-RELEASE-1.11_MANIFEST.json`). Releases are immutable
+  `Data/Transfer/CONTENT-RELEASE-1.12_MANIFEST.json`). Releases are immutable
   and checksummed. Corrections are never edited into a published release;
   they appear in a new release with a documented correction history.
 - **Educational explanations** (the 44 labelled entries and 22 guides) are a
@@ -156,13 +156,11 @@ If the website and the release ever disagree, the release is right and the
 website must be regenerated.
 
 > **Deployment note:** this repository describes the current local candidate
-> built from `CONTENT-RELEASE-1.11` (3,006 pages). It is **not yet
-> published**: the live GitHub Pages deployment still serves an earlier
-> build of the same release line (it predates the I75 topic updates, the
-> `/processes/` index, and later label/search refinements). Publishing is
-> the owner's act of pushing `main`, which rebuilds and deploys via
-> GitHub Actions; always check the release and content named in the site
-> footer before citing a page.
+> built from `CONTENT-RELEASE-1.12` (3,022 pages). It is **not yet
+> published**: the live GitHub Pages deployment still serves the
+> `CONTENT-RELEASE-1.11` build. Publishing is the owner's act of pushing
+> `main`, which rebuilds and deploys via GitHub Actions; always check the
+> release and content named in the site footer before citing a page.
 
 ## Scope and limitations
 
@@ -209,7 +207,7 @@ From the repository root:
 # 1. Verify the frozen baseline inputs (optional but recommended)
 python Scripts/verify_freeze_checksums.py
 
-# 2. Generate website data from the current release (Release 1.11)
+# 2. Generate website data from the current release (Release 1.12)
 python Scripts/build_website_data.py
 
 # 3. Install dependencies and build
@@ -224,7 +222,7 @@ python Scripts/validate_website.py
 
 Step 4 currently reports one pre-existing mismatch in a frozen historical
 register file (drifted in an earlier snapshot, unrelated to the website data,
-which the builder verifies against the Release 1.11 manifest); see
+which the builder verifies against the Release 1.12 manifest); see
 `Reports/WEBSITE_VALIDATION_REPORT.md` for the exact result.
 
 > **Windows note:** if PowerShell blocks the `npm.ps1` shim, run npm via
@@ -247,7 +245,7 @@ The site is built under the base path configured in `Site/astro.config.mjs`
 
 | Path | Contents |
 |---|---|
-| `Data/Releases/` | Immutable, checksummed content releases (1.1–1.11). **1.11 is the website's current authoritative release** (public copy: `CONTENT-RELEASE-1.11/`). |
+| `Data/Releases/` | Immutable, checksummed content releases (1.1–1.12). **1.12 is the website's current authoritative release** (public copy: `CONTENT-RELEASE-1.12/`). |
 | `Data/registry/`, `Data/taxonomy/`, `Data/faculty/`, `Data/publications/`, `Data/trends/` | Canonical Phase 3 records (provenance baseline) |
 | `Site/` | Astro static website source (`src/`, config, lockfile) |
 | `Site/src/data/`, `Site/src/content/` | Generated website inputs — regenerated by the builder, never hand-edited |

@@ -3087,11 +3087,11 @@
   },
   {
     "from_id": "FLD-PI-08",
-    "relation": "implemented_as",
+    "relation": "related_to",
     "to_id": "PRC-001",
     "evidence": [],
     "confidence": "DOCUMENTED",
-    "notes": "Extracted from field document cross-reference table"
+    "notes": "Extracted from field document cross-reference table | /R-06: retyped implemented_as->related_to; doc frames PRC-001 as conventional H2 source replaced by green routes [CLM-PI00131]"
   },
   {
     "from_id": "FLD-PI-08",
@@ -9773,5 +9773,166 @@
     ],
     "confidence": "DOCUMENTED",
     "notes": "Amendment (I95-F03): reciprocal related_to edge from the FLD-PS-02 cross-reference table (FLD-PS-01 provides verified flowsheets that this field models and simulates). See STATUS_SEMANTICS."
+  },
+  {
+    "from_id": "FLD-EM-02",
+    "relation": "uses_method",
+    "to_id": "MTH-061",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-EM-02.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.12",
+        "claims_on_row": [
+          "CLM-EM00011",
+          "CLM-EM00016"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "/R-23: registered from field-document Section D (method previously named without vocabulary ID)"
+  },
+  {
+    "from_id": "FLD-EM-02",
+    "relation": "uses_method",
+    "to_id": "MTH-062",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-EM-02.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.12",
+        "claims_on_row": [
+          "CLM-EM00011",
+          "CLM-EM00012"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "/R-23: registered from field-document Section D (method previously named without vocabulary ID)"
+  },
+  {
+    "from_id": "FLD-EM-02",
+    "relation": "uses_method",
+    "to_id": "MTH-063",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-EM-02.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.12",
+        "claims_on_row": [
+          "CLM-EM00011"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "/R-23: registered from field-document Section D (method previously named without vocabulary ID)"
+  },
+  {
+    "from_id": "FLD-EM-02",
+    "relation": "uses_method",
+    "to_id": "MTH-064",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-EM-02.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.12",
+        "claims_on_row": [
+          "CLM-EM00013",
+          "CLM-EM00019"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "/R-23: registered from field-document Section D (method previously named without vocabulary ID)"
+  },
+  {
+    "from_id": "FLD-EM-02",
+    "relation": "uses_method",
+    "to_id": "MTH-065",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-EM-02.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.12",
+        "claims_on_row": [
+          "CLM-EM00015",
+          "CLM-TF00033",
+          "CLM-TF00034"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "/R-23: registered from field-document Section D (method previously named without vocabulary ID)"
+  },
+  {
+    "from_id": "FLD-EM-02",
+    "relation": "uses_method",
+    "to_id": "MTH-066",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-EM-02.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.12",
+        "claims_on_row": [
+          "CLM-EM00014",
+          "CLM-TF00031",
+          "CLM-TF00032"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "/R-23: registered from field-document Section D (method previously named without vocabulary ID)"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "uses_method",
+    "to_id": "MTH-065",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-TF-03.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.12",
+        "claims_on_row": [
+          "CLM-TF00033",
+          "CLM-TF00034"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "/R-23: registered from field-document Section D (method previously named without vocabulary ID)"
+  },
+  {
+    "from_id": "FLD-TF-03",
+    "relation": "uses_method",
+    "to_id": "MTH-066",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-TF-03.md",
+        "section": "D",
+        "release": "CONTENT-RELEASE-1.12",
+        "claims_on_row": [
+          "CLM-TF00031"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "/R-23: registered from field-document Section D (method previously named without vocabulary ID)"
+  },
+  {
+    "from_id": "FLD-EN-07",
+    "relation": "implemented_as",
+    "to_id": "PRC-006",
+    "evidence": [
+      {
+        "field_document": "fields/FLD-EN-07.md",
+        "section": "E",
+        "release": "CONTENT-RELEASE-1.12",
+        "claims_on_row": [
+          "CLM-EN00038"
+        ]
+      }
+    ],
+    "confidence": "DOCUMENTED",
+    "notes": "/R-33: activated-sludge basins described in FLD-EN-07 Sec.B.1/E; relation previously unregistered"
   }
 ]

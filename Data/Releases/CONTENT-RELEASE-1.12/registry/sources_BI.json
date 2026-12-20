@@ -1,0 +1,1250 @@
+[
+  {
+    "id": "SRC-BI0001",
+    "tier": "S2",
+    "title": "Bioreactor scale-up and oxygen transfer rate in microbial processes: An overview",
+    "authors_or_org": "Garcia-Ochoa, F.; Gomez, E.",
+    "year": 2009,
+    "doi": "10.1016/j.biotechadv.2008.10.006",
+    "url": "https://doi.org/10.1016/j.biotechadv.2008.10.006",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Biotechnology Advances)",
+    "locator": "Crossref work record; review of OTR, kLa correlations and scale-up criteria",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-01",
+      "FLD-BI-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.biotechadv.2008.10.006"
+  },
+  {
+    "id": "SRC-BI0002",
+    "tier": "S1",
+    "title": "A kinetic study of the lactic acid fermentation. Batch process at controlled pH",
+    "authors_or_org": "Luedeking, R.; Piret, E. L.",
+    "year": 1959,
+    "doi": "10.1002/jbmte.390010406",
+    "url": "https://doi.org/10.1002/jbmte.390010406",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (Journal of Biochemical and Microbiological Technology and Engineering)",
+    "locator": "Original paper; Luedeking-Piret product-formation relation",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-01",
+      "FLD-BI-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/jbmte.390010406"
+  },
+  {
+    "id": "SRC-BI0003",
+    "tier": "S3",
+    "title": "Reactor Engineering (chapter in Bioprocess Engineering Principles)",
+    "authors_or_org": "Doran, Pauline M.",
+    "year": 1995,
+    "doi": "10.1016/b978-012220855-3/50013-4",
+    "url": "https://doi.org/10.1016/b978-012220855-3/50013-4",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Crossref book-chapter record; container Bioprocess Engineering Principles",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-01",
+      "FLD-BI-02",
+      "FLD-BI-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/b978-012220855-3/50013-4"
+  },
+  {
+    "id": "SRC-BI0004",
+    "tier": "S3",
+    "title": "Bioprocess Development (chapter in Bioprocess Engineering Principles, 2nd ed.)",
+    "authors_or_org": "Doran, Pauline M.",
+    "year": 2013,
+    "doi": "10.1016/b978-0-12-220851-5.00001-0",
+    "url": "https://doi.org/10.1016/b978-0-12-220851-5.00001-0",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Crossref book-chapter record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-01",
+      "FLD-BI-02",
+      "FLD-BI-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/b978-0-12-220851-5.00001-0"
+  },
+  {
+    "id": "SRC-BI0005",
+    "tier": "S3",
+    "title": "Sterilization (chapter in Principles of Fermentation Technology, 2nd ed.)",
+    "authors_or_org": "Stanbury, Peter F.; Whitaker, Allan; Hall, Stephen J.",
+    "year": 1995,
+    "doi": "10.1016/b978-0-08-036131-4.50010-9",
+    "url": "https://doi.org/10.1016/b978-0-08-036131-4.50010-9",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Crossref book-chapter record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-01",
+      "FLD-BI-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/b978-0-08-036131-4.50010-9"
+  },
+  {
+    "id": "SRC-BI0006",
+    "tier": "S3",
+    "title": "Sterilization (chapter in Principles of Fermentation Technology, 3rd ed.)",
+    "authors_or_org": "Stanbury, Peter F.; Whitaker, Allan; Hall, Stephen J.",
+    "year": 2017,
+    "doi": "10.1016/b978-0-08-099953-1.00005-3",
+    "url": "https://doi.org/10.1016/b978-0-08-099953-1.00005-3",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Crossref book-chapter record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-01",
+      "FLD-BI-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/b978-0-08-099953-1.00005-3"
+  },
+  {
+    "id": "SRC-BI0007",
+    "tier": "S1",
+    "title": "A practical approach in bioreactor scale-up and process transfer using a combination of constant P/V and vvm as the criterion",
+    "authors_or_org": "Xu, Sen; Hoshan, Linda; Jiang, Rubin; Gupta, Balrina; Brodean, Eric; O'Neill, Kristin; Seamans, T. Craig; Bowers, John; Chen, Hao",
+    "year": 2017,
+    "doi": "10.1002/btpr.2489",
+    "url": "https://doi.org/10.1002/btpr.2489",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (Biotechnology Progress) 33(4):1146-1159",
+    "locator": "Abstract and Crossref metadata; combined vvm/specific-power scale-up criterion",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-01"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/btpr.2489"
+  },
+  {
+    "id": "SRC-BI0008",
+    "tier": "S1",
+    "title": "The citric acid fermentation of Aspergillus niger",
+    "authors_or_org": "Currie, James N.",
+    "year": 1917,
+    "doi": "10.1016/S0021-9258(18)86708-4",
+    "url": "https://doi.org/10.1016/S0021-9258(18)86708-4",
+    "access_date": "2026-12-12",
+    "publisher": "American Society of Biological Chemists (Journal of Biological Chemistry) 31:15-37",
+    "locator": "Crossref work record; foundational fermentation study",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/S0021-9258(18)86708-4"
+  },
+  {
+    "id": "SRC-BI0009",
+    "tier": "S1",
+    "title": "Citric acid production by Aspergillus niger in solid-substrate fermentation",
+    "authors_or_org": "Lu, M. Y.; Maddox, I. S.; Brooks, J. D.",
+    "year": 1995,
+    "doi": "10.1016/0960-8524(95)00131-X",
+    "url": "https://doi.org/10.1016/0960-8524(95)00131-X",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Bioresource Technology) 54(3):235-239",
+    "locator": "Crossref work record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/0960-8524(95)00131-X"
+  },
+  {
+    "id": "SRC-BI0011",
+    "tier": "S3",
+    "title": "Applications of immobilized enzymes (chapter in Immobilized Enzymes for Industrial Reactors)",
+    "authors_or_org": "Weetall, Howard H.",
+    "year": 1975,
+    "doi": "10.1016/b978-0-12-492350-8.50015-3",
+    "url": "https://doi.org/10.1016/b978-0-12-492350-8.50015-3",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Crossref book-chapter record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/b978-0-12-492350-8.50015-3"
+  },
+  {
+    "id": "SRC-BI0012",
+    "tier": "S1",
+    "title": "Additives and Enzyme Stability",
+    "authors_or_org": "Gray, C. J.",
+    "year": 1988,
+    "doi": "10.3109/10242428809014845",
+    "url": "https://doi.org/10.3109/10242428809014845",
+    "access_date": "2026-12-12",
+    "publisher": "Informa UK Limited (Biocatalysis)",
+    "locator": "Crossref work record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3109/10242428809014845"
+  },
+  {
+    "id": "SRC-BI0013",
+    "tier": "S2",
+    "title": "Engineering Cellular Metabolism",
+    "authors_or_org": "Nielsen, Jens; Keasling, Jay D.",
+    "year": 2016,
+    "doi": "10.1016/j.cell.2016.02.004",
+    "url": "https://doi.org/10.1016/j.cell.2016.02.004",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Cell) 164(6):1185-1197",
+    "locator": "Crossref work record; review of systems metabolic engineering strategies",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-02",
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.cell.2016.02.004"
+  },
+  {
+    "id": "SRC-BI0014",
+    "tier": "S2",
+    "title": "A protocol for generating a high-quality genome-scale metabolic reconstruction",
+    "authors_or_org": "Thiele, Ines; Palsson, Bernhard Ø.",
+    "year": 2010,
+    "doi": "10.1038/nprot.2009.203",
+    "url": "https://doi.org/10.1038/nprot.2009.203",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature (Nature Protocols) 5(1):93-121",
+    "locator": "Crossref work record; reconstruction protocol steps",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1038/nprot.2009.203"
+  },
+  {
+    "id": "SRC-BI0015",
+    "tier": "S2",
+    "title": "Constraining the metabolic genotype–phenotype relationship using a phylogeny of in silico methods",
+    "authors_or_org": "Lewis, Nathan E.; Nagarajan, Harish; Palsson, Bernhard O.",
+    "year": 2012,
+    "doi": "10.1038/nrmicro2737",
+    "url": "https://doi.org/10.1038/nrmicro2737",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature (Nature Reviews Microbiology) 10(4):291-305",
+    "locator": "Crossref work record; constraint-based method phylogeny, FVA, thermodynamic constraints",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1038/nrmicro2737"
+  },
+  {
+    "id": "SRC-BI0016",
+    "tier": "S2",
+    "title": "What is flux balance analysis?",
+    "authors_or_org": "Orth, Jeffrey D.; Thiele, Ines; Palsson, Bernhard Ø.",
+    "year": 2010,
+    "doi": "10.1038/nbt.1614",
+    "url": "https://doi.org/10.1038/nbt.1614",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature (Nature Biotechnology) 28(3):245-248",
+    "locator": "Crossref work record; FBA primer",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1038/nbt.1614"
+  },
+  {
+    "id": "SRC-BI0017",
+    "tier": "S1",
+    "title": "Construction of a genetic toggle switch in Escherichia coli",
+    "authors_or_org": "Gardner, Timothy S.; Cantor, Charles R.; Collins, James J.",
+    "year": 2000,
+    "doi": "10.1038/35002131",
+    "url": "https://doi.org/10.1038/35002131",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature (Nature) 403(6767):339-342",
+    "locator": "Crossref work record; bistable switch",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1038/35002131"
+  },
+  {
+    "id": "SRC-BI0018",
+    "tier": "S1",
+    "title": "A synthetic oscillatory network of transcriptional regulators",
+    "authors_or_org": "Elowitz, Michael B.; Leibler, Stanislas",
+    "year": 2000,
+    "doi": "10.1038/35002125",
+    "url": "https://doi.org/10.1038/35002125",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature (Nature) 403(6767):335-338",
+    "locator": "Crossref work record; repressilator",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1038/35002125"
+  },
+  {
+    "id": "SRC-BI0019",
+    "tier": "S1",
+    "title": "Programming cells by multiplex genome engineering and accelerated evolution",
+    "authors_or_org": "Wang, Harris H.; Isaacs, Farren J.; Carr, Peter A.; Sun, Zachary Z.; Xu, George; Forest, Craig R.; Church, George M.",
+    "year": 2009,
+    "doi": "10.1038/nature08187",
+    "url": "https://doi.org/10.1038/nature08187",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature (Nature) 460(7257):894-898",
+    "locator": "Crossref work record; MAGE method",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1038/nature08187"
+  },
+  {
+    "id": "SRC-BI0020",
+    "tier": "S1",
+    "title": "Metabolic flux balancing: basic concepts, scientific and practical use",
+    "authors_or_org": "Varma, A.; Palsson, B. Ø.",
+    "year": 1994,
+    "doi": "10.1038/nbt1094-994",
+    "url": "https://doi.org/10.1038/nbt1094-994",
+    "access_date": "2026-12-12",
+    "publisher": "Nature Biotechnology 12:994-998",
+    "locator": "Crossref reference metadata in SRC-BI0014 and SRC-BI0015",
+    "verification_status": "VERIFIED_CROSSREF_REFERENCE_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1038/nbt1094-994"
+  },
+  {
+    "id": "SRC-BI0021",
+    "tier": "S1",
+    "title": "OptKnock: a bilevel programming framework for identifying gene knockout strategies for microbial strain optimization",
+    "authors_or_org": "Burgard, A. P.; Pharkya, P.; Maranas, C. D.",
+    "year": 2003,
+    "doi": "10.1002/bit.10803",
+    "url": "https://doi.org/10.1002/bit.10803",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (Biotechnology and Bioengineering) 84(6):647-657",
+    "locator": "Crossref reference metadata in SRC-BI0015",
+    "verification_status": "VERIFIED_CROSSREF_REFERENCE_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/bit.10803"
+  },
+  {
+    "id": "SRC-BI0022",
+    "tier": "S2",
+    "title": "Metabolic networks in motion: 13C-based flux analysis",
+    "authors_or_org": "Sauer, U.",
+    "year": 2006,
+    "doi": "10.1038/msb4100109",
+    "url": "https://doi.org/10.1038/msb4100109",
+    "access_date": "2026-12-12",
+    "publisher": "Molecular Systems Biology 2:62",
+    "locator": "Crossref reference metadata in SRC-BI0015",
+    "verification_status": "VERIFIED_CROSSREF_REFERENCE_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1038/msb4100109"
+  },
+  {
+    "id": "SRC-BI0023",
+    "tier": "S2",
+    "title": "Using genome-scale models to predict biological capabilities",
+    "authors_or_org": "O'Brien, E. J.; Lerman, J. A.; Chang, R. L.; Hyduke, D. R.; Palsson, B. Ø.",
+    "year": 2015,
+    "doi": "10.1016/j.cell.2015.05.019",
+    "url": "https://doi.org/10.1016/j.cell.2015.05.019",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier (Cell) 161(5):971-987",
+    "locator": "Crossref reference metadata in SRC-BI0013",
+    "verification_status": "VERIFIED_CROSSREF_REFERENCE_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.cell.2015.05.019"
+  },
+  {
+    "id": "SRC-BI0024",
+    "tier": "S3",
+    "title": "Systems Biology: Properties of Reconstructed Networks",
+    "authors_or_org": "Palsson, Bernhard Ø.",
+    "year": 2006,
+    "doi": "10.1017/CBO9780511790515",
+    "url": "https://doi.org/10.1017/CBO9780511790515",
+    "access_date": "2026-12-12",
+    "publisher": "Cambridge University Press",
+    "locator": "Crossref reference metadata in SRC-BI0014 and SRC-BI0015",
+    "verification_status": "VERIFIED_CROSSREF_REFERENCE_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1017/CBO9780511790515"
+  },
+  {
+    "id": "SRC-BI0025",
+    "tier": "S2",
+    "title": "Liposome: classification, preparation, and applications",
+    "authors_or_org": "Akbarzadeh, Abolfazl; Rezaei-Sadabady, Rogaie; Davaran, Soodabeh; Joo, Sang Woo; Zarghami, Nosratollah; Hanifehpour, Younes; Samiei, Mohammad; Kouhi, Mohammad; Nejati-Koshki, Kazem",
+    "year": 2013,
+    "doi": "10.1186/1556-276X-8-102",
+    "url": "https://doi.org/10.1186/1556-276X-8-102",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature (Nanoscale Research Letters) 8(1):102",
+    "locator": "Crossref work record; open-access review",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-05"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1186/1556-276X-8-102"
+  },
+  {
+    "id": "SRC-BI0026",
+    "tier": "S2",
+    "title": "Polymeric micelles for drug delivery",
+    "authors_or_org": "Aliabadi, Hamidreza Montazeri; Lavasanifar, Afsaneh",
+    "year": 2005,
+    "doi": "10.1517/17425247.3.1.139",
+    "url": "https://doi.org/10.1517/17425247.3.1.139",
+    "access_date": "2026-12-12",
+    "publisher": "Informa UK Limited (Expert Opinion on Drug Delivery) 3(1):139-162",
+    "locator": "Crossref work record | BIBLIO-ADJUDICATED (CORR-0032): Retain all four records. Add distinguishing notes (authors/journal for BI0026 vs BI0027; edition/year/DOI for BI0005 vs BI0006) so future reviewers do not re-flag them.",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-05"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1517/17425247.3.1.139"
+  },
+  {
+    "id": "SRC-BI0027",
+    "tier": "S2",
+    "title": "Polymeric Micelles for Drug Delivery",
+    "authors_or_org": "Croy, S.; Kwon, G.",
+    "year": 2006,
+    "doi": "10.2174/138161206779026245",
+    "url": "https://doi.org/10.2174/138161206779026245",
+    "access_date": "2026-12-12",
+    "publisher": "Bentham Science Publishers (Current Pharmaceutical Design) 12(36):4669-4684",
+    "locator": "Crossref work record | BIBLIO-ADJUDICATED (CORR-0032 mirror): distinct from SRC-BI0026 (2005 Expert Opinion on Drug Delivery, 10.1517/17425247.3.1.139); this record is the 2006 Current Pharmaceutical Design work (10.2174/138161206779026245).",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-05"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.2174/138161206779026245"
+  },
+  {
+    "id": "SRC-BI0028",
+    "tier": "S2",
+    "title": "Implantable Controlled Release Drug Delivery Systems: A Review",
+    "authors_or_org": "Danckwerts, M.; Fassihi, A.",
+    "year": 1991,
+    "doi": "10.3109/03639049109026629",
+    "url": "https://doi.org/10.3109/03639049109026629",
+    "access_date": "2026-12-12",
+    "publisher": "Informa UK Limited (Drug Development and Industrial Pharmacy) 17(11):1465-1502",
+    "locator": "Crossref work record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-05"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3109/03639049109026629"
+  },
+  {
+    "id": "SRC-BI0029",
+    "tier": "S5",
+    "title": "Liposome Drug Products: Chemistry, Manufacturing, and Controls; Human Pharmacokinetics and Bioavailability; and Labeling Documentation — Guidance for Industry",
+    "authors_or_org": "U.S. Food and Drug Administration, Center for Drug Evaluation and Research",
+    "year": 2018,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.fda.gov/media/70837/download",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. Department of Health and Human Services / FDA, CDER",
+    "locator": "April 2018; Docket FDA-2016-D-2817; sections I, IV.B (Description of Manufacturing Process and Process Controls), IV.C (Control of Lipid Components)",
+    "verification_status": "VERIFIED_OFFICIAL_SOURCE_TEXT",
+    "fields": [
+      "FLD-BI-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-BI0030",
+    "tier": "S5",
+    "title": "Process Validation: General Principles and Practices — Guidance for Industry",
+    "authors_or_org": "U.S. Food and Drug Administration (CDER, CBER, CVM)",
+    "year": 2011,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/process-validation-general-principles-and-practices",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. Department of Health and Human Services / FDA",
+    "locator": "January 2011; Docket FDA-2008-D-0559; guidance scope statement; page content current as of 08/24/2018",
+    "verification_status": "VERIFIED_OFFICIAL_SOURCE_TEXT",
+    "fields": [
+      "FLD-BI-03",
+      "FLD-BI-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-BI0031",
+    "tier": "S5",
+    "title": "Quality Considerations and Control for Drug Products Containing Nanomaterials (FDA NanoDay 2023 Symposium presentation)",
+    "authors_or_org": "Zhang, Hailing; U.S. Food and Drug Administration, Office of Lifecycle Drug Product, Office of Pharmaceutical Quality",
+    "year": 2023,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.fda.gov/media/173814/download",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. Food and Drug Administration, CDER",
+    "locator": "Slides: FDA Approved Liposome Drug Products table; From Doxil to Onpattro; What Do We learn?; Lipid Nanoparticles",
+    "verification_status": "VERIFIED_OFFICIAL_SOURCE_TEXT",
+    "fields": [
+      "FLD-BI-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-BI0032",
+    "tier": "S5",
+    "title": "Nanotechnology—Over a Decade of Progress and Innovation: A Report by the U.S. Food and Drug Administration",
+    "authors_or_org": "U.S. Food and Drug Administration",
+    "year": 2020,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.fda.gov/media/140395/download",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. Food and Drug Administration",
+    "locator": "Issued July 2020; section on Final Guidance for Industry — Liposome Drug Products",
+    "verification_status": "VERIFIED_OFFICIAL_SOURCE_TEXT",
+    "fields": [
+      "FLD-BI-05",
+      "FLD-BI-07"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-BI0033",
+    "tier": "S3",
+    "title": "Food Process Engineering (book; includes chapter 'Food Dehydration')",
+    "authors_or_org": "Heldman, Dennis R.; Singh, R. Paul",
+    "year": 1981,
+    "doi": "10.1007/978-94-010-9337-8",
+    "url": "https://doi.org/10.1007/978-94-010-9337-8",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Netherlands",
+    "locator": "Crossref book record; chapter DOI 10.1007/978-94-010-9337-8_6 (Food Dehydration)",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1007/978-94-010-9337-8"
+  },
+  {
+    "id": "SRC-BI0034",
+    "tier": "S3",
+    "title": "Food Preservation by High Hydrostatic Pressure (chapter in Emerging Technologies in Food Preservation)",
+    "authors_or_org": "Kaur, Barjinder Pal; Rout, Rahul Kumar; Rao, P. Srinivasa",
+    "year": 2023,
+    "doi": "10.1201/9781003147978-2",
+    "url": "https://doi.org/10.1201/9781003147978-2",
+    "access_date": "2026-12-12",
+    "publisher": "CRC Press",
+    "locator": "Crossref work record; pp. 31-49",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1201/9781003147978-2"
+  },
+  {
+    "id": "SRC-BI0035",
+    "tier": "S3",
+    "title": "High Hydrostatic Pressure Food Processing (chapter in Alternatives to Conventional Food Processing)",
+    "authors_or_org": "Jung, Stephanie; Tonello Samson, Carole; de Lamballerie, Marie",
+    "year": 2010,
+    "doi": "10.1039/9781849730976-00254",
+    "url": "https://doi.org/10.1039/9781849730976-00254",
+    "access_date": "2026-12-12",
+    "publisher": "The Royal Society of Chemistry",
+    "locator": "Crossref work record; pp. 254-306",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1039/9781849730976-00254"
+  },
+  {
+    "id": "SRC-BI0036",
+    "tier": "S5",
+    "title": "General Principles of Food Hygiene (CXC 1-1969), 2023 edition",
+    "authors_or_org": "Food and Agriculture Organization of the United Nations; World Health Organization (Codex Alimentarius Commission)",
+    "year": 2023,
+    "doi": "10.4060/cc6125en",
+    "url": "https://openknowledge.fao.org/server/api/core/bitstreams/6866dc55-d2c0-48dd-a528-a4d634f1b0b4/content",
+    "access_date": "2026-12-12",
+    "publisher": "FAO and WHO, Rome",
+    "locator": "Part 1 Good Hygiene Practices; Part 2 HACCP system; Section 17 'Principles of the HACCP system' (seven principles)",
+    "verification_status": "VERIFIED_OFFICIAL_SOURCE_TEXT",
+    "fields": [
+      "FLD-BI-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.4060/cc6125en"
+  },
+  {
+    "id": "SRC-BI0037",
+    "tier": "S5",
+    "title": "Food control systems / Risk-based approaches and tools / Risk analysis (FAO Food Safety and Quality)",
+    "authors_or_org": "Food and Agriculture Organization of the United Nations",
+    "year": 2026,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.fao.org/food-safety/food-control-systems/en",
+    "access_date": "2026-12-12",
+    "publisher": "Food and Agriculture Organization of the United Nations",
+    "locator": "Pages: Food control systems; Risk-based approaches and tools; Risk analysis. Undated live pages accessed 2026-12-12",
+    "verification_status": "VERIFIED_OFFICIAL_SOURCE_TEXT",
+    "fields": [
+      "FLD-BI-07"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-BI0038",
+    "tier": "S1",
+    "title": "Tissue Engineering",
+    "authors_or_org": "Langer, Robert; Vacanti, Joseph P.",
+    "year": 1993,
+    "doi": "10.1126/science.8493529",
+    "url": "https://doi.org/10.1126/science.8493529",
+    "access_date": "2026-12-12",
+    "publisher": "American Association for the Advancement of Science (Science) 260(5110):920-926",
+    "locator": "Crossref work record; foundational tissue-engineering paper",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-06"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1126/science.8493529"
+  },
+  {
+    "id": "SRC-BI0039",
+    "tier": "S1",
+    "title": "Tissue Engineering: Biomedical Applications",
+    "authors_or_org": "Langer, Robert; Vacanti, Joseph P.; Vacanti, Charles A.; Atala, Anthony; Freed, Lisa E.; Vunjak-Novakovic, Gordana",
+    "year": 1995,
+    "doi": "10.1089/ten.1995.1.151",
+    "url": "https://doi.org/10.1089/ten.1995.1.151",
+    "access_date": "2026-12-12",
+    "publisher": "SAGE Publications (Tissue Engineering) 1(2):151-161",
+    "locator": "Crossref work record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-06"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1089/ten.1995.1.151"
+  },
+  {
+    "id": "SRC-BI0041",
+    "tier": "S3",
+    "title": "Three-dimensional bioprinting for tissue engineering (chapter in Principles of Tissue Engineering)",
+    "authors_or_org": "Huh, Jun Tae; Yoo, James J.; Atala, Anthony; Lee, Sang Jin",
+    "year": 2020,
+    "doi": "10.1016/b978-0-12-818422-6.00076-9",
+    "url": "https://doi.org/10.1016/b978-0-12-818422-6.00076-9",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier",
+    "locator": "Crossref work record; pp. 1391-1415",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-06"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/b978-0-12-818422-6.00076-9"
+  },
+  {
+    "id": "SRC-BI0042",
+    "tier": "S2",
+    "title": "Biomaterials for bone tissue engineering scaffolds: a review",
+    "authors_or_org": "Qu, Huawei; Fu, Hongya; Han, Zhenyu; Sun, Yang",
+    "year": 2019,
+    "doi": "10.1039/c9ra05214c",
+    "url": "https://doi.org/10.1039/c9ra05214c",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry (RSC Advances) 9(45):26252-26262",
+    "locator": "Crossref work record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-06"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1039/c9ra05214c"
+  },
+  {
+    "id": "SRC-BI0043",
+    "tier": "S5",
+    "title": "Use of International Standard ISO 10993-1, 'Biological evaluation of medical devices - Part 1: Evaluation and testing within a risk management process' — Guidance for Industry and FDA Staff",
+    "authors_or_org": "U.S. Food and Drug Administration (CDRH, CBER)",
+    "year": 2023,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.fda.gov/media/142959/download",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. Department of Health and Human Services / FDA",
+    "locator": "Issued 2023-09-08; Docket FDA-2013-D-0350; Sections III Risk Management, A Evaluation of Local and Systemic Risks, Attachment A Table A.1",
+    "verification_status": "VERIFIED_OFFICIAL_SOURCE_TEXT",
+    "fields": [
+      "FLD-BI-06"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-BI0044",
+    "tier": "S2",
+    "title": "Chemical Sensors and Biosensors—Principles and Applications",
+    "authors_or_org": "Cammann, Karl; Lemke, Udo; Rohen, Anja; Sander, Jürgen; Wilken, Hildegard; Winter, Babette",
+    "year": 1991,
+    "doi": "10.1002/anie.199105161",
+    "url": "https://doi.org/10.1002/anie.199105161",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (Angewandte Chemie International Edition in English) 30(5):516-539",
+    "locator": "Crossref work record",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-06"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/anie.199105161"
+  },
+  {
+    "id": "SRC-BI0045",
+    "tier": "S3",
+    "title": "Extraction and Purification of Biologics from Cell Culture: Monoclonal Antibody Downstream Processing (chapter in Animal Cell Biotechnology)",
+    "authors_or_org": "Fontes, Nuno; Zhang, Ruoheng; Vogel, Jens H.",
+    "year": 2014,
+    "doi": "10.1515/9783110278965.489",
+    "url": "https://doi.org/10.1515/9783110278965.489",
+    "access_date": "2026-12-12",
+    "publisher": "De Gruyter",
+    "locator": "Crossref work record; pp. 489-522",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1515/9783110278965.489"
+  },
+  {
+    "id": "SRC-BI0046",
+    "tier": "S3",
+    "title": "Downstream Processing of Monoclonal Antibody Fragments (chapter in Process Scale Purification of Antibodies)",
+    "authors_or_org": "Spitali, Mariangela",
+    "year": 2017,
+    "doi": "10.1002/9781119126942.ch25",
+    "url": "https://doi.org/10.1002/9781119126942.ch25",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley",
+    "locator": "Crossref work record; pp. 537-558",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/9781119126942.ch25"
+  },
+  {
+    "id": "SRC-BI0047",
+    "tier": "S7",
+    "title": "Purification of Monoclonal Antibodies Using Novel 3D Printed Ordered Stationary Phases (PREPRINT)",
+    "authors_or_org": "Dimartino, Simone; Conti, Mariachiara; Boland, Deirdre; Heeran, Carmen; Symington, Jodie A.; Pullen, James R.",
+    "year": 2024,
+    "doi": "10.2139/ssrn.4740592",
+    "url": "https://doi.org/10.2139/ssrn.4740592",
+    "access_date": "2026-12-12",
+    "publisher": "SSRN / Elsevier BV (posted content)",
+    "locator": "Crossref posted-content record. NOTE: University of Edinburgh Research Explorer lists a published version with DOI 10.1016/j.chroma.2024.464873; that journal record was NOT independently resolved during this search and is therefore not used as a verified source.",
+    "verification_status": "PARTIAL_PREPRINT_VERIFIED_VIA_CROSSREF",
+    "fields": [
+      "FLD-BI-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.2139/ssrn.4740592"
+  },
+  {
+    "id": "SRC-BI0048",
+    "tier": "S2",
+    "title": "Controlled release drug delivery systems (editorial introduction)",
+    "authors_or_org": "Heng, Paul W. S.",
+    "year": 2018,
+    "doi": "10.1080/10837450.2018.1534376",
+    "url": "https://doi.org/10.1080/10837450.2018.1534376",
+    "access_date": "2026-12-12",
+    "publisher": "Informa UK Limited (Pharmaceutical Development and Technology) 23(9):833",
+    "locator": "Crossref work record; editorial (used for context only, not as sole support for technical claims)",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-05"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1080/10837450.2018.1534376"
+  },
+  {
+    "id": "SRC-BI0049",
+    "tier": "S5",
+    "title": "CDER Standards Information Sheet — Standard Test Method for Analysis of Liposomal Drug Formulations Using Multidetector Asymmetrical-Flow Field-Flow Fractionation (ASTM E3409-24)",
+    "authors_or_org": "U.S. Food and Drug Administration, Center for Drug Evaluation and Research",
+    "year": 2026,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.fda.gov/media/192449/download",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. Food and Drug Administration, CDER",
+    "locator": "CDER Recognition Number 2025-007; scope/abstract and rationale",
+    "verification_status": "VERIFIED_OFFICIAL_SOURCE_TEXT",
+    "fields": [
+      "FLD-BI-05"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-BI0050",
+    "tier": "S5",
+    "title": "Biocompatibility Town Hall #1: Risk Assessment Approaches for Addressing Biocompatibility Endpoints (slides)",
+    "authors_or_org": "U.S. Food and Drug Administration",
+    "year": 2026,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.fda.gov/media/194891/download",
+    "access_date": "2026-12-12",
+    "publisher": "U.S. Food and Drug Administration",
+    "locator": "Slides: 'Select Updates to ISO 10993-1: 2018 Version 2025 Version'; transition period through July 1, 2029",
+    "verification_status": "VERIFIED_OFFICIAL_SOURCE_TEXT",
+    "fields": [
+      "FLD-BI-06"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-BI0051",
+    "tier": "S1",
+    "title": "Computational fluid dynamics modelling of hydrodynamics, mixing and oxygen transfer in industrial bioreactors with Newtonian broths",
+    "authors_or_org": "Nadal-Rey, Gisela; McClure, Dale D.; Kavanagh, John M.; Cassells, Benny; Cornelissen, Sjef; Fletcher, David F.; Gernaey, Krist V.",
+    "year": 2021,
+    "doi": "10.1016/j.bej.2021.108265",
+    "url": "https://doi.org/10.1016/j.bej.2021.108265",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Biochemical Engineering Journal) 177:108265",
+    "locator": "Crossref work record + publisher abstract; online-first 2021, volume dated 2022; predicted OTR, kL and mixing times",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-01"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.bej.2021.108265"
+  },
+  {
+    "id": "SRC-BI0052",
+    "tier": "S2",
+    "title": "Digitally enabled approaches for the scale up of mammalian cell bioreactors",
+    "authors_or_org": "Karimi Alavijeh, Masih; Baker, Irene; Lee, Yih Yean",
+    "year": 2022,
+    "doi": "10.1016/j.dche.2022.100040",
+    "url": "https://doi.org/10.1016/j.dche.2022.100040",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier (Digital Chemical Engineering) 4:100040",
+    "locator": "Crossref work record + publisher abstract; OUR, kLa and mixing-time ranges for mammalian cell culture",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-01"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.dche.2022.100040"
+  },
+  {
+    "id": "SRC-BI0053",
+    "tier": "S2",
+    "title": "Oxygen Mass Transfer Coefficient Application in Characterisation of Bioreactors and Fermentation Processes",
+    "authors_or_org": "Vanags, J.; Suleiko, A.",
+    "year": 2022,
+    "doi": "10.2478/lpts-2022-0038",
+    "url": "https://doi.org/10.2478/lpts-2022-0038",
+    "access_date": "2026-12-12",
+    "publisher": "Latvian Journal of Physics and Technical Sciences 59:21-32",
+    "locator": "Crossref work record + publisher abstract; comparison of experimental and theoretical kLa determination",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-01"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.2478/lpts-2022-0038"
+  },
+  {
+    "id": "SRC-BI0054",
+    "tier": "S1",
+    "title": "Determination of the maximum operating range of hydrodynamic stress in mammalian cell culture",
+    "authors_or_org": "Neunstoecklin, Benjamin; Stettler, Matthieu; Broly, Helene; Baldi, Lucia; Soos, Martina; Morbidelli, Massimo",
+    "year": 2014,
+    "doi": "10.1016/j.jbiotec.2014.12.003",
+    "url": "https://doi.org/10.1016/j.jbiotec.2014.12.003",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Journal of Biotechnology)",
+    "locator": "Crossref/publisher record; online-first 2014, print 2015; scale-down maximum hydrodynamic stress thresholds for CHO and Sp2/0",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-01"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.jbiotec.2014.12.003"
+  },
+  {
+    "id": "SRC-BI0055",
+    "tier": "S2",
+    "title": "Stabilization of enzymes via immobilization: Multipoint covalent attachment and other stabilization strategies",
+    "authors_or_org": "Rodrigues, Rafael C.; Berenguer-Murcia, Angel; Carballares, Diego; Morellon-Sterling, Roberto; Fernandez-Lafuente, Roberto",
+    "year": 2021,
+    "doi": "10.1016/j.biotechadv.2021.107821",
+    "url": "https://doi.org/10.1016/j.biotechadv.2021.107821",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Biotechnology Advances) 52:107821",
+    "locator": "Crossref work record + publisher full-text abstract; operational stability, half-life and support chemistries",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-02"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.biotechadv.2021.107821"
+  },
+  {
+    "id": "SRC-BI0056",
+    "tier": "S2",
+    "title": "New frontiers in enzyme immobilisation: robust biocatalysts for a circular bio-based economy",
+    "authors_or_org": "Sheldon, Roger A.; Basso, Alessandra; Brady, Dean",
+    "year": 2021,
+    "doi": "10.1039/d1cs00015b",
+    "url": "https://doi.org/10.1039/d1cs00015b",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry (Chemical Society Reviews) 50:5850-5862",
+    "locator": "Crossref work record + publisher abstract; CLEA recycle data and continuous-flow limitations",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-02",
+      "FLD-RE-04"
+    ],
+    "aliases": [
+      "SRC-RE0020"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1039/d1cs00015b"
+  },
+  {
+    "id": "SRC-BI0057",
+    "tier": "S1",
+    "title": "Purification of monoclonal antibodies using novel 3D printed ordered stationary phases",
+    "authors_or_org": "Conti, Mariachiara; Boland, Deirdre; Heeran, Carmen; Symington, Jodie A.; Pullen, James R.; Dimartino, Simone",
+    "year": 2024,
+    "doi": "10.1016/j.chroma.2024.464873",
+    "url": "https://doi.org/10.1016/j.chroma.2024.464873",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Journal of Chromatography A) 1722:464873",
+    "locator": "Crossref work record + University of Edinburgh research record; peer-reviewed journal version of the 2024 SSRN preprint",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.chroma.2024.464873"
+  },
+  {
+    "id": "SRC-BI0058",
+    "tier": "S1",
+    "title": "Efficient host cell protein clearance: A study of membrane adsorbers and resins in biopharmaceutical processes",
+    "authors_or_org": "Sprager, Ernest; Reisinger, Veronika; Sommer, Jonas; Lakic, Tinkara; Pucelj, Nina; Kljun, Tina; Lunder, Mojca; Vasl, Jozica; Bratkovic, Tomaz",
+    "year": 2025,
+    "doi": "10.1016/j.jchromb.2025.124796",
+    "url": "https://doi.org/10.1016/j.jchromb.2025.124796",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Journal of Chromatography B) 1267:124796",
+    "locator": "Crossref work record + publisher abstract; DoE comparison of membrane adsorbers and resin for HCP clearance",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.jchromb.2025.124796"
+  },
+  {
+    "id": "SRC-BI0059",
+    "tier": "S1",
+    "title": "Transfer of a three step mAb chromatography process from batch to continuous: Optimizing productivity to minimize consumable requirements",
+    "authors_or_org": "Gjoka, Xhorxhi; Gantier, Rene; Schofield, Mark",
+    "year": 2017,
+    "doi": "10.1016/j.jbiotec.2016.12.005",
+    "url": "https://doi.org/10.1016/j.jbiotec.2016.12.005",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Journal of Biotechnology) 242:11-18",
+    "locator": "Crossref work record + publisher abstract; online-first 2016, volume dated 2017; productivity, HCP LRV and yield",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.jbiotec.2016.12.005"
+  },
+  {
+    "id": "SRC-BI0060",
+    "tier": "S1",
+    "title": "Towards continuous mAb purification: Clearance of host cell proteins from CHO cell culture harvests via flow-through affinity chromatography using peptide-based adsorbents",
+    "authors_or_org": "Sripada, Sobhana Alekhya; Chu, Wenning; Williams, Taufika Islam; Teten, Matthew A.; Mosley, Brian J.; Carbonell, Ruben G.; Lenhoff, Abraham M.; Cramer, Steven M.; Bill, Jerome; Yigzaw, Yinges; Roush, David J.; Menegatti, Stefano",
+    "year": 2022,
+    "doi": "10.1002/bit.28096",
+    "url": "https://doi.org/10.1002/bit.28096",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (Biotechnology and Bioengineering) 119(7):1873-1889",
+    "locator": "Crossref work record + publisher abstract; peptide adsorbent capacity, LRV and product yield",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-03"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/bit.28096"
+  },
+  {
+    "id": "SRC-BI0061",
+    "tier": "S1",
+    "title": "Systems metabolic engineering of Corynebacterium glutamicum for high-level production of 1,3-propanediol from glucose and xylose",
+    "authors_or_org": "Li, Zihua; Dong, Yufei; Liu, Yu; Cen, Xuecong; Liu, Dehua; Chen, Zhen",
+    "year": 2022,
+    "doi": "10.1016/j.ymben.2022.01.006",
+    "url": "https://doi.org/10.1016/j.ymben.2022.01.006",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (Metabolic Engineering) 70:79-88",
+    "locator": "Crossref work record + PubMed/publisher abstract; fed-batch titer, yield and productivity",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.ymben.2022.01.006"
+  },
+  {
+    "id": "SRC-BI0062",
+    "tier": "S2",
+    "title": "Recent Advances in the Synthetic Biology of Natural Drugs",
+    "authors_or_org": "Li, Chun-Qiang; Lei, Hong-Mei; Hu, Qian-Yi; Li, Guo-Hong; Zhao, Pei-Ji",
+    "year": 2021,
+    "doi": "10.3389/fbioe.2021.691152",
+    "url": "https://doi.org/10.3389/fbioe.2021.691152",
+    "access_date": "2026-12-12",
+    "publisher": "Frontiers Media SA (Frontiers in Bioengineering and Biotechnology) 9:691152",
+    "locator": "Crossref work record + publisher abstract; nine natural drugs and reported heterologous titres",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-04"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3389/fbioe.2021.691152"
+  },
+  {
+    "id": "SRC-BI0063",
+    "tier": "S1",
+    "title": "Mechanism of sustained-action medication. Theoretical analysis of rate of release of solid drugs dispersed in solid matrices",
+    "authors_or_org": "Higuchi, Takeru",
+    "year": 1963,
+    "doi": "10.1002/jps.2600521210",
+    "url": "https://doi.org/10.1002/jps.2600521210",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (Journal of Pharmaceutical Sciences) 52:1145-1149",
+    "locator": "Crossref/publisher abstract; original derivation of matrix square-root-of-time release",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-05"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/jps.2600521210"
+  },
+  {
+    "id": "SRC-BI0064",
+    "tier": "S2",
+    "title": "Higuchi equation: Derivation, applications, use and misuse",
+    "authors_or_org": "Siepmann, Juergen; Peppas, Nicholas A.",
+    "year": 2011,
+    "doi": "10.1016/j.ijpharm.2011.03.051",
+    "url": "https://doi.org/10.1016/j.ijpharm.2011.03.051",
+    "access_date": "2026-12-12",
+    "publisher": "Elsevier BV (International Journal of Pharmaceutics) 418(1):6-12",
+    "locator": "Crossref work record + publisher abstract; stated assumptions, physical meaning of the constant and misuse",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-05"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1016/j.ijpharm.2011.03.051"
+  },
+  {
+    "id": "SRC-BI0065",
+    "tier": "S2",
+    "title": "Targeted liposomal drug delivery: a nanoscience and biophysical perspective",
+    "authors_or_org": "Liu, Yibo; Castro Bravo, Karla M.; Liu, Juewen",
+    "year": 2021,
+    "doi": "10.1039/D0NH00605J",
+    "url": "https://doi.org/10.1039/D0NH00605J",
+    "access_date": "2026-12-12",
+    "publisher": "Royal Society of Chemistry (Nanoscale Horizons) 6:78-94",
+    "locator": "Crossref work record + publisher full text; size, PEGylation, circulation half-lives and ABC phenomenon",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-05"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1039/D0NH00605J"
+  },
+  {
+    "id": "SRC-BI0066",
+    "tier": "S1",
+    "title": "Effect of porosity on mechanical and biological properties of bioprinted scaffolds",
+    "authors_or_org": "Khajehmohammadi, Mehran; Azizi Tafti, Roohollah; Nikukar, Habib",
+    "year": 2022,
+    "doi": "10.1002/jbm.a.37455",
+    "url": "https://doi.org/10.1002/jbm.a.37455",
+    "access_date": "2026-12-12",
+    "publisher": "Wiley (Journal of Biomedical Materials Research Part A) 111(2):245-260",
+    "locator": "Crossref work record + publisher abstract; online-first 2022, volume dated 2023; pore size/porosity and cell proliferation",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-06"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1002/jbm.a.37455"
+  },
+  {
+    "id": "SRC-BI0067",
+    "tier": "S2",
+    "title": "A review on cell damage, viability, and functionality during 3D bioprinting",
+    "authors_or_org": "Xu, He-Qi; Liu, Jia-Chen; Zhang, Zheng-Yi; et al.",
+    "year": 2022,
+    "doi": "10.1186/s40779-022-00429-5",
+    "url": "https://doi.org/10.1186/s40779-022-00429-5",
+    "access_date": "2026-12-12",
+    "publisher": "Springer Nature/BMC (Military Medical Research) 9",
+    "locator": "Crossref work record + publisher full text; typical viability ranges, pressure/nozzle effects and temperature data",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-06"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1186/s40779-022-00429-5"
+  },
+  {
+    "id": "SRC-BI0068",
+    "tier": "S2",
+    "title": "Physical Treatments to Control Clostridium botulinum Hazards in Food",
+    "authors_or_org": "Munir, Muhammad Tanveer; Mtimet, Narjes; Guillier, Laurent; Meurens, Francois; Fravalo, Phillipe; Federighi, Michel; Kooh, Pauline",
+    "year": 2023,
+    "doi": "10.3390/foods12081580",
+    "url": "https://doi.org/10.3390/foods12081580",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI AG (Foods) 12(8):1580",
+    "locator": "Crossref work record + publisher abstract; D121, 12-log standard and sporulation-temperature dependence",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3390/foods12081580"
+  },
+  {
+    "id": "SRC-BI0069",
+    "tier": "S5",
+    "title": "Module 6 - Principles of Thermal Processing (FSIS Thermal Processing Training)",
+    "authors_or_org": "USDA Food Safety and Inspection Service (FSIS)",
+    "year": 2022,
+    "doi": "DOI_NOT_AVAILABLE",
+    "url": "https://www.fsis.usda.gov/sites/default/files/media_file/2022-02/6-Principles-of-Thermal-Processing.pdf",
+    "access_date": "2026-12-12",
+    "publisher": "USDA FSIS",
+    "locator": "Official agency training PDF (posted 2022-02); D250F, 12D, z and F definitions",
+    "verification_status": "VERIFIED_OFFICIAL_PDF",
+    "fields": [
+      "FLD-BI-07"
+    ],
+    "doi_status": "DOI_NOT_AVAILABLE",
+    "doi_value": null,
+    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+  },
+  {
+    "id": "SRC-BI0070",
+    "tier": "S2",
+    "title": "Microencapsulation as a Noble Technique for the Application of Bioactive Compounds in the Food Industry: A Comprehensive Review",
+    "authors_or_org": "Mehta, Nitin; Kumar, Pavan; Verma, Akhilesh K.; Umaraw, Pramila; Kumar, Yogesh; Malav, Om Prakash; Sazili, Awis Qurni; Dominguez, Ruben; Lorenzo, Jose M.",
+    "year": 2022,
+    "doi": "10.3390/app12031424",
+    "url": "https://doi.org/10.3390/app12031424",
+    "access_date": "2026-12-12",
+    "publisher": "MDPI AG (Applied Sciences) 12(3):1424",
+    "locator": "Crossref work record + publisher abstract; heat-labile bioactives, wall materials and encapsulation processes",
+    "verification_status": "VERIFIED_CROSSREF_METADATA",
+    "fields": [
+      "FLD-BI-07"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.3390/app12031424"
+  }
+]

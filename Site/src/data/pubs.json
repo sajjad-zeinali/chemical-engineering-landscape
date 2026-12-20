@@ -2471,7 +2471,7 @@
     "doi": "DOI_NOT_AVAILABLE",
     "authors": "",
     "type": "",
-    "research_topic_source": "اعلامی: پدیدههای انتقال در محیط متخلخل (TiPM)؛ میکروفلوئیدیک؛ CFD منفذی [Confirmed] — U-SUT-01. عملی: جابهجایی ناپذیرا، low-salinity water + polymer، pore-scale CFD [Confirmed] — U-SUT-01. تحول: میکروفلوئیدیک → pore-scale simulation (۲۰۲۵) [Supported] — U-SUT-01.",
+    "research_topic_source": "Attribution unverified: the publisher author list does not include the recorded faculty member; retained for bibliographic completeness and not counted as a publication of that faculty member. See the attribution status on the publication page.",
     "publication_status": "Not qualified in source",
     "source_ids_parent": [
       "U-SUT-01",
@@ -2486,7 +2486,8 @@
     "candidate_doi_from_title_search": "",
     "authorship_note": "Previously recorded DOI 10.22078/pr.2025.5610.3489 does not resolve (Crossref 404 and doi.org 404 on 2026-12-18) and is removed from the active DOI fields; it is retained in correction history for provenance. Publication identity unresolved; faculty association retained pending authoritative bibliographic evidence.",
     "doi_status_normalized": "DOI_NOT_AVAILABLE",
-    "doi_value": null
+    "doi_value": null,
+    "attribution_status": "UNVERIFIED_ATTRIBUTION"
   },
   {
     "id": "PUB-0098",
@@ -2703,14 +2704,14 @@
   },
   {
     "id": "PUB-0106",
-    "faculty_id": "SUT-016",
+    "faculty_id": null,
     "title": "Long-Term Reservoir Fluid Production Forecasting Based on Multivariate Time-Series Analysis and a Novel Residual 3D Convolutional Long Short-Term Memory Neural Network",
     "year": "2025",
     "journal": "SPE Journal",
     "doi": "10.2118/226202-PA",
     "authors": "Milad Masroor; Mohammad Emami Niri; Hossein Nosrati",
     "type": "",
-    "research_topic_source": "اعلامی: شبیهسازی مخازن؛ رفتار فازی و آسفالتین؛ ML/LSTM و GAN [Confirmed] — U-SUT-01. عملی: time-series forecasting و CO₂ sequestration [Supported] — U-SUT-01. تحول: reservoir simulation → deep learning forecasting (۲۰۲۵) [Supported].",
+    "research_topic_source": "Attribution unverified: the publisher author list does not include the recorded faculty member; retained for bibliographic completeness and not counted as a publication of that faculty member. See the attribution status on the publication page.",
     "publication_status": "Not qualified in source",
     "source_ids_parent": [
       "U-SUT-01"
@@ -2725,18 +2726,20 @@
     "verified_title": "Long-Term Reservoir Fluid Production Forecasting Based on Multivariate Time-Series Analysis and a Novel Residual 3D Convolutional Long Short-Term Memory Neural Network",
     "verified_year": "2025",
     "doi_status_normalized": "REAL_DOI",
-    "doi_value": "10.2118/226202-PA"
+    "doi_value": "10.2118/226202-PA",
+    "legacy_faculty_id": "SUT-016",
+    "attribution_status": "UNVERIFIED_ATTRIBUTION"
   },
   {
     "id": "PUB-0107",
-    "faculty_id": "SUT-016",
+    "faculty_id": null,
     "title": "Simulation and experimentation of CO2 sequestration in depleted hydrocarbon reservoir…",
     "year": "2025",
     "journal": "",
     "doi": "DOI_NOT_AVAILABLE",
     "authors": "",
     "type": "",
-    "research_topic_source": "اعلامی: شبیهسازی مخازن؛ رفتار فازی و آسفالتین؛ ML/LSTM و GAN [Confirmed] — U-SUT-01. عملی: time-series forecasting و CO₂ sequestration [Supported] — U-SUT-01. تحول: reservoir simulation → deep learning forecasting (۲۰۲۵) [Supported].",
+    "research_topic_source": "Attribution unverified: the publisher author list does not include the recorded faculty member; retained for bibliographic completeness and not counted as a publication of that faculty member. See the attribution status on the publication page.",
     "publication_status": "Not qualified in source",
     "source_ids_parent": [
       "U-SUT-01"
@@ -2750,7 +2753,9 @@
     "authorship_note": "Title empty/truncated/too short ('Simulation and experimentation of CO2 sequestration in depleted hydrocarbon reservoir…'); bibliographic title search not reliable.; No reliable title/DOI match found; authorship not inferred from faculty profile.",
     "doi_status_normalized": "DOI_NOT_AVAILABLE",
     "doi_value": null,
-    "doi_legacy_value": "DOI_NOT_AVAILABLE"
+    "doi_legacy_value": "DOI_NOT_AVAILABLE",
+    "legacy_faculty_id": "SUT-016",
+    "attribution_status": "UNVERIFIED_ATTRIBUTION"
   },
   {
     "id": "PUB-0108",
@@ -3041,7 +3046,7 @@
       "U-SUT-01"
     ],
     "notes_source": "Representative publication listed in the source faculty profile's research-activity record (sample, not a complete publication list).",
-    "authorship_status": "AUTHORSHIP_VERIFIED",
+    "authorship_status": "AUTHORSHIP_PARTIALLY_VERIFIED",
     "authorship_verification_date": "2026-12-18",
     "authorship_source_url": "https://jpst.ripi.ir/article_1564.html",
     "doi_status": "REAL_DOI",

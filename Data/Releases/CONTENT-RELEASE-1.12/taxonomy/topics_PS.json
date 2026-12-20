@@ -1,0 +1,719 @@
+[
+  {
+    "kind": "topic",
+    "id": "TOP-PS-01",
+    "field_id": "FLD-PS-01",
+    "name": "Hierarchical flowsheet synthesis and conceptual design",
+    "description": "Generation and screening of process flowsheet alternatives through staged decisions on input-output structure, recycle, separation system and heat recovery before rigorous design.",
+    "question_ids": [
+      "QST-PS-01",
+      "QST-PS-02"
+    ],
+    "source_ids": [
+      "SRC-PS0006",
+      "SRC-PS0011",
+      "SRC-PS0043"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-02",
+    "field_id": "FLD-PS-01",
+    "name": "Superstructure optimization and MINLP process synthesis",
+    "description": "Representation of many alternative unit connections in a superstructure and simultaneous selection of structure and operating parameters via mixed-integer nonlinear programming.",
+    "question_ids": [
+      "QST-PS-03"
+    ],
+    "source_ids": [
+      "SRC-PS0004",
+      "SRC-PS0033",
+      "SRC-PS0045"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-03",
+    "field_id": "FLD-PS-01",
+    "name": "Retrofit, debottlenecking and capacity expansion design",
+    "description": "Identification of capacity- or energy-limiting units in an operating plant and synthesis of minimum-cost modifications.",
+    "question_ids": [
+      "QST-PS-04",
+      "QST-PS-32"
+    ],
+    "source_ids": [
+      "SRC-PS0001",
+      "SRC-PS0033",
+      "SRC-PS0049",
+      "SRC-PS0050"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-04",
+    "field_id": "FLD-PS-02",
+    "name": "Equation-oriented versus sequential-modular flowsheeting",
+    "description": "Competing architectures for organizing process model equations and solving steady-state and dynamic flowsheets, with consequences for recycle convergence and optimization.",
+    "question_ids": [
+      "QST-PS-05"
+    ],
+    "source_ids": [
+      "SRC-PS0007",
+      "SRC-PS0043",
+      "SRC-PS0039"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-05",
+    "field_id": "FLD-PS-02",
+    "name": "Digital twins and online model updating (plant-simulation coupling)",
+    "description": "Bidirectional coupling of a physical plant with an adaptive simulation environment for monitoring, prediction and optimization across the asset life cycle.",
+    "question_ids": [
+      "QST-PS-06",
+      "QST-PS-07"
+    ],
+    "source_ids": [
+      "SRC-PS0019",
+      "SRC-PS0020",
+      "SRC-PS0039"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-06",
+    "field_id": "FLD-PS-02",
+    "name": "Model validation and hybrid first-principles/data-driven modelling",
+    "description": "Calibration of mechanistic models against experimental or plant data and combination of physical equations with learned components where knowledge is incomplete.",
+    "question_ids": [
+      "QST-PS-08"
+    ],
+    "source_ids": [
+      "SRC-PS0018",
+      "SRC-PS0020",
+      "SRC-PS0039"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-07",
+    "field_id": "FLD-PS-03",
+    "name": "Constrained model predictive control",
+    "description": "Receding-horizon optimization with explicit process models, constraint handling, robustness and stability guarantees for multivariable plants.",
+    "question_ids": [
+      "QST-PS-09",
+      "QST-PS-10"
+    ],
+    "source_ids": [
+      "SRC-PS0003",
+      "SRC-PS0021",
+      "SRC-PS0022"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-08",
+    "field_id": "FLD-PS-03",
+    "name": "Control structure design and plant-wide control",
+    "description": "Selection of manipulated and measured variables, inventory management and decomposition of plant-wide control objectives evaluated on benchmark processes.",
+    "question_ids": [
+      "QST-PS-11"
+    ],
+    "source_ids": [
+      "SRC-PS0038",
+      "SRC-PS0008"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-09",
+    "field_id": "FLD-PS-03",
+    "name": "State estimation and adaptive/regulatory control",
+    "description": "Reconstruction of unmeasured states with Kalman or moving-horizon estimators and adaptation of controllers to changing process dynamics.",
+    "question_ids": [
+      "QST-PS-12"
+    ],
+    "source_ids": [
+      "SRC-PS0023",
+      "SRC-PS0003",
+      "SRC-PS0009",
+      "SRC-PS0038"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-10",
+    "field_id": "FLD-PS-04",
+    "name": "MINLP and large-scale nonlinear programming algorithms",
+    "description": "Algorithms for nonconvex continuous and discrete-continuous process optimization, including decomposition and structure exploitation.",
+    "question_ids": [
+      "QST-PS-13"
+    ],
+    "source_ids": [
+      "SRC-PS0004",
+      "SRC-PS0024",
+      "SRC-PS0045"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-11",
+    "field_id": "FLD-PS-04",
+    "name": "Production scheduling and supply/energy network optimization",
+    "description": "Short-term scheduling of production facilities and optimization of interconnected supply and utility networks under operational constraints.",
+    "question_ids": [
+      "QST-PS-14"
+    ],
+    "source_ids": [
+      "SRC-PS0044",
+      "SRC-PS0043"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-12",
+    "field_id": "FLD-PS-04",
+    "name": "Distributed control and multi-agent coordination",
+    "description": "Decomposition of large process networks into coordinating agents for distributed optimization, control and workflow automation.",
+    "question_ids": [
+      "QST-PS-15",
+      "QST-PS-16"
+    ],
+    "source_ids": [
+      "SRC-PS0034",
+      "SRC-PS0036",
+      "SRC-PS0035"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-13",
+    "field_id": "FLD-PS-04",
+    "name": "Reinforcement learning for process control and optimization",
+    "description": "Learning control policies from interaction or demonstration, including actor-critic methods, integration with MPC and safety/constraint challenges.",
+    "question_ids": [
+      "QST-PS-17",
+      "QST-PS-18"
+    ],
+    "source_ids": [
+      "SRC-PS0041",
+      "SRC-PS0040",
+      "SRC-PS0042",
+      "SRC-PS0018"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-14",
+    "field_id": "FLD-PS-05",
+    "name": "Hazard identification, HAZOP and layers of protection",
+    "description": "Systematic identification of deviations and hazardous scenarios and assessment of independent protection layers and safeguard adequacy.",
+    "question_ids": [
+      "QST-PS-19"
+    ],
+    "source_ids": [
+      "SRC-PS0010",
+      "SRC-PS0011",
+      "SRC-PS0012"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-15",
+    "field_id": "FLD-PS-05",
+    "name": "Consequence modelling and relief/flare systems",
+    "description": "Quantification of release, dispersion, fire and explosion effects and the design of pressure-relief and flare systems to manage them.",
+    "question_ids": [
+      "QST-PS-20"
+    ],
+    "source_ids": [
+      "SRC-PS0025",
+      "SRC-PS0039"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-16",
+    "field_id": "FLD-PS-05",
+    "name": "Inherently safer and systems-theoretic design",
+    "description": "Elimination or reduction of hazards at source and analysis of accidents as failures of safety constraints in sociotechnical systems.",
+    "question_ids": [
+      "QST-PS-21",
+      "QST-PS-22"
+    ],
+    "source_ids": [
+      "SRC-PS0026",
+      "SRC-PS0013"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-17",
+    "field_id": "FLD-PS-06",
+    "name": "Pinch analysis and heat-exchanger network synthesis",
+    "description": "Setting minimum-energy targets and designing heat-exchanger networks that approach those targets with minimum capital items.",
+    "question_ids": [
+      "QST-PS-23"
+    ],
+    "source_ids": [
+      "SRC-PS0001",
+      "SRC-PS0037"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-18",
+    "field_id": "FLD-PS-06",
+    "name": "Reactive and reverse-flow separation intensification",
+    "description": "Integration of reaction and separation or use of periodic flow reversal to overcome equilibrium and energy limitations.",
+    "question_ids": [
+      "QST-PS-24"
+    ],
+    "source_ids": [
+      "SRC-PS0027",
+      "SRC-PS0002"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-19",
+    "field_id": "FLD-PS-06",
+    "name": "Modularization and intensified equipment",
+    "description": "Use of compact, modular and multifunctional equipment to reduce plant size and improve energy and waste performance.",
+    "question_ids": [
+      "QST-PS-25"
+    ],
+    "source_ids": [
+      "SRC-PS0002"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-20",
+    "field_id": "FLD-PS-07",
+    "name": "Data-driven soft sensors and inferential measurement",
+    "description": "Inference of hard-to-measure quality variables from readily available process measurements using statistical, kernel and deep-learning models.",
+    "question_ids": [
+      "QST-PS-26",
+      "QST-PS-27"
+    ],
+    "source_ids": [
+      "SRC-PS0014",
+      "SRC-PS0015",
+      "SRC-PS0016",
+      "SRC-PS0017"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-21",
+    "field_id": "FLD-PS-07",
+    "name": "Fault detection, isolation and diagnosis",
+    "description": "Detection and attribution of abnormal process behaviour using multivariate statistical, analytical and knowledge-based methods.",
+    "question_ids": [
+      "QST-PS-28"
+    ],
+    "source_ids": [
+      "SRC-PS0028",
+      "SRC-PS0032",
+      "SRC-PS0038"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-22",
+    "field_id": "FLD-PS-07",
+    "name": "Deep learning for process monitoring",
+    "description": "Use of auto-encoders, convolutional and recurrent networks to model nonlinear and high-dimensional process time series for monitoring.",
+    "question_ids": [
+      "QST-PS-29"
+    ],
+    "source_ids": [
+      "SRC-PS0016",
+      "SRC-PS0030",
+      "SRC-PS0032"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-23",
+    "field_id": "FLD-PS-07",
+    "name": "Explainable monitoring and operator trust",
+    "description": "Post-hoc and inherently interpretable explanations of monitoring model decisions to support operator verification and trust.",
+    "question_ids": [
+      "QST-PS-30"
+    ],
+    "source_ids": [
+      "SRC-PS0029",
+      "SRC-PS0030",
+      "SRC-PS0031"
+    ]
+  },
+  {
+    "kind": "topic",
+    "id": "TOP-PS-24",
+    "field_id": "FLD-PS-02",
+    "name": "Reduced-order and compartmental process models",
+    "description": "Representation of distributed equipment as a small network of well-mixed zones or other reduced-order constructs, including CFD-derived zoning, and the validity limits of that reduction. The object of study is the reduced model form, not a particular plant application.",
+    "question_ids": [
+      "QST-PS-31"
+    ],
+    "source_ids": [
+      "SRC-PS0051",
+      "SRC-PS0052"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-01",
+    "topic_id": "TOP-PS-01",
+    "statement": "How should the hierarchy of conceptual-design decisions be ordered to minimise discarded feasible flowsheets without exhaustive enumeration?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PS0006",
+      "SRC-PS0011"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-02",
+    "topic_id": "TOP-PS-01",
+    "statement": "How can shortcut conceptual-design estimates be reconciled with rigorous simulation predictions for unconventional feeds?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0006",
+      "SRC-PS0033"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-03",
+    "topic_id": "TOP-PS-02",
+    "statement": "How can large superstructure MINLPs be solved reliably to global optimality for industrial-size flowsheets?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0004",
+      "SRC-PS0045"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-04",
+    "topic_id": "TOP-PS-03",
+    "statement": "Which retrofit modifications give the best energy and capacity benefit for a given capital budget in an existing heat-integrated plant?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PS0001",
+      "SRC-PS0033"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-05",
+    "topic_id": "TOP-PS-04",
+    "statement": "Under what problem structures does equation-oriented flowsheeting outperform sequential-modular simulation for recycle-dominated plants?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PS0007",
+      "SRC-PS0043",
+      "SRC-PS0039"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-06",
+    "topic_id": "TOP-PS-05",
+    "statement": "What model structures and update mechanisms keep a plant digital twin accurate as equipment and operating conditions change?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0019",
+      "SRC-PS0020"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-07",
+    "topic_id": "TOP-PS-05",
+    "statement": "Which organisational and data-quality barriers most limit digital-twin implementation in process plants?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PS0019"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-08",
+    "topic_id": "TOP-PS-06",
+    "statement": "How can hybrid models avoid misleading correlations when training data do not cover the operating region of interest?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0018",
+      "SRC-PS0020"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-09",
+    "topic_id": "TOP-PS-07",
+    "statement": "How can nonlinear MPC guarantee recursive feasibility and stability under plant-model mismatch at practical sampling times?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PS0003",
+      "SRC-PS0022"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-10",
+    "topic_id": "TOP-PS-07",
+    "statement": "How should competing economic and safety objectives be prioritised inside an MPC or mixed-integer MPC formulation?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0022",
+      "SRC-PS0021"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-11",
+    "topic_id": "TOP-PS-08",
+    "statement": "What plant-wide control structures remain feasible across multiple operating modes and product mixes?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PS0038"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-12",
+    "topic_id": "TOP-PS-09",
+    "statement": "How can state estimates remain reliable through mode changes and sensor faults without retuning the estimator?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0023",
+      "SRC-PS0003",
+      "SRC-PS0038"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-13",
+    "topic_id": "TOP-PS-10",
+    "statement": "Which decomposition strategies give scalable global optimization for large nonconvex process models with differential-algebraic constraints?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0004",
+      "SRC-PS0024",
+      "SRC-PS0045"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-14",
+    "topic_id": "TOP-PS-11",
+    "statement": "How can academic scheduling models be made usable and interoperable with industrial planning and control systems?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PS0044"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-15",
+    "topic_id": "TOP-PS-12",
+    "statement": "How should coordination and conflict resolution be designed in distributed process-network control?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0036",
+      "SRC-PS0034"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-16",
+    "topic_id": "TOP-PS-12",
+    "statement": "Can LLM-based multi-agent workflows be made transparent, safe and reliable enough for chemical engineering decision support?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0035"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-17",
+    "topic_id": "TOP-PS-13",
+    "statement": "How can reinforcement-learning policies guarantee constraint satisfaction and stability in safety-critical process control?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0041",
+      "SRC-PS0018",
+      "SRC-PS0042"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-18",
+    "topic_id": "TOP-PS-13",
+    "statement": "How can offline-trained policies transfer to changing process conditions without unsafe exploration?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0040",
+      "SRC-PS0042"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-19",
+    "topic_id": "TOP-PS-14",
+    "statement": "How should the adequacy of independent protection layers be assessed consistently across qualitative and quantitative methods?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PS0010",
+      "SRC-PS0011",
+      "SRC-PS0012"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-20",
+    "topic_id": "TOP-PS-15",
+    "statement": "How can consequence models for dispersion, fire and explosion be validated against plant-scale observations?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0025"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-21",
+    "topic_id": "TOP-PS-16",
+    "statement": "How can inherently safer design choices be evaluated quantitatively against lifecycle cost and operability?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0026"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-22",
+    "topic_id": "TOP-PS-16",
+    "statement": "How can systems-theoretic hazard analysis be integrated with conventional HAZOP/LOPA practice?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0013",
+      "SRC-PS0010"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-23",
+    "topic_id": "TOP-PS-17",
+    "statement": "How can pinch targets be translated into networks that are simultaneously energy-efficient, controllable and safe?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PS0001",
+      "SRC-PS0037"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-24",
+    "topic_id": "TOP-PS-18",
+    "statement": "How are the strong nonlinear dynamics of reactive and reverse-flow intensification best controlled across operating modes?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0027"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-25",
+    "topic_id": "TOP-PS-19",
+    "statement": "At what scales do modular and intensified equipment deliver net economic and environmental benefit?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0002"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-26",
+    "topic_id": "TOP-PS-20",
+    "statement": "How should soft sensors be maintained when plant conditions drift outside the training region?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0014",
+      "SRC-PS0015",
+      "SRC-PS0016"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-27",
+    "topic_id": "TOP-PS-20",
+    "statement": "Which input-selection and kernel/deep-learning methods give reliable inference for nonlinear, nonstationary industrial data?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PS0017",
+      "SRC-PS0016",
+      "SRC-PS0018"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-28",
+    "topic_id": "TOP-PS-21",
+    "statement": "How can incipient and multiple simultaneous faults be diagnosed reliably under changing operating modes?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0028",
+      "SRC-PS0032",
+      "SRC-PS0030"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-29",
+    "topic_id": "TOP-PS-22",
+    "statement": "How can deep monitoring models be trained and validated when labelled fault data are scarce?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0016",
+      "SRC-PS0030",
+      "SRC-PS0032"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-30",
+    "topic_id": "TOP-PS-23",
+    "statement": "Which explanation methods produce attributions that operators can verify and trust in multi-mode processes?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0029",
+      "SRC-PS0030",
+      "SRC-PS0031"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-31",
+    "topic_id": "TOP-PS-24",
+    "statement": "How well do CFD-derived compartment models preserve distributed transport and reaction behaviour outside the flow pattern used to define the zones?",
+    "status": "OPEN",
+    "source_ids": [
+      "SRC-PS0051",
+      "SRC-PS0052"
+    ]
+  },
+  {
+    "kind": "question",
+    "id": "QST-PS-32",
+    "topic_id": "TOP-PS-03",
+    "statement": "Can modular-skid continuous processing debottleneck an existing batch plant without replacing the entire flowsheet?",
+    "status": "PARTLY_ADDRESSED",
+    "source_ids": [
+      "SRC-PS0049",
+      "SRC-PS0050"
+    ]
+  }
+]

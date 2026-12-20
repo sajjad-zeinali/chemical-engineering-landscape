@@ -1,5 +1,5 @@
 """Current-release regression checks (recomputed independently from the
-public copy of CONTENT-RELEASE-1.11 the site is built from).
+public copy of CONTENT-RELEASE-1.12 the site is built from).
 
 History: this suite began as Iteration 15 checks against CONTENT-RELEASE-1.7.
 It was repointed to the current release in Iteration 39 after an audit found
@@ -28,7 +28,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REL = os.path.join(ROOT, "Data", "Releases", "CONTENT-RELEASE-1.11")
+REL = os.path.join(ROOT, "Data", "Releases", "CONTENT-RELEASE-1.12")
 failures = []
 
 
@@ -55,9 +55,9 @@ def sha256(path):
 meta = json.load(open(os.path.join(ROOT, "Site/src/data/meta.json"), encoding="utf-8"))
 _pub_manifest_path = os.path.join(REL, "RELEASE_MANIFEST.json")
 _pub_manifest = load("RELEASE_MANIFEST.json")
-check("current-release guard: suite and site data describe CONTENT-RELEASE-1.11",
-      _pub_manifest.get("release_id") == "CONTENT-RELEASE-1.11"
-      and meta.get("release_id") == "CONTENT-RELEASE-1.11"
+check("current-release guard: suite and site data describe CONTENT-RELEASE-1.12",
+      _pub_manifest.get("release_id") == "CONTENT-RELEASE-1.12"
+      and meta.get("release_id") == "CONTENT-RELEASE-1.12"
       and meta.get("release_manifest_sha256") == sha256(_pub_manifest_path),
       "%s vs site %s" % (_pub_manifest.get("release_id"), meta.get("release_id")))
 
@@ -112,8 +112,10 @@ bad = [fid for fid in fields
        or guides[fid]["registered_technology_count"] != len(reg_techs.get(fid, set()))]
 check("registered method/technology counts match relation register (67 fields)", not bad, str(bad[:5]))
 zero_reg = [fid for fid in fields if not reg_methods.get(fid)]
-check("1 field has zero registered methods (document naming covers the gap honestly)",
-      len(zero_reg) == 1 and all(guides[f]["doc_methods"] for f in zero_reg),
+# CONTENT-RELEASE-1.12 (R-23): EM-02's six methods registered (MTH-061..066);
+# no field now has zero registered methods.
+check("0 fields have zero registered methods (1.12 R-23 registration)",
+      len(zero_reg) == 0,
       "%d zero-registered fields: %s" % (len(zero_reg), zero_reg))
 check("EM-01 has 11 registered methods (every document-named method is registered)",
       guides["FLD-EM-01"]["registered_method_count"] == 11
@@ -128,9 +130,11 @@ check("no document-derived ID is marked registered unless in the register",
 # --- Methods/technologies completeness (no fabricated definitions) ----------
 with_def = [m["id"] for m in vocab["methods"] if str(m.get("definition") or "").strip()]
 # Iteration 88: vocabulary grew 56 -> 60 by governed registration of
-# MTH-057..060 (DIF-C2 hybrid); exact-count assertion retained at 60.
-check("60 of 60 methods carry a definition",
-      len(with_def) == 60 and len(vocab["methods"]) == 60, str(len(with_def)))
+# MTH-057..060 (DIF-C2 hybrid). CONTENT-RELEASE-1.12 (R-23): 60 -> 66 by
+# registration of MTH-061..066 (MD/MC/GCMC/DFT/COSMO-RS/SAFT); exact-count
+# assertion retained at 66.
+check("66 of 66 methods carry a definition",
+      len(with_def) == 66 and len(vocab["methods"]) == 66, str(len(with_def)))
 check("14 of 14 technologies carry a definition (shown as recorded)",
       all(str(t.get("definition") or t.get("description") or "").strip() for t in vocab["technologies"])
       and len(vocab["technologies"]) == 14)
@@ -173,8 +177,10 @@ fac = load("faculty/faculty.json")
 singles = sum(1 for f in fac for a in (f.get("primary_fields") or [])
               if (a.get("signals") or {}).get("publication_title_hits") == 1)
 total_prim = sum(1 for f in fac for a in (f.get("primary_fields") or []))
-check("107 of 149 PRIMARY links rest on a single publication-title hit",
-      (singles, total_prim) == (107, 149), "%d/%d" % (singles, total_prim))
+# CONTENT-RELEASE-1.12 (R-01/R-02): two PRIMARY links demoted (SUT-016 multi-evidence,
+# SUT-010 single-hit PUB-0097) -> 106 of 147.
+check("106 of 147 PRIMARY links rest on a single publication-title hit",
+      (singles, total_prim) == (106, 147), "%d/%d" % (singles, total_prim))
 
 # --- Targeted test (AUD38-02): no dead DOI-work verification links ----------
 # A publication without a verified DOI must not carry a Crossref

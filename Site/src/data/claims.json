@@ -1156,7 +1156,7 @@
     "source_ids": [
       "SRC-BI0026"
     ],
-    "locator": "Review",
+    "locator": "SRC-BI0026 polymeric-micelles review",
     "confidence": "HIGH",
     "notes": ""
   },
@@ -3842,7 +3842,7 @@
     "source_ids": [
       "SRC-EN0033"
     ],
-    "locator": "GWMO 2024 landing page, methodology paragraph",
+    "locator": "Global Waste Management Outlook 2024 methodology (life-cycle assessment scenarios)",
     "confidence": "HIGH",
     "notes": "Method-use claim linking FLD-EN-08 and FLD-EN-09."
   },
@@ -9219,10 +9219,10 @@
     "claim_type": "VERIFIED_FACT",
     "statement": "A small Thiele modulus means surface reaction controls and eta approaches 1; a large Thiele modulus means internal diffusion limits the rate and eta approaches 3/phi for a first-order sphere.",
     "source_ids": [
-      "SRC-RE0002",
+      "SRC-TF0017",
       "SRC-RE0044"
     ],
-    "locator": "UMich lecture 25 limiting cases; Fogler Ch15 Figure 15-4",
+    "locator": "Fogler effectiveness-factor/Thiele-modulus treatment; UMich ChE 528 lecture",
     "confidence": "HIGH",
     "notes": "Causal explanation: reactant is consumed near the outer surface when reaction is fast relative to pore diffusion."
   },
@@ -9268,10 +9268,10 @@
     "claim_type": "INTERPRETATION",
     "statement": "Reliable intrinsic kinetic data from a catalytic reactor require demonstrating absence of external and internal transport artifacts; otherwise fitted rate constants conflate chemistry with transport.",
     "source_ids": [
-      "SRC-RE0002",
+      "SRC-TF0017",
       "SRC-RE0044"
     ],
-    "locator": "Fogler Ch15; UMich lecture 25",
+    "locator": "Fogler effectiveness-factor/Thiele-modulus treatment; UMich ChE 528 lecture",
     "confidence": "HIGH",
     "notes": "Reasoned implication of the verified eta and limiting-case relationships."
   },

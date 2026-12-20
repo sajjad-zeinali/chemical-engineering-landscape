@@ -1029,7 +1029,7 @@
     "PUB-0012": "AUTHORSHIP_VERIFIED",
     "PUB-0013": "AUTHORSHIP_VERIFIED",
     "PUB-0014": "AUTHORSHIP_AMBIGUOUS",
-    "PUB-0015": "PUBLICATION_IDENTITY_UNVERIFIED",
+    "PUB-0015": "AUTHORSHIP_VERIFIED",
     "PUB-0016": "AUTHORSHIP_VERIFIED",
     "PUB-0017": "AUTHORSHIP_VERIFIED",
     "PUB-0018": "AUTHORSHIP_VERIFIED",
@@ -1132,7 +1132,7 @@
     "PUB-0115": "AUTHORSHIP_VERIFIED",
     "PUB-0116": "AUTHORSHIP_VERIFIED",
     "PUB-0117": "AUTHORSHIP_VERIFIED",
-    "PUB-0118": "PUBLICATION_IDENTITY_UNVERIFIED",
+    "PUB-0118": "AUTHORSHIP_PARTIALLY_VERIFIED",
     "PUB-0119": "AUTHORSHIP_AMBIGUOUS",
     "PUB-0120": "AUTHORSHIP_VERIFIED",
     "PUB-0121": "AUTHORSHIP_VERIFIED",
@@ -1632,15 +1632,15 @@
     "TRD-0022": "SUPPORTED_WITH_QUALIFICATIONS"
   },
   "authoritative_counts": {
-    "claims": 1001,
-    "sources": 519,
-    "claim_source_links": 1304,
+    "claims": 1005,
+    "sources": 521,
+    "claim_source_links": 1310,
     "faculty": 101,
     "publications": 219,
     "publication_links": 234,
     "faculty_field_links": 488,
     "trend_signals": 22,
-    "relations": 875,
+    "relations": 893,
     "fields": 67,
     "issues": 30
   },
@@ -6851,7 +6851,7 @@
       "findings": "Registered from DOE Fuel Cell Basics page text inspected in full; depth deliberately not upgraded pending claim-level audit."
     }
   },
-  "note": "Copied from CONTENT-RELEASE-1.11/AUDIT_OVERLAY.json. claim_audit_status is normalised to the canonical audit_status code; the full records remain in claim_audit_status_raw. No status is upgraded, merged or hidden.",
+  "note": "Copied from CONTENT-RELEASE-1.12/AUDIT_OVERLAY.json. claim_audit_status is normalised to the canonical audit_status code; the full records remain in claim_audit_status_raw. No status is upgraded, merged or hidden.",
   "verification_depth_counts": {
     "REGISTRY_METADATA_ONLY": 922,
     "METADATA_ONLY": 12,
@@ -6885,7 +6885,7 @@
     "total": 521,
     "full_text_mentioned": 23,
     "abstract_mentioned": 16,
-    "note": "Counted literally from each source's recorded verification_status string in CONTENT-RELEASE-1.11. Most source checks are metadata-level (publisher page, Crossref, index); only a small minority record full-text or abstract checks."
+    "note": "Counted literally from each source's recorded verification_status string in CONTENT-RELEASE-1.12. Most source checks are metadata-level (publisher page, Crossref, index); only a small minority record full-text or abstract checks."
   },
   "trend_classification_counts": {
     "WEAKLY_SUPPORTED": 4,

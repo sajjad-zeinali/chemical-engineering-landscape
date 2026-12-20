@@ -632,8 +632,12 @@
   {
     "publication_id": "PUB-0097",
     "faculty_id": "SUT-010",
-    "association_type": "Primary",
-    "title": "Low Salinity Water Flooding: Pore Scale CFD Simulation"
+    "association_type": "UNVERIFIED_ATTRIBUTION",
+    "title": "Low Salinity Water Flooding: Pore Scale CFD Simulation",
+    "legacy_faculty_id": "SUT-010",
+    "verified_attribution": false,
+    "exclude_from_active_statistics": true,
+    "attribution_note": "/ R-02: sole supporting publication PUB-0097 identity remains unverified (no authors recorded; DOI does not resolve; Crossref title search 2026-12-20 found no exact-title match). Tier demoted PRIMARY->SECONDARY; publication excluded from active statistics via UNVERIFIED_ATTRIBUTION. Record and uncertainty preserved."
   },
   {
     "publication_id": "PUB-0098",
@@ -692,14 +696,22 @@
   {
     "publication_id": "PUB-0106",
     "faculty_id": "SUT-016",
-    "association_type": "Primary",
-    "title": "Long-Term Reservoir Fluid Production Forecasting Based on Multivariate Time-Series Analysis and a Novel Residual 3D Convolutional Long Short-Term Memory Neural Network"
+    "association_type": "UNVERIFIED_ATTRIBUTION",
+    "title": "Long-Term Reservoir Fluid Production Forecasting Based on Multivariate Time-Series Analysis and a Novel Residual 3D Convolutional Long Short-Term Memory Neural Network",
+    "legacy_faculty_id": "SUT-016",
+    "verified_attribution": false,
+    "exclude_from_active_statistics": true,
+    "attribution_note": "/ R-01: publication evidence withdrawn. PUB-0106 Crossref author list (Masroor; Emami Niri; Nosrati) contains neither 'Saeid' nor 'Jamshidi'; PUB-0107 has no recorded author list (PLACEHOLDER_DOI_CONFIRMED). Attribution to SUT-016 is UNVERIFIED; excluded from active statistics. Original attribution retained only as legacy provenance; no replacement faculty guessed. ( faculty audit, Crossref re-resolution 2026-12-20.)"
   },
   {
     "publication_id": "PUB-0107",
     "faculty_id": "SUT-016",
-    "association_type": "Primary",
-    "title": "Simulation and experimentation of CO2 sequestration in depleted hydrocarbon reservoir…"
+    "association_type": "UNVERIFIED_ATTRIBUTION",
+    "title": "Simulation and experimentation of CO2 sequestration in depleted hydrocarbon reservoir…",
+    "legacy_faculty_id": "SUT-016",
+    "verified_attribution": false,
+    "exclude_from_active_statistics": true,
+    "attribution_note": "/ R-01: publication evidence withdrawn. PUB-0106 Crossref author list (Masroor; Emami Niri; Nosrati) contains neither 'Saeid' nor 'Jamshidi'; PUB-0107 has no recorded author list (PLACEHOLDER_DOI_CONFIRMED). Attribution to SUT-016 is UNVERIFIED; excluded from active statistics. Original attribution retained only as legacy provenance; no replacement faculty guessed. ( faculty audit, Crossref re-resolution 2026-12-20.)"
   },
   {
     "publication_id": "PUB-0108",
@@ -1092,10 +1104,7 @@
     "publication_id": "PUB-0166",
     "faculty_id": "AUT-009",
     "association_type": "Primary",
-    "title": "Novel blue hydrogen production process through chemical looping water splitting with sorption enhanced—steam methane reforming (CLWS+ SE-SMR) coupling",
-    "exclude_from_active_statistics": true,
-    "superseded_by_publication": "PUB-0165",
-    "attribution_note": "Superseded duplicate (AUTH-DEDUP-A): this publication record duplicates PUB-0165. Link retained for provenance; excluded from active statistics and derived outputs."
+    "title": "Novel blue hydrogen production process through chemical looping water splitting with sorption enhanced—steam methane reforming (CLWS+ SE-SMR) coupling"
   },
   {
     "publication_id": "PUB-0167",
