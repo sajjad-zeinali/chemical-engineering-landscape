@@ -2505,6 +2505,26 @@
       "verification_depth": "REGISTRY_METADATA_ONLY",
       "findings": "Source resolves, no evidence-quality flag raised; verification is registry-level, not independent full-text review."
     },
+    "CLM-MA00115": {
+      "audit_status": "VERIFIED_WITH_QUALIFICATIONS",
+      "verification_depth": "FULL_TEXT_CONFIRMED",
+      "findings": "Iteration 92 amendment entry (not a Stage 5 independent audit): claim added under the I91/I92 SEC/GPC evidence strengthening for MTH-057; supporting full text inspected at PMC (Striegel 2022 author manuscript PMC9813945 and/or Gaborieau and Castignolles 2011 open text PMC3026666) with section locators recorded in the claim record."
+    },
+    "CLM-MA00116": {
+      "audit_status": "VERIFIED_WITH_QUALIFICATIONS",
+      "verification_depth": "FULL_TEXT_CONFIRMED",
+      "findings": "Iteration 92 amendment entry (not a Stage 5 independent audit): claim added under the I91/I92 SEC/GPC evidence strengthening for MTH-057; supporting full text inspected at PMC (Striegel 2022 author manuscript PMC9813945 and/or Gaborieau and Castignolles 2011 open text PMC3026666) with section locators recorded in the claim record."
+    },
+    "CLM-MA00117": {
+      "audit_status": "VERIFIED_WITH_QUALIFICATIONS",
+      "verification_depth": "FULL_TEXT_CONFIRMED",
+      "findings": "Iteration 92 amendment entry (not a Stage 5 independent audit): claim added under the I91/I92 SEC/GPC evidence strengthening for MTH-057; supporting full text inspected at PMC (Striegel 2022 author manuscript PMC9813945 and/or Gaborieau and Castignolles 2011 open text PMC3026666) with section locators recorded in the claim record."
+    },
+    "CLM-MA00118": {
+      "audit_status": "VERIFIED_WITH_QUALIFICATIONS",
+      "verification_depth": "FULL_TEXT_CONFIRMED",
+      "findings": "Iteration 92 amendment entry (not a Stage 5 independent audit): claim added under the I91/I92 SEC/GPC evidence strengthening for MTH-057; supporting full text inspected at PMC (Striegel 2022 author manuscript PMC9813945 and/or Gaborieau and Castignolles 2011 open text PMC3026666) with section locators recorded in the claim record."
+    },
     "CLM-PI00001": {
       "audit_status": "VERIFIED_WITH_QUALIFICATIONS",
       "verification_depth": "REGISTRY_METADATA_ONLY",

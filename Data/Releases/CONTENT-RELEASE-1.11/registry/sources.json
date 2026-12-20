@@ -4183,6 +4183,42 @@
     "doi_value": "10.30509/pccc.2024.167361.1316"
   },
   {
+    "id": "SRC-MA0065",
+    "tier": "S2",
+    "title": "Size-Exclusion Chromatography: A Twenty-First Century Perspective",
+    "authors_or_org": "André M. Striegel",
+    "year": 2022,
+    "doi": "10.1007/s10337-022-04143-1",
+    "url": "https://doi.org/10.1007/s10337-022-04143-1",
+    "access_date": "2026-12-20",
+    "publisher": "Springer (Chromatographia)",
+    "locator": "Chromatographia 85(4), 307-313; full text inspected in author manuscript (PMC9813945): Introduction; Advantages and Select Applications; Pitfalls and Challenges; Conclusions and Outlook. Crossref DOI metadata verified 2026-12-20.",
+    "verification_status": "VERIFIED_FULL_TEXT",
+    "fields": [
+      "FLD-MA-01"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1007/s10337-022-04143-1"
+  },
+  {
+    "id": "SRC-MA0066",
+    "tier": "S2",
+    "title": "Size-exclusion chromatography (SEC) of branched polymers and polysaccharides",
+    "authors_or_org": "Marianne Gaborieau; Patrice Castignolles",
+    "year": 2011,
+    "doi": "10.1007/s00216-010-4221-7",
+    "url": "https://doi.org/10.1007/s00216-010-4221-7",
+    "access_date": "2026-12-20",
+    "publisher": "Springer (Analytical and Bioanalytical Chemistry)",
+    "locator": "Anal. Bioanal. Chem. 399(4), 1413-1423; full text inspected (PMC3026666, CC BY-NC): Introduction; Separation of branched polymers by SEC; How does branching change SEC separation; Characterization of branched polymers using SEC. Crossref DOI metadata verified 2026-12-20.",
+    "verification_status": "VERIFIED_FULL_TEXT",
+    "fields": [
+      "FLD-MA-01"
+    ],
+    "doi_status": "REAL_DOI",
+    "doi_value": "10.1007/s00216-010-4221-7"
+  },
+  {
     "id": "SRC-PI0001",
     "tier": "S3",
     "title": "Dynamics of Fluids in Porous Media",

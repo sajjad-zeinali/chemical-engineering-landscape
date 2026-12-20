@@ -97,7 +97,7 @@ Established directions (step-growth statistics, copolymer equation, ATRP) sit be
 ## D. Research methods
 
 - **Kinetic experimentation (reactor experimentation, MTH-030):** measure monomer conversion and rate constants to test mechanistic models; limitation — heat/mass-transfer artifacts in viscous media can masquerade as kinetic effects.
-- **Molar-mass analysis (SEC/GPC, MTH-057):** yields $M_n$, $M_w$ and MMD; limitation — calibration against linear standards biases branched polymers (CLM-MA00009).
+- **Molar-mass analysis (SEC/GPC, MTH-057):** yields $M_n$, $M_w$ and MMD; limitation — calibration against linear standards biases branched polymers (CLM-MA00118).
 - **Scattering and sedimentation:** absolute molar-mass and size determination; limitation — model-dependent interpretation of shape.
 - **Spectroscopy (NMR MTH-022, FTIR MTH-023):** composition, tacticity and end-group structure; limitation — sensitivity to minor defects.
 - **Reactivity-ratio estimation (experimental + nonlinear fitting):** low-conversion composition data fitted to Mayo–Lewis; limitation — composition drift biases estimates even below 5% conversion [CLM-MA00006].

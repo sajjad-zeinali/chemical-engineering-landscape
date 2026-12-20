@@ -486,6 +486,10 @@
     "CLM-MA00112": "VERIFIED_WITH_QUALIFICATIONS",
     "CLM-MA00113": "PARTIALLY_SUPPORTED",
     "CLM-MA00114": "VERIFIED_WITH_QUALIFICATIONS",
+    "CLM-MA00115": "VERIFIED_WITH_QUALIFICATIONS",
+    "CLM-MA00116": "VERIFIED_WITH_QUALIFICATIONS",
+    "CLM-MA00117": "VERIFIED_WITH_QUALIFICATIONS",
+    "CLM-MA00118": "VERIFIED_WITH_QUALIFICATIONS",
     "CLM-PI00001": "VERIFIED_WITH_QUALIFICATIONS",
     "CLM-PI00002": "VERIFIED_WITH_QUALIFICATIONS",
     "CLM-PI00003": "VERIFIED_WITH_QUALIFICATIONS",
@@ -4137,6 +4141,26 @@
       "verification_depth": "REGISTRY_METADATA_ONLY",
       "findings": "Source resolves, no evidence-quality flag raised; verification is registry-level, not independent full-text review."
     },
+    "CLM-MA00115": {
+      "audit_status": "VERIFIED_WITH_QUALIFICATIONS",
+      "verification_depth": "FULL_TEXT_CONFIRMED",
+      "findings": "Amendment entry (not a independent audit): claim added under the I91/I92 SEC/GPC evidence strengthening for MTH-057; supporting full text inspected at PMC (Striegel 2022 author manuscript PMC9813945 and/or Gaborieau and Castignolles 2011 open text PMC3026666) with section locators recorded in the claim record."
+    },
+    "CLM-MA00116": {
+      "audit_status": "VERIFIED_WITH_QUALIFICATIONS",
+      "verification_depth": "FULL_TEXT_CONFIRMED",
+      "findings": "Amendment entry (not a independent audit): claim added under the I91/I92 SEC/GPC evidence strengthening for MTH-057; supporting full text inspected at PMC (Striegel 2022 author manuscript PMC9813945 and/or Gaborieau and Castignolles 2011 open text PMC3026666) with section locators recorded in the claim record."
+    },
+    "CLM-MA00117": {
+      "audit_status": "VERIFIED_WITH_QUALIFICATIONS",
+      "verification_depth": "FULL_TEXT_CONFIRMED",
+      "findings": "Amendment entry (not a independent audit): claim added under the I91/I92 SEC/GPC evidence strengthening for MTH-057; supporting full text inspected at PMC (Striegel 2022 author manuscript PMC9813945 and/or Gaborieau and Castignolles 2011 open text PMC3026666) with section locators recorded in the claim record."
+    },
+    "CLM-MA00118": {
+      "audit_status": "VERIFIED_WITH_QUALIFICATIONS",
+      "verification_depth": "FULL_TEXT_CONFIRMED",
+      "findings": "Amendment entry (not a independent audit): claim added under the I91/I92 SEC/GPC evidence strengthening for MTH-057; supporting full text inspected at PMC (Striegel 2022 author manuscript PMC9813945 and/or Gaborieau and Castignolles 2011 open text PMC3026666) with section locators recorded in the claim record."
+    },
     "CLM-PI00001": {
       "audit_status": "VERIFIED_WITH_QUALIFICATIONS",
       "verification_depth": "REGISTRY_METADATA_ONLY",
@@ -6844,22 +6868,22 @@
     "REGISTRY_PLUS_DOMAIN_KNOWLEDGE": 1,
     "ASSUMPTION_OR_INTERPRETATION_ONLY": 4,
     "PARTIAL_BIBLIOGRAPHIC": 1,
+    "FULL_TEXT_CONFIRMED": 5,
     "PUBLISHER_PDF": 1,
     "BIBLIOGRAPHIC_ONLY": 1,
     "PUBLISHER_PAGE_CONFIRMED": 1,
     "REGISTRY_PLUS_PUBLISHER_SUMMARY": 1,
-    "FULL_TEXT_CONFIRMED": 1,
     "REGISTRY_PLUS_CROSS_FIELD_CHECK": 1
   },
   "claim_status_counts": {
     "PARTIALLY_SUPPORTED": 292,
-    "VERIFIED_WITH_QUALIFICATIONS": 693,
+    "VERIFIED_WITH_QUALIFICATIONS": 697,
     "UNVERIFIABLE": 9,
     "UNSUPPORTED": 7
   },
   "source_verification_summary": {
-    "total": 519,
-    "full_text_mentioned": 21,
+    "total": 521,
+    "full_text_mentioned": 23,
     "abstract_mentioned": 16,
     "note": "Counted literally from each source's recorded verification_status string in CONTENT-RELEASE-1.11. Most source checks are metadata-level (publisher page, Crossref, index); only a small minority record full-text or abstract checks."
   },

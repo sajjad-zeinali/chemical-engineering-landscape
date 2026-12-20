@@ -9623,12 +9623,14 @@
         "section": "D",
         "release": "CONTENT-RELEASE-1.11",
         "claims_on_sentence": [
-          "CLM-MA00009"
+          "CLM-MA00009",
+          "CLM-MA00116",
+          "CLM-MA00118"
         ]
       }
     ],
     "confidence": "DOCUMENTED",
-    "notes": "CONTENT-RELEASE-1.11 amendment, DIF-C2 hybrid: registered from FLD-MA-01 Section D molar-mass analysis (SEC/GPC, MTH-057), formerly candidate-MTH prose. Claim CLM-MA00009."
+    "notes": "CONTENT-RELEASE-1.11 amendment, DIF-C2 hybrid: registered from FLD-MA-01 Section D molar-mass analysis (SEC/GPC, MTH-057), formerly candidate-MTH prose. Claim CLM-MA00009. amendment: SEC/GPC evidence strengthened per I91/I92 (CLM-MA00116 conventional calibration/integration; CLM-MA00118 branched-polymer limitation, SRC-MA0065/SRC-MA0066)."
   },
   {
     "from_id": "FLD-MA-03",

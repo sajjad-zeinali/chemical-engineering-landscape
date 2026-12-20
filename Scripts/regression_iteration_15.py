@@ -143,10 +143,10 @@ check("trend classification counts copied (5/12/4/1)", audit.get("trend_classifi
 
 # --- Verification depth: metadata-only dominance stated, not upgraded -------
 dc = audit.get("verification_depth_counts") or {}
-check("REGISTRY_METADATA_ONLY = 922 of 1001 claims", dc.get("REGISTRY_METADATA_ONLY") == 922
-      and sum(dc.values()) == 1001, str(dc.get("REGISTRY_METADATA_ONLY")))
+check("REGISTRY_METADATA_ONLY = 922 of 1005 claims", dc.get("REGISTRY_METADATA_ONLY") == 922
+      and sum(dc.values()) == 1005, str(dc.get("REGISTRY_METADATA_ONLY")))
 sv = audit.get("source_verification_summary") or {}
-check("21 of 519 sources mention full-text verification", sv.get("full_text_mentioned") == 21 and sv.get("total") == 519)
+check("23 of 521 sources mention full-text verification", sv.get("full_text_mentioned") == 23 and sv.get("total") == 521)
 
 # --- Future-dated publications carry their recorded status ------------------
 future = sorted(p["id"] for p in pubs.values()

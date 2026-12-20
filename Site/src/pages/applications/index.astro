@@ -26,7 +26,7 @@ for (const list of Object.values(fieldsByApp)) list.sort((a, b) => a.name.locale
 ---
 <BaseLayout title="Applications" crumbs={[{label:'Fields',href:'taxonomy/'},{label:'Applications'}]} description="The application areas named in the collection's vocabulary, each linked to the research fields recorded as serving it and to matching content in Search.">
   <h1>Application areas</h1>
-  <p class="lede">The collection’s vocabulary names {apps.length} application areas. Each area carries a short vocabulary definition summarising how the field documents use the term (Iteration 76): follow each area to the research fields recorded as serving it, or search related content to see the topics, claims and sources that discuss the term in context.</p>
+  <p class="lede">The collection’s vocabulary names {apps.length} application areas. Each area carries a short vocabulary definition summarising how the field documents use the term: follow each area to the research fields recorded as serving it, or search related content to see the topics, claims and sources that discuss the term in context.</p>
   <div class="grid cols-2">
     {apps.map((a: any) => {
       const serving = fieldsByApp[a.id] || [];

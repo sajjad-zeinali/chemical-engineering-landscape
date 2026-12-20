@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-20",
   "policy": {
     "doi": "legacy field retained verbatim",
     "doi_value": "null for unavailable DOI, otherwise the DOI string",
@@ -7,7 +7,7 @@
     "doi_status_normalized": "publication-level harmonized state"
   },
   "source_doi_status_counts": {
-    "REAL_DOI": 376,
+    "REAL_DOI": 378,
     "DOI_NOT_AVAILABLE": 138,
     "DOI_NOT_VERIFIED": 5
   },

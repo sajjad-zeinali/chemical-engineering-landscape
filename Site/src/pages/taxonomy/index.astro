@@ -23,7 +23,7 @@ function domainSummary(id: string) {
 ---
 <BaseLayout title="Fields" crumbs={[{label:'Fields'}]} description="Browse nine domains, 67 chemical engineering fields and their indicative subfields.">
   <h1>Research fields</h1>
-  <p class="lede">{domains.length} domains, {fields.length} fields and {(fields as any[]).reduce((n: number, f: any) => n + (f.indicative_subfields || []).length, 0)} indicative subfields. A <strong>domain</strong> groups related fields; each field belongs to exactly one domain, and a field page explains what it studies, its methods, its open questions and its mapped researchers. Two labels you will see: <strong>COMPLETE</strong> and <strong>PARTIAL</strong> describe how well a field is documented <em>here</em>, not its scientific importance. (Maintainer note: field identifiers are stable at version 1.0.)</p>
+  <p class="lede">{domains.length} domains, {fields.length} fields and {(fields as any[]).reduce((n: number, f: any) => n + (f.indicative_subfields || []).length, 0)} indicative subfields. A <strong>domain</strong> groups related fields; each field belongs to exactly one domain, and a field page explains what it studies, its methods, its open questions and its mapped researchers. Two labels you will see: <strong>COMPLETE</strong> and <strong>PARTIAL</strong> describe how well a field is documented <em>here</em>, not its scientific importance.</p>
 
   <section class="panel info" aria-labelledby="taxonomy-principle-heading">
     <h2 id="taxonomy-principle-heading">How this hierarchy works — and what it does not claim</h2>

@@ -30,8 +30,8 @@
   "files": [
     {
       "path": "AUDIT_OVERLAY.json",
-      "bytes": 312690,
-      "sha256": "1cbf48c236a00f7e77b54b9f27b9255f38e3bd83458b3baa8bbabf5b1bb9ad1b"
+      "bytes": 314634,
+      "sha256": "f25bcc33bb019a11dd0e4208d670b904f70354ff785430443b1d496e2b2eb09e"
     },
     {
       "path": "COMPATIBILITY.md",
@@ -55,8 +55,8 @@
     },
     {
       "path": "STATUS_SEMANTICS.md",
-      "bytes": 13667,
-      "sha256": "14ce51f3224592cb6c88d3f76e88072db04d6c8ac443022d4761c2441417755f"
+      "bytes": 14716,
+      "sha256": "3c66f638702e322c3fe00c52df8981e5edea56b4ac4a012c411a942532c15b33"
     },
     {
       "path": "VERSION.json",
@@ -65,13 +65,13 @@
     },
     {
       "path": "config/vocabularies.json",
-      "bytes": 145461,
-      "sha256": "586b4e5c900335f1bf3b1f52ebbf5df3320456f9dc74b6645a6df8574bceec88"
+      "bytes": 145797,
+      "sha256": "52c646bfad9156169cfdda4a992b0c79b426ba136e663ce4510840ef9a10e990"
     },
     {
       "path": "derived/doi_status_summary.json",
       "bytes": 652,
-      "sha256": "9125da6816927b8d426c60e6500cd70113be15cc0a063c00b8c2374952655aca"
+      "sha256": "c14fa35be9bf6d30fc5c65b9265b7477cc8265ef39977174018c90189872d474"
     },
     {
       "path": "derived/publication_authorship_summary.json",
@@ -231,7 +231,7 @@
     {
       "path": "fields/FLD-MA-01.md",
       "bytes": 20698,
-      "sha256": "51c78971944036c9058e5bb6082687c7f327fea309ab2f6b52d32fa4a6d00449"
+      "sha256": "8c4bbaaac6ebc1d5a42fa5c8c62716aee7dc3c2c2fa76c333f5828ecc3cc77a6"
     },
     {
       "path": "fields/FLD-MA-02.md",
@@ -465,8 +465,8 @@
     },
     {
       "path": "registry/claims.jsonl",
-      "bytes": 491654,
-      "sha256": "95b6de1a79fa8361d6325da64a2c9df497ec6d8a115cc690ada99c0d1fe9fd65"
+      "bytes": 495105,
+      "sha256": "883e2cf0357043ec746d4f3ab5d450355a574908a64f32d3cc3023b90cf55bdf"
     },
     {
       "path": "registry/claims_BI.jsonl",
@@ -485,8 +485,8 @@
     },
     {
       "path": "registry/claims_MA.jsonl",
-      "bytes": 59755,
-      "sha256": "a64c487704a714ed1a726b7caae3138df3b7a287dc69a2fe45ae2f0bde6e54c9"
+      "bytes": 63210,
+      "sha256": "cc0ef0b07a860fa59d77460b13231a5cec7bdde9d048cbc158679a29db3b7bc5"
     },
     {
       "path": "registry/claims_PI.jsonl",
@@ -515,8 +515,8 @@
     },
     {
       "path": "registry/relations.jsonl",
-      "bytes": 267536,
-      "sha256": "416162e63026de1c1c67ff14c2bc8c36a2cfbda64b51c8e1d202f076a6e2f6b2"
+      "bytes": 267746,
+      "sha256": "09422dd79f74842d84a2263cb5aaa000007a70c3b43564d1dbb1bade6193caeb"
     },
     {
       "path": "registry/source_crosswalk.json",
@@ -525,8 +525,8 @@
     },
     {
       "path": "registry/sources.json",
-      "bytes": 405325,
-      "sha256": "56cef73f35cea0efb08f25248652a9647102215145409a7a6c65b647f38ce0aa"
+      "bytes": 406994,
+      "sha256": "9b228217300ef093eb2a902e3009dabcdd8e6c80cfb948ae1c00953038251d42"
     },
     {
       "path": "registry/sources_BI.json",
@@ -545,8 +545,8 @@
     },
     {
       "path": "registry/sources_MA.json",
-      "bytes": 43747,
-      "sha256": "57a81726e476460e1b01c4e9e910a3984be172c83c669f85639151a0b0b6d67b"
+      "bytes": 45452,
+      "sha256": "e3841788bd887e6286a33b708290fdb5cc7221c3d3d7e5ba0a407d9624f6a1eb"
     },
     {
       "path": "registry/sources_PI.json",

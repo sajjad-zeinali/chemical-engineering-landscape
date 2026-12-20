@@ -4481,10 +4481,10 @@
     "claim_count": 4,
     "source_count": 4,
     "direct_claim_count": 4,
-    "subfield_claim_count": 13,
-    "linked_claim_count": 17,
+    "subfield_claim_count": 17,
+    "linked_claim_count": 21,
     "direct_source_count": 4,
-    "linked_source_count": 9
+    "linked_source_count": 11
   },
   "FLD-MA-02": {
     "domain": "DOM-MA",

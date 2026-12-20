@@ -1,11 +1,11 @@
 {
   "generated": "2026-12-20",
   "release_id": "CONTENT-RELEASE-1.11",
-  "release_manifest_sha256": "bf43dfc521f3192d0bd6e2cb9fa1f0e3da33d99d1e0bc83e3ead604ce70f7111",
+  "release_manifest_sha256": "859aca2d358b76f42ea7e1a17bd3e81d5d1ed057559748975862156906a61a2d",
   "files": [
     {
       "path": "Site/src/data/audit_semantics.json",
-      "sha256": "25f97cc83548c09469ae12c696161b514e3f474433814e5b132e1ff319a7bd79",
+      "sha256": "ef48ca2db38d000edc8892c9fca3bbd2ae251377188a0707e96ba7c877e39c5b",
       "records": null
     },
     {
@@ -15,7 +15,7 @@
     },
     {
       "path": "Site/src/data/claims.json",
-      "sha256": "7468730bdd6f623c05086dc327f513ffbdcbce42035aa44f76f3c3ffa2e818c8",
+      "sha256": "966688156e69407f88de60ead13c728dd3c0a6cb147c4d76fc219e542beb0c8f",
       "records": null
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "path": "Site/src/data/doi_status.json",
-      "sha256": "bfd0dcdc0403f4f61511c9e0e1483e1745b06921153540bb4f6985cfba5f571b",
+      "sha256": "c8c2373e07db328f81aba5ab2dbc2b9d81e38f50a02f2aa04627e0563c7b6fb5",
       "records": null
     },
     {
@@ -70,7 +70,7 @@
     },
     {
       "path": "Site/src/data/field_guides.json",
-      "sha256": "2f86db6c3f2038aaa524301aee672decf3bcff8a832fee01bec7be36fdc24cbc",
+      "sha256": "2cda8a483a807232af0235a5eb5ae6bea4053e5d1b8dfdc2855a3415d22df642",
       "records": null
     },
     {
@@ -95,7 +95,7 @@
     },
     {
       "path": "Site/src/data/meta.json",
-      "sha256": "2225f54fdfbdc51adc451c7c68044ff654996d01b5d7fa42e51448b16243b770",
+      "sha256": "7ebd891dd1cec3a417afce9ea848bd8595e37ce12410dd5aaae69ab2536b8c79",
       "records": null
     },
     {
@@ -115,12 +115,12 @@
     },
     {
       "path": "Site/src/data/relations.json",
-      "sha256": "2b517f5b7db7ce6e2f7c171ae6cf7c5c5275456f10dc891340db49188d1259d3",
+      "sha256": "9a872e1f814ff36ab067e442b883a120dd43fe57d5b76f18e7a777bc77e91a99",
       "records": null
     },
     {
       "path": "Site/src/data/sources.json",
-      "sha256": "95343431ec276ba358012220ed06ddd9b392e9ab2fb263d1eb6fbafd9df190ca",
+      "sha256": "bc53e1e51ff9577df93f0a902d8cd6935bef8361f591ebec42447d9d60f81cf1",
       "records": null
     },
     {
@@ -155,7 +155,7 @@
     },
     {
       "path": "Site/src/data/vocab.json",
-      "sha256": "83720403a80d6c6236ba85ef89d78fb516d225cc7e537b37983175ef10aae2f4",
+      "sha256": "480b81fbd150e074cd665d3e7a9f973d1eda21a8d34fd4e03b8f34ce1a883d9b",
       "records": null
     },
     {
@@ -270,7 +270,7 @@
     },
     {
       "path": "Site/src/content/fields/FLD-MA-01.md",
-      "sha256": "e4ba4a2c629f8d5387429ffc008ba6984f87e60fdf0ba9159fcb7fb248a58662",
+      "sha256": "32381974852e08b462b6e5eb8ac118d74ca92c388d5c8fde1d1a80b212f8e5f0",
       "records": null
     },
     {
@@ -495,13 +495,13 @@
     },
     {
       "path": "Site/public/search-index.json",
-      "sha256": "f9bdbbb31b8bf2f089cde9adeb26a8db173e3cbb858f06ee975713c7de0d4d8c",
-      "records": 3007
+      "sha256": "7d49656d2836136162c6c528ac03102647e7411fb5e777d768dcc7123a63588d",
+      "records": 3013
     },
     {
       "path": "Site/public/discovery-index.json",
-      "sha256": "e7560ac44290ac03a31a6c89e04bd1793abaea10c3b543da3e69c549bf7623f0",
-      "records": 2985
+      "sha256": "b6ea52bad5394686b9661ea56789b56526f56964ac212a8afe0da9e814c83490",
+      "records": 2991
     },
     {
       "path": "Site/public/compare-index.json",
@@ -515,12 +515,12 @@
     },
     {
       "path": "Site/public/compare-index/field.json",
-      "sha256": "398e9cf74d690c7656d4a66b89a4e5bb387842c88235dce57e86b25e0474c7d9",
+      "sha256": "b3ad8596c84e9c42a78fcef6c10596e7ddb431a60c428afc21d36d7858ce81a5",
       "records": null
     },
     {
       "path": "Site/public/compare-index/method.json",
-      "sha256": "3f0a9eb6071ab93eb144a3a104623fbcfeeebf9f628310fb893c627668a52585",
+      "sha256": "b089e4df55d1af4c6d368f5a01c48cde90b1027a62945f42b5cb7456d5b4dd44",
       "records": null
     },
     {
@@ -530,7 +530,7 @@
     },
     {
       "path": "Site/public/compare-index/subfield.json",
-      "sha256": "9af8684c946375b23b1ac90c5d5669a024ced176ef6888e1cf4dd398dc7f941a",
+      "sha256": "0d37a33b06b0fa359326bdee920eec2eaec518da9aca00d128d6e64a3837ec52",
       "records": null
     },
     {
@@ -550,7 +550,7 @@
     },
     {
       "path": "Site/public/search-index/claim.json",
-      "sha256": "362d90ed940ce40b5acddd496eac6affe24be2ff0aff3917b825749943fa8d12",
+      "sha256": "985db8f5a4cf88ab25428d7b79cef67572a3d06ead7de969f62ce2cdf542127f",
       "records": null
     },
     {
@@ -595,7 +595,7 @@
     },
     {
       "path": "Site/public/search-index/source.json",
-      "sha256": "ccd17f08b8a8cbe788e601b2210e2ecb533a8c53a98bcf141e4292d77d02b950",
+      "sha256": "d5a3f5cb5a1efe3fdfb3bbc294ec5bb487172ce8201cf2bf53040c4c1dce6585",
       "records": null
     },
     {
@@ -620,7 +620,7 @@
     },
     {
       "path": "Site/public/evidence-data/claims.json",
-      "sha256": "da4adb2fc0096621dcac98d57e18990e61d8557834c3ef29c45ae73bdb7a9b98",
+      "sha256": "de8b48385eba12f128636d4fa4333d9fa898e0d1e7e9808a62d5e0e20bb03c2d",
       "records": null
     },
     {
@@ -635,7 +635,7 @@
     },
     {
       "path": "Site/public/evidence-data/sources.json",
-      "sha256": "6d3b3fa6f1ae2a5f5cb0843b88423ac19f9f9e982f4815131eac49e3dc774930",
+      "sha256": "60a5474346d314e2d0cb4daaf04383167a8f58ab96c6058204f250090f05e244",
       "records": null
     },
     {
@@ -645,12 +645,12 @@
     },
     {
       "path": "Site/public/downloads/claims.csv",
-      "sha256": "c2d50dc674fd150c599ebaad00c510fe66e4de682f0248f6d26f5777406e4154",
+      "sha256": "95f5d49acb77b95408822dfb28a9c33af0d19051e750bdaf2b81bc41dee3ac2f",
       "records": null
     },
     {
       "path": "Site/public/downloads/claims.json",
-      "sha256": "c6da96f5e1e1637982ecaf5905c0c616e55df7d35723aebab385fb6a496adaf3",
+      "sha256": "dcd3144736b5128d5b5fc03b4fe8dda6a63a931b42fd243f7263899e97fa1d1c",
       "records": null
     },
     {
@@ -690,12 +690,12 @@
     },
     {
       "path": "Site/public/downloads/sources.csv",
-      "sha256": "a21c4c74f582b77ac49850313a5901c2967b9ca62a66072b076508ff7088b00b",
+      "sha256": "825239018d2d4150c74055b104624b8a2adf6a0104df0f7f6bb0fcdffc99b289",
       "records": null
     },
     {
       "path": "Site/public/downloads/sources.json",
-      "sha256": "783a1a2dbfbb1ecd17bbf733a12c877996b506d0f13a17d25d70fce67d27efc6",
+      "sha256": "23a41e70de02b8c79277966ef1fb7924b24cb5fd163e3de0481f41868a14cae5",
       "records": null
     },
     {

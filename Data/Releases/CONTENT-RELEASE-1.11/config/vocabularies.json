@@ -1405,10 +1405,10 @@
       ],
       "definition": "Size-exclusion chromatography (SEC/GPC): separation of polymer molecules by hydrodynamic size through a porous column, from which number- and weight-average molar masses and the molar-mass distribution are determined against calibration standards.",
       "educational": {
-        "operating_principle": "Molecules are separated by their access to the pores of a column packing: larger hydrodynamic volumes are excluded from small pores and elute earlier, while smaller molecules penetrate more pore volume and elute later. Elution volume is related to molar mass through a calibration curve built from standards, and detector traces are integrated to give molar-mass averages and distributions. This size-exclusion mechanism is distinct from the adsorptive or partition retention of general chromatography (MTH-027).",
+        "operating_principle": "Molecules are separated by their access to the pores of a column packing: larger hydrodynamic volumes are excluded from small pores and elute earlier, while smaller molecules penetrate more pore volume and elute later. Elution volume is related to molar mass through a calibration curve built from standards, and detector traces are integrated to give molar-mass averages and distributions. In ideal size-exclusion operation this mechanism differs from adsorptive or partition retention in general chromatography (MTH-027); non-size interactions can nevertheless occur in practice.",
         "engineering_purpose": "To determine Mn, Mw and the molar-mass distribution of polymers, linking synthesis conditions to processing behaviour and end properties (FLD-MA-01).",
         "applications": "Molar-mass analysis in polymer science and engineering (FLD-MA-01), where spectroscopy (MTH-022, MTH-023) gives composition and structure and SEC/GPC gives the chain-length distribution.",
-        "limitations": "Calibration against linear standards biases branched polymers, because elution depends on hydrodynamic volume rather than molar mass alone; values are therefore calibration-relative, not absolute (FLD-MA-01 Section D).",
+        "limitations": "Values from conventional calibration are calibrant-relative, not absolute: elution depends on hydrodynamic volume, so when an analyte's size–molar-mass relation differs from the standards' (for example, branched polymer against linear standards) the assigned molar masses are biased — typically too low for branched polymers — and heterogeneous branching can also let different molar masses co-elute, making the error non-systematic.",
         "related_concepts": [
           "MTH-027",
           "MTH-022",
@@ -1418,7 +1418,9 @@
       },
       "source_ids": [
         "SRC-RE0024",
-        "SRC-MA0003"
+        "SRC-MA0003",
+        "SRC-MA0065",
+        "SRC-MA0066"
       ],
       "verification_status": "REGISTERED_FROM_EXISTING_CLAIM_EVIDENCE"
     },
