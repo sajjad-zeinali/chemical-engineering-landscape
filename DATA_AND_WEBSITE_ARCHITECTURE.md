@@ -106,7 +106,7 @@ source_count: n
 status: DRAFT | REVIEWED | FROZEN
 ```
 
-Body sections follow the D1 template (`PROJECT_MASTER_PLAN.md`, §4). Inline claims use `[CLM-00123]` markers resolved by the site's "show evidence" component. Diagrams are stored as static SVG/PNG in `Site/public/diagrams/` with captions and source IDs.
+Body sections follow the D1 template (`Reports/PLANNING_BASELINE_2026-12-12/PROJECT_MASTER_PLAN.md`, §4). Inline claims use `[CLM-00123]` markers resolved by the site's "show evidence" component. Diagrams are stored as static SVG/PNG in `Site/public/diagrams/` with captions and source IDs.
 
 ## 5. Validation (before build)
 

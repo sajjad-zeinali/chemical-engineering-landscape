@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
+    "prebuild": "python ../Scripts/check_generated_payloads.py",
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check"

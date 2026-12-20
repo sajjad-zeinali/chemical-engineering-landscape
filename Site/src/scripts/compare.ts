@@ -32,17 +32,27 @@ let records: Record<string, any> | null = null;
 let idTypes: Record<string, string> = {};
 let shardIndex: Record<string, string> = {};
 const loadedTypes = new Set<string>();
+// Iteration 121 (F-1): in-flight shard fetches only, keyed by type. Entries
+// are evicted when the fetch settles (success or failure), so the
+// loadedTypes/retry semantics in ensureTypesFor are unchanged.
+const shardInflight: Record<string, Promise<any>> = {};
+function fetchShardOnce(t: string): Promise<any> {
+  if (!shardInflight[t]) {
+    shardInflight[t] = (async () => {
+      const res = await fetch(basePath + shardIndex[t]);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    })().finally(() => { delete shardInflight[t]; });
+  }
+  return shardInflight[t];
+}
 let loadSeq = 0;
 async function ensureTypesFor(ids: string[]): Promise<void> {
   if (!records) records = {};
   const needed = [...new Set(ids.map(id => idTypes[id]).filter(Boolean))]
     .filter(t => !loadedTypes.has(t) && shardIndex[t]);
   if (!needed.length) return;
-  const shards = await Promise.all(needed.map(async t => {
-    const res = await fetch(basePath + shardIndex[t]);
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-    return res.json();
-  }));
+  const shards = await Promise.all(needed.map(t => fetchShardOnce(t)));
   shards.forEach((d: any, i: number) => {
     Object.assign(records as Record<string, any>, d.records || {});
     loadedTypes.add(needed[i]);

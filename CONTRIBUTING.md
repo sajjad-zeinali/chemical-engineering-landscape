@@ -74,6 +74,22 @@ are welcome. Rules:
   verification status, invent a DOI/citation, imply supervision or
   endorsement, or hide a documented limitation to make a page look cleaner.
 
+### Validators: automatic vs manual
+
+CI (`.github/workflows/pages.yml`, after the build on every push) runs:
+`validate_website.py`, `validate_discovery_relationships.py`,
+`validate_question_researcher_relevance.py`, `validate_educational_layer.py`,
+`validate_navigation_integrity.py`, then the regression suites
+(`regression_current.py`, `regression_iteration_15/96/99/101.py`). Run the same
+set locally before submitting presentation changes.
+
+Manual-only: `Scripts/validate_faculty_topic_register.py` guards the internal
+Iteration-67 faculty–topic candidate register (no mapping may be activated or
+leak publicly). It currently reports one known governance drift — F05/FTM-0012
+references PUB-0107, whose link was demoted in CONTENT-RELEASE-1.12 — so it is
+**not a passing release gate** until the register is regenerated under
+governance. Run it only when working on that register.
+
 ## 3. Licensing reminder
 
 Code: MIT · original prose: CC BY 4.0 · project-authored structured data:

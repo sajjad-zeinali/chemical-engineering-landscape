@@ -44,6 +44,12 @@ jobs:
         run: python Scripts/validate_website.py
       - name: Validate discovery relationships
         run: python Scripts/validate_discovery_relationships.py
+      - name: Validate question-researcher relevance
+        run: python Scripts/validate_question_researcher_relevance.py
+      - name: Validate educational layer
+        run: python Scripts/validate_educational_layer.py
+      - name: Validate navigation integrity
+        run: python Scripts/validate_navigation_integrity.py
       - name: Run regression suite (current release)
         run: python Scripts/regression_current.py
       - name: Run regression suite (Iteration 15)

@@ -20,8 +20,9 @@ transfer.
   WE-5 STP convention note and superlative removal).
 - `TRANSFER_MANIFEST.json` — source/output SHA-256 inventory, counts,
   exclusions and the sanitisation log for this transfer.
-- `Scripts/transfer_educational_layer_1_2.py` — the fail-closed transfer
-  (hash verification, audit-verdict gate, token census). Re-running it
+- `Scripts/archive/transfer_educational_layer_1_2.py` — the fail-closed
+  transfer (hash verification, audit-verdict gate, token census), archived
+  in Iteration 125 (see `Scripts/archive/README.md`). Re-running it
   regenerates the outputs deterministically.
 - `Scripts/validate_educational_layer.py` — public-side fail-closed
   validation of the package, guide bodies and (after a build) rendered HTML.

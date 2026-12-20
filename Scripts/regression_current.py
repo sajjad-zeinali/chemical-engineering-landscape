@@ -26,22 +26,15 @@ Run after: python Scripts/build_website_data.py && (cd Site && npm run build)
 Then:      python Scripts/regression_current.py
 """
 import glob
-import hashlib
 import json
 import os
 import re
 
+from _hashing import sha256_file as sha  # Iteration 119 (B-01): shared helper
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "Site")
 DIST = os.path.join(SITE, "dist")
-
-
-def sha(p):
-    h = hashlib.sha256()
-    with open(p, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
 
 
 def load(p):

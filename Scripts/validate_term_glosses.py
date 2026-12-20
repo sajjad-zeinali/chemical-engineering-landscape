@@ -33,11 +33,12 @@ Run: python Scripts/validate_term_glosses.py
 Exit 0 = PASS; 1 = inventory defect (printed). Read-only.
 Also invoked from Scripts/validate_website.py.
 """
-import hashlib
 import json
 import os
 import re
 import sys
+
+from _hashing import sha256_bytes  # Iteration 119 (B-01): shared helper
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "Site", "dist")
@@ -90,7 +91,7 @@ def main():
         errors.append(f"excluded records published: {leaked_excluded}")
 
     canon = json.dumps(entries, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
-    fingerprint = hashlib.sha256(canon.encode("utf-8")).hexdigest()
+    fingerprint = sha256_bytes(canon.encode("utf-8"))
     if fingerprint != EXPECTED_FINGERPRINT:
         errors.append(
             "entries fingerprint mismatch (wording/keys changed; "

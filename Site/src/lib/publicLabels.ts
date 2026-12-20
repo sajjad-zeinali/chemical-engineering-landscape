@@ -154,7 +154,7 @@ export function tierLabel(code: string): string {
 
 // Institutions: full names supplied by the Iteration 50 brief.
 // Expanded at first use per page; the acronym alone is used after.
-export const INSTITUTION_NAMES: Record<string, string> = {
+const INSTITUTION_NAMES: Record<string, string> = {
   UT: 'University of Tehran (UT)',
   SUT: 'Sharif University of Technology (SUT)',
   AUT: 'Amirkabir University of Technology (AUT)',

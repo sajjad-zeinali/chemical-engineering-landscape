@@ -279,8 +279,8 @@ const appChips = [...(vocab.applications as any[])]
     // of on every Explore page load. Iteration 110 (Step 7): the main file
     // now carries nodes + the edge_shards map (~1 MB); per-type edge shards
     // load on demand below, so a typical trail downloads far less than the
-    // former ~2.5 MB monolith. Failures are not cached: a later navigation
-    // retries the fetch.
+    // former ~2.5 MB monolith. Failures are not cached (index or edge shard):
+    // a later navigation retries the fetch. (Iteration 121, F-2.)
     let discoveryPromise: Promise<boolean> | null = null;
     function ensureDiscovery(): Promise<boolean> {
       if (!discoveryPromise) {
@@ -288,7 +288,7 @@ const appChips = [...(vocab.applications as any[])]
           nodes = d.nodes; edgeShards = d.edge_shards || {};
           if (d.edges) edges = d.edges;
           return true;
-        }).catch(() => false);
+        }).catch(() => { discoveryPromise = null; return false; });
       }
       return discoveryPromise;
     }

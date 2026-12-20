@@ -65,7 +65,6 @@ files = {
     "faculty": load("faculty/faculty.json"),
     "links": load("faculty/faculty_field_links.json"),
     "institution": load("faculty/institution_coverage.json"),
-    "fieldcov": load("faculty/field_coverage.json"),
     "crossinst": load("faculty/cross_institution_comparison.json"),
     "summary": load("faculty/mapping_summary.json"),
     "pubs": load("publications/publications.json"),
@@ -75,7 +74,6 @@ files = {
     "issues": load("CONTRADICTION_AND_EVIDENCE_GAP_REGISTER.json"),
     # New, release-1.2-only structured-status inputs (never hard-coded).
     "doi_status": load("derived/doi_status_summary.json"),
-    "authorship_status": load("derived/publication_authorship_summary.json"),
 }
 # Iteration 37 transfer qualification (AUD34-05): publications whose faculty
 # attribution is UNVERIFIED_ATTRIBUTION carry a sanitised public research-topic
@@ -275,6 +273,11 @@ if isinstance(summary_view.get("note"), str):
 files["summary"] = summary_view
 
 for k, v in files.items():
+    # Iteration 118 (A-01): crosswalk is loaded and sanitised above for
+    # internal parent-source resolution only; its dumped copy had no
+    # consumer, so it is no longer written to Site/src/data.
+    if k == "crosswalk":
+        continue
     dump("Site/src/data/%s.json" % k, v)
 
 # Field statuses derived from the corrected release front matter (robust across bundling).

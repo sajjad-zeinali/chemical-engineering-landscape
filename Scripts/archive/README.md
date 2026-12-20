@@ -27,3 +27,26 @@ in the internal reports. The file is preserved here for history; do not run
 it against current releases.
 `Scripts/transfer_educational_layer_1_1.py` is untracked local work and was
 deliberately not moved.
+
+Iteration 125 addition: the three executed one-shot transfer scripts were
+also archived here (audit: `Reports/ITERATION_124_TRANSFER_SCRIPT_AUDIT/`).
+Unlike the Iteration 62 files they are NOT part of the freeze
+`script_checksums` and need no amendment; `verify_freeze_checksums.py` is
+unaffected by the move.
+
+- `transfer_release_1_11.py` (from `Scripts/`) — controlled transfer of
+  CONTENT-RELEASE-1.11 from the internal repository (commit `d942c48`).
+  Archived, not deleted, because it is the recorded precedent the 1.12
+  transfer cites and encodes the 1.11 allowlist/exclusions.
+- `transfer_release_1_12.py` (from `Scripts/`) — controlled transfer of
+  CONTENT-RELEASE-1.12, the current production release (commit `3eeaf50`).
+  This is the most recent historical template for a future release — NOT a
+  supported current workflow, and NOT reusable unchanged: its pinned
+  manifest/edu-layer hashes, release IDs, paths and allowlists are
+  1.12-specific. For a future governed release, move/copy it back into
+  active tooling only after reviewing and adapting all of those.
+- `transfer_educational_layer_1_2.py` (from `Scripts/`) — fail-closed
+  transfer of EDUCATIONAL-LAYER-1.2, including the I37 guide-body
+  sanitisation rules (commit `d942c48`). Archived, not deleted, because it
+  is the sole executable specification of those sanitisation rules; the
+  transfer manifest logs outcomes, not rules.

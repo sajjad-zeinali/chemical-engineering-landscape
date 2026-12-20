@@ -80,7 +80,11 @@ async function loadShard(type: string) {
       .then((rows: any[]) => {
         loadedTypes.add(type);
         for (const row of rows) { index.push(row); byId[row.id] = row; }
-      });
+      })
+      // Iteration 121 (F-3): evict a failed shard promise so the next
+      // deliberate search retries it once. Successful shards stay cached
+      // via loadedTypes above; there is no automatic retry loop.
+      .catch(err => { delete shardPromises[type]; throw err; });
   }
   await shardPromises[type];
 }

@@ -164,7 +164,7 @@ Rule: recency is a lens, not a filter. A foundational paper is cited because it 
 
 - Search logs, extraction notes and transformation scripts are versioned beside the data they produce.
 - A decision/change log records taxonomy version changes, vocabulary additions and reclassifications with date and reason.
-- Authority hierarchy (declared before Phase 3): JSON registries are authoritative for identifiers and numbers; Markdown content is authoritative for interpretation; the source register is authoritative for source metadata; older drafts are archived, never silently overwritten. See `RISKS_AND_QUALITY_CONTROL.md`, §5.
+- Authority hierarchy (declared before Phase 3): JSON registries are authoritative for identifiers and numbers; Markdown content is authoritative for interpretation; the source register is authoritative for source metadata; older drafts are archived, never silently overwritten. See `Reports/PLANNING_BASELINE_2026-12-12/RISKS_AND_QUALITY_CONTROL.md`, §5.
 - Scripts must be idempotent where possible and must write only inside the new project.
 
 ---
@@ -183,4 +183,4 @@ Rule: recency is a lens, not a filter. A foundational paper is cited because it 
 | Overstated conclusions | Language scan for absolute/strong claims without support | Soften to evidence-limited wording |
 | "Filled field ≠ PASS" | A populated record is accepted only with its supporting source | Reject field or mark `UNVERIFIED` |
 
-Detailed standards, validation procedures and risk mitigations are in `RISKS_AND_QUALITY_CONTROL.md`.
+Detailed standards, validation procedures and risk mitigations are in `Reports/PLANNING_BASELINE_2026-12-12/RISKS_AND_QUALITY_CONTROL.md`.

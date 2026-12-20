@@ -17,3 +17,13 @@ def sha256_file(path):
         for chunk in iter(lambda: f.read(1 << 20), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def sha256_bytes(data):
+    """SHA-256 hex digest of an in-memory bytes object (Iteration 119, B-01).
+
+    Byte-input counterpart of sha256_file, for canonical-JSON fingerprints
+    (validate_term_glosses). Identical digest format: lowercase hex.
+    Added additively; sha256_file semantics are unchanged.
+    """
+    return hashlib.sha256(data).hexdigest()

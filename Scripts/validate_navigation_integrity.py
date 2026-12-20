@@ -84,7 +84,9 @@ if broken:
 print(f"static internal links checked: {checked}, broken: {len(broken)}")
 
 # --- 2. Search route generation ----------------------------------------------
-template = (ROOT / "Site/src/pages/search/index.astro").read_text(encoding="utf-8")
+# Iteration 127 repair: RECORD_ROUTES moved from the search page template to
+# Site/src/scripts/search.ts in I109; scan the script that now owns the map.
+template = (ROOT / "Site/src/scripts/search.ts").read_text(encoding="utf-8")
 if "t + 's/'" in template or 't + "s/"' in template:
     errors.append("search template still pluralises record types with type+'s'")
 ROUTES = {
