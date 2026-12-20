@@ -1,0 +1,9 @@
+candidate_group,class_names,definition_lines_before(global.css),site_src_hits_excl_global_css,scripts_py_hits,content_md_hits,release112_field_md_hits,astro_config_hits,dist_html_text_hits_3023,dist_html_class_token_pages,dist_js_hits,partial_fragment_check,disposition
+header-meta,header-meta,"83; 407 (in max-width:900px media)",0,0,0,0,0,0,0,0,"none - no header-meta string anywhere outside definitions",REMOVED
+start-grid+start-step,start-grid|start-step,"148-150; 421 (in max-width:640px media)",0,0,0,0,0,0,0,0,"start- hits are element IDs/headings (problem-start-heading,start-heading,start-here-heading) not classes",REMOVED
+field-toc,field-toc,290-296 (4 rules incl multi-line ol),0,0,0,0,0,0,0,0,"no toc class or id in src; field pages use other markup",REMOVED
+glance-grid,glance-grid,"382-384; member of grouped media rule at 422",0,0,0,0,0,0,0,0,"glance hits are prose heading 'collection at a glance' (index.astro:97) and a code comment - not the class",REMOVED
+empty-state-note,empty-state-note,393,0,0,0,0,0,0,0,"questions page uses class=empty id=empty-state (questions/index.astro:140) - a different class+id pair",REMOVED
+shortlist-actions,shortlist-actions,448-449,0,0,0,0,0,0,0,"live class is shortlist-toggle (singular) in ShortlistToggle.astro/shortlist.ts; actions wrapper never rendered",REMOVED
+compare-tools,compare-tools,450,0,0,0,0,0,0,0,"live compare classes are compare-notice/compare-list/compare-remove etc; compare-tools never assigned incl. JS className sets",REMOVED
+runtime_crosscheck_all_candidates,,,,,,,,,,,"classList.add/remove/toggle in src: only is-open (StatusBadge) and can-scroll-right (compare); plugin className generation: term-gloss*/ctx*/xref-id/flow-*/math-*/language-math - no candidate names; className assignments enumerated (compare-remove,row-label,filter-label,chip,sr-only,badge status cls) - none candidate",ALL REMOVED PROVEN UNREACHABLE

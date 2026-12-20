@@ -1,0 +1,36 @@
+id,area,finding_or_measurement,files_affected,method,value,priority,evidence_notes
+E-01,baseline,HEAD and tracked-diff count unchanged,git working tree,git rev-parse/diff/status,3eeaf505239147dfa9aa3a8c3e54b369a61c734e; 20 tracked modified,INFO,I99 12 + I101 8 preserved; verified before and after audit
+E-02,inventory,tracked files and bytes,whole repo,git ls-files + sizes,2114 files / 101190255 B,INFO,working-tree sizes
+E-03,inventory,top-level Python scripts,Scripts/*.py,file walk,31 files / 8638 lines / 473191 B,INFO,largest build_website_data.py 1426 lines
+E-04,inventory,archived scripts,Scripts/archive/,file walk + freeze manifest,16 py + README / 151021 B; 15 archived amendments,INFO,freeze-pinned - excluded from cleanup
+E-05,inventory,page templates,Site/src/pages/**/*.astro,file walk,35 templates; compare 826 lines/51040 B largest,INFO,search 697/41044 second
+E-06,inventory,components all used,Site/src/components/*.astro,precise import/tag analysis,13/13 imported (min 1 import each),INFO,verdict not dead - see 02_DEAD_CODE_AND_ASSET_FINDINGS.md
+E-07,inventory,markdown plugins all wired,Site/src/plugins/*.mjs + astro.config.mjs,config inspection,8/8 imported and ordered,INFO,fix-multiline-math is remark plugin; others rehype
+E-08,inventory,generated data sizes,Site/src/data + Site/src/content + Site/public,file walk,4219410 B / 1186967 B / 12670726 B,INFO,public dominated by JSON shards
+E-09,assets,largest shipped source asset,Site/public/discovery-index.json,file size,2472313 B,INFO,consumed whole by /explore/ - see C-06
+E-10,assets,compare-index payload,Site/public/compare-index/*.json,file sizes,approx 4420000 B across 5 shards,INFO,C-06 payload candidate - not dead weight
+E-11,assets,built site size and JS weight,Site/dist/,file walk,3136 files / 67717860 B; 3023 html; 6 js approx 70000 B; 1 css 55055 B,INFO,gitignored generated output
+E-12,dead-code,dead CSS class groups,Site/src/styles/global.css,src grep + full dist class scan,7 groups zero references (header-meta start-grid start-step field-toc glance-grid empty-state-note shortlist-actions compare-tools),P3,D-01 - runtime-injected classes verified alive separately
+E-13,dead-code,builder_text helpers internal use,Scripts/builder_text.py,occurrence count,6 helpers each used internally (>=2 occurrences incl def),INFO,not dead - I62 import list is re-export surface
+E-14,dead-code,standalone validators documented,validate_navigation_integrity.py etc.,tracked-docs mention count,4-20 mentions each in tracked md,INFO,CLI entry points with main() - not dead
+E-15,dead-code,freeze script_checksums coverage,Data/PHASE3_DATA_FREEZE_MANIFEST.json,manifest parse,19 entries; 15 archived-absent + 4 present,INFO,archive/phase scripts governance-pinned - do not touch
+E-16,duplication,remaining local file-hash copies,transfer_educational_layer_1_2.py regression_current.py regression_iteration_15.py validate_phase2.py,grep hashlib.sha256,1x each in active-adjacent scripts,P2,C-04 - migrate edu 1.2 only; phase/archive must not migrate
+E-17,duplication,builder release hard-coding,Scripts/build_website_data.py lines 24-25,code inspection,RELEASE and RELEASE_ID literal CONTENT-RELEASE-1.12,P2,C-03 - validators derive from meta.json instead
+E-18,duplication,website S8 vs regression15 overlap,validate_website.py S8 + regression_iteration_15.py,code inspection + I102 battery,subset re-asserted in both surfaces,P2,C-05 - intentional defence-in-depth; document only
+E-19,pipeline,timing verify_freeze_checksums,Scripts/verify_freeze_checksums.py,timed subprocess run,0.20 s exit 0,INFO,measured this machine Python 3.11.15
+E-20,pipeline,timing validate_discovery,Scripts/validate_discovery_relationships.py,timed subprocess run,0.32 s exit 0 nodes 2997 edges 15127,INFO,measured
+E-21,pipeline,timing transfer 1.12 verify-only,Scripts/transfer_release_1_12.py,timed subprocess run,0.49 s exit 0,INFO,measured; read-only path
+E-22,pipeline,timing validate_tier3 standalone,Scripts/validate_tier3_glosses.py,timed subprocess run,0.69 s exit 0,INFO,includes canonical subprocess
+E-23,pipeline,timing regression_iteration_99,Scripts/regression_iteration_99.py,timed subprocess run,0.38 s exit 0 24/24,INFO,measured
+E-24,pipeline,timing validate_website,Scripts/validate_website.py,timed subprocess run,4.63 s exit 0 errors 0 warnings 0 pages 3023 links 164981,INFO,dominant stage; no caching recommended
+E-25,pipeline,builder and astro build wall time,Scripts/build_website_data.py + Site build,not re-run (read-only),UNKNOWN,INFO,prior timings in untracked I80/I85 folders - not quoted as current
+E-26,dependencies,direct npm dependencies,Site/package.json,manifest parse,4 deps (astro katex rehype-katex remark-math) + 2 dev (@astrojs/check typescript),INFO,lockfile v3 with 460 package entries
+E-27,dependencies,katex direct import absence,Site/src + astro.config.mjs,import grep,no import of katex found; only rehype-katex import,P3,C-09 - removal needs npm ci + build verification (not done)
+E-28,dependencies,python third-party deps,Scripts/*.py,import scan,stdlib only; no requirements file,INFO,nothing to prune
+E-29,pages,built pages by section,Site/dist/,file walk,claims 1005 sources 521 questions 407 subfields 302 topics 249 publications 218 faculty 102 fields 68 methods 67,INFO,no analytics in repo - traffic judgements not made
+E-30,pages,inline script sizes in templates,compare/search/evidence/explore/questions index.astro,script block extraction,compare 43199 B search 37687 B evidence 12580 B explore 12832 B,P2,C-07 extraction to src/scripts pattern
+E-31,pages,removal candidates,Site/src/pages/**,purpose/link analysis,none identified,INFO,all routes have inbound links; 0 broken of 164981 per validator
+E-32,tests,regression check totals,regression_*.py,execution (I102 battery + I103 spot re-runs),15:25 96:13 99:24 current:27 101:17 = 106 checks PASS,INFO,none of the five suites runs in CI - see C-01
+E-33,tests,CI coverage gap,.github/workflows/pages.yml,workflow inspection,builder+build+validate_website only; no regression steps,P1,C-01 - gated roadmap Step 1 needs owner approval
+E-34,assets,local operational artifacts,.playwright-mcp/ Scripts/__pycache__/,file walk + git status,1359 files / 55719775 B gitignored,P3,C-10 - local tidy only; zero repo effect
+E-35,maintainability,untracked code files preservation risk,Scripts/_hashing.py release_counts.py regression_iteration_99.py regression_iteration_101.py transfer_educational_layer_1_1.py,git status,5 untracked working-tree code files,P1,Step 0 snapshot prerequisite in roadmap

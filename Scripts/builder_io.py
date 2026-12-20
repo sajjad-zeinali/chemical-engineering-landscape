@@ -5,9 +5,10 @@ same checksum gate, same JSON formatting (pretty `dump`, compact
 `dump_compact`). The builder binds these names at module scope, so all
 existing call sites are unchanged.
 """
-import hashlib
 import json
 import os
+
+from _hashing import sha256_file
 
 
 class ReleaseIO:
@@ -17,11 +18,8 @@ class ReleaseIO:
 
     @staticmethod
     def sha256(path):
-        h = hashlib.sha256()
-        with open(path, "rb") as f:
-            for chunk in iter(lambda: f.read(1 << 20), b""):
-                h.update(chunk)
-        return h.hexdigest()
+        # Iteration 101 (I100-F04): single shared implementation.
+        return sha256_file(path)
 
     def verify_release(self, release_id):
         """Integrity gate: verify the immutable release before reading it."""

@@ -44,12 +44,8 @@ EXCLUDED = {
 }
 
 
-def sha256(path):
-    h = hashlib.sha256()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
+# Iteration 101 (I100-F04): shared hashing helper (identical semantics).
+from _hashing import sha256_file as sha256
 
 
 def verify_only():

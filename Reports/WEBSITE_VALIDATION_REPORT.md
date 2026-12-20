@@ -5,9 +5,9 @@
 ## Checks
 
 - **Freeze ID recorded:** PHASE3-FREEZE-2026-12-12
-- **Frozen files covered by governance amendments:** 1 (Scripts/freeze_amendments.json)
-- **Frozen authoritative files verified:** 90 / 90
-- **Derived website files verified:** 142 / 142
+- **Frozen authoritative files + governance amendments (verify_freeze_checksums.py):** verified: 92 amended: 17 problems: 0; exit 0
+- **Derived website files verified:** 155 / 155
+- **Current release manifest re-verified (CONTENT-RELEASE-1.12):** 0 problem(s)
 - **field pages:** 67 / 67
 - **faculty pages:** 101 / 101
 - **trend pages:** 22 / 22

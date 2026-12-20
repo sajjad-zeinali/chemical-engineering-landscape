@@ -42,6 +42,18 @@ jobs:
         run: npm run build
       - name: Validate built site
         run: python Scripts/validate_website.py
+      - name: Validate discovery relationships
+        run: python Scripts/validate_discovery_relationships.py
+      - name: Run regression suite (current release)
+        run: python Scripts/regression_current.py
+      - name: Run regression suite (Iteration 15)
+        run: python Scripts/regression_iteration_15.py
+      - name: Run regression suite (Iteration 96)
+        run: python Scripts/regression_iteration_96.py
+      - name: Run regression suite (Iteration 99)
+        run: python Scripts/regression_iteration_99.py
+      - name: Run regression suite (Iteration 101)
+        run: python Scripts/regression_iteration_101.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: Site/dist

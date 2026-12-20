@@ -196,8 +196,15 @@ check("R11a canonical *_WITH_QUALIFICATIONS codes map to qualified class",
 _explore_src = _src("pages/explore/index.astro")
 check("R11b explore page has no dead /QUALIFIED/ badge regex",
       "/QUALIFIED/.test" not in _explore_src)
-_consumers = {name: _src("pages/%s/index.astro" % name)
-              for name in ("search", "explore", "compare", "evidence")}
+# Iteration 109 (Step 6): search/compare client logic was extracted from the
+# page templates to src/scripts/{search,compare}.ts (BaseLayout pattern), so
+# the canonical-import assertion follows the logic to its new source files.
+# Assertion strength is unchanged: same import requirement, same banned
+# local status maps, now scanned where the client logic actually lives.
+_consumers = {"search": _src("scripts/search.ts"),
+              "compare": _src("scripts/compare.ts"),
+              "explore": _src("pages/explore/index.astro"),
+              "evidence": _src("pages/evidence/index.astro")}
 check("R11c client pages import canonical labels and keep no local status maps",
       all("lib/publicLabels" in s for s in _consumers.values())
       and not any(bad in s for s in _consumers.values()

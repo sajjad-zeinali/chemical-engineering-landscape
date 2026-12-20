@@ -29,8 +29,30 @@ def route_exists(href):
 def main():
     graph = load(DISCOVERY)
     nodes = graph["nodes"]
-    edges = graph["edges"]
     errors, warnings, checks = [], [], []
+    # Iteration 110 (Step 7): edges are sharded by source-node type and the
+    # main index carries edge_shards instead of edges. Merge here and
+    # assert shard completeness: no source in two shards, every source in
+    # the shard named for its node type, and the merged total matching the
+    # index's declared edge_count.
+    edges = graph.get("edges")
+    if edges is None:
+        edges = {}
+        _seen_src = set()
+        for _type, _file in sorted((graph.get("edge_shards") or {}).items()):
+            _shard = load(os.path.join(ROOT, "Site", "public", _file.replace("/", os.sep)))
+            for _src, _bucket in _shard.get("edges", {}).items():
+                if _src in _seen_src:
+                    errors.append("Duplicate edge source across shards: " + _src)
+                _seen_src.add(_src)
+                if nodes.get(_src, {}).get("type") != _type:
+                    errors.append("Edge source %s in shard %s but node type is %s"
+                                  % (_src, _type, nodes.get(_src, {}).get("type")))
+                edges[_src] = _bucket
+        _merged = sum(len(b) for b in edges.values())
+        if _merged != graph["edge_count"]:
+            errors.append("Sharded edge total %d != declared edge_count %d" % (_merged, graph["edge_count"]))
+        checks.append(("Edge shards merged (graph is sharded)", len(_seen_src)))
 
     registered_labels = set()
     for bucket in edges.values():

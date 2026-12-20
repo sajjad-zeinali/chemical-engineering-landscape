@@ -153,6 +153,11 @@ const appChips = [...(vocab.applications as any[])]
 
     let nodes: Record<string, any> = {};
     let edges: Record<string, any[]> = {};
+    // Iteration 110 (Step 7): edges live in per-source-type shards
+    // (discovery-edges/<type>.json, mapped by the main index's edge_shards);
+    // loaded lazily per type actually traversed, cached as promises.
+    let edgeShards: Record<string, string> = {};
+    const shardPromises: Record<string, Promise<boolean>> = {};
     let path: string[] = [];
 
     function writeUrl(push: boolean) {
@@ -170,6 +175,15 @@ const appChips = [...(vocab.applications as any[])]
       else notice.textContent = '';
     }
 
+    // Iteration 99 (I95B-05): a ?path= deep link (or a fresh Start) should
+    // land on the trail it selects, not on the picker panels above it.
+    // Normal browsing without a path is unaffected; reduced-motion users
+    // get an instant jump, matching the step-click behaviour below.
+    function scrollTrailIntoView() {
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      currentEl.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    }
+
     function render() {
       trailEl.replaceChildren();
       currentEl.replaceChildren();
@@ -183,17 +197,21 @@ const appChips = [...(vocab.applications as any[])]
       trailEl.innerHTML = '<span class="small muted">Trail:</span> ' + path.map((id, i) =>
         `<button type="button" class="trail-step" data-index="${i}" ${i === path.length - 1 ? 'aria-current="step"' : ''}>${esc(nodes[id]?.title || id)}</button>`
       ).join('<span class="small muted"> → </span>');
-      trailEl.querySelectorAll<HTMLButtonElement>('.trail-step').forEach(b => b.addEventListener('click', () => {
+      trailEl.querySelectorAll<HTMLButtonElement>('.trail-step').forEach(b => b.addEventListener('click', async () => {
+        const target = path[Number(b.dataset.index)];
+        if (!(await ensureTypeEdges(nodes[target]?.type))) { stepsEl.innerHTML = INDEX_UNAVAILABLE; return; }
         path = path.slice(0, Number(b.dataset.index) + 1); writeUrl(true); render();
       }));
 
       currentEl.innerHTML = `<section class="panel current-card">
         <div class="result-meta"><span class="badge primary">${esc(TYPE_LABELS[current.type] || current.type)}</span> <span class="mono small muted">${esc(current.id)}</span> ${badges(current)}</div>
         <h2>${esc(current.title)}</h2>
-        ${current.sub ? `<p class="small muted">${esc(current.sub)}</p>` : ''}
+        ${current.sub ? `<p class="small muted"${current.sub_full ? ` title="${esc(current.sub_full)}"` : ''}>${esc(current.sub)}</p>` : ''}
         <p><a class="button" href="${esc(basePath + current.href)}">Open canonical page →</a> <button type="button" class="button" id="back-step">← Back one step</button></p>
       </section>`;
-      document.getElementById('back-step')?.addEventListener('click', () => {
+      document.getElementById('back-step')?.addEventListener('click', async () => {
+        const target = path[path.length - 2];
+        if (target && !(await ensureTypeEdges(nodes[target]?.type))) { stepsEl.innerHTML = INDEX_UNAVAILABLE; return; }
         path = path.slice(0, -1); writeUrl(true); render();
       });
 
@@ -230,7 +248,7 @@ const appChips = [...(vocab.applications as any[])]
           <span class="badge">${esc(TYPE_LABELS[nodes[e.id]?.type] || nodes[e.id]?.type || '')}</span>
           ${e.note ? `<span class="small muted">${esc(e.note)}</span>` : ''}
         </button>`;
-        return `<section class="step-group"><h3>${esc(rel)} <span class="mono small muted">${items.length}</span></h3><div class="step-options">` +
+        return `<section class="step-group"><h3 tabindex="-1">${esc(rel)} <span class="mono small muted">${items.length}</span></h3><div class="step-options">` +
           shown.map((e, i) => btn(e, i)).join('') + extra.map((e, i) => btn(e, GROUP_CAP + i)).join('') +
           (extra.length ? `<button type="button" class="button step-more" aria-expanded="false">Show all ${items.length} in this group (${extra.length} more)</button>` : '') +
           '</div></section>';
@@ -240,29 +258,57 @@ const appChips = [...(vocab.applications as any[])]
         group?.querySelectorAll<HTMLElement>('.step-extra').forEach(el => { el.hidden = false; });
         b.setAttribute('aria-expanded', 'true');
         b.textContent = 'Showing all — group expanded';
+        // Iteration 99 (I95B-04): move focus to the group heading before
+        // disabling this control, so keyboard users keep their place
+        // instead of focus falling back to the document body.
+        (group?.querySelector('h3') as HTMLElement | null)?.focus({ preventScroll: true });
         (b as HTMLButtonElement).disabled = true;
       }));
-      stepsEl.querySelectorAll<HTMLButtonElement>('.step-option').forEach(b => b.addEventListener('click', () => {
+      stepsEl.querySelectorAll<HTMLButtonElement>('.step-option').forEach(b => b.addEventListener('click', async () => {
         const id = b.dataset.id!;
         if (path.includes(id)) return;
+        if (!(await ensureTypeEdges(nodes[id]?.type))) { stepsEl.innerHTML = INDEX_UNAVAILABLE; return; }
         path.push(id); writeUrl(true); render();
         const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         trailEl.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
       }));
     }
 
-    // Iteration 14: the discovery index (~2.4 MB compact) is fetched lazily —
-    // only when a trail is actually started or a ?path= deep link is opened —
-    // instead of on every Explore page load.
+    // Iteration 14: the discovery index is fetched lazily — only when a
+    // trail is actually started or a ?path= deep link is opened — instead
+    // of on every Explore page load. Iteration 110 (Step 7): the main file
+    // now carries nodes + the edge_shards map (~1 MB); per-type edge shards
+    // load on demand below, so a typical trail downloads far less than the
+    // former ~2.5 MB monolith. Failures are not cached: a later navigation
+    // retries the fetch.
     let discoveryPromise: Promise<boolean> | null = null;
     function ensureDiscovery(): Promise<boolean> {
       if (!discoveryPromise) {
         discoveryPromise = fetch(basePath + 'discovery-index.json').then(r => r.json()).then((d: any) => {
-          nodes = d.nodes; edges = d.edges; return true;
+          nodes = d.nodes; edgeShards = d.edge_shards || {};
+          if (d.edges) edges = d.edges;
+          return true;
         }).catch(() => false);
       }
       return discoveryPromise;
     }
+    function ensureTypeEdges(type: string | undefined): Promise<boolean> {
+      if (!type || !edgeShards[type]) return Promise.resolve(true);
+      if (!shardPromises[type]) {
+        shardPromises[type] = fetch(basePath + edgeShards[type]).then(r => {
+          if (!r.ok) throw new Error('shard ' + r.status);
+          return r.json();
+        }).then((s: any) => { Object.assign(edges, s.edges || {}); return true; })
+        .catch(() => { delete shardPromises[type]; return false; });
+      }
+      return shardPromises[type];
+    }
+    async function ensurePathEdges(): Promise<boolean> {
+      const types = [...new Set(path.map(id => nodes[id]?.type).filter(Boolean))] as string[];
+      for (const t of types) { if (!(await ensureTypeEdges(t))) return false; }
+      return true;
+    }
+    const INDEX_UNAVAILABLE = '<div class="empty"><strong>Relationship index unavailable</strong><span>The local discovery index could not be loaded. Field browsing and Search remain available.</span></div>';
     document.getElementById('start')?.addEventListener('click', async () => {
       const id = entry.value;
       const startBtn = document.getElementById('start') as HTMLButtonElement;
@@ -274,7 +320,8 @@ const appChips = [...(vocab.applications as any[])]
         return;
       }
       if (!nodes[id]) return;
-      path = [id]; notice.textContent = ''; writeUrl(true); render();
+      if (!(await ensureTypeEdges(nodes[id].type))) { stepsEl.innerHTML = INDEX_UNAVAILABLE; return; }
+      path = [id]; notice.textContent = ''; writeUrl(true); render(); scrollTrailIntoView();
     });
     document.getElementById('restart')?.addEventListener('click', () => {
       path = []; notice.textContent = ''; writeUrl(true); render();
@@ -284,16 +331,21 @@ const appChips = [...(vocab.applications as any[])]
         const ok = await ensureDiscovery();
         if (!ok) return;
       }
-      readUrl(); render();
+      readUrl();
+      if (path.length && !(await ensurePathEdges())) { stepsEl.innerHTML = INDEX_UNAVAILABLE; return; }
+      render();
+      if (path.length) scrollTrailIntoView();
     });
 
     if (new URLSearchParams(location.search).get('path')) {
-      ensureDiscovery().then(ok => {
+      ensureDiscovery().then(async ok => {
         if (!ok) {
           stepsEl.innerHTML = '<div class="empty"><strong>Relationship index unavailable</strong><span>The local discovery index could not be loaded. Field browsing and Search remain available.</span></div>';
           return;
         }
-        readUrl(); writeUrl(false); render();
+        readUrl();
+        if (path.length && !(await ensurePathEdges())) { stepsEl.innerHTML = INDEX_UNAVAILABLE; return; }
+        writeUrl(false); render(); scrollTrailIntoView();
       });
     } else {
       render();

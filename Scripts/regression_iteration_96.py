@@ -64,7 +64,12 @@ check("F04 guide method/tech rows match registered counts (no silent cap)",
 # --- I95-F07/F01: discovery notes are student-facing; doc-named edges exist --
 with open(PUB, encoding="utf-8") as fh:
     disc = json.load(fh)
-edges = disc["edges"]
+edges = disc.get("edges")
+if edges is None:  # Iteration 110 (Step 7): merge per-type edge shards
+    edges = {}
+    for _f in disc.get("edge_shards", {}).values():
+        with open(os.path.join(ROOT, "Site", "public", _f.replace("/", os.sep)), encoding="utf-8") as fh:
+            edges.update(json.load(fh).get("edges", {}))
 raw_notes = []
 for src, bucket in edges.items():
     for e in bucket:

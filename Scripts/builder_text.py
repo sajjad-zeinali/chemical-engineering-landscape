@@ -313,7 +313,15 @@ def capids(ids, n=8):
 
 def short(text, n=150):
     s = " ".join(str(text or "").split())
-    return s[:n].rstrip() + ("\u2026" if len(s) > n else "")
+    if len(s) <= n:
+        return s
+    # Iteration 99 (I95B-06): cut at the last word boundary inside the
+    # budget so words and identifiers (e.g. FLD-EN-02) are never severed
+    # mid-token. The ellipsis signals omitted text; the full wording
+    # remains on the canonical record page.
+    head = s[:n]
+    cut = head.rsplit(" ", 1)[0].rstrip(",;:") if " " in head else head
+    return cut + "\u2026"
 
 
 def _norm_simple(s):

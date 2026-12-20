@@ -70,7 +70,7 @@
     },
     {
       "path": "Site/src/data/field_guides.json",
-      "sha256": "34c540af7e0cd8dd922e5b997cdcb30a078fe09e35786ce211400f58578cc7ee",
+      "sha256": "ea52a4adbda9a50c0b14e35a74cb37760245455e1e9e4a5ccd956d71958241fd",
       "records": null
     },
     {
@@ -500,7 +500,7 @@
     },
     {
       "path": "Site/public/discovery-index.json",
-      "sha256": "001e77fad60895a125e7157c75695caa6a179743722df2503f9e9d5aeac095c5",
+      "sha256": "8c3d98f55f1ffcb264c7398f36cfb768da0ff10fa8974ed407be990043ed9e37",
       "records": 2997
     },
     {
@@ -544,13 +544,78 @@
       "records": null
     },
     {
+      "path": "Site/public/discovery-edges/claim.json",
+      "sha256": "e3db65a4a95847e42e0893b952118e8815948f37a919526cd0f08b8e02641556",
+      "records": null
+    },
+    {
+      "path": "Site/public/discovery-edges/domain.json",
+      "sha256": "778de1883d276bd4bbd2e8ad58fcd0a741f6f506627e6d5f60749a69ec1bb250",
+      "records": null
+    },
+    {
+      "path": "Site/public/discovery-edges/faculty.json",
+      "sha256": "f88f6bc57d4460777febfe6c184ac45cf99026f7ae424ee4df0348711bc0ca55",
+      "records": null
+    },
+    {
+      "path": "Site/public/discovery-edges/field.json",
+      "sha256": "e5db9f3b964e9ecb465f8aa26e446c0aa168c871832eefbd412f3af536c434fb",
+      "records": null
+    },
+    {
+      "path": "Site/public/discovery-edges/method.json",
+      "sha256": "b070dea005220714f66be751527d27367e3553ec657c3d86f0c9b207985b6da8",
+      "records": null
+    },
+    {
+      "path": "Site/public/discovery-edges/process.json",
+      "sha256": "f945abd1c5c18fdefbece82d9de760892bee0dee38f454585e5185790ae57853",
+      "records": null
+    },
+    {
+      "path": "Site/public/discovery-edges/publication.json",
+      "sha256": "6e93bda65f25534e70950e4aa64e8c935b94c368f4acd56537b89bb239d37687",
+      "records": null
+    },
+    {
+      "path": "Site/public/discovery-edges/question.json",
+      "sha256": "712a658c0945d952a56b39d4a2c137359893cf9ecb55cfb53560068a10d403b7",
+      "records": null
+    },
+    {
+      "path": "Site/public/discovery-edges/source.json",
+      "sha256": "73808b1467884f5efb568e608dc9c508e5d70631942448381b442da4d2fc358e",
+      "records": null
+    },
+    {
+      "path": "Site/public/discovery-edges/subfield.json",
+      "sha256": "4082412f687dcbd498de4c267913e168b6aae0cdc05b56685fe7fc5d55bd4456",
+      "records": null
+    },
+    {
+      "path": "Site/public/discovery-edges/technology.json",
+      "sha256": "413a41c53b70f3ac4248e3e163204de6789688c26d86e66cef02f23f3caf53cd",
+      "records": null
+    },
+    {
+      "path": "Site/public/discovery-edges/topic.json",
+      "sha256": "30da20862d41129d670bbd9e42acc9cc5cc8df3c8e6e6109c76be93486dbaa04",
+      "records": null
+    },
+    {
+      "path": "Site/public/discovery-edges/trend.json",
+      "sha256": "9d9b2eb392d1274cb64f8e04ee2656e17153e06eea5417b4f14f0f634bfb2e84",
+      "records": null
+    },
+    {
       "path": "Site/public/search-index/application.json",
       "sha256": "bbcc8d811096f61db0144bf206af0c7be08b6352af00bff0642afd9761fd2801",
       "records": null
     },
     {
       "path": "Site/public/search-index/claim.json",
-      "sha256": "cab52b5c5c8ceb4f8ab8ca33c0710a3b8aa502dd87226f29c84f8fa5caa4fc53",
+      "sha256": "c7b66a772b0d4c03395c28af98c9b90382d0898c3263289b6f55f27d39132149",
       "records": null
     },
     {
@@ -560,12 +625,12 @@
     },
     {
       "path": "Site/public/search-index/faculty.json",
-      "sha256": "a52695cbe264532018bb6d87ce867dc0b49dc0e18899b8dfaafce33444b96c9f",
+      "sha256": "61efc2397b002654ab81814ead36bd91a55d87ce6fc56980ea9e50d0724cc187",
       "records": null
     },
     {
       "path": "Site/public/search-index/field.json",
-      "sha256": "8e77dbcd506127dcb8ced241f1d39047b87a0d812f78302afff47e419ba67f30",
+      "sha256": "3558477c5c6222844284b6402ce2fc2943cd8cf8200fc0e40a3e4e13774a1550",
       "records": null
     },
     {
@@ -590,7 +655,7 @@
     },
     {
       "path": "Site/public/search-index/question.json",
-      "sha256": "94d712e17f67a9f0960ba63b6df13a430582a89b28423be34f7ff9e8c5cd4250",
+      "sha256": "f90ec071b00fb834b79e19c26ce968fb2e234aa59ea89f43741f6536c967c166",
       "records": null
     },
     {
@@ -610,7 +675,7 @@
     },
     {
       "path": "Site/public/search-index/topic.json",
-      "sha256": "fd099173fd5738b099f7ade2b7078c15d86d503d9fadb5a60ee458d68a8c1179",
+      "sha256": "5cf6b220b3e76b898bdb902aa1bd02e512cecf46d1ad4a8e5ed2112fc5dff107",
       "records": null
     },
     {

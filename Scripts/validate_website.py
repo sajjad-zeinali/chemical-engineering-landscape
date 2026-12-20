@@ -3,7 +3,10 @@
 Run: python Scripts/validate_website.py
 Writes Reports/WEBSITE_VALIDATION_REPORT.md. Read-only except the report.
 """
-import os, sys, json, re, glob, hashlib, datetime, posixpath
+import os, sys, json, re, glob, datetime, posixpath
+
+from _hashing import sha256_file as sha  # Iteration 101 (I100-F04): shared helper
+from release_counts import count_mismatches, current_release_id, verify_release_manifest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "Site")
@@ -12,37 +15,42 @@ REP = os.path.join(ROOT, "Reports")
 
 def load(p):
     return json.load(open(os.path.join(ROOT, p), encoding="utf-8"))
-def sha(p):
-    h = hashlib.sha256()
-    with open(p, "rb") as f:
-        for c in iter(lambda: f.read(1<<20), b""): h.update(c)
-    return h.hexdigest()
+
+# Iteration 101 (I100-F05): in-run cache for the small sampled pages re-read
+# by sections 7/8 (the section-4 link pass streams pages uncached).
+_page_cache = {}
+def _read_page_text(p):
+    if p not in _page_cache:
+        with open(p, encoding="utf-8", errors="ignore") as fh:
+            _page_cache[p] = fh.read()
+    return _page_cache[p]
 
 errors, warnings, checks = [], [], []
 freeze = load("Data/PHASE3_DATA_FREEZE_MANIFEST.json")
 checks.append(("Freeze ID recorded", freeze["freeze_id"]))
 
-# 1. frozen inputs (Iteration 62 governance: an entry may be excused only
-# by a hash-refreshed amendment for the frozen-report category whose
-# recorded current hash matches the file; canonical-data entries are
-# never excused here -- see Scripts/verify_freeze_checksums.py)
-_amended_frozen = []
+# 1. frozen inputs -- single governance authority (Iteration 101, I100-F03):
+# delegate to Scripts/verify_freeze_checksums.py, the sole implementation of
+# freeze categories/amendment legality (including script_checksums, which
+# the former subset reimplementation here never checked). Its problem lines
+# are surfaced verbatim so failures stay actionable.
 try:
-    _amendments = {a["path"]: a for a in load("Scripts/freeze_amendments.json").get("amendments", [])}
-except Exception:
-    _amendments = {}
-bad = []
-for f in freeze.get("files", []):
-    p = os.path.join(ROOT, f["path"])
-    if os.path.exists(p) and sha(p) == f["sha256"]: continue
-    _a = _amendments.get(f["path"])
-    if (_a and _a.get("category") == "frozen-report" and _a.get("action") == "hash-refreshed"
-            and os.path.exists(p) and sha(p) == _a.get("current_sha256")):
-        _amended_frozen.append(f["path"]); continue
-    bad.append(f["path"])
-if _amended_frozen: checks.append(("Frozen files covered by governance amendments", "%d (Scripts/freeze_amendments.json)" % len(_amended_frozen)))
-if bad: errors.append("Frozen files changed/missing: " + ", ".join(bad[:10]))
-checks.append(("Frozen authoritative files verified", "%d / %d" % (len(freeze["files"]) - len(bad), len(freeze["files"]))))
+    import subprocess as _sp0
+    _fz = _sp0.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "verify_freeze_checksums.py")],
+                   capture_output=True, text=True)
+    _fz_verified = ""
+    for _line in _fz.stdout.splitlines():
+        if _line.startswith("verified:"):
+            _fz_verified = _line
+    checks.append(("Frozen authoritative files + governance amendments (verify_freeze_checksums.py)",
+                   "%sexit %d" % ((_fz_verified + "; ") if _fz_verified else "", _fz.returncode)))
+    if _fz.returncode != 0:
+        _probs = [ln.strip() for ln in _fz.stdout.splitlines()
+                  if any(tok in ln for tok in ("MISMATCH", "MISSING", "INVALID AMENDMENT"))]
+        errors.append("Freeze governance failed (verify_freeze_checksums.py): "
+                      + ("; ".join(_probs[:10]) if _probs else (_fz.stdout.strip().splitlines() or ["no detail"])[0][:300]))
+except Exception as exc:
+    errors.append("Freeze governance could not run: %r" % (exc,))
 
 # 2. derived website data checksums
 wm = load("Site/src/data/website-data-manifest.json")
@@ -50,35 +58,40 @@ badw = [f["path"] for f in wm["files"] if not os.path.exists(os.path.join(ROOT, 
 if badw: errors.append("Derived website files changed: " + ", ".join(badw[:10]))
 checks.append(("Derived website files verified", "%d / %d" % (len(wm["files"]) - len(badw), len(wm["files"]))))
 
+# 2b. current-release integrity (Iteration 101, I100-F06): re-verify the
+# exact release files the build consumed -- entry hashes, manifest
+# self-hash, exact on-disk file set -- and that the website-data manifest
+# records this manifest's hash. Detects post-build edits to the release
+# copy (cf. the historical 1.11 divergence, I100-F01) inside the routine gate.
+try:
+    _rel_id = current_release_id(ROOT)
+    _rel_problems = verify_release_manifest(ROOT, _rel_id, wm.get("release_manifest_sha256")) if _rel_id else ["meta.json names no release_id"]
+except Exception as exc:
+    _rel_id = ""
+    _rel_problems = ["release verification could not run: %r" % (exc,)]
+checks.append(("Current release manifest re-verified (%s)" % (_rel_id or "unknown"), "%d problem(s)" % len(_rel_problems)))
+for _rp in _rel_problems[:10]:
+    errors.append("Release manifest: " + _rp)
+
 # 3. build output existence and route completeness
 if not os.path.isdir(DIST):
     errors.append("Site/dist does not exist — run npm run build")
     pages = []
 else:
     pages = [p for p in glob.glob(os.path.join(DIST, "**", "*.html"), recursive=True)]
-fields = load("Data/taxonomy/fields.json"); faculty = load("Data/faculty/faculty.json")
-trends = load("Data/trends/trend_signals.json"); topics = load("Data/taxonomy/topics.json")
-pubs = load("Data/publications/publications.json"); methods = load("Data/config/vocabularies.json")["methods"]
-# Iteration 71 (AUTH-DEDUP-A): the release supersedes confirmed duplicate
-# records (superseded_by); built publication pages cover active records only.
-_meta_rel = load("Site/src/data/meta.json").get("release_id", "")
-_rel_pubs_path = os.path.join("Data", "Releases", _meta_rel, "publications", "publications.json")
-n_pub_pages = (sum(1 for p in load(_rel_pubs_path) if not p.get("superseded_by"))
-               if _meta_rel and os.path.exists(_rel_pubs_path) else len(pubs))
-# Iteration 88 (DIF-C2 hybrid): method-page expectation likewise follows the
-# authoritative release vocabulary (the builder's source), not the frozen
-# Phase-3 lineage copy under Data/, whose method count predates MTH-057..060.
-_rel_vocab_path = os.path.join("Data", "Releases", _meta_rel, "config", "vocabularies.json") if _meta_rel else ""
-if _meta_rel and os.path.exists(_rel_vocab_path):
-    methods = load(_rel_vocab_path)["methods"]
-expected = {
-  "field pages": ("fields/FLD-*.md".replace("*.md","*/index.html"), len(fields)),
-  "faculty pages": ("faculty/*/index.html", len(faculty)),
-  "trend pages": ("trends/TRD-*/index.html", len(trends)),
-  "topic pages": ("topics/TOP-*/index.html", len(topics)),
-  "method pages": ("methods/MTH-*/index.html", len(methods)),
-  "publication pages": ("publications/PUB-*/index.html", n_pub_pages),
-}
+# Iteration 101 (I100-F02): ALL route expectations derive from the current
+# authoritative release (the builder's source, named by meta.json) via
+# Scripts/release_counts.py -- formerly fields/faculty/trends/topics were
+# loaded from the frozen Phase-3 lineage under Data/, which had already
+# required emergency offsets for publications (I71 superseded records) and
+# methods (I88 vocabulary growth). Category semantics are preserved inside
+# expected_page_counts (publications exclude superseded_by records).
+try:
+    from release_counts import expected_page_counts
+    expected = expected_page_counts(ROOT)
+except Exception as exc:
+    expected = {}
+    errors.append("Current-release page expectations unavailable: %r" % (exc,))
 for label, (pattern, n) in expected.items():
     found = len(glob.glob(os.path.join(DIST, pattern)))
     checks.append((label, "%d / %d" % (found, n)))
@@ -196,7 +209,7 @@ if external:
 checks.append(("Client-side external URLs found", str(len(external))))
 
 # 7. scientific disclosures present in rendered HTML
-text_all = " ".join(open(p, encoding="utf-8", errors="ignore").read() for p in pages[:8])
+text_all = " ".join(_read_page_text(p) for p in pages[:8])
 for term in ["DOI_NOT_AVAILABLE","NO_CITABLE_DATA_FOUND","INDUSTRY_CLAIMED","qualitative","release"]:
     if term.lower() not in text_all.lower(): warnings.append("Disclosure term not found on landing pages: " + term)
 
@@ -205,14 +218,14 @@ for term in ["DOI_NOT_AVAILABLE","NO_CITABLE_DATA_FOUND","INDUSTRY_CLAIMED","qua
 def _dist_text(rel):
     p = os.path.join(DIST, rel)
     if not os.path.exists(p): return ""
-    h = open(p, encoding="utf-8").read()
+    h = _read_page_text(p)
     h = re.sub(r"<script.*?</script>", " ", h, flags=re.S)
     h = re.sub(r"<style.*?</style>", " ", h, flags=re.S)
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h))
 
 def _dist_raw(rel):
     p = os.path.join(DIST, rel)
-    return open(p, encoding="utf-8").read() if os.path.exists(p) else ""
+    return _read_page_text(p) if os.path.exists(p) else ""
 
 try:
     guides = load("Site/src/data/field_guides.json")
@@ -291,11 +304,13 @@ try:
 except Exception as exc:
     errors.append("Term gloss validator could not run: %r" % (exc,))
 
-# Iteration 55: Tier-3 contextual-explanation guard (separate inventory;
-# canonical validator above re-run inside it, meaning unchanged).
+# Iteration 55: Tier-3 contextual-explanation guard (separate inventory).
+# Iteration 101 (I100-F05): pass --skip-term-gloss so the canonical inventory
+# validator (run immediately above) is not executed a second time inside it;
+# standalone tier3 runs keep the previous behaviour by default.
 try:
     import subprocess as _sp2
-    _gr2 = _sp2.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "validate_tier3_glosses.py")],
+    _gr2 = _sp2.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "validate_tier3_glosses.py"), "--skip-term-gloss"],
                     capture_output=True, text=True)
     checks.append(("Tier-3 contextual inventory (validate_tier3_glosses.py)", "exit %d" % _gr2.returncode))
     if _gr2.returncode != 0:
@@ -318,3 +333,7 @@ open(os.path.join(REP,"WEBSITE_VALIDATION_REPORT.md"),"w",encoding="utf-8").writ
 print("errors",len(errors),"warnings",len(warnings),"pages",len(pages),"links",checked)
 for e in errors[:20]: print(" ERR",e)
 for w in warnings[:10]: print(" WARN",w)
+# Iteration 112 (F-111-01): propagate the verdict to callers/CI -- any
+# validation error must exit non-zero (this script formerly always
+# exited 0, so a FAIL report could not fail the CI gate).
+raise SystemExit(1 if errors else 0)

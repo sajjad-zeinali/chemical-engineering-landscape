@@ -29,7 +29,7 @@ const rows = us.map(u => {
       <tr><td>Fields with ≥1 mapping (any tier)</td><td class="mono">{(summary as any).fields_with_any_valid_mapping} / 67</td><td>At least one primary, secondary or occasional faculty–field link</td></tr>
       <tr><td>Fields with primary or secondary mapping</td><td class="mono">{psView.represented_fields} / 67</td><td>Stricter view excluding occasional-only mappings</td></tr>
       <tr><td>Fields with ≥1 primary mapping</td><td class="mono">{(summary as any).fields_with_primary_mapping} / 67</td><td>Publication-backed and coherent declared activity</td></tr>
-      <tr><td>Fields with no mapping</td><td class="mono">{(summary as any).fields_with_no_valid_mapping} / 67</td><td>No link of any tier — a coverage fact, not scientific unimportance</td></tr>
+      <tr><td>Fields with no mapping</td><td class="mono">{((summary as any).fields_with_no_valid_mapping as string[]).join(', ')} / 67</td><td>No link of any tier — a coverage fact, not scientific unimportance</td></tr>
     </tbody></table>
   </section>
 

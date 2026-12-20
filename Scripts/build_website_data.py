@@ -1,11 +1,13 @@
-"""Generate Site/src/data and Site/public/search-index.json from CONTENT-RELEASE-1.12.
+"""Generate Site/src/data and Site/public/search-index.json from the active release.
 
 Stage 6 / Build Mode. This is the ONLY website data generator.
 
 Authority policy
 ----------------
-The sole authoritative current-data source is:
-    Data/Releases/CONTENT-RELEASE-1.12/
+The sole authoritative current-data source is the active release named by
+Site/src/data/meta.json (resolved fail-closed via
+release_counts.resolve_active_release, Iteration 107):
+    Data/Releases/<release_id>/
 The uncorrected Phase 3 freeze under Data/ and the field documents under
 Global_Research_Taxonomy/ are NOT read by this script. They remain untouched.
 
@@ -21,8 +23,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "Site")
 OUT = os.path.join(SITE, "src", "data")
 PUB = os.path.join(SITE, "public")
-RELEASE = os.path.join(ROOT, "Data", "Releases", "CONTENT-RELEASE-1.12")
-RELEASE_ID = "CONTENT-RELEASE-1.12"
+# Iteration 107 (Step 4): active release resolved from authoritative
+# Site/src/data/meta.json via the validators' shared helper
+# (release_counts.resolve_active_release) -- never hard-coded, and
+# missing/malformed/conflicting metadata fails closed here, before
+# anything is read through the checksum gate or written (no fallback).
+from release_counts import resolve_active_release
+try:
+    RELEASE_ID = resolve_active_release(ROOT)
+except ValueError as exc:
+    raise SystemExit("FAIL CLOSED: cannot resolve active release: %s" % (exc,))
+RELEASE = os.path.join(ROOT, "Data", "Releases", RELEASE_ID)
 
 
 # Iteration 62: IO + release verification extracted to builder_io.ReleaseIO
@@ -248,8 +259,8 @@ for u in institution_view:
             counts[link["field_id"]] += 1
     institution_view[u]["fields"] = dict(sorted(counts.items()))
     institution_view[u]["fields_basis"] = (
-        "Derived website view: count of canonical CONTENT-RELEASE-1.12 faculty_field_links "
-        "records of any tier whose faculty belongs to this institution."
+        ("Derived website view: count of canonical %s faculty_field_links " % RELEASE_ID)
+        + "records of any tier whose faculty belongs to this institution."
     )
 files["institution"] = institution_view
 
@@ -288,9 +299,9 @@ semantics["claim_audit_status"] = {
     k: (v.get("audit_status") if isinstance(v, dict) else v)
     for k, v in (semantics.get("claim_audit_status") or {}).items()
 }
-semantics["note"] = ("Copied from CONTENT-RELEASE-1.12/AUDIT_OVERLAY.json. claim_audit_status is "
-                     "normalised to the canonical audit_status code; the full records remain in "
-                     "claim_audit_status_raw. No status is upgraded, merged or hidden.")
+semantics["note"] = (("Copied from %s/AUDIT_OVERLAY.json. claim_audit_status is " % RELEASE_ID)
+                     + "normalised to the canonical audit_status code; the full records remain in "
+                     + "claim_audit_status_raw. No status is upgraded, merged or hidden.")
 # Iteration 15: verification-depth counts, recomputed (not asserted). These let
 # pages state how deep each claim's verification actually went — most claims
 # are REGISTRY_METADATA_ONLY (bibliographic metadata checked), which is weaker
@@ -308,8 +319,8 @@ semantics["source_verification_summary"] = {
     "full_text_mentioned": sum(1 for v in _src_vs if "FULL" in v),
     "abstract_mentioned": sum(1 for v in _src_vs if "ABSTRACT" in v),
     "note": ("Counted literally from each source's recorded verification_status string in "
-             "CONTENT-RELEASE-1.12. Most source checks are metadata-level (publisher page, "
-             "Crossref, index); only a small minority record full-text or abstract checks."),
+             + ("%s. Most source checks are metadata-level (publisher page, " % RELEASE_ID)
+             + "Crossref, index); only a small minority record full-text or abstract checks."),
 }
 semantics["trend_classification_counts"] = dict(collections.Counter(
     (semantics.get("trend_classification") or {}).values()))
@@ -335,7 +346,7 @@ meta = {
     "taxonomy_version": load("taxonomy/version.json").get("version", "1.0"),
     "vocabulary_version": freeze["vocabulary"]["version"],
     "generated": datetime.date.today().isoformat(),
-    "data_source": "Data/Releases/CONTENT-RELEASE-1.12/",
+    "data_source": "Data/Releases/" + RELEASE_ID + "/",
     "counts": {
         "domains": len(files["domains"]),
         "fields": len(files["fields"]),
@@ -357,8 +368,8 @@ meta = {
         "methods": len(files["vocab"].get("methods", [])),
         "technologies": len(files["vocab"].get("technologies", [])),
     },
-    "note": ("All counts are recomputed from CONTENT-RELEASE-1.12 canonical records; they are "
-             "descriptive, not measures of scientific importance."),
+    "note": (("All counts are recomputed from %s canonical records; they are " % RELEASE_ID)
+             + "descriptive, not measures of scientific importance."),
 }
 dump("Site/src/data/meta.json", meta)
 
@@ -386,9 +397,18 @@ for l in files["links"]:
 # Only non-excluded publication links are used for discovery. The single
 # UNVERIFIED_ATTRIBUTION link (PUB-0113 / SUT-019) stays on the publication
 # record as a qualification, never as a researcher relationship.
+# Iteration 99 (I95B-02): links to superseded-duplicate publications
+# (AUTH-DEDUP-A; PUB-0166 superseded_by PUB-0165, retained in the release
+# for provenance) are excluded here as builder_derived intends. The one
+# such release link carries no exclude_from_active_statistics flag, so
+# without this it entered pubs_by_faculty and the discovery builder
+# silently skipped its 9 edges (no PUB-0166 page exists by design).
+# Canonical release records are unchanged; permanent cleanup of the
+# release link register belongs to a future governed content amendment.
 active_publinks = [l for l in files["publinks"]
                    if not l.get("exclude_from_active_statistics")
-                   and l.get("association_type") != "UNVERIFIED_ATTRIBUTION"]
+                   and l.get("association_type") != "UNVERIFIED_ATTRIBUTION"
+                   and l.get("publication_id") not in _SUPERSEDED_PUB_IDS]
 pubs_by_faculty = collections.defaultdict(list)
 faculty_by_pub = collections.defaultdict(list)
 for l in active_publinks:
@@ -815,6 +835,11 @@ dump_compact("Site/public/search-index.json", search_manifest)
 # release relationships; an edge whose endpoint has no canonical node is skipped
 # and counted so the validation report can disclose it.
 discovery_nodes = {}
+# Iteration 99 (I95B-06): full (untruncated) field scope text, carried
+# only where the node's display sub was shortened, so the trail can
+# expose the complete label (title attribute) alongside the short form.
+_field_scope_full = {f["id"]: " ".join(str(f.get("scope_design") or "").split())
+                     for f in files["fields"]}
 for x in index:
     if x["type"] == "guide":
         continue  # Iteration 24 guides are searchable pages, not discovery-graph nodes
@@ -826,6 +851,9 @@ for x in index:
         "authorship": x.get("authorship", ""), "doi": x.get("doi", ""),
         "tier": x.get("tier", ""),
     }
+    _scope_full = _field_scope_full.get(x["id"], "")
+    if _scope_full and _scope_full != discovery_nodes[x["id"]]["sub"]:
+        discovery_nodes[x["id"]]["sub_full"] = _scope_full
 
 discovery_edges = {}
 discovery_skipped = []
@@ -877,6 +905,21 @@ RELATION_NOTES = {
     ("subset_of", "SUB"): "Recorded as a subfield of this field.",
 }
 
+# Iteration 99 (I95B-01): related_to is the register's generic
+# documented-relevance relation (STATUS_SEMANTICS). A field-to-field edge
+# records that one field's cross-references document relevance to the
+# other, so the relevance is traversable from both ends in discovery --
+# the same direction-merging the field pages already apply to their
+# related-records rails. Only FLD<->FLD edges are symmetrised: edges to
+# MTH/TEC records are explicitly not usage (Iteration 96), and PRC/topic
+# reverses are already built by their own passes below. The register is
+# never mutated; a reversed edge's note names the other field's
+# cross-references as the recorded source, so no provenance is invented.
+_related_fld_pairs = {(r["from_id"], r["to_id"]) for r in files["relations"]
+                      if r.get("relation") == "related_to"
+                      and str(r.get("from_id", "")).startswith("FLD-")
+                      and str(r.get("to_id", "")).startswith("FLD-")}
+
 # Iteration 96 (I95-F01): document-named (unregistered) methods/technologies
 # are valid discovery context and must surface in the trail — most visibly
 # for FLD-EM-02, whose simulation methods exist only as Section D mentions.
@@ -918,6 +961,12 @@ for f in files["fields"]:
             # Iteration 96 (I95-F07): neutral student-facing note; the raw
             # confidence/notes provenance is not rendered in the trail.
             add_discovery_edge(fid, r["to_id"], label, RELATION_NOTES.get(_rel_key, ""))
+            # Iteration 99 (I95B-01): reverse traversal for field-to-field
+            # related_to where the register holds no reciprocal record.
+            if (_rel_key == ("related_to", "FLD")
+                    and (r["to_id"], fid) not in _related_fld_pairs):
+                add_discovery_edge(r["to_id"], fid, "Related fields",
+                                   "Recorded in the other field's cross-references as a related field.")
     # Iteration 96 (I95-F01): document-named methods/technologies (Section
     # D/E mentions without a registered relation), labelled as mentions.
     _doc_path = os.path.join(fields_md_dir, fid + ".md")
@@ -1023,6 +1072,16 @@ for target, fids in fields_by_related.items():
 for bucket in discovery_edges.values():
     bucket.sort(key=lambda e: (e["rel"], e["id"]))
 
+# Iteration 110 (Step 7): edges are sharded by source-node type. The main
+# index keeps nodes + counts + the shard map; each Site/public/
+# discovery-edges/<type>.json holds {"type": ..., "edges": {src: [...]}} for
+# sources of that type. Explore lazy-loads only the shards for types it
+# actually traverses (picker page load still fetches nothing), instead of
+# the former single ~2.5 MB monolith on every Start/deep-link. Merging the
+# shards reproduces discovery_edges exactly (order preserved per bucket).
+_edge_shards = {}
+for _src_id, _bucket in discovery_edges.items():
+    _edge_shards.setdefault(discovery_nodes[_src_id]["type"], {})[_src_id] = _bucket
 discovery = {
     "release": RELEASE_ID,
     "node_count": len(discovery_nodes),
@@ -1030,9 +1089,11 @@ discovery = {
     "skipped_edges": len(discovery_skipped),
     "skipped_examples": discovery_skipped[:20],
     "nodes": discovery_nodes,
-    "edges": discovery_edges,
+    "edge_shards": {t: "discovery-edges/%s.json" % t for t in sorted(_edge_shards)},
 }
 dump_compact("Site/public/discovery-index.json", discovery)
+for _t in sorted(_edge_shards):
+    dump_compact("Site/public/discovery-edges/%s.json" % _t, {"type": _t, "edges": _edge_shards[_t]})
 
 # --- Field orientation guides: structured, release-derived context only ---
 # These summaries rearrange existing records for quick reading; they do not
@@ -1313,11 +1374,11 @@ dump("Site/src/data/field_citations.json", field_citations)
 term_glosses = {
     "release_id": RELEASE_ID,
     "note": ("Derived by the website builder from canonical vocabulary "
-             "definitions in CONTENT-RELEASE-1.12. Only records whose "
-             "definition is a substantive statement (>=15 words) publish "
-             "a gloss; scope-phrase and limitation-only records publish "
-             "none. Gloss text is the record's own definition (head label "
-             "and trailing citation removed), never authored prose."),
+             + ("definitions in %s. Only records whose " % RELEASE_ID)
+             + "definition is a substantive statement (>=15 words) publish "
+             + "a gloss; scope-phrase and limitation-only records publish "
+             + "none. Gloss text is the record's own definition (head label "
+             + "and trailing citation removed), never authored prose."),
     "entries": [],
 }
 for _kind, _singular, _route in (("methods", "method", "methods/"),
@@ -1368,6 +1429,7 @@ derived = ([x for x in glob.glob(os.path.join(SITE, "src", "data", "*.json"))
               os.path.join(PUB, "compare-index.json"),
               os.path.join(PUB, "tier3-contexts.json")]
            + glob.glob(os.path.join(PUB, "compare-index", "*.json"))
+           + glob.glob(os.path.join(PUB, "discovery-edges", "*.json"))
            + glob.glob(os.path.join(PUB, "search-index", "*.json"))
            + glob.glob(os.path.join(PUB, "evidence-data", "*.json"))
            + glob.glob(os.path.join(PUB, "downloads", "*")))

@@ -138,11 +138,16 @@ def main():
         errors.append("dist/fields missing (astro build required)")
 
     # Canonical 51-entry inventory must remain intact (unchanged meaning).
-    canon = subprocess.run(
-        [sys.executable, os.path.join(ROOT, "Scripts", "validate_term_glosses.py")],
-        capture_output=True, text=True)
-    if canon.returncode != 0:
-        errors.append("canonical gloss validator failed: " + (canon.stdout.strip().splitlines() or [""])[0][:160])
+    # Iteration 101 (I100-F05): --skip-term-gloss lets the website validator
+    # run the canonical validator exactly once itself (it calls this script
+    # via subprocess); standalone runs keep the previous behaviour.
+    skip_term_gloss = "--skip-term-gloss" in sys.argv
+    if not skip_term_gloss:
+        canon = subprocess.run(
+            [sys.executable, os.path.join(ROOT, "Scripts", "validate_term_glosses.py")],
+            capture_output=True, text=True)
+        if canon.returncode != 0:
+            errors.append("canonical gloss validator failed: " + (canon.stdout.strip().splitlines() or [""])[0][:160])
 
     if errors:
         print(f"FAIL: {len(errors)} tier3 defect(s)")
@@ -150,7 +155,9 @@ def main():
             print(" -", err)
         return 1
     print(f"PASS: tier3 inventory intact ({len(approved)} approved scoped, "
-          f"{len(rejected)} rejected unpublished); canonical 51-gloss validator green")
+          f"{len(rejected)} rejected unpublished); "
+          + ("canonical 51-gloss validator skipped (caller runs it)" if skip_term_gloss
+             else "canonical 51-gloss validator green"))
     return 0
 
 

@@ -24,8 +24,10 @@ or the original path is absent while the archived copy exists at the
 recorded new_location (archived). Anything else remains a problem and
 is printed. Amendments covering canonical-data are reported as invalid.
 """
-import os, json, hashlib, sys
+import os, json, sys
 import collections
+
+from _hashing import sha256_file as sha  # Iteration 101 (I100-F04): shared helper
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAN = os.path.join(ROOT, "Data", "PHASE3_DATA_FREEZE_MANIFEST.json")
@@ -38,13 +40,6 @@ if os.path.exists(AMD):
 amd_by_path = {}
 for a in amendments:
     amd_by_path.setdefault(a.get("path", ""), []).append(a)
-
-
-def sha(p):
-    h = hashlib.sha256()
-    with open(p, "rb") as f:
-        for ch in iter(lambda: f.read(1 << 20), b""): h.update(ch)
-    return h.hexdigest()
 
 
 def category_of(path, from_scripts=False):

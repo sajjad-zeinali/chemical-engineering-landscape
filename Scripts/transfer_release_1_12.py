@@ -35,12 +35,10 @@ EXCLUDED = {
     "derived/faculty_identity.json": "builder-unread derived provenance (not transferred)",
     "derived/run_manifest.json": "build-run provenance (not transferred)",
 }
-def sha256(path):
-    h = hashlib.sha256()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
+# Iteration 101 (I100-F04): shared hashing helper (identical semantics).
+from _hashing import sha256_file as sha256
+
+
 def fail(msg):
     raise SystemExit("FAIL CLOSED: " + msg)
 def verify_source():
