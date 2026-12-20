@@ -44,6 +44,7 @@ Site/src/data/*.json
 !Site/src/data/meta.json
 !Site/src/data/educational-layer-1.2.json
 !Site/src/data/tier3_contextual_explanations.json
+!Site/src/data/faculty_topics.json
 Site/public/search-index.json
 Site/public/search-index/
 Site/public/compare-index.json
