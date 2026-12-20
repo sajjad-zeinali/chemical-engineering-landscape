@@ -17,10 +17,11 @@ export function getStaticPaths() {
 }
 const { item } = Astro.props as any;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
-const fieldIds = Array.from(new Set((relations as any[]).filter(r => r.to_id === item.id && r.from_id.startsWith('FLD-')).map(r => r.from_id)));
+// Iteration 96 (I95-F06): typed employs_technology relations only.
+const fieldIds = Array.from(new Set((relations as any[]).filter(r => r.relation === 'employs_technology' && r.to_id === item.id && r.from_id.startsWith('FLD-')).map(r => r.from_id)));
 const fieldRows = fieldIds.map((id: string) => {
   const f = (fields as any[]).find(x => x.id === id);
-  const rel = (relations as any[]).find(r => r.to_id === item.id && r.from_id === id);
+  const rel = (relations as any[]).find(r => r.relation === 'employs_technology' && r.to_id === item.id && r.from_id === id);
   const d = (domains as any[]).find(x => x.id === f?.domain_id);
   return f ? { field: f, domain: d, relation: rel } : null;
 }).filter(Boolean);

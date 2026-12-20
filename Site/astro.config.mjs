@@ -8,6 +8,7 @@ import normalizeMath from './src/plugins/normalize-math.mjs';
 import fixMultilineMath from './src/plugins/fix-multiline-math.mjs';
 import glossTerms from './src/plugins/gloss-terms.mjs';
 import glossContextual from './src/plugins/gloss-contextual.mjs';
+import mermaidStatic from './src/plugins/mermaid-static.mjs';
 
 export default defineConfig({
   output: 'static',
@@ -20,7 +21,10 @@ export default defineConfig({
     // fixMultilineMath runs after remark-math to repair the multi-line $$…$$
     // display-math blocks that remark-math v6 swallows at parse time.
     remarkPlugins: [remarkMath, fixMultilineMath],
-    rehypePlugins: [stripInlineCitations, normalizeMath, linkifyIds, headingIds, rehypeKatex, glossTerms, glossContextual],
+    // Iteration 96 (I95-F02): mermaidStatic runs first so flowchart blocks
+    // become static step visuals before ID linkification/gloss passes see
+    // the diagram labels (the preserved source stays inside <details>).
+    rehypePlugins: [mermaidStatic, stripInlineCitations, normalizeMath, linkifyIds, headingIds, rehypeKatex, glossTerms, glossContextual],
   },
   // Iteration 51: the Fields browse index lives at /taxonomy/ (its page
   // title is "Research fields"); /fields/ redirects there instead of

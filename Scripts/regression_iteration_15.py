@@ -98,12 +98,14 @@ check("TF-01 researcher links = 10 in guide and link table",
       guides["FLD-TF-01"]["faculty_count"] == len(tf_links) == 10)
 
 # --- Registered relations vs document-derived mentions stay distinct --------
+# Iteration 96 (I95-F06): registered = typed relations only (uses_method /
+# employs_technology); prefix matching over related_to edges was wrong.
 reg_methods = collections.defaultdict(set)
 reg_techs = collections.defaultdict(set)
 for r in relations:
-    if r["to_id"].startswith("MTH-"):
+    if r.get("relation") == "uses_method":
         reg_methods[r["from_id"]].add(r["to_id"])
-    if r["to_id"].startswith("TEC-"):
+    if r.get("relation") == "employs_technology":
         reg_techs[r["from_id"]].add(r["to_id"])
 bad = [fid for fid in fields
        if guides[fid]["registered_method_count"] != len(reg_methods.get(fid, set()))
@@ -272,7 +274,7 @@ check("faculty coverage classification follows verified publication count (AUD40
 
 # --- Targeted test (AUD40-04): Questions-page zero-method count is derived -
 _methods_fields = {r["from_id"] for r in relations
-                   if r.get("to_id", "").startswith("MTH-") and r.get("from_id") in fields}
+                   if r.get("relation") == "uses_method" and r.get("from_id") in fields}
 _zero_method_fields = sorted(set(fields) - _methods_fields)
 _zero_from_guides = sorted(fid for fid, g in guides.items()
                            if g.get("registered_method_count") == 0)

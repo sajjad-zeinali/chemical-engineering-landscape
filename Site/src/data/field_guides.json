@@ -274,11 +274,6 @@
         "detail": "Heat exchanger: equipment that transfers heat between two fluids through a separating wall (or, in regenerators, a matrix), with the duty set by Q = U*A*Delta-T…"
       },
       {
-        "id": "TEC-003",
-        "name": "membrane module",
-        "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…"
-      },
-      {
         "id": "TEC-007",
         "name": "electrolyser",
         "detail": "Electrolyser: an electrochemical cell (stack) that drives a non-spontaneous reaction with electrical work — most prominently water splitting to hydrogen and oxy…"
@@ -320,7 +315,7 @@
         "id": "TEC-003",
         "name": "membrane module",
         "detail": "Membrane module: the engineered assembly (spiral-wound, hollow-fibre, plate-and-frame, tubular) that houses a semipermeable membrane and presents a controlled f…",
-        "registered": true
+        "registered": false
       },
       {
         "id": "TEC-006",
@@ -342,9 +337,11 @@
       }
     ],
     "doc_methods_unregistered": [],
-    "doc_technologies_unregistered": [],
+    "doc_technologies_unregistered": [
+      "TEC-003"
+    ],
     "registered_method_count": 4,
-    "registered_technology_count": 4,
+    "registered_technology_count": 3,
     "trends": [
       {
         "id": "TRD-0001",
@@ -629,11 +626,6 @@
         "id": "TEC-004",
         "name": "packed column",
         "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
-      },
-      {
-        "id": "TEC-013",
-        "name": "adsorbent contactor",
-        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
       }
     ],
     "doc_methods": [
@@ -697,13 +689,15 @@
         "id": "TEC-013",
         "name": "adsorbent contactor",
         "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
-        "registered": true
+        "registered": false
       }
     ],
     "doc_methods_unregistered": [],
-    "doc_technologies_unregistered": [],
+    "doc_technologies_unregistered": [
+      "TEC-013"
+    ],
     "registered_method_count": 6,
-    "registered_technology_count": 4,
+    "registered_technology_count": 3,
     "trends": [],
     "trend_count": 0,
     "trend_classifications": {},
@@ -1364,6 +1358,11 @@
         "id": "MTH-001",
         "name": "CFD",
         "detail": "Computational fluid dynamics (CFD): numerical solution of the governing conservation equations for mass, momentum, energy and species on a discretised domain to…"
+      },
+      {
+        "id": "MTH-005",
+        "name": "DNS/LES",
+        "detail": "Direct numerical simulation / large-eddy simulation (DNS/LES): high-fidelity CFD approaches in which DNS resolves all turbulent scales, while LES resolves the l…"
       }
     ],
     "technologies": [
@@ -1943,6 +1942,31 @@
         "id": "MTH-023",
         "name": "FTIR",
         "detail": "Fourier-transform infrared (FTIR) spectroscopy: measurement of infrared absorption bands of molecular vibrations, fingerprinted by an interferogram that is Four…"
+      },
+      {
+        "id": "MTH-024",
+        "name": "TGA-FTIR",
+        "detail": "Thermogravimetric analysis coupled to FTIR (TGA-FTIR): simultaneous measurement of mass loss on programmed heating and identification of the evolved gases by FT…"
+      },
+      {
+        "id": "MTH-028",
+        "name": "adsorption isotherms",
+        "detail": "Adsorption isotherms: equilibrium relations q(p) or q(c) between the amount adsorbed per unit adsorbent (q) and the fluid-phase pressure/concentration at fixed…"
+      },
+      {
+        "id": "MTH-029",
+        "name": "breakthrough tests",
+        "detail": "Breakthrough tests: dynamic column experiments in which feed is passed through a packed adsorbent bed and the outlet concentration history (breakthrough curve)…"
+      },
+      {
+        "id": "MTH-001",
+        "name": "CFD",
+        "detail": "Computational fluid dynamics (CFD): numerical solution of the governing conservation equations for mass, momentum, energy and species on a discretised domain to…"
+      },
+      {
+        "id": "MTH-017",
+        "name": "surrogate models",
+        "detail": "Surrogate model: a fast, data-derived approximation of an expensive input-output map (simulation or experiment), used in place of the original whenever repeated…"
       }
     ],
     "technologies": [
@@ -2264,11 +2288,6 @@
         "detail": "Nuclear magnetic resonance (NMR): spectroscopy of atomic nuclei in a magnetic field; resonant radiofrequency absorption reveals nuclei (e.g. 1H, 13C) in distinc…"
       },
       {
-        "id": "MTH-029",
-        "name": "breakthrough tests",
-        "detail": "Breakthrough tests: dynamic column experiments in which feed is passed through a packed adsorbent bed and the outlet concentration history (breakthrough curve)…"
-      },
-      {
         "id": "MTH-032",
         "name": "TEA",
         "detail": "Techno-economic analysis (TEA): structured estimation of capital and operating costs and economic metrics (e.g. levelised cost, NPV) for a technology/process, u…"
@@ -2309,7 +2328,7 @@
         "id": "MTH-029",
         "name": "breakthrough tests",
         "detail": "Breakthrough tests: dynamic column experiments in which feed is passed through a packed adsorbent bed and the outlet concentration history (breakthrough curve)…",
-        "registered": true
+        "registered": false
       },
       {
         "id": "MTH-032",
@@ -2332,9 +2351,11 @@
         "registered": true
       }
     ],
-    "doc_methods_unregistered": [],
+    "doc_methods_unregistered": [
+      "MTH-029"
+    ],
     "doc_technologies_unregistered": [],
-    "registered_method_count": 5,
+    "registered_method_count": 4,
     "registered_technology_count": 2,
     "trends": [
       {
@@ -4225,6 +4246,21 @@
         "id": "MTH-015",
         "name": "XGBoost/RF",
         "detail": "XGBoost/random forest (RF): tree-ensemble learners — RF averages many independently grown decision trees (bagging), while XGBoost builds trees sequentially (boo…"
+      },
+      {
+        "id": "MTH-017",
+        "name": "surrogate models",
+        "detail": "Surrogate model: a fast, data-derived approximation of an expensive input-output map (simulation or experiment), used in place of the original whenever repeated…"
+      },
+      {
+        "id": "MTH-059",
+        "name": "soft-sensor regression",
+        "detail": "Soft-sensor regression: estimation of a hard-to-measure quality variable from abundant easy-to-measure process variables, using regression models trained on his…"
+      },
+      {
+        "id": "MTH-060",
+        "name": "kernel methods",
+        "detail": "Kernel methods: nonlinear regression and inference methods based on a kernel representation of process data, developed for industrial data that are nonlinear, n…"
       }
     ],
     "technologies": [
@@ -4579,13 +4615,7 @@
         "detail": "CFD-DEM: a coupled simulation in which computational fluid dynamics resolves the gas/liquid flow field while the discrete element method tracks individual parti…"
       }
     ],
-    "technologies": [
-      {
-        "id": "TEC-012",
-        "name": "3D printer",
-        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…"
-      }
-    ],
+    "technologies": [],
     "doc_methods": [
       {
         "id": "MTH-001",
@@ -4629,13 +4659,15 @@
         "id": "TEC-012",
         "name": "3D printer",
         "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
-        "registered": true
+        "registered": false
       }
     ],
     "doc_methods_unregistered": [],
-    "doc_technologies_unregistered": [],
+    "doc_technologies_unregistered": [
+      "TEC-012"
+    ],
     "registered_method_count": 6,
-    "registered_technology_count": 1,
+    "registered_technology_count": 0,
     "trends": [
       {
         "id": "TRD-0010",
@@ -4741,13 +4773,7 @@
         "detail": "Electrospinning: formation of fibres by ejecting a charged jet from a solution or melt surface under electrical forces that overcome surface tension, so the jet…"
       }
     ],
-    "technologies": [
-      {
-        "id": "TEC-011",
-        "name": "microfluidic chip",
-        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
-      }
-    ],
+    "technologies": [],
     "doc_methods": [
       {
         "id": "MTH-019",
@@ -4779,7 +4805,7 @@
         "id": "TEC-011",
         "name": "microfluidic chip",
         "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
-        "registered": true
+        "registered": false
       },
       {
         "id": "TEC-012",
@@ -4790,10 +4816,11 @@
     ],
     "doc_methods_unregistered": [],
     "doc_technologies_unregistered": [
+      "TEC-011",
       "TEC-012"
     ],
     "registered_method_count": 4,
-    "registered_technology_count": 1,
+    "registered_technology_count": 0,
     "trends": [],
     "trend_count": 0,
     "trend_classifications": {},
@@ -5199,6 +5226,16 @@
         "id": "MTH-006",
         "name": "RSM/DoE",
         "detail": "Response surface methodology / design of experiments (RSM/DoE): the planned variation of process factors according to a statistical design, and fitting of a res…"
+      },
+      {
+        "id": "MTH-007",
+        "name": "ANOVA",
+        "detail": "Analysis of variance (ANOVA): a statistical method that partitions the total variation in a response among factors and error, testing whether factor effects are…"
+      },
+      {
+        "id": "MTH-047",
+        "name": "biocompatibility endpoint testing",
+        "detail": "Biocompatibility endpoint testing: selection and conduct of biological evaluation endpoints (such as cytotoxicity, sensitisation and irritation) appropriate to…"
       }
     ],
     "technologies": [],
@@ -5669,6 +5706,11 @@
         "id": "MTH-035",
         "name": "dynamic reoxygenation / sulfite kLa determination",
         "detail": "Dynamic reoxygenation and sulfite kLa determination: experimental methods that estimate the volumetric oxygen-transfer coefficient kLa of an aerated vessel by f…"
+      },
+      {
+        "id": "MTH-036",
+        "name": "scale-down simulation of large-scale gradients",
+        "detail": "Scale-down simulation of large-scale gradients: laboratory systems that impose controlled substrate, oxygen or pH fluctuations mimicking the heterogeneous envir…"
       }
     ],
     "technologies": [
@@ -5860,6 +5902,11 @@
         "id": "MTH-037",
         "name": "genome-scale-model-guided strain design",
         "detail": "Genome-scale-model-guided strain design: use of a genome-scale stoichiometric metabolic model with in-silico gene or reaction knockouts and flux forcing to nomi…"
+      },
+      {
+        "id": "MTH-038",
+        "name": "enzyme immobilisation screening",
+        "detail": "Enzyme immobilisation screening: comparative laboratory tests of support materials, activation chemistries, enzyme loading and attachment methods, judged by ret…"
       }
     ],
     "technologies": [
@@ -6233,6 +6280,11 @@
         "id": "MTH-006",
         "name": "RSM/DoE",
         "detail": "Response surface methodology / design of experiments (RSM/DoE): the planned variation of process factors according to a statistical design, and fitting of a res…"
+      },
+      {
+        "id": "MTH-027",
+        "name": "chromatography",
+        "detail": "Chromatography: separation of mixture components by differential partitioning between a moving mobile phase and a stationary phase, producing retention-separate…"
       }
     ],
     "technologies": [
@@ -6414,6 +6466,16 @@
         "id": "MTH-030",
         "name": "reactor experimentation",
         "detail": "Reactor experimentation: controlled experiments in laboratory reactors, electrochemical cells or pilot test rigs in which conversion, reaction rates, selectivit…"
+      },
+      {
+        "id": "MTH-045",
+        "name": "asymmetrical-flow field-flow fractionation for liposomes",
+        "detail": "Asymmetrical-flow field-flow fractionation for liposomes: application of AF4 (MTH-039) to separate and size liposomal components, in the specific multidetector…"
+      },
+      {
+        "id": "MTH-046",
+        "name": "in vitro release testing of nanosized products",
+        "detail": "In vitro release testing of nanosized products: laboratory measurement of drug-release rate profiles from nanosized carriers under controlled in-vitro condition…"
       }
     ],
     "technologies": [
@@ -6626,6 +6688,16 @@
         "id": "MTH-006",
         "name": "RSM/DoE",
         "detail": "Response surface methodology / design of experiments (RSM/DoE): the planned variation of process factors according to a statistical design, and fitting of a res…"
+      },
+      {
+        "id": "MTH-047",
+        "name": "biocompatibility endpoint testing",
+        "detail": "Biocompatibility endpoint testing: selection and conduct of biological evaluation endpoints (such as cytotoxicity, sensitisation and irritation) appropriate to…"
+      },
+      {
+        "id": "MTH-048",
+        "name": "microfluidic perfusion and gradient studies",
+        "detail": "Microfluidic perfusion and gradient studies: cell-culture experiments in microchannels where controlled perfusion sets shear stress and concentration gradients,…"
       }
     ],
     "technologies": [
@@ -6835,6 +6907,11 @@
         "id": "MTH-049",
         "name": "thermal-process calculation (D/z/F0)",
         "detail": "Thermal-process calculation (D/z/F0): computation of microbial lethality from measured decimal-reduction times D and temperature coefficients z, integrated over…"
+      },
+      {
+        "id": "MTH-050",
+        "name": "HACCP hazard analysis",
+        "detail": "HACCP hazard analysis: a preventive food-safety management system that analyses hazards, sets critical limits at critical control points, and applies monitoring…"
       }
     ],
     "technologies": [
@@ -7020,6 +7097,31 @@
         "id": "MTH-031",
         "name": "LCA",
         "detail": "Life cycle assessment (LCA): a standardised accounting (ISO 14040/14044 family) of the environmental burdens of a product/process over its whole life — raw mate…"
+      },
+      {
+        "id": "MTH-032",
+        "name": "TEA",
+        "detail": "Techno-economic analysis (TEA): structured estimation of capital and operating costs and economic metrics (e.g. levelised cost, NPV) for a technology/process, u…"
+      },
+      {
+        "id": "MTH-028",
+        "name": "adsorption isotherms",
+        "detail": "Adsorption isotherms: equilibrium relations q(p) or q(c) between the amount adsorbed per unit adsorbent (q) and the fluid-phase pressure/concentration at fixed…"
+      },
+      {
+        "id": "MTH-029",
+        "name": "breakthrough tests",
+        "detail": "Breakthrough tests: dynamic column experiments in which feed is passed through a packed adsorbent bed and the outlet concentration history (breakthrough curve)…"
+      },
+      {
+        "id": "MTH-017",
+        "name": "surrogate models",
+        "detail": "Surrogate model: a fast, data-derived approximation of an expensive input-output map (simulation or experiment), used in place of the original whenever repeated…"
+      },
+      {
+        "id": "MTH-018",
+        "name": "active learning",
+        "detail": "Active learning: a data-acquisition strategy in which the model itself selects the most informative next experiments/samples (typically by uncertainty or expect…"
       }
     ],
     "technologies": [
@@ -7245,6 +7347,11 @@
         "id": "MTH-028",
         "name": "adsorption isotherms",
         "detail": "Adsorption isotherms: equilibrium relations q(p) or q(c) between the amount adsorbed per unit adsorbent (q) and the fluid-phase pressure/concentration at fixed…"
+      },
+      {
+        "id": "MTH-029",
+        "name": "breakthrough tests",
+        "detail": "Breakthrough tests: dynamic column experiments in which feed is passed through a packed adsorbent bed and the outlet concentration history (breakthrough curve)…"
       }
     ],
     "technologies": [
@@ -7434,6 +7541,21 @@
         "id": "MTH-021",
         "name": "XRD",
         "detail": "X-ray diffraction (XRD): measurement of X-rays scattered by a crystalline sample; peak positions give lattice spacings/phases via Bragg's law and peak intensiti…"
+      },
+      {
+        "id": "MTH-023",
+        "name": "FTIR",
+        "detail": "Fourier-transform infrared (FTIR) spectroscopy: measurement of infrared absorption bands of molecular vibrations, fingerprinted by an interferogram that is Four…"
+      },
+      {
+        "id": "MTH-001",
+        "name": "CFD",
+        "detail": "Computational fluid dynamics (CFD): numerical solution of the governing conservation equations for mass, momentum, energy and species on a discretised domain to…"
+      },
+      {
+        "id": "MTH-002",
+        "name": "CFD-DEM",
+        "detail": "CFD-DEM: a coupled simulation in which computational fluid dynamics resolves the gas/liquid flow field while the discrete element method tracks individual parti…"
       }
     ],
     "technologies": [
@@ -7599,6 +7721,11 @@
         "id": "MTH-021",
         "name": "XRD",
         "detail": "X-ray diffraction (XRD): measurement of X-rays scattered by a crystalline sample; peak positions give lattice spacings/phases via Bragg's law and peak intensiti…"
+      },
+      {
+        "id": "MTH-001",
+        "name": "CFD",
+        "detail": "Computational fluid dynamics (CFD): numerical solution of the governing conservation equations for mass, momentum, energy and species on a discretised domain to…"
       }
     ],
     "technologies": [
@@ -7765,6 +7892,21 @@
         "id": "MTH-023",
         "name": "FTIR",
         "detail": "Fourier-transform infrared (FTIR) spectroscopy: measurement of infrared absorption bands of molecular vibrations, fingerprinted by an interferogram that is Four…"
+      },
+      {
+        "id": "MTH-030",
+        "name": "reactor experimentation",
+        "detail": "Reactor experimentation: controlled experiments in laboratory reactors, electrochemical cells or pilot test rigs in which conversion, reaction rates, selectivit…"
+      },
+      {
+        "id": "MTH-001",
+        "name": "CFD",
+        "detail": "Computational fluid dynamics (CFD): numerical solution of the governing conservation equations for mass, momentum, energy and species on a discretised domain to…"
+      },
+      {
+        "id": "MTH-033",
+        "name": "HAZOP",
+        "detail": "Hazard and operability study (HAZOP): a structured, team-based qualitative hazard-identification method that applies guidewords to design intent at each node of…"
       }
     ],
     "technologies": [
@@ -8127,6 +8269,16 @@
         "id": "MTH-028",
         "name": "adsorption isotherms",
         "detail": "Adsorption isotherms: equilibrium relations q(p) or q(c) between the amount adsorbed per unit adsorbent (q) and the fluid-phase pressure/concentration at fixed…"
+      },
+      {
+        "id": "MTH-032",
+        "name": "TEA",
+        "detail": "Techno-economic analysis (TEA): structured estimation of capital and operating costs and economic metrics (e.g. levelised cost, NPV) for a technology/process, u…"
+      },
+      {
+        "id": "MTH-001",
+        "name": "CFD",
+        "detail": "Computational fluid dynamics (CFD): numerical solution of the governing conservation equations for mass, momentum, energy and species on a discretised domain to…"
       }
     ],
     "technologies": [
@@ -8292,6 +8444,11 @@
         "id": "MTH-021",
         "name": "XRD",
         "detail": "X-ray diffraction (XRD): measurement of X-rays scattered by a crystalline sample; peak positions give lattice spacings/phases via Bragg's law and peak intensiti…"
+      },
+      {
+        "id": "MTH-030",
+        "name": "reactor experimentation",
+        "detail": "Reactor experimentation: controlled experiments in laboratory reactors, electrochemical cells or pilot test rigs in which conversion, reaction rates, selectivit…"
       }
     ],
     "technologies": [],
@@ -8446,6 +8603,11 @@
         "id": "MTH-016",
         "name": "SHAP",
         "detail": "SHAP (SHapley Additive exPlanations): a post-hoc attribution method that assigns each input feature a contribution to a model's prediction, computed from Shaple…"
+      },
+      {
+        "id": "MTH-027",
+        "name": "chromatography",
+        "detail": "Chromatography: separation of mixture components by differential partitioning between a moving mobile phase and a stationary phase, producing retention-separate…"
       }
     ],
     "technologies": [],
@@ -8603,9 +8765,14 @@
         "detail": "Surrogate model: a fast, data-derived approximation of an expensive input-output map (simulation or experiment), used in place of the original whenever repeated…"
       },
       {
-        "id": "MTH-030",
-        "name": "reactor experimentation",
-        "detail": "Reactor experimentation: controlled experiments in laboratory reactors, electrochemical cells or pilot test rigs in which conversion, reaction rates, selectivit…"
+        "id": "MTH-018",
+        "name": "active learning",
+        "detail": "Active learning: a data-acquisition strategy in which the model itself selects the most informative next experiments/samples (typically by uncertainty or expect…"
+      },
+      {
+        "id": "MTH-011",
+        "name": "CNN/Transformer",
+        "detail": "Convolutional neural networks (CNNs) and Transformers: deep-learning architectures for high-dimensional structured data — CNNs exploit local spatial/temporal pa…"
       }
     ],
     "technologies": [
@@ -8668,7 +8835,7 @@
         "id": "MTH-030",
         "name": "reactor experimentation",
         "detail": "Reactor experimentation: controlled experiments in laboratory reactors, electrochemical cells or pilot test rigs in which conversion, reaction rates, selectivit…",
-        "registered": true
+        "registered": false
       }
     ],
     "doc_technologies": [
@@ -8686,12 +8853,13 @@
       }
     ],
     "doc_methods_unregistered": [
-      "MTH-008"
+      "MTH-008",
+      "MTH-030"
     ],
     "doc_technologies_unregistered": [
       "TEC-003"
     ],
-    "registered_method_count": 8,
+    "registered_method_count": 7,
     "registered_technology_count": 1,
     "trends": [],
     "trend_count": 0,
@@ -8787,11 +8955,6 @@
     ],
     "technologies": [
       {
-        "id": "TEC-004",
-        "name": "packed column",
-        "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
-      },
-      {
         "id": "TEC-005",
         "name": "agitated extractor",
         "detail": "Agitated extractor: a liquid-liquid extraction contactor with mechanical agitation (mixer-settler units, stirred/pulsed columns, rotating-disc contactors) that…"
@@ -8862,7 +9025,7 @@
         "id": "TEC-004",
         "name": "packed column",
         "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…",
-        "registered": true
+        "registered": false
       },
       {
         "id": "TEC-005",
@@ -8890,9 +9053,11 @@
       "MTH-029",
       "MTH-030"
     ],
-    "doc_technologies_unregistered": [],
+    "doc_technologies_unregistered": [
+      "TEC-004"
+    ],
     "registered_method_count": 3,
-    "registered_technology_count": 4,
+    "registered_technology_count": 3,
     "trends": [],
     "trend_count": 0,
     "trend_classifications": {},
@@ -9491,14 +9656,14 @@
         "id": "MTH-023",
         "name": "FTIR",
         "detail": "Fourier-transform infrared (FTIR) spectroscopy: measurement of infrared absorption bands of molecular vibrations, fingerprinted by an interferogram that is Four…"
+      },
+      {
+        "id": "MTH-027",
+        "name": "chromatography",
+        "detail": "Chromatography: separation of mixture components by differential partitioning between a moving mobile phase and a stationary phase, producing retention-separate…"
       }
     ],
     "technologies": [
-      {
-        "id": "TEC-001",
-        "name": "fluidized/spouted bed",
-        "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…"
-      },
       {
         "id": "TEC-004",
         "name": "packed column",
@@ -9559,7 +9724,7 @@
         "id": "TEC-001",
         "name": "fluidized/spouted bed",
         "detail": "Fluidized/spouted bed: a vessel in which an upward gas (or liquid) stream suspends solid particles so the bed behaves like a fluid, giving intense mixing and un…",
-        "registered": true
+        "registered": false
       },
       {
         "id": "TEC-004",
@@ -9575,9 +9740,11 @@
       }
     ],
     "doc_methods_unregistered": [],
-    "doc_technologies_unregistered": [],
+    "doc_technologies_unregistered": [
+      "TEC-001"
+    ],
     "registered_method_count": 7,
-    "registered_technology_count": 3,
+    "registered_technology_count": 2,
     "trends": [
       {
         "id": "TRD-0018",
@@ -9688,11 +9855,6 @@
         "detail": "Packed column: a vertical vessel filled with random or structured packing over which liquid flows down (and gas up) as thin films/droplets, providing large inte…"
       },
       {
-        "id": "TEC-013",
-        "name": "adsorbent contactor",
-        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
-      },
-      {
         "id": "TEC-014",
         "name": "digital-twin platform",
         "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…"
@@ -9759,7 +9921,7 @@
         "id": "TEC-013",
         "name": "adsorbent contactor",
         "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
-        "registered": true
+        "registered": false
       },
       {
         "id": "TEC-014",
@@ -9773,9 +9935,11 @@
       "MTH-003",
       "MTH-005"
     ],
-    "doc_technologies_unregistered": [],
+    "doc_technologies_unregistered": [
+      "TEC-013"
+    ],
     "registered_method_count": 5,
-    "registered_technology_count": 3,
+    "registered_technology_count": 2,
     "trends": [
       {
         "id": "TRD-0018",
@@ -9890,6 +10054,26 @@
         "id": "MTH-031",
         "name": "LCA",
         "detail": "Life cycle assessment (LCA): a standardised accounting (ISO 14040/14044 family) of the environmental burdens of a product/process over its whole life — raw mate…"
+      },
+      {
+        "id": "MTH-011",
+        "name": "CNN/Transformer",
+        "detail": "Convolutional neural networks (CNNs) and Transformers: deep-learning architectures for high-dimensional structured data — CNNs exploit local spatial/temporal pa…"
+      },
+      {
+        "id": "MTH-019",
+        "name": "XPS",
+        "detail": "X-ray photoelectron spectroscopy (XPS): a surface-analysis technique that irradiates a sample with X-rays and measures the kinetic energies of emitted photoelec…"
+      },
+      {
+        "id": "MTH-023",
+        "name": "FTIR",
+        "detail": "Fourier-transform infrared (FTIR) spectroscopy: measurement of infrared absorption bands of molecular vibrations, fingerprinted by an interferogram that is Four…"
+      },
+      {
+        "id": "MTH-034",
+        "name": "pinch analysis",
+        "detail": "Pinch analysis: a targeting method for heat-recovery networks that finds the minimum utility demand and the pinch point (where hot and cold composite curves tou…"
       }
     ],
     "technologies": [
@@ -10106,6 +10290,31 @@
         "id": "MTH-018",
         "name": "active learning",
         "detail": "Active learning: a data-acquisition strategy in which the model itself selects the most informative next experiments/samples (typically by uncertainty or expect…"
+      },
+      {
+        "id": "MTH-006",
+        "name": "RSM/DoE",
+        "detail": "Response surface methodology / design of experiments (RSM/DoE): the planned variation of process factors according to a statistical design, and fitting of a res…"
+      },
+      {
+        "id": "MTH-007",
+        "name": "ANOVA",
+        "detail": "Analysis of variance (ANOVA): a statistical method that partitions the total variation in a response among factors and error, testing whether factor effects are…"
+      },
+      {
+        "id": "MTH-008",
+        "name": "PCA",
+        "detail": "Principal component analysis (PCA): a linear latent-variable method that re-expresses correlated measured variables as a smaller set of uncorrelated principal c…"
+      },
+      {
+        "id": "MTH-009",
+        "name": "PLS",
+        "detail": "Partial least squares (PLS): a latent-variable regression that constructs components maximising covariance between predictor (X) and response (Y) blocks, enabli…"
+      },
+      {
+        "id": "MTH-030",
+        "name": "reactor experimentation",
+        "detail": "Reactor experimentation: controlled experiments in laboratory reactors, electrochemical cells or pilot test rigs in which conversion, reaction rates, selectivit…"
       }
     ],
     "technologies": [
@@ -10302,18 +10511,7 @@
     ],
     "question_count": 8,
     "methods": [],
-    "technologies": [
-      {
-        "id": "TEC-011",
-        "name": "microfluidic chip",
-        "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
-      },
-      {
-        "id": "TEC-013",
-        "name": "adsorbent contactor",
-        "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…"
-      }
-    ],
+    "technologies": [],
     "doc_methods": [
       {
         "id": "MTH-003",
@@ -10327,21 +10525,24 @@
         "id": "TEC-011",
         "name": "microfluidic chip",
         "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…",
-        "registered": true
+        "registered": false
       },
       {
         "id": "TEC-013",
         "name": "adsorbent contactor",
         "detail": "Adsorbent contactor: equipment that brings a fluid into contact with a solid adsorbent to capture target species — fixed/moving beds operated in pressure- or te…",
-        "registered": true
+        "registered": false
       }
     ],
     "doc_methods_unregistered": [
       "MTH-003"
     ],
-    "doc_technologies_unregistered": [],
+    "doc_technologies_unregistered": [
+      "TEC-011",
+      "TEC-013"
+    ],
     "registered_method_count": 0,
-    "registered_technology_count": 2,
+    "registered_technology_count": 0,
     "trends": [],
     "trend_count": 0,
     "trend_classifications": {},
@@ -10697,6 +10898,21 @@
         "id": "MTH-008",
         "name": "PCA",
         "detail": "Principal component analysis (PCA): a linear latent-variable method that re-expresses correlated measured variables as a smaller set of uncorrelated principal c…"
+      },
+      {
+        "id": "MTH-009",
+        "name": "PLS",
+        "detail": "Partial least squares (PLS): a latent-variable regression that constructs components maximising covariance between predictor (X) and response (Y) blocks, enabli…"
+      },
+      {
+        "id": "MTH-006",
+        "name": "RSM/DoE",
+        "detail": "Response surface methodology / design of experiments (RSM/DoE): the planned variation of process factors according to a statistical design, and fitting of a res…"
+      },
+      {
+        "id": "MTH-030",
+        "name": "reactor experimentation",
+        "detail": "Reactor experimentation: controlled experiments in laboratory reactors, electrochemical cells or pilot test rigs in which conversion, reaction rates, selectivit…"
       }
     ],
     "technologies": [],
@@ -10878,11 +11094,6 @@
         "detail": "Microfluidic chip: a planar device with micro-scale channels (typically 10-500 micrometres) that transports, mixes and reacts fluids under controlled laminar fl…"
       },
       {
-        "id": "TEC-012",
-        "name": "3D printer",
-        "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…"
-      },
-      {
         "id": "TEC-014",
         "name": "digital-twin platform",
         "detail": "Digital-twin platform: a coupled software system that maintains a live, model-based representation of a physical asset/process — fed by sensor data, updated by…"
@@ -10925,7 +11136,7 @@
         "id": "TEC-012",
         "name": "3D printer",
         "detail": "3D printer: additive-manufacturing equipment that builds objects layer-by-layer from a digital model (extrusion, vat photopolymerisation, powder-bed fusion, jet…",
-        "registered": true
+        "registered": false
       },
       {
         "id": "TEC-014",
@@ -10935,9 +11146,11 @@
       }
     ],
     "doc_methods_unregistered": [],
-    "doc_technologies_unregistered": [],
+    "doc_technologies_unregistered": [
+      "TEC-012"
+    ],
     "registered_method_count": 4,
-    "registered_technology_count": 3,
+    "registered_technology_count": 2,
     "trends": [
       {
         "id": "TRD-0020",

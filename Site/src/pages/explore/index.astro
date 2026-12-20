@@ -204,9 +204,13 @@ const appChips = [...(vocab.applications as any[])]
       }
       const groups = new Map<string, any[]>();
       for (const e of available) { if (!groups.has(e.rel)) groups.set(e.rel, []); groups.get(e.rel)!.push(e); }
+      // Iteration 96 (I95-F01): surface the student's discovery questions
+      // first — topics, methods, technologies and related fields before
+      // people and publications. Group order is by label prefix below.
       const STEP_ORDER = ['Subfields', 'Other subfields', 'Parent research field', 'Research topics',
-        'Faculty', 'Publications', 'Trend', 'Related fields', 'Methods', 'Technologies',
-        'Fields in this domain', 'Fields', 'Claims', 'Sources', 'Questions', 'Topics'];
+        'Methods', 'Technologies', 'Processes', 'Related processes', 'Related fields',
+        'Fields in this domain', 'Fields', 'Questions', 'Topics', 'Trend',
+        'Faculty', 'Publications', 'Claims', 'Sources'];
       const orderedGroups = Array.from(groups.entries()).sort((a, b) => {
         const rank = (label: string) => {
           const i = STEP_ORDER.findIndex(k => label.startsWith(k));
@@ -214,13 +218,30 @@ const appChips = [...(vocab.applications as any[])]
         };
         return rank(a[0]) - rank(b[0]) || a[0].localeCompare(b[0]);
       });
-      stepsEl.innerHTML = orderedGroups.map(([rel, items]) =>
-        `<section class="step-group"><h3>${esc(rel)} <span class="mono small muted">${items.length}</span></h3><div class="step-options">` +
-        items.map(e => `<button type="button" class="step-option" data-id="${esc(e.id)}">
+      // Iteration 96 (I95-F01): cap long groups (publications can exceed
+      // 40) with an explicit "show all" control; the heading count always
+      // shows the full total, and nothing is silently hidden.
+      const GROUP_CAP = 10;
+      stepsEl.innerHTML = orderedGroups.map(([rel, items]) => {
+        const shown = items.slice(0, GROUP_CAP);
+        const extra = items.slice(GROUP_CAP);
+        const btn = (e: any, idx: number) => `<button type="button" class="step-option${idx >= GROUP_CAP ? ' step-extra' : ''}" data-id="${esc(e.id)}"${idx >= GROUP_CAP ? ' hidden' : ''}>
           <span>${esc(nodes[e.id]?.title || e.id)}</span>
           <span class="badge">${esc(TYPE_LABELS[nodes[e.id]?.type] || nodes[e.id]?.type || '')}</span>
           ${e.note ? `<span class="small muted">${esc(e.note)}</span>` : ''}
-        </button>`).join('') + '</div></section>').join('');
+        </button>`;
+        return `<section class="step-group"><h3>${esc(rel)} <span class="mono small muted">${items.length}</span></h3><div class="step-options">` +
+          shown.map((e, i) => btn(e, i)).join('') + extra.map((e, i) => btn(e, GROUP_CAP + i)).join('') +
+          (extra.length ? `<button type="button" class="button step-more" aria-expanded="false">Show all ${items.length} in this group (${extra.length} more)</button>` : '') +
+          '</div></section>';
+      }).join('');
+      stepsEl.querySelectorAll<HTMLButtonElement>('.step-more').forEach(b => b.addEventListener('click', () => {
+        const group = b.closest('.step-group');
+        group?.querySelectorAll<HTMLElement>('.step-extra').forEach(el => { el.hidden = false; });
+        b.setAttribute('aria-expanded', 'true');
+        b.textContent = 'Showing all — group expanded';
+        (b as HTMLButtonElement).disabled = true;
+      }));
       stepsEl.querySelectorAll<HTMLButtonElement>('.step-option').forEach(b => b.addEventListener('click', () => {
         const id = b.dataset.id!;
         if (path.includes(id)) return;

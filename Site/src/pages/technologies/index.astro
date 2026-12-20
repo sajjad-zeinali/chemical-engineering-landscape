@@ -6,7 +6,9 @@ import relations from '../../data/relations.json';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const techs = [...(vocab.technologies as any[])].sort((a: any, b: any) => String(a.name).localeCompare(String(b.name)));
 const short = (t: any, n = 170) => { const s = String(t || '').replace(/\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]/g, '').trim().replace(/\s+/g, ' '); return s.length > n ? s.slice(0, n).replace(/\s+\S*$/, '') + '…' : s; };
-const fieldCount = (mid: string) => new Set((relations as any[]).filter(r => r.to_id === mid && r.from_id.startsWith('FLD-')).map(r => r.from_id)).size;
+// Iteration 96 (I95-F06): only typed employs_technology relations count as
+// a field registering this technology (related_to edges do not).
+const fieldCount = (mid: string) => new Set((relations as any[]).filter(r => r.relation === 'employs_technology' && r.to_id === mid && r.from_id.startsWith('FLD-')).map(r => r.from_id)).size;
 ---
 <BaseLayout title="Technologies" crumbs={[{label:'Fields',href:'taxonomy/'},{label:'Technologies'}]} description="Browse every registered engineering technology in the collection, with the fields that register it.">
   <h1>Engineering technologies</h1>

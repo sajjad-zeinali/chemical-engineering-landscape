@@ -1,6 +1,6 @@
 # Phase 4 Website Validation Report
 
-**Generated:** 2026-12-19
+**Generated:** 2026-12-20
 
 ## Checks
 
@@ -12,15 +12,15 @@
 - **faculty pages:** 101 / 101
 - **trend pages:** 22 / 22
 - **topic pages:** 248 / 248
-- **method pages:** 56 / 56
+- **method pages:** 60 / 60
 - **publication pages:** 218 / 218
-- **Internal links checked:** 164011
-- **Search index entries (manifest total):** 3003
-- **Search record types:** {'domain': 9, 'field': 67, 'subfield': 301, 'topic': 248, 'question': 406, 'faculty': 101, 'publication': 218, 'trend': 22, 'claim': 1001, 'source': 519, 'method': 56, 'technology': 14, 'application': 9, 'process': 10, 'guide': 22}
-- **Search shard records verified:** 3003
-- **Evidence Explorer HTML bytes:** 155618
+- **Internal links checked:** 164663
+- **Search index entries (manifest total):** 3013
+- **Search record types:** {'domain': 9, 'field': 67, 'subfield': 301, 'topic': 248, 'question': 406, 'faculty': 101, 'publication': 218, 'trend': 22, 'claim': 1005, 'source': 521, 'method': 60, 'technology': 14, 'application': 9, 'process': 10, 'guide': 22}
+- **Search shard records verified:** 3013
+- **Evidence Explorer HTML bytes:** 156541
 - **Search manifest bytes:** 2666
-- **Sitemap URLs:** 2995
+- **Sitemap URLs:** 3005
 - **Client-side external URLs found:** 0
 - **TF-01 researcher links (guide vs link table):** 10 / 10
 - **EM-01 claims direct/subfield/linked:** 9/3/12

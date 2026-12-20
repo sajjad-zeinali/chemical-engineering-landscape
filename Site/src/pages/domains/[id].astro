@@ -20,8 +20,11 @@ const subs = domFields.reduce((n, f) => n + (f.indicative_subfields || []).lengt
 const tops = (topics as any[]).filter(t => fidSet.has(t.field_id)).length;
 const people = new Set((links as any[]).filter(l => fidSet.has(l.field_id)).map(l => l.faculty_id)).size;
 const trs = (trends as any[]).filter(t => t.domain_id === item.id);
+// Iteration 96 (I95-F06): typed relations only — MTH- targets via
+// uses_method, TEC- targets via employs_technology (no prefix matching
+// over unrelated related_to edges).
 const relTargets = (prefix: string) => Array.from(new Set((relations as any[])
-  .filter(r => fidSet.has(r.from_id) && r.to_id.startsWith(prefix)).map(r => r.to_id)))
+  .filter(r => (prefix === 'MTH-' ? r.relation === 'uses_method' : r.relation === 'employs_technology') && fidSet.has(r.from_id) && r.to_id.startsWith(prefix)).map(r => r.to_id)))
   .map(id => (vocab as any).methods.concat((vocab as any).technologies).find((m: any) => m.id === id))
   .filter(Boolean).sort((a: any, b: any) => String(a.name).localeCompare(String(b.name)));
 const meths = relTargets('MTH-');

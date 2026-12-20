@@ -51,8 +51,9 @@ const fieldFacultyIds = (links as any[]).filter(l => l.field_id === field.id).ma
 const fieldFaculty = Array.from(new Set(fieldFacultyIds)).map(id => (faculty as any[]).find(f => f.id === id)).filter(Boolean).slice(0, 5);
 const activePubIds = Array.from(new Set((publinks as any[]).filter(l => !l.exclude_from_active_statistics && fieldFacultyIds.includes(l.faculty_id)).map(l => l.publication_id)));
 const fieldPubs = activePubIds.map(id => (pubs as any[]).find(p => p.id === id)).filter(Boolean).slice(0, 4);
-const methodIds = Array.from(new Set((relations as any[]).filter(r => r.from_id === field.id && r.to_id.startsWith('MTH-')).map(r => r.to_id))).slice(0, 6);
-const techIds = Array.from(new Set((relations as any[]).filter(r => r.from_id === field.id && r.to_id.startsWith('TEC-')).map(r => r.to_id))).slice(0, 6);
+// Iteration 96 (I95-F06): typed relations only (parent-field context).
+const methodIds = Array.from(new Set((relations as any[]).filter(r => r.relation === 'uses_method' && r.from_id === field.id && r.to_id.startsWith('MTH-')).map(r => r.to_id))).slice(0, 6);
+const techIds = Array.from(new Set((relations as any[]).filter(r => r.relation === 'employs_technology' && r.from_id === field.id && r.to_id.startsWith('TEC-')).map(r => r.to_id))).slice(0, 6);
 const methodRows = methodIds.map(id => { const m = (vocab.methods as any[]).find(x => x.id === id); return m ? { id, name: m.name, detail: stripBrackets(m.definition || '') } : null; }).filter(Boolean);
 const hasContext = fieldTopics.length > 0 || methodRows.length > 0 || techIds.length > 0 || fieldFaculty.length > 0 || fieldPubs.length > 0;
 const sectionCAnchor = 'c-subfields-and-research-topics';

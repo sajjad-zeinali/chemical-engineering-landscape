@@ -55,8 +55,8 @@
     },
     {
       "path": "STATUS_SEMANTICS.md",
-      "bytes": 14716,
-      "sha256": "3c66f638702e322c3fe00c52df8981e5edea56b4ac4a012c411a942532c15b33"
+      "bytes": 15996,
+      "sha256": "8b8a9fed42e236ccd2d454b1659591b377b63f9169c2e59c2c54c488d4fe8d97"
     },
     {
       "path": "VERSION.json",
@@ -515,8 +515,8 @@
     },
     {
       "path": "registry/relations.jsonl",
-      "bytes": 267746,
-      "sha256": "09422dd79f74842d84a2263cb5aaa000007a70c3b43564d1dbb1bade6193caeb"
+      "bytes": 268973,
+      "sha256": "28f05311de8fd9ec5d70c284a216ade8e87c112c5f0269f4134bddd1f61fbdda"
     },
     {
       "path": "registry/source_crosswalk.json",

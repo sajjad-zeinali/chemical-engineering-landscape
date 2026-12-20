@@ -345,6 +345,22 @@ a.xref-id:hover, a.xref-id:focus-visible { text-decoration: underline; text-unde
   text-align: left; padding: 10px 12px; background: var(--bg-elev);
 }
 .step-option:hover { border-color: var(--accent); }
+/* Iteration 96 (I95-F01): capped trail groups — hidden extras stay hidden
+   ([hidden] would otherwise lose to display:flex above) until expanded. */
+.step-option[hidden] { display: none !important; }
+.step-more { justify-self: start; }
+/* Iteration 96 (I95-F02): static flowchart rendering (mermaid-static). */
+.flow-figure { margin: 16px 0; border: 1px solid var(--border); border-radius: 8px; padding: 14px; background: var(--bg-elev); }
+.flow-figure figcaption { color: var(--muted); font-size: .85rem; margin-bottom: 12px; }
+.flow-component { margin: 14px 0; }
+.flow-steps { list-style: none; margin: 0; padding: 0; }
+.flow-steps > li { margin: 0; }
+.flow-node { border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; background: var(--bg-elev-2, var(--bg-elev)); }
+.flow-decision { border-color: var(--accent); border-width: 2px; }
+.flow-node-kind { color: var(--accent); font-weight: 600; }
+.flow-arrow { text-align: center; color: var(--muted); line-height: 1.4; }
+.flow-edges { color: var(--muted); font-size: .85rem; margin: 6px 0 0 18px; padding: 0; }
+.flow-source { margin-top: 12px; }
 
 footer.site-footer { border-top: 1px solid var(--border); padding: 24px 0; color: var(--muted); font-size: .82rem; }
 .footer-nav { display: flex; flex-wrap: wrap; gap: 6px 14px; list-style: none; padding: 0; margin: 0 0 12px; }

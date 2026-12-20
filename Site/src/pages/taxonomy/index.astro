@@ -15,7 +15,8 @@ function domainSummary(id: string) {
   const set = new Set(ids);
   const subs = (fields as any[]).filter(f => f.domain_id === id).reduce((n, f) => n + (f.indicative_subfields || []).length, 0);
   const tops = (topics as any[]).filter(t => set.has(t.field_id)).length;
-  const meths = new Set((relations as any[]).filter(r => set.has(r.from_id) && r.to_id.startsWith('MTH-')).map(r => r.to_id)).size;
+  // Iteration 96 (I95-F06): typed uses_method relations only.
+  const meths = new Set((relations as any[]).filter(r => r.relation === 'uses_method' && set.has(r.from_id) && r.to_id.startsWith('MTH-')).map(r => r.to_id)).size;
   const people = new Set((links as any[]).filter(l => set.has(l.field_id)).map(l => l.faculty_id)).size;
   const trs = (trends as any[]).filter(t => t.domain_id === id).length;
   return `${ids.length} fields · ${subs} indicative subfields · ${tops} topics · ${meths} registered methods · ${people} mapped researchers · ${trs} trend signals`;

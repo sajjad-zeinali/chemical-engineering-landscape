@@ -5,21 +5,33 @@ import vocab from '../../data/vocab.json';
 import relations from '../../data/relations.json';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const KIND_ORDER = ['computational', 'analytical', 'experimental', 'data-driven', 'other'];
-const kinds = KIND_ORDER.filter(k => (vocab.methods as any[]).some((m: any) => (m.kind || 'other') === k));
-const extraKinds = Array.from(new Set((vocab.methods as any[]).map((m: any) => m.kind || 'other'))).filter(k => !kinds.includes(k));
+// Iteration 96 (I95-F05): presentation grouping only. The CFD-family
+// simulation methods (MTH-001..005) carry the vocabulary kind "other" in
+// the release, which filed the collection's most-used computational
+// methods under "other methods". They are grouped with computational
+// methods here for discoverability; the recorded kind is disclosed on
+// each such card and remains unchanged on the record pages. No records
+// are duplicated or reclassified in the data.
+const SIMULATION_IDS = new Set(['MTH-001', 'MTH-002', 'MTH-003', 'MTH-004', 'MTH-005']);
+const presentationKind = (m: any) => SIMULATION_IDS.has(m.id) ? 'computational' : (m.kind || 'other');
+const kinds = KIND_ORDER.filter(k => (vocab.methods as any[]).some((m: any) => presentationKind(m) === k));
+const extraKinds = Array.from(new Set((vocab.methods as any[]).map((m: any) => presentationKind(m)))).filter(k => !kinds.includes(k));
 const short = (t: any, n = 170) => { const s = String(t || '').replace(/\[(?:CLM|SRC|QST)-[A-Za-z0-9_-]+\]/g, '').trim().replace(/\s+/g, ' '); return s.length > n ? s.slice(0, n).replace(/\s+\S*$/, '') + '…' : s; };
-const fieldCount = (mid: string) => new Set((relations as any[]).filter(r => r.to_id === mid && r.from_id.startsWith('FLD-')).map(r => r.from_id)).size;
+// Iteration 96 (I95-F06): only typed uses_method relations count as a
+// field registering this method (related_to edges to a method record do not).
+const fieldCount = (mid: string) => new Set((relations as any[]).filter(r => r.relation === 'uses_method' && r.to_id === mid && r.from_id.startsWith('FLD-')).map(r => r.from_id)).size;
 ---
 <BaseLayout title="Methods" crumbs={[{label:'Fields',href:'taxonomy/'},{label:'Methods'}]} description="Browse every registered research method in the collection, grouped by its recorded kind, with the fields that register it.">
   <h1>Research methods</h1>
-  <p class="lede">{(vocab.methods as any[]).length} registered methods, grouped by the kind recorded in the collection’s vocabulary. Open a method to see its definition as recorded, the fields that register it, and educational explanations where they exist. For ways of investigating computational approaches specifically, start with the computational group or search “computational methods”.</p>
+  <p class="lede">{(vocab.methods as any[]).length} registered methods, grouped by computational approach and recorded kind. The CFD-family simulation methods (CFD, CFD-DEM, DEM, LBM, DNS/LES) are grouped under computational methods for discoverability; in the release vocabulary they carry the kind “other”, which is shown on their cards and record pages — grouping here changes presentation only, not the records. Open a method to see its definition as recorded, the fields that register it, and educational explanations where they exist.</p>
   {[...kinds, ...extraKinds].map((kind: string) => (
     <section aria-labelledby={'methods-' + kind}>
       <h2 id={'methods-' + kind}>{kind} methods</h2>
+      {kind === 'computational' && <p class="small muted">Includes the CFD-family simulation methods (MTH-001–MTH-005), recorded in the vocabulary with kind “other” and badged as computational simulation here.</p>}
       <div class="grid cols-2">
-        {(vocab.methods as any[]).filter((m: any) => (m.kind || 'other') === kind).sort((a: any, b: any) => String(a.name).localeCompare(String(b.name))).map((m: any) => (
+        {(vocab.methods as any[]).filter((m: any) => presentationKind(m) === kind).sort((a: any, b: any) => String(a.name).localeCompare(String(b.name))).map((m: any) => (
           <article class="card">
-            <div><span class="mono small muted">{m.id}</span> <span class="badge">{kind}</span></div>
+            <div><span class="mono small muted">{m.id}</span> <span class="badge">{SIMULATION_IDS.has(m.id) ? 'computational simulation' : kind}</span></div>
             <h3><a href={base + 'methods/' + m.id + '/'}>{m.name}</a></h3>
             {m.definition && <p>{short(m.definition)}</p>}
             <div class="small muted">{fieldCount(m.id)} field{fieldCount(m.id) === 1 ? '' : 's'} register this method</div>

@@ -27,8 +27,10 @@ const methodsByField: Record<string, string[]> = {};
 const techsByField: Record<string, string[]> = {};
 for (const r of relations as any[]) {
   if (!fieldById[r.from_id]) continue;
-  if (r.to_id.startsWith('MTH-')) (methodsByField[r.from_id] ||= []).push(r.to_id);
-  if (r.to_id.startsWith('TEC-')) (techsByField[r.from_id] ||= []).push(r.to_id);
+  // Iteration 96 (I95-F06): typed relations only, matching the "registered
+  // relations only" filter semantics stated on this page.
+  if (r.relation === 'uses_method' && r.to_id.startsWith('MTH-')) (methodsByField[r.from_id] ||= []).push(r.to_id);
+  if (r.relation === 'employs_technology' && r.to_id.startsWith('TEC-')) (techsByField[r.from_id] ||= []).push(r.to_id);
 }
 const facultyCountByField: Record<string, number> = {};
 for (const l of links as any[]) facultyCountByField[l.field_id] = (facultyCountByField[l.field_id] || 0) + 1;

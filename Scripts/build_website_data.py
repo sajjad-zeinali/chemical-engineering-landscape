@@ -420,7 +420,13 @@ fields_by_related = collections.defaultdict(list)
 for r in files["relations"]:
     relations_by_from[r["from_id"]].append(r["to_id"])
     relation_records_by_from[r["from_id"]].append(r)
-    if r["from_id"].startswith("FLD-"):
+    # Iteration 96 (I95-F06): fields_by_related feeds "fields using this
+    # method/technology" surfaces (search context, discovery reverse edges,
+    # compare registering fields). Only typed uses_method /
+    # employs_technology relations count as using; related_to edges that
+    # happen to target a method/technology record (e.g. validation-data
+    # provision) must not be presented as usage.
+    if r["from_id"].startswith("FLD-") and r.get("relation") in ("uses_method", "employs_technology"):
         fields_by_related[r["to_id"]].append(r["from_id"])
 
 linked_field_ids = {
@@ -857,6 +863,27 @@ RELATION_LABELS = {
     ("related_to", "PRC"): "Related processes",
 }
 
+# Iteration 96 (I95-F07): student-facing trail notes per relation type.
+# These explain the connection in neutral recorded terms; raw builder
+# provenance (confidence codes, source-row references, claim IDs, release
+# history) stays in the register/evidence surfaces, never in the trail.
+RELATION_NOTES = {
+    ("uses_method", "MTH"): "A method recorded for research in this field.",
+    ("employs_technology", "TEC"): "A technology recorded as employed in this field.",
+    ("related_to", "FLD"): "Recorded as a related field in this field's cross-references.",
+    ("related_to", "TOP"): "Recorded as a related research topic for this field.",
+    ("related_to", "PRC"): "Recorded as a related process for this field.",
+    ("implemented_as", "PRC"): "Recorded as an industrial process implemented in this field.",
+    ("subset_of", "SUB"): "Recorded as a subfield of this field.",
+}
+
+# Iteration 96 (I95-F01): document-named (unregistered) methods/technologies
+# are valid discovery context and must surface in the trail — most visibly
+# for FLD-EM-02, whose simulation methods exist only as Section D mentions.
+# They are labelled as document mentions, never as registered relations.
+_disc_vocab_method_ids = {m["id"] for m in files["vocab"].get("methods", [])}
+_disc_vocab_tech_ids = {m["id"] for m in files["vocab"].get("technologies", [])}
+
 for f in files["fields"]:
     fid = f["id"]
     subs = f.get("indicative_subfields", [])
@@ -885,12 +912,29 @@ for f in files["fields"]:
     for t in trends_by_field[fid]:
         add_discovery_edge(fid, t["id"], "Trend signals mentioning this field")
     for r in relation_records_by_from[fid]:
-        label = RELATION_LABELS.get((r.get("relation", ""), r["to_id"].split("-")[0]))
+        _rel_key = (r.get("relation", ""), r["to_id"].split("-")[0])
+        label = RELATION_LABELS.get(_rel_key)
         if label:
-            note = "Confidence: " + str(r.get("confidence", ""))
-            if r.get("notes"):
-                note += "; " + str(r["notes"])
-            add_discovery_edge(fid, r["to_id"], label, note)
+            # Iteration 96 (I95-F07): neutral student-facing note; the raw
+            # confidence/notes provenance is not rendered in the trail.
+            add_discovery_edge(fid, r["to_id"], label, RELATION_NOTES.get(_rel_key, ""))
+    # Iteration 96 (I95-F01): document-named methods/technologies (Section
+    # D/E mentions without a registered relation), labelled as mentions.
+    _doc_path = os.path.join(fields_md_dir, fid + ".md")
+    if os.path.exists(_doc_path):
+        _doc_text = open(_doc_path, encoding="utf-8").read()
+        _reg_m = {r["to_id"] for r in relation_records_by_from[fid] if r.get("relation") == "uses_method"}
+        _reg_t = {r["to_id"] for r in relation_records_by_from[fid] if r.get("relation") == "employs_technology"}
+        for _mid in sorted(_expand_shorthand_ids(_md_section(_doc_text, "D"), "MTH", _disc_vocab_method_ids) - _reg_m):
+            add_discovery_edge(fid, _mid, "Methods named in this field's document (not registered)",
+                               "Named in Section D of the field document; no registered uses_method relation in this release.")
+            add_discovery_edge(_mid, fid, "Fields whose documents name this method (not registered)",
+                               "Named in the field document; no registered uses_method relation in this release.")
+        for _tid in sorted(_expand_shorthand_ids(_md_section(_doc_text, "E"), "TEC", _disc_vocab_tech_ids) - _reg_t):
+            add_discovery_edge(fid, _tid, "Technologies named in this field's document (not registered)",
+                               "Named in Section E of the field document; no registered employs_technology relation in this release.")
+            add_discovery_edge(_tid, fid, "Fields whose documents name this technology (not registered)",
+                               "Named in the field document; no registered employs_technology relation in this release.")
     for c in claims_by_target[fid]:
         add_discovery_edge(fid, c["id"], "Claims registered for this field",
                            "Evidence status: " + str(claim_status.get(c["id"], "")))
@@ -899,8 +943,10 @@ for f in files["fields"]:
 # same recorded relations used for field->process edges above.
 for _r in files["relations"]:
     if str(_r.get("to_id", "")).startswith("PRC-") and str(_r.get("from_id", "")).startswith("FLD-"):
+        # Iteration 96 (I95-F07): neutral wording; raw relation codes stay
+        # on the evidence surface.
         add_discovery_edge(_r["to_id"], _r["from_id"], "Field recorded with this process",
-                           "Relation: " + str(_r.get("relation", "")))
+                           "Recorded in the relation register for this process.")
 
 for t in files["topics"]:
     for qid in t.get("question_ids") or []:
@@ -1024,22 +1070,32 @@ for f in files["fields"]:
             if q:
                 q_rows.append({"id": qid, "statement": short(q.get("statement", ""), 110),
                                "status": q.get("status", "")})
-    method_ids = [x for x in relations_by_from[fid] if x.startswith("MTH-")]
-    tech_ids = [x for x in relations_by_from[fid] if x.startswith("TEC-")]
+    # Iteration 96 (I95-F06): registered methods/technologies are typed
+    # relations only (uses_method / employs_technology). Prefix matching
+    # counted related_to edges targeting MTH/TEC records (e.g. validation-
+    # data provision in FLD-EM-02) as registered usage. Order-preserving
+    # dedupe; no cap (Iteration 96, I95-F04: rows must match the count).
+    method_ids = list(dict.fromkeys(r["to_id"] for r in relation_records_by_from[fid]
+                                     if r.get("relation") == "uses_method"))
+    tech_ids = list(dict.fromkeys(r["to_id"] for r in relation_records_by_from[fid]
+                                   if r.get("relation") == "employs_technology"))
     # Iteration 84: reuse the module-level lookups built above instead
     # of rebuilding identical dicts on every field iteration.
     method_lookup = _method_lookup_all
     tech_lookup = _tech_lookup_all
+    # Iteration 96 (I95-F04): no row cap — every registered method listed
+    # here renders on the field page, so rows and count always agree
+    # (max 11 per field in this release).
     method_rows = [{"id": x, "name": method_lookup.get(x, {}).get("name", x),
                     "detail": short(_detail_text(method_lookup.get(x, {}).get("definition", "")), 160)}
-                   for x in capids(method_ids, 6)]
+                   for x in method_ids]
     # Iteration 44 (R-02): vocabulary technologies carry "definition", not
     # "description"; reading the wrong key left every technology detail
     # empty ("no description recorded") despite recorded definitions.
     tech_rows = [{"id": x, "name": tech_lookup.get(x, {}).get("name", x),
                   "detail": short(_detail_text(tech_lookup.get(x, {}).get("definition", "")
                                                 or tech_lookup.get(x, {}).get("description", "")), 160)}
-                 for x in capids(tech_ids, 6)]
+                 for x in tech_ids]
     doc_text = ""
     _doc_path = os.path.join(fields_md_dir, fid + ".md")
     if os.path.exists(_doc_path):

@@ -1,6 +1,6 @@
 {
   "release_id": "CONTENT-RELEASE-1.11",
-  "release_manifest_sha256": "859aca2d358b76f42ea7e1a17bd3e81d5d1ed057559748975862156906a61a2d",
+  "release_manifest_sha256": "1dfd9065c0daa5799c3c64ac202d0f01b8e7206d2800b787b2b732096774911f",
   "freeze_id": "PHASE3-FREEZE-2026-12-12",
   "frozen_at": "2026-12-12T20:11:06",
   "taxonomy_version": "1.0",
@@ -18,7 +18,7 @@
     "claim_source_links": 1310,
     "topics": 248,
     "questions": 406,
-    "relations": 882,
+    "relations": 884,
     "faculty_field_links": 488,
     "tier_counts": {
       "SECONDARY": 215,

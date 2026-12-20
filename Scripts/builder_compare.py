@@ -398,8 +398,12 @@ def build_compare_index(out_dir, dump_compact, release_id, fields_md_dir):
             _covers = {"kind": "none", "text": "", "note": None}
         _lim_src = (_edu or {}).get("limitations") if _edu else ((_vocab_edu or {}).get("limitations"))
         _app_src = (_edu or {}).get("applications_display") if _edu else ((_vocab_edu or {}).get("applications"))
+        # Iteration 96 (I95-F06): registering fields are typed relations
+        # only (uses_method / employs_technology), matching the field-page
+        # registered lists; related_to edges to this record are not usage.
+        _exp_rel = "uses_method" if _kind == "method" else "employs_technology"
         _reg_fields = sorted({r["from_id"] for r in _crels
-                              if r.get("to_id") == _rec["id"] and str(r.get("from_id", "")).startswith("FLD-")})
+                              if r.get("relation") == _exp_rel and r.get("to_id") == _rec["id"] and str(r.get("from_id", "")).startswith("FLD-")})
         _reg_items = []
         for _fid2 in _reg_fields:
             _ff = _cfield.get(_fid2)

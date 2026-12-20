@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-20",
   "release_id": "CONTENT-RELEASE-1.11",
-  "release_manifest_sha256": "859aca2d358b76f42ea7e1a17bd3e81d5d1ed057559748975862156906a61a2d",
+  "release_manifest_sha256": "1dfd9065c0daa5799c3c64ac202d0f01b8e7206d2800b787b2b732096774911f",
   "files": [
     {
       "path": "Site/src/data/audit_semantics.json",
@@ -70,7 +70,7 @@
     },
     {
       "path": "Site/src/data/field_guides.json",
-      "sha256": "2cda8a483a807232af0235a5eb5ae6bea4053e5d1b8dfdc2855a3415d22df642",
+      "sha256": "6c3612d165d5d2b4035c57edcaf9996b5be90f12e992109e19c6e6b61fc4354d",
       "records": null
     },
     {
@@ -95,7 +95,7 @@
     },
     {
       "path": "Site/src/data/meta.json",
-      "sha256": "7ebd891dd1cec3a417afce9ea848bd8595e37ce12410dd5aaae69ab2536b8c79",
+      "sha256": "77506328f226e3603e6cded74eec6d1c4988d375301b71d61dc67af888f2ea47",
       "records": null
     },
     {
@@ -115,7 +115,7 @@
     },
     {
       "path": "Site/src/data/relations.json",
-      "sha256": "9a872e1f814ff36ab067e442b883a120dd43fe57d5b76f18e7a777bc77e91a99",
+      "sha256": "baf49644f082133983df230f7343a28f9f91fc867087b755db04a7b7affbad8d",
       "records": null
     },
     {
@@ -500,7 +500,7 @@
     },
     {
       "path": "Site/public/discovery-index.json",
-      "sha256": "b6ea52bad5394686b9661ea56789b56526f56964ac212a8afe0da9e814c83490",
+      "sha256": "4fc4b8caa1b79805d030b80b80dc36f3019301f4c93c02d06604b2f4858f70d5",
       "records": 2991
     },
     {
@@ -515,32 +515,32 @@
     },
     {
       "path": "Site/public/compare-index/field.json",
-      "sha256": "b3ad8596c84e9c42a78fcef6c10596e7ddb431a60c428afc21d36d7858ce81a5",
+      "sha256": "f169b7a35955ead4eb7ebaeb14f95723f691d2c6c815d979588688ddf50d8353",
       "records": null
     },
     {
       "path": "Site/public/compare-index/method.json",
-      "sha256": "b089e4df55d1af4c6d368f5a01c48cde90b1027a62945f42b5cb7456d5b4dd44",
+      "sha256": "df519b34917c16be0ee7822b07b03f966bd97416817991e6fcad452a3f93bfd5",
       "records": null
     },
     {
       "path": "Site/public/compare-index/question.json",
-      "sha256": "25d38682810d913d864f91cce35d3884db77642033f643c1a9d08f1b8b0fefcc",
+      "sha256": "7e2f798ca131d7ab249b9ec63620eca5c288d65cbaed36604e5ddcb9069b67ac",
       "records": null
     },
     {
       "path": "Site/public/compare-index/subfield.json",
-      "sha256": "0d37a33b06b0fa359326bdee920eec2eaec518da9aca00d128d6e64a3837ec52",
+      "sha256": "3e624c218fc466b3b010bfee21dee2d124e5c6ed89a89a19fe691d6ea42e1fe5",
       "records": null
     },
     {
       "path": "Site/public/compare-index/technology.json",
-      "sha256": "6d92ca9641cfcafa6b6c21a3061972ef8548f6f228888000c4fe6ed3ebed7867",
+      "sha256": "d354dc3a5011f66cb759c300297f973316cbc206e08a1b0751e65e513c170143",
       "records": null
     },
     {
       "path": "Site/public/compare-index/topic.json",
-      "sha256": "e7f73094c45846dfe703380b920670c913f47a50a7d6223e9727b27f2add8655",
+      "sha256": "a06c080c4aba18ce89274cbebcbf4ae4d73b76f21ad433c3d73757ad67189b4d",
       "records": null
     },
     {
@@ -565,17 +565,17 @@
     },
     {
       "path": "Site/public/search-index/field.json",
-      "sha256": "f9ce4b323cab5961b3ec7bb87ea579b201ac69650ad4d8274dde0b61eddc2dab",
+      "sha256": "ecb8930c44f7bf89e6f89c3c728c44715c86de05ed27b7c6425a1711b12ba684",
       "records": null
     },
     {
       "path": "Site/public/search-index/guide.json",
-      "sha256": "5f6373f87ea86b7f3006067eb5cdf60c55977829ccd7c6a6d85eafcafba390c7",
+      "sha256": "729b6ec74b6567e121bf801605a3f397f603de13ec1b700a0a455a8bb868f00b",
       "records": null
     },
     {
       "path": "Site/public/search-index/method.json",
-      "sha256": "070f43b8f6ca9a0af57e844f75da6c267400422361098f000706f8765ba77799",
+      "sha256": "ca091d9cb07a85605140e4b02d3a6e7a1178a8c88abc980a0c04e48b3aef279e",
       "records": null
     },
     {
@@ -605,7 +605,7 @@
     },
     {
       "path": "Site/public/search-index/technology.json",
-      "sha256": "ea793e973202343948fd42f9289278a19a7a7b944f213588c6d72de36199e3c7",
+      "sha256": "24e337f4560a1a0bb560ceaf7ec5b68dd0f859b14ec1e712cb0fcf0b75336890",
       "records": null
     },
     {
@@ -630,7 +630,7 @@
     },
     {
       "path": "Site/public/evidence-data/relations.json",
-      "sha256": "e40bc16538c5422b0f679ef238dfc42e8c8b7e7c86c28e04301fe821efe09e9e",
+      "sha256": "42582ed6f1a3be0b5047311207236996d297140f2f9d04339d42d0f1631ccced",
       "records": null
     },
     {
