@@ -4,6 +4,7 @@ import Badge from '../../components/Badge.astro';
 import faculty from '../../data/faculty.json';
 import fields from '../../data/fields.json';
 import links from '../../data/links.json';
+import pubs from '../../data/pubs.json';
 import meta from '../../data/meta.json';
 import { institutionLabel, tierLabel } from '../../lib/publicLabels';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
@@ -29,6 +30,26 @@ const attributionValues = Array.from(new Set((links as any[]).map(l => String(l.
 // Iteration 58 (AUD57-02): collection statistic lives HERE (aggregate
 // Finder context), recomputed from recorded signals — individual
 // profiles carry only their own counts (see Assumptions in profile text).
+// Iteration 142 (F-04): per-field relevance on filtered cards, derived only
+// from recorded mapping tiers and linked publication titles.
+const pubById: Record<string, any> = Object.fromEntries((pubs as any[]).map((p) => [p.id, p]));
+const tierOrder: Record<string, number> = { PRIMARY: 0, SECONDARY: 1, OCCASIONAL: 2 };
+const relevanceByFaculty: Record<string, Record<string, { tier: string; pubTitle?: string }>> = {};
+for (const f of faculty as any[]) {
+  const byField: Record<string, { tier: string; pubTitle?: string }> = {};
+  for (const key of ['primary_fields', 'secondary_fields', 'occasional_fields'] as const) {
+    for (const a of f[key] || []) {
+      const pubId = ((a.evidence || []) as string[])
+        .map((e) => String(e).match(/^(?:PUB:)?(PUB-\d+)$/)?.[1])
+        .find((id) => id && pubById[id]);
+      const candidate = { tier: a.tier, pubTitle: pubId ? pubById[pubId].title : undefined };
+      const prev = byField[a.field_id];
+      const rank = (x: { tier: string; pubTitle?: string }) => (tierOrder[x.tier] ?? 9) - (x.pubTitle ? 0.5 : 0);
+      if (!prev || rank(candidate) < rank(prev)) byField[a.field_id] = candidate;
+    }
+  }
+  relevanceByFaculty[f.id] = byField;
+}
 let primarySingleHitTotal = 0;
 let primaryLinkTotal = 0;
 for (const f of faculty as any[]) {
@@ -72,12 +93,14 @@ for (const f of faculty as any[]) {
         data-conf={Array.from(confByFaculty[p.id] || []).join(',')}
         data-attr={Array.from(attrByFaculty[p.id] || []).join(',')}
         data-cov={p.coverage_status || ''}
-        data-fields={fieldIds.join(',')}>
+        data-fields={fieldIds.join(',')}
+        data-relevance={JSON.stringify(relevanceByFaculty[p.id] || {})}>
         <div><span class="mono small muted">{p.id}</span> <Badge kind={p.university} text={p.university} /></div>
         <h2>{p.name}</h2>
         <p>{p.rank} · {p.department}</p>
         <div class="small muted">{p.primary_fields.length} primary · {p.secondary_fields.length} secondary · {p.occasional_fields.length} occasional</div>
         <div class="small muted">{fieldNames.slice(0, 3).join(' · ')}{fieldNames.length > 3 ? ` · +${fieldNames.length - 3} more` : ''}</div>
+        <div class="small" data-matched-relevance hidden></div>
         {p.coverage_status === 'NO_PUBLICATION_RECORD' && <Badge kind="partial" text="No linked publications recorded" />}
         {p.profile_url && <div class="small muted">University profile recorded ↗</div>}
         {p.orcid && <div class="small muted">ORCID recorded</div>}
@@ -95,10 +118,22 @@ for (const f of faculty as any[]) {
     const cov = document.getElementById('cov') as HTMLSelectElement;
     const count = document.getElementById('count')!;
     const cards = Array.from(document.querySelectorAll<HTMLElement>('.person'));
+    const tierLabels = { PRIMARY: 'Primary research connection', SECONDARY: 'Secondary research connection', OCCASIONAL: 'Occasional research connection' };
     function apply() {
       const term = q.value.trim().toLowerCase();
       let shown = 0;
       for (const c of cards) {
+        const relEl = c.querySelector<HTMLElement>('[data-matched-relevance]');
+        if (relEl) {
+          const entry = field.value ? (JSON.parse(c.dataset.relevance || '{}') as any)[field.value] : null;
+          if (entry) {
+            relEl.textContent = (tierLabels as any)[entry.tier] + ' · ' + (entry.pubTitle || 'No linked publication as direct evidence');
+            relEl.hidden = false;
+          } else {
+            relEl.textContent = '';
+            relEl.hidden = true;
+          }
+        }
         const tierOk = !tier.value || (tier.value === 'PRIMARY' ? c.dataset.primary === 'true' : tier.value === 'SECONDARY' ? c.dataset.secondary === 'true' : c.dataset.occasional === 'true');
         const ok = (!term || (c.dataset.text || '').includes(term)) &&
           (!uni.value || c.dataset.uni === uni.value) &&

@@ -74,11 +74,11 @@ const jsonLd = [
         <p>Browse {c.questions} registered research questions by domain, field, method or technology, and follow each to its sources and related researchers.</p>
         <span class="task-link">Explore research questions →</span>
       </a>
-      <a class="card task-card" href={base + 'evidence/'}>
-        <span class="task-step">04 · Evidence</span>
-        <h3>Inspect, verify and export evidence</h3>
-        <p>Trace claims to their sources and verification statuses, check documented contradictions, then cite or download the underlying datasets.</p>
-        <span class="task-link">Open the Evidence Explorer →</span>
+      <a class="card task-card" href={base + 'compare/'}>
+        <span class="task-step">04 · Compare</span>
+        <h3>Compare research directions</h3>
+        <p>Shortlist fields, topics or questions as you browse, then compare their scope, methods, applications and mapped researchers side by side. No rankings or recommendations.</p>
+        <span class="task-link">Open shortlist &amp; compare →</span>
       </a>
     </div>
     <p class="small muted">Prefer a guided path? <a href={base + 'explore/'}>Explore connections step by step →</a> · Know a name or term? <a href={base + 'search/'}>Search everything →</a> · Need the data itself? <a href={base + 'datasets/'}>Datasets &amp; exports</a></p>
@@ -126,8 +126,8 @@ const jsonLd = [
       const n = domainFields.length;
       const examples = domainFields.slice(0, 3).map((f: any) => f.name).join(' · ');
       return <a class="domain-card" style={`--domain-accent:${domainAccents[d.id] || '#62c6d6'}`} href={base + 'domains/' + d.id + '/'}>
-        <span class="mono small muted">{String(i + 1).padStart(2, '0')} · {d.id}</span>
-        <h3>{d.name}</h3>
+        <span class="mono small muted">{String(i + 1).padStart(2, '0')}</span>
+        <h3>{d.name} <span class="mono small muted">{d.id}</span></h3>
         <span class="small muted">Including {examples}{n > 3 ? '…' : ''}</span>
         <span class="domain-meta">{n} documented fields · see its fields →</span>
       </a>;

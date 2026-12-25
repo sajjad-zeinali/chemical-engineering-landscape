@@ -60,7 +60,7 @@ const fieldIndex = Object.fromEntries((fields as any[]).map((f) => [f.id, { doma
     <summary>How to read these questions — registered questions are not validated gaps</summary>
     <ul class="tight small">
       <li><strong>Registered question</strong> means the collection records this wording against a research topic. It is <strong>not</strong> proof that the question is novel, unexplored or a validated research gap.</li>
-      <li><strong>Status</strong> describes how far this collection documents an answer: <strong>Open</strong> ({statusCounts['OPEN'] || 0} questions) or <strong>Partly addressed</strong> ({statusCounts['PARTLY_ADDRESSED'] || 0}). Always check the linked sources before treating a question as an open problem.</li>
+      <li><strong>Status</strong> is the status recorded in this collection: <strong>Open</strong> ({statusCounts['OPEN'] || 0} questions) means the collection records no answer yet; <strong>Partly addressed</strong> ({statusCounts['PARTLY_ADDRESSED'] || 0}) means it documents part of an answer. Neither label by itself proves a problem is unsolved in the wider literature or is a validated research gap — check the linked sources. <a href={base + 'methodology/#question-status'}>What these labels mean →</a></li>
       <li><strong>Methods and technologies</strong> shown on a card belong to the parent <em>field</em> (release relation register), not to the individual question. The filters here use <strong>registered relations only</strong>; {fieldsWithNoRegisteredMethods === 0 ? 'every field has at least one registered method relation' : fieldsWithNoRegisteredMethods === 1 ? '1 field has no registered method relations although its document names methods in prose' : `${fieldsWithNoRegisteredMethods} fields have no registered method relations although their documents name methods in prose`} — those document-named methods are listed separately on the field page and are deliberately excluded from this filter. Absence of a registered relation is a collection-coverage fact, not a judgement that a method is irrelevant to the field.</li>
       <li><strong>Researchers</strong> are those mapped to the parent field at any evidence tier. A mapping is not a supervision recommendation; see each researcher page for tier, confidence and attribution.</li>
     </ul>
@@ -143,15 +143,15 @@ const fieldIndex = Object.fromEntries((fields as any[]).map((f) => [f.id, { doma
   </div>
 
   <script define:vars={{ fieldIndex }}>
-    const q = document.getElementById('q') as HTMLInputElement;
-    const domainSel = document.getElementById('domain') as HTMLSelectElement;
-    const fieldSel = document.getElementById('field') as HTMLSelectElement;
-    const statusSel = document.getElementById('status') as HTMLSelectElement;
-    const methodSel = document.getElementById('method') as HTMLSelectElement;
-    const techSel = document.getElementById('tech') as HTMLSelectElement;
-    const count = document.getElementById('count')!;
-    const emptyState = document.getElementById('empty-state')!;
-    const cards = Array.from(document.querySelectorAll<HTMLElement>('.question-item'));
+    const q = document.getElementById('q');
+    const domainSel = document.getElementById('domain');
+    const fieldSel = document.getElementById('field');
+    const statusSel = document.getElementById('status');
+    const methodSel = document.getElementById('method');
+    const techSel = document.getElementById('tech');
+    const count = document.getElementById('count');
+    const emptyState = document.getElementById('empty-state');
+    const cards = Array.from(document.querySelectorAll('.question-item'));
 
     function rebuildFields() {
       const current = fieldSel.value;
@@ -159,7 +159,7 @@ const fieldIndex = Object.fromEntries((fields as any[]).map((f) => [f.id, { doma
       const all = document.createElement('option');
       all.value = ''; all.textContent = 'All fields';
       fieldSel.appendChild(all);
-      for (const [id, info] of Object.entries(fieldIndex as Record<string, { domain: string; name: string }>)) {
+      for (const [id, info] of Object.entries(fieldIndex)) {
         if (domainSel.value && info.domain !== domainSel.value) continue;
         const o = document.createElement('option');
         o.value = id; o.textContent = `${id} — ${info.name}`;

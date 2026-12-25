@@ -131,6 +131,14 @@ def main():
         _expected_claims = sum(1 for _line in open(_claims_file, encoding="utf-8") if _line.strip())
         _rel_fields = load(_fields_file)
         _expected_subfields = sum(len(_f.get("indicative_subfields") or []) for _f in _rel_fields)
+        # Iteration 158 (F-09 Stage 3B release): migrated subfields (builder
+        # registry in subfield_migration.json) are intentionally not discovery
+        # nodes; expect canonical total minus migrated count, still exact.
+        try:
+            _mig = load(os.path.join(DATA, "subfield_migration.json"))
+            _expected_subfields -= len(_mig.get("migrated") or [])
+        except Exception:
+            pass
         if type_counts.get("subfield") != _expected_subfields or type_counts.get("claim") != _expected_claims:
             errors.append("Canonical node counts wrong: %d subfields (expected %d), %d claims (expected %d)" %
                           (type_counts.get("subfield", 0), _expected_subfields,

@@ -1,11 +1,11 @@
 {
   "release_id": "CONTENT-RELEASE-1.12",
-  "release_manifest_sha256": "57bbc773748b9738f25ec9d51573b9c176d9c8597467b0367b6ef25cece43369",
+  "release_manifest_sha256": "770d54681fc8629a43bc0d2b60036426a660f2238277e7b74faf03db90aae846",
   "freeze_id": "PHASE3-FREEZE-2026-12-12",
   "frozen_at": "2026-12-12T20:11:06",
   "taxonomy_version": "1.0",
   "vocabulary_version": "1.1",
-  "generated": "2026-12-20",
+  "generated": "2026-12-26",
   "data_source": "Data/Releases/CONTENT-RELEASE-1.12/",
   "counts": {
     "domains": 9,

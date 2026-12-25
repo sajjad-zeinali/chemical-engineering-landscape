@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import eduPkg from '../../data/educational-layer-1.2.json';
 import vocab from '../../data/vocab.json';
+import meta from '../../data/meta.json';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const pkg: any = eduPkg as any;
 const entries: any[] = pkg.entries || [];
@@ -47,7 +48,7 @@ const typeLabel: Record<string, string> = { worked_example: 'Worked example', co
       {t === 'comparison' && <p class="small muted">Each comparison answers one comparable question on stated criteria. Where methods are stages of one chain rather than alternatives, the guide says so instead of ranking them.</p>}
       {t === 'pathway' && <p class="small muted">Concept orderings that help you move between fields, methods and technologies. They are reading aids, not registered prerequisite relations.</p>}
       <ul class="clean">
-        {guideGroup(t).map((g: any) => <li><a href={base + 'guides/' + g.slug + '/'}>{g.title}</a> <span class="small muted">— {typeLabel[g.type]}</span>{g.correction_note && <div class="small status-note">Correction/clarification applied in this package — see the guide page.</div>}</li>)}
+        {guideGroup(t).map((g: any) => <li><a href={base + 'guides/' + g.slug + '/'}>{g.title}</a> <span class="small muted">— {typeLabel[g.type]}</span>{g.correction_note && <div class="small status-note">Correction or clarification applied — see the guide page.</div>}</li>)}
       </ul>
     </section>
   ))}
@@ -56,14 +57,12 @@ const typeLabel: Record<string, string> = { worked_example: 'Worked example', co
     <h2 id="not-made-heading">Comparisons deliberately not made</h2>
     <p class="small muted">The landscape does not publish league tables where the underlying evidence does not support one. Examples of refused comparisons:</p>
     <ul class="tight small">
-      {(pkg.comparisons_deliberately_not_made || []).map((r: string) => <li>{r}</li>)}
+      {(pkg.comparisons_deliberately_not_made || []).map((r: string) => <li>{r.replace(/\*\*/g, '')}</li>)}
     </ul>
   </section>
 
-  <p class="small muted">Source: Educational Layer 1.2 public package v{pkg.package_version} ({promoted.length} promoted entries,
-  {fragments.length} fragment drafts, {guides.length} guides), transferred from the audited Educational-Layer-1.2
-  under the public integration contract as amended at transfer. Explanations are attributed to that educational
-  layer; the canonical data release behind the rest of this site is CONTENT-RELEASE-1.11. Vocabulary methods and
-  technologies without an entry in this package are shown with their vocabulary definition from that release
-  rather than filled in.</p>
+  <p class="small muted">Source: Educational Layer 1.2 ({promoted.length} full explanations,
+  {fragments.length} draft explanations, {guides.length} guides). Explanations are attributed to that educational
+  layer; the canonical data release behind the rest of this site is {meta.release_id}. Methods and technologies
+  without an educational entry show their recorded vocabulary definition rather than invented content.</p>
 </BaseLayout>

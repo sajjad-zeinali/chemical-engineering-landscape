@@ -15,27 +15,40 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 // remains in the footer and on About. Iteration 66: the former rendered
 // HTML comment recording this rendered on every public page; the note
 // now lives here only, so public output carries no internal markers.
+// Iteration 141 (F-03): header follows the student journey; Guides and a clear
+// Shortlist & Compare link are primary, while Evidence/Institutions/Datasets
+// remain reachable from the clustered footer and contextual links.
 const nav = [
   { href: '', label: 'Overview', matches: [] },
-  { href: 'explore/', label: 'Explore', matches: [] },
+  { href: 'explore/', label: 'Explore', matches: ['explore/'] },
   { href: 'taxonomy/', label: 'Fields', matches: ['taxonomy/', 'fields/', 'domains/', 'subfields/', 'topics/', 'methods/', 'technologies/', 'applications/', 'processes/'] },
+  { href: 'guides/', label: 'Guides', matches: ['guides/'] },
+  { href: 'questions/', label: 'Questions', matches: ['questions/'] },
   { href: 'faculty/', label: 'Researchers', matches: ['faculty/', 'publications/'] },
-  { href: 'questions/', label: 'Research questions', matches: ['questions/'] },
-  { href: 'trends/', label: 'Trends', matches: ['trends/'] },
-  { href: 'institutions/', label: 'Institutions', matches: ['institutions/'] },
-  { href: 'evidence/', label: 'Evidence', matches: ['evidence/', 'claims/', 'sources/'] },
-  { href: 'search/', label: 'Search', matches: [] },
-  { href: 'about/', label: 'About', matches: ['about/', 'datasets/'] },
 ];
-const footerNav = [
-  { href: '', label: 'Overview' }, { href: 'explore/', label: 'Explore' },
-  { href: 'taxonomy/', label: 'Fields' }, { href: 'domains/', label: 'Domains' }, { href: 'methods/', label: 'Methods' }, { href: 'technologies/', label: 'Technologies' }, { href: 'applications/', label: 'Applications' }, { href: 'processes/', label: 'Industrial processes' }, { href: 'faculty/', label: 'Researchers' },
-  { href: 'questions/', label: 'Research questions' },
-  { href: 'institutions/', label: 'Institutions' }, { href: 'trends/', label: 'Research trends' },
-  { href: 'guides/', label: 'Guides' },
-  { href: 'evidence/', label: 'Evidence' }, { href: 'datasets/', label: 'Datasets & exports' },
-  { href: 'methodology/', label: 'Methodology' },
-  { href: 'search/', label: 'Search' }, { href: 'compare/', label: 'Shortlist & compare' }, { href: 'about/', label: 'About' },
+// Iteration 141 (F-12): footer keeps every remaining original route in four
+// compact clusters, with no duplicate destinations and no full header copy.
+const footerGroups = [
+  { label: 'Explore more', links: [
+    { href: 'domains/', label: 'Domains' },
+    { href: 'applications/', label: 'Application areas' },
+    { href: 'processes/', label: 'Industrial processes' },
+    { href: 'trends/', label: 'Research trends' },
+    { href: 'search/', label: 'Search everything' },
+  ] },
+  { label: 'Methods & technologies', links: [
+    { href: 'methods/', label: 'Methods' },
+    { href: 'technologies/', label: 'Technologies' },
+  ] },
+  { label: 'Evidence & data', links: [
+    { href: 'evidence/', label: 'Evidence Explorer' },
+    { href: 'institutions/', label: 'Institutional coverage' },
+    { href: 'datasets/', label: 'Datasets & exports' },
+    { href: 'methodology/', label: 'Methodology' },
+  ] },
+  { label: 'About', links: [
+    { href: 'about/', label: 'About & limitations' },
+  ] },
 ];
 const path = Astro.url.pathname;
 // Iteration 14: canonical + social metadata derived from the configured
@@ -96,8 +109,8 @@ const jsonLdBlocks = [breadcrumbLd, ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd
           return <a href={href} aria-current={active ? 'page' : undefined}>{n.label}</a>;
         })}
       </nav>
-      <a class="shortlist-link" href={base + 'compare/'}>
-        <span aria-hidden="true">Shortlist</span>
+      <a class="shortlist-link" href={base + 'compare/'} aria-current={path === base + 'compare/' ? 'page' : undefined}>
+        <span>Shortlist &amp; Compare</span>
         <span class="shortlist-count" data-shortlist-count aria-hidden="true">0</span>
         <span class="sr-only" data-shortlist-count-label>Shortlist: 0 of 6 maximum. Open shortlist and comparison.</span>
       </a>
@@ -113,10 +126,15 @@ const jsonLdBlocks = [breadcrumbLd, ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd
   </main>
   <footer class="site-footer">
     <div class="shell">
-      <nav aria-label="All sections">
-        <ul class="footer-nav">
-          {footerNav.map((n) => <li><a href={base + n.href}>{n.label}</a></li>)}
-        </ul>
+      <nav aria-label="All sections" class="footer-groups" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px 24px;margin-bottom:16px">
+        {footerGroups.map((group) => (
+          <div class="footer-group">
+            <h2 style="font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;margin:0 0 6px;color:var(--text-strong)">{group.label}</h2>
+            <ul class="footer-nav" style="display:block;margin:0">
+              {group.links.map((n) => <li style="display:block;margin:3px 0"><a href={base + n.href}>{n.label}</a></li>)}
+            </ul>
+          </div>
+        ))}
       </nav>
       <p>A curated map of chemical engineering research · {meta.taxonomy_version && `Taxonomy v${meta.taxonomy_version}`} · vocabulary v{meta.vocabulary_version} · data release <span class="mono">{meta.release_id}</span>. The counts here describe this collection; they do not measure scientific importance or research quality.</p>
       <p class="small"><a href="https://github.com/sajjad-zeinali/chemical-engineering-landscape" rel="noopener">GitHub repository ↗</a> · <a href="https://github.com/sajjad-zeinali/chemical-engineering-landscape/blob/main/CONTRIBUTING.md" rel="noopener">How corrections are reviewed ↗</a> · <a href="https://github.com/sajjad-zeinali/chemical-engineering-landscape/blob/main/CHANGELOG.md" rel="noopener">Changelog ↗</a></p>

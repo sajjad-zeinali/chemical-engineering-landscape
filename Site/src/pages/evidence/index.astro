@@ -127,6 +127,7 @@ const logIssues = (issues as any[]).filter((i: any) => provenanceLogIds.has(i.id
 
   <section id="questions" class="panel" data-section="questions">
     <h2>Research questions <span class="mono small muted">{(questions as any[]).length}</span></h2>
+    <p class="small muted">Badges show the status recorded in this collection — <strong>Open</strong> or <strong>Partly addressed</strong>. Neither label by itself proves a problem is unsolved or a validated research gap. <a href={base + 'methodology/#question-status'}>What these labels mean →</a></p>
     <ul class="clean" id="questions-list">{(questions as any[]).slice(0, FIRST_PAGE.questions).map((q: any) => <li class="frow" data-entity="questions" data-text={(q.id+' '+q.statement).toLowerCase()}><a href={base + 'questions/' + q.id + '/'}>{q.id}</a> — {q.statement} <Badge kind={q.status === 'OPEN' ? 'partial' : ''} text={questionStatusLabel(q.status || 'OPEN')} /></li>)}</ul>
     <p class="small muted"><span data-note="questions">Showing first {FIRST_PAGE.questions} of {(questions as any[]).length}. For thesis-oriented browsing, use the <a href={base + 'questions/'}>Research Question Explorer</a>.</span> <button type="button" class="show-more" data-target="questions">Show more questions</button></p>
   </section>

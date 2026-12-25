@@ -70,16 +70,22 @@ const docOnlyFieldRows = Object.entries(fieldGuides as any)
   </section>
 
   <h2>Fields that employ this technology</h2>
-  {fieldRows.length ? <ul class="clean">{fieldRows.map((r: any) => <li>
+  {fieldRows.length ? <>{fieldRows.length > 5 && <p class="small muted">First 5 of {fieldRows.length} fields, in register order (not a relevance ranking):</p>}<ul class="clean">{fieldRows.slice(0, 5).map((r: any) => <li>
     <a href={base + 'fields/' + r.field.id + '/'}>{r.field.name}</a> <span class="mono small muted">{r.field.id}</span>
     <div class="small muted">{r.domain?.name ?? ''} · {r.field.scope_design}</div>
     {r.relation?.note ? <div class="small status-note">Relation note: {r.relation.note}</div> : null}
-  </li>)}</ul> : <p class="muted">No field currently registers this technology in the relation table.</p>}
+  </li>)}</ul>{fieldRows.length > 5 && <details><summary>Show all {fieldRows.length} fields that employ this technology</summary><ul class="clean">{fieldRows.slice(5).map((r: any) => <li>
+    <a href={base + 'fields/' + r.field.id + '/'}>{r.field.name}</a> <span class="mono small muted">{r.field.id}</span>
+    <div class="small muted">{r.domain?.name ?? ''} · {r.field.scope_design}</div>
+    {r.relation?.note ? <div class="small status-note">Relation note: {r.relation.note}</div> : null}
+  </li>)}</ul></details>}</> : <p class="muted">No field currently registers this technology in the relation table.</p>}
 
   {docOnlyFieldRows.length > 0 && <>
     <h2>Also named in field documents (not registered)</h2>
-    <p class="small muted">These fields' Section E explicitly names this technology by ID, but no <span class="mono">employs_technology</span> relation is registered for them in {meta.release_id}. Document-derived mentions are shown separately so the register stays honest and the document stays readable.</p>
-    <ul class="clean">{docOnlyFieldRows.map((r: any) => <li><a href={base + 'fields/' + r.field.id + '/'}>{r.field.name}</a> <span class="mono small muted">{r.field.id}</span><div class="small muted">{r.domain?.name ?? ''}</div></li>)}</ul>
+    <p class="small muted">These fields' Section E explicitly names this technology by ID, but no technology relationship is registered for them in {meta.release_id}. Document-derived mentions are shown separately so the register stays honest and the document stays readable.</p>
+    {docOnlyFieldRows.length > 5 && <p class="small muted">First 5 of {docOnlyFieldRows.length} fields, in register order (not a relevance ranking):</p>}
+    <ul class="clean">{docOnlyFieldRows.slice(0, 5).map((r: any) => <li><a href={base + 'fields/' + r.field.id + '/'}>{r.field.name}</a> <span class="mono small muted">{r.field.id}</span><div class="small muted">{r.domain?.name ?? ''}</div></li>)}</ul>
+    {docOnlyFieldRows.length > 5 && <details><summary>Show all {docOnlyFieldRows.length} fields named in field documents</summary><ul class="clean">{docOnlyFieldRows.slice(5).map((r: any) => <li><a href={base + 'fields/' + r.field.id + '/'}>{r.field.name}</a> <span class="mono small muted">{r.field.id}</span><div class="small muted">{r.domain?.name ?? ''}</div></li>)}</ul></details>}
   </>}
 
   {topicRows.length > 0 && <>

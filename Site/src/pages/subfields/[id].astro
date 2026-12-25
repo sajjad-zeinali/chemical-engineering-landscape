@@ -18,6 +18,7 @@ import vocab from '../../data/vocab.json';
 import audit from '../../data/audit_semantics.json';
 import meta from '../../data/meta.json';
 import subfieldScopes from '../../data/subfield_scopes.json';
+import subfieldMigration from '../../data/subfield_migration.json';
 
 // Iteration 44 (R-05): honest two-tier presentation. Direct evidence
 // (claims registered against this subfield) is shown first and labelled
@@ -26,23 +27,28 @@ import subfieldScopes from '../../data/subfield_scopes.json';
 // evidence for the subfield. Scope wording is taken verbatim from the
 // parent field document's Section C by the builder (subfield_scopes.json);
 // nothing is authored or inferred here.
+// Iteration 153 (F-09 Stage 3A): migrated (consolidated + retired) subfields
+// no longer generate pages; their URLs redirect to the parent Section C
+// anchor (Astro redirects in astro.config.mjs, same generated registry).
 export function getStaticPaths() {
+  const migratedSubs = new Set((((subfieldMigration as any).migrated || (subfieldMigration as any).consolidated || []) as string[]));
   const out: any[] = [];
   for (const f of fields as any[]) {
-    for (const s of f.indicative_subfields || []) {
+    for (const s of (f.indicative_subfields || []).filter((x: any) => !migratedSubs.has(x.id))) {
       out.push({ params: { id: s.id }, props: { subfield: s, field: f } });
     }
   }
   return out;
 }
 const { subfield, field } = Astro.props as { subfield: any; field: any };
+const migratedSubs = new Set((((subfieldMigration as any).migrated || (subfieldMigration as any).consolidated || []) as string[]));
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const domain = (domains as any[]).find(d => d.id === field.domain_id);
 const claimStatuses: Record<string,string> = (audit as any).claim_audit_status || {};
 const directClaims = (claims as any[]).filter(c => c.target_id === subfield.id);
 const sourceIds = Array.from(new Set(directClaims.flatMap((c: any) => c.source_ids || [])));
 const sourceRows = sourceIds.map(id => (sources as any[]).find(s => s.id === id)).filter(Boolean);
-const siblings = (field.indicative_subfields || []).filter((s: any) => s.id !== subfield.id);
+const siblings = (field.indicative_subfields || []).filter((s: any) => s.id !== subfield.id && !migratedSubs.has(s.id));
 const scopeText = ((subfieldScopes as any) || {})[subfield.id] || '';
 const stripBrackets = (t: string) => String(t || '').replace(/\[(?:CLM|SRC|QST)-[^\]]+\]/g, '').trim();
 // Parent-field context (labelled as such; never direct subfield evidence).

@@ -45,11 +45,31 @@ const VALID = {
   CLM: loadIds('claims.json', (r) => r.map((x) => x.id)),
 };
 
+// Iteration 152/153 (F-09): migrated subfields (builder-generated registry:
+// consolidated + retired) link to their parent field's Section C anchor
+// instead of the retired subfield route. Fail-safe: missing registry =
+// previous routing.
+function loadMigration() {
+  try {
+    const pkg = JSON.parse(readFileSync(join(DATA_DIR, 'subfield_migration.json'), 'utf-8'));
+    return new Set(pkg.migrated || [...(pkg.consolidated || []), ...(pkg.retired || [])]);
+  } catch { return new Set(); }
+}
+const CONSOLIDATED_SUBS = loadMigration();
+const SUB_PARENT = new Map();
+try {
+  for (const f of JSON.parse(readFileSync(join(DATA_DIR, 'fields.json'), 'utf-8'))) {
+    for (const s of (f.indicative_subfields || [])) SUB_PARENT.set(s.id, f.id);
+  }
+} catch { /* keep empty; consolidated routing then falls back to subfield pages */ }
+
 const ROUTES = {
   FLD: (id) => `../${id}/`,
   TOP: (id) => `../../topics/${id}/`,
   QST: (id) => `../../questions/${id}/`,
-  SUB: (id) => `../../subfields/${id}/`,
+  SUB: (id) => (CONSOLIDATED_SUBS.has(id) && SUB_PARENT.has(id)
+    ? `../${SUB_PARENT.get(id)}/#c-subfields-and-research-topics`
+    : `../../subfields/${id}/`),
   MTH: (id) => `../../methods/${id}/`,
   TEC: (id) => `../../technologies/${id}/`,
   PRC: (id) => `../../processes/#${id}`,

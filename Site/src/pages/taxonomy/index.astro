@@ -24,28 +24,29 @@ function domainSummary(id: string) {
 ---
 <BaseLayout title="Fields" crumbs={[{label:'Fields'}]} description="Browse nine domains, 67 chemical engineering fields and their indicative subfields.">
   <h1>Research fields</h1>
-  <p class="lede">{domains.length} domains, {fields.length} fields and {(fields as any[]).reduce((n: number, f: any) => n + (f.indicative_subfields || []).length, 0)} indicative subfields. A <strong>domain</strong> groups related fields; each field belongs to exactly one domain, and a field page explains what it studies, its methods, its open questions and its mapped researchers. Two labels you will see: <strong>COMPLETE</strong> and <strong>PARTIAL</strong> describe how well a field is documented <em>here</em>, not its scientific importance.</p>
-
-  <section class="panel info" aria-labelledby="taxonomy-principle-heading">
-    <h2 id="taxonomy-principle-heading">How this hierarchy works — and what it does not claim</h2>
-    <p>The nine domains deliberately mix kinds of thing, because chemical engineering does: scientific foundations (for example thermodynamics), unit operations (for example distillation), application sectors (for example petroleum and minerals), and emerging frontiers (for example AI-driven methods). Each field has exactly one parent domain so identifiers stay stable; its other facets are carried by cross-references on the field page rather than by duplicate placements.</p>
-    <p class="small">The 301 <strong>indicative subfields</strong> are taxonomy names under the 67 documented fields — they indicate areas within a field and do not each have a fully developed field document. Only the 67 fields have full documents; subfield pages state plainly where a name has no narrative of its own. Domain method counts above are <strong>registered</strong> relation counts; several domains (notably the foundation, biotechnology, process-systems and emerging domains) register few or no method relations although their field documents name methods in prose — field pages separate the two.</p>
-    <p class="small">Scope: the disciplinary taxonomy draws on international literature, but the mapped researcher/publication dataset covers <strong>three Iranian universities — University of Tehran (UT), Sharif University of Technology (SUT) and Amirkabir University of Technology (AUT)</strong> only. This is a curated research taxonomy with a geographically limited faculty dataset, not a global faculty census.</p>
-  </section>
+  <p class="lede">{domains.length} domains, {fields.length} fields and {(fields as any[]).reduce((n: number, f: any) => n + (f.indicative_subfields || []).length, 0)} indicative subfields. A <strong>domain</strong> groups related fields; each field belongs to exactly one domain, and a field page explains what it studies, its methods, its open questions and its mapped researchers.</p>
 
   <nav class="panel domain-index" aria-label="Research domains">
     <h2>Jump to a domain</h2>
     <ul class="clean domain-index-list">
-      {domains.map((d: any) => <li><a href={'#' + d.id}>{d.name}</a> <span class="small muted">({d.id})</span></li>)}
+      {domains.map((d: any) => <li><a href={'#' + d.id}>{d.name}</a></li>)}
     </ul>
   </nav>
+
+  <details class="panel info">
+    <summary id="taxonomy-principle-heading">About this taxonomy — methodology and coverage notes</summary>
+    <p>Two labels you will see on field cards: <strong>COMPLETE</strong> and <strong>PARTIAL</strong> describe how well a field is documented <em>here</em>, not its scientific importance.</p>
+    <p>The nine domains deliberately mix kinds of thing, because chemical engineering does: scientific foundations (for example thermodynamics), unit operations (for example distillation), application sectors (for example petroleum and minerals), and emerging frontiers (for example AI-driven methods). Each field has exactly one parent domain so identifiers stay stable; its other facets are carried by cross-references on the field page rather than by duplicate placements.</p>
+    <p class="small">The 301 <strong>indicative subfields</strong> are taxonomy names under the 67 documented fields — they indicate areas within a field and do not each have a fully developed field document. Only the 67 fields have full documents; subfield pages state plainly where a name has no narrative of its own. Domain method counts below are <strong>registered</strong> relation counts; several domains (notably the foundation, biotechnology, process-systems and emerging domains) register few or no method relations although their field documents name methods in prose — field pages separate the two. Counts describe the documented collection, not the size or importance of a domain.</p>
+    <p class="small">Scope: the disciplinary taxonomy draws on international literature, but the mapped researcher/publication dataset covers <strong>three Iranian universities — University of Tehran (UT), Sharif University of Technology (SUT) and Amirkabir University of Technology (AUT)</strong> only. This is a curated research taxonomy with a geographically limited faculty dataset, not a global faculty census.</p>
+  </details>
 
   <div data-filterbar>
     <div class="controls">
       <input type="search" id="q" placeholder="Search fields and subfields…" aria-label="Search fields" />
       <select id="domain" aria-label="Filter by domain">
         <option value="">All domains</option>
-        {domains.map((d: any) => <option value={d.id}>{d.id} — {d.name}</option>)}
+        {domains.map((d: any) => <option value={d.id}>{d.name} ({d.id})</option>)}
       </select>
       <select id="status" aria-label="Filter by status">
         <option value="">All statuses</option><option value="COMPLETE">COMPLETE</option><option value="PARTIAL">PARTIAL</option>
@@ -58,8 +59,8 @@ function domainSummary(id: string) {
 
   {domains.map((d: any) => (
     <section id={d.id} class="domain-section">
-      <h2><a href={base + 'domains/' + d.id + '/'}>{d.id} — {d.name}</a></h2>
-      <p class="small muted">Coverage in this collection: {domainSummary(d.id)}. These counts describe the documented collection, not the size or importance of the domain.</p>
+      <h2><a href={base + 'domains/' + d.id + '/'}>{d.name}</a> <span class="small muted mono">{d.id}</span></h2>
+      <p class="small muted">Coverage in this collection: {domainSummary(d.id)}.</p>
       <div class="grid cols-2">
         {fields.filter((f: any) => f.domain_id === d.id).map((f: any) => (
           <article class="card field-item" data-domain={d.id} data-status={statuses[f.id]}

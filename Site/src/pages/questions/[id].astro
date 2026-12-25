@@ -137,7 +137,7 @@ if (field) related.push({ label: 'More registered questions in this field', href
 <BaseLayout title={`${String(item.statement).slice(0, 80)} — Research question`} crumbs={[{label:'Fields',href:'taxonomy/'},...(domain ? [{label:domain.name,href:'taxonomy/#'+domain.id}] : []),...(field ? [{label:field.name,href:'fields/'+field.id+'/'}] : []),...(topic ? [{label:topic.name || topic.id,href:'topics/'+topic.id+'/'}] : []),{label:'Research question'}]}>
   <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><Badge kind={item.status === 'OPEN' ? 'partial' : ''} text={questionStatusLabel(item.status || 'OPEN')} />{domain && <span class="small muted">{domain.name}</span>}<span class="mono muted small">{item.id}</span></div>
   <h1 class="claim-statement">{item.statement}</h1>
-  <p class="lede">{questionStatusLabel(item.status || 'OPEN')} in this collection. This is the recorded question{topic ? <> in <a href={base + 'topics/' + topic.id + '/'}>{topic.name}</a></> : null} — check the linked sources before treating it as an open problem.</p>
+  <p class="lede">{questionStatusLabel(item.status || 'OPEN')} in this collection. This is the recorded question{topic ? <> in <a href={base + 'topics/' + topic.id + '/'}>{topic.name}</a></> : null} — check the linked sources before treating it as an unsolved problem or a validated research gap.</p>
   <ShortlistToggle id={item.id} type="question" title={item.statement} />
 
   <section class="panel info">

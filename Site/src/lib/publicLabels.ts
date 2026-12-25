@@ -36,8 +36,8 @@ export const STATUS_LABELS: Record<string, StatusInfo> = {
   SUPPORTED_WITH_QUALIFICATIONS: { label: 'Supported with qualifications', cls: 'qualified', hint: 'Qualitative support with stated limitations.' },
   WEAKLY_SUPPORTED: { label: 'Weakly supported', cls: 'partial', hint: 'Limited qualitative support; no statistical strength is implied.' },
   // Research-question status
-  OPEN: { label: 'Open', cls: 'partial', hint: 'This collection documents no answer yet. Check the linked sources before treating the question as an open problem.' },
-  PARTLY_ADDRESSED: { label: 'Partly addressed', cls: 'qualified', hint: 'The collected sources document part of an answer; the question is not fully resolved in this collection.' },
+  OPEN: { label: 'Open', cls: 'partial', hint: 'Recorded in this collection with no documented answer yet. By itself this does not prove the problem is unsolved or a validated research gap — check the linked sources.' },
+  PARTLY_ADDRESSED: { label: 'Partly addressed', cls: 'qualified', hint: 'This collection documents part of an answer; a complete resolution is not recorded in this collection. By itself this does not prove the remaining problem is unsolved or a validated research gap — check the linked sources.' },
   // Mapping confidence (recorded on the record; for researcher mappings the
   // displayed value may be capped by the builder's title-match derivation
   // rule — see Methodology #faculty-tiers. Confidence is always a separate

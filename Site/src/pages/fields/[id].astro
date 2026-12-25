@@ -21,6 +21,7 @@ import fieldCitations from '../../data/field_citations.json';
 import meta from '../../data/meta.json';
 import vocab from '../../data/vocab.json';
 import fieldGuides from '../../data/field_guides.json';
+import subfieldMigration from '../../data/subfield_migration.json';
 import eduPkg from '../../data/educational-layer-1.2.json';
 import { slugify } from '../../plugins/heading-ids.mjs';
 import { depthLabel, evidenceStrengthLabel, institutionLabel, questionStatusLabel, statusLabel, tierLabel } from '../../lib/publicLabels';
@@ -40,6 +41,10 @@ const toc = raw.split('\n').filter((line) => /^##\s+/.test(line)).map((line) => 
 });
 const domain = (domains as any[]).find((d) => d.id === field.domain_id);
 const guide = (fieldGuides as any)[field.id] || {};
+// Iteration 152/153 (F-09): migrated (consolidated + retired) subfields link
+// to this field's Section C anchor (their scope lives there); other
+// subfields keep their page links.
+const consolidatedSubs = new Set((((subfieldMigration as any).migrated || (subfieldMigration as any).consolidated || []) as string[]));
 const status = mod?.frontmatter?.status ?? 'UNKNOWN';
 const fieldClaims = (claims as any[]).filter((c) => c.target_id === field.id || String(c.target_id).startsWith(field.id.replace('FLD','SUB')));
 const claimIds = new Set(fieldClaims.map((c) => c.id));
@@ -135,6 +140,10 @@ const eduForFieldList = [...eduForField.values()].sort((a, b) =>
   (a.entry.education_status === b.entry.education_status ? a.entry.id.localeCompare(b.entry.id)
     : a.entry.education_status === 'promoted' ? -1 : 1));
 
+// Iteration 148 (F-08): methods/technologies lists below show the first 5
+// in register order plus a "Show all" disclosure for the rest. Register
+// order carries no relevance metadata (confidence is uniformly
+// DOCUMENTED), so no ranking is claimed; counts and order are unchanged.
 // Iteration 52: short recorded scope phrase for the links map — the
 // vocabulary definition/guide detail wording, truncated. No gloss is
 // authored here; the full recorded text stays on the record page.
@@ -160,27 +169,40 @@ const limitations = [
   <p class="lede">{field.scope_design}</p>
   <ShortlistToggle id={field.id} type="field" title={field.name} />
 
-  <section class="panel field-guide" aria-labelledby="start-here-heading">
-    <h2 id="start-here-heading">Start here</h2>
-    <p>New to this field? Start with <a href="#field-document">the document below</a> — it opens with an overview (§A) for readers coming to it fresh.</p>
-    <p><button type="button" class="button no-print" onclick="window.print()">Print / save field summary</button></p>
+  <p class="small muted no-print">Start here — <a href="#field-document">read the overview (§A) below</a>. <button type="button" class="button" onclick="window.print()">Print / save field summary</button></p>
+
+  <section class="field-doc" id="field-document">
+    {Content ? <Content /> : <p class="empty">This document could not be displayed.</p>}
   </section>
 
-  <section class="panel field-guide" aria-labelledby="explore-records">
-    <h2 id="explore-records">Explore this field's records</h2>
+  {eduForFieldList.length > 0 && (
+    <details class="panel info" aria-labelledby="educational-connections-heading">
+      <summary id="educational-connections-heading">Educational explanations connected to this field ({eduForFieldList.length})</summary>
+      <p class="small muted">Educational Layer 1.2 explanations linked to this field's methods/technologies. Reading aids only. <a href={base + 'guides/'}>All guides →</a></p>
+      <ul class="clean">
+        {eduForFieldList.map(({ entry, via }: any) => (
+          <li><a href={base + (entry.kind === 'method' ? 'methods/' : 'technologies/') + entry.id + '/#educational'}>{entry.name}</a>
+          <span class="small muted">({via === 'registered for this field' ? 'registered' : 'named in notes'} · {entry.education_status === 'fragment_draft' ? 'fragment draft' : 'promoted'}{entry.validation_status === 'VALIDATED_WITH_CAVEAT' ? ' · with caveats' : ''})</span></li>
+        ))}
+      </ul>
+    </details>
+  )}
+
+  <details class="panel field-guide" id="explore-records" aria-labelledby="explore-records-heading">
+    <summary id="explore-records-heading">Explore this field's records</summary>
     <p class="small muted">Registered records, by name; methods/technologies add the vocabulary's short scope phrase.</p>
     <div class="guide-grid">
-      <div><h3>Subfields covered</h3><p class="small">{(field.indicative_subfields || []).length ? (field.indicative_subfields || []).map((s: any, i: number) => <span>{i > 0 ? ' · ' : ''}<a href={base + 'subfields/' + s.id + '/'}>{s.name}</a></span>) : 'No subfields are listed in the release.'}</p></div>
+      <div><h3>Subfields covered</h3><p class="small">{(field.indicative_subfields || []).length ? (field.indicative_subfields || []).map((s: any, i: number) => <span>{i > 0 ? ' · ' : ''}<a href={consolidatedSubs.has(s.id) ? base + 'fields/' + field.id + '/#c-subfields-and-research-topics' : base + 'subfields/' + s.id + '/'}>{s.name}</a></span>) : 'No subfields are listed in the release.'}</p></div>
       <div><h3>Research topics</h3>{guide.topics?.length
         ? <><ul class="tight small">{guide.topics.slice(0, 8).map((t: any) => <li><a href={base + 'topics/' + t.id + '/'}>{t.name}</a></li>)}</ul>{(guide.topic_count || 0) > 8 && <p class="small"><a href={base + 'topics/#' + field.domain_id}>All {guide.topic_count} topics in this domain →</a></p>}</>
         : <p class="small">No topics are registered for this field.</p>}</div>
       <div><h3>Methods</h3>{guide.methods?.length
-        ? <><p class="small">{guide.registered_method_count} registered:</p><ul class="tight small">{guide.methods.map((m: any) => <li><a href={base + 'methods/' + m.id + '/'}>{m.name}</a>{m.detail ? <span class="small muted"> — {shortPhrase(m.detail)}</span> : null}</li>)}</ul></>
+        ? <><p class="small">{guide.registered_method_count} registered{(guide.methods.length > 5) ? ' — first 5 in register order (not a relevance ranking)' : ''}:</p><ul class="tight small">{guide.methods.slice(0, 5).map((m: any) => <li><a href={base + 'methods/' + m.id + '/'}>{m.name}</a>{m.detail ? <span class="small muted"> — {shortPhrase(m.detail)}</span> : null}</li>)}</ul>{guide.methods.length > 5 && <details><summary>Show all {guide.registered_method_count} registered methods</summary><ul class="tight small">{guide.methods.slice(5).map((m: any) => <li><a href={base + 'methods/' + m.id + '/'}>{m.name}</a>{m.detail ? <span class="small muted"> — {shortPhrase(m.detail)}</span> : null}</li>)}</ul></details>}</>
         : <p class="small">None registered for this field.</p>}
         {guide.doc_methods_unregistered?.length > 0 && <p class="small">Also named in §D of the document (mentions, not registered relations): {guide.doc_methods_unregistered.map((id: string, i: number) => { const m = (guide.doc_methods || []).find((x: any) => x.id === id); return <span>{i > 0 ? ' · ' : ''}<a href={base + 'methods/' + id + '/'}>{m?.name || id}</a></span>; })}</p>}
         {!(guide.methods?.length) && !(guide.doc_methods_unregistered?.length > 0) && <p class="small muted">No method is named in §D either.</p>}</div>
       <div><h3>Technologies</h3>{guide.technologies?.length
-        ? <><p class="small">{guide.registered_technology_count} registered:</p><ul class="tight small">{guide.technologies.map((t: any) => <li><a href={base + 'technologies/' + t.id + '/'}>{t.name}</a>{t.detail ? <span class="small muted"> — {shortPhrase(t.detail)}</span> : null}</li>)}</ul></>
+        ? <><p class="small">{guide.registered_technology_count} registered{(guide.technologies.length > 5) ? ' — first 5 in register order (not a relevance ranking)' : ''}:</p><ul class="tight small">{guide.technologies.slice(0, 5).map((t: any) => <li><a href={base + 'technologies/' + t.id + '/'}>{t.name}</a>{t.detail ? <span class="small muted"> — {shortPhrase(t.detail)}</span> : null}</li>)}</ul>{guide.technologies.length > 5 && <details><summary>Show all {guide.registered_technology_count} registered technologies</summary><ul class="tight small">{guide.technologies.slice(5).map((t: any) => <li><a href={base + 'technologies/' + t.id + '/'}>{t.name}</a>{t.detail ? <span class="small muted"> — {shortPhrase(t.detail)}</span> : null}</li>)}</ul></details>}</>
         : <p class="small">None registered for this field.</p>}
         {guide.doc_technologies_unregistered?.length > 0 && <p class="small">Also named in §E of the document (mentions, not registered relations): {guide.doc_technologies_unregistered.map((id: string, i: number) => { const t = (guide.doc_technologies || []).find((x: any) => x.id === id); return <span>{i > 0 ? ' · ' : ''}<a href={base + 'technologies/' + id + '/'}>{t?.name || id}</a></span>; })}</p>}
         {!(guide.technologies?.length) && !(guide.doc_technologies_unregistered?.length > 0) && <p class="small muted">No technology is named in §E either.</p>}</div>
@@ -195,24 +217,7 @@ const limitations = [
         : <p class="small">No researcher is mapped to this field in the current evidence — a coverage fact, not a judgement.</p>}<p class="small"><a href={base + 'faculty/?field=' + field.id}>All researchers for this field →</a></p></div>
       <div><h3>Claims &amp; evidence</h3><p class="small">{guide.linked_claim_count ?? claimIds.size} linked claims (statuses below) · <a href={base + 'search/?type=claim&domain=' + field.domain_id + '&q=' + encodeURIComponent(field.name)}>search →</a></p></div>
     </div>
-  </section>
-
-  {eduForFieldList.length > 0 && (
-    <section class="panel info" aria-labelledby="educational-connections-heading">
-      <h2 id="educational-connections-heading">Educational explanations connected to this field</h2>
-      <p class="small muted">Educational Layer 1.2 explanations linked to this field's methods/technologies. Reading aids only. <a href={base + 'guides/'}>All guides →</a></p>
-      <ul class="clean">
-        {eduForFieldList.map(({ entry, via }: any) => (
-          <li><a href={base + (entry.kind === 'method' ? 'methods/' : 'technologies/') + entry.id + '/#educational'}>{entry.name}</a>
-          <span class="small muted">({via === 'registered for this field' ? 'registered' : 'named in notes'} · {entry.education_status === 'fragment_draft' ? 'fragment draft' : 'promoted'}{entry.validation_status === 'VALIDATED_WITH_CAVEAT' ? ' · with caveats' : ''})</span></li>
-        ))}
-      </ul>
-    </section>
-  )}
-
-  <section class="field-doc" id="field-document">
-    {Content ? <Content /> : <p class="empty">This document could not be displayed.</p>}
-  </section>
+  </details>
 
   <section class="panel" aria-labelledby="evidence-status-heading">
     <h2 id="evidence-status-heading">Evidence status of linked claims</h2>
@@ -256,6 +261,7 @@ const limitations = [
   </details>}
 
   <h2 id="open-questions">Open research questions ({fieldQuestions.length})</h2>
+  <p class="small muted">Badges show the status recorded in this collection — <strong>Open</strong> or <strong>Partly addressed</strong>. Neither label by itself proves a problem is unsolved or a validated research gap. <a href={base + 'methodology/#question-status'}>What these labels mean →</a></p>
   {fieldQuestions.length ? (
     <>
     <ul class="clean">

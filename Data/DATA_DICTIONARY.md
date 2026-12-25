@@ -37,6 +37,8 @@ This dictionary documents canonical entities, identifiers, relationships, status
 | Label | Applies to | Meaning |
 |---|---|---|
 | `COMPLETE` / `PARTIAL` | Field document front matter | Ten Phase 1 quality gates met / explicit evidence limitation remains |
+| `OPEN` | Research question | Phase-1 synthesis recorded the question as unresolved on the evidence available and documented in this collection at that time; no answer to the specific question is documented in its linked sources/field synthesis. Not a statement of current scientific unresolvedness, a validated research gap, or absence of sources |
+| `PARTLY_ADDRESSED` | Research question | Phase-1 synthesis recorded part of an answer documented in this collection, with no complete resolution recorded there; the remainder remained open as documented at synthesis time. Not a quantified proportion, not more sources than `OPEN`, and not a validated gap. Distinct from `PARTIAL` (field-document completeness, above) |
 | `PRIMARY` | Faculty-field link | Publication-backed and coherent declared activity |
 | `SECONDARY` | Faculty-field link | Credible distinct line but not central |
 | `OCCASIONAL` | Faculty-field link | Declared-only, limited or single-signal |

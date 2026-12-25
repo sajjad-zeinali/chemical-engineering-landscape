@@ -11,7 +11,7 @@ import pubs from '../../data/pubs.json';
 import publinks from '../../data/publinks.json';
 import facultyTopics from '../../data/faculty_topics.json';
 import meta from '../../data/meta.json';
-import { evidenceStrengthLabel, institutionLabel } from '../../lib/publicLabels';
+import { evidenceStrengthLabel, institutionLabel, statusLabel, tierLabel } from '../../lib/publicLabels';
 
 export function getStaticPaths() {
   return (faculty as any[]).map((person) => ({ params: { id: person.id }, props: { person } }));
@@ -107,6 +107,65 @@ const limitations = [
   'Displayed confidence is capped where a primary link rests on a thin publication-title match: recorded High confidence is displayed only where the recorded signals show at least two title matches with corroboration, or one title match with both core-area and declared-area corroboration; other title-match primaries display at most Medium confidence. The recorded confidence and full signals remain available in the downloads and in each row below. Medium confidence and Low confidence are not equivalent to High confidence. Qualified and unverified attributions are never presented as confirmed.',
   'Co-authored papers show collaboration, not sole ownership of the research.',
 ];
+
+// Iteration 142 (F-04): student-facing relevance summary derived only from
+// recorded field mappings, signal counts and publication metadata. No new
+// relationships, tiers, scores or supervision inference.
+const tierOrder: Record<string, number> = { PRIMARY: 0, SECONDARY: 1, OCCASIONAL: 2 };
+const pubIdOf = (a: any): string | null => {
+  for (const e of (a.evidence || []) as string[]) {
+    const m = String(e).match(/^(?:PUB:)?(PUB-\d+)$/);
+    if (m && pubsById.has(m[1])) return m[1];
+  }
+  return null;
+};
+const allMappings = (['primary_fields', 'secondary_fields', 'occasional_fields'] as const)
+  .flatMap((key) => ((person as any)[key] || []).map((a: any) => ({ ...a, group: key })));
+const strongestTier = allMappings.length
+  ? allMappings.reduce((best, a) => (tierOrder[a.tier] ?? 9) < (tierOrder[best] ?? 9) ? a.tier : best, 'OCCASIONAL')
+  : null;
+const sameTierFields = strongestTier
+  ? Array.from(new Set(allMappings.filter((a) => a.tier === strongestTier).map((a) => fieldName[a.field_id] || a.field_id))).slice(0, 2)
+  : [];
+// Prefer a representative publication attached to the strongest documented
+// tier, with verified bibliographic authorship where available.
+const pubBacked = allMappings
+  .map((a) => ({ a, pubId: pubIdOf(a) }))
+  .filter((x): x is { a: any; pubId: string } => !!x.pubId)
+  .sort((x, y) => {
+    const byTier = (tierOrder[x.a.tier] ?? 9) - (tierOrder[y.a.tier] ?? 9);
+    if (byTier) return byTier;
+    const xv = pubsById.get(x.pubId)?.authorship_status === 'AUTHORSHIP_VERIFIED' ? 0 : 1;
+    const yv = pubsById.get(y.pubId)?.authorship_status === 'AUTHORSHIP_VERIFIED' ? 0 : 1;
+    return xv - yv;
+  });
+const summaryMapping = pubBacked[0]?.a || allMappings.slice().sort((x, y) => (tierOrder[x.tier] ?? 9) - (tierOrder[y.tier] ?? 9))[0] || null;
+const summaryPub = pubBacked[0] ? pubsById.get(pubBacked[0].pubId) : null;
+// Name only the fields actually grounded by the representative publication,
+// so the tier line and the supporting publication always refer to the same evidence.
+const summaryFieldNames = pubBacked[0]
+  ? Array.from(new Set(allMappings
+      .filter((a) => a.tier === pubBacked[0].a.tier && (a.evidence || []).some((e) => String(e).replace(/^PUB:/, '') === pubBacked[0].pubId))
+      .map((a) => fieldName[a.field_id] || a.field_id))).slice(0, 2)
+  : sameTierFields;
+const summaryBasis = (a: any): string => {
+  const hits = a.signals?.publication_title_hits ?? 0;
+  const parts: string[] = [];
+  if (hits > 0) parts.push(`based on ${hits} recorded publication-title match${hits === 1 ? '' : 'es'}`);
+  if (a.signals?.core_area_hit === true && a.signals?.declared_area_hit === true) parts.push('with both core-area and declared-area corroboration');
+  else if (a.signals?.core_area_hit === true || a.signals?.declared_area_hit === true) parts.push('with area corroboration');
+  if (!parts.length) parts.push(a.rationale ? String(a.rationale).toLowerCase() : 'based on declared or limited recorded evidence');
+  return parts.join(', ');
+};
+const summaryPubNote = (a: any, p: any): string => {
+  if (p.authorship_status !== 'AUTHORSHIP_VERIFIED') {
+    return `Authorship is ${statusLabel(p.authorship_status).toLowerCase()}; see the publication record for its qualification.`;
+  }
+  if (a.signals?.publication_title_hits > 0 && a.evidence_strength === 'DIRECT_PRIMARY') {
+    return 'This publication title is the recorded basis for the field connection; authorship was checked against a bibliographic record, not full text.';
+  }
+  return 'This publication is recorded as supporting evidence for the connection; see the evidence table below for the recorded signals.';
+};
 ---
 <BaseLayout title={person.name} crumbs={[{label:'Researchers',href:'faculty/'},{label:person.name}]} description={`Research fields and evidence for ${person.name}, ${person.university}.`}>
   <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
@@ -117,6 +176,23 @@ const limitations = [
   </div>
   <h1>{person.name}</h1>
   <p class="lede">{person.rank} · {person.department}</p>
+
+  <section class="panel info" aria-labelledby="relevance-summary-heading">
+    <h2 id="relevance-summary-heading">Research relevance at a glance</h2>
+    {summaryMapping ? (
+      <>
+        <p><strong>{tierLabel(summaryMapping.tier)}</strong> to {summaryFieldNames.join(' and ')} — {summaryBasis(summaryMapping)}.</p>
+        {summaryPub ? (
+          <p class="small">Representative supporting publication: <a href={base + 'publications/' + summaryPub.id + '/'}>{summaryPub.title}</a> ({summaryPub.year}). {summaryPubNote(summaryMapping, summaryPub)}</p>
+        ) : (
+          <p class="small muted">No publication is recorded as direct evidence for this connection in this collection; it rests on declared or corroborating area sources. This is a coverage fact, not evidence of no research interest.</p>
+        )}
+      </>
+    ) : (
+      <p class="muted">No documented field connection is recorded for this researcher in this collection. This is a coverage fact, not evidence of no research interest.</p>
+    )}
+    <p class="small muted">This summarises recorded research connections and publication titles only. It does not indicate current projects, supervision availability, or endorsement.</p>
+  </section>
 
   <div class="grid cols-4" style="margin:18px 0">
     <div class="stat"><div class="num">{person.primary_fields.length}</div><div class="label">Primary fields</div></div>
@@ -161,7 +237,7 @@ const limitations = [
             <td>{a.attribution_status ? <StatusBadge group="attribution" code={a.attribution_status} /> : <span class="small muted">No separate qualification</span>}</td>
             <td class="small">{a.evidence_strength ? evidenceStrengthLabel(a.evidence_strength) : '—'}</td>
             <td class="small">{(a.evidence || []).length ? (a.evidence || []).slice(0,4).map((e: string) => { const m = String(e).match(/^(?:PUB:)?(PUB-\d+)$/); return m ? <span><a href={base + 'publications/' + m[1] + '/'}>{pubsById.get(m[1])?.title || m[1]}</a>{' '}</span> : <span>{String(e)}{' '}</span>; }) : '—'}</td>
-            <td class="small muted">{plainBasis(a) && <><strong>In plain terms:</strong> {plainBasis(a)}. </>}<details><summary class="small">Audit detail (recorded notes)</summary><span>{a.signals ? <>Signals: {[
+            <td class="small muted">{plainBasis(a) && <><strong>In plain terms:</strong> {plainBasis(a)}. </>}<details><summary class="small">Evidence signals and basis</summary><span>{a.signals ? <>Signals: {[
               a.signals.publication_title_hits != null ? `${a.signals.publication_title_hits} publication-title match${a.signals.publication_title_hits === 1 ? '' : 'es'} in the recorded publication list` : null,
               a.signals.core_area_hit === true ? 'core research area recorded' : a.signals.core_area_hit === false ? 'no core-area hit recorded' : null,
               a.signals.declared_area_hit === true ? 'declared research area also records this field' : a.signals.declared_area_hit === false ? 'declared area does not record this field' : null,

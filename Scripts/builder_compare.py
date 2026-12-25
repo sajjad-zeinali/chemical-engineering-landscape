@@ -69,6 +69,15 @@ def build_compare_index(out_dir, dump_compact, release_id, fields_md_dir):
     _cstatus = _cmp_load("field_status.json")
     _cguides = _cmp_load("field_guides.json")
     _cscopes = _cmp_load("subfield_scopes.json")
+    # Iteration 154 (F-09 Stage 3B): migrated subfields (consolidated +
+    # retired, builder registry in subfield_migration.json) are no longer
+    # independent comparison records. Absent registry = pre-migration
+    # behaviour; present-but-corrupt must fail loudly (as _cedu above).
+    try:
+        _cmig = _cmp_load("subfield_migration.json")
+    except FileNotFoundError:
+        _cmig = {}
+    _cmigrated = set(_cmig.get("migrated") or ((_cmig.get("consolidated") or []) + (_cmig.get("retired") or [])))
     _ctopics = _cmp_load("topics.json")
     _ctopic = {t["id"]: t for t in _ctopics}
     _cquestions = _cmp_load("questions.json")
@@ -335,13 +344,15 @@ def build_compare_index(out_dir, dump_compact, release_id, fields_md_dir):
         _parent_apps = _cmp_apps_for({_fid})
         for _s in (_f.get("indicative_subfields") or []):
             _sid = _s["id"]
+            if _sid in _cmigrated:
+                continue
             _direct = list(_cclaims_by_target.get(_sid, []))
             _src_ids = []
             for _c in _direct:
                 for _x in _c.get("source_ids") or []:
                     if _x not in _src_ids:
                         _src_ids.append(_x)
-            _siblings = [o for o in (_f.get("indicative_subfields") or []) if o["id"] != _sid]
+            _siblings = [o for o in (_f.get("indicative_subfields") or []) if o["id"] != _sid and o["id"] not in _cmigrated]
             _scope = _cmp_text(_cscopes.get(_sid, ""), 360)
             _cmp_records[_sid] = {
                 "id": _sid, "type": "subfield", "title": _s.get("name", _sid), "href": "subfields/" + _sid + "/",

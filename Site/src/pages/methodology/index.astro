@@ -6,6 +6,7 @@ import vocab from '../../data/vocab.json';
 import relations from '../../data/relations.json';
 import eduPkg from '../../data/educational-layer-1.2.json';
 import claims from '../../data/claims.json';
+import questions from '../../data/questions.json';
 import meta from '../../data/meta.json';
 
 // Iteration 44 (R-06): one Methodology landing page with two jobs —
@@ -69,6 +70,8 @@ const claimTypeGloss: Record<string, string> = {
   DERIVED: 'A statement derived within the collection, not an independent measurement.',
 };
 const noSourceClaims = (claims as any[]).filter((c: any) => !(c.source_ids || []).length).length;
+const questionStatusCounts: Record<string, number> = {};
+for (const q of questions as any[]) questionStatusCounts[q.status] = (questionStatusCounts[q.status] || 0) + 1;
 const guideById = (id: string) => eduGuides.find((g: any) => g.id === id);
 const workedGuides = eduGuides.filter((g: any) => g.type === 'worked_example');
 ---
@@ -76,7 +79,7 @@ const workedGuides = eduGuides.filter((g: any) => g.type === 'worked_example');
   <p class="eyebrow">Methodology</p>
   <h1>Methodology — research tools &amp; how evidence was checked</h1>
   <p class="lede">Two things are often confused on a research map: the <strong>tools</strong> researchers use (methods and technologies), and the <strong>evidence</strong> behind statements made with them. This page explains both, once, in plain language. Record pages link here instead of repeating these definitions.</p>
-  <p class="small"><a href="#methods">Methods &amp; technologies</a> · <a href="#evidence">How evidence was checked</a> · <a href="#source-tiers">Source tiers</a> · <a href="#faculty-tiers">Researcher mappings</a> · <a href="#data-dictionary">Data dictionary</a></p>
+  <p class="small"><a href="#methods">Methods &amp; technologies</a> · <a href="#evidence">How evidence was checked</a> · <a href="#source-tiers">Source tiers</a> · <a href="#faculty-tiers">Researcher mappings</a> · <a href="#question-status">Research-question status</a> · <a href="#data-dictionary">Data dictionary</a></p>
 
   <section id="methods" aria-labelledby="methods-heading">
     <h2 id="methods-heading">Methods and technologies in chemical engineering research</h2>
@@ -178,6 +181,14 @@ const workedGuides = eduGuides.filter((g: any) => g.type === 'worked_example');
     <h3 id="faculty-tiers">Researcher mappings (tiers, confidence, attribution)</h3>
     <p class="small">A researcher-field link is graded by the strength of the <em>recorded evidence for that mapping in this collection</em> (three universities only) - not by research quality, and not as a supervision recommendation. <strong>PRIMARY</strong> rests on a publication-title match in the recorded publication sample, usually with declared-area or core-area corroboration; many PRIMARY bases are a single title match, so open the researcher page to see the basis for each mapping. The recorded evidence-strength code <span class="mono">DIRECT_PRIMARY</span> denotes exactly that derivation - a primary link from a matched publication with a canonical source reference - and is displayed in those words; it does not mean the research field was directly verified. <strong>SECONDARY</strong> is a distinct supporting line; <strong>OCCASIONAL</strong> rests on declaration or limited evidence. Confidence (High/Medium/Low) and attribution status qualify the same mapping on separate axes and never upgrade its tier. For PRIMARY title-match links the <em>displayed</em> confidence is capped: High is displayed only where the recorded signals show at least two title matches with corroboration, or one title match with both core-area and declared-area corroboration; thinner bases display at most Medium. The recorded confidence, rationale and signals are unchanged in the data and downloads (<span class="mono">display_confidence</span> in the downloads states the displayed value), and absence of a primary mapping is stated on the researcher page rather than filled by inference. Parent basis sources for mappings are recorded in the collection's parent register and are not published as standalone source pages - researcher pages state this honestly instead of linking to them.</p>
 
+    <h3 id="question-status">Research-question status (Open / Partly addressed)</h3>
+    <p class="small">Research-question status is the status recorded for that question <strong>in this collection</strong>, based on the sources and field synthesis documented here. It describes what this collection documents — it is not, by itself, proof that the problem is unsolved in the wider literature, a validated research gap, or a suitable thesis topic. Always check the linked sources on the question page before drawing any of those conclusions.</p>
+    <ul class="tight small">
+      <li><strong>Open</strong> ({questionStatusCounts['OPEN'] || 0} questions) — this collection records no answer to the question yet, in its linked sources and field synthesis.</li>
+      <li><strong>Partly addressed</strong> ({questionStatusCounts['PARTLY_ADDRESSED'] || 0} questions) — this collection's linked sources and field synthesis document part of an answer; no complete resolution is recorded in this collection.</li>
+    </ul>
+    <p class="small muted">The status names and the <a href={base + 'questions/'}>Research Question Explorer</a> filters are unchanged: filtering by Open or Partly addressed selects questions by this recorded status, not by an independently validated judgement that a problem is unsolved.</p>
+
     <h3 id="data-dictionary">Data dictionary (downloads)</h3>
     <ul class="tight small">
       <li><span class="mono">claims.csv/json</span> — statements with target, claim type, confidence, locator, source IDs, plus <span class="mono">evidence_status_audit_overlay</span>: the evidence-status code defined above. Keep this column when reusing claims.</li>
@@ -189,5 +200,5 @@ const workedGuides = eduGuides.filter((g: any) => g.type === 'worked_example');
     <p class="small muted">Files and licences: <a href={base + 'datasets/'}>Datasets &amp; exports ▸</a> · Scope and limits: <a href={base + 'about/'}>About ▸</a></p>
   </section>
 
-  <p class="small muted">Data release <span class="mono">{meta.release_id}</span>. Definitions summarise the collection’s recorded semantics (release STATUS_SEMANTICS and research-methodology documents, repository <span class="mono">RESEARCH_METHODOLOGY.md</span>); no status, depth or tier in any record has been changed by this page.</p>
+  <p class="small muted">Data release <span class="mono">{meta.release_id}</span>. Definitions summarise the collection’s recorded semantics (release STATUS_SEMANTICS and research-methodology documents, repository <span class="mono">RESEARCH_METHODOLOGY.md</span>; research-question status above summarises the recorded question codes as published on question pages); no status, depth or tier in any record has been changed by this page.</p>
 </BaseLayout>

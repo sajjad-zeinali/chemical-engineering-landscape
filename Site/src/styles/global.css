@@ -377,6 +377,10 @@ textarea.copytext {
 
 @media print {
   .site-header, .site-footer, .breadcrumbs, .no-print, .skip-link { display: none !important; }
+  /* Iteration 157 (F-13): keep the narrative and its evidence/tables printable,
+     but drop interactive controls (shortlist toggles, generic buttons).
+     Term-gloss buttons stay: they carry the term text itself. */
+  .shortlist-toggle, button:not(.term-gloss-btn) { display: none !important; }
   body { background: #fff; color: #111; }
   .shell { max-width: none; }
   main { padding-top: 0; }

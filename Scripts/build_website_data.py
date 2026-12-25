@@ -100,6 +100,43 @@ _sanitise_fields(files["pubs"], ["attribution_note", "authorship_note",
                                  "notes_source", "research_topic_source"])
 _sanitise_fields(files["publinks"], ["attribution_note", "audit_note"])
 _sanitise_fields(files["claims"], ["notes"])
+# Iteration 143 (F-05): public-output provenance hygiene. Internal Persian
+# triage labels and workflow notes in derived faculty ranks and publication
+# research-topic notes are stripped for the English public site; canonical
+# release files remain untouched and every citation/DOI/status is preserved.
+_F05_PERSIAN = re.compile(r"[\u0600-\u06FF\u0670-\u06FF\u061B\u061F]")
+_F05_TAG = re.compile(r"\[(?:Confirmed|Supported|Unverified)\]", re.I)
+
+
+def _f05_public_topic(text):
+    if not text:
+        return ''
+    s = _F05_TAG.sub(' ', str(text))
+    out = []
+    for seg in re.split(r"[.;—–|]+", s):
+        seg = _F05_PERSIAN.sub(' ', seg)
+        seg = re.sub(r"\b(?:U-[A-Z]+-\d+|Confirmed|Supported|Source wording|reproduced untranslated)\b", ' ', seg, flags=re.I)
+        seg = re.sub(r"\s+", ' ', seg).strip()
+        seg = re.sub(r"^[\s/\-+,:;()]+", '', seg).strip(' ,:-')
+        if re.search(r"[A-Za-z]{3}", seg):
+            out.append(seg)
+    seen, res = set(), []
+    for seg in out:
+        if seg.lower() not in seen:
+            seen.add(seg.lower())
+            res.append(seg)
+    return '; '.join(res)
+
+
+for _p in files["pubs"]:
+    if isinstance(_p.get("research_topic_source"), str) and _F05_PERSIAN.search(_p["research_topic_source"]):
+        _p["research_topic_source"] = _f05_public_topic(_p["research_topic_source"])
+for _f in files["faculty"]:
+    _r = _f.get("rank")
+    if isinstance(_r, str) and _F05_PERSIAN.search(_r):
+        _clean = _F05_PERSIAN.split(_r)[0].strip(' (;،,:-')
+        if _clean:
+            _f["rank"] = _clean
 # Iteration 71 (AUTH-DEDUP-A) superseded-publication exclusion:
 # extracted to builder_derived (Iteration 81 prototype, behaviour-identical).
 from builder_derived import exclude_superseded_publications
@@ -545,10 +582,57 @@ for f in files["fields"]:
                                trends=[t["id"] for t in trends_by_field[fid]],
                                claims=[c["id"] for c in claims_by_target[fid]])})
 
+# Iteration 152/153 (F-09): subfields consolidated into their parent field's
+# Section C (183, I150/I151) plus approved Retire candidates (12, I150 v2).
+# Single authoritative registry: drives search exclusion below, the F10 route
+# remap, the generated subfield_migration.json (templates, linkify plugin and
+# Astro redirects all read it), and nothing else. Pages/routes for these IDs
+# are retired by the Astro layer (getStaticPaths filter + static redirects),
+# never by deleting canonical records.
+_F09_CONSOLIDATED = frozenset({
+    "SUB-BI-01-01", "SUB-BI-01-02", "SUB-BI-01-03", "SUB-BI-01-04", "SUB-BI-02-01", "SUB-BI-02-02",
+    "SUB-BI-02-03", "SUB-BI-02-04", "SUB-BI-03-01", "SUB-BI-03-02", "SUB-BI-03-03", "SUB-BI-03-04",
+    "SUB-BI-04-01", "SUB-BI-04-02", "SUB-BI-04-03", "SUB-BI-04-04", "SUB-BI-05-01", "SUB-BI-05-02",
+    "SUB-BI-05-03", "SUB-BI-05-04", "SUB-BI-05-05", "SUB-BI-06-01", "SUB-BI-06-02", "SUB-BI-06-03",
+    "SUB-BI-06-04", "SUB-BI-06-05", "SUB-BI-07-01", "SUB-BI-07-02", "SUB-BI-07-03", "SUB-BI-07-04",
+    "SUB-BI-07-05", "SUB-EM-01-02", "SUB-EM-01-04", "SUB-EM-01-05", "SUB-EM-02-01", "SUB-EM-02-04",
+    "SUB-EM-05-02", "SUB-EM-05-04", "SUB-EN-01-01", "SUB-EN-01-02", "SUB-EN-01-03", "SUB-EN-01-04",
+    "SUB-EN-01-05", "SUB-EN-02-01", "SUB-EN-02-02", "SUB-EN-02-03", "SUB-EN-02-04", "SUB-EN-02-05",
+    "SUB-EN-03-01", "SUB-EN-03-02", "SUB-EN-03-03", "SUB-EN-03-04", "SUB-EN-04-01", "SUB-EN-04-02",
+    "SUB-EN-05-01", "SUB-EN-05-02", "SUB-EN-05-03", "SUB-EN-06-01", "SUB-EN-06-04", "SUB-EN-07-03",
+    "SUB-EN-07-04", "SUB-EN-07-05", "SUB-EN-08-03", "SUB-EN-08-04", "SUB-EN-09-02", "SUB-EN-09-03",
+    "SUB-PI-01-01", "SUB-PI-01-02", "SUB-PI-01-04", "SUB-PI-02-01", "SUB-PI-02-02", "SUB-PI-02-03",
+    "SUB-PI-02-04", "SUB-PI-02-05", "SUB-PI-03-02", "SUB-PI-03-03", "SUB-PI-04-01", "SUB-PI-04-02",
+    "SUB-PI-04-03", "SUB-PI-04-04", "SUB-PI-04-05", "SUB-PI-05-01", "SUB-PI-05-02", "SUB-PI-05-03",
+    "SUB-PI-06-01", "SUB-PI-06-02", "SUB-PI-06-03", "SUB-PI-06-04", "SUB-PI-07-01", "SUB-PI-07-02",
+    "SUB-PI-07-03", "SUB-PI-08-01", "SUB-PI-08-02", "SUB-PS-01-01", "SUB-PS-01-02", "SUB-PS-02-01",
+    "SUB-PS-02-03", "SUB-PS-02-04", "SUB-PS-03-04", "SUB-PS-03-05", "SUB-PS-04-02", "SUB-PS-04-03",
+    "SUB-PS-05-01", "SUB-PS-05-03", "SUB-PS-05-04", "SUB-PS-06-01", "SUB-PS-06-02", "SUB-PS-07-03",
+    "SUB-RE-01-01", "SUB-RE-01-02", "SUB-RE-01-03", "SUB-RE-01-05", "SUB-RE-02-01", "SUB-RE-02-02",
+    "SUB-RE-02-03", "SUB-RE-02-04", "SUB-RE-03-01", "SUB-RE-03-02", "SUB-RE-03-03", "SUB-RE-04-01",
+    "SUB-RE-04-02", "SUB-RE-04-03", "SUB-RE-05-01", "SUB-RE-05-02", "SUB-RE-05-03", "SUB-RE-05-04",
+    "SUB-RE-06-01", "SUB-RE-06-04", "SUB-RE-07-01", "SUB-RE-07-02", "SUB-RE-07-03", "SUB-SE-01-01",
+    "SUB-SE-01-03", "SUB-SE-01-04", "SUB-SE-01-05", "SUB-SE-02-01", "SUB-SE-02-02", "SUB-SE-02-03",
+    "SUB-SE-02-04", "SUB-SE-03-01", "SUB-SE-03-02", "SUB-SE-03-03", "SUB-SE-03-04", "SUB-SE-04-01",
+    "SUB-SE-04-02", "SUB-SE-04-03", "SUB-SE-04-04", "SUB-SE-05-01", "SUB-SE-05-02", "SUB-SE-05-03",
+    "SUB-SE-05-05", "SUB-SE-06-01", "SUB-SE-06-02", "SUB-SE-06-03", "SUB-SE-06-04", "SUB-SE-06-05",
+    "SUB-SE-07-01", "SUB-SE-07-02", "SUB-SE-07-03", "SUB-SE-07-04", "SUB-SE-07-05", "SUB-SE-08-01",
+    "SUB-SE-08-02", "SUB-SE-08-03", "SUB-SE-08-04", "SUB-SE-08-05", "SUB-SE-09-01", "SUB-SE-09-02",
+    "SUB-SE-09-03", "SUB-TF-01-01", "SUB-TF-01-02", "SUB-TF-01-04", "SUB-TF-01-05", "SUB-TF-01-07",
+    "SUB-TF-02-01", "SUB-TF-02-02", "SUB-TF-02-03", "SUB-TF-02-04", "SUB-TF-04-01", "SUB-TF-05-02",
+    "SUB-TF-05-03", "SUB-TF-06-03", "SUB-TF-06-05",
+})
+_F09_RETIRED = frozenset({
+    "SUB-EM-03-02", "SUB-EM-04-01", "SUB-EM-04-04", "SUB-EM-06-04", "SUB-SE-01-02", "SUB-SE-05-04",
+    "SUB-SE-07-06", "SUB-SE-09-04", "SUB-TF-01-03", "SUB-TF-01-06", "SUB-TF-02-05", "SUB-TF-03-01",
+})
+_F09_MIGRATED = _F09_CONSOLIDATED | _F09_RETIRED
+assert len(_F09_CONSOLIDATED) == 183 and len(_F09_RETIRED) == 12 and len(_F09_MIGRATED) == 195
+
 for f in files["fields"]:
     for s in f.get("indicative_subfields", []):
         sid = s.get("id")
-        if not sid:
+        if not sid or sid in _F09_MIGRATED:
             continue
         index.append({"id": sid, "type": "subfield", "title": s.get("name", sid),
                       "sub": "Subfield of " + field_names.get(f["id"], f["id"]),
@@ -863,6 +947,11 @@ discovery_skipped = []
 
 
 def add_discovery_edge(src, dst, label, note=""):
+    # Iteration 158 (F-09 release): edges touching migrated subfields are
+    # intentionally excluded (those nodes no longer exist by design), not
+    # missing-node accidents — do not count them as skipped.
+    if src in _F09_MIGRATED or dst in _F09_MIGRATED:
+        return
     if not src or not dst or src not in discovery_nodes or dst not in discovery_nodes:
         discovery_skipped.append({"from": src, "to": dst, "rel": label})
         return
@@ -979,14 +1068,14 @@ for f in files["fields"]:
         _reg_t = {r["to_id"] for r in relation_records_by_from[fid] if r.get("relation") == "employs_technology"}
         for _mid in sorted(_expand_shorthand_ids(_md_section(_doc_text, "D"), "MTH", _disc_vocab_method_ids) - _reg_m):
             add_discovery_edge(fid, _mid, "Methods named in this field's document (not registered)",
-                               "Named in Section D of the field document; no registered uses_method relation in this release.")
+                               "Named in Section D of the field document; not recorded as a method relationship in this release.")
             add_discovery_edge(_mid, fid, "Fields whose documents name this method (not registered)",
-                               "Named in the field document; no registered uses_method relation in this release.")
+                               "Named in the field document; not recorded as a method relationship in this release.")
         for _tid in sorted(_expand_shorthand_ids(_md_section(_doc_text, "E"), "TEC", _disc_vocab_tech_ids) - _reg_t):
             add_discovery_edge(fid, _tid, "Technologies named in this field's document (not registered)",
-                               "Named in Section E of the field document; no registered employs_technology relation in this release.")
+                               "Named in Section E of the field document; not recorded as a technology relationship in this release.")
             add_discovery_edge(_tid, fid, "Fields whose documents name this technology (not registered)",
-                               "Named in the field document; no registered employs_technology relation in this release.")
+                               "Named in the field document; not recorded as a technology relationship in this release.")
     for c in claims_by_target[fid]:
         add_discovery_edge(fid, c["id"], "Claims registered for this field",
                            "Evidence status: " + str(claim_status.get(c["id"], "")))
@@ -1331,6 +1420,131 @@ dump_compact("Site/public/downloads/taxonomy.json", {
 
 # --- Derived Markdown copies: quote front-matter scalars containing ': ' ---
 # The corrected release source is never modified.
+# Iteration 140 (F-10): presentation-only ID -> human-readable-name transform
+# applied to derived public copies (never to canonical release files). Names
+# and link routes come exclusively from the checksum-verified release data
+# already loaded above; shorthand ranges, table keys, citation markers and
+# question IDs are preserved for traceability.
+# Iteration 152/153 (F-09): _F09_CONSOLIDATED/_F09_RETIRED/_F09_MIGRATED are
+# defined above (before the search-index loop) — single authoritative registry.
+_F10_SKIP_PREFIX = {"QST"}
+_F10_NAME = {}
+_F10_ROUTE = {}
+for _d in files["domains"]:
+    _F10_NAME[_d["id"]] = _d["name"]
+for _f in files["fields"]:
+    _F10_NAME[_f["id"]] = _f["name"]
+    _F10_ROUTE[_f["id"]] = "../" + _f["id"] + "/"
+    for _s in _f.get("indicative_subfields", []):
+        _F10_NAME[_s["id"]] = _s["name"]
+        _F10_ROUTE[_s["id"]] = ("../../fields/" + _f["id"] + "/#c-subfields-and-research-topics"
+                                if _s["id"] in _F09_MIGRATED else "../../subfields/" + _s["id"] + "/")
+for _t in files["topics"]:
+    _F10_NAME[_t["id"]] = _t["name"]
+    _F10_ROUTE[_t["id"]] = "../../topics/" + _t["id"] + "/"
+for _group, _folder in [("methods", "methods"), ("technologies", "technologies"), ("processes", "processes"), ("applications", "applications")]:
+    for _item in files["vocab"].get(_group, []):
+        _F10_NAME[_item["id"]] = _item["name"]
+        if _group in ("methods", "technologies"):
+            _F10_ROUTE[_item["id"]] = "../../" + _folder + "/" + _item["id"] + "/"
+        elif _group == "processes":
+            _F10_ROUTE[_item["id"]] = "../../processes/#" + _item["id"]
+
+_mig_parents = {s["id"]: _f["id"] for _f in files["fields"]
+                for s in _f.get("indicative_subfields", []) if s["id"] in _F09_MIGRATED}
+dump("Site/src/data/subfield_migration.json", {
+    "stage": "I154 (F-09 Stage 3B)",
+    "release_id": RELEASE_ID,
+    "consolidated": sorted(_F09_CONSOLIDATED),
+    "retired": sorted(_F09_RETIRED),
+    "migrated": sorted(_F09_MIGRATED),
+    "parents": {sid: _mig_parents[sid] for sid in sorted(_mig_parents)},
+})
+
+_F10_SECTION = re.compile(r"^## ([A-I])\. ", re.M)
+_F10_PROTECT = re.compile(r"(\]\([^)]*\)|\[(?:CLM|SRC|QST)-[A-Z0-9-]+\])")
+_F10_BT = re.compile(r"`((?:DOM|FLD|SUB|TOP|MTH|TEC|PRC|APP)-[A-Z0-9-]+)`(?!\]\()")
+_F10_BARE = re.compile(r"(?<![\w/`*\-])\b((?:DOM|FLD|SUB|TOP|MTH|TEC|PRC|APP)-[A-Z0-9-]+)\b(?![\w/`*\-])")
+_F10_DUP_AFTER = re.compile(r"(\[([^\]]+)\]\([^)]+\))\s*[-–—:]?\s*\2(?=[\s,.;:—–())\[]|$)", re.I)
+_F10_DUP_BEFORE = re.compile(r"([A-Za-z0-9/\- ]{2,40})\s*\(\[([^\]]+)\]\(([^)]+)\)\)")
+
+
+def _f10_replacement(id_):
+    if id_.split("-")[0] in _F10_SKIP_PREFIX:
+        return None
+    name = _F10_NAME.get(id_)
+    if not name or name.lower() == id_.lower():
+        return None
+    route = _F10_ROUTE.get(id_)
+    return "[%s](%s)" % (name, route) if route else name
+
+
+def _f10_prose_line(line):
+    if line.startswith(("|", "#", "---", ">")):
+        return line
+    saved = []
+    def stash(m):
+        saved.append(m.group(0))
+        return "\x00P%d\x00" % (len(saved) - 1)
+    masked = _F10_PROTECT.sub(stash, line)
+    def sub_bt(m):
+        rep = _f10_replacement(m.group(1))
+        return rep if rep else m.group(0)
+    def sub_bare(m):
+        rep = _f10_replacement(m.group(1))
+        return rep if rep else m.group(0)
+    masked = _F10_BT.sub(sub_bt, masked)
+    masked = _F10_BARE.sub(sub_bare, masked)
+    line = masked
+    for i, value in enumerate(saved):
+        line = line.replace("\x00P%d\x00" % i, value)
+    line = _F10_DUP_AFTER.sub(r"\1", line)
+    return _F10_DUP_BEFORE.sub(
+        lambda m: "[%s](%s)" % (m.group(1).strip(), m.group(3))
+        if m.group(1).strip().lower() == m.group(2).strip().lower() else m.group(0),
+        line)
+
+
+def _f10_transform_body(body):
+    parts = _F10_SECTION.split(body)
+    secs = {"preamble": parts[0]}
+    for i in range(1, len(parts) - 1, 2):
+        secs[parts[i]] = parts[i + 1]
+    for sec in ("A", "C"):
+        if sec in secs:
+            secs[sec] = "\n".join(_f10_prose_line(line) for line in secs[sec].split("\n"))
+    rebuilt = secs.pop("preamble")
+    for sec in "ABCDEFGHI":
+        if sec in secs:
+            rebuilt += "## " + sec + ". " + secs[sec]
+    return rebuilt
+
+
+def _i152_dem_gloss_tf01(body):
+    # Iteration 152 (F-09 Stage 2): preserve SUB-TF-01-05's DEM scope gloss at
+    # its Section C mention on the parent page. The glossTerms plugin glosses
+    # only the first DEM occurrence per page (earlier in FLD-TF-01), so the
+    # generated copy wraps the Section C mention directly; canonical source
+    # and all other documents are untouched. Definition from vocab at build.
+    rec = next((m for m in files["vocab"].get("methods", []) if m.get("id") == "MTH-003"), None)
+    gloss = _gloss_text(rec) if rec else ""
+    if not gloss:
+        return body
+    esc = gloss.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    span = ('<span class="term-gloss"><button type="button" class="term-gloss-btn" aria-expanded="false" '
+            'aria-describedby="tg-mth-003-sc" data-gloss="MTH-003">DEM</button>'
+            f'<span class="term-gloss-pop" id="tg-mth-003-sc" role="note" hidden="">{esc} '
+            '<a href="../../methods/MTH-003/">Full record →</a></span></span>')
+    c0 = body.find("## C. ")
+    if c0 == -1:
+        return body
+    c1 = body.find("## D. ", c0)
+    if c1 == -1:
+        c1 = len(body)
+    sec, n = re.subn(r"\bDEM\b", span, body[c0:c1], count=1)
+    return body[:c0] + sec + body[c1:] if n else body
+
+
 content_out = os.path.join(SITE, "src", "content", "fields")
 os.makedirs(content_out, exist_ok=True)
 fixed = 0
@@ -1350,8 +1564,13 @@ for p in glob.glob(os.path.join(fields_md_dir, "FLD-*.md")):
             out.append(line)
     # Public provenance hygiene (Iteration 39): derived Markdown copies use
     # the same phase-vocabulary replacements; the release source is untouched.
+    # Iteration 140: apply the deterministic presentation transform to §A/§C
+    # of the derived body after hygiene, keeping canonical bytes intact.
+    _body_out = _f10_transform_body(_public_body(body))
+    if os.path.basename(p) == "FLD-TF-01.md":
+        _body_out = _i152_dem_gloss_tf01(_body_out)
     open(os.path.join(content_out, os.path.basename(p)), "w", encoding="utf-8").write(
-        "---\n" + "\n".join(out) + "\n---" + _public_body(body))
+        "---\n" + "\n".join(out) + "\n---" + _body_out)
 
 # Editorial support: collect the inline markers embedded in the release-derived
 # field documents so the field page can present them in one expandable reference

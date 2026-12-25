@@ -3,8 +3,13 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ShortlistToggle from '../../components/ShortlistToggle.astro';
 import domains from '../../data/domains.json';
 import fields from '../../data/fields.json';
+import subfieldMigration from '../../data/subfield_migration.json';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
-const total = (fields as any[]).reduce((n, f) => n + (f.indicative_subfields || []).length, 0);
+// Iteration 153 (F-09 Stage 3A): migrated subfields no longer list here;
+// their URLs redirect to the parent field's Section C anchor.
+const migratedSubs = new Set((((subfieldMigration as any).migrated || (subfieldMigration as any).consolidated || []) as string[]));
+const liveSubs = (f: any) => (f.indicative_subfields || []).filter((s: any) => !migratedSubs.has(s.id));
+const total = (fields as any[]).reduce((n, f) => n + liveSubs(f).length, 0);
 ---
 <BaseLayout title="Subfields" crumbs={[{label:'Fields',href:'taxonomy/'},{label:'Subfields'}]} description="Browse all indicative subfields in the collection, grouped by domain and parent field.">
   <h1>Indicative subfields</h1>
@@ -14,9 +19,9 @@ const total = (fields as any[]).reduce((n, f) => n + (f.indicative_subfields || 
       <h2 id={'sub-' + d.id}><a href={base + 'domains/' + d.id + '/'}>{d.name}</a></h2>
       {(fields as any[]).filter((f: any) => f.domain_id === d.id).map((f: any) => (
         <section aria-labelledby={'sub-' + f.id}>
-          <h3 id={'sub-' + f.id}><a href={base + 'fields/' + f.id + '/'}>{f.name}</a> <span class="small muted">({(f.indicative_subfields || []).length} subfields)</span></h3>
+          <h3 id={'sub-' + f.id}><a href={base + 'fields/' + f.id + '/'}>{f.name}</a> <span class="small muted">({liveSubs(f).length} subfields)</span></h3>
           <ul class="clean">
-            {(f.indicative_subfields || []).map((s: any) => <li><a href={base + 'subfields/' + s.id + '/'}>{s.name}</a><ShortlistToggle id={s.id} type="subfield" title={s.name} compact /></li>)}
+            {liveSubs(f).map((s: any) => <li><a href={base + 'subfields/' + s.id + '/'}>{s.name}</a><ShortlistToggle id={s.id} type="subfield" title={s.name} compact /></li>)}
           </ul>
         </section>
       ))}

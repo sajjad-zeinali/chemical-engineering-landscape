@@ -9,6 +9,7 @@ import sources from '../data/sources.json';
 import trends from '../data/trends.json';
 import vocab from '../data/vocab.json';
 import eduPkg from '../data/educational-layer-1.2.json';
+import subfieldMigration from '../data/subfield_migration.json';
 
 // Iteration 14: dependency-free sitemap generated at build time from the
 // same release-derived data as the pages themselves, so it cannot drift
@@ -43,9 +44,12 @@ export const GET: APIRoute = ({ site }) => {
   for (const g of ((eduPkg as any).guides || [])) urls.push('guides/' + g.slug + '/');
   const push = (prefix: string, rows: any[]) => rows.forEach((r) => urls.push(`${prefix}${r.id}/`));
   push('fields/', fields as any[]);
+  // Iteration 153 (F-09 Stage 3A): migrated subfields are no longer
+  // independent destinations (their URLs redirect to parent Section C).
+  const migratedSubs = new Set((((subfieldMigration as any).migrated || (subfieldMigration as any).consolidated || []) as string[]));
   for (const f of fields as any[]) {
     for (const s of f.indicative_subfields || []) {
-      if (s?.id) urls.push(`subfields/${s.id}/`);
+      if (s?.id && !migratedSubs.has(s.id)) urls.push(`subfields/${s.id}/`);
     }
   }
   push('topics/', topics as any[]);

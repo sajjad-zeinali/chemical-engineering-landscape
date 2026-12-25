@@ -43,6 +43,7 @@ if (field) related.push({ label: `Parent field: ${field.name}`, href: `fields/${
   </section>
 
   <h2>Research questions</h2>
+  <p class="small muted">Badges show the status recorded in this collection — <strong>Open</strong> or <strong>Partly addressed</strong>. Neither label by itself proves a problem is unsolved or a validated research gap. <a href={base + 'methodology/#question-status'}>What these labels mean →</a></p>
   {qs.length ? <ul class="clean">{qs.map((q: any) => <li><a href={base + 'questions/' + q.id + '/'}>{q.statement}</a> <span class="mono small muted">{q.id}</span> <Badge kind={q.status === 'OPEN' ? 'partial' : ''} text={questionStatusLabel(q.status || 'OPEN')} /></li>)}</ul>
     : <p class="muted">No questions are registered for this topic.</p>}
 

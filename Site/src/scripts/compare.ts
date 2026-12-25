@@ -1,4 +1,5 @@
 import { statusInfoFor, tierLabel, humanizeCode as humanize } from '../lib/publicLabels';
+import subfieldMigration from '../data/subfield_migration.json';
 const basePath = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const api = () => (window as any).CERLShortlist as any;
 const noticesEl = document.getElementById('compare-notices')!;
@@ -16,6 +17,7 @@ const errorEl = document.getElementById('cmp-error')!;
 const cmpEmptyEl = document.getElementById('cmp-empty')!;
 const promptEl = document.getElementById('cmp-prompt')!;
 const wrapEl = document.getElementById('cmp-wrap')!;
+const leadEl = document.getElementById('cmp-lead')!;
 const headEl = document.getElementById('cmp-head')!;
 const bodyEl = document.getElementById('cmp-body')!;
 const dialog = document.getElementById('confirm-dialog') as HTMLDialogElement;
@@ -73,6 +75,11 @@ const TYPE_LABELS: Record<string, string> = {
 // via the canonical src/lib/publicLabels.ts (statusInfoFor /
 // tierLabel); the former page-local DOC/Q/CLAIM/TREND/TIER maps and
 // regex badge classifier are removed.
+// Iteration 154 (F-09 Stage 3B): migrated subfield ID -> parent field ID
+// (builder-generated registry; the same source drives redirects, search and
+// the compare shard exclusion). Used only to explain unavailable entries —
+// never to substitute the parent record for the subfield.
+const MIGRATED_PARENT: Record<string, string> = ((subfieldMigration as any).parents || {}) as Record<string, string>;
 function esc(s: any) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c] || c)); }
 function badgeFor(code: string | null | undefined) {
   if (!code) return '';
@@ -90,6 +97,11 @@ function moreLine(total: number, shown: number, recHref: string) {
 }
 const NA = '<span class="cell-na" role="img" aria-label="Not applicable to this record type">—</span>';
 const NOT_REC = '<span class="cell-na" role="img" aria-label="Not recorded in this collection">Not recorded in this collection</span>';
+// Iteration 144 (F-06): keep provenance wording inspectable without
+// dominating the primary reading path.
+function sourceNote(text: string): string {
+  return `<details class="small muted"><summary>Source of this wording</summary><span class="cell-kind">${esc(text)}</span></details>`;
+}
 
 function parseUrlIds(): string[] | null {
   const p = new URLSearchParams(location.search);
@@ -150,15 +162,29 @@ function renderNotices() {
     });
   }
   if (unknownIds.length) {
-    const idsText = unknownIds.join(', ');
+    // Iteration 154 (F-09 Stage 3B): migrated subfields get a specific
+    // consolidated-into-parent explanation; other unknown IDs keep the
+    // generic not-recognised wording. One panel, one prune action.
+    const migratedUnknown = unknownIds.filter(id => MIGRATED_PARENT[id]);
+    const otherUnknown = unknownIds.filter(id => !MIGRATED_PARENT[id]);
     const plural = unknownIds.length > 1;
-    const shownVerb = plural ? 'are' : 'is';
     const keepSentence = mode === 'shared'
       ? 'The valid records still compare normally.'
       : plural ? 'They remain saved until you remove them.' : 'It remains saved until you remove it.';
-    const d = add('warn', `<p style="margin:0"><strong>${unknownIds.length} entr${plural ? 'ies' : 'y'} not recognised.</strong> ${mode === 'shared' ? 'The link named records that are not in this release' : 'Your saved shortlist names records that are not in this release'} and ${shownVerb} shown nowhere below: <span class="mono" id="unknown-ids"></span>. ${keepSentence}</p><p><button type="button" class="button" data-action="prune">${mode === 'shared' ? 'Clean the link to valid records only' : 'Remove unavailable entries from my shortlist'}</button></p>`);
+    const headBits: string[] = [];
+    if (migratedUnknown.length) headBits.push(`${migratedUnknown.length} subfield${migratedUnknown.length > 1 ? 's' : ''} consolidated into ${migratedUnknown.length > 1 ? 'their' : 'its'} parent field`);
+    if (otherUnknown.length) headBits.push(`${otherUnknown.length} entr${otherUnknown.length > 1 ? 'ies' : 'y'} not recognised`);
+    const sentences: string[] = [];
+    if (migratedUnknown.length) {
+      const links = migratedUnknown.map(id => `<a class="mono" href="${esc(basePath + 'fields/' + MIGRATED_PARENT[id] + '/#c-subfields-and-research-topics')}">${esc(id)}</a> → <span class="mono">${esc(MIGRATED_PARENT[id])}</span>`).join(', ');
+      sentences.push(`These subfields have been consolidated into their parent fields (Section C) and are no longer separate comparison records: ${links}.`);
+    }
+    if (otherUnknown.length) {
+      sentences.push(`${mode === 'shared' ? 'The link named records that are not in this release' : 'Your saved shortlist names records that are not in this release'} and ${otherUnknown.length > 1 ? 'are' : 'is'} shown nowhere below: <span class="mono" id="unknown-ids"></span>.`);
+    }
+    const d = add('warn', `<p style="margin:0"><strong>${headBits.join(' · ')}.</strong> ${sentences.join(' ')} ${keepSentence}</p><p><button type="button" class="button" data-action="prune">${mode === 'shared' ? 'Clean the link to valid records only' : 'Remove unavailable entries from my shortlist'}</button></p>`);
     const span = d.querySelector('#unknown-ids');
-    if (span) span.textContent = idsText;
+    if (span) span.textContent = otherUnknown.join(', ');
     d.querySelector('[data-action="prune"]')?.addEventListener('click', () => {
       if (mode === 'personal') api()?.setIds?.(viewedIds);
       else writeUrlIds(viewedIds);
@@ -186,7 +212,7 @@ function renderList() {
     const rec = records[id]; if (!rec) continue;
     const li = document.createElement('li');
     const span = document.createElement('span');
-    span.innerHTML = `<a href="${esc(href(rec.href))}">${esc(rec.title)}</a> <span class="badge primary">${esc(TYPE_LABELS[rec.type] || rec.type)}</span> <span class="mono small muted">${esc(rec.id)}</span>`;
+    span.innerHTML = `<a href="${esc(href(rec.href))}">${esc(rec.title)}</a> <span class="badge primary">${esc(TYPE_LABELS[rec.type] || rec.type)}</span>`;
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'button compare-remove';
@@ -304,8 +330,8 @@ function coversCell(rec: any) {
     statement: 'Recorded question wording',
   };
   if (!c.text) return NOT_REC;
-  let html = `<p style="margin:0">${esc(c.text)}</p><span class="cell-kind">${esc(kindLabels[c.kind] || 'As recorded')}</span>`;
-  if (c.kind === 'sectionA' && c.note) html += `<p class="small" style="margin:6px 0 0"><span class="small muted">Short scope as recorded:</span> ${esc(c.note)}</p>`;
+  let html = `<p style="margin:0">${esc(c.text)}</p>${sourceNote(kindLabels[c.kind] || 'As recorded')}`;
+  if (c.kind === 'sectionA' && c.note) html += `<details class="small muted"><summary>Short scope as recorded</summary><p style="margin:4px 0 0">${esc(c.note)}</p></details>`;
   return html;
 }
 
@@ -323,7 +349,7 @@ function purposeCell(rec: any) {
     fragment: 'From the fragment-draft explanation on the record page (excerpt)',
     vocabulary: 'From the vocabulary explanation on the record page (excerpt)',
   };
-  return `<p style="margin:0">${esc(rec.purpose.text)}</p><span class="cell-kind">${esc(labels[rec.purpose.kind] || 'As recorded on the record page')}</span>`;
+  return `<p style="margin:0">${esc(rec.purpose.text)}</p>${sourceNote(labels[rec.purpose.kind] || 'As recorded on the record page')}`;
 }
 
 function registeringCell(rec: any) {
@@ -382,7 +408,7 @@ function questionsCell(rec: any, ctx?: any) {
 function applicationsCell(rec: any, ctx?: any) {
   if (rec.type === 'method' || rec.type === 'technology') {
     if (!rec.applicationsText) return NOT_REC;
-    return `<p style="margin:0">${esc(rec.applicationsText)}</p><span class="cell-kind">Where it appears — explanation text (excerpt)</span>`;
+    return `<p style="margin:0">${esc(rec.applicationsText)}</p>${sourceNote('Where it appears — explanation text (excerpt)')}`;
   }
   const a = rec.applications;
   if (!a?.mode) return NA;
@@ -486,7 +512,7 @@ function relatedFieldsCell(rec: any) {
 
 function limitationsCell(rec: any) {
   if ((rec.type === 'method' || rec.type === 'technology') && rec.limitationsText) {
-    return `<p style="margin:0">${esc(rec.limitationsText)}</p><span class="cell-kind">Limitations as recorded in the explanation on the record page (excerpt) — <a href="${esc(href(rec.href))}">record page →</a></span>`;
+    return `<p style="margin:0">${esc(rec.limitationsText)}</p><details class="small muted"><summary>Source of this wording</summary><span class="cell-kind">Limitations as recorded in the explanation on the record page (excerpt) — <a href="${esc(href(rec.href))}">record page →</a></span></details>`;
   }
   const page = `<a href="${esc(href(rec.href))}">record page</a>`;
   if (rec.type === 'field') {
@@ -494,7 +520,7 @@ function limitationsCell(rec: any) {
     // from §G of the field document at build time. Absent only when the
     // document section yields no usable prose.
     if (rec.limitationsText) {
-      return `<p style="margin:0">${esc(rec.limitationsText)}</p><span class="cell-kind">Headline limitations from §G of the field document (excerpt) — <a href="${esc(href(rec.href))}">record page →</a></span>`;
+      return `<p style="margin:0">${esc(rec.limitationsText)}</p><details class="small muted"><summary>Source of this wording</summary><span class="cell-kind">Headline limitations from §G of the field document (excerpt) — <a href="${esc(href(rec.href))}">record page →</a></span></details>`;
     }
     return rec.docStatusCode === 'PARTIAL'
       ? `<p style="margin:0">Documentation partial: the scientific core is documented, but some subfields, industrial-scale data or recent sources are still unavailable in this collection. See the scope notes on the ${page}.</p>`
@@ -509,14 +535,60 @@ function limitationsCell(rec: any) {
   return `<p style="margin:0">No limitation text is recorded as structured comparison data for this record — see the ${page}.</p>`;
 }
 
+// Iteration 144 (F-06): plain-language synthesis before the detailed matrix,
+// derived only from registered comparison-index fields (no new claims).
+function renderLead(recs: any[]) {
+  if (!recs.length) { leadEl.hidden = true; leadEl.innerHTML = ''; return; }
+  leadEl.hidden = false;
+  const fields = recs.filter(r => r.type === 'field');
+  let html = '<section class="panel info" aria-labelledby="cmp-lead-heading"><h3 id="cmp-lead-heading">In plain terms</h3>';
+  if (fields.length >= 2) {
+    const common = (get: (r: any) => string[]) => {
+      const sets = fields.map(f => new Set(get(f)));
+      return [...sets[0]].filter(t => sets.every(s => s.has(t)));
+    };
+    const shared = [
+      ...common(r => (r.methods?.registered || []).map((x: any) => x.title)),
+      ...common(r => (r.technologies?.registered || []).map((x: any) => x.title)),
+      ...common(r => (r.applications?.items || []).map((x: any) => x.title)),
+    ];
+    html += '<p><strong>What they share:</strong> ';
+    html += shared.length
+      ? `${esc([...new Set(shared)].slice(0, 4).join('; '))} ${shared.length === 1 ? 'is' : 'are'} recorded in common across these fields.`
+      : 'No shared registered methods, technologies or application areas are recorded for all selected fields; any overlap outside those records is not asserted here.';
+    html += '</p>';
+    const missingOverview = fields.some(f => !f.covers?.text && !f.covers?.note);
+    html += '<p><strong>How the research differs:</strong></p><ul class="clean">';
+    for (const f of fields) {
+      const stmt = f.covers?.text || f.covers?.note || '';
+      html += `<li><strong>${esc(f.title)}</strong>: ${stmt ? esc(stmt) : 'No recorded overview is available here — see the linked field page.'}</li>`;
+    }
+    html += '</ul>';
+    if (fields.length <= 3) {
+      const qLinks = fields.map(f => f.questions?.items?.[0]).filter(Boolean);
+      if (qLinks.length === fields.length) {
+        html += '<p class="small"><strong>Representative research questions:</strong> ' + fields.map((f, i) =>
+          `<strong>${esc(f.title)}</strong>: <a href="${esc(href(qLinks[i].href))}">${esc(qLinks[i].title)}</a>`).join(' · ') + '</p>';
+      }
+    }
+    if (missingOverview) html += '<p class="small muted">This collection does not record overview text for every selected field, so the distinction above is incomplete; check the linked field pages.</p>';
+    html += '<p class="small muted">Each overview above is quoted from the field\'s recorded §A description in this collection. No field is ranked above another; the dimensions below show the registered methods, topics, questions, researchers and evidence behind these descriptions.</p>';
+  } else {
+    html += `<p><strong>Selected for comparison:</strong> ${recs.map(r => `<a href="${esc(href(r.href))}">${esc(r.title)}</a>`).join(' · ')}. The dimensions below show only what this collection records for each item; no scientific distinction is inferred where structured evidence is absent.</p>`;
+  }
+  html += '</section>';
+  leadEl.innerHTML = html;
+}
+
 function renderTable() {
   const recs = viewedIds.map(id => records?.[id]).filter(Boolean) as any[];
   loadingEl.hidden = true;
-  if (!records) { wrapEl.hidden = true; return; }
+  if (!records) { wrapEl.hidden = true; leadEl.hidden = true; return; }
   errorEl.hidden = true;
   cmpEmptyEl.hidden = recs.length > 0;
   promptEl.hidden = !(recs.length === 1);
   wrapEl.hidden = recs.length === 0;
+  renderLead(recs);
   headEl.replaceChildren();
   bodyEl.replaceChildren();
   if (!recs.length) return;
@@ -528,7 +600,7 @@ function renderTable() {
   for (const rec of recs) {
     const th = document.createElement('th');
     th.setAttribute('scope', 'col');
-    th.innerHTML = `<a href="${esc(href(rec.href))}">${esc(rec.title)}</a> <span class="badge primary">${esc(TYPE_LABELS[rec.type] || rec.type)}</span><br /><span class="mono small muted">${esc(rec.id)}</span> <button type="button" class="button col-remove" data-remove="${esc(rec.id)}" aria-label="Remove ${esc(rec.title.length > 90 ? rec.title.slice(0, 90) + '…' : rec.title)} from the comparison">Remove</button>`;
+    th.innerHTML = `<a href="${esc(href(rec.href))}">${esc(rec.title)}</a> <span class="badge primary">${esc(TYPE_LABELS[rec.type] || rec.type)}</span> <button type="button" class="button col-remove" data-remove="${esc(rec.id)}" aria-label="Remove ${esc(rec.title.length > 90 ? rec.title.slice(0, 90) + '…' : rec.title)} from the comparison">Remove</button>`;
     headRow.appendChild(th);
   }
   headEl.appendChild(headRow);
@@ -573,7 +645,7 @@ function renderTable() {
       // Iteration 79 (I78-F04): record heading repeated in every cell;
       // hidden on desktop (thead carries it), shown as the card
       // heading when the table stacks on narrow viewports.
-      td.innerHTML = `<span class="cmp-cell-head">${esc(rec.title)} <span class="mono small muted">${esc(rec.id)}</span></span>` + row.fn(rec, ctx);
+      td.innerHTML = `<span class="cmp-cell-head">${esc(rec.title)}</span>` + row.fn(rec, ctx);
       tr.appendChild(td);
     }
     bodyEl.appendChild(tr);

@@ -40,6 +40,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 
   <section aria-labelledby="cmp-heading">
     <h2 id="cmp-heading" tabindex="-1">Side-by-side comparison</h2>
+    <div id="cmp-lead" hidden></div>
     <div class="empty" id="cmp-loading"><strong>Loading comparison records…</strong><span>Reading the collection’s comparison index (one small download, then cached by your browser).</span></div>
     <div class="empty" id="cmp-error" hidden>
       <strong>Comparison index unavailable</strong>
@@ -53,7 +54,6 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <p class="panel warn small" id="cmp-prompt" hidden>Add one more shortlisted record to compare side by side — the preview below shows what the collection records for your current selection.</p>
     <div id="cmp-wrap" hidden>
       <p class="small muted cmp-scroll-hint" id="cmp-scroll-hint" hidden>Scroll sideways to see all comparison columns.</p>
-      <p class="small muted cmp-scroll-hint">How to read empty cells: <strong>—</strong> = not applicable to this record type · “Not recorded in this collection” = applies, but this collection holds no recorded value (a coverage fact, not a negative finding) · “Parent field” material is context only, never direct evidence for the record itself.</p>
       <div class="compare-table-wrap" tabindex="0" role="region" aria-label="Comparison table. Scroll sideways to see all columns.">
         <table class="compare-table" id="cmp-table">
           <caption class="sr-only">Side-by-side comparison of shortlisted research records. Each column is one record; each row is one recorded dimension. Parent-field rows are labelled as context, not direct evidence. Missing entries mean the collection records nothing for that dimension, which is not a judgement that it does not exist.</caption>
